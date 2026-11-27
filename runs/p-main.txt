@@ -1,0 +1,13 @@
+You are researching how to design a "Dyson swarm design loop" project for a solo learner (Jason) who writes his own agent loops in Python with no frameworks and wants to learn Rust. Use the web (curl / search) to VERIFY every library, repo, paper and link you cite; check that repos exist and note last-commit date / maintenance status. Do not cite anything you could not open. Say "unverified" when needed.
+
+Concept: An LLM agent proposes a Dyson-swarm layout (number and size of collectors, orbits and inclinations, material mined from Mercury, build schedule). A Rust simulator scores it on power captured, collision risk, mutual shading, orbital stability, mass budget, build time. The agent iterates to beat its best score (generator-verifier pattern). Optionally feeds "Kardashev Clock", Jason's live visualization site of the path to Kardashev Type I/II (e.g. fraction of Sun's output captured by best design). Kardashev Clock files are in /workspace/kardashev-clock (read-only reference, optional).
+
+Research and report:
+1. Rust libraries: Rapier, Bevy (rendering), orbital mechanics crates (nyx-space, hifitime, anise, sgp4, kepler/other). Verify they exist, versions, maintenance. Should Jason write orbital propagation himself (good for learning) or use a crate? Is a full physics engine even needed vs an N-body/Keplerian propagator plus a shading calculation? Be opinionated.
+2. Existing Dyson swarm sims, papers, repos (Armstrong & Sandberg 2013 "Eternity in six hours", Mercury disassembly, Dyson swarm dynamics papers, any GitHub sims, Kerbal-style or game projects). Verify links. What is actually novel in this concept?
+3. Architecture: Rust sim exposed as CLI/tool the agent calls (JSON in, JSON out), the score function (concrete formula with terms and weights), eval setup (baseline designs, fixed seeds, held-out scenarios, reward hacking checks, how to prevent the agent exploiting the scorer).
+4. Weekend v1 scoped tightly (e.g. 2D or simple 3D, N collectors on circular orbits, shading plus power score, agent with 1-2 tools), then v2 and v3.
+5. Honest risks.
+
+Optionally do a tiny sanity check: use cargo (installed) to check `cargo search` or crates.io API for crate versions.
+Write the result as concise, plain markdown to /workspace/dyson-swarm/part1.md (aim ~1.5 pages, bullets, verified links with dates). Do not modify anything outside /workspace/dyson-swarm.

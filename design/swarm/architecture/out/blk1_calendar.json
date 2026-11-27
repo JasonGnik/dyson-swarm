@@ -1,0 +1,55 @@
+{
+  "case": "Earth-supplied single Mercury district, funded scenario only",
+  "pilot_year": 2057,
+  "conditional_stock_gates_t": {
+    "100": 2093,
+    "1000": 2149,
+    "10000": 2199,
+    "100000": 2245
+  },
+  "port_procurement_gate": 2258,
+  "no_daughter_build": true,
+  "inbound_cap_t": 1000.0,
+  "overhaul_earth_t": 410.504112,
+  "tool_kits_earth_t": 409.0152305015239,
+  "available_for_products_earth_t": 39.648657498476155,
+  "annual_port_renewal_earth_t": 140.832,
+  "port_replacement_period_yr": 20,
+  "expected_starts_without_port_renewal": 76.11416085040177,
+  "port_life_sensitivity_expected_starts": {
+    "10": 0.0,
+    "20": 16.415999999999997,
+    "40": 45.599999999999994
+  },
+  "attempts_per_nonempty_service_age_yr": 18,
+  "steady_product_earth_t_by_family": {
+    "PV junctions and process kits": 2.8988928000000005,
+    "Other industrial supply": 22.504900061714203,
+    "Optics, sensors and gauges": 0.4149019468799999,
+    "Bearings and motion assemblies": 0.8340480000000001,
+    "Other electronics and electrical": 1.7133839999999998,
+    "Compute packages, memory and boards": 10.5592248
+  },
+  "starts_per_year_upper_bounds": {
+    "shop": 6680.244740085024,
+    "mining": 3048.1937197558295,
+    "refinery": 2305.1227180911737,
+    "web_m2": 9100.609773342716,
+    "inbound": 16.721040006001655,
+    "surface_MJ": 2113.5762191524545,
+    "terminal": 511.1841598320239
+  },
+  "stationary_expected_accepted_pairs_per_yr": 16.415999999999997,
+  "steady_annual_earth_product_t": 38.9253516085942,
+  "steady_annual_surface_t": 168.01542347734437,
+  "steady_attempts_per_yr": 71.99999999999999,
+  "expected_steady_live_pair_equivalents": 328.31999999999994,
+  "first_dispatch_batch_year": 2259,
+  "first_meter_year_if_qualified": 2263,
+  "pilot_service_blocks": 2,
+  "pilot_capital_kg": 8896000.0,
+  "pilot_capital_earth_kg": 2816640.0,
+  "real_first_meter_year": null,
+  "qualified_surface_t_per_year": 0,
+  "R3_growth_resumption": "counterfactual separate annual table in massdriver/out/blk1_scaling.csv"
+}

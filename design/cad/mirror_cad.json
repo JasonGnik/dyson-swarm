@@ -1,0 +1,38 @@
+{
+  "dimensions_m": {
+    "visual_film_thickness": 0.3,
+    "edge_cord_diameter": 0.8,
+    "hub_width": 4,
+    "hub_depth": 1.5,
+    "pv_thickness": 0.01,
+    "vane_length": 30,
+    "vane_width": 18,
+    "vane_thickness": 0.3,
+    "assembly_clearance": 0.02,
+    "film_side": 1000,
+    "pv_side": 0.24243168108067023
+  },
+  "film_area_m2": 1000000,
+  "film_areal_density_g_m2": 6,
+  "film_mass_kg": 6000.0,
+  "film_true_equivalent_thickness_um": 4.225352112676056,
+  "assumed_film_density_kg_m3": 1420,
+  "assumptions": "UNVERIFIED film density and CAD hardware envelopes. The full baseline areal-density allowance is assigned to film for this estimate. Hardware masses and flight-ready laminate thickness are undetermined. Small assembly gaps keep the exported component shells distinct.",
+  "cad_length_unit": "mm",
+  "parts": [
+    "Reflective film",
+    "Avionics hub",
+    "Electronics PV patch",
+    "Perimeter tension cord 1",
+    "Reflectivity-control tip vane 1",
+    "Perimeter tension cord 2",
+    "Reflectivity-control tip vane 2",
+    "Perimeter tension cord 3",
+    "Reflectivity-control tip vane 3",
+    "Perimeter tension cord 4",
+    "Reflectivity-control tip vane 4"
+  ],
+  "step_solids": 11,
+  "stl_shells": 11,
+  "stl_watertight": true
+}

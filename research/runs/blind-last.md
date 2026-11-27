@@ -1,0 +1,5 @@
+[Read the referee report](/workspace/dyson-swarm/research/runs/blind_verification.md).
+
+**Verdict: INCONSISTENT, high confidence, for the described two-jet hover.** At \(10^{15}\) g/s, the quoted hydrogen return jet supplies \(2.25\times10^{16}\) N, or **7.5%** of the primary jet’s \(3.00\times10^{17}\) N recoil. The quoted power agrees with the quoted speed. For a light station receiving negligible outward momentum from the incoming gas, balance requires a return speed of about **400 km/s** and **\(5.99\times10^{22}\) W**, roughly 178 times the kinetic power at the quoted speed.
+
+An outward feed arriving at about **277 km/s** could close the gap, but the paper specifies no arrival speed. The report also checks the maximum-lift calculation. Applying the paper’s 75% return fraction to its ideal lift limit gives about **\(3.0\times10^{-10}\) m/s²** and **4.9 pc in 1 Myr**. Counting the full lifted mass as primary exhaust reproduces the paper’s higher acceleration estimate.

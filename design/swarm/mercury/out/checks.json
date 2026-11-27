@@ -1,0 +1,425 @@
+{
+  "revision": "r2",
+  "passed": 136,
+  "tests": {
+    "seed mass": {
+      "pass": true
+    },
+    "wear identities": {
+      "pass": true
+    },
+    "individual local mass": {
+      "pass": true
+    },
+    "feed balance Si": {
+      "pass": true
+    },
+    "feed balance Mg": {
+      "pass": true
+    },
+    "feed balance Al": {
+      "pass": true
+    },
+    "feed balance Fe": {
+      "pass": true
+    },
+    "feed balance S": {
+      "pass": true
+    },
+    "feed balance Ca": {
+      "pass": true
+    },
+    "feed balance Ti": {
+      "pass": true
+    },
+    "feed balance Na": {
+      "pass": true
+    },
+    "feed balance K": {
+      "pass": true
+    },
+    "feed balance O": {
+      "pass": true
+    },
+    "feed balance other": {
+      "pass": true
+    },
+    "current shared": {
+      "current_A": 23598.529908247678
+    },
+    "normalized captured oxygen": {
+      "pass": true
+    },
+    "thermal dispatch normal": {
+      "pass": true
+    },
+    "thermal dispatch hot_contaminated": {
+      "pass": true
+    },
+    "thermal dispatch clear_ridge": {
+      "pass": true
+    },
+    "thermal dispatch LOG_85N_reference": {
+      "pass": true
+    },
+    "worst thermal sink": {
+      "pass": true
+    },
+    "survival at doubled leakage": {
+      "pass": true
+    },
+    "startup conditional_bootstrap": {
+      "pass": true
+    },
+    "startup missed_second_rack": {
+      "pass": true
+    },
+    "missing rack delays": {
+      "pass": true
+    },
+    "SKU M01-03": {
+      "pass": true
+    },
+    "SKU M01-05": {
+      "pass": true
+    },
+    "SKU M02-03": {
+      "pass": true
+    },
+    "SKU M03-04": {
+      "pass": true
+    },
+    "SKU M04-03": {
+      "pass": true
+    },
+    "SKU M05-04": {
+      "pass": true
+    },
+    "SKU M06-03": {
+      "pass": true
+    },
+    "SKU M07-03": {
+      "pass": true
+    },
+    "SKU M08-04": {
+      "pass": true
+    },
+    "SKU M09-02": {
+      "pass": true
+    },
+    "SKU M09-04": {
+      "pass": true
+    },
+    "SKU M10-03": {
+      "pass": true
+    },
+    "SKU M11-04": {
+      "pass": true
+    },
+    "SKU M12-04": {
+      "pass": true
+    },
+    "SKU M12-05": {
+      "pass": true
+    },
+    "SKU M13-03": {
+      "pass": true
+    },
+    "SKU M14-03": {
+      "pass": true
+    },
+    "SKU M15-03": {
+      "pass": true
+    },
+    "SKU M16-03": {
+      "pass": true
+    },
+    "SKU M17-02": {
+      "pass": true
+    },
+    "SKU M17-03": {
+      "pass": true
+    },
+    "SKU M17-05": {
+      "pass": true
+    },
+    "SKU M18-03": {
+      "pass": true
+    },
+    "SKU M19-03": {
+      "pass": true
+    },
+    "SKU M20-03": {
+      "pass": true
+    },
+    "SKU M21-03": {
+      "pass": true
+    },
+    "SKU M22-03": {
+      "pass": true
+    },
+    "SKU M22-05": {
+      "pass": true
+    },
+    "SKU M23-03": {
+      "pass": true
+    },
+    "SKU M24-02": {
+      "pass": true
+    },
+    "SKU M25-03": {
+      "pass": true
+    },
+    "SKU M26-02": {
+      "pass": true
+    },
+    "SKU M27-02": {
+      "pass": true
+    },
+    "SKU M28-03": {
+      "pass": true
+    },
+    "SKU M29-03": {
+      "pass": true
+    },
+    "SKU M30-03": {
+      "pass": true
+    },
+    "SKU M31-03": {
+      "pass": true
+    },
+    "SKU M32-03": {
+      "pass": true
+    },
+    "SKU M33-03": {
+      "pass": true
+    },
+    "SKU M34-03": {
+      "pass": true
+    },
+    "SKU M35-03": {
+      "pass": true
+    },
+    "SKU M36-03": {
+      "pass": true
+    },
+    "SKU M37-03": {
+      "pass": true
+    },
+    "SKU M38-03": {
+      "pass": true
+    },
+    "SKU M39-03": {
+      "pass": true
+    },
+    "SKU M40-03": {
+      "pass": true
+    },
+    "SKU M01-W": {
+      "pass": true
+    },
+    "SKU M02-W": {
+      "pass": true
+    },
+    "SKU M03-W": {
+      "pass": true
+    },
+    "SKU M04-W": {
+      "pass": true
+    },
+    "SKU M05-W": {
+      "pass": true
+    },
+    "SKU M06-W": {
+      "pass": true
+    },
+    "SKU M07-W": {
+      "pass": true
+    },
+    "SKU M08-W": {
+      "pass": true
+    },
+    "SKU M09-W": {
+      "pass": true
+    },
+    "SKU M10-W": {
+      "pass": true
+    },
+    "SKU M11-W": {
+      "pass": true
+    },
+    "SKU M12-W": {
+      "pass": true
+    },
+    "SKU M13-W": {
+      "pass": true
+    },
+    "SKU M14-W": {
+      "pass": true
+    },
+    "SKU M15-W": {
+      "pass": true
+    },
+    "SKU M16-W": {
+      "pass": true
+    },
+    "SKU M17-W": {
+      "pass": true
+    },
+    "SKU M18-W": {
+      "pass": true
+    },
+    "SKU M19-W": {
+      "pass": true
+    },
+    "SKU M20-W": {
+      "pass": true
+    },
+    "SKU M21-W": {
+      "pass": true
+    },
+    "SKU M22-W": {
+      "pass": true
+    },
+    "SKU M23-W": {
+      "pass": true
+    },
+    "SKU M24-W": {
+      "pass": true
+    },
+    "SKU M25-W": {
+      "pass": true
+    },
+    "SKU M26-W": {
+      "pass": true
+    },
+    "SKU M27-W": {
+      "pass": true
+    },
+    "SKU M28-W": {
+      "pass": true
+    },
+    "SKU M29-W": {
+      "pass": true
+    },
+    "SKU M30-W": {
+      "pass": true
+    },
+    "SKU M31-W": {
+      "pass": true
+    },
+    "SKU M32-W": {
+      "pass": true
+    },
+    "SKU M33-W": {
+      "pass": true
+    },
+    "SKU M34-W": {
+      "pass": true
+    },
+    "SKU M35-W": {
+      "pass": true
+    },
+    "SKU M36-W": {
+      "pass": true
+    },
+    "SKU M37-W": {
+      "pass": true
+    },
+    "SKU M38-W": {
+      "pass": true
+    },
+    "SKU M39-W": {
+      "pass": true
+    },
+    "SKU M40-W": {
+      "pass": true
+    },
+    "SKU PV-CONTACT": {
+      "pass": true
+    },
+    "SKU PV-DRIVE": {
+      "pass": true
+    },
+    "last receipt ceiling": {
+      "pass": true
+    },
+    "parent chain": {
+      "pass": true
+    },
+    "assembly failure stops genealogy": {
+      "pass": true
+    },
+    "subcritical recovery": {
+      "pass": true
+    },
+    "firm annual arrays": {
+      "pass": true
+    },
+    "geometry 1e-12": {
+      "pass": true
+    },
+    "geometry 1e-09": {
+      "pass": true
+    },
+    "geometry 1e-06": {
+      "pass": true
+    },
+    "geometry 0.001": {
+      "pass": true
+    },
+    "geometry 0.01": {
+      "pass": true
+    },
+    "geometry 0.1": {
+      "pass": true
+    },
+    "geometry 1.0": {
+      "pass": true
+    },
+    "industrial geometry 1e-12": {
+      "pass": true
+    },
+    "industrial geometry 1e-09": {
+      "pass": true
+    },
+    "industrial geometry 1e-06": {
+      "pass": true
+    },
+    "industrial geometry 0.001": {
+      "pass": true
+    },
+    "industrial geometry 0.01": {
+      "pass": true
+    },
+    "industrial geometry 0.1": {
+      "pass": true
+    },
+    "industrial geometry 1.0": {
+      "pass": true
+    },
+    "recharge at both latitudes": {
+      "pass": true
+    },
+    "paid orbital stock": {
+      "pass": true
+    },
+    "matched load accounts": {
+      "pass": true
+    },
+    "realized power bounded": {
+      "pass": true
+    }
+  },
+  "document_hash_current": {
+    "collector/out/element.json": true,
+    "moon/out/moon.json": true,
+    "logistics/out/logistics.json": true,
+    "beaming/out/beaming.json": true,
+    "architecture/out/architecture.json": true,
+    "architecture/out/service_host.json": true,
+    "architecture/out/local_orbits.json": true,
+    "collector/out/industrial_generator.json": true
+  },
+  "physical_interface_sha256": "5be391b1585634866dedf6baa2e11667310ed872f27477cb1abba32d3ff7c66e"
+}

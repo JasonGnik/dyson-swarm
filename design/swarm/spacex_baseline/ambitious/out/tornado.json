@@ -1,0 +1,1640 @@
+{
+ "ranges": {
+  "cadence": [
+   0.5,
+   2
+  ],
+  "payload": [
+   0.75,
+   1.25
+  ],
+  "refills": [
+   0.75,
+   1.5
+  ],
+  "cost": [
+   0.5,
+   2
+  ],
+  "chips": [
+   0.25,
+   2
+  ],
+  "doubling": [
+   0.5,
+   2
+  ],
+  "closure": [
+   0.9,
+   1.1
+  ],
+  "power": [
+   0.25,
+   1.5
+  ],
+  "driver": [
+   0.25,
+   2
+  ],
+  "precision": [
+   0.5,
+   2
+  ],
+  "transit": [
+   -2,
+   3
+  ]
+ },
+ "results": {
+  "AMBITIOUS-SpaceX-plan": {
+   "cadence": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2059,
+      "mercury_district": 2057,
+      "mercury_port": 2058,
+      "mercury_pair": 2063,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 767783286000.0,
+     "peak_capture": 1.9006776268939393e-14,
+     "last_mercury_pairs": 15918,
+     "final_mercury_annual_starts": 796
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2034,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2049,
+      "mercury_district": 2052,
+      "mercury_port": 2053,
+      "mercury_pair": 2058,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1515366414000.0,
+     "peak_capture": 3.745775420117555e-14,
+     "last_mercury_pairs": 36060,
+     "final_mercury_annual_starts": 1803
+    }
+   ],
+   "payload": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2050,
+      "PW": null,
+      "mercury_seed": 2053,
+      "mercury_district": 2055,
+      "mercury_port": 2056,
+      "mercury_pair": 2061,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1275959480400.0,
+     "peak_capture": 3.1580022669762275e-14,
+     "last_mercury_pairs": 26916,
+     "final_mercury_annual_starts": 1346
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2034,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2050,
+      "mercury_district": 2053,
+      "mercury_port": 2054,
+      "mercury_pair": 2059,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1515846096000.0,
+     "peak_capture": 3.747733706782915e-14,
+     "last_mercury_pairs": 36068,
+     "final_mercury_annual_starts": 1804
+    }
+   ],
+   "refills": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2034,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2050,
+      "mercury_district": 2053,
+      "mercury_port": 2054,
+      "mercury_pair": 2059,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1513431396000.0,
+     "peak_capture": 3.7419096071421105e-14,
+     "last_mercury_pairs": 33218,
+     "final_mercury_annual_starts": 1661
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514295360000.0,
+     "peak_capture": 3.743264964100052e-14,
+     "last_mercury_pairs": 30855,
+     "final_mercury_annual_starts": 1543
+    }
+   ],
+   "cost": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514119860000.0,
+     "peak_capture": 3.743749359162748e-14,
+     "last_mercury_pairs": 31824,
+     "final_mercury_annual_starts": 1591
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2056,
+      "mercury_district": 2055,
+      "mercury_port": 2056,
+      "mercury_pair": 2061,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 858271258800.0,
+     "peak_capture": 2.12502394753396e-14,
+     "last_mercury_pairs": 21042,
+     "final_mercury_annual_starts": 1052
+    }
+   ],
+   "chips": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 387483480000.0,
+     "peak_capture": 9.62067393710815e-15,
+     "last_mercury_pairs": 31824,
+     "final_mercury_annual_starts": 1591
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1789573676400.0,
+     "peak_capture": 4.427633902834378e-14,
+     "last_mercury_pairs": 31824,
+     "final_mercury_annual_starts": 1591
+    }
+   ],
+   "doubling": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2053,
+      "mercury_port": 2054,
+      "mercury_pair": 2059,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1513080396000.0,
+     "peak_capture": 3.740514341722832e-14,
+     "last_mercury_pairs": 31825,
+     "final_mercury_annual_starts": 1591
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2056,
+      "mercury_pair": 2061,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514601396000.0,
+     "peak_capture": 3.7442697133268025e-14,
+     "last_mercury_pairs": 31825,
+     "final_mercury_annual_starts": 1592
+    }
+   ],
+   "closure": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1513732860000.0,
+     "peak_capture": 3.742793850411442e-14,
+     "last_mercury_pairs": 31668,
+     "final_mercury_annual_starts": 1583
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514506860000.0,
+     "peak_capture": 3.744704867914054e-14,
+     "last_mercury_pairs": 27980,
+     "final_mercury_annual_starts": 1399
+    }
+   ],
+   "power": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2055,
+      "mercury_port": 2057,
+      "mercury_pair": 2062,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514826396000.0,
+     "peak_capture": 3.7459197893495294e-14,
+     "last_mercury_pairs": 31825,
+     "final_mercury_annual_starts": 1591
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514119860000.0,
+     "peak_capture": 3.743749359162748e-14,
+     "last_mercury_pairs": 31824,
+     "final_mercury_annual_starts": 1591
+    }
+   ],
+   "driver": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514128824000.0,
+     "peak_capture": 3.74369856335162e-14,
+     "last_mercury_pairs": 11160,
+     "final_mercury_annual_starts": 558
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514119860000.0,
+     "peak_capture": 3.743749359162748e-14,
+     "last_mercury_pairs": 31824,
+     "final_mercury_annual_starts": 1591
+    }
+   ],
+   "precision": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514119860000.0,
+     "peak_capture": 3.743749359162748e-14,
+     "last_mercury_pairs": 44680,
+     "final_mercury_annual_starts": 2234
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514119860000.0,
+     "peak_capture": 3.743749359162748e-14,
+     "last_mercury_pairs": 18471,
+     "final_mercury_annual_starts": 923
+    }
+   ],
+   "transit": [
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2051,
+      "mercury_district": 2054,
+      "mercury_port": 2055,
+      "mercury_pair": 2060,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514119860000.0,
+     "peak_capture": 3.743749359162748e-14,
+     "last_mercury_pairs": 31824,
+     "final_mercury_annual_starts": 1591
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2029,
+      "lunar_plant": 2035,
+      "earth_fleet": 2029,
+      "space_built_fleet": 2036,
+      "GW": 2033,
+      "TW": 2048,
+      "PW": null,
+      "mercury_seed": 2054,
+      "mercury_district": 2057,
+      "mercury_port": 2058,
+      "mercury_pair": 2066,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 1514223414000.0,
+     "peak_capture": 3.745804160308255e-14,
+     "last_mercury_pairs": 31824,
+     "final_mercury_annual_starts": 1591
+    }
+   ]
+  },
+  "AMBITIOUS-ENGINEERED": {
+   "cadence": [
+    {
+     "milestones": {
+      "moon_pilot": 2036,
+      "lunar_plant": 2051,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2048,
+      "GW": 2042,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2115,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 24730650000.0,
+     "peak_capture": 6.170587784090909e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2032,
+      "lunar_plant": 2043,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2043,
+      "GW": 2040,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2067,
+      "mercury_district": 2080,
+      "mercury_port": 2082,
+      "mercury_pair": 2087,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 57558816000.0,
+     "peak_capture": 1.4340254939655172e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ],
+   "payload": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2048,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2046,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2084,
+      "mercury_district": 2093,
+      "mercury_port": 2097,
+      "mercury_pair": 2102,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 30994581600.0,
+     "peak_capture": 7.855121862330198e-16,
+     "last_mercury_pairs": 3469,
+     "final_mercury_annual_starts": 173
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2033,
+      "lunar_plant": 2046,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": 2082,
+      "mercury_port": 2084,
+      "mercury_pair": 2089,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 56295828000.0,
+     "peak_capture": 1.4024338749869383e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ],
+   "refills": [
+    {
+     "milestones": {
+      "moon_pilot": 2033,
+      "lunar_plant": 2046,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2072,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46455516000.0,
+     "peak_capture": 1.1751578421499477e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2049,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2046,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2084,
+      "mercury_port": 2086,
+      "mercury_pair": 2091,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46462104000.0,
+     "peak_capture": 1.1684677130355277e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ],
+   "cost": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46591794000.0,
+     "peak_capture": 1.1757174602272728e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2099,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 28566810000.0,
+     "peak_capture": 7.127860593652037e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "chips": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 44833464000.0,
+     "peak_capture": 1.1323040312173458e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46591794000.0,
+     "peak_capture": 1.1757174602272728e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ],
+   "doubling": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2076,
+      "mercury_district": 2081,
+      "mercury_port": 2083,
+      "mercury_pair": 2088,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46591794000.0,
+     "peak_capture": 1.1757174602272728e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2071,
+      "mercury_district": 2102,
+      "mercury_port": 2106,
+      "mercury_pair": 2111,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 57846474000.0,
+     "peak_capture": 1.4397041453369905e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ],
+   "closure": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2074,
+      "mercury_district": 2084,
+      "mercury_port": 2086,
+      "mercury_pair": 2091,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 45197064000.0,
+     "peak_capture": 1.1412813692528736e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2072,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 51162804000.0,
+     "peak_capture": 1.2748054680903866e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ],
+   "power": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2072,
+      "mercury_district": 2091,
+      "mercury_port": 2094,
+      "mercury_pair": 2099,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 53392194000.0,
+     "peak_capture": 1.3298494385057472e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46591794000.0,
+     "peak_capture": 1.1757174602272728e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ],
+   "driver": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 52786710000.0,
+     "peak_capture": 1.3194250426462904e-15,
+     "last_mercury_pairs": 1100,
+     "final_mercury_annual_starts": 55
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46591794000.0,
+     "peak_capture": 1.1757174602272728e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ],
+   "precision": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 49736124000.0,
+     "peak_capture": 1.2533514352142111e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2073,
+      "mercury_district": 2083,
+      "mercury_port": 2085,
+      "mercury_pair": 2090,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 44669844000.0,
+     "peak_capture": 1.1144933207549634e-15,
+     "last_mercury_pairs": 3954,
+     "final_mercury_annual_starts": 197
+    }
+   ],
+   "transit": [
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2072,
+      "mercury_district": 2082,
+      "mercury_port": 2084,
+      "mercury_pair": 2089,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46590354000.0,
+     "peak_capture": 1.1756819064132706e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2034,
+      "lunar_plant": 2047,
+      "earth_fleet": 2032,
+      "space_built_fleet": 2045,
+      "GW": 2041,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2076,
+      "mercury_district": 2086,
+      "mercury_port": 2088,
+      "mercury_pair": 2096,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 46591794000.0,
+     "peak_capture": 1.1757174602272728e-15,
+     "last_mercury_pairs": 4460,
+     "final_mercury_annual_starts": 223
+    }
+   ]
+  },
+  "CAUTIOUS": {
+   "cadence": [
+    {
+     "milestones": {
+      "moon_pilot": 2046,
+      "lunar_plant": 2075,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2064,
+      "GW": 2060,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2071,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 15907266000.0,
+     "peak_capture": 3.954709892633229e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2038,
+      "lunar_plant": 2059,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2052,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2067,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17802306000.0,
+     "peak_capture": 4.430449191875653e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "payload": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2071,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2060,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17652438000.0,
+     "peak_capture": 4.386398010579937e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2040,
+      "lunar_plant": 2064,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2056,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2068,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17936496000.0,
+     "peak_capture": 4.460963866640543e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "refills": [
+    {
+     "milestones": {
+      "moon_pilot": 2040,
+      "lunar_plant": 2064,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2055,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2068,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17746596000.0,
+     "peak_capture": 4.4226262575757575e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2042,
+      "lunar_plant": 2073,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2060,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17929908000.0,
+     "peak_capture": 4.44845041131139e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "cost": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 32031378000.0,
+     "peak_capture": 7.962924491118077e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2085,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 8975142000.0,
+     "peak_capture": 2.235929876567398e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "chips": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2042,
+      "space_built_fleet": 2057,
+      "GW": 2063,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 11050020000.0,
+     "peak_capture": 2.7746751253918494e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2038,
+      "space_built_fleet": 2057,
+      "GW": 2057,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17800290000.0,
+     "peak_capture": 4.426148013322884e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "doubling": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17627130000.0,
+     "peak_capture": 4.383394551985371e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17853390000.0,
+     "peak_capture": 4.4392584822361546e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "closure": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17766810000.0,
+     "peak_capture": 4.417881751567398e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17836470000.0,
+     "peak_capture": 4.435080909090909e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "power": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17800290000.0,
+     "peak_capture": 4.426148013322884e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17800290000.0,
+     "peak_capture": 4.426148013322884e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "driver": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17803782000.0,
+     "peak_capture": 4.4265914676071056e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17800290000.0,
+     "peak_capture": 4.426148013322884e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "precision": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17800290000.0,
+     "peak_capture": 4.426148013322884e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2069,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17800290000.0,
+     "peak_capture": 4.426148013322884e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ],
+   "transit": [
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2067,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17811954000.0,
+     "peak_capture": 4.426794668495298e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    },
+    {
+     "milestones": {
+      "moon_pilot": 2041,
+      "lunar_plant": 2067,
+      "earth_fleet": 2039,
+      "space_built_fleet": 2057,
+      "GW": 2059,
+      "TW": null,
+      "PW": null,
+      "mercury_seed": 2072,
+      "mercury_district": null,
+      "mercury_port": null,
+      "mercury_pair": null,
+      "capture_1e-6": null,
+      "capture_1e-3": null,
+      "capture_0.1": null,
+      "engine_cap_start": null
+     },
+     "peak_rail_W": 17784504000.0,
+     "peak_capture": 4.4254527368077324e-16,
+     "last_mercury_pairs": 0,
+     "final_mercury_annual_starts": 0
+    }
+   ]
+  }
+ }
+}

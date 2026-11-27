@@ -1,0 +1,137 @@
+{
+  "revision": "r2",
+  "metrics": {
+    "installed_mass_abs_error": {
+      "actual": 0.0,
+      "limit": 1e-05,
+      "margin": 1e-05,
+      "unit": "kg",
+      "passed": true,
+      "input_sha256": {
+        "swarm/collector/out/element.json": "470996a4941db483be469ad4fb64a11c32ad30b32db0343310b863a5159c201f",
+        "swarm/collector/out/hosts.json": "85c7a0b62ead8021b14b2dc7ff822c8255d899eae65f3c0ea007b5e14ca832a8"
+      }
+    },
+    "maximum_selected_energy_residual": {
+      "actual": 1.622538547962904e-09,
+      "limit": 0.0001,
+      "margin": 9.999837746145204e-05,
+      "unit": "W",
+      "passed": true,
+      "input_sha256": {
+        "swarm/architecture/out/selected_dispatch.json": "ecffd6489512ecf37bd8ed30561fe4c2c957193d56402a4327a079c6d9195779"
+      }
+    },
+    "qualified_external": {
+      "actual": 0.0,
+      "limit": 0.0,
+      "margin": 0.0,
+      "unit": "W",
+      "passed": true,
+      "input_sha256": {
+        "swarm/architecture/out/engine_interface.json": "659f047941c78a9c86bbdc245b6fc38985078ccf8b52fef55887ccdbfe5762c1"
+      }
+    },
+    "Earth_ideal_shade_absorbed_residual": {
+      "actual": 2.3400356683467294e-06,
+      "limit": 0.001,
+      "margin": 0.0009976599643316533,
+      "unit": "fraction of bare absorption",
+      "passed": true,
+      "input_sha256": {
+        "swarm/architecture/out/photon_transport.json": "b1abcfd5c205e712550033c3b2050beb481a28c892ae830172411a736f63d1c9"
+      }
+    },
+    "cap_procurement_hover_minimum_required": {
+      "actual": 1.0,
+      "limit": 0.7181787952485824,
+      "margin": -0.2818212047514176,
+      "unit": "force ratio",
+      "passed": false,
+      "input_sha256": {
+        "sim/out/statite_cap_v3.json": "dcef878f5b3cd510f5605019501e72e4e49e67e34d587d818a07b8f4560fb830"
+      }
+    },
+    "isolated_dark_failure_entire_set": {
+      "actual": 508.9046340797834,
+      "limit": 447.0,
+      "margin": -61.90463407978342,
+      "unit": "K",
+      "passed": false,
+      "input_sha256": {
+        "swarm/architecture/out/selected_dispatch.json": "ecffd6489512ecf37bd8ed30561fe4c2c957193d56402a4327a079c6d9195779"
+      }
+    },
+    "required_field_ack": {
+      "actual": 1.0,
+      "limit": 1.0,
+      "margin": 0.0,
+      "unit": "consumer acknowledgment",
+      "passed": true,
+      "input_sha256": {
+        "engine/lift_em/out/engine_interface.json": "a738c02e8af237caddd7fb04c98f25e251e687daea214c52714ea77b87e927ba",
+        "engine/alfven_antenna/out/engine_interface.json": "ececa770f98994002c0c40b4d925f783fecda9fd017908112c597509dbd55731"
+      }
+    },
+    "uncontained_failure_envelope": {
+      "actual": 3253158.191173141,
+      "limit": 940.0,
+      "margin": -3252218.191173141,
+      "unit": "m",
+      "passed": false,
+      "input_sha256": {
+        "swarm/architecture/out/traffic.json": "80ebed10faa84ecea8cf79cc3ac6379b7c6dc6fc53ec6a833506a3cab849c85b"
+      }
+    }
+  },
+  "energy_return_scope": "Purchased energy and stipulated freight allocation; climate, procurement and commissioning failures retained.",
+  "input_sha256": {
+    "swarm/collector/out/element.json": "470996a4941db483be469ad4fb64a11c32ad30b32db0343310b863a5159c201f",
+    "swarm/collector/out/hosts.json": "85c7a0b62ead8021b14b2dc7ff822c8255d899eae65f3c0ea007b5e14ca832a8",
+    "swarm/collector/out/assembly_details.json": "6ffce72e7621084fdd71d4159f8993be7192f3df89d3b267f022de6b885170fd",
+    "swarm/beaming/out/transmitter_spec.json": "88b41aa270ed597fe4ea2a3c4b0b563e0fd35b2f3021295a1ac0de069d629380",
+    "swarm/beaming/out/beaming.json": "d8ebe3042b9799a6d8265484cfd76d2c16444875a64df0bf2b27f2e5bcb15286",
+    "swarm/mercury/out/mercury.json": "be80181e8b3a1cf635fcebd79b3025dacaa9644b003992c236b8e66066fadb8f",
+    "swarm/mercury/out/replication.json": "367721953ece2db731981ccc092516069ef9c15719eb4027c4d3fa6919340101",
+    "swarm/moon/out/moon.json": "88c2db394a76acc82e778dd552032642e4ee66b3bc8dbd4272a91f3d6a6ceff9",
+    "swarm/logistics/out/logistics.json": "d2fb3e6d80a174b7e347a68b589490d75f0fbaa6a49e4fd393e3ca705789f57c",
+    "swarm/collector/params.yaml": "3bff36ba3aa903c63facda1f16cc951d2d55da6380d2098e0d8195e7ffbbc185",
+    "swarm/collector/out/selection.json": "927fe32816f3622ab4b0b5364e9a2b68bf4a1a8d3258a85df3080daab5c21285",
+    "swarm/collector/out/industrial_generator.json": "5c4e7ce285a8cb8d8083a7bc05e6af600830275dad510d7119735d8dab48350a",
+    "engine/alfven/out/results.json": "af773b6f1551594e98ae43b648899265034f9373f3f4641d58fee0d66ab8f24c",
+    "engine/alfven_antenna/out/results.json": "6007c7f80c19f360e37a692ad115393a6f7a66613e6172b5f1598f1586634a7a",
+    "engine/alfven_antenna/out/engine_interface.json": "ececa770f98994002c0c40b4d925f783fecda9fd017908112c597509dbd55731",
+    "swarm/collector/calcs/r2_selection.py": "3c79d744882d6dc8b2ec77f823734b34b2d791849e53655f78c88b4cf35cb65d",
+    "swarm/collector/calcs/r2_physics.py": "6df6a1353da4f8b8b5916b9c9be63db09a41dd07af009582e89c16c66e50d6af",
+    "swarm/collector/calcs/r2_inventory.py": "82a74f5a0d26bba7eb26568648ad0a6c974dee12e7cf8d72ca4bde0c1b734b1d",
+    "sim/statite_cap.py": "d1a918c935b4795c644b0f9011a6e13ac81899dba2ecfeb2dbc1d57ea100ecb0",
+    "sim/nbody.py": "27bf3d26596c3e6e4a57df4033ba0f5505496dac671e3ae8448db95840c2ebb1",
+    "sim/out/statite_cap_v3.json": "dcef878f5b3cd510f5605019501e72e4e49e67e34d587d818a07b8f4560fb830",
+    "calcs/out/01_mirrors.json": "d7f52e206a201886e518f62eb45d7ee4667d9e9c5a7693164b24ce8ea0618f72",
+    "calcs/out/02_engine.json": "753639ecf152feb55d74962d8d521990a63308aa6380137795a3ec19f4232896",
+    "v3/out/lift_compare.json": "64b46f7c217cf7537e6593d6d20200227342735592b4bf958decb612aea0e950",
+    "v3_STATUS.md": "45e3bc26f15358287a1191c67b94b319c68eecadea195bb2ae02b0eebbca5bb9",
+    "engine/lift_em/out/engine_interface.json": "a738c02e8af237caddd7fb04c98f25e251e687daea214c52714ea77b87e927ba",
+    "engine/atmos/REPORT.md": "db4ca0a07ce59d453061ff75e87cce79cffc6696ac10c94c5e15dde64865951f",
+    "swarm/logistics/params.yaml": "c2518fcaf8d034626e5bb6386edb089a9581210ebfc067027ce3c5d74fbcde1e",
+    "swarm/calcs/swarm_common.py": "2c693ede4e2639a4f2df1fc288022410f8dff737c0dc3d9e9ac80955ece5da3f",
+    "swarm/architecture/params.yaml": "9aad8e30edd4fbc2d2d3d43e78d27703116e48f7bdc485a847980ae36d8c8e7b",
+    "swarm/mercury/out/mercury_r1.json": "95355d4600505d59a7245ac4bf7631838e7bbe17f58d7391935dec23bef1fa82",
+    "swarm/logistics/notes/r1/logistics.json": "b48bb3bdcc6ebb5583f63f57ad8e0e26ef3fc6ba23359d2d3a700a3e25be4eb3",
+    "swarm/architecture/calcs/r2_recoil.py": "2186a83a49a0228f3d16527779e671abf73dcb7ce59859c65d1d230e335ebdc0",
+    "swarm/architecture/calcs/r2_economics.py": "02ba2cf38424e0d2e105ca57ba2d51b1c6a1a081aa6d7399cd7102906e999f8c",
+    "swarm/architecture/calcs/r2_host.py": "29b18dac84fb4055fe12588d61537c7abcdd53cfb501ec4b34e8703de5cf30e5",
+    "swarm/architecture/calcs/r2_release.py": "ec7e302ecdf68388a5529f4f7163bee5f9509eff29aa2ac3379bb483262bbe0e",
+    "swarm/architecture/calcs/r2_port.py": "8b06d831965b76a4c4b0bf2c94462e233d946a5b963e016ced39b617a3ca2724",
+    "swarm/architecture/calcs/r2_selected.py": "5cb823177e0f0646de468b14f1226a21e7d9a301838a7a593c65446e4670dc1e",
+    "swarm/architecture/calcs/r2_orbits.py": "b75adbcd809837ff385f2aea85fb852b258062d0ba17796c5d45204983462d23",
+    "swarm/architecture/calcs/r2_tables.py": "ea6b1b5572253528474f7fe6d6a7e48f5052dce6cf4835a9e620a062ba4b821e",
+    "swarm/architecture/calcs/r2_light.py": "a32e4d035c69e78c55b1ee381b9a5a38d4dee26f53fef11e5e6908d0d808cf98",
+    "swarm/architecture/calcs/r2_thermal.py": "3f57ad51ae9d71889cfa8abb67bfccfac0fc2e0aa5ca40abe5456cda84c6ce3a",
+    "swarm/architecture/calcs/r2_io.py": "8fb884bbf12e68f6af79338fc02e4ba78a8b43d3f4c0bd0d9b87bf2e24fde6c2",
+    "swarm/architecture/calcs/r2_surface.py": "ce615b62c60b78fa8a22ebafb8c015e63399322f310981cd8c81e69cf52f75c8",
+    "swarm/architecture/calcs/r2_dawn.py": "13da2bb7c68097ab4404be6482030607c826a71d5d29f401653ca045b82efa71",
+    "swarm/architecture/calcs/r2_local.py": "f0735aa14b3cb72b3f412d2d2325c1b6e67da6290be2e2c0f15f1f7d2132ef37",
+    "swarm/architecture/calcs/r2_final_trade.py": "e7709719cb7bd4837cbae7c296b491c5b98b7207ed09d56976695d7754585e89"
+  }
+}

@@ -1,0 +1,10 @@
+**Case S remains the best-supported engine to develop.** The [AUD report](/workspace/dyson-swarm/design/review1127/AUD.md) contains the provenance table, independent calculations, primary sources and file-by-file corrections.
+
+- The independent trace reproduced **3.8653 × 10¹⁷ N**, **1.9439 × 10⁻¹³ m/s²**, **18.97% Earth shade blocking**, and **54.30 Myr** to accelerate and brake across a fixed 4.37 ly.
+- The published **7.886 × 10¹⁹ kg** is the supported mass of complete panels, including ballast. The CAD allocation assigns **3.588 × 10¹⁹ kg** to fixed foil and reinforcement.
+- The original controller omitted sideways infrared pressure. Balancing it consumes **77% of rim steering authority** and changes modeled thrust to **4.005 × 10¹⁷ N**.
+- A test design with oppositely tilted facets reached **4.726 × 10¹⁷ N**, reduced cap-only shade blocking to **2.48%**, and shortened the ideal braking clock to **44.60 Myr**. Neptune still passed the thrust-only screen.
+- The audit traced **ten CAD plates** to executor finishing. It also identified the hand-finished swarm summaries, evaluation rerun and sustainment calculation. CAD1 subsequently verified **626/626** replacement station STEP solids.
+- The swarm calculation confused raw ore with finished panels. At the required 50-year life, finished turnover is **5.261 × 10¹⁰ kg/s**. Five years is a separate stress case.
+- Caplan’s quoted return jet supplies **7.5%** of primary recoil. With negligible inlet momentum and station weight, balance requires **399.7 km/s** and **157×** the paper’s rounded power figure.
+- All **13 numerical comparison checks passed**. Flight qualification remains open for deployment, vane control and glare, film life and recovery, Earth’s climate response, and planetary trajectories including cap gravity. [Verification results](/workspace/dyson-swarm/design/review1127/aud/checks.json)

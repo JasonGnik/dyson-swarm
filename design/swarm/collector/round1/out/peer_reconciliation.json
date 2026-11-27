@@ -1,0 +1,114 @@
+{
+  "input_sha256": {
+    "BEAM": "db512e8176641fbb9a2b28d574eae2c6cc5ed05c9f098b87507d6dfc157fe2b1",
+    "BEAM_network": "e86b535aef76ff16855c5793618f2f8b2c8829f749ecc868106f2c8592c93d08",
+    "ARCH": "7f422a74ee6bf65dfffe3290d1d0f4e43c9a87dee004ee267bd60b685a9f604d",
+    "ARCH_traffic": "659876bfaaedbb2cd13834fdacfa447b02f3171e10caf08dbe16d1b405b36450",
+    "MERC": "95355d4600505d59a7245ac4bf7631838e7bbe17f58d7391935dec23bef1fa82",
+    "LOG": "b48bb3bdcc6ebb5583f63f57ad8e0e26ef3fc6ba23359d2d3a700a3e25be4eb3",
+    "MOON": "5b936d85c8b57915f32d18053de3d9ca697957f5a7dfbe3fc2e68a408b918f66"
+  },
+  "current_collector_sha256": "98718d49fea409486f62f6c46424bed259671707a0f5863b0f5ecccf40344be0",
+  "peer_scalar_matches": {
+    "BEAM_network": true,
+    "ARCH": true,
+    "MERC": true
+  },
+  "latest_arch_shell_samples": [
+    {
+      "radius_AU": 0.8270294550991659,
+      "other_W_m2": 206.70722020156725,
+      "aperture_W": 147187.13882075198
+    },
+    {
+      "radius_AU": 0.8412696620197809,
+      "other_W_m2": 188.12791396434085,
+      "aperture_W": 203436.33361758798
+    },
+    {
+      "radius_AU": 0.8557550639475285,
+      "other_W_m2": 174.554918297099,
+      "aperture_W": 243319.05643696597
+    },
+    {
+      "radius_AU": 0.8704898827727126,
+      "other_W_m2": 162.73332344604535,
+      "aperture_W": 297632.7114280985
+    },
+    {
+      "radius_AU": 0.8854784130802564,
+      "other_W_m2": 153.54236125434804,
+      "aperture_W": 344563.563143184
+    },
+    {
+      "radius_AU": 0.900725023401395,
+      "other_W_m2": 144.12993451041493,
+      "aperture_W": 363020.4638721903
+    },
+    {
+      "radius_AU": 0.91623415748692,
+      "other_W_m2": 116.1820611145407,
+      "aperture_W": 446645.55111545615
+    },
+    {
+      "radius_AU": 0.9320103356023471,
+      "other_W_m2": 113.81184194786712,
+      "aperture_W": 477293.44593618036
+    }
+  ],
+  "terminal_reference_W": 14000.0,
+  "latest_peer_transfer_years": 7.230233239531035,
+  "low_radius_feather_trade": [
+    {
+      "radius_AU": 0.1,
+      "tilt_deg": 88.72353487607467,
+      "solar_half_angle_deg": 2.665482823975316,
+      "point_sun_effective_flux_W_m2": 3032.2264767399765,
+      "solar_disk_straddles_plane": true
+    },
+    {
+      "radius_AU": 0.23,
+      "tilt_deg": 83.23233208429957,
+      "solar_half_angle_deg": 1.158566545841984,
+      "point_sun_effective_flux_W_m2": 3032.2264767399765,
+      "solar_disk_straddles_plane": false
+    },
+    {
+      "radius_AU": 0.3,
+      "tilt_deg": 78.43438056488706,
+      "solar_half_angle_deg": 0.8882093976778772,
+      "point_sun_effective_flux_W_m2": 3032.2264767399765,
+      "solar_disk_straddles_plane": false
+    },
+    {
+      "radius_AU": 0.387098,
+      "tilt_deg": 70.5001404807834,
+      "solar_half_angle_deg": 0.6883490916037242,
+      "point_sun_effective_flux_W_m2": 3032.2264767399765,
+      "solar_disk_straddles_plane": false
+    },
+    {
+      "radius_AU": 0.48,
+      "tilt_deg": 59.11913727973063,
+      "solar_half_angle_deg": 0.5551173239212244,
+      "point_sun_effective_flux_W_m2": 3032.2264767399765,
+      "solar_disk_straddles_plane": false
+    },
+    {
+      "radius_AU": 0.62,
+      "tilt_deg": 31.094636075775313,
+      "solar_half_angle_deg": 0.4297655570501325,
+      "point_sun_effective_flux_W_m2": 3032.2264767399765,
+      "solar_disk_straddles_plane": false
+    },
+    {
+      "radius_AU": 0.67,
+      "tilt_deg": 0.0,
+      "solar_half_angle_deg": 0.3976929647158718,
+      "point_sun_effective_flux_W_m2": 3032.2264767399765,
+      "solar_disk_straddles_plane": false
+    }
+  ],
+  "nested_package_detail_count": 61,
+  "missing_peer_files": []
+}

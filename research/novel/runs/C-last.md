@@ -1,0 +1,11 @@
+- **Yes, in the model.** The corrected helium-engine baseline sends **7,100–7,400 comets per million** inside 5 AU and **1,390–1,440 per million** inside 1 AU on their first passage inside 15 AU.
+- About **61%** of the modeled Oort cloud escapes. For Alpha Cen thrust, 90% of the direct 1 AU arrivals occur between **0.11 and 2.97 million years** after ignition.
+- The baseline force is **2,710×** the vertical Galactic tide at 10,000 AU. Its Stark saddle is at **16,057 AU**, and some initially circular orbits can escape from around **6,650 AU**. The underlying dynamics are **KNOWN**.
+- **LIKELY NEW:** Inward delivery peaks near **\(8\times10^{-12}\) to \(10^{-11}\) m/s²**. Stronger engines strip more of the cloud and deliver fewer comets inward.
+- Equal push and brake cuts baseline Alpha Cen escape from **61% to 44%**, while retaining about **85%** of the direct 1 AU arrivals.
+- **LIKELY NEW:** **\(2.0\times10^{-14}\) m/s²** was the highest tested acceleration that kept the five-million-year average below **2×** in both directions and for both cloud cutoffs. A Solar-System safety limit remains **UNVERIFIED**.
+- The baseline produces **6,700–6,900×** the depleted tide-only control’s 1 AU arrivals. A separate population-based estimate gives **+0.027 first-pass impacts per million years** for kilometer-class comets. The real hazard remains uncertain.
+- In the 45 AU Kuiper-belt example, adding giant-planet precession raises the baseline Alpha Cen minimum perihelion from about **23 to 35.5 AU**. Scattered-disk and Sedna results remain screening estimates.
+- The modeled baseline wake lies **6.9 pc** behind the Sun. The engine-aligned wake is a **LIKELY NEW** suggestion. Detectability is **UNVERIFIED**.
+- The end-to-end run passed. Halving the timestep changed baseline arrival totals by **under 2%**. The strongest tiers produced too few Earth-crossing arrivals for precise rates.
+- [Technical report](/workspace/dyson-swarm/research/novel/C_oort/RESULT.md) · [Prior art](/workspace/dyson-swarm/research/novel/C_oort/prior_art.md) · [Numerical tables](/workspace/dyson-swarm/research/novel/C_oort/out/tables.md) · [Reproduction script](/workspace/dyson-swarm/research/novel/C_oort/reproduce.py)

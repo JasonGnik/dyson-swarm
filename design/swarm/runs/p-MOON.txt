@@ -1,0 +1,12 @@
+
+TASK MOON - THE MOON BASE AND FACTORY (seed site), dir swarm/moon/. Publish moon/out/moon.json (seed mass, power, output kg/yr of exported products by type vs time, mass driver throughput, energy per kg, crew/robots, site) early and refine. Read collector/out/element.json (what the factory must make), logistics/out/*.json, mercury/out/*.json when present.
+Design in full, with SOTA primary sources (Apollo regolith data, NASA ISRU/NTRS reports, Artemis Base Camp, O'Neill/Heppenheimer/Kolm mass drivers, Ignatiev lunar solar-cell fab papers, Blue Origin Blue Alchemist, molten regolith electrolysis, FFC Cambridge, carbothermal):
+1 Site selection (south pole Shackleton/de Gerlache ridges: illumination, water ice in PSRs, vs equatorial mare for mass-driver launch geometry/ilmenite). Decide; maybe two sites.
+2 Regolith mining: excavators (e.g. NASA RASSOR), throughput, dust mitigation, energy/kg.
+3 ISRU processing chains for O, Si, Al, Fe, Ti (MRE, FFC, carbothermal, HF/acid leaching), purities (solar-grade Si 6N), reagent closure, energy per kg, mass of plant per kg/yr.
+4 Solar-cell / film fab on the Moon (vacuum deposition of Si cells on regolith-glass or Al film; or perovskite/thin-film needing imported elements) - yield, throughput, imported fraction.
+5 Power: PV fields + night/eclipse storage (or polar continuous light), radiators.
+6 Mass driver: launch velocity (2.38 km/s escape vs to L1/L2/ Earth-Moon escape), acceleration (g-limits for payloads), track length, coil/stage design, power pulsed, energy storage, bucket recirculation, catcher or no catcher, aiming, cadence; compare Elon's "~1 PW/yr from a lunar mass driver" and "2.5 km/s" - convert to kg/yr with the element W/kg and judge.
+7 Habitat/robotics: crew, autonomy, maintenance, landing pads, comms. Self-replication fraction achievable on the Moon (closure ratio).
+8 Phased build (seed 100 t -> ... ), mass/power/output per phase.
+9 notes/cad_spec.md with real dimensions for: base layout, excavators, MRE reactor cell, Si purification/cell fab hall, PV/radiator fields, mass driver (track, coils, sabot, power station). Views: base hero, exploded/cutaway of a processing plant, mass driver detail.

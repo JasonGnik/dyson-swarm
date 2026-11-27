@@ -1,0 +1,190 @@
+{
+  "generated": "2026-11-27T08:53:19.237075+00:00",
+  "sync": {
+    "started": "2026-11-27T08:09:10.844699+00:00",
+    "checked": "2026-11-27T08:52:16.079941+00:00",
+    "marker_bytes": {
+      "MOON": 2572,
+      "MERC": 2676,
+      "ARCH": 2751,
+      "COL": 2091
+    },
+    "complete": true,
+    "timed_out": false
+  },
+  "inventory": {
+    "collector/out/assembly_details.json": "6ffce72e7621084fdd71d4159f8993be7192f3df89d3b267f022de6b885170fd",
+    "collector/out/belt_fields.json": "5ed1a1555197a64846091fce80f7df0540f6d0d6182462dd062b65a9d0544330",
+    "collector/out/conversion_trade.json": "1a3a1b6af436c6a4431e9d19da77d206d464c21ae9f7ec6621beb401cf80c252",
+    "collector/out/element.json": "470996a4941db483be469ad4fb64a11c32ad30b32db0343310b863a5159c201f",
+    "collector/out/hosts.json": "85c7a0b62ead8021b14b2dc7ff822c8255d899eae65f3c0ea007b5e14ca832a8",
+    "collector/out/industrial_control.json": "385a9589f317d7e537b189b1d9b2df457b2685633bb1e5abdb1fdd3d7c9e9204",
+    "collector/out/industrial_generator.json": "a41c036f237dcba26636087b46074aca16f78edf9a2783ae08f6506f0aada6f5",
+    "collector/out/industrial_localization.json": "8ff96f1ba5a85c33e50caecebcb881d4d93d8b144e33bdbaee5867ce2b76dfa9",
+    "collector/out/orbit_trade.json": "8f389f646f544c0874d0a5d4092465a274a83a95cdb3cb30b8d48d3db56d6ad0",
+    "collector/out/peer_reconciliation.json": "1c3e2bc7cf8a3c6ec24b771d32c73615a04e7aae6cc6fbc4883ef9ae8ca50133",
+    "collector/out/route_ledger.json": "8c7563c639e617cde4fbbded5721d52ca4df1d32ace61fb4ba1c58257089fcae",
+    "collector/out/selection.json": "927fe32816f3622ab4b0b5364e9a2b68bf4a1a8d3258a85df3080daab5c21285",
+    "collector/out/verification.json": "bbfb537b3b81128d5d86e9b2d30a7ef2c8d5561771cb4ea74e4e6c9b57a14a64",
+    "collector/out/wireless_host.json": "f7ce92588fdfca3882f45d4d7ce5d872c8bfca010d4bdbda16ef0baf200b4208",
+    "beaming/out/beaming.json": "d8ebe3042b9799a6d8265484cfd76d2c16444875a64df0bf2b27f2e5bcb15286",
+    "beaming/out/transmitter_spec.json": "88b41aa270ed597fe4ea2a3c4b0b563e0fd35b2f3021295a1ac0de069d629380",
+    "beaming/out/verification.json": "9a3bd3e9829c4dd90cc30b32b0abd189fad29a78f902ed8a055ccc8203fa2f28",
+    "moon/out/balances.json": "0e8068d905489e3aea55823d348b7692b25ec0d10887f89707b750f8057d35b8",
+    "moon/out/field.json": "660daf064947df65670e6cf5952dbc22d6635766f006794062727b7ee3f4d5d4",
+    "moon/out/industrial.json": "12288211de64dd040bba47883fd7b479de07645ede0ee85e7e52a5876dcf238c",
+    "moon/out/moon.json": "3b5527b4697bc0074e399ec7175d2161b01839791497f0adcfaf9ae8486ae8b7",
+    "moon/out/parts.json": "7c752468e2aec7d64804b64329fe456e8649a0e2929366c6de67ae2eddaec01c",
+    "moon/out/trades.json": "887d6e12bfec2ddef8599d26a675cb42d5d9112a073a4253d82da096e93b713f",
+    "moon/out/verification.json": "4190377f35121a1f5729b9be39ba5ef2cbb1617c5b2762b0716dbe631c30c958",
+    "mercury/out/checks.json": "0dd27eb0540904b7494377258493968c7150ac1290bececa2f88d2cb1c438c7c",
+    "mercury/out/first_pass.json": "d11e38652be3ec5704651e621cd907457ec1d6994ac18f686d06e0eeb2b54aea",
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "mercury/out/mercury_r1.json": "95355d4600505d59a7245ac4bf7631838e7bbe17f58d7391935dec23bef1fa82",
+    "mercury/out/mercury_r2.json": "be80181e8b3a1cf635fcebd79b3025dacaa9644b003992c236b8e66066fadb8f",
+    "mercury/out/parts.json": "9c650984e54837f2eb7a46c0105e90e2f578ed2a5c1d6100dac29b1a4db1bc33",
+    "mercury/out/r3_checks.json": "c0058c384f4d6d0b611eeca0b2bce93b964fe7de69253290be625659c34bbfc9",
+    "mercury/out/reference_history.json": "41a395ddffab2d869f915bd5c7d91b0d0171e05be74a7d013e93158a292ce9df",
+    "mercury/out/replication.json": "367721953ece2db731981ccc092516069ef9c15719eb4027c4d3fa6919340101",
+    "logistics/out/logistics.json": "d2fb3e6d80a174b7e347a68b589490d75f0fbaa6a49e4fd393e3ca705789f57c",
+    "logistics/out/mission_windows.json": "0a59d1ad1e7cffe042b4c9c6a8052c80e3d3bce632f3ccc4c4132e6b4ecc8ea4",
+    "logistics/out/seed_manifest.json": "ed2b6feec7f6d9efdf8b6513357e219e0936dd20ba9fe98c9a17b9e82bd3c37b",
+    "logistics/out/source_access.json": "3e91387e38182052cdc19a687b3b49d3fa25a7b670ce644cb795f46f3b92499b",
+    "logistics/out/vehicle_bom.json": "cffdc6d945a7cd938903dbecf9030bdc9011fc989cb1e79efc0675dde52dc85d",
+    "architecture/out/architecture.json": "9617f2e31138f5bb4e5b46b73023999b535d2b35cafcaba7822f6f86430385bd",
+    "architecture/out/capture_calendar.json": "482a6df37dbe7b30b03bea9930470f7381142e6b61a42c5a28dd042ee59d7a9f",
+    "architecture/out/checks.json": "dc195593c88a24e267fc4629b408be6acf44d23c572cfe102ee1622cbe63d603",
+    "architecture/out/dawn_dusk.json": "28b4c5cb89adfb0e0c48a77e2651607e874891ccaa6125b20125ce51792b5c10",
+    "architecture/out/dense_reference.json": "c726973fc815c81bf6a1b291777a2324caac377a1e35afb76d88fc5e1572b2a1",
+    "architecture/out/dense_reference_current_cap.json": "151906342c782eb5d1642c258eebb848fd08e661212a6bd804593abf5f405f0e",
+    "architecture/out/engine_interface.json": "ed5a1ab2a3500e99920c8a7804812ff5d0b8cabcf5d79c21c970989977efe7e2",
+    "architecture/out/local_orbits.json": "e22d98318adfa146955fc5ba4ebea0ce99151e24eaf0443c4ec5b18f960e5dc2",
+    "architecture/out/photon_transport.json": "fdc32a69cf7a4af25a5c7d6c9577d7d6bce2eedac005a5c39abb6415c35d0e68",
+    "architecture/out/recoil.json": "390fd0c2264755e2bf6ed52ba9719253e9adb9e886489bd52c5827a18f462538",
+    "architecture/out/reference_orbits.json": "f8478f39a56bd9332ef9b221ceccb8cb8ec5bbed96fd843ee42e1d98438f1ef2",
+    "architecture/out/selected_dispatch.json": "c258eba56223754189ff443b89209ea4c13ae7b1610bea375c284a6cdf706ef3",
+    "architecture/out/service_host.json": "b7f10bcf3b6465beb127ac4ce9c1d92a2d446c50762e8e8909489a76c3520a7a",
+    "architecture/out/surface_contacts.json": "d95c1116828825d967fe6e7e73dd0effde15500be0c01e320efd078eda428900",
+    "architecture/out/thermal.json": "2c4418b518e10e59b0a653ad2a67e868961900c8b46bcf9ce6e6afa8f20a2ec1",
+    "architecture/out/traffic.json": "25e7660b0cc2760420b4462622df4be2903152550a5467a6b564cf0538671086",
+    "bom/out/bom.json": "0e77d5a53ed5fb2eace16a14d81780df9dbf9bc74751ebb6a6a800847447bc6c",
+    "bom/out/synchronization.json": "05cb5d3096d64d367b085550062932b31578a9d14ba83eb75ee08e97eeb67ebf",
+    "bom/out/synchronization_r3.json": "fe3911b2d268be1a0d965e9187ce867e9c292a332fd215c00f2020de675dc87f"
+  },
+  "figure_inputs": {
+    "collector/out/industrial_generator.json": "a41c036f237dcba26636087b46074aca16f78edf9a2783ae08f6506f0aada6f5",
+    "collector/out/industrial_localization.json": "8ff96f1ba5a85c33e50caecebcb881d4d93d8b144e33bdbaee5867ce2b76dfa9",
+    "collector/out/industrial_control.json": "385a9589f317d7e537b189b1d9b2df457b2685633bb1e5abdb1fdd3d7c9e9204",
+    "collector/out/element.json": "470996a4941db483be469ad4fb64a11c32ad30b32db0343310b863a5159c201f",
+    "collector/out/wireless_host.json": "f7ce92588fdfca3882f45d4d7ce5d872c8bfca010d4bdbda16ef0baf200b4208",
+    "beaming/out/beaming.json": "d8ebe3042b9799a6d8265484cfd76d2c16444875a64df0bf2b27f2e5bcb15286",
+    "moon/out/moon.json": "3b5527b4697bc0074e399ec7175d2161b01839791497f0adcfaf9ae8486ae8b7",
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "architecture/out/architecture.json": "9617f2e31138f5bb4e5b46b73023999b535d2b35cafcaba7822f6f86430385bd",
+    "architecture/out/capture_calendar.json": "482a6df37dbe7b30b03bea9930470f7381142e6b61a42c5a28dd042ee59d7a9f",
+    "architecture/out/dense_reference_current_cap.json": "151906342c782eb5d1642c258eebb848fd08e661212a6bd804593abf5f405f0e",
+    "architecture/out/engine_interface.json": "ed5a1ab2a3500e99920c8a7804812ff5d0b8cabcf5d79c21c970989977efe7e2",
+    "architecture/out/dawn_dusk.json": "28b4c5cb89adfb0e0c48a77e2651607e874891ccaa6125b20125ce51792b5c10",
+    "logistics/out/logistics.json": "d2fb3e6d80a174b7e347a68b589490d75f0fbaa6a49e4fd393e3ca705789f57c",
+    "bom/out/bom.json": "0e77d5a53ed5fb2eace16a14d81780df9dbf9bc74751ebb6a6a800847447bc6c"
+  },
+  "context_sources": {
+    "design/sim/out/statite_cap_v3.json": "c76754ba06b1e66e2733f8ac4f2c9290ae0bef6e597a450bf6c45302c41f20bf",
+    "design/sim/nbody.py": "27bf3d26596c3e6e4a57df4033ba0f5505496dac671e3ae8448db95840c2ebb1",
+    "design/params.yaml": "189b775980f48aeafcb1c859a07e29c9321634a4b316563c2f3813a8cb675063",
+    "research/elon_interview.md": "429a1e56bf869958d7432f1f2814c253480e3342228ba721fffaf41e768f3945",
+    "design/cad/v3/exports/station_v3_bom.json": "611c2b9b613b66932b782c15c605072eef5887d36d4f5e4d3906cb044a3bfd63",
+    "diagrams/moon_reference.json": "bad0671764d9134b71c3c3cf086604a0d85e22550e3c51941aa1998d0d28ae72",
+    "swarm/calcs/swarm_common.py": "2c693ede4e2639a4f2df1fc288022410f8dff737c0dc3d9e9ac80955ece5da3f",
+    "swarm/renders/logistics_fleet_lineup.png": "579ddbb12a40768bcffe04e5f4a1994f25009853033481a96c959fc61a3cb310",
+    "swarm/renders/moon_base_hero_r1.png": "83bf4d8a283774713d0ace1830cf7c650b17652e42191dc070a57c4ca354486f",
+    "swarm/renders/mercury_mass_driver_hero_r1.png": "1ba01e441e4db006b67d3bb6bbd78d30ff9a092293a18db32034fe5de872f0b5",
+    "swarm/renders/collector_compute_host.png": "5fa91bd7af3c728b8b8e2508874f1a0d0bcb4a659ea2e5f5a6a0c984946ea6f2",
+    "design/cad/v3/swarm_blender.py": "db5e3646255266aff6ec4554446e43adddbfe4031eab9bc0a6d268bd2e116432",
+    "design/cad/v3/exports/station_v3.glb": "9905ac2a041038b6db60d80c8bf2a7110c7f496f8ede564d6859d77645a877b3",
+    "design/engine/diagrams/make_diagrams.py": "fa0db71d002c928177cb37dad43f1e5bc7ab29ad2e6bf46b2ae8a6e92ed84ff3",
+    "design/calcs/out/01_mirrors.json": "6fd42a22331477f7d9f074d7db60f8653a24f2c479428a58a82db17160d7d91e",
+    "design/calcs/out/03_cases.json": "2090d6658cf61e422c969458eca64df43ad47bd809a70a063c325a701d7fb7f3",
+    "design/sim/out/hotspot_lift.json": "35676b550f19dc905c58518d621a1cad00d1bfa57dcb8e7d0d509345240cd1f9",
+    "design/engine/lift_laser/out/summary.json": "11b5e9c9a10df99621d96924f037ee3f510a6ecf9b3f5fcbffb2aee632b9a12f",
+    "design/engine/lift_em/out/results.json": "4c700a468b3d0df9a0d8ad1769eaafd4d7a80725b4135582873285c171efd5f3",
+    "design/engine/lift_em/out/engine_interface.json": "a738c02e8af237caddd7fb04c98f25e251e687daea214c52714ea77b87e927ba",
+    "design/engine/atmos/out/continue_step/n144_a1_f3_p3e+07.json": "f6a83d148cff3e0616e783bb812fa080b5979ad9c76931de3b160c6669faec78",
+    "design/swarm/architecture/out/engine_interface.json": "ed5a1ab2a3500e99920c8a7804812ff5d0b8cabcf5d79c21c970989977efe7e2",
+    "design/engine/station/out/station_mass_budget.json": "0fab05aaca6233ed395062a70fa341899000798fd8e096a59ea7109ff7bd2998",
+    "design/engine/tug/out/ledger.json": "1b6d48e836066294e2c9ba7a1362891d6802217156883182c90bf63e4eae087c",
+    "design/engine/alfven_antenna/out/results.json": "1b655aa53ff0e5226c0266fc432dea09fa5ba037359bdc9229cea2a5229d5517",
+    "design/v3/out/lift_compare.json": "64b46f7c217cf7537e6593d6d20200227342735592b4bf958decb612aea0e950",
+    "design/swarm/architecture/round1/engine_interface.json": "f80ccf370b161d98b3148fb1d91a9a04f28726d17d37e684dc353b7302b58d2a",
+    "design/engine/alfven/out/results.json": "af773b6f1551594e98ae43b648899265034f9373f3f4641d58fee0d66ab8f24c",
+    "design/engine/atmos/out/relaxed/n96_a1_f3_p3e+07.json": "709a86b6d98fb91a95cdff2f239298d45222924ea05b4e67a446b6b0eb913218",
+    "design/engine/atmos/out/relaxed/n384_a1_f3_p3e+07.json": "89545bdf0cfc6a26d60fb4b984fc2357b2e5acb6977afe2ef733d71533471bc7",
+    "design/engine/atmos/out/relaxed/n480_a1_f3_p3e+07.json": "8733100fdc61fe24a51299887e228a4047c567f05abd51c22bbbd2a74fbc0631",
+    "design/engine/atmos/out/relaxed/n144_a1_f3_p3e+07.json": "276245c3e87911ab607975346207615e777b5bdd42a598800b6066f9d55c8a9b",
+    "design/engine/atmos/out/relaxed/n48_a1_f3_p3e+07.json": "d3e98c8ce07b74a2f90fce7784b40c3849e829e58841e9dd3ded3f4cbe3b2537",
+    "design/engine/atmos/out/relaxed/n192_a1_f3_p3e+07.json": "f5b371247e7c1af4e92c0bce737ae8f435cecb5a4f387d1319c5889e53e0618c",
+    "design/engine/atmos/out/relaxed/n288_a1_f3_p3e+07.json": "a0c59e43f7d39ef1ee64f50dac265e11041d8ade5ea2dc8a194c089b91af2b18"
+  },
+  "figures": {
+    "swarm_architecture.png": "15ebeca1181e5b84310a3a955d5243211f9f7dde9df8f750f45934a0fa5f8955",
+    "swarm_architecture_topdown.png": "9b5dbe90f79a97e1f93c931c857b1f9ddf7c6b80cb328b4bb6207ae5f91d532e",
+    "diagram_build_sequence.png": "f9b7a5754aa07a8c34792d56d2cc037ec4d1be0673c8307b92e50a551695663b",
+    "diagram_power_flow.png": "0c3b0446d6001a33ab81937c29b468cb06e6dd1865394fae3abe7860c96b77aa",
+    "diagram_material_flow.png": "18d7f5508ee35301f6c2596a5d1060f9443fe5e7d72bfac9f676a78d71af5bfa",
+    "diagram_growth.png": "46dab1b8e8ff49d5a07e6510248e6997a4cc2b1c229b038aa39f4767bbcae07a",
+    "diagram_one_element.png": "ff7179eefce76183cec9f3f3a68a246779ed28bc734583e23268420c2df28c79",
+    "diagram_engine_options.png": "cec4feb8d91e396a8d181fc5827aae10e815382034474ca0b209b4e75571dace",
+    "diagram_story.png": "5fe242dd6fd6512c30957ce1e1ef491775ef11cb036661d07eb88667e294595b"
+  },
+  "signed_input_archive": "r3_figure_inputs.zip",
+  "integrated_r3_bom": true,
+  "engine_rate_basis": {
+    "Photon cap S": {
+      "N_per_intercepted_W": 3.2968414327198004e-09,
+      "upper": null
+    },
+    "Laser spots": {
+      "N_per_intercepted_W": 3.695516720210763e-15,
+      "upper": null
+    },
+    "Radio heating (RF)": {
+      "N_per_intercepted_W": 2.4729064714538256e-14,
+      "upper": null
+    },
+    "Alfv\u00e9n driving, trial launcher": {
+      "N_per_intercepted_W": 2.6492234367803816e-15,
+      "upper": null
+    },
+    "Alfv\u00e9n driving, ideal coupling (R2d)": {
+      "N_per_intercepted_W": 8.137825485090388e-14,
+      "upper": null
+    },
+    "Alfv\u00e9n driving, engineered actuator (R3a)": {
+      "N_per_intercepted_W": 5.136422852943177e-14,
+      "upper": 1.2841057132357942e-13
+    },
+    "Orbiting tug ring": {
+      "N_per_intercepted_W": 1.3379725152281085e-14,
+      "upper": null
+    },
+    "Hover station": {
+      "N_per_intercepted_W": 8.31036785886279e-17,
+      "upper": null
+    },
+    "Direct escape": {
+      "N_per_intercepted_W": 2.29076519145349e-14,
+      "upper": null
+    }
+  },
+  "early_aligned_ceiling_N_W": {
+    "radio_free_free": 1.662589996924282e-08,
+    "laser_free_free": 3.5933127980132496e-21,
+    "direct_electric_ceiling": 3.693293844765079e-07
+  },
+  "checks": {
+    "power_balance_W": 1.4551915228366852e-10,
+    "installed_mass_residual_kg": 0.0,
+    "localized_sourcing_residual_kg": 0.0,
+    "rack_heat_residual_W": 1.4551915228366852e-11
+  }
+}

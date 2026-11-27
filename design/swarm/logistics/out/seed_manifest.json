@@ -1,0 +1,300 @@
+{
+  "revision": "r2",
+  "generation": "f312403826f907138bee",
+  "net_industrial": [
+    {
+      "name": "enclosed mill and fixtures",
+      "count": 1,
+      "each_kg": 2450,
+      "total_kg": 2450,
+      "material": "steel bed, carbide cutter, bought servo",
+      "dimensions_m": "2.5 \u00d7 1.45 \u00d7 1.65",
+      "owner": "10 tonne useful process workcell"
+    },
+    {
+      "name": "heated alloy coupon press",
+      "count": 1,
+      "each_kg": 1950,
+      "total_kg": 1950,
+      "material": "steel platen, graphite die and refractory",
+      "dimensions_m": "1.7 \u00d7 1.5 \u00d7 1.8",
+      "owner": "10 tonne useful process workcell"
+    },
+    {
+      "name": "stock and calibration coupons",
+      "count": 8,
+      "each_kg": 200,
+      "total_kg": 1600,
+      "material": "Al, Fe, witness standards",
+      "dimensions_m": "0.9 \u00d7 0.60 \u00d7 0.45 each",
+      "owner": "10 tonne useful process workcell"
+    },
+    {
+      "name": "optical and dimensional metrology",
+      "count": 2,
+      "each_kg": 290,
+      "total_kg": 580,
+      "material": "silica optics, Invar frame",
+      "dimensions_m": "1.2 \u00d7 0.8 \u00d7 0.85",
+      "owner": "10 tonne useful process workcell"
+    },
+    {
+      "name": "process robot and interchangeable grippers",
+      "count": 2,
+      "each_kg": 405,
+      "total_kg": 810,
+      "material": "Al, steel, motors",
+      "dimensions_m": "1.45 \u00d7 0.8 \u00d7 0.9",
+      "owner": "10 tonne useful process workcell"
+    },
+    {
+      "name": "dust enclosure, foldout benches",
+      "count": 1,
+      "each_kg": 680,
+      "total_kg": 680,
+      "material": "Al frame, metal foil walls",
+      "dimensions_m": "1.8 \u00d7 1.2 \u00d7 1.35",
+      "owner": "10 tonne useful process workcell"
+    },
+    {
+      "name": "drive cabinet and converter",
+      "count": 2,
+      "each_kg": 270,
+      "total_kg": 540,
+      "material": "SiC, Cu, Al",
+      "dimensions_m": "0.95 \u00d7 0.7 \u00d7 1.35",
+      "owner": "10 tonne useful process workcell"
+    },
+    {
+      "name": "replacement cutter, spindle, controls",
+      "count": 1,
+      "each_kg": 620,
+      "total_kg": 620,
+      "material": "steel tools, bearings, electronics",
+      "dimensions_m": "1.4 \u00d7 1.1 \u00d7 0.95",
+      "owner": "10 tonne useful process workcell"
+    },
+    {
+      "name": "chiller and process heat exchanger",
+      "count": 1,
+      "each_kg": 770,
+      "total_kg": 770,
+      "material": "Al, ammonia heat pipes",
+      "dimensions_m": "2.2 \u00d7 1.3 \u00d7 1.4; 24 m\u00b2 deployed",
+      "owner": "10 tonne useful process workcell"
+    }
+  ],
+  "landers_own": [
+    {
+      "name": "dark battery drawers",
+      "count": 32,
+      "each_kg": 200,
+      "total_kg": 6400,
+      "material": "LiFePO4, Al, BMS",
+      "dimensions_m": "0.85 \u00d7 0.70 \u00d7 0.40",
+      "owner": "landed logistics, outside 10 t net"
+    },
+    {
+      "name": "independent crane/winch",
+      "count": 2,
+      "each_kg": 600,
+      "total_kg": 1200,
+      "material": "Al box boom, steel line and brake",
+      "dimensions_m": "3.5 telescoped to 8 m \u00d7 0.55 \u00d7 0.60",
+      "owner": "landed logistics, outside 10 t net"
+    },
+    {
+      "name": "insulated keep-alive cabinet",
+      "count": 1,
+      "each_kg": 650,
+      "total_kg": 650,
+      "material": "Al vacuum vessel, MLI, G10 standoffs",
+      "dimensions_m": "3.8 \u00d7 3.2 \u00d7 2.2",
+      "owner": "landed logistics, outside 10 t net"
+    },
+    {
+      "name": "shipping base frame",
+      "count": 1,
+      "each_kg": 840,
+      "total_kg": 840,
+      "material": "Al truss",
+      "dimensions_m": "5.2 \u00d7 4.6 \u00d7 0.40",
+      "owner": "landed logistics, outside 10 t net"
+    },
+    {
+      "name": "restraint and transit boxes",
+      "count": 6,
+      "each_kg": 85,
+      "total_kg": 510,
+      "material": "Al/aramid",
+      "dimensions_m": "up to 3.0 \u00d7 2.0 \u00d7 0.12 open restraint trays, adjustable rails",
+      "owner": "landed logistics, outside 10 t net"
+    },
+    {
+      "name": "outrigger/leveler",
+      "count": 6,
+      "each_kg": 180,
+      "total_kg": 1080,
+      "material": "Ti pivot, Al honeycomb pad",
+      "dimensions_m": "4.5 m folded, 2 m diameter foot",
+      "owner": "landed logistics, outside 10 t net"
+    },
+    {
+      "name": "array and deployment",
+      "count": 4,
+      "each_kg": 150,
+      "total_kg": 600,
+      "material": "Si/glass/Al",
+      "dimensions_m": "6 \u00d7 8 \u00d7 0.035 extended; 2 \u00d7 1.5 \u00d7 0.7 folded",
+      "owner": "landed logistics, outside 10 t net"
+    },
+    {
+      "name": "inverter and umbilical",
+      "count": 2,
+      "each_kg": 140,
+      "total_kg": 280,
+      "material": "SiC, Cu, Al",
+      "dimensions_m": "0.8 \u00d7 0.7 \u00d7 0.5",
+      "owner": "landed logistics, outside 10 t net"
+    },
+    {
+      "name": "deck sensors and lights",
+      "count": 2,
+      "each_kg": 70,
+      "total_kg": 140,
+      "material": "Al, silica, electronics",
+      "dimensions_m": "0.6 \u00d7 0.4 \u00d7 0.3",
+      "owner": "landed logistics, outside 10 t net"
+    }
+  ],
+  "events": [
+    {
+      "flight": "2056-12-21",
+      "event": "accepted Earth-built cargo at launch",
+      "date": "2056-12-21",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2056-12-21",
+      "event": "Mercury polar parking",
+      "date": "2057-05-16",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2056-12-21",
+      "event": "delivered ground hardware",
+      "date": "2057-06-06",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2056-12-21",
+      "event": "conditional local checkout",
+      "date": "2057-06-07",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2060-06-14",
+      "event": "accepted Earth-built cargo at launch",
+      "date": "2060-06-14",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2060-06-14",
+      "event": "Mercury polar parking",
+      "date": "2061-04-19",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2060-06-14",
+      "event": "delivered ground hardware",
+      "date": "2061-05-03",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2060-06-14",
+      "event": "conditional local checkout",
+      "date": "2061-05-04",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2068-06-15",
+      "event": "accepted Earth-built cargo at launch",
+      "date": "2068-06-15",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2068-06-15",
+      "event": "Mercury polar parking",
+      "date": "2069-03-24",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2068-06-15",
+      "event": "delivered ground hardware",
+      "date": "2069-06-07",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2068-06-15",
+      "event": "conditional local checkout",
+      "date": "2069-06-08",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2074-10-17",
+      "event": "accepted Earth-built cargo at launch",
+      "date": "2074-10-17",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2074-10-17",
+      "event": "Mercury polar parking",
+      "date": "2075-07-28",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2074-10-17",
+      "event": "delivered ground hardware",
+      "date": "2075-09-05",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    },
+    {
+      "flight": "2074-10-17",
+      "event": "conditional local checkout",
+      "date": "2075-09-06",
+      "net_t": 10,
+      "physical_item": "same single serial 10 t workcell",
+      "international_transfer_to_factory_stock_t": 0
+    }
+  ]
+}

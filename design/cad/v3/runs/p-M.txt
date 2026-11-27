@@ -1,0 +1,17 @@
+RUN M - SOLAR LIFTING MIRROR (you own files: mirror_detail.py, mirror_v3.py, mirror_blender.py, mirror_*.png/glb/step/stl under renders/ and exports/. Another Codex run is building the engine station in parallel in the same folder - don't touch station_* files).
+
+Build a detailed parametric assembly of the 1000 m square solar lifting mirror (side = lifting_mirror.side_m; hub/vane/cord dims from cad.mirror) with real subcomponents:
+- Film aperture: 4 triangular (or quadrant) aluminized polyimide film panels with bonded seams, a ripstop reinforcement grid (e.g. 25-50 m pitch, visible as slightly darker tapes), corner reinforcement doublers, and a scalloped edge.
+- Edge tension catenary cords along each scalloped edge (catenary/parabolic sag computed parametrically), corner tie-off fittings, and cord-to-boom tensioning springs/fittings.
+- 4 diagonal deployable booms from hub to corners (coilable / TRAC carbon-composite booms, ~500*sqrt(2) m each), with periodic spreader/stabilizer bars and guy lines, boom-tip housings.
+- Articulated tip vanes for attitude control at each boom tip (small framed film vanes on 2-axis gimbals with hinge, actuator, mini boom) - show at varied tilt angles.
+- Central hub bus: octagonal or square spacecraft bus with gold MLI, 4 reaction-wheel housings, RCS thruster clusters (4 quads with nozzles), avionics boxes, 2 star trackers with baffles, a deployable high-gain comms dish + low-gain patch antennas, a small PV patch, 4 boom deployment spools/mechanisms (cylindrical drums with motor housings) and film storage canisters.
+- Stowed configuration: everything rolled/folded on the hub (booms coiled on spools, film folded/rolled in canisters, vanes folded) - a compact launch package (few metres) with a launch adapter ring.
+Renders (all 1920px wide, under renders/):
+ 1. mirror_hero.png - deployed full mirror, 3/4 view, sunlight glinting off film, grid visible, callouts (film panel, ripstop grid, seam, catenary edge cord, TRAC boom, spreader, tip vane, hub), 1000 m scale bar.
+ 2. mirror_hub_detail.png - close-up of hub bus with booms rooting out, film roots, callouts for reaction wheels, RCS quads, star trackers, HGA, PV patch, avionics, deployment spools; ~10 m scale bar.
+ 3. mirror_tip_detail.png - boom tip with articulated vane, gimbal, cord tie-off, catenary.
+ 4. mirror_stowed.png - stowed launch package with callouts and scale vs a 1.8 m human silhouette.
+ 5. mirror_exploded.png - exploded hub assembly (bus, spools, wheels, avionics, trackers, antenna, PV) with callouts.
+Exports (exports/): mirror_v3.step (assembly, named parts; film may be a representative gridded panel set), mirror_v3.stl, mirror_v3.glb, mirror_stowed_v3.glb, mirror_hub_v3.step; also mirror_v3_bom.json listing parts, counts, dims, and mass estimate where defensible (film mass = areal density 6 g/m^2 x area; hardware masses marked illustrative).
+Note the scale problem: a 1 km film with a 4 m hub - the hero shot needs inset/zoom panels or a picture-in-picture of the hub so detail reads. Use insets.

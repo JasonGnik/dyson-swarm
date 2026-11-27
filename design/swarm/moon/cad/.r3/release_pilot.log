@@ -1,0 +1,791 @@
+03:58:24 | INFO: Data are loaded, start creating Blender stuff
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~white
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~orange
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~foil
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~cell
+03:58:24 | INFO: Blender create Mesh node Digger~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Hauler~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Hauler~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Hauler~fixed~white
+03:58:24 | INFO: Blender create Mesh node Hauler~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Hauler~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Hauler~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Hauler~fixed~blue
+03:58:24 | INFO: Blender create Mesh node Sorter~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Sorter~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Sorter~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Sorter~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Silo~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Silo~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Silo~fixed~white
+03:58:24 | INFO: Blender create Mesh node Cartridge~frame~iron
+03:58:24 | INFO: Blender create Mesh node Cartridge~frame~alloy
+03:58:24 | INFO: Blender create Mesh node Cartridge~liner_front~oxide
+03:58:24 | INFO: Blender create Mesh node Cartridge~liner~oxide
+03:58:24 | INFO: Blender create Mesh node Cartridge~liner~ceramic
+03:58:24 | INFO: Blender create Mesh node Cartridge~heater_front~ceramic
+03:58:24 | INFO: Blender create Mesh node Cartridge~heater~ceramic
+03:58:24 | INFO: Blender create Mesh node Cartridge~heater~copper
+03:58:24 | INFO: Blender create Mesh node Cartridge~jacket_front~alloy
+03:58:24 | INFO: Blender create Mesh node Cartridge~jacket~alloy
+03:58:24 | INFO: Blender create Mesh node Cartridge~jacket~teal
+03:58:24 | INFO: Blender create Mesh node Cartridge~liner~iron
+03:58:24 | INFO: Blender create Mesh node Cartridge~liner_front~iron
+03:58:24 | INFO: Blender create Mesh node Cartridge~electrodes~iron
+03:58:24 | INFO: Blender create Mesh node Cartridge~electrodes~ceramic
+03:58:24 | INFO: Blender create Mesh node Cartridge~electrodes~copper
+03:58:24 | INFO: Blender create Mesh node Cartridge~spacers~ceramic
+03:58:24 | INFO: Blender create Mesh node Cartridge~hood~iron
+03:58:24 | INFO: Blender create Mesh node Cartridge~hood~alloy
+03:58:24 | INFO: Blender create Mesh node Cartridge~hood~copper
+03:58:24 | INFO: Blender create Mesh node Cartridge~frame~oxide
+03:58:24 | INFO: Blender create Mesh node Rectifier~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Rectifier~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Rectifier~fixed~white
+03:58:24 | INFO: Blender create Mesh node Rectifier~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Rectifier~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Metal tap~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Metal tap~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Metal tap~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Metal tap~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Metal tap~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Retort~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Retort~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Retort~fixed~oxide
+03:58:24 | INFO: Blender create Mesh node Retort~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Retort~near~oxide
+03:58:24 | INFO: Blender create Mesh node Retort~near~ceramic
+03:58:24 | INFO: Blender create Mesh node Retort~near~alloy
+03:58:24 | INFO: Blender create Mesh node Retort~near~iron
+03:58:24 | INFO: Blender create Mesh node Retort~fixed~bath
+03:58:24 | INFO: Blender create Mesh node Retort~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Retort~near~copper
+03:58:24 | INFO: Blender create Mesh node Retort~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Retort~lid~alloy
+03:58:24 | INFO: Blender create Mesh node Retort~lid~iron
+03:58:24 | INFO: Blender create Mesh node Gas recycle~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Gas recycle~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Gas recycle~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Gas recycle~fixed~teal
+03:58:24 | INFO: Blender create Mesh node FFC pot~fixed~iron
+03:58:24 | INFO: Blender create Mesh node FFC pot~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node FFC pot~fixed~oxide
+03:58:24 | INFO: Blender create Mesh node FFC pot~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node FFC pot~near~oxide
+03:58:24 | INFO: Blender create Mesh node FFC pot~near~ceramic
+03:58:24 | INFO: Blender create Mesh node FFC pot~near~alloy
+03:58:24 | INFO: Blender create Mesh node FFC pot~near~iron
+03:58:24 | INFO: Blender create Mesh node FFC pot~fixed~bath
+03:58:24 | INFO: Blender create Mesh node FFC pot~fixed~dark
+03:58:24 | INFO: Blender create Mesh node FFC pot~lid~alloy
+03:58:24 | INFO: Blender create Mesh node FFC pot~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Salt wash~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Salt wash~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Salt wash~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Salt wash~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Leach filter~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Leach filter~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Leach filter~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Leach filter~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Roaster~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Roaster~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Roaster~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Roaster~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Al pot~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Al pot~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Al pot~fixed~oxide
+03:58:24 | INFO: Blender create Mesh node Al pot~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Al pot~near~oxide
+03:58:24 | INFO: Blender create Mesh node Al pot~near~ceramic
+03:58:24 | INFO: Blender create Mesh node Al pot~near~alloy
+03:58:24 | INFO: Blender create Mesh node Al pot~near~iron
+03:58:24 | INFO: Blender create Mesh node Al pot~fixed~bath
+03:58:24 | INFO: Blender create Mesh node Al pot~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Al pot~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Al pot~lid~alloy
+03:58:24 | INFO: Blender create Mesh node Al pot~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Si feed~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Si feed~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Si feed~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Si feed~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Si columns~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Si columns~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Si columns~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Si bell~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Si bell~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Si bell~shell~alloy
+03:58:24 | INFO: Blender create Mesh node Si bell~shell~iron
+03:58:24 | INFO: Blender create Mesh node Si bell~near~alloy
+03:58:24 | INFO: Blender create Mesh node Si bell~near~iron
+03:58:24 | INFO: Blender create Mesh node Si bell~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Si bell~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Melter~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Melter~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Melter~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Melter~fixed~oxide
+03:58:24 | INFO: Blender create Mesh node Deposition chamber~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Deposition chamber~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Deposition chamber~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Deposition chamber~fixed~cell
+03:58:24 | INFO: Blender create Mesh node Deposition chamber~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Deposition chamber~cover~white
+03:58:24 | INFO: Blender create Mesh node Deposition chamber~cover~alloy
+03:58:24 | INFO: Blender create Mesh node Fab line~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Fab line~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Fab line~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Fab line~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Fab line~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Clean hall~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Clean hall~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Clean hall~cover~white
+03:58:24 | INFO: Blender create Mesh node Clean hall~cover~ice
+03:58:24 | INFO: Blender create Mesh node Machine cell~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Machine cell~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Machine cell~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Machine cell~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Machine cell~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Proof lab~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Proof lab~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Proof lab~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Proof lab~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Proof lab~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Gas plant~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Gas plant~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Gas plant~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Gas plant~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Oxygen sphere~fixed~white
+03:58:24 | INFO: Blender create Mesh node Oxygen sphere~near~white
+03:58:24 | INFO: Blender create Mesh node Oxygen sphere~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Oxygen sphere~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Tracker wing~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Tracker wing~fixed~cell
+03:58:24 | INFO: Blender create Mesh node Tracker wing~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Tracker wing~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Tracker mast~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Tracker mast~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Tracker mast~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Feeder station~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Feeder station~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Feeder station~fixed~white
+03:58:24 | INFO: Blender create Mesh node Feeder station~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Feeder station~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Battery~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Battery~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Battery~fixed~white
+03:58:24 | INFO: Blender create Mesh node Battery~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Battery~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Dark bus~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Dark bus~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Dark bus~fixed~white
+03:58:24 | INFO: Blender create Mesh node Dark bus~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Dark bus~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Warm radiator~lift~white
+03:58:24 | INFO: Blender create Mesh node Warm radiator~fixed~white
+03:58:24 | INFO: Blender create Mesh node Warm radiator~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Warm radiator~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Warm radiator~lift~ice
+03:58:24 | INFO: Blender create Mesh node Warm radiator~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Warm radiator~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Warm radiator~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Warm radiator~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Warm radiator~fixed~foil
+03:58:24 | INFO: Blender create Mesh node Cold radiator~lift~white
+03:58:24 | INFO: Blender create Mesh node Cold radiator~fixed~white
+03:58:24 | INFO: Blender create Mesh node Cold radiator~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Cold radiator~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Cold radiator~lift~ice
+03:58:24 | INFO: Blender create Mesh node Cold radiator~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Cold radiator~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Cold radiator~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Cold radiator~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Cold radiator~fixed~foil
+03:58:24 | INFO: Blender create Mesh node Loop pump~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Loop pump~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Loop pump~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Loop pump~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Thermal branch~fixed~copper
+03:58:24 | INFO: Blender create Mesh node Thermal branch~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Thermal branch~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Service rover~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Service rover~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Service rover~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Service rover~fixed~orange
+03:58:24 | INFO: Blender create Mesh node Service rover~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Service rover~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Gantry~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node Gantry~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Gantry~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Gantry~fixed~orange
+03:58:24 | INFO: Blender create Mesh node Apron tile~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node Pad beacon~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Pad beacon~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Pad beacon~fixed~white
+03:58:24 | INFO: Blender create Mesh node Pad beacon~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Pad beacon~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Service hall~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Service hall~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Service hall~cover~white
+03:58:24 | INFO: Blender create Mesh node Service hall~cover~ice
+03:58:24 | INFO: Blender create Mesh node Footing~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node Bay paver~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node Packing bench~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Packing bench~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Packing bench~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Packing bench~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Packing bench~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Stillage~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Stillage~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Stillage~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Stillage~fixed~white
+03:58:24 | INFO: Blender create Mesh node Stillage~fixed~ice
+03:58:24 | INFO: Blender create Mesh node Stillage~fixed~cloth
+03:58:24 | INFO: Blender create Mesh node Stillage~fixed~orange
+03:58:24 | INFO: Blender create Mesh node Stillage~lid~white
+03:58:24 | INFO: Blender create Mesh node Stillage~lid~alloy
+03:58:24 | INFO: Blender create Mesh node Stillage~lid~seal
+03:58:24 | INFO: Blender create Mesh node Comms~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Comms~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Comms~fixed~white
+03:58:24 | INFO: Blender create Mesh node Comms~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Comms~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Reagent locker~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Reagent locker~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Reagent locker~fixed~white
+03:58:24 | INFO: Blender create Mesh node Reagent locker~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Reagent locker~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Tools locker~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Tools locker~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Tools locker~fixed~white
+03:58:24 | INFO: Blender create Mesh node Tools locker~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Tools locker~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Trunk end~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Trunk end~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Trunk end~fixed~white
+03:58:24 | INFO: Blender create Mesh node Trunk end~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Trunk end~fixed~teal
+03:58:24 | INFO: Blender create Mesh node Converter~fixed~iron
+03:58:24 | INFO: Blender create Mesh node Converter~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node Converter~fixed~white
+03:58:24 | INFO: Blender create Mesh node Converter~fixed~dark
+03:58:24 | INFO: Blender create Mesh node Converter~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P tracker~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P tracker~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P tracker~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P tracker~fixed~cell
+03:58:24 | INFO: Blender create Mesh node P tracker~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P battery~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P battery~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P battery~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P battery~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P battery~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~white
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~orange
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~foil
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~cell
+03:58:24 | INFO: Blender create Mesh node P digger~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P hauler~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P hauler~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P hauler~fixed~white
+03:58:24 | INFO: Blender create Mesh node P hauler~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P hauler~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P hauler~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P hauler~fixed~blue
+03:58:24 | INFO: Blender create Mesh node P stillage~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P stillage~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P stillage~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P stillage~fixed~white
+03:58:24 | INFO: Blender create Mesh node P stillage~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P stillage~fixed~cloth
+03:58:24 | INFO: Blender create Mesh node P stillage~fixed~orange
+03:58:24 | INFO: Blender create Mesh node P stillage~lid~white
+03:58:24 | INFO: Blender create Mesh node P stillage~lid~alloy
+03:58:24 | INFO: Blender create Mesh node P stillage~lid~seal
+03:58:24 | INFO: Blender create Mesh node P relay~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P relay~fixed~white
+03:58:24 | INFO: Blender create Mesh node P relay~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P rover~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P rover~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P rover~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P rover~fixed~orange
+03:58:24 | INFO: Blender create Mesh node P rover~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P rover~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P gantry~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P gantry~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P gantry~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P gantry~fixed~orange
+03:58:24 | INFO: Blender create Mesh node P screen~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P screen~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P screen~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P screen~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P kiln~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P kiln~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P kiln~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P kiln~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P anneal~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P anneal~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P anneal~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P anneal~fixed~oxide
+03:58:24 | INFO: Blender create Mesh node P repair~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P repair~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P repair~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P repair~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P oxygen~fixed~white
+03:58:24 | INFO: Blender create Mesh node P oxygen~near~white
+03:58:24 | INFO: Blender create Mesh node P oxygen~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P oxygen~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P warm~lift~white
+03:58:24 | INFO: Blender create Mesh node P warm~fixed~white
+03:58:24 | INFO: Blender create Mesh node P warm~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P warm~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P warm~lift~ice
+03:58:24 | INFO: Blender create Mesh node P warm~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P warm~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P warm~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P warm~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P warm~fixed~foil
+03:58:24 | INFO: Blender create Mesh node P cold~lift~white
+03:58:24 | INFO: Blender create Mesh node P cold~fixed~white
+03:58:24 | INFO: Blender create Mesh node P cold~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P cold~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P cold~lift~ice
+03:58:24 | INFO: Blender create Mesh node P cold~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P cold~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P cold~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P cold~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P cold~fixed~foil
+03:58:24 | INFO: Blender create Mesh node P feeder reel~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P feeder reel~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P fiber reel~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P fiber reel~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P liner~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node P die~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node P plinth~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node P ballast~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node P paver~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node P shoe~fixed~basalt
+03:58:24 | INFO: Blender create Mesh node P converter~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P converter~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P converter~fixed~white
+03:58:24 | INFO: Blender create Mesh node P converter~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P converter~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P node~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P node~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P node~fixed~white
+03:58:24 | INFO: Blender create Mesh node P node~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P node~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P assay kit~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P assay kit~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P assay kit~fixed~white
+03:58:24 | INFO: Blender create Mesh node P assay kit~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P assay kit~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P starter~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P starter~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P starter~fixed~white
+03:58:24 | INFO: Blender create Mesh node P starter~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P starter~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P PSU~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P PSU~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P PSU~fixed~white
+03:58:24 | INFO: Blender create Mesh node P PSU~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P PSU~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P drawer~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P drawer~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P drawer~fixed~white
+03:58:24 | INFO: Blender create Mesh node P drawer~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P drawer~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P spare cartridge~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P spare cartridge~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P spare cartridge~fixed~white
+03:58:24 | INFO: Blender create Mesh node P spare cartridge~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P spare cartridge~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P locker~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P locker~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P locker~fixed~white
+03:58:24 | INFO: Blender create Mesh node P locker~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P locker~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P test furnace~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P test furnace~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P test furnace~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P test furnace~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P gas skid~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P gas skid~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P gas skid~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P gas skid~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P coupon bench~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P coupon bench~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P coupon bench~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P coupon bench~fixed~cell
+03:58:24 | INFO: Blender create Mesh node P coupon bench~fixed~ceramic
+03:58:24 | INFO: Blender create Mesh node P coupon bench~cover~white
+03:58:24 | INFO: Blender create Mesh node P coupon bench~cover~alloy
+03:58:24 | INFO: Blender create Mesh node P loop~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P loop~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P loop~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P loop~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P canopy~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P canopy~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P canopy~cover~white
+03:58:24 | INFO: Blender create Mesh node P canopy~cover~ice
+03:58:24 | INFO: Blender create Mesh node P scale~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P scale~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P scale~fixed~ice
+03:58:24 | INFO: Blender create Mesh node P scale~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P scale~fixed~dark
+03:58:24 | INFO: Blender create Mesh node P feed screw~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P feed screw~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P feed screw~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P tube branch~fixed~copper
+03:58:24 | INFO: Blender create Mesh node P tube branch~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P tube branch~fixed~teal
+03:58:24 | INFO: Blender create Mesh node P ramp~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node P ramp~fixed~iron
+03:58:24 | INFO: Blender create Mesh node P ramp~fixed~teal
+03:58:24 | INFO: Blender create Mesh node D rack~fixed~iron
+03:58:24 | INFO: Blender create Mesh node D rack~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node D rack~fixed~cloth
+03:58:24 | INFO: Blender create Mesh node D rack~fixed~foil
+03:58:24 | INFO: Blender create Mesh node D rack~fixed~teal
+03:58:24 | INFO: Blender create Mesh node D arm~fixed~iron
+03:58:24 | INFO: Blender create Mesh node D arm~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node D arm~fixed~orange
+03:58:24 | INFO: Blender create Mesh node D assay~fixed~iron
+03:58:24 | INFO: Blender create Mesh node D assay~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node D assay~fixed~ice
+03:58:24 | INFO: Blender create Mesh node D assay~fixed~dark
+03:58:24 | INFO: Blender create Mesh node D assay~fixed~teal
+03:58:24 | INFO: Blender create Mesh node D docking truss~fixed~iron
+03:58:24 | INFO: Blender create Mesh node D docking truss~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node D PV~fixed~cell
+03:58:24 | INFO: Blender create Mesh node D PV~fixed~ice
+03:58:24 | INFO: Blender create Mesh node D PV~fixed~white
+03:58:24 | INFO: Blender create Mesh node D radiator~fixed~white
+03:58:24 | INFO: Blender create Mesh node D service~fixed~iron
+03:58:24 | INFO: Blender create Mesh node D service~fixed~alloy
+03:58:24 | INFO: Blender create Mesh node D service~fixed~ice
+03:58:24 | INFO: Blender create Mesh node D service~fixed~dark
+03:58:24 | INFO: Blender create Mesh node D service~fixed~teal
+03:58:24 | INFO: glTF import finished in 0.41s
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Fra:1 Mem:98.27M (Peak 98.27M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Illustrative lunar relief
+Fra:1 Mem:102.51M (Peak 102.51M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P tracker fixed
+Fra:1 Mem:105.28M (Peak 105.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P tracker fixed.001
+Fra:1 Mem:105.66M (Peak 105.66M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P tracker fixed.002
+Fra:1 Mem:105.99M (Peak 105.99M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P tracker fixed.003
+Fra:1 Mem:105.99M (Peak 105.99M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P tracker fixed.004
+Fra:1 Mem:106.01M (Peak 106.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rock fragment
+Fra:1 Mem:106.01M (Peak 106.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rock fragment.001
+Fra:1 Mem:106.02M (Peak 106.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rock fragment.002
+Fra:1 Mem:106.02M (Peak 106.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rock fragment.003
+Fra:1 Mem:106.02M (Peak 106.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rock fragment.008
+Fra:1 Mem:106.02M (Peak 106.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P battery fixed
+Fra:1 Mem:106.68M (Peak 106.68M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P battery fixed.001
+Fra:1 Mem:106.69M (Peak 106.69M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P battery fixed.002
+Fra:1 Mem:106.69M (Peak 106.69M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P battery fixed.003
+Fra:1 Mem:106.70M (Peak 106.70M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P battery fixed.004
+Fra:1 Mem:106.71M (Peak 106.71M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed
+Fra:1 Mem:113.72M (Peak 124.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed.001
+Fra:1 Mem:114.47M (Peak 124.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed.002
+Fra:1 Mem:114.49M (Peak 124.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed.003
+Fra:1 Mem:114.64M (Peak 124.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed.004
+Fra:1 Mem:114.71M (Peak 124.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed.005
+Fra:1 Mem:114.79M (Peak 124.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed.006
+Fra:1 Mem:114.85M (Peak 124.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed.007
+Fra:1 Mem:114.89M (Peak 124.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P digger fixed.008
+Fra:1 Mem:115.37M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P hauler fixed
+Fra:1 Mem:115.51M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P hauler fixed.001
+Fra:1 Mem:115.51M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P hauler fixed.002
+Fra:1 Mem:115.51M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P hauler fixed.003
+Fra:1 Mem:117.24M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P hauler fixed.004
+Fra:1 Mem:117.35M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P hauler fixed.005
+Fra:1 Mem:117.35M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P hauler fixed.006
+Fra:1 Mem:117.38M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P rover fixed
+Fra:1 Mem:117.39M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P rover fixed.001
+Fra:1 Mem:117.48M (Peak 124.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P rover fixed.002
+Fra:1 Mem:117.59M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P rover fixed.003
+Fra:1 Mem:117.62M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P rover fixed.004
+Fra:1 Mem:117.64M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P rover fixed.005
+Fra:1 Mem:117.64M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P ramp fixed
+Fra:1 Mem:117.65M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P ramp fixed.001
+Fra:1 Mem:117.67M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P ramp fixed.002
+Fra:1 Mem:117.69M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P gantry fixed
+Fra:1 Mem:117.70M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P gantry fixed.001
+Fra:1 Mem:118.36M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P gantry fixed.002
+Fra:1 Mem:118.45M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P gantry fixed.003
+Fra:1 Mem:118.56M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P relay fixed
+Fra:1 Mem:118.58M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P relay fixed.001
+Fra:1 Mem:118.65M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P relay fixed.002
+Fra:1 Mem:118.69M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P node fixed
+Fra:1 Mem:118.73M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P node fixed.001
+Fra:1 Mem:118.74M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P node fixed.002
+Fra:1 Mem:118.74M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P node fixed.003
+Fra:1 Mem:118.75M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P node fixed.004
+Fra:1 Mem:118.76M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P oxygen fixed
+Fra:1 Mem:119.04M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P oxygen near
+Fra:1 Mem:119.33M (Peak 124.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P oxygen fixed.001
+Fra:1 Mem:119.37M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P oxygen fixed.002
+Fra:1 Mem:119.41M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm lift
+Fra:1 Mem:119.41M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm fixed
+Fra:1 Mem:119.41M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm fixed.001
+Fra:1 Mem:119.49M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm fixed.002
+Fra:1 Mem:119.49M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm lift.001
+Fra:1 Mem:119.50M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm fixed.003
+Fra:1 Mem:119.72M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm fixed.004
+Fra:1 Mem:119.73M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm fixed.005
+Fra:1 Mem:119.75M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm fixed.006
+Fra:1 Mem:119.80M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P warm fixed.007
+Fra:1 Mem:119.81M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold lift
+Fra:1 Mem:119.81M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold fixed
+Fra:1 Mem:119.82M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold fixed.001
+Fra:1 Mem:119.89M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold fixed.002
+Fra:1 Mem:119.90M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold lift.001
+Fra:1 Mem:119.91M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold fixed.003
+Fra:1 Mem:120.12M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold fixed.004
+Fra:1 Mem:120.13M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold fixed.005
+Fra:1 Mem:120.15M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold fixed.006
+Fra:1 Mem:120.21M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P cold fixed.007
+Fra:1 Mem:120.22M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage fixed
+Fra:1 Mem:120.26M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage fixed.001
+Fra:1 Mem:120.30M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage fixed.002
+Fra:1 Mem:120.31M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage fixed.003
+Fra:1 Mem:120.32M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage fixed.004
+Fra:1 Mem:120.32M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage fixed.005
+Fra:1 Mem:120.33M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage fixed.006
+Fra:1 Mem:120.33M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage lid
+Fra:1 Mem:120.33M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage lid.001
+Fra:1 Mem:120.33M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P stillage lid.002
+Fra:1 Mem:120.34M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P scale fixed
+Fra:1 Mem:120.35M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P scale fixed.001
+Fra:1 Mem:120.53M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P scale fixed.002
+Fra:1 Mem:120.53M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P scale fixed.003
+Fra:1 Mem:120.53M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P scale fixed.004
+Fra:1 Mem:120.53M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P test furnace fixed
+Fra:1 Mem:120.62M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P test furnace fixed.001
+Fra:1 Mem:120.71M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P test furnace fixed.002
+Fra:1 Mem:120.79M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P test furnace fixed.003
+Fra:1 Mem:120.79M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P screen fixed
+Fra:1 Mem:120.98M (Peak 124.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P screen fixed.001
+Fra:1 Mem:121.27M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P screen fixed.002
+Fra:1 Mem:121.38M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P screen fixed.003
+Fra:1 Mem:121.40M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P kiln fixed
+Fra:1 Mem:121.56M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P kiln fixed.001
+Fra:1 Mem:121.64M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P kiln fixed.002
+Fra:1 Mem:121.66M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P kiln fixed.003
+Fra:1 Mem:121.68M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P anneal fixed
+Fra:1 Mem:121.69M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P anneal fixed.001
+Fra:1 Mem:121.70M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P anneal fixed.002
+Fra:1 Mem:121.90M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P anneal fixed.003
+Fra:1 Mem:121.92M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P canopy fixed
+Fra:1 Mem:121.94M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P canopy fixed.001
+Fra:1 Mem:121.95M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P canopy cover
+Fra:1 Mem:121.96M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P canopy cover.001
+Fra:1 Mem:121.97M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P coupon bench fixed
+Fra:1 Mem:121.98M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P coupon bench fixed.001
+Fra:1 Mem:122.00M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P coupon bench fixed.002
+Fra:1 Mem:122.00M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P coupon bench fixed.003
+Fra:1 Mem:122.00M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P coupon bench fixed.004
+Fra:1 Mem:122.06M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P coupon bench cover
+Fra:1 Mem:122.06M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P coupon bench cover.001
+Fra:1 Mem:122.06M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P drawer fixed
+Fra:1 Mem:122.10M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P drawer fixed.001
+Fra:1 Mem:122.11M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P drawer fixed.002
+Fra:1 Mem:122.11M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P drawer fixed.003
+Fra:1 Mem:122.12M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P drawer fixed.004
+Fra:1 Mem:122.13M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P repair fixed
+Fra:1 Mem:122.15M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P repair fixed.001
+Fra:1 Mem:122.16M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P repair fixed.002
+Fra:1 Mem:122.16M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P repair fixed.003
+Fra:1 Mem:122.18M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P feeder reel fixed
+Fra:1 Mem:122.22M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P feeder reel fixed.001
+Fra:1 Mem:122.24M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P fiber reel fixed
+Fra:1 Mem:122.27M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P fiber reel fixed.001
+Fra:1 Mem:122.29M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P liner fixed
+Fra:1 Mem:122.30M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P die fixed
+Fra:1 Mem:122.30M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P plinth fixed
+Fra:1 Mem:122.30M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P ballast fixed
+Fra:1 Mem:122.30M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P paver fixed
+Fra:1 Mem:122.31M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P shoe fixed
+Fra:1 Mem:122.32M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P converter fixed
+Fra:1 Mem:122.35M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P converter fixed.001
+Fra:1 Mem:122.36M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P converter fixed.002
+Fra:1 Mem:122.37M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P converter fixed.003
+Fra:1 Mem:122.37M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P converter fixed.004
+Fra:1 Mem:122.38M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P assay kit fixed
+Fra:1 Mem:122.42M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P assay kit fixed.001
+Fra:1 Mem:122.43M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P assay kit fixed.002
+Fra:1 Mem:122.43M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P assay kit fixed.003
+Fra:1 Mem:122.44M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P assay kit fixed.004
+Fra:1 Mem:122.45M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P starter fixed
+Fra:1 Mem:122.48M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P starter fixed.001
+Fra:1 Mem:122.49M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P starter fixed.002
+Fra:1 Mem:122.50M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P starter fixed.003
+Fra:1 Mem:122.50M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P starter fixed.004
+Fra:1 Mem:122.51M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P PSU fixed
+Fra:1 Mem:122.55M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P PSU fixed.001
+Fra:1 Mem:122.56M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P PSU fixed.002
+Fra:1 Mem:122.56M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P PSU fixed.003
+Fra:1 Mem:122.57M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P PSU fixed.004
+Fra:1 Mem:122.58M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P spare cartridge fixed
+Fra:1 Mem:122.61M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P spare cartridge fixed.001
+Fra:1 Mem:122.62M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P spare cartridge fixed.002
+Fra:1 Mem:122.63M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P spare cartridge fixed.003
+Fra:1 Mem:122.63M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P spare cartridge fixed.004
+Fra:1 Mem:122.64M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P locker fixed
+Fra:1 Mem:122.68M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P locker fixed.001
+Fra:1 Mem:122.69M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P locker fixed.002
+Fra:1 Mem:122.69M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P locker fixed.003
+Fra:1 Mem:122.70M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P locker fixed.004
+Fra:1 Mem:122.71M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P gas skid fixed
+Fra:1 Mem:122.83M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P gas skid fixed.001
+Fra:1 Mem:122.88M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P gas skid fixed.002
+Fra:1 Mem:122.92M (Peak 124.84M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P gas skid fixed.003
+Fra:1 Mem:123.18M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P loop fixed
+Fra:1 Mem:123.45M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P loop fixed.001
+Fra:1 Mem:123.52M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P loop fixed.002
+Fra:1 Mem:123.82M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P loop fixed.003
+Fra:1 Mem:123.83M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P feed screw fixed
+Fra:1 Mem:123.85M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P feed screw fixed.001
+Fra:1 Mem:123.92M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P feed screw fixed.002
+Fra:1 Mem:123.94M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P tube branch fixed
+Fra:1 Mem:123.96M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P tube branch fixed.001
+Fra:1 Mem:124.03M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P tube branch fixed.002
+Fra:1 Mem:124.05M (Peak 124.84M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:103.84M (Peak 124.84M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:103.84M (Peak 124.84M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:103.84M (Peak 124.84M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:103.84M (Peak 124.84M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:103.94M (Peak 124.84M) | Time:00:00.13 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:103.94M (Peak 124.84M) | Time:00:00.13 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:103.94M (Peak 124.84M) | Time:00:00.13 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:103.94M (Peak 124.84M) | Time:00:00.13 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:103.94M (Peak 124.84M) | Time:00:00.13 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:103.94M (Peak 124.84M) | Time:00:00.13 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:104.23M (Peak 124.84M) | Time:00:00.13 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:104.23M (Peak 124.84M) | Time:00:00.13 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:104.23M (Peak 124.84M) | Time:00:00.13 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:104.23M (Peak 124.84M) | Time:00:00.13 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:108.78M (Peak 124.84M) | Time:00:00.14 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:111.89M (Peak 124.84M) | Time:00:00.14 | Mem:0.31M, Peak:0.31M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.30M, Peak:3.30M | Scene, ViewLayer | Updating Geometry BVH Icosphere 1/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.30M, Peak:3.30M | Scene, ViewLayer | Updating Geometry BVH Icosphere.002 3/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.31M, Peak:3.31M | Scene, ViewLayer | Updating Geometry BVH Icosphere.002 3/87 | Building BVH 0%
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.32M, Peak:3.32M | Scene, ViewLayer | Updating Geometry BVH Icosphere.003 4/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.33M, Peak:3.33M | Scene, ViewLayer | Updating Geometry BVH Icosphere.004 5/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.33M, Peak:3.34M | Scene, ViewLayer | Updating Geometry BVH P tracker~fixed~ceramic 6/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.33M, Peak:3.34M | Scene, ViewLayer | Updating Geometry BVH P tube branch~fixed~alloy 86/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.33M, Peak:3.34M | Scene, ViewLayer | Updating Geometry BVH P tracker~fixed~alloy 7/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.40M, Peak:3.40M | Scene, ViewLayer | Updating Geometry BVH P tracker~fixed~iron 8/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.59M, Peak:3.65M | Scene, ViewLayer | Updating Geometry BVH P tube branch~fixed~copper 85/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.59M, Peak:3.65M | Scene, ViewLayer | Updating Geometry BVH P tracker~fixed~cell 9/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.61M, Peak:3.65M | Scene, ViewLayer | Updating Geometry BVH P tracker~fixed~ice 10/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.66M, Peak:3.66M | Scene, ViewLayer | Updating Geometry BVH P loop~fixed~copper 84/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.66M, Peak:3.67M | Scene, ViewLayer | Updating Geometry BVH P battery~fixed~iron 11/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.69M, Peak:3.69M | Scene, ViewLayer | Updating Geometry BVH P loop~fixed~teal 83/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.88M, Peak:3.89M | Scene, ViewLayer | Updating Geometry BVH P battery~fixed~alloy 12/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.93M, Peak:3.93M | Scene, ViewLayer | Updating Geometry BVH P battery~fixed~ice 13/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.93M, Peak:3.93M | Scene, ViewLayer | Updating Geometry BVH P battery~fixed~dark 14/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:3.95M, Peak:3.95M | Scene, ViewLayer | Updating Geometry BVH P battery~fixed~teal 15/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.06M, Peak:4.12M | Scene, ViewLayer | Updating Geometry BVH P node~fixed~alloy 17/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.06M, Peak:4.12M | Scene, ViewLayer | Updating Geometry BVH P node~fixed~iron 16/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.09M, Peak:4.12M | Scene, ViewLayer | Updating Geometry BVH P node~fixed~white 18/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.11M, Peak:4.12M | Scene, ViewLayer | Updating Geometry BVH P node~fixed~dark 19/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.12M, Peak:4.12M | Scene, ViewLayer | Updating Geometry BVH P node~fixed~teal 20/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.12M, Peak:4.13M | Scene, ViewLayer | Updating Geometry BVH P warm~lift~white 21/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.12M, Peak:4.13M | Scene, ViewLayer | Updating Geometry BVH P warm~fixed~white 22/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.14M, Peak:4.14M | Scene, ViewLayer | Updating Geometry BVH P warm~fixed~iron 23/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.14M, Peak:4.14M | Scene, ViewLayer | Updating Geometry BVH P warm~fixed~ceramic 24/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.18M, Peak:4.18M | Scene, ViewLayer | Updating Geometry BVH P warm~lift~ice 25/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.21M, Peak:4.21M | Scene, ViewLayer | Updating Geometry BVH P warm~fixed~alloy 26/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.35M, Peak:4.38M | Scene, ViewLayer | Updating Geometry BVH P warm~fixed~ice 27/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.39M, Peak:4.39M | Scene, ViewLayer | Updating Geometry BVH P warm~fixed~copper 28/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.48M, Peak:4.48M | Scene, ViewLayer | Updating Geometry BVH P warm~fixed~teal 29/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.64M, Peak:4.66M | Scene, ViewLayer | Updating Geometry BVH P warm~fixed~foil 30/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.68M, Peak:4.68M | Scene, ViewLayer | Updating Geometry BVH P cold~lift~white 31/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.68M, Peak:4.68M | Scene, ViewLayer | Updating Geometry BVH P cold~fixed~white 32/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.71M, Peak:4.71M | Scene, ViewLayer | Updating Geometry BVH P cold~fixed~iron 33/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.66M, Peak:4.80M | Scene, ViewLayer | Updating Geometry BVH P loop~fixed~alloy 82/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.58M, Peak:4.80M | Scene, ViewLayer | Updating Geometry BVH P cold~fixed~ceramic 34/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.62M, Peak:4.80M | Scene, ViewLayer | Updating Geometry BVH P cold~lift~ice 35/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.67M, Peak:4.80M | Scene, ViewLayer | Updating Geometry BVH P cold~fixed~alloy 36/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.74M, Peak:4.80M | Scene, ViewLayer | Updating Geometry BVH P cold~fixed~ice 37/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.76M, Peak:4.80M | Scene, ViewLayer | Updating Geometry BVH P cold~fixed~copper 38/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.78M, Peak:4.80M | Scene, ViewLayer | Updating Geometry BVH P loop~fixed~iron 81/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:4.89M, Peak:4.90M | Scene, ViewLayer | Updating Geometry BVH P cold~fixed~teal 39/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.02M, Peak:5.04M | Scene, ViewLayer | Updating Geometry BVH P cold~fixed~foil 40/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.04M, Peak:5.04M | Scene, ViewLayer | Updating Geometry BVH P stillage~fixed~iron 41/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.18M, Peak:5.19M | Scene, ViewLayer | Updating Geometry BVH P stillage~fixed~alloy 42/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.18M, Peak:5.26M | Scene, ViewLayer | Updating Geometry BVH P stillage~fixed~dark 43/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.19M, Peak:5.26M | Scene, ViewLayer | Updating Geometry BVH P stillage~fixed~white 44/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.19M, Peak:5.26M | Scene, ViewLayer | Updating Geometry BVH P stillage~fixed~ice 45/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.22M, Peak:5.26M | Scene, ViewLayer | Updating Geometry BVH P stillage~fixed~cloth 46/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.24M, Peak:5.26M | Scene, ViewLayer | Updating Geometry BVH P stillage~fixed~orange 47/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.24M, Peak:5.26M | Scene, ViewLayer | Updating Geometry BVH P stillage~lid~white 48/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.26M, Peak:5.26M | Scene, ViewLayer | Updating Geometry BVH P stillage~lid~alloy 49/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.26M, Peak:5.26M | Scene, ViewLayer | Updating Geometry BVH P stillage~lid~seal 50/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.32M, Peak:5.32M | Scene, ViewLayer | Updating Geometry BVH P feeder reel~fixed~alloy 51/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.32M, Peak:5.32M | Scene, ViewLayer | Updating Geometry BVH P feeder reel~fixed~dark 52/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.42M, Peak:5.42M | Scene, ViewLayer | Updating Geometry BVH P fiber reel~fixed~alloy 53/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.44M, Peak:5.44M | Scene, ViewLayer | Updating Geometry BVH P fiber reel~fixed~dark 54/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.36M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P locker~fixed~teal 80/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.39M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P locker~fixed~dark 79/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.39M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P liner~fixed~basalt 55/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.40M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P locker~fixed~white 78/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.39M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P plinth~fixed~basalt 57/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.39M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P die~fixed~basalt 56/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.40M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P ballast~fixed~basalt 58/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.40M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P paver~fixed~basalt 59/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.40M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P shoe~fixed~basalt 60/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.40M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P converter~fixed~iron 61/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.40M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P converter~fixed~alloy 62/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.41M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P converter~fixed~white 63/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.43M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P converter~fixed~dark 64/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.43M, Peak:5.45M | Scene, ViewLayer | Updating Geometry BVH P converter~fixed~teal 65/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.45M, Peak:5.46M | Scene, ViewLayer | Updating Geometry BVH P PSU~fixed~iron 66/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.45M, Peak:5.46M | Scene, ViewLayer | Updating Geometry BVH P PSU~fixed~white 68/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.46M, Peak:5.46M | Scene, ViewLayer | Updating Geometry BVH P PSU~fixed~dark 69/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.46M, Peak:5.46M | Scene, ViewLayer | Updating Geometry BVH P PSU~fixed~teal 70/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.47M, Peak:5.47M | Scene, ViewLayer | Updating Geometry BVH P locker~fixed~alloy 77/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.48M, Peak:5.48M | Scene, ViewLayer | Updating Geometry BVH P spare cartridge~fixed~iron 71/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.48M, Peak:5.48M | Scene, ViewLayer | Updating Geometry BVH P locker~fixed~iron 76/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.53M, Peak:5.54M | Scene, ViewLayer | Updating Geometry BVH P spare cartridge~fixed~alloy 72/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.53M, Peak:5.54M | Scene, ViewLayer | Updating Geometry BVH P spare cartridge~fixed~teal 75/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.55M, Peak:5.55M | Scene, ViewLayer | Updating Geometry BVH P spare cartridge~fixed~white 73/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.54M, Peak:5.55M | Scene, ViewLayer | Updating Geometry BVH P spare cartridge~fixed~dark 74/87 | Building BVH
+Fra:1 Mem:111.79M (Peak 124.84M) | Time:00:00.14 | Mem:5.59M, Peak:5.60M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:111.80M (Peak 124.84M) | Time:00:00.14 | Mem:5.59M, Peak:5.60M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:111.80M (Peak 124.84M) | Time:00:00.17 | Mem:22.15M, Peak:30.31M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:111.80M (Peak 124.84M) | Time:00:00.17 | Mem:22.15M, Peak:30.31M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:125.49M (Peak 125.49M) | Time:00:00.18 | Mem:22.15M, Peak:30.31M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:125.49M (Peak 125.49M) | Time:00:00.18 | Mem:35.83M, Peak:35.83M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:125.49M (Peak 125.49M) | Time:00:00.18 | Mem:35.84M, Peak:35.84M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:125.49M (Peak 125.49M) | Time:00:00.18 | Mem:35.85M, Peak:35.85M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:125.49M (Peak 125.49M) | Time:00:00.18 | Mem:35.85M, Peak:35.85M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:125.49M (Peak 125.49M) | Time:00:00.18 | Mem:35.85M, Peak:35.85M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:125.49M (Peak 125.49M) | Time:00:00.18 | Mem:35.93M, Peak:35.93M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:125.49M (Peak 125.49M) | Time:00:00.18 | Mem:35.93M, Peak:35.93M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:125.50M (Peak 125.50M) | Time:00:00.18 | Mem:35.94M, Peak:35.94M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:125.50M (Peak 125.50M) | Time:00:00.18 | Mem:35.94M, Peak:35.94M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:125.51M (Peak 125.51M) | Time:00:00.18 | Mem:35.86M, Peak:35.94M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:125.51M (Peak 125.51M) | Time:00:00.18 | Mem:35.94M, Peak:35.94M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:125.51M (Peak 125.51M) | Time:00:00.18 | Mem:35.94M, Peak:35.94M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:125.53M (Peak 125.53M) | Time:00:00.18 | Mem:35.94M, Peak:35.94M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:125.53M (Peak 125.53M) | Time:00:00.18 | Mem:35.94M, Peak:35.94M | Scene, ViewLayer | Sample 0/64
+Fra:1 Mem:275.83M (Peak 275.83M) | Time:00:01.45 | Remaining:01:20.22 | Mem:186.23M, Peak:186.23M | Scene, ViewLayer | Sample 1/64
+Fra:1 Mem:275.83M (Peak 275.83M) | Time:00:19.85 | Remaining:00:59.00 | Mem:186.23M, Peak:186.23M | Scene, ViewLayer | Sample 16/64
+Fra:1 Mem:275.83M (Peak 275.83M) | Time:00:20.17 | Remaining:00:19.99 | Mem:186.23M, Peak:186.23M | Scene, ViewLayer | Sample 32/64
+Fra:1 Mem:275.83M (Peak 275.83M) | Time:00:20.39 | Remaining:00:06.73 | Mem:186.23M, Peak:186.23M | Scene, ViewLayer | Sample 48/64
+Fra:1 Mem:339.12M (Peak 434.04M) | Time:00:25.68 | Mem:186.23M, Peak:186.23M | Scene, ViewLayer | Sample 64/64
+Fra:1 Mem:339.12M (Peak 434.04M) | Time:00:25.68 | Mem:186.23M, Peak:186.23M | Scene, ViewLayer | Finished
+Saved: '/workspace/dyson-swarm/design/swarm/moon/cad/.r3/final/pilot.png'
+Time: 00:26.07 (Saving: 00:00.38)
+
+Extensions: writing cache failed ([Errno 30] Read-only file system: '/home/box/.config/blender').
+
+Blender quit

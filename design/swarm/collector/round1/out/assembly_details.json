@@ -1,0 +1,616 @@
+{
+  "status": "UNVERIFIED packaging allocations, nested inside parent mass, not additional procurement",
+  "parents": 14,
+  "parts": [
+    {
+      "parent": "Battery module",
+      "name": "Prismatic cell",
+      "material": "LiFePO4 / graphite, Al can",
+      "dimensions_mm": "130 \u00d7 55 \u00d7 165, 3.2 V \u00d7 78.1 Ah",
+      "per_parent_count": 16,
+      "whole_element_count": 1792,
+      "unit_mass_kg": 1.86,
+      "mass_per_parent_kg": 29.76
+    },
+    {
+      "parent": "Battery module",
+      "name": "Fire partitions and compression blades",
+      "material": "ceramic fibre and Al",
+      "dimensions_mm": "two formed end plates and 15 interlayers in 565 \u00d7 370 cassette",
+      "per_parent_count": 1,
+      "whole_element_count": 112,
+      "unit_mass_kg": 2.4,
+      "mass_per_parent_kg": 2.4
+    },
+    {
+      "parent": "Battery module",
+      "name": "Module shell and feet",
+      "material": "Al alloy",
+      "dimensions_mm": "600 \u00d7 400 \u00d7 240 formed shell, approximately 2.5 mm walls",
+      "per_parent_count": 1,
+      "whole_element_count": 112,
+      "unit_mass_kg": 4.6,
+      "mass_per_parent_kg": 4.6
+    },
+    {
+      "parent": "Battery module",
+      "name": "Monitoring and balance board",
+      "material": "copper-clad PCB",
+      "dimensions_mm": "180 \u00d7 90 \u00d7 15",
+      "per_parent_count": 1,
+      "whole_element_count": 112,
+      "unit_mass_kg": 0.42,
+      "mass_per_parent_kg": 0.42
+    },
+    {
+      "parent": "Battery module",
+      "name": "Insulated bus bar and fuse set",
+      "material": "Cu and polyimide",
+      "dimensions_mm": "440 \u00d7 38 \u00d7 20 equivalent assembly",
+      "per_parent_count": 1,
+      "whole_element_count": 112,
+      "unit_mass_kg": 1.22,
+      "mass_per_parent_kg": 1.22
+    },
+    {
+      "parent": "Battery module",
+      "name": "Contactors and connector",
+      "material": "Cu, steel and ceramic",
+      "dimensions_mm": "95 \u00d7 62 \u00d7 50",
+      "per_parent_count": 2,
+      "whole_element_count": 224,
+      "unit_mass_kg": 0.8,
+      "mass_per_parent_kg": 1.6
+    },
+    {
+      "parent": "MPPT module",
+      "name": "Base and cooling interface",
+      "material": "Al alloy",
+      "dimensions_mm": "400 \u00d7 300 \u00d7 160 hollow shell with 5 mm base",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 2.55,
+      "mass_per_parent_kg": 2.55
+    },
+    {
+      "parent": "MPPT module",
+      "name": "Switch bridge and gate driver",
+      "material": "SiC / AlN / Cu",
+      "dimensions_mm": "85 \u00d7 65 \u00d7 12",
+      "per_parent_count": 2,
+      "whole_element_count": 200,
+      "unit_mass_kg": 0.3,
+      "mass_per_parent_kg": 0.6
+    },
+    {
+      "parent": "MPPT module",
+      "name": "High frequency transformer and inductor tray",
+      "material": "ferrite, Cu, polyimide",
+      "dimensions_mm": "210 \u00d7 125 \u00d7 65",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 2.1,
+      "mass_per_parent_kg": 2.1
+    },
+    {
+      "parent": "MPPT module",
+      "name": "Input and output filter cassette",
+      "material": "film capacitor, Al and Cu",
+      "dimensions_mm": "150 \u00d7 85 \u00d7 70",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 0.9,
+      "mass_per_parent_kg": 0.9
+    },
+    {
+      "parent": "MPPT module",
+      "name": "Control and isolation card",
+      "material": "populated PCB",
+      "dimensions_mm": "220 \u00d7 90 \u00d7 25",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 0.43,
+      "mass_per_parent_kg": 0.43
+    },
+    {
+      "parent": "MPPT module",
+      "name": "Lugs, internal bus and feedthroughs",
+      "material": "Cu and ceramic",
+      "dimensions_mm": "two 170 mm laminated bars plus feedthrough pair",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 0.42,
+      "mass_per_parent_kg": 0.42
+    },
+    {
+      "parent": "Bay pump cartridges",
+      "name": "Volute and pressure can",
+      "material": "Al alloy and stainless",
+      "dimensions_mm": "250 \u00d7 160 \u00d7 160 envelope, hollow",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 1.45,
+      "mass_per_parent_kg": 1.45
+    },
+    {
+      "parent": "Bay pump cartridges",
+      "name": "Motor stator and drive",
+      "material": "Cu windings, steel and Si",
+      "dimensions_mm": "OD 105 \u00d7 75",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 1.1,
+      "mass_per_parent_kg": 1.1
+    },
+    {
+      "parent": "Bay pump cartridges",
+      "name": "Impeller and rotor",
+      "material": "Al alloy and steel",
+      "dimensions_mm": "OD 88 \u00d7 80",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 0.55,
+      "mass_per_parent_kg": 0.55
+    },
+    {
+      "parent": "Bay pump cartridges",
+      "name": "Bearings, end seals, plug",
+      "material": "SiC and steel",
+      "dimensions_mm": "two OD 32 \u00d7 16 journals plus 55 \u00d7 38 plug",
+      "per_parent_count": 1,
+      "whole_element_count": 100,
+      "unit_mass_kg": 0.5,
+      "mass_per_parent_kg": 0.5
+    },
+    {
+      "parent": "Lockstep flight computer",
+      "name": "Base enclosure",
+      "material": "Al alloy",
+      "dimensions_mm": "300 \u00d7 240 \u00d7 120, ribbed wall 2.5 mm equivalent",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 1.65,
+      "mass_per_parent_kg": 1.65
+    },
+    {
+      "parent": "Lockstep flight computer",
+      "name": "Processor, memory and watchdog card",
+      "material": "FR-4 equivalent, Cu and Si",
+      "dimensions_mm": "215 \u00d7 160 \u00d7 22",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 0.72,
+      "mass_per_parent_kg": 0.72
+    },
+    {
+      "parent": "Lockstep flight computer",
+      "name": "Isolated power card",
+      "material": "ferrite, Cu and PCB",
+      "dimensions_mm": "140 \u00d7 105 \u00d7 35",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 0.61,
+      "mass_per_parent_kg": 0.61
+    },
+    {
+      "parent": "Lockstep flight computer",
+      "name": "Independent IO and cross-lane voter",
+      "material": "PCB, Si and connectors",
+      "dimensions_mm": "200 \u00d7 140 \u00d7 26",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 0.73,
+      "mass_per_parent_kg": 0.73
+    },
+    {
+      "parent": "Lockstep flight computer",
+      "name": "Cold wedge, backplane, harness",
+      "material": "Al and Cu",
+      "dimensions_mm": "240 \u00d7 55 \u00d7 35",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 0.79,
+      "mass_per_parent_kg": 0.79
+    },
+    {
+      "parent": "Star tracker with baffle",
+      "name": "Light baffle and barrel",
+      "material": "blackened Al alloy",
+      "dimensions_mm": "OD 150 \u00d7 220, wall 1\u20132 mm",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 0.75,
+      "mass_per_parent_kg": 0.75
+    },
+    {
+      "parent": "Star tracker with baffle",
+      "name": "Lens train",
+      "material": "optical glass",
+      "dimensions_mm": "OD 65 \u00d7 80 envelope",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 0.48,
+      "mass_per_parent_kg": 0.48
+    },
+    {
+      "parent": "Star tracker with baffle",
+      "name": "Focal plane and processor",
+      "material": "ceramic/Si/PCB",
+      "dimensions_mm": "85 \u00d7 80 \u00d7 28",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 0.48,
+      "mass_per_parent_kg": 0.48
+    },
+    {
+      "parent": "Star tracker with baffle",
+      "name": "Case, mount and connector",
+      "material": "Al and Ti",
+      "dimensions_mm": "180 \u00d7 180 \u00d7 65 hollow",
+      "per_parent_count": 1,
+      "whole_element_count": 3,
+      "unit_mass_kg": 1.29,
+      "mass_per_parent_kg": 1.29
+    },
+    {
+      "parent": "Optical data crosslink terminal",
+      "name": "Data telescope and baffle",
+      "material": "optical glass and Al",
+      "dimensions_mm": "OD 180 \u00d7 260 barrel",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 2.75,
+      "mass_per_parent_kg": 2.75
+    },
+    {
+      "parent": "Optical data crosslink terminal",
+      "name": "Gimbal and mount",
+      "material": "Al, bearings and windings",
+      "dimensions_mm": "240 \u00d7 190 \u00d7 95 including mount flanges",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 2.15,
+      "mass_per_parent_kg": 2.15
+    },
+    {
+      "parent": "Optical data crosslink terminal",
+      "name": "Modem and time-tag board",
+      "material": "PCB / Si",
+      "dimensions_mm": "155 \u00d7 120 \u00d7 28",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 0.75,
+      "mass_per_parent_kg": 0.75
+    },
+    {
+      "parent": "Optical data crosslink terminal",
+      "name": "Optoelectronic transceiver",
+      "material": "optical package and Al",
+      "dimensions_mm": "110 \u00d7 95 \u00d7 55",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 0.95,
+      "mass_per_parent_kg": 0.95
+    },
+    {
+      "parent": "Optical data crosslink terminal",
+      "name": "Isolated power card, case and thermal strap",
+      "material": "Al and Cu",
+      "dimensions_mm": "160 \u00d7 120 \u00d7 80",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 1.9,
+      "mass_per_parent_kg": 1.9
+    },
+    {
+      "parent": "Reaction wheel incl drive",
+      "name": "Rotor ring",
+      "material": "steel",
+      "dimensions_mm": "OD 430, ID 355, axial 39 equivalent",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 14,
+      "mass_per_parent_kg": 14
+    },
+    {
+      "parent": "Reaction wheel incl drive",
+      "name": "Spindle and bearing pair",
+      "material": "steel",
+      "dimensions_mm": "OD 60 \u00d7 130",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 1.8,
+      "mass_per_parent_kg": 1.8
+    },
+    {
+      "parent": "Reaction wheel incl drive",
+      "name": "Motor and drive",
+      "material": "Cu and Si",
+      "dimensions_mm": "OD 165 \u00d7 60",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 2.1,
+      "mass_per_parent_kg": 2.1
+    },
+    {
+      "parent": "Reaction wheel incl drive",
+      "name": "Wheel enclosure and mounts",
+      "material": "Al alloy",
+      "dimensions_mm": "OD 520 \u00d7 220 hollow envelope",
+      "per_parent_count": 1,
+      "whole_element_count": 4,
+      "unit_mass_kg": 6.1,
+      "mass_per_parent_kg": 6.1
+    },
+    {
+      "parent": "Ion thruster with neutralizer",
+      "name": "Discharge chamber and case",
+      "material": "Al and ceramic",
+      "dimensions_mm": "OD 400 \u00d7 430 hollow",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 6.9,
+      "mass_per_parent_kg": 6.9
+    },
+    {
+      "parent": "Ion thruster with neutralizer",
+      "name": "Ion grids and insulating spacer",
+      "material": "Mo and ceramic",
+      "dimensions_mm": "OD 360 \u00d7 15 stack envelope",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 2.3,
+      "mass_per_parent_kg": 2.3
+    },
+    {
+      "parent": "Ion thruster with neutralizer",
+      "name": "Discharge cathode package",
+      "material": "refractory metal / ceramic",
+      "dimensions_mm": "OD 42 \u00d7 130",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 1.15,
+      "mass_per_parent_kg": 1.15
+    },
+    {
+      "parent": "Ion thruster with neutralizer",
+      "name": "Neutralizer and keeper assembly",
+      "material": "refractory metal / ceramic",
+      "dimensions_mm": "OD 48 \u00d7 145",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 1.3,
+      "mass_per_parent_kg": 1.3
+    },
+    {
+      "parent": "Ion thruster with neutralizer",
+      "name": "Magnetic circuit and harness",
+      "material": "steel and Cu",
+      "dimensions_mm": "OD 350 \u00d7 65 equivalent annulus",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 3.35,
+      "mass_per_parent_kg": 3.35
+    },
+    {
+      "parent": "Propulsion processing unit",
+      "name": "Power case and cold spreader",
+      "material": "Al alloy",
+      "dimensions_mm": "550 \u00d7 320 \u00d7 180 hollow",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 5.0,
+      "mass_per_parent_kg": 5.0
+    },
+    {
+      "parent": "Propulsion processing unit",
+      "name": "Isolated output power train",
+      "material": "Cu and ferrite",
+      "dimensions_mm": "240 \u00d7 200 \u00d7 105",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 5.8,
+      "mass_per_parent_kg": 5.8
+    },
+    {
+      "parent": "Propulsion processing unit",
+      "name": "Bias, discharge and neutralizer cards",
+      "material": "PCB, windings and Si",
+      "dimensions_mm": "240 \u00d7 155 \u00d7 55",
+      "per_parent_count": 2,
+      "whole_element_count": 24,
+      "unit_mass_kg": 2.1,
+      "mass_per_parent_kg": 4.2
+    },
+    {
+      "parent": "Propulsion processing unit",
+      "name": "Input filter, control and connectors",
+      "material": "Al and Cu",
+      "dimensions_mm": "270 \u00d7 95 \u00d7 95",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 3.0,
+      "mass_per_parent_kg": 3.0
+    },
+    {
+      "parent": "Flow regulator and isolation",
+      "name": "Manifold",
+      "material": "stainless steel",
+      "dimensions_mm": "270 \u00d7 180 \u00d7 120 valve envelope with drilled galleries",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 1.45,
+      "mass_per_parent_kg": 1.45
+    },
+    {
+      "parent": "Flow regulator and isolation",
+      "name": "Series isolation valves",
+      "material": "steel and metal bellows",
+      "dimensions_mm": "OD 33 \u00d7 80",
+      "per_parent_count": 2,
+      "whole_element_count": 24,
+      "unit_mass_kg": 0.33,
+      "mass_per_parent_kg": 0.66
+    },
+    {
+      "parent": "Flow regulator and isolation",
+      "name": "Flow metering head",
+      "material": "steel/ceramic",
+      "dimensions_mm": "OD 43 \u00d7 95",
+      "per_parent_count": 1,
+      "whole_element_count": 12,
+      "unit_mass_kg": 0.57,
+      "mass_per_parent_kg": 0.57
+    },
+    {
+      "parent": "Flow regulator and isolation",
+      "name": "P/T feedthrough and loom",
+      "material": "steel and Cu",
+      "dimensions_mm": "65 \u00d7 40 \u00d7 30",
+      "per_parent_count": 2,
+      "whole_element_count": 24,
+      "unit_mass_kg": 0.16,
+      "mass_per_parent_kg": 0.32
+    },
+    {
+      "parent": "Clock, network switch and fibre",
+      "name": "Dual-homed network card and case",
+      "material": "Al and PCB",
+      "dimensions_mm": "220 \u00d7 160 \u00d7 80",
+      "per_parent_count": 1,
+      "whole_element_count": 2,
+      "unit_mass_kg": 1.35,
+      "mass_per_parent_kg": 1.35
+    },
+    {
+      "parent": "Clock, network switch and fibre",
+      "name": "Ovenized oscillator and timestamp card",
+      "material": "quartz, PCB and Al",
+      "dimensions_mm": "90 \u00d7 65 \u00d7 35",
+      "per_parent_count": 1,
+      "whole_element_count": 2,
+      "unit_mass_kg": 0.42,
+      "mass_per_parent_kg": 0.42
+    },
+    {
+      "parent": "Clock, network switch and fibre",
+      "name": "Dual-path fibre reel and strain relief",
+      "material": "silica and polymer",
+      "dimensions_mm": "220 m \u00d7 approximately 2 mm OD clad fibre and termination",
+      "per_parent_count": 1,
+      "whole_element_count": 2,
+      "unit_mass_kg": 1.43,
+      "mass_per_parent_kg": 1.43
+    },
+    {
+      "parent": "IMU package",
+      "name": "Rate gyro and accelerometer blocks",
+      "material": "Si, ceramic, interface electronics",
+      "dimensions_mm": "50 \u00d7 38 \u00d7 18",
+      "per_parent_count": 3,
+      "whole_element_count": 6,
+      "unit_mass_kg": 0.15,
+      "mass_per_parent_kg": 0.44999999999999996
+    },
+    {
+      "parent": "IMU package",
+      "name": "Temperature-compensated readout",
+      "material": "populated PCB",
+      "dimensions_mm": "85 \u00d7 75 \u00d7 20",
+      "per_parent_count": 1,
+      "whole_element_count": 2,
+      "unit_mass_kg": 0.25,
+      "mass_per_parent_kg": 0.25
+    },
+    {
+      "parent": "IMU package",
+      "name": "Alignment cube, cover and connector",
+      "material": "Al alloy",
+      "dimensions_mm": "120 \u00d7 120 \u00d7 100",
+      "per_parent_count": 1,
+      "whole_element_count": 2,
+      "unit_mass_kg": 0.8,
+      "mass_per_parent_kg": 0.8
+    },
+    {
+      "parent": "Switchgear and isolated hotel converter",
+      "name": "Double pole interrupters and isolation",
+      "material": "SiC, Cu and ceramic",
+      "dimensions_mm": "115 \u00d7 75 \u00d7 26",
+      "per_parent_count": 2,
+      "whole_element_count": 100,
+      "unit_mass_kg": 0.38,
+      "mass_per_parent_kg": 0.76
+    },
+    {
+      "parent": "Switchgear and isolated hotel converter",
+      "name": "Service converter and EMI filter",
+      "material": "Cu and ferrite",
+      "dimensions_mm": "150 \u00d7 105 \u00d7 55",
+      "per_parent_count": 1,
+      "whole_element_count": 50,
+      "unit_mass_kg": 0.95,
+      "mass_per_parent_kg": 0.95
+    },
+    {
+      "parent": "Switchgear and isolated hotel converter",
+      "name": "Fuse, precharge and leakage monitor card",
+      "material": "ceramic and PCB",
+      "dimensions_mm": "140 \u00d7 80 \u00d7 35",
+      "per_parent_count": 1,
+      "whole_element_count": 50,
+      "unit_mass_kg": 0.39,
+      "mass_per_parent_kg": 0.39
+    },
+    {
+      "parent": "Switchgear and isolated hotel converter",
+      "name": "Bonded housing and terminals",
+      "material": "Al and Cu",
+      "dimensions_mm": "380 \u00d7 220 \u00d7 150 hollow",
+      "per_parent_count": 1,
+      "whole_element_count": 50,
+      "unit_mass_kg": 1.3,
+      "mass_per_parent_kg": 1.3
+    },
+    {
+      "parent": "Drain sweep gas and separator kit",
+      "name": "Nitrogen charge",
+      "material": "N2",
+      "dimensions_mm": "150 bar nominal bottle charge; size at qualified temperature",
+      "per_parent_count": 1,
+      "whole_element_count": 50,
+      "unit_mass_kg": 1.64,
+      "mass_per_parent_kg": 1.64
+    },
+    {
+      "parent": "Drain sweep gas and separator kit",
+      "name": "Gas vessel and bosses",
+      "material": "high-strength Al alloy",
+      "dimensions_mm": "OD 180 \u00d7 550",
+      "per_parent_count": 1,
+      "whole_element_count": 50,
+      "unit_mass_kg": 3.4,
+      "mass_per_parent_kg": 3.4
+    },
+    {
+      "parent": "Drain sweep gas and separator kit",
+      "name": "Coalescer, regulator and return valves",
+      "material": "Al alloy and stainless",
+      "dimensions_mm": "OD 150 \u00d7 175 plus 120 \u00d7 80 valve block",
+      "per_parent_count": 1,
+      "whole_element_count": 50,
+      "unit_mass_kg": 2.6,
+      "mass_per_parent_kg": 2.6
+    },
+    {
+      "parent": "Drain sweep gas and separator kit",
+      "name": "Recoverable membrane and connections",
+      "material": "polymer, metal tubing",
+      "dimensions_mm": "two 0.45 m \u00d7 OD 12 hoses with couplers",
+      "per_parent_count": 1,
+      "whole_element_count": 50,
+      "unit_mass_kg": 0.56,
+      "mass_per_parent_kg": 0.56
+    }
+  ]
+}

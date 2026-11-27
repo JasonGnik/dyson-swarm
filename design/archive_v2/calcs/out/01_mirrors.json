@@ -1,0 +1,207 @@
+{
+  "ideal_loading_limit": {
+    "value": 1.531298029979547,
+    "unit": "gram / meter ** 2"
+  },
+  "lifting": {
+    "areal_density": {
+      "value": 6.0,
+      "unit": "gram / meter ** 2"
+    },
+    "mass": {
+      "value": 6000.0,
+      "unit": "kilogram"
+    },
+    "beta": 0.24245552141342827,
+    "circular_speed": {
+      "value": 40988.9868666171,
+      "unit": "meter / second"
+    },
+    "period": {
+      "value": 106.16572878401743,
+      "unit": "day"
+    },
+    "characteristic_acceleration": {
+      "value": 0.008986134321368215,
+      "unit": "meter / second ** 2"
+    },
+    "radius": {
+      "value": 0.39999999999999997,
+      "unit": "astronomical_unit"
+    },
+    "area": {
+      "value": 1000000.0,
+      "unit": "meter ** 2"
+    },
+    "flux": {
+      "value": 8507.290408803598,
+      "unit": "watt / meter ** 2"
+    },
+    "adjusted_loading_limit": {
+      "value": 1.4547331284805696,
+      "unit": "gram / meter ** 2"
+    },
+    "temperature": {
+      "value": 427.3087165753231,
+      "unit": "kelvin"
+    },
+    "temperature_limit": {
+      "value": 473.15,
+      "unit": "kelvin"
+    },
+    "temperature_margin": {
+      "value": 45.841283424676874,
+      "unit": "kelvin"
+    },
+    "radiation_force": {
+      "value": 53.916805928209286,
+      "unit": "newton"
+    },
+    "reflected_power": {
+      "value": 7656561367.923238,
+      "unit": "watt"
+    },
+    "absorbed_power": {
+      "value": 850729040.8803598,
+      "unit": "watt"
+    },
+    "separate_radiator_mass": {
+      "value": 0.0,
+      "unit": "kilogram"
+    },
+    "pv_power": {
+      "value": 100.0,
+      "unit": "watt"
+    },
+    "pv_area": {
+      "value": 0.0587731199915998,
+      "unit": "meter ** 2"
+    },
+    "pv_mass": {
+      "value": 0.1175462399831996,
+      "unit": "kilogram"
+    },
+    "sensitivity": [
+      {
+        "areal_density": {
+          "value": 2.0,
+          "unit": "gram / meter ** 2"
+        },
+        "mass": {
+          "value": 2000.0,
+          "unit": "kilogram"
+        },
+        "beta": 0.7273665642402848,
+        "circular_speed": {
+          "value": 24589.668483145724,
+          "unit": "meter / second"
+        },
+        "period": {
+          "value": 176.9696759350627,
+          "unit": "day"
+        },
+        "characteristic_acceleration": {
+          "value": 0.026958402964104646,
+          "unit": "meter / second ** 2"
+        }
+      },
+      {
+        "areal_density": {
+          "value": 6.0,
+          "unit": "gram / meter ** 2"
+        },
+        "mass": {
+          "value": 6000.0,
+          "unit": "kilogram"
+        },
+        "beta": 0.24245552141342827,
+        "circular_speed": {
+          "value": 40988.9868666171,
+          "unit": "meter / second"
+        },
+        "period": {
+          "value": 106.16572878401743,
+          "unit": "day"
+        },
+        "characteristic_acceleration": {
+          "value": 0.008986134321368215,
+          "unit": "meter / second ** 2"
+        }
+      },
+      {
+        "areal_density": {
+          "value": 10.0,
+          "unit": "gram / meter ** 2"
+        },
+        "mass": {
+          "value": 10000.0,
+          "unit": "kilogram"
+        },
+        "beta": 0.14547331284805695,
+        "circular_speed": {
+          "value": 43533.73512576022,
+          "unit": "meter / second"
+        },
+        "period": {
+          "value": 99.95985068228009,
+          "unit": "day"
+        },
+        "characteristic_acceleration": {
+          "value": 0.005391680592820929,
+          "unit": "meter / second ** 2"
+        }
+      }
+    ]
+  },
+  "statite": {
+    "radius": {
+      "value": 0.5591568837930753,
+      "unit": "astronomical_unit"
+    },
+    "temperature": {
+      "value": 400.0,
+      "unit": "kelvin"
+    },
+    "areal_density": {
+      "value": 2.1827482844902693,
+      "unit": "gram / meter ** 2"
+    },
+    "adjusted_loading_limit": {
+      "value": 2.1827482844902693,
+      "unit": "gram / meter ** 2"
+    },
+    "normal_incidence_beta": 1.0,
+    "radial_force_fraction_for_hover": 1.0,
+    "foil_loading": {
+      "value": 0.675,
+      "unit": "gram / meter ** 2"
+    },
+    "remaining_loading": {
+      "value": 1.5077482844902692,
+      "unit": "gram / meter ** 2"
+    },
+    "rim": {
+      "value": 75.0,
+      "unit": "degree"
+    },
+    "sightline_clearance": {
+      "value": 7.423469662197234,
+      "unit": "degree"
+    },
+    "captured_fraction": 0.37059047744873963,
+    "recycling_gain": 1.5004458493153945,
+    "gross_incidence": {
+      "value": 2.1285630124214783e+26,
+      "unit": "watt"
+    },
+    "thrust": {
+      "value": 4.468884368560316e+17,
+      "unit": "newton"
+    },
+    "ideal_eq34_upper_bound": {
+      "value": 4.7320081270149075e+17,
+      "unit": "newton"
+    },
+    "radial_behavior": "Neutral at fixed effective loading for inverse-square forces"
+  }
+}

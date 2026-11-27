@@ -1,0 +1,301 @@
+{
+ "result": "PASS",
+ "cases": {
+  "AMBITIOUS-SpaceX-plan": {
+   "rows": 475,
+   "total_flights": 12092139,
+   "stranded_moon_ships": 138532,
+   "peak_year": 2056,
+   "at_port": {
+    "year": 2055,
+    "fleet": 30000,
+    "slots": 27000,
+    "used": 22633,
+    "usd": 452660000000,
+    "payload_t": 200,
+    "moon_sorties": 297,
+    "moon_flights": 2970,
+    "moon_received_t": 29700,
+    "moon_stock_t": 148.2639999999692,
+    "moon_upkeep_t": 23185.116,
+    "moon_campuses": 426.0,
+    "moon_add": 8,
+    "moon_yards": 42,
+    "moon_orbital_stations": 42,
+    "station_flights": 2,
+    "moon_active": 418.0,
+    "mercury_express": 10,
+    "mercury_express_flights": 60,
+    "mercury_bulk_flights": 195,
+    "express_dispatch_t": 53.40917810892677,
+    "bulk_dispatch_t": 714.0220628496983,
+    "receipts_t": 15223.989215683161,
+    "total_received_t": 184026.32947089817,
+    "mercury_stock_t": 70177.63283154296,
+    "aux_t": 20.0,
+    "seed_t": 100000.0,
+    "core_t": 129374.74591616342,
+    "port_t": 8896.0,
+    "mercury_maint_t": 894.4542211480317,
+    "mercury_maint_due_t": 894.4542211480317,
+    "mercury_product_import_t": 0.0,
+    "founding_kit_t": 0.0,
+    "spares_kit_t": 0.0,
+    "whole_stage_increment_t": 0.0,
+    "prefab_commissioned_t": 15000.0,
+    "core_add_t": 4552.996395249966,
+    "port_add_t": 8896.0,
+    "local_core_fraction": 0.76,
+    "local_port_fraction": 0.67983583,
+    "surface_TJ": 3774.080659515917,
+    "surface_available_TJ": 6320.241684928569,
+    "attempts": 0,
+    "terminal_t": 0.0,
+    "active_ports": 0,
+    "port_capacity_t": 0.0,
+    "kit_flights": 160,
+    "earth_fast": 354200,
+    "earth_slow": 1313435,
+    "earth_flights": 19246,
+    "dispatch": [
+     1667635,
+     2426,
+     0
+    ],
+    "live": [
+     16809379,
+     13459,
+     0
+    ],
+    "wafer_budget": 10200000.0,
+    "wafer_used": 10199998.111111112,
+    "chip_W_budget": 850000000000.0,
+    "chip_W_used": 166909060000.0,
+    "rail_W": 1513570896000.0,
+    "solar_fraction": 3.741725393512278e-14,
+    "earth_limit": "wafers",
+    "lunar_limit": "area",
+    "mercury_limit": "terminal"
+   },
+   "mercury_launches_through_port": 89080,
+   "mercury_launch_USD_through_port": 1781600000000,
+   "tug_input_GWh_t_landed": {
+    "mercury_sep": 2.7939164078422487,
+    "bulk_sep": 5.516792229911123
+   },
+   "express_heat_kW": 224.60475463201345,
+   "express_radiator_one_face_m2": 347.6009617140293,
+   "express_array_m2": 2010.589788855064,
+   "pure_route_trade": {
+    "express": {
+     "1000": {
+      "packets": 188,
+      "launches": 1128,
+      "launch_USD": 22560000000
+     },
+     "10000": {
+      "packets": 1873,
+      "launches": 11238,
+      "launch_USD": 224760000000
+     },
+     "100000": {
+      "packets": 18724,
+      "launches": 112344,
+      "launch_USD": 2246880000000
+     }
+    },
+    "bulk": {
+     "1000": {
+      "packets": 274,
+      "launches": 274,
+      "launch_USD": 5480000000
+     },
+     "10000": {
+      "packets": 2732,
+      "launches": 2732,
+      "launch_USD": 54640000000
+     },
+     "100000": {
+      "packets": 27311,
+      "launches": 27311,
+      "launch_USD": 546220000000
+     }
+    }
+   }
+  },
+  "AMBITIOUS-ENGINEERED": {
+   "rows": 475,
+   "total_flights": 1367488,
+   "stranded_moon_ships": 16729,
+   "peak_year": 2370,
+   "at_port": {
+    "year": 2085,
+    "fleet": 5000,
+    "slots": 3000,
+    "used": 3000,
+    "usd": 157500000000,
+    "payload_t": 150,
+    "moon_sorties": 37,
+    "moon_flights": 444,
+    "moon_received_t": 3700,
+    "moon_stock_t": 236.82799999998895,
+    "moon_upkeep_t": 3329.7200000000003,
+    "moon_campuses": 61.0,
+    "moon_add": 1,
+    "moon_yards": 6,
+    "moon_orbital_stations": 6,
+    "station_flights": 1,
+    "moon_active": 60.0,
+    "mercury_express": 40,
+    "mercury_express_flights": 240,
+    "mercury_bulk_flights": 720,
+    "express_dispatch_t": 160.2275343267803,
+    "bulk_dispatch_t": 1977.2918663530104,
+    "receipts_t": 1537.2298216314093,
+    "total_received_t": 68493.31532866824,
+    "mercury_stock_t": 4069.357998658943,
+    "aux_t": 20.0,
+    "seed_t": 34000.0,
+    "core_t": 100000.0,
+    "port_t": 8896.0,
+    "mercury_maint_t": 953.2066896326404,
+    "mercury_maint_due_t": 953.2066896326404,
+    "mercury_product_import_t": 0.0,
+    "founding_kit_t": 0.0,
+    "spares_kit_t": 0.0,
+    "whole_stage_increment_t": 0.0,
+    "prefab_commissioned_t": 0.0,
+    "core_add_t": 0,
+    "port_add_t": 2949.690564070469,
+    "local_core_fraction": 0.75,
+    "local_port_fraction": 0.67983583,
+    "surface_TJ": 1209.050169351472,
+    "surface_available_TJ": 5755.0,
+    "attempts": 0,
+    "terminal_t": 0.0,
+    "active_ports": 0,
+    "port_capacity_t": 0.0,
+    "kit_flights": 31,
+    "earth_fast": 7520,
+    "earth_slow": 38290,
+    "earth_flights": 1564,
+    "dispatch": [
+     45810,
+     348,
+     0
+    ],
+    "live": [
+     493216,
+     3251,
+     0
+    ],
+    "wafer_budget": 1440000.0,
+    "wafer_used": 281226.0,
+    "chip_W_budget": 120000000000.0,
+    "chip_W_used": 4601880000.0,
+    "rail_W": 44564994000.0,
+    "solar_fraction": 1.1116603020114943e-15,
+    "earth_limit": "launch",
+    "lunar_limit": "area",
+    "mercury_limit": "terminal"
+   },
+   "mercury_launches_through_port": 37882,
+   "mercury_launch_USD_through_port": 1988805000000,
+   "tug_input_GWh_t_landed": {
+    "mercury_sep": 2.7939164078422487,
+    "bulk_sep": 5.516792229911123
+   },
+   "express_heat_kW": 168.4535659740101,
+   "express_radiator_one_face_m2": 260.70072128552204,
+   "express_array_m2": 1507.9423416412983,
+   "pure_route_trade": {
+    "express": {
+     "1000": {
+      "packets": 250,
+      "launches": 1500,
+      "launch_USD": 78750000000
+     },
+     "10000": {
+      "packets": 2497,
+      "launches": 14982,
+      "launch_USD": 786555000000
+     },
+     "100000": {
+      "packets": 24965,
+      "launches": 149790,
+      "launch_USD": 7863975000000
+     }
+    },
+    "bulk": {
+     "1000": {
+      "packets": 365,
+      "launches": 365,
+      "launch_USD": 19162500000
+     },
+     "10000": {
+      "packets": 3642,
+      "launches": 3642,
+      "launch_USD": 191205000000
+     },
+     "100000": {
+      "packets": 36414,
+      "launches": 36414,
+      "launch_USD": 1911735000000
+     }
+    }
+   }
+  },
+  "CAUTIOUS": {
+   "rows": 475,
+   "total_flights": 565391,
+   "stranded_moon_ships": 5688,
+   "peak_year": 2085,
+   "at_port": null,
+   "mercury_launches_through_port": null,
+   "mercury_launch_USD_through_port": null,
+   "tug_input_GWh_t_landed": {
+    "mercury_sep": 2.7939164078422487,
+    "bulk_sep": 5.516792229911123
+   },
+   "express_heat_kW": 112.30237731600673,
+   "express_radiator_one_face_m2": 173.80048085701466,
+   "express_array_m2": 1005.294894427532,
+   "pure_route_trade": {
+    "express": {
+     "1000": {
+      "packets": 375,
+      "launches": 2625,
+      "launch_USD": 236250000000
+     },
+     "10000": {
+      "packets": 3745,
+      "launches": 26215,
+      "launch_USD": 2359350000000
+     },
+     "100000": {
+      "packets": 37447,
+      "launches": 262129,
+      "launch_USD": 23591610000000
+     }
+    },
+    "bulk": {
+     "1000": {
+      "packets": 547,
+      "launches": 547,
+      "launch_USD": 49230000000
+     },
+     "10000": {
+      "packets": 5463,
+      "launches": 5463,
+      "launch_USD": 491670000000
+     },
+     "100000": {
+      "packets": 54621,
+      "launches": 54621,
+      "launch_USD": 4915890000000
+     }
+    }
+   }
+  }
+ }
+}

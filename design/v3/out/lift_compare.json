@@ -1,0 +1,312 @@
+{
+  "illustrative_chromosphere": {
+    "n_e_m3": 1e+16,
+    "ordinary_mode_cutoff_Hz": 897866281.1334231
+  },
+  "criswell_secondary_UNVERIFIED": {
+    "mdot_kg_s": 205972570791188.2,
+    "binding_only_minimum_W": 3.92915372183e+25,
+    "binding_only_minimum_fraction_Lsun": 0.10264246922230931
+  },
+  "caplan_reference_target": {
+    "mdot_kg_s": 1000000000000.0,
+    "central_linear_extrapolation_sunlight_W": 2.40588479865741e+25,
+    "central_required_open_area_m2": 1.2435198876450465e+21,
+    "central_required_open_area_over_full_shell": 168.97151356421378
+  },
+  "illustrative_collector_tile": {
+    "area_m2": 1000000.0,
+    "array_only_mass_kg": 2253333.3333333335,
+    "emitted_RF_W": 1063411301.1004497,
+    "reference_tile_count": 117546239983.19962,
+    "mean_target_RF_W_m2_in_first_null": 5.65339735903171e-07,
+    "tiles_per_footprint_for_central_flux": 3422256689.4888353
+  },
+  "reference_sunlight_W": 1e+21,
+  "binding_J_kg": 190761017680.0345,
+  "work_J_kg": 270761017680.0345,
+  "cases": {
+    "photospheric_mirror": {
+      "power_form": "reflected sunlight",
+      "eta_chain": 0.765,
+      "eta_delivered": 6e-06,
+      "eta_sunlight": 4.59e-06,
+      "v_inf_m_s": 0,
+      "specific_work_J_kg": 190761017680.0345,
+      "mdot_at_reference_kg_s": 24061.519779155595,
+      "status": "local v2 upper case, binding only"
+    },
+    "coronal_thermal_wind": {
+      "power_form": "heat in open field",
+      "eta_chain": null,
+      "eta_delivered": 0.7257919511921287,
+      "eta_sunlight": null,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": null,
+      "status": "UNVERIFIED absorber-independent scenario",
+      "mdot_at_reference_absorbed_heat_kg_s": 2680562945.9179254
+    },
+    "radio_free_free": {
+      "power_form": "200 MHz radio",
+      "eta_chain": 0.1,
+      "eta_delivered": 0.11254113988796599,
+      "eta_sunlight": 0.0112541139887966,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": 41564749.92310705,
+      "status": "UNVERIFIED scenario",
+      "tau": 0.16848939905428417,
+      "absorbed": 0.1550597794631296,
+      "plasma_Hz": 89786628.1133423,
+      "incident_RF_W_m2": 1934.7376930284784
+    },
+    "laser_free_free": {
+      "power_form": "1.06 micron laser",
+      "eta_chain": 0.04000000000000001,
+      "eta_delivered": 6.080806437704747e-14,
+      "eta_sunlight": 2.432322575081899e-15,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": 8.983281995033124e-06,
+      "status": "free-free channel only, fixed-state proxy",
+      "tau": 8.378167362860869e-14
+    },
+    "electron_cyclotron": {
+      "power_form": "resonant RF",
+      "eta_chain": 0.1,
+      "eta_delivered": null,
+      "eta_sunlight": null,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": null,
+      "status": "UNVERIFIED mode access/absorption",
+      "central_thermalization_eta_delivered_ceiling": 0.7257919511921287,
+      "central_thermalization_eta_sunlight_ceiling": 0.07257919511921287
+    },
+    "ion_cyclotron": {
+      "power_form": "locally launched plasma waves",
+      "eta_chain": null,
+      "eta_delivered": null,
+      "eta_sunlight": null,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": null,
+      "status": "UNVERIFIED launcher and damping",
+      "central_thermalization_eta_delivered_ceiling": 0.7257919511921287
+    },
+    "huff_n_puff": {
+      "power_form": "pulsed electrical",
+      "eta_chain": 0.25,
+      "eta_delivered": null,
+      "eta_sunlight": null,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": null,
+      "status": "UNVERIFIED coupling, no point estimate",
+      "steady_external_energy_eta_delivered_ceiling": 1,
+      "steady_external_energy_eta_sunlight_ceiling": 0.25
+    },
+    "ring_or_pinch": {
+      "power_form": "electrical",
+      "eta_chain": 0.25,
+      "eta_delivered": null,
+      "eta_sunlight": null,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": null,
+      "status": "UNVERIFIED coupling, no point estimate",
+      "steady_external_energy_eta_delivered_ceiling": 1,
+      "steady_external_energy_eta_sunlight_ceiling": 0.25
+    },
+    "direct_electric_ceiling": {
+      "power_form": "electrical",
+      "eta_chain": 0.25,
+      "eta_delivered": 1,
+      "eta_sunlight": 0.25,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": 923323461.1912696,
+      "status": "energy ceiling, quasi-neutral coupling unknown"
+    },
+    "matloff_photospheric_scenario_D": {
+      "power_form": "collimated laser/maser",
+      "eta_chain": 0.04000000000000001,
+      "eta_delivered": 0.009852166511950512,
+      "eta_sunlight": 0.00039408666047802056,
+      "v_inf_m_s": 0,
+      "specific_work_J_kg": 190761017680.0345,
+      "mdot_at_reference_kg_s": 2065865.7899331737,
+      "status": "inferred published scenario with arithmetic errors, binding only",
+      "published_delivered_W": 6.1e+25,
+      "inferred_published_mdot_kg_s": 3150445329648.0894
+    },
+    "svoronos_lift": {
+      "power_form": "unspecified in accessible text",
+      "eta_chain": null,
+      "eta_delivered": null,
+      "eta_sunlight": null,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": null,
+      "status": "UNVERIFIED lift coupling"
+    },
+    "caplan_ceiling": {
+      "power_form": "ideal delivered energy",
+      "eta_chain": 1,
+      "eta_delivered": 1,
+      "eta_sunlight": 1,
+      "v_inf_m_s": 0,
+      "specific_work_J_kg": 190761017680.0345,
+      "mdot_at_reference_kg_s": 5242161171.929323,
+      "status": "binding-only idealization"
+    },
+    "shkadov": {
+      "power_form": "redirected photons",
+      "eta_chain": null,
+      "eta_delivered": 0,
+      "eta_sunlight": 0,
+      "v_inf_m_s": 0,
+      "specific_work_J_kg": 190761017680.0345,
+      "mdot_at_reference_kg_s": 0,
+      "status": "zero induced lift",
+      "photon_momentum_reference_N": 3335640951981.5205
+    }
+  },
+  "columns": {
+    "low": {
+      "n_e_m3": 50000000000000.0,
+      "temperature_K": 1500000.0,
+      "absorption_depth_m": 30000000.0,
+      "conduction_length_m": 50000000.0,
+      "supply_speed_m_s": 2000.0,
+      "heat_W_m2": 150,
+      "radiation_W_m2": 0.75,
+      "conduction_W_m2": 236.2007966255207,
+      "wind_W_m2": 0,
+      "supply_kg_m2_s": 1.6726219259499998e-10,
+      "heat_to_lift": 0.0,
+      "rtv_static_apex_K": 657419.9581225057
+    },
+    "central": {
+      "n_e_m3": 100000000000000.0,
+      "temperature_K": 1200000.0,
+      "absorption_depth_m": 50000000.0,
+      "conduction_length_m": 70000000.0,
+      "supply_speed_m_s": 5000.0,
+      "heat_W_m2": 300,
+      "radiation_W_m2": 5.0,
+      "conduction_W_m2": 77.26241464236139,
+      "wind_W_m2": 217.7375853576386,
+      "supply_kg_m2_s": 8.36310962975e-10,
+      "heat_to_lift": 0.7257919511921287,
+      "rtv_static_apex_K": 860185.7106640488
+    },
+    "high": {
+      "n_e_m3": 170000000000000.0,
+      "temperature_K": 1000000.0,
+      "absorption_depth_m": 70000000.0,
+      "conduction_length_m": 100000000.0,
+      "supply_speed_m_s": 8000.0,
+      "heat_W_m2": 450,
+      "radiation_W_m2": 20.23,
+      "conduction_W_m2": 28.57142857142857,
+      "wind_W_m2": 401.1985714285714,
+      "supply_kg_m2_s": 2.274765819292e-09,
+      "heat_to_lift": 0.891552380952381,
+      "rtv_static_apex_K": 1088049.7886222932
+    }
+  },
+  "radio_cases": {
+    "low": {
+      "power_form": "200 MHz radio",
+      "eta_chain": 0.1,
+      "eta_delivered": 0.0,
+      "eta_sunlight": 0.0,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": 0.0,
+      "status": "UNVERIFIED scenario",
+      "tau": 0.018084180003591535,
+      "absorbed": 0.01792164248109771,
+      "plasma_Hz": 63488733.59881905,
+      "incident_RF_W_m2": 8369.768572172323
+    },
+    "central": {
+      "power_form": "200 MHz radio",
+      "eta_chain": 0.1,
+      "eta_delivered": 0.11254113988796599,
+      "eta_sunlight": 0.0112541139887966,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": 41564749.92310705,
+      "status": "UNVERIFIED scenario",
+      "tau": 0.16848939905428417,
+      "absorbed": 0.1550597794631296,
+      "plasma_Hz": 89786628.1133423,
+      "incident_RF_W_m2": 1934.7376930284784
+    },
+    "high": {
+      "power_form": "200 MHz radio",
+      "eta_chain": 0.1,
+      "eta_delivered": 0.5276682077939943,
+      "eta_sunlight": 0.052766820779399426,
+      "v_inf_m_s": 400000.0,
+      "specific_work_J_kg": 270761017680.0345,
+      "mdot_at_reference_kg_s": 194883374.39237794,
+      "status": "UNVERIFIED scenario",
+      "tau": 0.8961285801631145,
+      "absorbed": 0.5918532876669842,
+      "plasma_Hz": 117067440.39030737,
+      "incident_RF_W_m2": 760.3235622359164
+    }
+  },
+  "fields": [
+    {
+      "B_T": 0.0001,
+      "electron_Hz": 2799248.983422872,
+      "proton_Hz": 1524.5186437610828,
+      "loop_ampere_turns": 121796503316.01587
+    },
+    {
+      "B_T": 0.001,
+      "electron_Hz": 27992489.83422872,
+      "proton_Hz": 15245.186437610828,
+      "loop_ampere_turns": 1217965033160.1587
+    },
+    {
+      "B_T": 0.01,
+      "electron_Hz": 279924898.3422872,
+      "proton_Hz": 152451.86437610828,
+      "loop_ampere_turns": 12179650331601.588
+    }
+  ],
+  "rf_beam": {
+    "frequency_Hz": 200000000.0,
+    "wavelength_m": 1.49896229,
+    "aperture_m": 5000.0,
+    "first_null_radius_m": 21885976.92393496,
+    "first_null_diameter_m": 43771953.84786992
+  },
+  "laser_beam": {
+    "frequency_Hz": 282823073584905.6,
+    "wavelength_m": 1.0600000000000002e-06,
+    "aperture_m": 1,
+    "first_null_radius_m": 77383.98655569601,
+    "first_null_diameter_m": 154767.97311139203
+  },
+  "deposition_height_m": 69570000.0,
+  "solar_flux_W_m2": 8507.290408803598,
+  "pv_array_areal_density_kg_m2": 2.2533333333333334,
+  "pv_output_W_m2": 2126.8226022008994,
+  "emitted_RF_W_m2": 1063.4113011004497,
+  "incident_target_RF_per_collector_m2_W": 850.7290408803598,
+  "central_illuminated_area_at_reference_m2": 5.1686593154376536e+16,
+  "reference_collector_area_m2": 1.1754623998319962e+17,
+  "central_supply_if_all_surface_open_kg_s": 6154702013.246605,
+  "direct_electric_proton_equivalent_V": 2826.659715623847,
+  "direct_electric_proton_equivalent_A_per_kg_s": 95788331.43000986,
+  "wind_reference_kg_s": 1000000000.0,
+  "wind_reference_work_W": 2.707610176800345e+20,
+  "solar_binding_only_limit_kg_s": 2006699296614545.2
+}

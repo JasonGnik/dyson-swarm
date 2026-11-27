@@ -1,0 +1,504 @@
+{
+  "status": "conditional local 10 kW service block; load electronics are a customer allowance",
+  "parts": [
+    {
+      "name": "isolated DC board",
+      "material": "Si and Al enclosure",
+      "dimensions": "0.12 x 0.08 x 0.025",
+      "count": 2809,
+      "unit_mass_kg": 0.13,
+      "total_kg": 365.17,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "bypass and disconnect",
+      "material": "ceramic and Cu",
+      "dimensions": "0.06 x 0.03 x 0.02",
+      "count": 5618,
+      "unit_mass_kg": 0.025,
+      "total_kg": 140.45000000000002,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "DC loom and plug",
+      "material": "Cu polyimide",
+      "dimensions": "1.0 x 0.012 x 0.008",
+      "count": 5618,
+      "unit_mass_kg": 0.055,
+      "total_kg": 308.99,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "edge frame",
+      "material": "thin wall Al",
+      "dimensions": "1 x 0.025 x 0.018",
+      "count": 11236,
+      "unit_mass_kg": 0.065,
+      "total_kg": 730.34,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "temperature coupon",
+      "material": "Pt alumina",
+      "dimensions": "0.025 x 0.015 x 0.005",
+      "count": 5618,
+      "unit_mass_kg": 0.004,
+      "total_kg": 22.472,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "rear radiator skin",
+      "material": "coated Al",
+      "dimensions": "1 x 1 x 0.0004",
+      "count": 2809,
+      "unit_mass_kg": 1.08,
+      "total_kg": 3033.7200000000003,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "PV submodule",
+      "material": "InGaAs on thinned carrier silica cover and contacts",
+      "dimensions": "0.25 x 0.25 x 0.0015",
+      "count": 44944,
+      "unit_mass_kg": 0.14,
+      "total_kg": 6292.160000000001,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "spreader bond pad",
+      "material": "graphite and adhesive",
+      "dimensions": "0.25 x 0.25 x 0.0005",
+      "count": 44944,
+      "unit_mass_kg": 0.05,
+      "total_kg": 2247.2000000000003,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "passive emissivity louver cassette",
+      "material": "Al blades and bimetal hinges",
+      "dimensions": "1 x 1 x 0.025",
+      "count": 2809,
+      "unit_mass_kg": 0.65,
+      "total_kg": 1825.8500000000001,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "deployable hinge and strut",
+      "material": "Ti and CFRP",
+      "dimensions": "1 x 0.025 OD hollow",
+      "count": 5618,
+      "unit_mass_kg": 0.12,
+      "total_kg": 674.16,
+      "basis": "BEAM replicated receiver tile"
+    },
+    {
+      "name": "Forward terminal primary reflector assembly",
+      "material": "coated SiC sandwich",
+      "dimensions": "disc D5.0 x 0.08",
+      "count": 1,
+      "unit_mass_kg": 80,
+      "total_kg": 80,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal backplane sectors",
+      "material": "CFRP and Al honeycomb",
+      "dimensions": "60 degree sector R2.6 x 0.18",
+      "count": 6,
+      "unit_mass_kg": 7,
+      "total_kg": 42,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal terminal support yoke",
+      "material": "Al alloy box sections",
+      "dimensions": "5.4 x 0.35 x 0.25 hollow",
+      "count": 2,
+      "unit_mass_kg": 8,
+      "total_kg": 16,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal sealed conversion head",
+      "material": "rare-earth glass silica and Al enclosure",
+      "dimensions": "0.8 x 0.6 x 0.45",
+      "count": 1,
+      "unit_mass_kg": 82,
+      "total_kg": 82,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal DC isolation and instrumentation box",
+      "material": "SiC electronics Al and Cu",
+      "dimensions": "0.5 x 0.4 x 0.25",
+      "count": 1,
+      "unit_mass_kg": 12,
+      "total_kg": 12,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal liquid cold plate",
+      "material": "Al with working fluid",
+      "dimensions": "0.8 x 0.6 x 0.06",
+      "count": 1,
+      "unit_mass_kg": 12,
+      "total_kg": 12,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal quick disconnect line set",
+      "material": "steel and coolant",
+      "dimensions": "2.2 long x 0.035 OD",
+      "count": 2,
+      "unit_mass_kg": 2.5,
+      "total_kg": 5.0,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal instrument enclosure and passive cover",
+      "material": "Al and silica",
+      "dimensions": "0.45 x 0.3 x 0.2",
+      "count": 1,
+      "unit_mass_kg": 6,
+      "total_kg": 6,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal light baffle sectors",
+      "material": "blackened Al foil and ribs",
+      "dimensions": "60 degree sector R2.65 x 0.45",
+      "count": 6,
+      "unit_mass_kg": 2,
+      "total_kg": 12,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal power and data loom",
+      "material": "Cu polyimide",
+      "dimensions": "2.2 x 0.05 x 0.03",
+      "count": 2,
+      "unit_mass_kg": 2,
+      "total_kg": 4,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Forward terminal mounting feet",
+      "material": "Ti alloy",
+      "dimensions": "0.16 x 0.14 x 0.10",
+      "count": 4,
+      "unit_mass_kg": 1.5,
+      "total_kg": 6.0,
+      "basis": "BEAM packaged 40 kW rated terminal, operated at up to 10 kW"
+    },
+    {
+      "name": "Hub and pallet shell",
+      "material": "Al ribbed plate",
+      "dimensions": "3 \u00d7 3 \u00d7 1.6 m, 4 mm equivalent walls and ribs",
+      "count": 1,
+      "unit_mass_kg": 560,
+      "total_kg": 560,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Service grapple and docking ports",
+      "material": "Ti alloy",
+      "dimensions": "0.45 m OD \u00d7 0.28 m",
+      "count": 4,
+      "unit_mass_kg": 9,
+      "total_kg": 36,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Reaction wheel incl drive",
+      "material": "Fe rotor and Al case",
+      "dimensions": "OD 0.52 \u00d7 0.22 m; rotor 14 kg at mean R 0.20 m",
+      "count": 4,
+      "unit_mass_kg": 24,
+      "total_kg": 96,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Star tracker with baffle",
+      "material": "optics and electronics",
+      "dimensions": "0.18 \u00d7 0.18 \u00d7 0.28 m",
+      "count": 3,
+      "unit_mass_kg": 3.0,
+      "total_kg": 9.0,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Coarse sun heads",
+      "material": "Si and Al",
+      "dimensions": "45 \u00d7 45 \u00d7 25 mm",
+      "count": 8,
+      "unit_mass_kg": 0.12,
+      "total_kg": 0.96,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "IMU package",
+      "material": "ceramic PCB",
+      "dimensions": "0.12 \u00d7 0.12 \u00d7 0.1 m",
+      "count": 2,
+      "unit_mass_kg": 1.5,
+      "total_kg": 3.0,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Lockstep flight computer",
+      "material": "rad-tolerant PCB box",
+      "dimensions": "0.30 \u00d7 0.24 \u00d7 0.12 m",
+      "count": 3,
+      "unit_mass_kg": 4.5,
+      "total_kg": 13.5,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Dose monitor and array witness",
+      "material": "Si detectors",
+      "dimensions": "0.12 \u00d7 0.10 \u00d7 0.05 m",
+      "count": 4,
+      "unit_mass_kg": 0.7,
+      "total_kg": 2.8,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Optical data crosslink terminal",
+      "material": "optical glass Al and electronics",
+      "dimensions": "0.18 m aperture \u00d7 0.38 m barrel",
+      "count": 4,
+      "unit_mass_kg": 8.5,
+      "total_kg": 34.0,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Backup radio and patch",
+      "material": "Al and RF electronics",
+      "dimensions": "0.30 \u00d7 0.22 \u00d7 0.08 m",
+      "count": 2,
+      "unit_mass_kg": 2.8,
+      "total_kg": 5.6,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Clock, network switch and fibre",
+      "material": "PCB, silica fibre",
+      "dimensions": "0.22 \u00d7 0.16 \u00d7 0.08 m + 220 m jacketed fibre",
+      "count": 2,
+      "unit_mass_kg": 3.2,
+      "total_kg": 6.4,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Avionics vault and MLI",
+      "material": "Al-equivalent shielding",
+      "dimensions": "0.9 \u00d7 0.65 \u00d7 0.4 m, 5 mm Al plus mounting",
+      "count": 1,
+      "unit_mass_kg": 38,
+      "total_kg": 38,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Ion thruster with neutralizer",
+      "material": "ceramic Mo grid assembly",
+      "dimensions": "0.40 m OD \u00d7 0.52 m",
+      "count": 12,
+      "unit_mass_kg": 15,
+      "total_kg": 180,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Thruster gimbals",
+      "material": "Ti alloy",
+      "dimensions": "0.50 \u00d7 0.50 \u00d7 0.19 m",
+      "count": 12,
+      "unit_mass_kg": 6,
+      "total_kg": 72,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Propulsion processing unit",
+      "material": "electronics and magnetics",
+      "dimensions": "0.55 \u00d7 0.32 \u00d7 0.18 m",
+      "count": 12,
+      "unit_mass_kg": 18,
+      "total_kg": 216,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Flow regulator and isolation",
+      "material": "steel manifold, metal bellows",
+      "dimensions": "0.27 \u00d7 0.18 \u00d7 0.12 m",
+      "count": 12,
+      "unit_mass_kg": 3,
+      "total_kg": 36,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Xenon tanks",
+      "material": "CFRP overwrapped Al liner",
+      "dimensions": "sphere ID 1.18 m, 14 mm wrap, 2 mm liner + 9 kg bosses, 12 MPa",
+      "count": 8,
+      "unit_mass_kg": 127.54498285426338,
+      "total_kg": 1020.359862834107,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Bay instrumentation and data drop",
+      "material": "sensor PCB and wires",
+      "dimensions": "0.12 \u00d7 0.1 \u00d7 0.05 m + 18 m cable",
+      "count": 50,
+      "unit_mass_kg": 1.6,
+      "total_kg": 80.0,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "Loaded xenon",
+      "material": "Xe",
+      "dimensions": "8 spherical tanks, ID 1.18 m each; inlet state to be qualified",
+      "count": 8,
+      "unit_mass_kg": 857.2037397775193,
+      "total_kg": 6857.629918220155,
+      "basis": "COL flight bus component, identical installed package"
+    },
+    {
+      "name": "orthogonal backing chords",
+      "material": "Al square tube",
+      "dimensions": "53 m, 120 mm square, 3 mm wall (assembled segments)",
+      "count": 24,
+      "unit_mass_kg": 200.91239999999985,
+      "total_kg": 4821.897599999997,
+      "basis": "beam volume, assumed density 2700 kg/m3"
+    },
+    {
+      "name": "panel hinge and node fittings",
+      "material": "Al and Ti",
+      "dimensions": "0.22 \u00d7 0.22 \u00d7 0.14 m envelope",
+      "count": 144,
+      "unit_mass_kg": 2.0,
+      "total_kg": 288.0,
+      "basis": "ASSUMPTION joint allowance"
+    },
+    {
+      "name": "deployable solar shade",
+      "material": "aluminized polyimide",
+      "dimensions": "55 \u00d7 8 m \u00d7 50 \u00b5m equivalent",
+      "count": 1,
+      "unit_mass_kg": 31.240000000000002,
+      "total_kg": 31.240000000000002,
+      "basis": "ASSUMPTION effective density 1420 kg/m3"
+    },
+    {
+      "name": "shade perimeter booms",
+      "material": "carbon composite",
+      "dimensions": "55 m long, 80 mm OD, 2 mm wall",
+      "count": 2,
+      "unit_mass_kg": 43.12778394848071,
+      "total_kg": 86.25556789696142,
+      "basis": "ASSUMPTION density 1600 kg/m3"
+    },
+    {
+      "name": "hotel PV blanket modules",
+      "material": "covered III-V on polyimide",
+      "dimensions": "2 \u00d7 5 \u00d7 0.004 m tray",
+      "count": 20,
+      "unit_mass_kg": 18.0,
+      "total_kg": 360.0,
+      "basis": "ASSUMPTION 1.8 kg/m2 including mounting, 18% bus efficiency"
+    },
+    {
+      "name": "isolated hotel power converters",
+      "material": "SiC, Al, Cu",
+      "dimensions": "0.6 \u00d7 0.5 \u00d7 0.3 m, 15 kW each",
+      "count": 4,
+      "unit_mass_kg": 22.0,
+      "total_kg": 88.0,
+      "basis": "ASSUMPTION packaged"
+    },
+    {
+      "name": "service power harness",
+      "material": "Cu and polyimide",
+      "dimensions": "0.035 m OD \u00d7 24 m branches",
+      "count": 12,
+      "unit_mass_kg": 5.0,
+      "total_kg": 60.0,
+      "basis": "ASSUMPTION packaged"
+    },
+    {
+      "name": "compute load interface drawers",
+      "material": "Si boards on Al cold plates",
+      "dimensions": "0.50 \u00d7 0.40 \u00d7 0.15 m, 1 kW electrical acceptance",
+      "count": 10,
+      "unit_mass_kg": 15.0,
+      "total_kg": 150.0,
+      "basis": "ASSUMPTION user mass allowance; processor design external"
+    },
+    {
+      "name": "auxiliary radiator",
+      "material": "coated Al fluid panel",
+      "dimensions": "2 \u00d7 2 \u00d7 0.03 m",
+      "count": 16,
+      "unit_mass_kg": 24.0,
+      "total_kg": 384.0,
+      "basis": "BEAM gateway panel mass and dimensions"
+    },
+    {
+      "name": "pumped loop module",
+      "material": "Al exchanger, steel pump, fluid",
+      "dimensions": "0.8 \u00d7 0.5 \u00d7 0.4 m, duty/standby",
+      "count": 2,
+      "unit_mass_kg": 30.0,
+      "total_kg": 60.0,
+      "basis": "ASSUMPTION packaged, 1 kW combined electrical allowance"
+    },
+    {
+      "name": "transfer pipes and coolant",
+      "material": "Al plus water equivalent",
+      "dimensions": "20 m \u00d7 25 mm OD insulated",
+      "count": 8,
+      "unit_mass_kg": 12.0,
+      "total_kg": 96.0,
+      "basis": "ASSUMPTION installed"
+    },
+    {
+      "name": "hotel battery",
+      "material": "lithium-ion modules in Al",
+      "dimensions": "0.50 \u00d7 0.40 \u00d7 0.26 m, 5 kWh",
+      "count": 4,
+      "unit_mass_kg": 50.0,
+      "total_kg": 200.0,
+      "basis": "ASSUMPTION 100 Wh/kg installed"
+    }
+  ],
+  "projected_receiver_side_m": 53,
+  "tiles": 2809,
+  "receiver_mass_kg": 15640.512,
+  "other_hardware_kg": 16169.642948951221,
+  "wet_mass_kg": 31810.15494895122,
+  "allowed_bounding_diameter_m": 80,
+  "dark_survival_h_at_2400W": 6.666666666666667,
+  "outer_edge_bare_hotel_PV_W": 55457.21226200625,
+  "aux_and_compute_heat_W": 32700.0,
+  "paired_host_control_bounds": [
+    {
+      "r_AU": 0.82,
+      "conservative_dv_m_s_yr": 259.2695959827381,
+      "EP_electric_W": 10116.562306667356
+    },
+    {
+      "r_AU": 0.8799999999999999,
+      "conservative_dv_m_s_yr": 234.0884216305014,
+      "EP_electric_W": 9134.006221277314
+    },
+    {
+      "r_AU": 0.94,
+      "conservative_dv_m_s_yr": 456.4003578651811,
+      "EP_electric_W": 17808.500220117563
+    }
+  ],
+  "conservative_five_year_xenon_use_kg": 2820.656014472209,
+  "usable_xenon_kg": 6514.748422309147,
+  "two_face_radiator_capacity_W": 39900.21070942585,
+  "component_mass_sum_residual_kg": 0.0,
+  "supply_boundary": "External customer/industrial cargo separate from collector-only growth; dry dynamic and thermal interfaces unqualified."
+}

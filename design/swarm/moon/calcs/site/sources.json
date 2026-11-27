@@ -1,0 +1,18 @@
+{
+  "fine": {
+    "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Site01_final_adj_5mpp_surf.tif",
+    "sha256": "3ba7b97cb00a2bcf21189c3aeb535f65afc21207154ab9f0d43c5bdc1f7e747e"
+  },
+  "coarse": {
+    "url": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_75s_240m.img",
+    "sha256": "d031efe2611b17dfbf3c158f5e15dc04cd5719349dcbf6384bb21fd97697c490"
+  },
+  "sun": {
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%2710%27&CENTER=%27coord%40301%27&SITE_COORD=%27222.8524%2C-89.4399%2C0%27&COORD_TYPE=%27GEODETIC%27&START_TIME=%272035-01-01%27&STOP_TIME=%272036-01-01%27&STEP_SIZE=%271+h%27&QUANTITIES=%274%27&CSV_FORMAT=%27YES%27&APPARENT=%27AIRLESS%27",
+    "sha256": "7ee90f16f21670018544463a7f384db33c68fa7db00907ff7bf5470b8ea5ffb9"
+  },
+  "earth": {
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27399%27&CENTER=%27coord%40301%27&SITE_COORD=%27222.8524%2C-89.4399%2C0%27&COORD_TYPE=%27GEODETIC%27&START_TIME=%272035-01-01%27&STOP_TIME=%272036-01-01%27&STEP_SIZE=%271+h%27&QUANTITIES=%274%2C13%27&CSV_FORMAT=%27YES%27&APPARENT=%27AIRLESS%27",
+    "sha256": "892e1d5b83f639cc7249aec0666b05aeab8a731ac4b3ff4bb776f9a41a4f689f"
+  }
+}

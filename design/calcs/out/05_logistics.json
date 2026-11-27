@@ -1,0 +1,98 @@
+{
+  "statite_segment_mass": {
+    "value": 1934.2460971590633,
+    "unit": "kilogram"
+  },
+  "cap_film_mass": {
+    "value": 7.886025538101513e+19,
+    "unit": "kilogram"
+  },
+  "earth_shade_mass": {
+    "value": 208011353551.62866,
+    "unit": "kilogram"
+  },
+  "combined_finished_mass": {
+    "value": 7.886025558902648e+19,
+    "unit": "kilogram"
+  },
+  "first_pass_cap_ore_mass": {
+    "value": 7.886025538101513e+20,
+    "unit": "kilogram"
+  },
+  "finished_mass_fraction_of_mercury": 0.00023889084120149793,
+  "derated_lunar_payload_allowance": {
+    "value": 75000.0,
+    "unit": "kilogram"
+  },
+  "derated_lunar_payload_flights": 2,
+  "lunar_driver": {
+    "escape_speed": {
+      "value": 2.38,
+      "unit": "kilometer / second"
+    },
+    "kinetic": {
+      "value": 2.8322,
+      "unit": "megajoule / kilogram"
+    },
+    "electrical": {
+      "value": 3.5402499999999995,
+      "unit": "megajoule / kilogram"
+    }
+  },
+  "mercury_driver": {
+    "escape_speed": {
+      "value": 4.25,
+      "unit": "kilometer / second"
+    },
+    "kinetic": {
+      "value": 9.03125,
+      "unit": "megajoule / kilogram"
+    },
+    "electrical": {
+      "value": 11.2890625,
+      "unit": "megajoule / kilogram"
+    }
+  },
+  "earth_to_mercury": {
+    "departure": {
+      "value": 7.532899414994245,
+      "unit": "kilometer / second"
+    },
+    "arrival": {
+      "value": 9.611496499076239,
+      "unit": "kilometer / second"
+    },
+    "delta_v": {
+      "value": 17.144395914070483,
+      "unit": "kilometer / second"
+    },
+    "hohmann_coast": {
+      "value": 105.48340882134768,
+      "unit": "day"
+    },
+    "sep_mass_ratio": 1.790951929186226,
+    "sep_propellant_for_seed": {
+      "value": 79095.19291862259,
+      "unit": "kilogram"
+    }
+  },
+  "mercury_to_cap_radius_circular_parking": {
+    "departure": {
+      "value": 6.286532328519905,
+      "unit": "kilometer / second"
+    },
+    "arrival": {
+      "value": 5.436679040599891,
+      "unit": "kilometer / second"
+    },
+    "delta_v": {
+      "value": 11.723211369119795,
+      "unit": "kilometer / second"
+    },
+    "hohmann_coast": {
+      "value": 71.97729457246952,
+      "unit": "day"
+    }
+  },
+  "transfer_status": "ASSUMPTION: coplanar patched conics. Polar delivery, parking-to-statite transition and deployment energy are UNVERIFIED."
+}

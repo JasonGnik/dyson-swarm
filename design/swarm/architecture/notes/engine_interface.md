@@ -1,0 +1,44 @@
+# Engine interface, Round 3
+
+The passive mirror cap takes its propulsion power directly from the Sun. Keep the operating swarm-to-engine allocation at **0 W**. The large Alfvén-wave proposal has no operating date in either reference column. One optional science article would collect 250.03 MWh of light in a Julian year if every southern pass were served. The existing industrial generator has no optical head. Even a separately purchased BEAM package misses the direct-link requirement by orders of magnitude. [Engine decisions v2 and v3](../../../v3_STATUS.md) · [Machine-readable interface](../out/engine_interface.json)
+
+## Withdrawn v2 planning option
+
+The historical boundary was 2.1 × 10²³ W of wave power *injected at the base*, with platforms at 2–10 solar radii in the northern 5–30° annulus. Taking the budget literally gives **4.20 × 10²³ W electrical** for coupling 0.5 and **1.591 × 10²⁹ W electrical** for 1.32 × 10⁻⁶. The latter is already 416 solar luminosities at the antenna bus. The source's 4.1 × 10²³ W planning example used rounded inputs. At 30% receiver conversion the optical inputs are 1.40 × 10²⁴ and 5.303 × 10²⁹ W. The receiver conversion heat alone is 9.80 × 10²³ and 3.712 × 10²⁹ W. The json also gives cold-side heat if every watt uses R3a article hardware.
+
+| Electrical → basal | Optical propagation case | Industrial generators | Simultaneous heads | PV sunlight / L☉ | Transmitter kg | TX / Mercury mass | TX + generators / Mercury mass | Unbounded positive-flow inventory year |
+|---|---|---|---|---|---|---|---|---|
+| 0.5 | lossless propagation floor | 2.059e+19 | 1.647e+20 | 0.09929 | 1.163e+23 | 0.3523 | 0.4376 | 3387 |
+| 0.5 | extended receivers, assumed 85 percent interception | 2.422e+19 | 1.938e+20 | 0.1168 | 1.368e+23 | 0.4144 | 0.5148 | 3393 |
+| 0.5 | fixed 16.09 m2 receiver per independent footprint, ideal diffraction upper | 6.989e+26 | 5.591e+27 | 3.371e+06 | 3.947e+30 | 1.196e+07 | 1.486e+07 | — |
+| 1.32e-06 | lossless propagation floor | 7.799e+24 | 6.239e+25 | 3.761e+04 | 4.405e+28 | 1.334e+05 | 1.658e+05 | — |
+| 1.32e-06 | extended receivers, assumed 85 percent interception | 9.175e+24 | 7.34e+25 | 4.425e+04 | 5.182e+28 | 1.57e+05 | 1.95e+05 | — |
+| 1.32e-06 | fixed 16.09 m2 receiver per independent footprint, ideal diffraction upper | 2.647e+32 | 2.118e+33 | 1.277e+12 | 1.495e+36 | 4.53e+12 | 5.627e+12 | — |
+
+The quoted stellar shares count light incident on generating PV. With the localized generator’s trim vanes also intercepted, the 85% propagation cases require 0.1272 and 4.818e+04 L☉ of total exposed sunlight. All rows assume empty compute bays, 8 sources per regulated generator, 20.83 kW DC and 8.50 kW exiting each 5 m pupil. The 1064 nm *optical* route sizes these rows. Microwave transmission at 5.8 GHz has roughly 48,600 times the diffraction angle at equal apertures and cannot feed this optical receiver without a replacement front end. The current-grade and localized generator masses are separate in JSON. Transmitter masses include the cabinet, 5.4 m envelope, mechanisms, power electronics, coolant, radiators and brackets. Multiple packages require new deck and radiator support. No allowance for those structures, receiver platforms, raw mining, spare parts, or losses in relay craft appears in the mass floor.
+
+An ideal pupil needs a circular receiver 62.1 km across per footprint for the 85% column. The article's own face is only 4.53 m across. At 11 kW/m² the bright face area in the two high-power options is 1.27e+20 and 4.82e+25 m². The first already exceeds the whole spherical 5–30° north annulus at 6 R☉ by a factor of 8.93. Placing additional receivers behind the first surface changes shadowing and the accessible flux-tube footprint.
+
+The engine calculation needs 1493 times its favorable open-flux area. R3a predicts only 3.95 × 10⁻⁷ optical-to-basal conversion where break-even requires 0.70–1.76%. The modeled actuator gives 5.1 × 10⁻¹⁴ to 1.3 × 10⁻¹³ N per intercepted sunlight watt alongside 2.41 × 10⁻⁹ N/W for the historical photon cap. Northern exhaust would push south. Positive north recoil requires southern exhaust. The R3a single-pass calculation has no verified nonzero lower bound. [Actuator results](../../../engine/alfven_antenna/out/results.json) · [Engine review](../../../engine/alfven_antenna/REPORT.md)
+
+For 0.5 coupling and assumed 85% extended interception the bounded calendar never supplies the generator inventory. Removing land and ore limits gives year 3393 for generator-equivalent inventory in the positive-flow case and 2440 with energy-negative rapid growth. Both schedules build compute customers. Neither funds conversion to an optical field. For the R3a coupling even perfect propagation exceeds the luminosity budget. [Annual calendar and definitions](../out/capture_calendar.json)
+
+## Optional southern-pass article
+
+Use the 0.65 AU industrial source lane and a shaded lateral receiver on the 82° article orbit at 6 R☉. At quadrature the path is 0.6506 AU, the line of sight is 87.5° from the Sun on the receiver sky, and the solar angular radius is 9.59°. In the representative 160° colatitude geometry the entire line stays at least 20° off-axis. Across the southern window a choice of four equatorial sectors keeps the path outside the double cone throughout. The orbit itself comes within 8° of the pole. This link stays inside the 0.688 AU cap shell. The geometric one-pole duty of 0.16117 gives 28.52 kW orbit average. The corresponding bus energy is 75.01 MWh/yr. Occlusions, interruptions and hardware failures reduce that ceiling.
+
+For a circular pupil and small, centered receiver the ideal captured fraction is bounded by AₜAᵣ/(λR)² = 2.95e-08. The equivalent diffraction first-null radius is 25.3 km. BEAM's 0.1-receiver-radius centroid convention would mean 2.3e-12 rad here. It is an aperture-registration convention, with no flight demonstration at this scale. The power bound already assumes perfect centering. One full eight-head host supplies at most 2.003 mW. Reaching 176.98 kW would need at least **706,812,510 simultaneous heads**, 88,351,564 industrial generators and 4.99e+11 kg in source packages. That takes at least 2.08e+13 kWh/yr before coverage reserves. The nominal 2 mm·mrad industrial beam-quality case lowers capture to 8.4e-10 in the spot-width sensitivity. The commercial 1074 ± 6 nm band misses 1064 nm. A matched replacement has no qualification. JPL's flown 22 cm, 4 W DSOC instrument establishes a communications precedent. [BEAM source budget](../../beaming/out/beaming.json) · [IPG cabinet datasheet](https://cdn.ipgphotonics.com/4be8a158-00db-4fa5-ae1a-b01f00ee3212/IPG_YLS-U-ECO_DS_EN_LTR.pdf) · [JPL DSOC](https://www.jpl.nasa.gov/press-kits/psyche/dsoc/)
+
+## Receiver and shield
+
+The 16.09 m² face delivers 53.09 kW DC and produces 123.88 kW of conversion heat at full beam. R3a budgets 151.44 kW of total cold heat, 416.75 m² of radiator and 335,319 m² of shield for the entire electrode article. Its 27,019 t mass includes a 20 km spine and collectors. The nominal bare fluxes at 2, 6 and 10 R☉ are 15.7, 1.75, 0.629 MW/m². Treat the separately requested 4–100 MW/m² as an environmental stress envelope. For one radiating face, solar absorptance 0.16 and emissivity 0.85, T = (αF/εσ)¹ᐟ⁴.
+
+| Incident MW/m² | Shield equilibrium K | Solar W on exposed receiver | Allowed leak / incident, at 50 W/m² |
+|---|---|---|---|
+| 1.748 | 1552 | 2.813e+07 | 2.86e-05 |
+| 4 | 1909 | 6.436e+07 | 1.25e-05 |
+| 100 | 4268 | 1.609e+09 | 5e-07 |
+
+At the high endpoint, keeping the front at 1800 K would require effective absorptance ≤0.0051 at the same emissivity, before conduction and internal heat. R3a's passive face reaches 4268 K in the stated stress. There is no demonstrated full-band survival. A receiver needs measured spectral rejection, cold-side leakage, radiator sky view and a qualified peak-temperature duration. Parker's carbon-composite thermal protection provides a real shield precedent for a different flux and area. [R3a hardware bill](../../../engine/alfven_antenna/out/results.json) · [NASA Parker thermal protection](https://www.nasa.gov/solar-system/traveling-to-the-sun-why-wont-parker-solar-probe-melt/)
+
+If the science question accepts locally generated test light, an **enclosed lateral injection fixture** avoids the lane loss. With an assumed 75% enclosed throughput, 28 BEAM-equivalent packages occupy 19.77 t and draw 578.4 kW. Four generator-bus equivalents would need protected illumination and cooling. The separate source/transport heat is 401.4 kW, requiring 1105 m² at 300 K if that entire load uses a 50 W/m² environment and ε = 0.9. Source power is 817.1 MWh/year. The geometry provides an 8 m enclosed trial path on the off-axis host. Source spectrum, generator heat rejection, optical crosstalk and shield life remain open. This alternative changes the electrical supply boundary and has zero flight-service credit.

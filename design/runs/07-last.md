@@ -1,0 +1,7 @@
+Completed and ran [07_logistics.py](/workspace/dyson-swarm/design/calcs/07_logistics.py). Verified the [results JSON](/workspace/dyson-swarm/design/calcs/out/07_logistics.json) and [porkchop plot](/workspace/dyson-swarm/design/calcs/out/07_porkchop.png). Assumptions and subsystem interfaces are in the [design note](/workspace/dyson-swarm/design/notes/07_logistics.md). The checkout has no Git metadata for a local commit.
+
+- **Earth to Mercury:** Hohmann reference takes **105.5 days**. The minimum-Δv point on the modeled Lambert grid takes **84 days**, with **92.3 km²/s²** departure C3 and **11.87 km/s** for Mercury capture and landing.
+- **Seed delivery:** Direct Starship exceeds the advertised tank capacity. The staged SEP sizing case delivers **100 t** with **12 cargo launches and 30 tanker flights**, and **10.95 years** of thrusting per tug under idealized orbital assumptions.
+- **Mercury launcher:** Escape requires **4.25 km/s** and **11.29 MJ/kg** electrical input. Delivering **5.59 million kg** in ten years averages **0.20 MW** and one **100 kg shot every 94 minutes**.
+- **Collector insertion:** Transfers from Mercury’s apsides to circular **0.39 AU** require **4.77–5.06 km/s** muzzle speed and **2.09–2.91 km/s** circularization. A separate **7°** plane change costs **5.82 km/s**.
+- **Sail delivery:** An ideal reflector at **0.01 kg/m²** gives **5.97 mm/s²** at 0.39 AU. First-order estimates are **249 days** to spiral out to 1 AU, **502 days** to lag by 30°, and **46 days** to raise inclination by 7°.

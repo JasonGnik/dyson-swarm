@@ -1,0 +1,37 @@
+{
+  "name": "surface_spreaders",
+  "role": "One four-pad set for one ground pallet, origin at underside of pallet feet. Trial bearing stress limit. Compacted bed, level shims and attachment remain open.",
+  "materials_density_assumptions_kg_m3": {
+    "alloy": 2700,
+    "oxide": 2600,
+    "steel": 7850,
+    "liner": 1200,
+    "lock": 2700,
+    "instrument": 1650,
+    "court": 0
+  },
+  "dimensions_note": "box L W H; rectangular tube L W H thickness; disc radius height; ring outer radius inner radius height",
+  "components": [
+    {
+      "part": "Separate bearing pad",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        250,
+        250,
+        25
+      ],
+      "material": "oxide",
+      "unit_kg": 4.0625,
+      "total_kg": 16.25,
+      "mercury_bulk_candidate": true
+    }
+  ],
+  "geometric_kg": 16.25,
+  "modeled_solids": 4,
+  "bounds_mm": [
+    3690.0,
+    2070.0,
+    25.0
+  ]
+}

@@ -1,0 +1,197 @@
+# Shared design inputs. Derived interfaces are calculated once and passed via JSON or common.py.
+constants:
+  L_sun_W: 3.828e+26          # IAU 2015 nominal solar luminosity
+  GM_sun_m3_s2: 1.32712440018e+20
+  AU_m: 1.495978707e+11
+  c_m_s: 299792458
+  sigma_SB: 5.670374419e-8
+  M_mercury_kg: 3.3011e+23
+  R_mercury_m: 2.4397e+6
+  GM_mercury_m3_s2: 2.2032e+13
+  a_mercury_AU: 0.387098
+  P_world_primary_TW: 21.14    # IEA 2025 total energy demand, 667 EJ per year
+  mercury_eccentricity: 0.2056
+targets:
+  phase1_delivered_W: 1.0e+12   # Useful compute load
+  phase2_fraction_Lsun: 0.01
+  phase3_fraction_Lsun: 1.0
+baseline:                     # Common collector and factory design allowances
+  orbit_radius_AU: 0.55        # Phase 2 radius
+  collector_areal_density_kg_m2: 0.29
+  collector_conversion_eff: 0.20  # Reference active-cell efficiency
+  collector_side_m: 50
+  seed_mass_kg: 1.0e+5
+  doubling_time_yr: 1.3862943611198906
+phase1:
+  architecture: Earth-built clusters in Earth-trailing heliocentric orbits with co-located compute
+  delivery_path: Earth launch to LEO, kick stage to Earth escape and heliocentric drift insertion, short wired DC buses to compute
+  orbit_radius_AU: 1.0
+  wired_efficiency: 0.97
+  illumination_availability: 0.95
+  bus_margin_factor: 0.95
+  compute_temperature_K: 350
+  compute_kg_per_kW: 1.0
+  net_payload_per_launch_kg: 50000
+  launches_per_year: 1000
+  surge_launches_per_year: 50000
+  production_years: 10
+  commissioning_years: 1
+  terrestrial_production_MJ_kg: 100
+  earth_launch_MJ_per_kg_delivered: 1000
+collector:
+  geometry:
+    film_um: 25
+    foil_um: 10
+    boom_diameter_m: 0.24
+    boom_wall_mm: 0.4
+    edge_diameter_m: 0.32
+    edge_wall_mm: 0.6
+    hub_width_m: 1
+    hub_depth_m: 0.5
+    vane_width_m: 2
+    vane_length_m: 2
+    vane_depth_mm: 1
+    strip_pitch_mm: 5
+  pv_aperture_fraction: 0.30
+  reference_temperature_K: 298.15
+  relative_temperature_slope_per_K: -0.0038
+  pv_absorptance: 0.90
+  mirror_absorptance: 0.12
+  pv_emissivity: 0.82
+  mirror_emissivity: 0.10
+  rear_emissivity: 0.85
+  cable_loss: 0.02
+  combiner_efficiency: 0.98
+  life_scenario_yr: 5
+  annual_pv_loss: 0.03
+  vane_reflectivity: 0.88
+  puncture_reserve: 0.02
+thermal:
+  radiator_emissivity: 0.90
+  radiator_kg_m2: 5
+  radiator_faces: 2
+  panel_temperature_K: 330
+  coolant_span_K: 10
+  coolant_cp_J_kg_K: 3500
+  coolant_density_kg_m3: 1000
+  pump_pressure_drop_Pa: 100000
+  pump_efficiency: 0.60
+  transport_kg_per_kW: 0.5
+  failed_loop_spare_fraction: 0.25
+mercury:
+  phase3_radius_AU: 0.55
+  near_full_fraction: 0.99
+  surface_pv_efficiency: 0.20
+  surface_illumination: 0.40
+  # Target mass recipe for locally substituted functional equivalents.
+  bulk_mass_fractions: {Al: 0.72, Si: 0.10, Fe: 0.03}
+  specialty_mass_fraction: 0.15
+  recovery: {Al: 0.70, Si: 0.80, Fe: 0.70}
+  specialty_fabrication_MJ_kg: 100
+  aperture_fabrication_kWh_m2: 0.10
+  accessible_crust_fraction: 0.50
+  oxygen_yield_kg_per_kg_ore: 0.20
+  excavation_kWh_kg_ore: 0.01
+  beneficiation_kWh_kg_ore: 0.05
+  reduction_kWh_kg_oxygen: 20
+  refining_kWh_kg_metal: {Al: 5, Si: 25, Fe: 3}
+manufacturing:
+  metzger_bootstrap_horizon_yr: 20
+  factory_mass_closure: 0.99
+  landed_factory_import_t_yr: 10
+  process_power_W_kg_factory: 3
+  factory_specific_energy_MJ_kg: 100
+  factory_throughput_per_yr: 0.50
+  collector_throughput_per_yr: 0.50
+  replication_capacity_share: 0.5
+  commissioning_years: 2
+  reference_pilot_collectors: 1000
+launcher:
+  electrical_efficiency: 0.80
+  shot_mass_kg: 100
+  illustrative_shots_per_track_per_min: 1
+  acceleration_g: [100, 1000]
+  net_payload_fraction: 0.80
+  # Endpoint capture by reusable solar-electric tugs. Sizing reserves only.
+  capture_specific_energy_MJ_kg: 50
+  capture_and_deployment_years: 2
+  earth_seed_campaign_years: 1
+  seed_earth_input_GJ_per_launch: 50000
+  seed_chemical_input_MJ_kg_propellant: 11
+  earth_payload_to_LEO_t: 100
+  injection_tank_t: 1600
+  injection_dry_t: 120
+  injection_isp_s: 375
+  burn_margin_km_s: 0.5
+  tanker_net_t: 80
+  leo_altitude_km: 300
+  mercury_parking_altitude_km: 200
+  sep_isp_s: 3100
+  sep_efficiency: 0.65
+  sep_tug_dry_t: 30
+  sep_power_kW: 500
+  lander_dry_t: 20
+  lander_isp_s: 365
+swarm_ops:
+  slot_pitch_sides: 7
+  position_error_sides_per_unit: 1
+  redundant_control_kg_per_unit: 10
+  relay_kg: 25
+  relays_per_group: 2
+  permanent_control_losses_per_unit_yr: 1.0e-9
+  lane_pitch_sides: 10
+  keep_out_sides: 5
+  reference_band_fraction: 0.01
+comparisons:
+  inner_orbit_AU: 0.25
+  hot_orbit_AU: 0.39
+  interior_orbit_AU: 0.29
+
+beam:
+  optical_exitance_kW_m2: 100
+  flight_data_terminal_kg: 25
+  optical_channel_limit: 1000000  # Screening threshold for marking comparisons as impractical.
+cost:
+  starship_flight_USD: [2000000, 3000000]  # Public mature-reuse cost aspiration, not a quote.
+  falcon9_flight_USD: 74000000             # 2026 published standard price.
+  falcon9_leo_kg: 22800                   # Maximum expendable LEO capability.
+  hardware_USD_per_aged_W: [1.1, 110]     # DOE utility PV comparator with 1x to 100x scenario multiplier.
+  hardware_USD_per_kg: [10, 1000]         # Engineering sensitivity for other payload hardware.
+mercury_power:
+  stage_step_yr: 0.25
+  horizon_yr: 500
+  orbital_bus_specific_power_W_kg: 400  # Includes collector, transmitter and orbital heat rejection.
+  rack_orbit_altitude_km: 500
+  rack_unit_kg: 1000              # Fabricated from packets assembled in orbit.
+  rack_center_spacing_m: 100
+  receiver_min_elevation_deg: 20
+  rack_solar_to_bus_efficiency: 0.20
+  laser_dc_to_optical: 0.50
+  receiver_optical_to_dc: 0.50
+  rack_insertion_isp_s: 320
+  rack_insertion_efficiency: 0.50
+  rack_package_payload_fraction: 0.80
+  rack_deployment_yr: 0.25
+  reflector_selected_g_m2: 6
+  reflector_recovery_fraction: 0.98
+  reflector_optical_intercept: 0.85
+  reflector_converter_efficiency: 0.40
+  reflector_radiator_K: 400
+  surface_hardware_kg_per_delivered_kW: 10  # Receivers, buffer and radiator mass provision.
+  power_build_share: 0.40
+  factory_build_share: 0.25
+  factory_life_yr: 20
+  surface_radiator_K: 400
+  minimum_surface_heat_fraction: 0.20
+  pilot_seed_launch_window_yr: 2
+  film_g_m2: [2, 6, 10]
+  reflector_recycling_horizon_yr: 50
+  film_support_multiplier: 2
+  converter_aperture_share: 0.01
+  reflector_reflectivity: 0.90
+  reflector_recipe: {Al: 0.05, Si: 0.0, Fe: 0.05}
+  power_hardware_throughput_share: 0.40
+  laser_wavelength_nm: 1064
+  laser_pupil_m: 1
+  laser_channel_W: 1000
+  surface_radiator_max_planet_fraction: 1.0

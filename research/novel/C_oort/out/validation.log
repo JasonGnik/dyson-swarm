@@ -1,0 +1,109 @@
+{
+  "ias15": [
+    {
+      "a_au": 1000.0,
+      "initial_e": 0.0,
+      "orbital_periods": 208.66981427604057,
+      "a_engine_over_solar_gravity": 0.0003,
+      "predicted_e_vector": [
+        0.3512731218919015,
+        0.07120658701194958,
+        0.0
+      ],
+      "ias15_e_vector": [
+        0.35120076354266594,
+        0.071158628008546,
+        4.033647252099648e-05
+      ],
+      "abs_vector_error": 9.572266046762435e-05
+    },
+    {
+      "a_au": 1000.0,
+      "initial_e": 0.75,
+      "orbital_periods": 208.66981427604057,
+      "a_engine_over_solar_gravity": 0.0003,
+      "predicted_e_vector": [
+        0.6810356692317903,
+        0.38451325944045944,
+        0.45272575220037325
+      ],
+      "ias15_e_vector": [
+        0.6809177675354894,
+        0.3844371291255543,
+        0.452924847186833
+      ],
+      "abs_vector_error": 0.00024358868707638321
+    }
+  ],
+  "stark_channel": {
+    "analytic_critical_a_over_r_stark": 0.4142135623730948,
+    "test_initial_a_au": [
+      4000.0,
+      4300.0
+    ],
+    "channel_open": [
+      false,
+      true
+    ],
+    "final_r_au": [
+      5300.890566701901,
+      3984159.931197739
+    ]
+  },
+  "kepler_flux": {
+    "kepler_exact": 0.0013205718261169134,
+    "kepler_backward_replicates": [
+      0.0013171187193914736,
+      0.0013316569483465329,
+      0.0013346558985333943,
+      0.0013206979477006383
+    ],
+    "relative_error": 0.004134990818449369
+  },
+  "circular_45au_planet_rings": {
+    "g_rad_per_myr": 1.704958346993718,
+    "precession_period_myr": 3.6852427030011996,
+    "alpha_e_max": {
+      "baseline": 0.21175178381350748,
+      "fastest": 1.0863787169562555,
+      "caplan": 9.206599296239455,
+      "stretch": 14.638492881020733,
+      "ceiling": 292.7698576204146
+    }
+  },
+  "analytic_tiers": {
+    "baseline": {
+      "r_stark_au": 16057.076887794881,
+      "delta_v_3myr_kms": 2.1774744000000004,
+      "omega_at_10000au_per_myr": 3.655358283462923
+    },
+    "fastest": {
+      "r_stark_au": 7089.072229078466,
+      "delta_v_3myr_kms": 11.171390400000002,
+      "omega_at_10000au_per_myr": 18.753577280374998
+    },
+    "caplan": {
+      "r_stark_au": 2435.17628071415,
+      "delta_v_3myr_kms": 94.67280000000001,
+      "omega_at_10000au_per_myr": 158.9286210201271
+    },
+    "stretch": {
+      "r_stark_au": 1931.2204109235693,
+      "delta_v_3myr_kms": 150.529752,
+      "omega_at_10000au_per_myr": 252.6965074220021
+    },
+    "ceiling": {
+      "r_stark_au": 431.8340118360178,
+      "delta_v_3myr_kms": 3010.59504,
+      "omega_at_10000au_per_myr": 5053.93014844004
+    }
+  },
+  "tide_at_z_10000au_m_s2": 8.491712351109173e-15,
+  "alpha_ecliptic_latitude_deg": -42.59432542807212,
+  "period_au_myr": {
+    "3000": 0.16431987066062587,
+    "10000": 1.000018886746179,
+    "100000": 31.623373853038945
+  },
+  "vcirc_10000au_kms": 0.2978469182967693
+}

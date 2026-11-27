@@ -1,0 +1,11 @@
+Completed the [technical note](/workspace/dyson-swarm/research/novel/B_planets/RESULT.md), [prior-art log](/workspace/dyson-swarm/research/novel/B_planets/prior_art.md), and [reproducible outputs](/workspace/dyson-swarm/research/novel/B_planets/out/tables.md). Both Python scripts ran successfully.
+
+- **Known — Δv invariant.** An isolated circular Earth orbit reaches \(e=0.01\) after **198.57 m/s** of in-plane solar Δv in the averaged model. [Namouni 2005](https://arxiv.org/abs/astro-ph/0503593)
+- **Partly known — braking echo.** Collinear braking exactly reverses isolated secular Stark evolution. Planetary precession leaves a residual at first order in thrust, even with zero net Δv.
+- **Likely new — eight-planet thrust map.** Neptune sets the strict limit in **956 of 1,000** grid cells. Uranus sets the other 44. [Map](/workspace/dyson-swarm/research/novel/B_planets/out/safe_map.png)
+- At **1 Myr**, the strict accelerate-and-brake limit is **2.32×10⁻¹² m/s²** toward Alpha Cen and **4.45×10⁻¹¹ m/s²** toward the ecliptic south pole.
+- Over **4.37 ly**, the baseline polar profile passes with max Δe **0.00648**. Aiming the same drive toward Alpha Cen gives Neptune **0.191** and Earth **0.00397**. The previous Earth-only check missed the limiting planet.
+- **Likely new — optimized thrust schedule.** The best schedule that passed both secular frequency models took **6.52 Myr**, versus **11.18 Myr** for the straight, throttled reference, a **1.71×** speedup. [Schedule](/workspace/dyson-swarm/research/novel/B_planets/out/control_robust.png)
+- **REBOUND validation.** At 80 kyr, Neptune’s peak Δe was **0.007991** in REBOUND versus **0.008008** in the secular model. The 4 kyr peak eccentricity excursions agreed within **3.1%** across the eight planets.
+- **Limits.** The faster 6.47 Myr schedule failed the alternate-frequency check. Two stronger 16 kyr stress runs failed timestep convergence. Global optimality and multi-Myr N-body validation remain open.
+- Project deliverables are confined to `B_planets`. Temporary source downloads used `/tmp`.

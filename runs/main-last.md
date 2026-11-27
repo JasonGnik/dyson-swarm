@@ -1,0 +1,3 @@
+Wrote [part1.md](/workspace/dyson-swarm/part1.md) with verified crate versions and repository activity, prior swarm research and simulators, a concrete scoring formula, and a three-stage build plan.
+
+The recommendation is to write the circular-orbit scorer in Rust, call it from Jason’s Python loop, and compare the agent against equal-budget random search and hill climbing. Research novelty remains unverified. Only `part1.md` was modified.

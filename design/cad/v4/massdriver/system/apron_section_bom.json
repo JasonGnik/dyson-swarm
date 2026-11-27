@@ -1,0 +1,133 @@
+{
+  "name": "apron_section",
+  "description": "Four by three tile pavement sample. Twelve tiles are a subset of the four exterior aprons.",
+  "accounting": {
+    "mass_kg": 590.4384,
+    "stock": "concept geometric mass at assumed density"
+  },
+  "part_counts": {
+    "Removable ceramic paver": 12
+  },
+  "dimensions_m": {
+    "Removable ceramic paver": [
+      0.496,
+      0.496,
+      0.08
+    ]
+  },
+  "bounds_mm": [
+    1996.0,
+    1496.0,
+    80.0
+  ],
+  "placements": [
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        0.0,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        0.0,
+        0.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        0.0,
+        1.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        0.5,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        0.5,
+        0.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        0.5,
+        1.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        1.0,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        1.0,
+        0.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        1.0,
+        1.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        1.5,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        1.5,
+        0.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Removable ceramic paver",
+      "center_xy_m": [
+        1.5,
+        1.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    }
+  ]
+}

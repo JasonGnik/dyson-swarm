@@ -1,0 +1,18 @@
+{
+  "paired_host_xenon_closure": true,
+  "thermal_layer_balance": true,
+  "hot_edge_pass": true,
+  "cap_bin_loading_within_trim": true,
+  "cap_bin_mean_below_400K": true,
+  "engine_feed_units_and_rest_mass_closure": true,
+  "unreachable_targets_visible": true,
+  "photon_benchmark": true,
+  "collector_and_service_mass_closure": true,
+  "scheduled_energy_residual_relative": -2.8253079805636435e-17,
+  "maximum_annual_orbit_error_probability_assumption": "conditional Gaussian control screen only",
+  "physical_failures": [
+    "Continuous freight, user plant supply and dense debris containment unqualified",
+    "RF full-open mass and area insufficient",
+    "Active station receivers exceed v3 supported mass"
+  ]
+}

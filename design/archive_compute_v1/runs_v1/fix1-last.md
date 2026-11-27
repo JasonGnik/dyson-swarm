@@ -1,0 +1,10 @@
+- Iteration 1 moved from 222 PASS, 21 FAIL, and 4 WARN to **255 PASS, 0 FAIL, 2 WARN, and 3 KNOWN_LIMIT**. [Results](/workspace/dyson-swarm/design/evals/results.md)
+- Enforced 250 m keep-out for all pairs. The reference band now holds 0.0071% nominal aperture, about 141× below Phase 2’s requirement.
+- Recomputed the near-range laser link with 230 independent filled pupils per site. Exitance, capture, and peak irradiance now use the same geometry.
+- Modeled Mercury’s orbital power bootstrap from 0.30 MW on the surface to 2.46 MW of beamed power around year 18.
+- Phase 2 reaches the 1% inventory around year 151 only in the unconstrained model. Neither the heat-capped nor import-capped case reaches it within 500 years.
+- Selected 6 g/m² reflector film for Phase 3 research. One fleet needs about 84% of modeled mantle feed, with roughly 98% recovery required over 50 years.
+- Added Phase 1 cooling, pump, and terminal mass. The revised payload needs about 58,500 launches per year and costs an estimated **$1.8–209 trillion** initially.
+- Budgeted redundant control, relays, launcher throughput, and endpoint propellant. Updated all numbered notes and documented the remaining engineering work. [Design](/workspace/dyson-swarm/design/DESIGN.md)
+- Regenerated the watertight STL, removed the flagged literal, and exported Metzger’s 20-year horizon.
+- The clean build reproduced all nine JSON outputs. Warnings cover unavailable `make` and one DOI returning HTTP 403. [Iteration log](/workspace/dyson-swarm/design/evals/ITERATIONS.md)

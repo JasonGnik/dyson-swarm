@@ -1,0 +1,211 @@
+{
+  "revision": "r2",
+  "generation": "f312403826f907138bee",
+  "assemblies": {
+    "optional_port": {
+      "valid_STEP_solids": 79,
+      "xyz_m": [
+        24.8,
+        20.65,
+        9.15
+      ],
+      "STEP_sha256": "c077b4f8074913a2c2711e0f9c3cf80e612e10ac889fc8a3ecc89684506d7ab9",
+      "GLB_sha256": "62b17fa2b281e11b2c64e836befe6bcaf7a5cc0bf997e74113046964911c9a61"
+    },
+    "optional_receiver": {
+      "valid_STEP_solids": 9,
+      "xyz_m": [
+        11.4,
+        4.22,
+        4.0982
+      ],
+      "STEP_sha256": "a04759ec1ac1d76b95abbad48507c42c0555356f851d6af4d37f8b0bea742cf9",
+      "GLB_sha256": "2dfe89c6ec6380b42193c4a7ab9236cce2841ab0e3d3483a598b19e9cd402f10"
+    },
+    "seed_transporter": {
+      "valid_STEP_solids": 3729,
+      "xyz_m": [
+        40.275,
+        37.2787,
+        56.496
+      ],
+      "STEP_sha256": "579d94f536e0ad28faed20ac76500a3a1b7067432fbe5973f086df8d46b323ae",
+      "GLB_sha256": "921b021ad7ff3d1253ea048944a764d8f77d0d5af26f326eee24d243c0e836d4"
+    },
+    "landing_platform": {
+      "valid_STEP_solids": 237,
+      "xyz_m": [
+        26.2658,
+        25.0316,
+        10.4163
+      ],
+      "STEP_sha256": "7434f210c225d0584731627ae03706526a19e77bb80df5e88ed3dfcd663b0d57",
+      "GLB_sha256": "63f203008016484988be515415d62ee5c876e839e3f0dfa54a1fdb78dc47c7a1"
+    },
+    "staging_station": {
+      "valid_STEP_solids": 597,
+      "xyz_m": [
+        20.9,
+        106.1,
+        10.4964
+      ],
+      "STEP_sha256": "6a0b7e62289ca23b1c873b34ae5f1b780d34f619f7afdad70e8c79ca94f8fa74",
+      "GLB_sha256": "f995c43ca7acc48e7c659e968b121c9e68a885db70afe6d230c7aba59becb60e"
+    },
+    "lane_service_unit": {
+      "valid_STEP_solids": 382,
+      "xyz_m": [
+        52.1,
+        48.0,
+        11.135
+      ],
+      "STEP_sha256": "088ef1bbaf8d9e43a22d70e1c0526298364a7472a60004f0df94df43b50c3226",
+      "GLB_sha256": "33de86deca4c720c74f1312c8ffae73390fc4c78a2cbedeb6d5d47d9ab19e95e"
+    },
+    "near_earth_service": {
+      "valid_STEP_solids": 312,
+      "xyz_m": [
+        52.1,
+        48.0,
+        8.035
+      ],
+      "STEP_sha256": "6411a4cc1985e74b1a3b4d8f3458d1c7542ee7d22459f785771d66871800c0b4",
+      "GLB_sha256": "9bafca4484582ecfcfffd5fbc976d858fcaabd4db9e2b38f3ff44625fe933aa7"
+    },
+    "stand_off_service": {
+      "valid_STEP_solids": 777,
+      "xyz_m": [
+        52.1,
+        48.0,
+        108.035
+      ],
+      "STEP_sha256": "7c84655bc05c79aa884798dcb5702e54c11106cfc63f10e11fb82ca769bc6610",
+      "GLB_sha256": "a8a373c74f844ed1bfcccea7076072c3c8ef9d21bec37dd72a6c4904084423d1"
+    },
+    "sep_pod": {
+      "valid_STEP_solids": 66,
+      "xyz_m": [
+        15.6,
+        2.49,
+        3.48
+      ],
+      "STEP_sha256": "55ba6d11ed9425144ee1a303f15a00a520578113d601c5968d429e7137634d1c",
+      "GLB_sha256": "7b79c16f3e21318033651c2b8aea3a2ddf55cf89bd70b9d81b4fb4e83741600a"
+    },
+    "paired_freight": {
+      "valid_STEP_solids": 104,
+      "xyz_m": [
+        3.4,
+        1.7,
+        13.6
+      ],
+      "STEP_sha256": "cffbd6c4e85d1c1e47da52147ac785ca03578ddcc3a437513a2e3bf00422e2ba",
+      "GLB_sha256": "665083b6e5dbe17d56b4f6b6a5de4832d0b3f2677dca159c5970081da611248b"
+    }
+  },
+  "burn_layers": [
+    {
+      "stage": 1,
+      "pairs": 88,
+      "engines": 154,
+      "minimum_pitch_m": 3.8499999999955916
+    },
+    {
+      "stage": 2,
+      "pairs": 60,
+      "engines": 105,
+      "minimum_pitch_m": 3.8499999999969994
+    },
+    {
+      "stage": 3,
+      "pairs": 41,
+      "engines": 72,
+      "minimum_pitch_m": 3.8499999999955414
+    },
+    {
+      "stage": 4,
+      "pairs": 61,
+      "engines": 146,
+      "minimum_pitch_m": 2.309999999999953
+    },
+    {
+      "stage": 5,
+      "pairs": 27,
+      "engines": 65,
+      "minimum_pitch_m": 2.309999999999945
+    },
+    {
+      "stage": 6,
+      "pairs": 12,
+      "engines": 29,
+      "minimum_pitch_m": 2.309999999999954
+    }
+  ],
+  "landed_stage": {
+    "pairs": 8,
+    "engines": 14,
+    "tank_center_radius_m": 4.701310991541957
+  },
+  "mass": {
+    "departure_wet_kg": 3835626.2637809403,
+    "customer_kg": 10000,
+    "bootstrap_kg": 11700
+  },
+  "pod_support_local_clearance": {
+    "hydrolox": {
+      "post_to_own_sphere_lower_bound_mm": 17.289,
+      "brace_to_own_sphere_lower_bound_mm": 43.42
+    },
+    "storable": {
+      "post_to_own_sphere_lower_bound_mm": 17.289,
+      "brace_to_own_sphere_lower_bound_mm": 50.008
+    }
+  },
+  "cargo_boxes_verified": 19,
+  "window_propagation": {
+    "leg_endpoint_residual_km": [
+      0.0005900571955844594,
+      0.00019255737361299554
+    ],
+    "dates": [
+      "2056-12-21",
+      "2057-03-27",
+      "2057-05-16"
+    ]
+  },
+  "thermal_and_electrical": {
+    "station_cold_load_kW": 378,
+    "dark_margin_Wh": 58080.0,
+    "ten_year_net_inner_GWh": 7.036176649659394
+  },
+  "render_seconds": {
+    "hero": 31.13,
+    "exploded": 32.28,
+    "section": 20.3,
+    "workshop": 30.36,
+    "power": 13.02,
+    "service": 18.52,
+    "pilot": 13.86,
+    "feeder": 8.12,
+    "fleet": 28.56,
+    "legacy": 40.31,
+    "port": 13.02,
+    "rack": 18.75
+  },
+  "plates": {
+    "logistics_seed_transporter_hero.png": "2d749bbda0f42f69b84d7f273b92b528b1f7eaa2366c598eca68b24fd36b4e3f",
+    "logistics_seed_transporter_exploded.png": "c58ca180b79a96dfaa9c3d551f3aa9d73550834720d2160cefb9ce251e062c07",
+    "logistics_seed_transporter_cutaway.png": "735caa6e978cf3c8bc9cfb2da253e0f1736d813db129acf3c3b194a7d9d1f8e4",
+    "logistics_landed_workshop.png": "618ce7430c8409bd00cd1e7ae0992a99d3d720349549654e071f813e51816642",
+    "logistics_power_service_hero.png": "d3bdeb5c5191b0aa107e3412e315f665180f0d67e62e2c47788149382356f94d",
+    "logistics_propulsion_detail.png": "efb8d5c6c3ec555cf1551600b6051b427db59069bb5da101b1739d484c844cd0",
+    "logistics_local_feeder.png": "ec658798f806716a5f04e7727679c8af6fa46e8bd953d577951d187cfea4df2d",
+    "logistics_standoff_feeder.png": "e7a2cd3ac60a35dc17cac7df77d8cc70a75bf174bafd359f9acc90dd552d1de2",
+    "logistics_fleet_lineup.png": "579ddbb12a40768bcffe04e5f4a1994f25009853033481a96c959fc61a3cb310",
+    "logistics_trajectory_map.png": "038d6b7c58ee1425a0113a19bef7589a239fc1949e1a38e8208874b7505bd62e",
+    "logistics_build_sequence.png": "b64e95e805dc60f4c08145c45e4db85c0445baebfdf8423d8823d1734ccf98b0",
+    "logistics_export_port_option.png": "470c8c4c580b16db44ea94a95fe80fb969671382373a64326c9f805a6a081fa4",
+    "logistics_clearance_detail.png": "c210b224411b13c9e8421c5062882850e2cfb9c00089e7dc0f4deda0d0483c03"
+  },
+  "geometry_scope": "Static drawing and nominal envelopes. Structural loads, flight closeout, deployment, thermal shadowing and plume qualification remain open."
+}

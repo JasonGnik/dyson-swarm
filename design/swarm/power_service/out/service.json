@@ -1,0 +1,444 @@
+{
+  "commissioned_remote_W": 0,
+  "conditional_remote_port_W": 10000,
+  "conditional_interruptible_assay_W": 8000,
+  "standby_loss_at_273K_W_by_effective_emissivity": {
+    "0.02": 91.53071512112992,
+    "0.04": 165.76143024225985
+  },
+  "optical_1m_source_10m_receiver_farfield": [
+    {
+      "range_AU": 0.01,
+      "ideal_intercept": 4.2217941075356096e-05,
+      "optimistic_W_from_10kW_DC": 0.0927957099706899
+    },
+    {
+      "range_AU": 0.35,
+      "ideal_intercept": 3.446435271742245e-08,
+      "optimistic_W_from_10kW_DC": 7.575319870253802e-05
+    },
+    {
+      "range_AU": 1.0,
+      "ideal_intercept": 4.221883808787935e-09,
+      "optimistic_W_from_10kW_DC": 9.279768161856822e-06
+    }
+  ],
+  "mercury_20m_tower_geometric_depression_deg": 0.23201156562442174,
+  "mercury_converter_flux_350K_face_330K_sink_W_m2": 151.68160844834296,
+  "status": "conditional design only; zero commissioned remote watts",
+  "trade": [
+    {
+      "feasible": true,
+      "voltage_V": 3000.0,
+      "route_m": 1000.0,
+      "section_per_pole_mm2": 6.0,
+      "loop_ohm": 13.333333333333336,
+      "current_A": 3.5275264114831617,
+      "receiver_voltage_V": 2952.966314513558,
+      "dc_input_kW": 11.02352003588488,
+      "delivered_kW": 10.0,
+      "efficiency": 0.9071512518185648,
+      "heat": {
+        "source_converter_kW": 0.4409408014353956,
+        "distributed_I2R_kW": 0.16591256778281702,
+        "receiver_converter_kW": 0.4166666666666674
+      },
+      "BOM_kg": {
+        "Al_conductors": 32.4,
+        "jackets_separators_fiber": 55.0,
+        "reel_and_terminations": 35.0,
+        "two_protected_converter_boxes": 32.0,
+        "mounts": 12.0,
+        "radiators_plumbing": 16.724688578295964
+      },
+      "path": "3 kV DC radial feeder",
+      "source_heat_kW": 0.4409408014353956,
+      "receiver_heat_kW": 0.4166666666666674,
+      "spill_kW": 0,
+      "radiator_flux_W_m2": 205.11173385075787,
+      "radiator_m2": 4.181172144573991,
+      "source_towers_clear": 3,
+      "link_only_kg": 183.12468857829597,
+      "source_plus_link_kg": 2210.1246885782957,
+      "source_plus_link_kg_per_daylight_kW": 221.01246885782956,
+      "break_even_total_embodied_and_freight_MJ_kg_20yr_3000h_yr": 977.3204250251874
+    },
+    {
+      "path": "optical 1 km scenario",
+      "stages": {
+        "source": 0.5088,
+        "launch_optics_or_aperture": 0.9,
+        "intercept": 0.8,
+        "receiver": 0.5,
+        "regulation": 0.96
+      },
+      "dc_input_kW": 56.86946773817842,
+      "efficiency": 0.17584128000000002,
+      "source_heat_kW": 30.827801071511757,
+      "receiver_heat_kW": 10.833333333333334,
+      "spill_kW": 5.208333333333331,
+      "BOM_kg": {
+        "source_driver_optics_mount": 120.0,
+        "receiver_tile_mount": 35.0,
+        "radiators_plumbing": 812.4573591710421
+      },
+      "radiator_flux_W_m2": 205.11173385075787,
+      "radiator_m2": 203.11433979276052,
+      "source_towers_clear": 14,
+      "link_only_kg": 967.4573591710421,
+      "source_plus_link_kg": 4721.457359171042,
+      "source_plus_link_kg_per_daylight_kW": 472.1457359171042,
+      "break_even_total_embodied_and_freight_MJ_kg_20yr_3000h_yr": 457.4858641483604
+    },
+    {
+      "path": "10 GHz 1 km scenario",
+      "stages": {
+        "source": 0.6,
+        "launch_optics_or_aperture": 0.85,
+        "intercept": 0.6711257819805663,
+        "receiver": 0.7,
+        "regulation": 0.96
+      },
+      "dc_input_kW": 43.47670553761013,
+      "efficiency": 0.23000822800037968,
+      "source_heat_kW": 21.303585713428966,
+      "receiver_heat_kW": 4.880952380952381,
+      "spill_kW": 7.292167443228784,
+      "BOM_kg": {
+        "radiating_aperture": 117.80972450961724,
+        "rectenna": 100.53096491487338,
+        "power_electronics_and_mounts": 100.0,
+        "radiators_plumbing": 510.6394959038975
+      },
+      "radiator_flux_W_m2": 205.11173385075787,
+      "radiator_m2": 127.65987397597438,
+      "source_towers_clear": 11,
+      "link_only_kg": 828.9801853283882,
+      "source_plus_link_kg": 4111.980185328388,
+      "source_plus_link_kg_per_daylight_kW": 411.1980185328388,
+      "break_even_total_embodied_and_freight_MJ_kg_20yr_3000h_yr": 525.2943600523454
+    }
+  ],
+  "clear_tower_kW": 4.083,
+  "project_tower_kg": 157.0,
+  "pack_nominal_Wh_kg": 133.33333333333334,
+  "thermal_sensitivity_W_m2": {
+    "180": 314.42521190023984,
+    "240": 205.11173385075787,
+    "280": 68.76871502078669,
+    "310": -80.09860154779028
+  },
+  "wire_sweep": [
+    {
+      "feasible": false,
+      "voltage_V": 300,
+      "route_m": 1000,
+      "section_per_pole_mm2": 6.0,
+      "max_remote_kW": 1.6199999999999997
+    },
+    {
+      "feasible": false,
+      "voltage_V": 300,
+      "route_m": 3000,
+      "section_per_pole_mm2": 6.0,
+      "max_remote_kW": 0.54
+    },
+    {
+      "feasible": true,
+      "voltage_V": 1000,
+      "route_m": 1000,
+      "section_per_pole_mm2": 6.0,
+      "loop_ohm": 13.333333333333336,
+      "current_A": 12.500000000000002,
+      "receiver_voltage_V": 833.3333333333333,
+      "dc_input_kW": 13.020833333333336,
+      "delivered_kW": 10.0,
+      "efficiency": 0.7679999999999999,
+      "heat": {
+        "source_converter_kW": 0.5208333333333339,
+        "distributed_I2R_kW": 2.0833333333333344,
+        "receiver_converter_kW": 0.4166666666666674
+      },
+      "BOM_kg": {
+        "Al_conductors": 32.4,
+        "jackets_separators_fiber": 55.0,
+        "reel_and_terminations": 35.0,
+        "two_protected_converter_boxes": 32.0,
+        "mounts": 12.0
+      }
+    },
+    {
+      "feasible": false,
+      "voltage_V": 1000,
+      "route_m": 3000,
+      "section_per_pole_mm2": 6.0,
+      "max_remote_kW": 6.0
+    },
+    {
+      "feasible": true,
+      "voltage_V": 3000,
+      "route_m": 1000,
+      "section_per_pole_mm2": 6.0,
+      "loop_ohm": 13.333333333333336,
+      "current_A": 3.5275264114831617,
+      "receiver_voltage_V": 2952.966314513558,
+      "dc_input_kW": 11.02352003588488,
+      "delivered_kW": 10.0,
+      "efficiency": 0.9071512518185648,
+      "heat": {
+        "source_converter_kW": 0.4409408014353956,
+        "distributed_I2R_kW": 0.16591256778281702,
+        "receiver_converter_kW": 0.4166666666666674
+      },
+      "BOM_kg": {
+        "Al_conductors": 32.4,
+        "jackets_separators_fiber": 55.0,
+        "reel_and_terminations": 35.0,
+        "two_protected_converter_boxes": 32.0,
+        "mounts": 12.0
+      }
+    },
+    {
+      "feasible": true,
+      "voltage_V": 3000,
+      "route_m": 3000,
+      "section_per_pole_mm2": 6.0,
+      "loop_ohm": 40.0,
+      "current_A": 3.649839980683499,
+      "receiver_voltage_V": 2854.00640077266,
+      "dc_input_kW": 11.405749939635934,
+      "delivered_kW": 10.0,
+      "efficiency": 0.8767507663173612,
+      "heat": {
+        "source_converter_kW": 0.45622999758543775,
+        "distributed_I2R_kW": 0.532853275383829,
+        "receiver_converter_kW": 0.4166666666666674
+      },
+      "BOM_kg": {
+        "Al_conductors": 97.19999999999999,
+        "jackets_separators_fiber": 165.0,
+        "reel_and_terminations": 35.0,
+        "two_protected_converter_boxes": 32.0,
+        "mounts": 12.0
+      }
+    }
+  ],
+  "storage": [
+    {
+      "dark_h": 12,
+      "nominal_kWh_per_continuous_kW": 18.575851393188852,
+      "installed_battery_kg_per_continuous_kW": 139.3188854489164,
+      "extra_lit_source_kW_per_continuous_kW_for_12h_recharge": 1.10803324099723
+    },
+    {
+      "dark_h": 168,
+      "nominal_kWh_per_continuous_kW": 260.061919504644,
+      "installed_battery_kg_per_continuous_kW": 1950.4643962848295,
+      "extra_lit_source_kW_per_continuous_kW_for_12h_recharge": 15.512465373961218
+    },
+    {
+      "dark_h": 354,
+      "nominal_kWh_per_continuous_kW": 547.9876160990711,
+      "installed_battery_kg_per_continuous_kW": 4109.907120743033,
+      "extra_lit_source_kW_per_continuous_kW_for_12h_recharge": 32.686980609418285
+    },
+    {
+      "dark_h": 2112,
+      "nominal_kWh_per_continuous_kW": 3269.349845201238,
+      "installed_battery_kg_per_continuous_kW": 24520.123839009288,
+      "extra_lit_source_kW_per_continuous_kW_for_12h_recharge": 195.01385041551245
+    },
+    {
+      "dark_h": 2496,
+      "nominal_kWh_per_continuous_kW": 3863.7770897832816,
+      "installed_battery_kg_per_continuous_kW": 28978.32817337461,
+      "extra_lit_source_kW_per_continuous_kW_for_12h_recharge": 230.4709141274238
+    }
+  ],
+  "dispatch": [
+    {
+      "config": "four_nominal",
+      "towers": 4,
+      "available_packs": 3,
+      "credited_shift_hours_if_critical_service_intact": 3000,
+      "pack_kWh": 30,
+      "base_kW": 0.1,
+      "assay_hours": 3000,
+      "assay_kWh": 24000.0,
+      "essential_unserved_kWh": 0.0,
+      "essential_served_kWh": 876.0000000001306,
+      "minimum_internal_kWh": 53.04228212568536,
+      "cyclic_start_end_kWh": 61.2,
+      "generated_kWh": 126137.35376723818,
+      "source_to_link_kWh": 27335.46151026139,
+      "line_and_converter_losses_kWh": 2454.8917404654885,
+      "unused_source_and_remote_kWh": 98801.89225699716,
+      "charge_input_kWh": 46.869433752020605,
+      "internal_withdrawal_kWh": 44.525962064418536,
+      "annual_balance_error_kWh": -1.543958205729723e-08
+    },
+    {
+      "config": "four_stressed",
+      "towers": 4,
+      "available_packs": 2,
+      "credited_shift_hours_if_critical_service_intact": 0,
+      "pack_kWh": 30,
+      "base_kW": 0.1,
+      "assay_hours": 0,
+      "assay_kWh": 0.0,
+      "essential_unserved_kWh": 0.0,
+      "essential_served_kWh": 876.0000000001306,
+      "minimum_internal_kWh": 4.168421052631451,
+      "cyclic_start_end_kWh": 40.800000000000004,
+      "generated_kWh": 51937.84212584626,
+      "source_to_link_kWh": 961.4937990943877,
+      "line_and_converter_losses_kWh": 75.75084859779534,
+      "unused_source_and_remote_kWh": 50976.34832675551,
+      "charge_input_kWh": 99.92769740098129,
+      "internal_withdrawal_kWh": 94.93131253093237,
+      "annual_balance_error_kWh": -3.776222001761198e-09
+    },
+    {
+      "config": "six_stressed",
+      "towers": 6,
+      "available_packs": 2,
+      "credited_shift_hours_if_critical_service_intact": 3000,
+      "pack_kWh": 30,
+      "base_kW": 0.1,
+      "assay_hours": 3000,
+      "assay_kWh": 24000.0,
+      "essential_unserved_kWh": 0.0,
+      "essential_served_kWh": 876.0000000001306,
+      "minimum_internal_kWh": 4.168421052631451,
+      "cyclic_start_end_kWh": 40.800000000000004,
+      "generated_kWh": 86143.78666755554,
+      "source_to_link_kWh": 27341.18537420746,
+      "line_and_converter_losses_kWh": 2455.500924714157,
+      "unused_source_and_remote_kWh": 58802.6012933464,
+      "charge_input_kWh": 99.3276870677924,
+      "internal_withdrawal_kWh": 94.36130271440283,
+      "annual_balance_error_kWh": 5.73345459997654e-09
+    },
+    {
+      "config": "six_nominal",
+      "towers": 6,
+      "available_packs": 3,
+      "credited_shift_hours_if_critical_service_intact": 3000,
+      "pack_kWh": 30,
+      "base_kW": 0.1,
+      "assay_hours": 3000,
+      "assay_kWh": 24000.0,
+      "essential_unserved_kWh": 0.0,
+      "essential_served_kWh": 876.0000000001306,
+      "minimum_internal_kWh": 53.04228212568536,
+      "cyclic_start_end_kWh": 61.2,
+      "generated_kWh": 187507.31908600504,
+      "source_to_link_kWh": 27335.421113561864,
+      "line_and_converter_losses_kWh": 2454.9162363172086,
+      "unused_source_and_remote_kWh": 160171.8979724373,
+      "charge_input_kWh": 46.2038691230951,
+      "internal_withdrawal_kWh": 43.893675666939316,
+      "annual_balance_error_kWh": 1.0913936421275139e-08
+    },
+    {
+      "config": "six_thermal_fault_old_store",
+      "towers": 6,
+      "available_packs": 2,
+      "credited_shift_hours_if_critical_service_intact": 0,
+      "pack_kWh": 30,
+      "base_kW": 0.17,
+      "assay_hours": 3000,
+      "assay_kWh": 24000.0,
+      "essential_unserved_kWh": 20.399999999999892,
+      "essential_served_kWh": 1468.800000000083,
+      "minimum_internal_kWh": 0.0,
+      "cyclic_start_end_kWh": 40.800000000000004,
+      "generated_kWh": 86143.78666755554,
+      "source_to_link_kWh": 27995.75043296047,
+      "line_and_converter_losses_kWh": 2512.628440867671,
+      "unused_source_and_remote_kWh": 58148.03623458214,
+      "charge_input_kWh": 146.89222664775437,
+      "internal_withdrawal_kWh": 139.54761531536704,
+      "annual_balance_error_kWh": 7.494236342608929e-09
+    },
+    {
+      "config": "six_thermal_fault_revised_store",
+      "towers": 6,
+      "available_packs": 3,
+      "credited_shift_hours_if_critical_service_intact": 3000,
+      "pack_kWh": 35,
+      "base_kW": 0.17,
+      "assay_hours": 3000,
+      "assay_kWh": 24000.0,
+      "essential_unserved_kWh": 0.0,
+      "essential_served_kWh": 1489.2000000000914,
+      "minimum_internal_kWh": 9.126315789474432,
+      "cyclic_start_end_kWh": 71.4,
+      "generated_kWh": 86143.78666755554,
+      "source_to_link_kWh": 28020.356524431652,
+      "line_and_converter_losses_kWh": 2514.6306542225,
+      "unused_source_and_remote_kWh": 58123.43014311099,
+      "charge_input_kWh": 169.4961047640966,
+      "internal_withdrawal_kWh": 161.02129952589445,
+      "annual_balance_error_kWh": 7.450580596923828e-09
+    },
+    {
+      "config": "six_nominal_revised_store",
+      "towers": 6,
+      "available_packs": 4,
+      "credited_shift_hours_if_critical_service_intact": 3000,
+      "pack_kWh": 35,
+      "base_kW": 0.1,
+      "assay_hours": 3000,
+      "assay_kWh": 24000.0,
+      "essential_unserved_kWh": 0.0,
+      "essential_served_kWh": 876.0000000001306,
+      "minimum_internal_kWh": 87.04228212568536,
+      "cyclic_start_end_kWh": 95.2,
+      "generated_kWh": 187507.31908600504,
+      "source_to_link_kWh": 27335.421113561864,
+      "line_and_converter_losses_kWh": 2454.9162363172086,
+      "unused_source_and_remote_kWh": 160171.8979724373,
+      "charge_input_kWh": 46.203869123095004,
+      "internal_withdrawal_kWh": 43.893675666939316,
+      "annual_balance_error_kWh": 1.0913936421275139e-08
+    }
+  ],
+  "selected_installed_kg": 3191.124688578296,
+  "selected_collection_kg": {
+    "three_250m_reels": 510.0,
+    "one_MPPT_and_protection_rack": 370.0,
+    "two_400m_fiber_reels": 136.0
+  },
+  "common_trade_field_distribution_pallet_kg": 1556.0,
+  "laser_eta_at_40_and_60pct_receiver": [
+    0.14067302400000004,
+    0.211009536
+  ],
+  "selected_kg_per_10kW_peak": 319.11246885782964,
+  "selected_kg_per_nominal_annual_mean_assay_kW": 1164.760511331078,
+  "selected_break_even_total_MJ_per_kg": 541.5018743030863,
+  "selected_initial_freight_GWh_at_lunar_pilot_allocation": 27.918795330961668,
+  "fission_reference_kg_per_kWe_at_mass_ceiling": 150.0,
+  "fission_battery_equal_mass_h_at_40kW": 12.92,
+  "track_mean_km_day": {
+    "0": 87.08637635416979,
+    "85": 7.590077814349761,
+    "89": 1.519866835283215
+  },
+  "example_tug": {
+    "bus_kW": 90,
+    "booked_duty": 0.65,
+    "mean_kW": 58.5,
+    "hours_at_power_for_0p540GWh": 6000.0
+  },
+  "driver_charger": {
+    "lunar_working_kW": 255.965,
+    "mercury_working_MW": 76.3718610251118,
+    "mercury_reduced_window_MW": 84.86735474006116,
+    "annual_GWh": [
+      0.767895,
+      222.013
+    ]
+  }
+}

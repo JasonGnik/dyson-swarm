@@ -1,0 +1,2165 @@
+{
+  "retention": {
+    "requirement": "Planets and Kuiper belt within the 50 AU baseline screen",
+    "outer_cloud_disposition": "Outer Oort cloud beyond the modeled retention boundary is declared lost for mission planning. Gentler histories require separate verification.",
+    "cases": {
+      "R": {
+        "nominal_initial_acceleration": {
+          "value": 4.517264498962832e-11,
+          "unit": "meter / second ** 2"
+        },
+        "saddle": {
+          "value": 11457.573309955267,
+          "unit": "astronomical_unit"
+        },
+        "initial_closed_lobe_radius": {
+          "value": 2864.393327488817,
+          "unit": "astronomical_unit"
+        },
+        "last_contiguous_bound_sample_AU": 2000,
+        "first_lost_sample_AU": 5000,
+        "ramp": {
+          "value": 0.0009999999999999998,
+          "unit": "megayear"
+        },
+        "commanded_burn": {
+          "value": 0.9999999999999998,
+          "unit": "megayear"
+        },
+        "coast": {
+          "value": 0.24999999999999994,
+          "unit": "megayear"
+        },
+        "samples": [
+          {
+            "initial_radius_AU": 30,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 30.009128932218115,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 5.436261619150169,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 7.688034775677061,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9996957598355087
+          },
+          {
+            "initial_radius_AU": 50,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 50.01524260217088,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 4.210907810516038,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 5.955124480283309,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9996957598355025
+          },
+          {
+            "initial_radius_AU": 2000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 2006.7636392288753,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.6648628601504851,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.9401430116411229,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.999695759835505
+          },
+          {
+            "initial_radius_AU": 5000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 78949.61518108651,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.6371982005341176,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.1498880553539276,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9996957598355057
+          },
+          {
+            "initial_radius_AU": 10000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 192327.33432462858,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 1.2443723718229842,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.09603322811166845,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9996957598355054
+          },
+          {
+            "initial_radius_AU": 20000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 217179.79351770456,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 1.3683407311555291,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.09037167377092674,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9996957598355056
+          },
+          {
+            "initial_radius_AU": 50000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 229398.79054783736,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 1.4136096358772545,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.08793190295467918,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9996957598355054
+          },
+          {
+            "initial_radius_AU": 100000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 246224.01117253976,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 1.4222339455744533,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.08487442261001645,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9996957598355054
+          }
+        ]
+      },
+      "R0": {
+        "nominal_initial_acceleration": {
+          "value": 1.0001782710241752e-11,
+          "unit": "meter / second ** 2"
+        },
+        "saddle": {
+          "value": 24349.592490467567,
+          "unit": "astronomical_unit"
+        },
+        "initial_closed_lobe_radius": {
+          "value": 6087.398122616892,
+          "unit": "astronomical_unit"
+        },
+        "last_contiguous_bound_sample_AU": 10000,
+        "first_lost_sample_AU": 20000,
+        "ramp": {
+          "value": 0.0009999999999999998,
+          "unit": "megayear"
+        },
+        "commanded_burn": {
+          "value": 0.9999999999999999,
+          "unit": "megayear"
+        },
+        "coast": {
+          "value": 0.24999999999999997,
+          "unit": "megayear"
+        },
+        "samples": [
+          {
+            "initial_radius_AU": 30,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999999,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 30.007890850100768,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 5.436485911310692,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 7.6883520954293685,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9997370377113993
+          },
+          {
+            "initial_radius_AU": 50,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999999,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 50.01315138238003,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 4.211083882212507,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 5.955371927126735,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.999737037711402
+          },
+          {
+            "initial_radius_AU": 2000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999999,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 2002.674338345302,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.6651349176707365,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.9411217996536494,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9997370377114037
+          },
+          {
+            "initial_radius_AU": 5000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999999,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 5030.119831367087,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.41945074773148344,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.5938295897670335,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9997370377114039
+          },
+          {
+            "initial_radius_AU": 10000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999999,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 14111.868372140114,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.22783529420441823,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.35453469447586916,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9997370377114039
+          },
+          {
+            "initial_radius_AU": 20000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999999,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 46896.927318858485,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.26412143345828026,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.19448172835209945,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9997370377114039
+          },
+          {
+            "initial_radius_AU": 50000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999999,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 70139.64896249493,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.3236149281229668,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.1590263920093074,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9997370377114037
+          },
+          {
+            "initial_radius_AU": 100000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999999,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 111708.53724348791,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.32582176847435673,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.12601081407193893,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9997370377114038
+          }
+        ]
+      },
+      "S": {
+        "nominal_initial_acceleration": {
+          "value": 2.2474663973537157e-13,
+          "unit": "meter / second ** 2"
+        },
+        "saddle": {
+          "value": 162436.5666334522,
+          "unit": "astronomical_unit"
+        },
+        "initial_closed_lobe_radius": {
+          "value": 40609.14165836305,
+          "unit": "astronomical_unit"
+        },
+        "last_contiguous_bound_sample_AU": 100000,
+        "first_lost_sample_AU": null,
+        "ramp": {
+          "value": 0.0009999999999999998,
+          "unit": "megayear"
+        },
+        "commanded_burn": {
+          "value": 0.9999999999999998,
+          "unit": "megayear"
+        },
+        "coast": {
+          "value": 0.24999999999999994,
+          "unit": "megayear"
+        },
+        "samples": [
+          {
+            "initial_radius_AU": 30,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 29.99999999999117,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 5.437915861152894,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 7.690374361885056,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 1.0
+          },
+          {
+            "initial_radius_AU": 50,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 49.99999999974685,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 4.212191513684567,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 5.9569383659504656,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 1.0
+          },
+          {
+            "initial_radius_AU": 2000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 2000.00091775524,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.6660056589019318,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.9418744397773443,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 1.0
+          },
+          {
+            "initial_radius_AU": 5000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 5000.035292327309,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.42121638066499406,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.5956917342624823,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 1.0
+          },
+          {
+            "initial_radius_AU": 10000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 9998.646488324854,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.29788723771914766,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.42124766051237306,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 1.0
+          },
+          {
+            "initial_radius_AU": 20000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 20018.433079188722,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.21049330077142706,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.29770975720501114,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 1.0
+          },
+          {
+            "initial_radius_AU": 50000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 50012.16790761445,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.13335242517623916,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.18835201407109314,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 1.0
+          },
+          {
+            "initial_radius_AU": 100000,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999998,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 100006.25966510415,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 0.09444710661607451,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.1331970224615499,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 1.0
+          }
+        ]
+      },
+      "C": {
+        "nominal_initial_acceleration": {
+          "value": 1.2101998153685492e-09,
+          "unit": "meter / second ** 2"
+        },
+        "saddle": {
+          "value": 2213.613851967989,
+          "unit": "astronomical_unit"
+        },
+        "initial_closed_lobe_radius": {
+          "value": 553.4034629919972,
+          "unit": "astronomical_unit"
+        },
+        "last_contiguous_bound_sample_AU": 50,
+        "first_lost_sample_AU": 2000,
+        "ramp": {
+          "value": 0.0009999999999999998,
+          "unit": "megayear"
+        },
+        "commanded_burn": {
+          "value": 0.9999999999999997,
+          "unit": "megayear"
+        },
+        "coast": {
+          "value": 0.24999999999999992,
+          "unit": "megayear"
+        },
+        "samples": [
+          {
+            "initial_radius_AU": 30,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999997,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 30.935951502689804,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 5.273394569750814,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 7.4577097212692465,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9697464779582304
+          },
+          {
+            "initial_radius_AU": 50,
+            "bound": true,
+            "shutdown": {
+              "value": 0.9999999999999997,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 51.560791972880864,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 4.084685178226649,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 5.776668217008659,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9697464779582122
+          },
+          {
+            "initial_radius_AU": 2000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999997,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 5759750.361482941,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 36.40022955378108,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.017283646849686293,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.969746477958216
+          },
+          {
+            "initial_radius_AU": 5000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999997,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 5844697.171482554,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 36.72981780747494,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.017157586900451813,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9697464779582162
+          },
+          {
+            "initial_radius_AU": 10000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999997,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 5862774.894968106,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 36.8009318888476,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.017131113977044067,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9697464779582163
+          },
+          {
+            "initial_radius_AU": 20000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999997,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 5869036.6630674815,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 36.82586828253701,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.01712197280986958,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9697464779582162
+          },
+          {
+            "initial_radius_AU": 50000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999997,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 5871669.890164067,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 36.83593553125273,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.01711813309309535,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9697464779582164
+          },
+          {
+            "initial_radius_AU": 100000,
+            "bound": false,
+            "shutdown": {
+              "value": 0.9999999999999997,
+              "unit": "megayear"
+            },
+            "final_distance": {
+              "value": 5872813.549992601,
+              "unit": "astronomical_unit"
+            },
+            "final_speed": {
+              "value": 36.8380972779785,
+              "unit": "kilometer / second"
+            },
+            "final_escape_speed": {
+              "value": 0.017116466236639226,
+              "unit": "kilometer / second"
+            },
+            "remaining_mass_fraction": 0.9697464779582163
+          }
+        ]
+      }
+    },
+    "gentler_primary": {
+      "nominal_initial_acceleration": {
+        "value": 4.517264498962832e-12,
+        "unit": "meter / second ** 2"
+      },
+      "saddle": {
+        "value": 36232.02811781302,
+        "unit": "astronomical_unit"
+      },
+      "initial_closed_lobe_radius": {
+        "value": 9058.007029453254,
+        "unit": "astronomical_unit"
+      },
+      "last_contiguous_bound_sample_AU": 10000,
+      "first_lost_sample_AU": 20000,
+      "ramp": {
+        "value": 0.009999999999999997,
+        "unit": "megayear"
+      },
+      "commanded_burn": {
+        "value": 9.999999999999998,
+        "unit": "megayear"
+      },
+      "coast": {
+        "value": 0.24999999999999994,
+        "unit": "megayear"
+      },
+      "samples": [
+        {
+          "initial_radius_AU": 30,
+          "bound": true,
+          "shutdown": {
+            "value": 9.999999999999998,
+            "unit": "megayear"
+          },
+          "final_distance": {
+            "value": 30.00912997642797,
+            "unit": "astronomical_unit"
+          },
+          "final_speed": {
+            "value": 5.4362614298622045,
+            "unit": "kilometer / second"
+          },
+          "final_escape_speed": {
+            "value": 7.688034641919112,
+            "unit": "kilometer / second"
+          },
+          "remaining_mass_fraction": 0.9996957598355192
+        },
+        {
+          "initial_radius_AU": 50,
+          "bound": true,
+          "shutdown": {
+            "value": 9.999999999999998,
+            "unit": "megayear"
+          },
+          "final_distance": {
+            "value": 50.0152168650271,
+            "unit": "astronomical_unit"
+          },
+          "final_speed": {
+            "value": 4.210909976695621,
+            "unit": "kilometer / second"
+          },
+          "final_escape_speed": {
+            "value": 5.955126012495788,
+            "unit": "kilometer / second"
+          },
+          "remaining_mass_fraction": 0.9996957598355138
+        },
+        {
+          "initial_radius_AU": 2000,
+          "bound": true,
+          "shutdown": {
+            "value": 9.999999999999998,
+            "unit": "megayear"
+          },
+          "final_distance": {
+            "value": 2000.6151146751008,
+            "unit": "astronomical_unit"
+          },
+          "final_speed": {
+            "value": 0.6658055752582114,
+            "unit": "kilometer / second"
+          },
+          "final_escape_speed": {
+            "value": 0.9415865821307731,
+            "unit": "kilometer / second"
+          },
+          "remaining_mass_fraction": 0.9996957598355058
+        },
+        {
+          "initial_radius_AU": 5000,
+          "bound": true,
+          "shutdown": {
+            "value": 9.999999999999998,
+            "unit": "megayear"
+          },
+          "final_distance": {
+            "value": 4956.7071516502265,
+            "unit": "astronomical_unit"
+          },
+          "final_speed": {
+            "value": 0.4250252060768428,
+            "unit": "kilometer / second"
+          },
+          "final_escape_speed": {
+            "value": 0.5981986152305141,
+            "unit": "kilometer / second"
+          },
+          "remaining_mass_fraction": 0.9996957598355058
+        },
+        {
+          "initial_radius_AU": 10000,
+          "bound": true,
+          "shutdown": {
+            "value": 9.999999999999998,
+            "unit": "megayear"
+          },
+          "final_distance": {
+            "value": 10635.958669956965,
+            "unit": "astronomical_unit"
+          },
+          "final_speed": {
+            "value": 0.2823778297796376,
+            "unit": "kilometer / second"
+          },
+          "final_escape_speed": {
+            "value": 0.4083698901991802,
+            "unit": "kilometer / second"
+          },
+          "remaining_mass_fraction": 0.9996957598355055
+        },
+        {
+          "initial_radius_AU": 20000,
+          "bound": false,
+          "shutdown": {
+            "value": 9.999999999999998,
+            "unit": "megayear"
+          },
+          "final_distance": {
+            "value": 1160596.3545699583,
+            "unit": "astronomical_unit"
+          },
+          "final_speed": {
+            "value": 1.189732444769916,
+            "unit": "kilometer / second"
+          },
+          "final_escape_speed": {
+            "value": 0.03909321903336783,
+            "unit": "kilometer / second"
+          },
+          "remaining_mass_fraction": 0.9996957598355057
+        },
+        {
+          "initial_radius_AU": 50000,
+          "bound": false,
+          "shutdown": {
+            "value": 9.999999999999998,
+            "unit": "megayear"
+          },
+          "final_distance": {
+            "value": 1495973.4910434743,
+            "unit": "astronomical_unit"
+          },
+          "final_speed": {
+            "value": 1.372297308107136,
+            "unit": "kilometer / second"
+          },
+          "final_escape_speed": {
+            "value": 0.034433414058104704,
+            "unit": "kilometer / second"
+          },
+          "remaining_mass_fraction": 0.9996957598355056
+        },
+        {
+          "initial_radius_AU": 100000,
+          "bound": false,
+          "shutdown": {
+            "value": 9.999999999999998,
+            "unit": "megayear"
+          },
+          "final_distance": {
+            "value": 1556487.1495656061,
+            "unit": "astronomical_unit"
+          },
+          "final_speed": {
+            "value": 1.407187784069878,
+            "unit": "kilometer / second"
+          },
+          "final_escape_speed": {
+            "value": 0.033757421321161274,
+            "unit": "kilometer / second"
+          },
+          "remaining_mass_fraction": 0.9996957598355053
+        }
+      ]
+    }
+  },
+  "earth_max_delta_e": 0.01,
+  "mission_burn": {
+    "value": 1.0,
+    "unit": "megayear"
+  },
+  "eccentricity_baseline": {
+    "S": {
+      "1": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.0716419272062737e-09,
+          "passes": true,
+          "g3_delta_e": 1.0716419272062737e-09,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.0003571379879908413,
+          "passes": true,
+          "g3_delta_e": 8.484005955515287e-06,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.0002629307026000204,
+          "passes": true,
+          "g3_delta_e": 6.246055921610135e-06,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139917e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "10": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.0653748978469508e-07,
+          "passes": true,
+          "g3_delta_e": 1.0653748978469508e-07,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-11,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.003571468182862226,
+          "passes": true,
+          "g3_delta_e": 8.484005955515287e-06,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.002629397312118829,
+          "passes": true,
+          "g3_delta_e": 6.246055921610135e-06,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139918e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "100": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.0652001136112686e-05,
+          "passes": true,
+          "g3_delta_e": 1.0652001136112686e-05,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.03571675081768846,
+          "passes": false,
+          "g3_delta_e": 8.484005955515287e-06,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008742e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.02629802514857428,
+          "passes": false,
+          "g3_delta_e": 6.246055921610135e-06,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139919e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      }
+    },
+    "R": {
+      "1": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 4.3002751325588454e-05,
+          "passes": true,
+          "g3_delta_e": 4.3002751325588454e-05,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.07174943829738535,
+          "passes": false,
+          "g3_delta_e": 0.0017052312320709644,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.05283437147397575,
+          "passes": false,
+          "g3_delta_e": 0.0012554175106949405,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139917e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "10": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.004106454253548198,
+          "passes": true,
+          "g3_delta_e": 0.004106454253548198,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-11,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.6607691840476086,
+          "passes": false,
+          "g3_delta_e": 0.0017052312425435816,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.48755154577135024,
+          "passes": false,
+          "g3_delta_e": 0.0012554175211675577,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139918e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "100": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.016700001389575347,
+          "passes": false,
+          "g3_delta_e": 0.016700001389575347,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.0167000013895753,
+          "passes": false,
+          "g3_delta_e": 0.0017052313483542619,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008742e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7530019557305853,
+          "passes": false,
+          "g3_delta_e": 0.001255417626978238,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139919e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      }
+    },
+    "R0": {
+      "1": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 2.109321436949852e-06,
+          "passes": true,
+          "g3_delta_e": 2.109321436949852e-06,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.015892143939575738,
+          "passes": false,
+          "g3_delta_e": 0.0003775593006835183,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.011700594543213323,
+          "passes": false,
+          "g3_delta_e": 0.0002779649753496536,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139917e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "10": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.00020980755277943595,
+          "passes": true,
+          "g3_delta_e": 0.00020980755277943595,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-11,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.15820290467694648,
+          "passes": false,
+          "g3_delta_e": 0.00037755930268715883,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.11652672921259129,
+          "passes": false,
+          "g3_delta_e": 0.0002779649773532941,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139918e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "100": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.016564160661103364,
+          "passes": false,
+          "g3_delta_e": 0.016564160661103364,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.016391628127903,
+          "passes": false,
+          "g3_delta_e": 0.0003775593228962771,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008742e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7526523526361358,
+          "passes": false,
+          "g3_delta_e": 0.0002779649975624124,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139919e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      }
+    },
+    "C": {
+      "1": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.01670003737345617,
+          "passes": false,
+          "g3_delta_e": 0.01670003737345617,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.016700037373456,
+          "passes": false,
+          "g3_delta_e": 0.04568407871637465,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7530019917144661,
+          "passes": false,
+          "g3_delta_e": 0.033633323603750834,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139917e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "10": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.016700046751171205,
+          "passes": false,
+          "g3_delta_e": 0.016700046751171205,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 1.946324884195958e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.016700046751171,
+          "passes": false,
+          "g3_delta_e": 0.04568408809408968,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 1.6809262517897755e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7530020010921811,
+          "passes": false,
+          "g3_delta_e": 0.03363333298146586,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 2.2830706255121563e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "100": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.016700046751171205,
+          "passes": false,
+          "g3_delta_e": 0.016700046751171205,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 1.946324884195958e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.016700046751171,
+          "passes": false,
+          "g3_delta_e": 0.04568408809408968,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 1.6809262517897755e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7530020010921811,
+          "passes": false,
+          "g3_delta_e": 0.03363333298146586,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 2.2830706255121563e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      }
+    },
+    "C_corrected": {
+      "1": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.0010967182423948522,
+          "passes": true,
+          "g3_delta_e": 0.0010967182423948522,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.3574596751949143,
+          "passes": false,
+          "g3_delta_e": 0.008691170247512613,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.26345654851857875,
+          "passes": false,
+          "g3_delta_e": 0.006398573496899981,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139917e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "10": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.016700007684829436,
+          "passes": false,
+          "g3_delta_e": 0.016700007684829436,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-11,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.0167000076848294,
+          "passes": false,
+          "g3_delta_e": 0.008691171330492804,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7530019620258394,
+          "passes": false,
+          "g3_delta_e": 0.006398574579880172,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139918e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "100": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.01670000889405911,
+          "passes": false,
+          "g3_delta_e": 0.01670000889405911,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 3.693041926556836e-11,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.016700008894059,
+          "passes": false,
+          "g3_delta_e": 0.00869117253972248,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 3.1894629584793784e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7530019632350691,
+          "passes": false,
+          "g3_delta_e": 0.006398575789109849,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 4.3319980183009596e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      }
+    }
+  },
+  "eccentricity_ideal_lift": {
+    "R": {
+      "1": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.00029299526122675274,
+          "passes": true,
+          "g3_delta_e": 0.00029299526122675274,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.1867637613053213,
+          "passes": false,
+          "g3_delta_e": 0.004458120901455667,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.1375756100121109,
+          "passes": false,
+          "g3_delta_e": 0.003282137308670956,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139917e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "10": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.01670000340549268,
+          "passes": false,
+          "g3_delta_e": 0.01670000340549268,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-11,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.0167000034054927,
+          "passes": false,
+          "g3_delta_e": 0.004458120973170421,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7530019577465026,
+          "passes": false,
+          "g3_delta_e": 0.0032821373803857096,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139918e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "100": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.016700004141501742,
+          "passes": false,
+          "g3_delta_e": 0.016700004141501742,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.0167000041415017,
+          "passes": false,
+          "g3_delta_e": 0.004458121709179483,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008742e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.7530019584825116,
+          "passes": false,
+          "g3_delta_e": 0.0032821381163947723,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139919e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      }
+    },
+    "R0": {
+      "1": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.117002228160768e-05,
+          "passes": true,
+          "g3_delta_e": 1.117002228160768e-05,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-10,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.036573844564706394,
+          "passes": false,
+          "g3_delta_e": 0.0008691169838475626,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.02692916725023703,
+          "passes": false,
+          "g3_delta_e": 0.0006398573167717265,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139917e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "10": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.001096712225447044,
+          "passes": true,
+          "g3_delta_e": 0.001096712225447044,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-11,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.35745965736222485,
+          "passes": false,
+          "g3_delta_e": 0.0008691169944773227,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008741e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.26345653380270223,
+          "passes": false,
+          "g3_delta_e": 0.0006398573274014866,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139918e-13,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      },
+      "100": {
+        "configured": {
+          "latitude": {
+            "value": 90.0,
+            "unit": "degree"
+          },
+          "delta_e": 0.016700000768481004,
+          "passes": false,
+          "g3_delta_e": 0.016700000768481004,
+          "g3_passes": false,
+          "constant_acceleration_limit": {
+            "value": 7.286116283902248e-12,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": null
+        },
+        "in_plane": {
+          "latitude": {
+            "value": 0.0,
+            "unit": "degree"
+          },
+          "delta_e": 1.016700000768481,
+          "passes": false,
+          "g3_delta_e": 0.000869117102774835,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 6.292589811008742e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 2.6490647057348035e-10,
+            "unit": "meter / second ** 2"
+          }
+        },
+        "alpha_cen": {
+          "latitude": {
+            "value": -42.59,
+            "unit": "degree"
+          },
+          "delta_e": 0.753001955109491,
+          "passes": false,
+          "g3_delta_e": 0.0006398574356989989,
+          "g3_passes": true,
+          "constant_acceleration_limit": {
+            "value": 8.546732458139919e-14,
+            "unit": "meter / second ** 2"
+          },
+          "g3_constant_acceleration_limit": {
+            "value": 3.5982205458070303e-10,
+            "unit": "meter / second ** 2"
+          }
+        }
+      }
+    }
+  },
+  "mission_pass": {
+    "S": true,
+    "R": true,
+    "R0": true,
+    "C": false,
+    "C_corrected": true
+  },
+  "primary_direction_constraint_flagged": true,
+  "opaque_equatorial_band_half_width": {
+    "value": 5.739170477266787,
+    "unit": "degree"
+  },
+  "solar_disk_ray_spread_at_band": {
+    "value": 0.39968146171352964,
+    "unit": "degree"
+  },
+  "coplanar_earth_direct_blocked_opaque_band": 1.0,
+  "isotropic_random_mean_direct_blocked": 0.1,
+  "isotropic_random_blocked_same_aperture": 0.09516258196404048,
+  "isotropic_aperture_over_sphere_for_target": 0.10536051565782631,
+  "earth_solar_gravity": {
+    "value": 0.0059300835181528,
+    "unit": "meter / second ** 2"
+  },
+  "acceleration_over_earth_solar_gravity": {
+    "S": 3.789940547167527e-11,
+    "R": 7.617539424419344e-09,
+    "R0": 1.6866175121522187e-09,
+    "C": 2.0407803897937715e-07,
+    "C_corrected": 3.8824840822248605e-08
+  }
+}

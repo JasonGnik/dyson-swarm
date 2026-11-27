@@ -1,0 +1,85 @@
+{
+  "edge_grown_mass_required_thrust_N": 0.8432151018961859,
+  "COL_useful_thrust_N": 1.3433333333333333,
+  "edge_thrust_utilization": 0.6277035497986495,
+  "midpoint_COL_mass_fraction_per_year": 0.0030321701319567795,
+  "midpoint_COL_EP_electric_W": 7017.57195880854,
+  "body_bounding_diameter_m": 143.61406616345073,
+  "pitch_m": 200.0,
+  "single_body_margin_m": 28.192966918274635,
+  "log10_global_probability_bound_sigma1": -124.36719306306276,
+  "log10_global_bound_double_sigma": -12.932441818886053,
+  "log10_global_bound_five_sigma": 0.0,
+  "fault_from_rest_full_dark_margin_s": 5080.490247411895,
+  "control_bounds": [
+    {
+      "r_AU": 0.82,
+      "each_m_s_yr": {
+        "planet": 82.33642070372379,
+        "mutual": 1.0966319992572677,
+        "srp_residual": 0.6404827141073228,
+        "velocity_light": 0.014054095187500063,
+        "beam_residual": 0.014272699945353367
+      },
+      "total_m_s_yr": 84.10186221222122,
+      "unbalanced_beam_extra_m_s_yr": 1.4129972945899834,
+      "dark_hold_N": 0.14161137679406274
+    },
+    {
+      "r_AU": 0.8799999999999999,
+      "each_m_s_yr": {
+        "planet": 80.31603879514898,
+        "mutual": 1.0966319992572677,
+        "srp_residual": 0.5561216128173606,
+        "velocity_light": 0.011779608079694368,
+        "beam_residual": 0.01239277304139412
+      },
+      "total_m_s_yr": 81.9929647883447,
+      "unbalanced_beam_extra_m_s_yr": 1.2268845310980179,
+      "dark_hold_N": 0.12295905185476216
+    },
+    {
+      "r_AU": 0.94,
+      "each_m_s_yr": {
+        "planet": 321.4968550263197,
+        "mutual": 1.0966319992572677,
+        "srp_residual": 0.48739313825912617,
+        "velocity_light": 0.00998890511159802,
+        "beam_residual": 0.010861208061629248
+      },
+      "total_m_s_yr": 323.1017302770094,
+      "unbalanced_beam_extra_m_s_yr": 1.0752595981012956,
+      "dark_hold_N": 0.10776311651915775
+    }
+  ],
+  "full_belt_mutual_acceleration_bound_m_s2": 3.475017109213843e-08,
+  "mean_beta": 0.0002301284651245929,
+  "standalone_one_day_dark_constant_acceleration_excursion_m": 7575.31916480119,
+  "debris": {
+    "full_belt_mixed_fragment_hit_rate_yr": 0.9137687424069412,
+    "assumed_damaging_fragments": 100,
+    "relative_speed_m_s": 6350.11763451822,
+    "max_residence_s_for_mean_secondary_below_one": 347094.9092601046,
+    "one_year_reproduction": 59.89899310568694,
+    "annual_uncontained_rate_per_element_for_one_fleet_loss": 2.6938002125724783e-18
+  },
+  "midpoint_equivalent_propellant_fraction_per_yr": 0.002729367311987585,
+  "midpoint_thruster_electric_W_at_30km_s_60pct": 4532.181890063848,
+  "rebound": {
+    "integrator": "REBOUND IAS15; eight massive planets, 4 massless free tracers; daily samples",
+    "radius_AU": 0.8799999999999999,
+    "inclination_deg": 8.0,
+    "days": 731,
+    "mean_beta": 0.0002301284651245929,
+    "free_max_radial_error_m": 55241866.83191742,
+    "free_max_slot_error_m": 232366405.30226025,
+    "free_neighbor_min_chord_m": 199.05564381831772,
+    "nominal_chord_m": 200.0,
+    "ideal_cancel_planet_dv_m_s_yr": [
+      5.524064070466117,
+      5.524064061853974,
+      7.0439908035694145,
+      2.538080246100304
+    ]
+  }
+}

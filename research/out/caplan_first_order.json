@@ -1,0 +1,505 @@
+{
+  "inputs": {
+    "L_W": 3.828e+26,
+    "M_sun_kg": 1.9884098709677423e+30,
+    "R_sun_m": 695700000.0,
+    "GM_sun_m3_s2": 1.32712440018e+20,
+    "collector_orbit_AU": 0.55,
+    "S_collector_W_m2": 4499.723852590331,
+    "collector_areal_density_kg_m2": 0.29,
+    "collector_aperture_to_DC_eff_0p55AU": 0.03264475738283023,
+    "lift_energy_surface_to_infinity_J_kg": 190761017705.9077,
+    "lift_energy_surface_to_0p4AU_J_kg": 188543198037.13486,
+    "solar_surface_escape_speed_km_s": 617.674700317097,
+    "He_mass_fraction_used": 0.25
+  },
+  "passive_caplan_eps1": {
+    "a_m_s2": 4.2810870302679854e-13,
+    "thrust_N": 8.51255570945684e+17,
+    "kinematics": {
+      "1 Myr": {
+        "dv_km_s": 0.013510083206638499,
+        "d_pc": 0.006908413031108259,
+        "d_ly": 0.022532465980414508
+      },
+      "10 Myr": {
+        "dv_km_s": 0.13510083206638498,
+        "d_pc": 0.6908413031108258,
+        "d_ly": 2.2532465980414504
+      },
+      "1 Gyr": {
+        "dv_km_s": 13.510083206638498,
+        "d_pc": 6908.413031108259,
+        "d_ly": 22532.46598041451
+      }
+    },
+    "paper_says": "a ~ 4e-13 m/s^2; ~325 pc per 225 Myr orbit; 0.6 pc in 10 Myr",
+    "d_pc_225Myr": 349.7384096998556
+  },
+  "statite_max_areal_density_g_m2": 1.5312980297718546,
+  "statite_vs_our_collector": 189.3818148797635,
+  "active": [
+    {
+      "label": "Caplan 'match passive' 1e15 g/s, all exhaust at 0.004c (Eq.7 convention)",
+      "mdot_lift_kg_s": 1000000000000.0,
+      "exhaust_speed_frac_c": 0.004,
+      "exhaust_mass_fraction": 1.0,
+      "thrust_N": 1.199169832e+18,
+      "a_m_s2": 6.030798023630682e-13,
+      "kinematics": {
+        "1 Myr": {
+          "dv_km_s": 0.019031751171052762,
+          "d_pc": 0.009731931016554018,
+          "d_ly": 0.03174164653543684
+        },
+        "10 Myr": {
+          "dv_km_s": 0.1903175117105276,
+          "d_pc": 0.9731931016554016,
+          "d_ly": 3.174164653543684
+        },
+        "1 Gyr": {
+          "dv_km_s": 19.03175117105276,
+          "d_pc": 9731.931016554017,
+          "d_ly": 31741.646535436837
+        }
+      },
+      "P_lift_W": 1.907610177059077e+23,
+      "P_lift_over_L": 0.0004983307672568122,
+      "counterjet_speed_needed_km_s": null,
+      "counterjet_power_min_W": null,
+      "counterjet_power_over_L": null,
+      "caplan_counterjet_1e-4c_power_W": null,
+      "caplan_counterjet_momentum_over_needed": null,
+      "P_total_over_L": 0.0004983307672568122,
+      "solar_mass_fraction_used": {
+        "1 Myr": 1.5870772148521465e-05,
+        "10 Myr": 0.00015870772148521463,
+        "1 Gyr": 0.015870772148521464
+      },
+      "solar_mass_fraction_lifted": {
+        "1 Myr": 1.5870772148521465e-05,
+        "10 Myr": 0.00015870772148521463,
+        "1 Gyr": 0.015870772148521464
+      },
+      "mass_loss_Msun_yr": 1.587077214852146e-11,
+      "feasibility": {
+        "1 Myr": "within mass budget",
+        "10 Myr": "within mass budget",
+        "1 Gyr": "within mass budget"
+      },
+      "swarm_for_total_power": {
+        "design PV collector (0.29 kg/m2, aged 3.3% aperture-to-DC)": {
+          "area_m2": 1.2986446283281578e+21,
+          "area_over_full_shell_at_0p55AU": 0.015265261781939701,
+          "mass_kg": 3.766069422151657e+20,
+          "mass_over_Mercury": 0.0011408528739364626,
+          "mass_over_Moon": 0.005129487090917539,
+          "mass_over_Main asteroid belt": 0.1576500042761318
+        },
+        "design PV collector at 20% reference cell efficiency": {
+          "area_m2": 2.1196969409144223e+20,
+          "area_over_full_shell_at_0p55AU": 0.0024916538362840606,
+          "mass_kg": 6.147121128651824e+19,
+          "mass_over_Mercury": 0.00018621432639580213,
+          "mass_over_Moon": 0.0008372543079068135,
+          "mass_over_Main asteroid belt": 0.025732230704982352
+        },
+        "thin mirror beaming sunlight onto the Sun (6 g/m2, 76% delivered)": {
+          "area_m2": 5.541691348795876e+19,
+          "area_over_full_shell_at_0p55AU": 0.0006514127676559637,
+          "mass_kg": 3.325014809277526e+17,
+          "mass_over_Mercury": 1.0072444970699239e-06,
+          "mass_over_Moon": 4.528758933911095e-06,
+          "mass_over_Main asteroid belt": 0.00013918718434067538
+        }
+      },
+      "paper_says": "needs ~1e23 W (1e-3 L) to lift 1e15 g/s"
+    },
+    {
+      "label": "1e15 g/s lifted, only He (25%) in 0.004c jet, H returned",
+      "mdot_lift_kg_s": 1000000000000.0,
+      "exhaust_speed_frac_c": 0.004,
+      "exhaust_mass_fraction": 0.25,
+      "thrust_N": 2.99792458e+17,
+      "a_m_s2": 1.5076995059076705e-13,
+      "kinematics": {
+        "1 Myr": {
+          "dv_km_s": 0.0047579377927631904,
+          "d_pc": 0.0024329827541385044,
+          "d_ly": 0.00793541163385921
+        },
+        "10 Myr": {
+          "dv_km_s": 0.0475793779276319,
+          "d_pc": 0.2432982754138504,
+          "d_ly": 0.793541163385921
+        },
+        "1 Gyr": {
+          "dv_km_s": 4.75793779276319,
+          "d_pc": 2432.9827541385043,
+          "d_ly": 7935.411633859209
+        }
+      },
+      "P_lift_W": 1.907610177059077e+23,
+      "P_lift_over_L": 0.0004983307672568122,
+      "counterjet_speed_needed_km_s": 399.72327733333333,
+      "counterjet_power_min_W": 5.991701191578785e+22,
+      "counterjet_power_over_L": 0.00015652301963371956,
+      "caplan_counterjet_1e-4c_power_W": 3.3703319202630664e+20,
+      "caplan_counterjet_momentum_over_needed": 0.075,
+      "P_total_over_L": 0.0006548537868905317,
+      "solar_mass_fraction_used": {
+        "1 Myr": 3.967693037130366e-06,
+        "10 Myr": 3.967693037130366e-05,
+        "1 Gyr": 0.003967693037130366
+      },
+      "solar_mass_fraction_lifted": {
+        "1 Myr": 1.5870772148521465e-05,
+        "10 Myr": 0.00015870772148521463,
+        "1 Gyr": 0.015870772148521464
+      },
+      "mass_loss_Msun_yr": 3.967693037130365e-12,
+      "feasibility": {
+        "1 Myr": "within mass budget",
+        "10 Myr": "within mass budget",
+        "1 Gyr": "within mass budget"
+      },
+      "swarm_for_total_power": {
+        "design PV collector (0.29 kg/m2, aged 3.3% aperture-to-DC)": {
+          "area_m2": 1.7065419367283027e+21,
+          "area_over_full_shell_at_0p55AU": 0.0200599985844881,
+          "mass_kg": 4.9489716165120773e+20,
+          "mass_over_Mercury": 0.001499188639093659,
+          "mass_over_Moon": 0.006740631458066027,
+          "mass_over_Main asteroid belt": 0.20716702456850394
+        },
+        "design PV collector at 20% reference cell efficiency": {
+          "area_m2": 2.7854823744060326e+20,
+          "area_over_full_shell_at_0p55AU": 0.003274268934452659,
+          "mass_kg": 8.077898885777493e+19,
+          "mass_over_Mercury": 0.00024470324697153955,
+          "mass_over_Moon": 0.0011002313927781931,
+          "mass_over_Main asteroid belt": 0.0338145862738082
+        },
+        "thin mirror beaming sunlight onto the Sun (6 g/m2, 76% delivered)": {
+          "area_m2": 7.282306861192243e+19,
+          "area_over_full_shell_at_0p55AU": 0.0008560180220791266,
+          "mass_kg": 4.369384116715346e+17,
+          "mass_over_Mercury": 1.3236145880813504e-06,
+          "mass_over_Moon": 5.951217810835394e-06,
+          "mass_over_Main asteroid belt": 0.00018290513197462182
+        }
+      },
+      "paper_says": "secondary H jet at ~1e-4 c needs only ~1e-6 L"
+    },
+    {
+      "label": "Caplan maximum: eps=1, mdot = L/(GM/R), all exhaust at 0.004c",
+      "mdot_lift_kg_s": 2006699296342373.2,
+      "exhaust_speed_frac_c": 0.004,
+      "exhaust_mass_fraction": 1.0,
+      "thrust_N": 2.406373258069402e+21,
+      "a_m_s2": 1.2101998150402665e-09,
+      "kinematics": {
+        "1 Myr": {
+          "dv_km_s": 38.19100168311471,
+          "d_pc": 19.52905912297146,
+          "d_ly": 63.69593976740943
+        },
+        "10 Myr": {
+          "dv_km_s": 381.9100168311471,
+          "d_pc": 1952.9059122971462,
+          "d_ly": 6369.593976740943
+        },
+        "1 Gyr": {
+          "dv_km_s": 38191.001683114715,
+          "d_pc": 19529059.122971464,
+          "d_ly": 63695939.76740944
+        }
+      },
+      "P_lift_W": 3.828e+26,
+      "P_lift_over_L": 1.0,
+      "counterjet_speed_needed_km_s": null,
+      "counterjet_power_min_W": null,
+      "counterjet_power_over_L": null,
+      "caplan_counterjet_1e-4c_power_W": null,
+      "caplan_counterjet_momentum_over_needed": null,
+      "P_total_over_L": 1.0,
+      "solar_mass_fraction_used": {
+        "1 Myr": 0.03184786730284816,
+        "10 Myr": 0.3184786730284815,
+        "1 Gyr": 31.847867302848158
+      },
+      "solar_mass_fraction_lifted": {
+        "1 Myr": 0.03184786730284816,
+        "10 Myr": 0.3184786730284815,
+        "1 Gyr": 31.847867302848158
+      },
+      "mass_loss_Msun_yr": 3.1847867302848156e-08,
+      "feasibility": {
+        "1 Myr": "within mass budget",
+        "10 Myr": "exceeds Caplan's 0.1 Msun budget",
+        "1 Gyr": "IMPOSSIBLE at this rate (exceeds available exhaust mass)"
+      },
+      "swarm_for_total_power": {
+        "design PV collector (0.29 kg/m2, aged 3.3% aperture-to-DC)": {
+          "area_m2": 2.6059892618649176e+24,
+          "area_over_full_shell_at_0p55AU": 30.632790076300527,
+          "mass_kg": 7.557368859408261e+23,
+          "mass_over_Mercury": 2.2893486593584744,
+          "mass_over_Moon": 10.293338135941516,
+          "mass_over_Main asteroid belt": 316.3561526492859
+        },
+        "design PV collector at 20% reference cell efficiency": {
+          "area_m2": 4.2535943597920526e+23,
+          "area_over_full_shell_at_0p55AU": 5.0,
+          "mass_kg": 1.2335423643396952e+23,
+          "mass_over_Mercury": 0.37367615774732515,
+          "mass_over_Moon": 1.6801176305362233,
+          "mass_over_Main asteroid belt": 51.6368492490077
+        },
+        "thin mirror beaming sunlight onto the Sun (6 g/m2, 76% delivered)": {
+          "area_m2": 1.1120508130175302e+23,
+          "area_over_full_shell_at_0p55AU": 1.3071895424836604,
+          "mass_kg": 6.672304878105182e+20,
+          "mass_over_Mercury": 0.0020212368235149438,
+          "mass_over_Moon": 0.00908785736598363,
+          "mass_over_Main asteroid belt": 0.2793068248763095
+        }
+      },
+      "paper_says": "~1e18 g/s, a ~1e-9 m/s^2, ~10 pc in 1 Myr, dv ~200 km/s in 5 Myr, 1e-8 Msun/yr"
+    },
+    {
+      "label": "eps=1 lift, He-only jet at 0.004c, H counter-jet balanced",
+      "mdot_lift_kg_s": 2006699296342373.2,
+      "exhaust_speed_frac_c": 0.004,
+      "exhaust_mass_fraction": 0.25,
+      "thrust_N": 6.015933145173505e+20,
+      "a_m_s2": 3.025499537600666e-10,
+      "kinematics": {
+        "1 Myr": {
+          "dv_km_s": 9.547750420778678,
+          "d_pc": 4.882264780742865,
+          "d_ly": 15.923984941852357
+        },
+        "10 Myr": {
+          "dv_km_s": 95.47750420778678,
+          "d_pc": 488.22647807428655,
+          "d_ly": 1592.3984941852357
+        },
+        "1 Gyr": {
+          "dv_km_s": 9547.750420778679,
+          "d_pc": 4882264.780742866,
+          "d_ly": 15923984.94185236
+        }
+      },
+      "P_lift_W": 3.828e+26,
+      "P_lift_over_L": 1.0,
+      "counterjet_speed_needed_km_s": 399.72327733333333,
+      "counterjet_power_min_W": 1.2023542565034905e+26,
+      "counterjet_power_over_L": 0.31409463336036847,
+      "caplan_counterjet_1e-4c_power_W": 6.763242692832135e+23,
+      "caplan_counterjet_momentum_over_needed": 0.07500000000000001,
+      "P_total_over_L": 1.3140946333603685,
+      "solar_mass_fraction_used": {
+        "1 Myr": 0.00796196682571204,
+        "10 Myr": 0.07961966825712037,
+        "1 Gyr": 7.9619668257120395
+      },
+      "solar_mass_fraction_lifted": {
+        "1 Myr": 0.03184786730284816,
+        "10 Myr": 0.3184786730284815,
+        "1 Gyr": 31.847867302848158
+      },
+      "mass_loss_Msun_yr": 7.961966825712039e-09,
+      "feasibility": {
+        "1 Myr": "within mass budget",
+        "10 Myr": "within mass budget",
+        "1 Gyr": "IMPOSSIBLE at this rate (exceeds available exhaust mass)"
+      },
+      "swarm_for_total_power": {
+        "design PV collector (0.29 kg/m2, aged 3.3% aperture-to-DC)": {
+          "area_m2": 3.424516503611436e+24,
+          "area_over_full_shell_at_0p55AU": 40.25438504412127,
+          "mass_kg": 9.931097860473163e+23,
+          "mass_over_Mercury": 3.0084207871537254,
+          "mass_over_Moon": 13.526420403804362,
+          "mass_over_Main asteroid belt": 415.72192242696
+        },
+        "design PV collector at 20% reference cell efficiency": {
+          "area_m2": 5.589625520694669e+23,
+          "area_over_full_shell_at_0p55AU": 6.570473166801842,
+          "mass_kg": 1.620991401001454e+23,
+          "mass_over_Mercury": 0.49104583351048253,
+          "mass_over_Moon": 2.20783356170179,
+          "mass_over_Main asteroid belt": 67.8557064817594
+        },
+        "thin mirror beaming sunlight onto the Sun (6 g/m2, 76% delivered)": {
+          "area_m2": 1.461340005410371e+23,
+          "area_over_full_shell_at_0p55AU": 1.7177707625625733,
+          "mass_kg": 8.768040032462226e+20,
+          "mass_over_Mercury": 0.002656096462531346,
+          "mass_over_Moon": 0.011942304593383583,
+          "mass_over_Main asteroid belt": 0.3670355996308825
+        }
+      },
+      "paper_says": ""
+    },
+    {
+      "label": "Badescu limit eps=0.1 (Caplan Sec 3.2): a ~1e-10",
+      "mdot_lift_kg_s": 200669929634237.34,
+      "exhaust_speed_frac_c": 0.004,
+      "exhaust_mass_fraction": 1.0,
+      "thrust_N": 2.406373258069402e+20,
+      "a_m_s2": 1.2101998150402666e-10,
+      "kinematics": {
+        "1 Myr": {
+          "dv_km_s": 3.8191001683114716,
+          "d_pc": 1.9529059122971464,
+          "d_ly": 6.369593976740944
+        },
+        "10 Myr": {
+          "dv_km_s": 38.19100168311471,
+          "d_pc": 195.29059122971464,
+          "d_ly": 636.9593976740944
+        },
+        "1 Gyr": {
+          "dv_km_s": 3819.100168311472,
+          "d_pc": 1952905.9122971466,
+          "d_ly": 6369593.976740944
+        }
+      },
+      "P_lift_W": 3.8280000000000007e+25,
+      "P_lift_over_L": 0.10000000000000002,
+      "counterjet_speed_needed_km_s": null,
+      "counterjet_power_min_W": null,
+      "counterjet_power_over_L": null,
+      "caplan_counterjet_1e-4c_power_W": null,
+      "caplan_counterjet_momentum_over_needed": null,
+      "P_total_over_L": 0.10000000000000002,
+      "solar_mass_fraction_used": {
+        "1 Myr": 0.003184786730284816,
+        "10 Myr": 0.031847867302848165,
+        "1 Gyr": 3.1847867302848156
+      },
+      "solar_mass_fraction_lifted": {
+        "1 Myr": 0.003184786730284816,
+        "10 Myr": 0.031847867302848165,
+        "1 Gyr": 3.1847867302848156
+      },
+      "mass_loss_Msun_yr": 3.184786730284816e-09,
+      "feasibility": {
+        "1 Myr": "within mass budget",
+        "10 Myr": "within mass budget",
+        "1 Gyr": "IMPOSSIBLE at this rate (exceeds available exhaust mass)"
+      },
+      "swarm_for_total_power": {
+        "design PV collector (0.29 kg/m2, aged 3.3% aperture-to-DC)": {
+          "area_m2": 2.6059892618649177e+23,
+          "area_over_full_shell_at_0p55AU": 3.0632790076300527,
+          "mass_kg": 7.55736885940826e+22,
+          "mass_over_Mercury": 0.22893486593584747,
+          "mass_over_Moon": 1.0293338135941517,
+          "mass_over_Main asteroid belt": 31.63561526492859
+        },
+        "design PV collector at 20% reference cell efficiency": {
+          "area_m2": 4.2535943597920535e+22,
+          "area_over_full_shell_at_0p55AU": 0.5000000000000001,
+          "mass_kg": 1.2335423643396954e+22,
+          "mass_over_Mercury": 0.03736761577473252,
+          "mass_over_Moon": 0.16801176305362236,
+          "mass_over_Main asteroid belt": 5.163684924900771
+        },
+        "thin mirror beaming sunlight onto the Sun (6 g/m2, 76% delivered)": {
+          "area_m2": 1.1120508130175304e+22,
+          "area_over_full_shell_at_0p55AU": 0.13071895424836605,
+          "mass_kg": 6.672304878105182e+19,
+          "mass_over_Mercury": 0.00020212368235149442,
+          "mass_over_Moon": 0.0009087857365983632,
+          "mass_over_Main asteroid belt": 0.027930682487630948
+        }
+      },
+      "paper_says": "~1e-10 m/s^2"
+    },
+    {
+      "label": "eps=1, cooler burn 0.1 GK (0.001c, 12C)",
+      "mdot_lift_kg_s": 2006699296342373.2,
+      "exhaust_speed_frac_c": 0.001,
+      "exhaust_mass_fraction": 1.0,
+      "thrust_N": 6.015933145173505e+20,
+      "a_m_s2": 3.025499537600666e-10,
+      "kinematics": {
+        "1 Myr": {
+          "dv_km_s": 9.547750420778678,
+          "d_pc": 4.882264780742865,
+          "d_ly": 15.923984941852357
+        },
+        "10 Myr": {
+          "dv_km_s": 95.47750420778678,
+          "d_pc": 488.22647807428655,
+          "d_ly": 1592.3984941852357
+        },
+        "1 Gyr": {
+          "dv_km_s": 9547.750420778679,
+          "d_pc": 4882264.780742866,
+          "d_ly": 15923984.94185236
+        }
+      },
+      "P_lift_W": 3.828e+26,
+      "P_lift_over_L": 1.0,
+      "counterjet_speed_needed_km_s": null,
+      "counterjet_power_min_W": null,
+      "counterjet_power_over_L": null,
+      "caplan_counterjet_1e-4c_power_W": null,
+      "caplan_counterjet_momentum_over_needed": null,
+      "P_total_over_L": 1.0,
+      "solar_mass_fraction_used": {
+        "1 Myr": 0.03184786730284816,
+        "10 Myr": 0.3184786730284815,
+        "1 Gyr": 31.847867302848158
+      },
+      "solar_mass_fraction_lifted": {
+        "1 Myr": 0.03184786730284816,
+        "10 Myr": 0.3184786730284815,
+        "1 Gyr": 31.847867302848158
+      },
+      "mass_loss_Msun_yr": 3.1847867302848156e-08,
+      "feasibility": {
+        "1 Myr": "within mass budget",
+        "10 Myr": "exceeds Caplan's 0.1 Msun budget",
+        "1 Gyr": "IMPOSSIBLE at this rate (exceeds available exhaust mass)"
+      },
+      "swarm_for_total_power": {
+        "design PV collector (0.29 kg/m2, aged 3.3% aperture-to-DC)": {
+          "area_m2": 2.6059892618649176e+24,
+          "area_over_full_shell_at_0p55AU": 30.632790076300527,
+          "mass_kg": 7.557368859408261e+23,
+          "mass_over_Mercury": 2.2893486593584744,
+          "mass_over_Moon": 10.293338135941516,
+          "mass_over_Main asteroid belt": 316.3561526492859
+        },
+        "design PV collector at 20% reference cell efficiency": {
+          "area_m2": 4.2535943597920526e+23,
+          "area_over_full_shell_at_0p55AU": 5.0,
+          "mass_kg": 1.2335423643396952e+23,
+          "mass_over_Mercury": 0.37367615774732515,
+          "mass_over_Moon": 1.6801176305362233,
+          "mass_over_Main asteroid belt": 51.6368492490077
+        },
+        "thin mirror beaming sunlight onto the Sun (6 g/m2, 76% delivered)": {
+          "area_m2": 1.1120508130175302e+23,
+          "area_over_full_shell_at_0p55AU": 1.3071895424836604,
+          "mass_kg": 6.672304878105182e+20,
+          "mass_over_Mercury": 0.0020212368235149438,
+          "mass_over_Moon": 0.00908785736598363,
+          "mass_over_Main asteroid belt": 0.2793068248763095
+        }
+      },
+      "paper_says": ""
+    }
+  ],
+  "mdot_max_kg_s": 2006699296342373.2,
+  "eq7_coefficient_m_s2": 3.0254995376006665e-07,
+  "eq7_check_a_eps1_v0p004c": 1.2101998150402667e-09,
+  "rocket_dv_quarter_mass_0p004c_km_s": 344.9796624914138,
+  "rocket_dv_half_mass_0p004c_km_s": 831.2011880633432,
+  "time_to_200km_s_at_max_Myr": 5.236835672954487
+}

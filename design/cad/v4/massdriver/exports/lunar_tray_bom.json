@@ -1,0 +1,151 @@
+{
+  "name": "lunar_tray",
+  "role": "Depot-resident assay tray for four loose 12.5 kg glass pavers. Internal interleaves shown empty; assembled. Additional to MOON depot budget.",
+  "materials_density_assumptions_kg_m3": {
+    "alloy": 2700,
+    "oxide": 2600,
+    "steel": 7850,
+    "liner": 1200,
+    "lock": 2700,
+    "instrument": 1650,
+    "court": 0
+  },
+  "dimensions_note": "box L W H; rectangular tube L W H thickness; disc radius height; ring outer radius inner radius height",
+  "components": [
+    {
+      "part": "Folded sidewall",
+      "count": 1,
+      "geometry": "tube",
+      "dimensions_mm": [
+        480.0,
+        330.0,
+        282.0,
+        1.2
+      ],
+      "material": "alloy",
+      "unit_kg": 1.4757759359999767,
+      "total_kg": 1.4757759359999767,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Bottom skin",
+      "count": 1,
+      "geometry": "box",
+      "dimensions_mm": [
+        480.0,
+        330.0,
+        1.5
+      ],
+      "material": "alloy",
+      "unit_kg": 0.6415200000000001,
+      "total_kg": 0.6415200000000001,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Lid skin",
+      "count": 1,
+      "geometry": "box",
+      "dimensions_mm": [
+        480.0,
+        330.0,
+        1.2
+      ],
+      "material": "alloy",
+      "unit_kg": 0.513216,
+      "total_kg": 0.513216,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Top hem",
+      "count": 1,
+      "geometry": "tube",
+      "dimensions_mm": [
+        480.0,
+        330.0,
+        2.8,
+        8
+      ],
+      "material": "alloy",
+      "unit_kg": 0.09604223999999996,
+      "total_kg": 0.09604223999999996,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Replaceable underside runner",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        36,
+        312.0,
+        2.5
+      ],
+      "material": "liner",
+      "unit_kg": 0.033696000000000004,
+      "total_kg": 0.06739200000000001,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Lid stiffening strip",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        30,
+        310.0,
+        3
+      ],
+      "material": "alloy",
+      "unit_kg": 0.07533000000000001,
+      "total_kg": 0.15066000000000002,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Side catch",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        37,
+        7,
+        32
+      ],
+      "material": "lock",
+      "unit_kg": 0.0223776,
+      "total_kg": 0.0895104,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Interleaf for ceramic",
+      "count": 5,
+      "geometry": "box",
+      "dimensions_mm": [
+        405,
+        254,
+        2
+      ],
+      "material": "liner",
+      "unit_kg": 0.24688800000000002,
+      "total_kg": 1.2344400000000002,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Recessed lot plate",
+      "count": 1,
+      "geometry": "box",
+      "dimensions_mm": [
+        83,
+        1,
+        22
+      ],
+      "material": "instrument",
+      "unit_kg": 0.0030129,
+      "total_kg": 0.0030129,
+      "mercury_bulk_candidate": false
+    }
+  ],
+  "geometric_kg": 4.271569475999977,
+  "modeled_solids": 18,
+  "bounds_mm": [
+    480.0,
+    330.0,
+    290.0
+  ]
+}

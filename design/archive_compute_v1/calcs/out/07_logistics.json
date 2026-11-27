@@ -1,0 +1,1065 @@
+{
+  "parking_orbit_altitudes": {
+    "earth": {
+      "value": 300.0,
+      "unit": "kilometer"
+    },
+    "mercury": {
+      "value": 200.0,
+      "unit": "kilometer"
+    }
+  },
+  "hohmann": {
+    "earth_C3": {
+      "value": 56.744573604116894,
+      "unit": "kilometer ** 2 / second ** 2"
+    },
+    "mercury_vinf": {
+      "value": 9.611496499728053,
+      "unit": "kilometer / second"
+    },
+    "LEO_injection": {
+      "value": 5.54523498925406,
+      "unit": "kilometer / second"
+    },
+    "mercury_capture": {
+      "value": 7.554819920500847,
+      "unit": "kilometer / second"
+    },
+    "mercury_deorbit": {
+      "value": 0.05744825725713326,
+      "unit": "kilometer / second"
+    },
+    "mercury_touchdown_braking": {
+      "value": 3.0636900427822535,
+      "unit": "kilometer / second"
+    },
+    "capture_plus_landing": {
+      "value": 10.675958220540235,
+      "unit": "kilometer / second"
+    },
+    "LEO_to_surface_ideal_dv": {
+      "value": 16.221193209794293,
+      "unit": "kilometer / second"
+    },
+    "flight_time": {
+      "value": 105.48340881419423,
+      "unit": "day"
+    }
+  },
+  "lambert": {
+    "synodic_period": {
+      "value": 115.87703671957742,
+      "unit": "day"
+    },
+    "grid_span": {
+      "value": 116.0,
+      "unit": "day"
+    },
+    "grid_departure_step": {
+      "value": 2.0,
+      "unit": "day"
+    },
+    "grid_flight_time_step": {
+      "value": 4.0,
+      "unit": "day"
+    },
+    "grid_flight_time_min": {
+      "value": 60.0,
+      "unit": "day"
+    },
+    "grid_flight_time_max": {
+      "value": 200.0,
+      "unit": "day"
+    },
+    "grid_solved": {
+      "value": 2124.0,
+      "unit": "dimensionless"
+    },
+    "grid_attempted": {
+      "value": 2124.0,
+      "unit": "dimensionless"
+    },
+    "minimum_total_dv": {
+      "departure_TDB": "2028-04-04T00:00:00.000",
+      "arrival_TDB": "2028-06-27T00:00:00.000",
+      "flight_time": {
+        "value": 84.0,
+        "unit": "day"
+      },
+      "earth_C3": {
+        "value": 92.29179346376007,
+        "unit": "kilometer ** 2 / second ** 2"
+      },
+      "mercury_vinf": {
+        "value": 10.899296385188045,
+        "unit": "kilometer / second"
+      },
+      "LEO_injection": {
+        "value": 6.823003806818302,
+        "unit": "kilometer / second"
+      },
+      "mercury_capture": {
+        "value": 8.750894213904095,
+        "unit": "kilometer / second"
+      },
+      "mercury_deorbit": {
+        "value": 0.05744825725713326,
+        "unit": "kilometer / second"
+      },
+      "mercury_touchdown_braking": {
+        "value": 3.0636900427822535,
+        "unit": "kilometer / second"
+      },
+      "capture_plus_landing": {
+        "value": 11.872032513943482,
+        "unit": "kilometer / second"
+      },
+      "LEO_to_surface_ideal_dv": {
+        "value": 18.695036320761783,
+        "unit": "kilometer / second"
+      }
+    },
+    "minimum_C3": {
+      "departure_TDB": "2028-03-19T00:00:00.000",
+      "arrival_TDB": "2028-06-19T00:00:00.000",
+      "flight_time": {
+        "value": 92.0,
+        "unit": "day"
+      },
+      "earth_C3": {
+        "value": 75.93175119375842,
+        "unit": "kilometer ** 2 / second ** 2"
+      },
+      "mercury_vinf": {
+        "value": 13.56635796274956,
+        "unit": "kilometer / second"
+      },
+      "LEO_injection": {
+        "value": 6.249449688520667,
+        "unit": "kilometer / second"
+      },
+      "mercury_capture": {
+        "value": 11.27922050326829,
+        "unit": "kilometer / second"
+      },
+      "mercury_deorbit": {
+        "value": 0.05744825725713326,
+        "unit": "kilometer / second"
+      },
+      "mercury_touchdown_braking": {
+        "value": 3.0636900427822535,
+        "unit": "kilometer / second"
+      },
+      "capture_plus_landing": {
+        "value": 14.400358803307677,
+        "unit": "kilometer / second"
+      },
+      "LEO_to_surface_ideal_dv": {
+        "value": 20.649808491828345,
+        "unit": "kilometer / second"
+      }
+    },
+    "minimum_arrival_vinf": {
+      "departure_TDB": "2028-04-26T00:00:00.000",
+      "arrival_TDB": "2028-10-11T00:00:00.000",
+      "flight_time": {
+        "value": 168.0,
+        "unit": "day"
+      },
+      "earth_C3": {
+        "value": 210.88884972602403,
+        "unit": "kilometer ** 2 / second ** 2"
+      },
+      "mercury_vinf": {
+        "value": 9.825467658412268,
+        "unit": "kilometer / second"
+      },
+      "LEO_injection": {
+        "value": 10.447395637449734,
+        "unit": "kilometer / second"
+      },
+      "mercury_capture": {
+        "value": 7.752067553374463,
+        "unit": "kilometer / second"
+      },
+      "mercury_deorbit": {
+        "value": 0.05744825725713326,
+        "unit": "kilometer / second"
+      },
+      "mercury_touchdown_braking": {
+        "value": 3.0636900427822535,
+        "unit": "kilometer / second"
+      },
+      "capture_plus_landing": {
+        "value": 10.87320585341385,
+        "unit": "kilometer / second"
+      },
+      "LEO_to_surface_ideal_dv": {
+        "value": 21.32060149086358,
+        "unit": "kilometer / second"
+      }
+    },
+    "minimum_total_dv_endpoint_residual": {
+      "value": 6.607589294444887,
+      "unit": "meter"
+    }
+  },
+  "starship_lambert": {
+    "LEO_payload_design_floor": {
+      "value": 100.0,
+      "unit": "metric_ton"
+    },
+    "tank_design_capacity": {
+      "value": 1600.0,
+      "unit": "metric_ton"
+    },
+    "assumed_dry_mass": {
+      "value": 120.0,
+      "unit": "metric_ton"
+    },
+    "assumed_isp": {
+      "value": 375.0,
+      "unit": "second"
+    },
+    "assumed_dv_margin": {
+      "value": 0.5,
+      "unit": "kilometer / second"
+    },
+    "assumed_net_propellant_per_tanker": {
+      "value": 80.0,
+      "unit": "metric_ton"
+    },
+    "seed_mass": {
+      "value": 100.0,
+      "unit": "metric_ton"
+    },
+    "single_ship_full_seed_propellant_required": {
+      "value": 40449.13832486468,
+      "unit": "metric_ton"
+    },
+    "modeled_maximum_cargo_per_ship": {
+      "value": 0.0,
+      "unit": "metric_ton"
+    },
+    "feasible": false,
+    "cargo_ships": null,
+    "tanker_flights": null,
+    "total_earth_launches": null
+  },
+  "starship_hohmann": {
+    "LEO_payload_design_floor": {
+      "value": 100.0,
+      "unit": "metric_ton"
+    },
+    "tank_design_capacity": {
+      "value": 1600.0,
+      "unit": "metric_ton"
+    },
+    "assumed_dry_mass": {
+      "value": 120.0,
+      "unit": "metric_ton"
+    },
+    "assumed_isp": {
+      "value": 375.0,
+      "unit": "second"
+    },
+    "assumed_dv_margin": {
+      "value": 0.5,
+      "unit": "kilometer / second"
+    },
+    "assumed_net_propellant_per_tanker": {
+      "value": 80.0,
+      "unit": "metric_ton"
+    },
+    "seed_mass": {
+      "value": 100.0,
+      "unit": "metric_ton"
+    },
+    "single_ship_full_seed_propellant_required": {
+      "value": 20534.672839345458,
+      "unit": "metric_ton"
+    },
+    "modeled_maximum_cargo_per_ship": {
+      "value": 0.0,
+      "unit": "metric_ton"
+    },
+    "feasible": false,
+    "cargo_ships": null,
+    "tanker_flights": null,
+    "total_earth_launches": null
+  },
+  "solar_electric": {
+    "isp": {
+      "value": 3100.0,
+      "unit": "second"
+    },
+    "power_electric_per_tug": {
+      "value": 500.0,
+      "unit": "kilowatt"
+    },
+    "efficiency": {
+      "value": 0.65,
+      "unit": "dimensionless"
+    },
+    "assumed_tug_dry_mass": {
+      "value": 30.0,
+      "unit": "metric_ton"
+    },
+    "heliocentric_dv": {
+      "value": 18.087426712289428,
+      "unit": "kilometer / second"
+    },
+    "thrust_per_tug": {
+      "value": 21.38114640115011,
+      "unit": "newton"
+    },
+    "propellant_per_tug": {
+      "value": 243.02601751080076,
+      "unit": "metric_ton"
+    },
+    "heliocentric_start_mass_per_stack": {
+      "value": 541.9602252213891,
+      "unit": "metric_ton"
+    },
+    "continuous_thrust_time": {
+      "value": 3999.359182043213,
+      "unit": "day"
+    },
+    "continuous_thrust_years": {
+      "value": 10.949648684581007,
+      "unit": "year"
+    },
+    "lander_dry_mass": {
+      "value": 20.0,
+      "unit": "metric_ton"
+    },
+    "lander_isp": {
+      "value": 365.0,
+      "unit": "second"
+    },
+    "landing_propellant_per_lander": {
+      "value": 198.9342077105884,
+      "unit": "metric_ton"
+    },
+    "injection_propellant_per_ship": {
+      "value": 1148.53665042412,
+      "unit": "metric_ton"
+    },
+    "independent_stacks": {
+      "value": 2.0,
+      "unit": "dimensionless"
+    },
+    "seed_per_lander": {
+      "value": 50.0,
+      "unit": "metric_ton"
+    },
+    "maximum_seed_per_lander": {
+      "value": 87.35680538952224,
+      "unit": "metric_ton"
+    },
+    "cargo_flights": {
+      "value": 12.0,
+      "unit": "dimensionless"
+    },
+    "tanker_flights": {
+      "value": 30.0,
+      "unit": "dimensionless"
+    },
+    "total_earth_launches": {
+      "value": 42.0,
+      "unit": "dimensionless"
+    },
+    "ideal_planetary_legs_at_zero_vinf": {
+      "earth_C3": {
+        "value": 0.0,
+        "unit": "kilometer ** 2 / second ** 2"
+      },
+      "mercury_vinf": {
+        "value": 0.0,
+        "unit": "kilometer / second"
+      },
+      "LEO_injection": {
+        "value": 3.2001144999759736,
+        "unit": "kilometer / second"
+      },
+      "mercury_capture": {
+        "value": 1.1966688601261093,
+        "unit": "kilometer / second"
+      },
+      "mercury_deorbit": {
+        "value": 0.05744825725713326,
+        "unit": "kilometer / second"
+      },
+      "mercury_touchdown_braking": {
+        "value": 3.0636900427822535,
+        "unit": "kilometer / second"
+      },
+      "capture_plus_landing": {
+        "value": 4.317807160165496,
+        "unit": "kilometer / second"
+      },
+      "LEO_to_surface_ideal_dv": {
+        "value": 7.517921660141469,
+        "unit": "kilometer / second"
+      }
+    }
+  },
+  "launcher_and_transfers": {
+    "pilot_collector_area": {
+      "value": 2.5,
+      "unit": "kilometer ** 2"
+    },
+    "pilot_collector_mass": {
+      "value": 725000.0,
+      "unit": "kilogram"
+    },
+    "pilot_delivery_duration": {
+      "value": 2.0,
+      "unit": "year"
+    },
+    "pilot_gross_average_mass_flow": {
+      "value": 0.014358664790731867,
+      "unit": "kilogram / second"
+    },
+    "net_payload_fraction": 0.8,
+    "shot_mass_gross": {
+      "value": 100.0,
+      "unit": "kilogram"
+    },
+    "average_shot_interval": {
+      "value": 116.07393103448277,
+      "unit": "minute"
+    },
+    "launcher_efficiency": {
+      "value": 0.8,
+      "unit": "dimensionless"
+    },
+    "bare_escape": {
+      "muzzle_speed": {
+        "value": 4.249851413560321,
+        "unit": "kilometer / second"
+      },
+      "mercury_escape_vinf": {
+        "value": 0.0,
+        "unit": "kilometer / second"
+      },
+      "mechanical_energy_per_kg": {
+        "value": 9.030618518670327,
+        "unit": "megajoule / kilogram"
+      },
+      "electrical_energy_per_kg": {
+        "value": 11.288273148337908,
+        "unit": "megajoule / kilogram"
+      },
+      "mean_electrical_power": {
+        "value": 0.1620845302032035,
+        "unit": "megawatt"
+      },
+      "electrical_energy_per_shot": {
+        "value": 1128.8273148337908,
+        "unit": "megajoule"
+      },
+      "mean_power_during_shot": {
+        "100": {
+          "value": 260.4800335299456,
+          "unit": "megawatt"
+        },
+        "1000": {
+          "value": 2604.800335299457,
+          "unit": "megawatt"
+        }
+      },
+      "track": {
+        "100": {
+          "length": {
+            "value": 9.208668116706857,
+            "unit": "kilometer"
+          },
+          "acceleration_time": {
+            "value": 4.333642389154626,
+            "unit": "second"
+          }
+        },
+        "1000": {
+          "length": {
+            "value": 0.9208668116706856,
+            "unit": "kilometer"
+          },
+          "acceleration_time": {
+            "value": 0.43336423891546255,
+            "unit": "second"
+          }
+        }
+      }
+    },
+    "coorbital_matching_A_M": {
+      "muzzle_speed": {
+        "value": 4.249851413560321,
+        "unit": "kilometer / second"
+      },
+      "mercury_escape_vinf": {
+        "value": 0.0,
+        "unit": "kilometer / second"
+      },
+      "mechanical_energy_per_kg": {
+        "value": 9.030618518670327,
+        "unit": "megajoule / kilogram"
+      },
+      "electrical_energy_per_kg": {
+        "value": 11.288273148337908,
+        "unit": "megajoule / kilogram"
+      },
+      "mean_electrical_power": {
+        "value": 0.1620845302032035,
+        "unit": "megawatt"
+      },
+      "electrical_energy_per_shot": {
+        "value": 1128.8273148337908,
+        "unit": "megajoule"
+      },
+      "mean_power_during_shot": {
+        "100": {
+          "value": 260.4800335299456,
+          "unit": "megawatt"
+        },
+        "1000": {
+          "value": 2604.800335299457,
+          "unit": "megawatt"
+        }
+      },
+      "track": {
+        "100": {
+          "length": {
+            "value": 9.208668116706857,
+            "unit": "kilometer"
+          },
+          "acceleration_time": {
+            "value": 4.333642389154626,
+            "unit": "second"
+          }
+        },
+        "1000": {
+          "length": {
+            "value": 0.9208668116706856,
+            "unit": "kilometer"
+          },
+          "acceleration_time": {
+            "value": 0.43336423891546255,
+            "unit": "second"
+          }
+        }
+      },
+      "signed_heliocentric_departure_tangential_dv": {
+        "value": 0.0,
+        "unit": "kilometer / second"
+      },
+      "collector_circularization_dv": {
+        "value": 0.0,
+        "unit": "kilometer / second"
+      },
+      "transfer_time": {
+        "value": 0.0,
+        "unit": "day"
+      }
+    },
+    "baseline_circular": {
+      "muzzle_speed": {
+        "value": 5.832313715010415,
+        "unit": "kilometer / second"
+      },
+      "mercury_escape_vinf": {
+        "value": 3.994326755907424,
+        "unit": "kilometer / second"
+      },
+      "mechanical_energy_per_kg": {
+        "value": 17.00794163514929,
+        "unit": "megajoule / kilogram"
+      },
+      "electrical_energy_per_kg": {
+        "value": 21.25992704393661,
+        "unit": "megajoule / kilogram"
+      },
+      "mean_electrical_power": {
+        "value": 0.30526416589930083,
+        "unit": "megawatt"
+      },
+      "electrical_energy_per_shot": {
+        "value": 2125.992704393661,
+        "unit": "megajoule"
+      },
+      "mean_power_during_shot": {
+        "100": {
+          "value": 357.47162058316786,
+          "unit": "megawatt"
+        },
+        "1000": {
+          "value": 3574.716205831679,
+          "unit": "megawatt"
+        }
+      },
+      "track": {
+        "100": {
+          "length": {
+            "value": 17.34327383474407,
+            "unit": "kilometer"
+          },
+          "acceleration_time": {
+            "value": 5.947304854369652,
+            "unit": "second"
+          }
+        },
+        "1000": {
+          "length": {
+            "value": 1.734327383474407,
+            "unit": "kilometer"
+          },
+          "acceleration_time": {
+            "value": 0.5947304854369652,
+            "unit": "second"
+          }
+        }
+      },
+      "signed_heliocentric_departure_tangential_dv": {
+        "value": 3.994326755907424,
+        "unit": "kilometer / second"
+      },
+      "collector_circularization_dv": {
+        "value": 3.657311649792366,
+        "unit": "kilometer / second"
+      },
+      "transfer_time": {
+        "value": 58.57347013992519,
+        "unit": "day"
+      }
+    },
+    "one_AU_circular": {
+      "muzzle_speed": {
+        "value": 10.509143733036735,
+        "unit": "kilometer / second"
+      },
+      "mercury_escape_vinf": {
+        "value": 9.611496499728053,
+        "unit": "kilometer / second"
+      },
+      "mechanical_energy_per_kg": {
+        "value": 55.221051000812636,
+        "unit": "megajoule / kilogram"
+      },
+      "electrical_energy_per_kg": {
+        "value": 69.02631375101579,
+        "unit": "megajoule / kilogram"
+      },
+      "mean_electrical_power": {
+        "value": 0.9911257008907214,
+        "unit": "megawatt"
+      },
+      "electrical_energy_per_shot": {
+        "value": 6902.63137510158,
+        "unit": "megajoule"
+      },
+      "mean_power_during_shot": {
+        "100": {
+          "value": 644.1218399349043,
+          "unit": "megawatt"
+        },
+        "1000": {
+          "value": 6441.218399349043,
+          "unit": "megawatt"
+        }
+      },
+      "track": {
+        "100": {
+          "length": {
+            "value": 56.30980100320971,
+            "unit": "kilometer"
+          },
+          "acceleration_time": {
+            "value": 10.716344249092948,
+            "unit": "second"
+          }
+        },
+        "1000": {
+          "length": {
+            "value": 5.630980100320971,
+            "unit": "kilometer"
+          },
+          "acceleration_time": {
+            "value": 1.0716344249092948,
+            "unit": "second"
+          }
+        }
+      },
+      "signed_heliocentric_departure_tangential_dv": {
+        "value": 9.611496499728053,
+        "unit": "kilometer / second"
+      },
+      "collector_circularization_dv": {
+        "value": 7.532899415505088,
+        "unit": "kilometer / second"
+      },
+      "transfer_time": {
+        "value": 105.48340881419423,
+        "unit": "day"
+      }
+    },
+    "eccentric_mercury_coplanar_apsidal_examples": {
+      "phase2": {
+        "perihelion": {
+          "muzzle_speed": {
+            "value": 4.638454752907339,
+            "unit": "kilometer / second"
+          },
+          "mercury_escape_vinf": {
+            "value": 1.858500862907531,
+            "unit": "kilometer / second"
+          },
+          "mechanical_energy_per_kg": {
+            "value": 10.757631247384344,
+            "unit": "megajoule / kilogram"
+          },
+          "electrical_energy_per_kg": {
+            "value": 13.447039059230429,
+            "unit": "megajoule / kilogram"
+          },
+          "mean_electrical_power": {
+            "value": 0.19308152627936814,
+            "unit": "megawatt"
+          },
+          "electrical_energy_per_shot": {
+            "value": 1344.7039059230428,
+            "unit": "megajoule"
+          },
+          "mean_power_during_shot": {
+            "100": {
+              "value": 284.2981393912422,
+              "unit": "megawatt"
+            },
+            "1000": {
+              "value": 2842.981393912422,
+              "unit": "megawatt"
+            }
+          },
+          "track": {
+            "100": {
+              "length": {
+                "value": 10.969730996195793,
+                "unit": "kilometer"
+              },
+              "acceleration_time": {
+                "value": 4.729907514704144,
+                "unit": "second"
+              }
+            },
+            "1000": {
+              "length": {
+                "value": 1.0969730996195792,
+                "unit": "kilometer"
+              },
+              "acceleration_time": {
+                "value": 0.4729907514704144,
+                "unit": "second"
+              }
+            }
+          },
+          "mercury_radius": {
+            "value": 0.3075106512,
+            "unit": "dimensionless"
+          },
+          "collector_circularization_dv": {
+            "value": 6.149285459301972,
+            "unit": "kilometer / second"
+          },
+          "transfer_time": {
+            "value": 51.27229088415918,
+            "unit": "day"
+          }
+        },
+        "aphelion": {
+          "muzzle_speed": {
+            "value": 7.758417859924897,
+            "unit": "kilometer / second"
+          },
+          "mercury_escape_vinf": {
+            "value": 6.490902144683816,
+            "unit": "kilometer / second"
+          },
+          "mechanical_energy_per_kg": {
+            "value": 30.09652384460081,
+            "unit": "megajoule / kilogram"
+          },
+          "electrical_energy_per_kg": {
+            "value": 37.62065480575101,
+            "unit": "megajoule / kilogram"
+          },
+          "mean_electrical_power": {
+            "value": 0.5401823715636146,
+            "unit": "megawatt"
+          },
+          "electrical_energy_per_shot": {
+            "value": 3762.065480575101,
+            "unit": "megajoule"
+          },
+          "mean_power_during_shot": {
+            "100": {
+              "value": 475.52555316270303,
+              "unit": "megawatt"
+            },
+            "1000": {
+              "value": 4755.25553162703,
+              "unit": "megawatt"
+            }
+          },
+          "track": {
+            "100": {
+              "length": {
+                "value": 30.689913318616263,
+                "unit": "kilometer"
+              },
+              "acceleration_time": {
+                "value": 7.9113844788229395,
+                "unit": "second"
+              }
+            },
+            "1000": {
+              "length": {
+                "value": 3.068991331861626,
+                "unit": "kilometer"
+              },
+              "acceleration_time": {
+                "value": 0.7911384478822939,
+                "unit": "second"
+              }
+            }
+          },
+          "mercury_radius": {
+            "value": 0.46668534880000007,
+            "unit": "dimensionless"
+          },
+          "collector_circularization_dv": {
+            "value": 1.6807397851020078,
+            "unit": "kilometer / second"
+          },
+          "transfer_time": {
+            "value": 66.19166192447831,
+            "unit": "day"
+          }
+        }
+      },
+      "phase3": {
+        "perihelion": {
+          "muzzle_speed": {
+            "value": 4.638454752907339,
+            "unit": "kilometer / second"
+          },
+          "mercury_escape_vinf": {
+            "value": 1.858500862907531,
+            "unit": "kilometer / second"
+          },
+          "mechanical_energy_per_kg": {
+            "value": 10.757631247384344,
+            "unit": "megajoule / kilogram"
+          },
+          "electrical_energy_per_kg": {
+            "value": 13.447039059230429,
+            "unit": "megajoule / kilogram"
+          },
+          "mean_electrical_power": {
+            "value": 0.19308152627936814,
+            "unit": "megawatt"
+          },
+          "electrical_energy_per_shot": {
+            "value": 1344.7039059230428,
+            "unit": "megajoule"
+          },
+          "mean_power_during_shot": {
+            "100": {
+              "value": 284.2981393912422,
+              "unit": "megawatt"
+            },
+            "1000": {
+              "value": 2842.981393912422,
+              "unit": "megawatt"
+            }
+          },
+          "track": {
+            "100": {
+              "length": {
+                "value": 10.969730996195793,
+                "unit": "kilometer"
+              },
+              "acceleration_time": {
+                "value": 4.729907514704144,
+                "unit": "second"
+              }
+            },
+            "1000": {
+              "length": {
+                "value": 1.0969730996195792,
+                "unit": "kilometer"
+              },
+              "acceleration_time": {
+                "value": 0.4729907514704144,
+                "unit": "second"
+              }
+            }
+          },
+          "mercury_radius": {
+            "value": 0.3075106512,
+            "unit": "dimensionless"
+          },
+          "collector_circularization_dv": {
+            "value": 6.149285459301972,
+            "unit": "kilometer / second"
+          },
+          "transfer_time": {
+            "value": 51.27229088415918,
+            "unit": "day"
+          }
+        },
+        "aphelion": {
+          "muzzle_speed": {
+            "value": 7.758417859924897,
+            "unit": "kilometer / second"
+          },
+          "mercury_escape_vinf": {
+            "value": 6.490902144683816,
+            "unit": "kilometer / second"
+          },
+          "mechanical_energy_per_kg": {
+            "value": 30.09652384460081,
+            "unit": "megajoule / kilogram"
+          },
+          "electrical_energy_per_kg": {
+            "value": 37.62065480575101,
+            "unit": "megajoule / kilogram"
+          },
+          "mean_electrical_power": {
+            "value": 0.5401823715636146,
+            "unit": "megawatt"
+          },
+          "electrical_energy_per_shot": {
+            "value": 3762.065480575101,
+            "unit": "megajoule"
+          },
+          "mean_power_during_shot": {
+            "100": {
+              "value": 475.52555316270303,
+              "unit": "megawatt"
+            },
+            "1000": {
+              "value": 4755.25553162703,
+              "unit": "megawatt"
+            }
+          },
+          "track": {
+            "100": {
+              "length": {
+                "value": 30.689913318616263,
+                "unit": "kilometer"
+              },
+              "acceleration_time": {
+                "value": 7.9113844788229395,
+                "unit": "second"
+              }
+            },
+            "1000": {
+              "length": {
+                "value": 3.068991331861626,
+                "unit": "kilometer"
+              },
+              "acceleration_time": {
+                "value": 0.7911384478822939,
+                "unit": "second"
+              }
+            }
+          },
+          "mercury_radius": {
+            "value": 0.46668534880000007,
+            "unit": "dimensionless"
+          },
+          "collector_circularization_dv": {
+            "value": 1.6807397851020078,
+            "unit": "kilometer / second"
+          },
+          "transfer_time": {
+            "value": 66.19166192447831,
+            "unit": "day"
+          }
+        }
+      }
+    },
+    "assumed_mercury_eccentricity": {
+      "value": 0.2056,
+      "unit": "dimensionless"
+    },
+    "target_plane_changes": {
+      "1": {
+        "value": 0.7009444826205542,
+        "unit": "kilometer / second"
+      },
+      "7": {
+        "value": 4.903622630879609,
+        "unit": "kilometer / second"
+      },
+      "30": {
+        "value": 20.789210299498222,
+        "unit": "kilometer / second"
+      }
+    }
+  },
+  "sail": {
+    "characteristic_accel_at_1_AU": {
+      "value": 0.03131284554814332,
+      "unit": "millimeter / second ** 2"
+    },
+    "characteristic_accel_at_target": {
+      "value": 0.10351353900212668,
+      "unit": "millimeter / second ** 2"
+    },
+    "lightness_number": {
+      "value": 0.00528033803369605,
+      "unit": "dimensionless"
+    },
+    "max_transverse_fraction": {
+      "value": 0.3849001794597505,
+      "unit": "dimensionless"
+    },
+    "spiral_Mercury_mean_to_target": {
+      "value": 1592.693950100997,
+      "unit": "day"
+    },
+    "spiral_target_to_1_AU": {
+      "value": 5645.32810143953,
+      "unit": "day"
+    },
+    "rephase_lag_goal": {
+      "value": 30.0,
+      "unit": "degree"
+    },
+    "drift_radius_offset": {
+      "value": 0.010000000000000009,
+      "unit": "dimensionless"
+    },
+    "phase_while_spiraling": {
+      "value": 2.1038388733320295,
+      "unit": "degree"
+    },
+    "rephase_coast": {
+      "value": 779.2783698693303,
+      "unit": "day"
+    },
+    "rephase_total": {
+      "value": 896.237824982407,
+      "unit": "day"
+    },
+    "plane_raise_angle": {
+      "value": 7.0,
+      "unit": "degree"
+    },
+    "plane_raise_time": {
+      "value": 2238.968780755591,
+      "unit": "day"
+    }
+  }
+}

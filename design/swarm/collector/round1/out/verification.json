@@ -1,0 +1,329 @@
+{
+  "checks": {
+    "irradiance area luminosity": {
+      "absolute_residual": 0.0,
+      "units": "W",
+      "pass_test": true
+    },
+    "materials to installed wet": {
+      "absolute_residual": 0.0,
+      "units": "kg",
+      "pass_test": true
+    },
+    "line items to installed wet": {
+      "absolute_residual": 0.0,
+      "units": "kg",
+      "pass_test": true
+    },
+    "EOL incident flux to exits": {
+      "absolute_residual": 1.862645149230957e-09,
+      "units": "W",
+      "pass_test": true
+    },
+    "EOL gross DC to loads": {
+      "absolute_residual": 0.0,
+      "units": "W",
+      "pass_test": true
+    },
+    "EOL thermal port to radiator": {
+      "absolute_residual": 2.3283064365386963e-10,
+      "units": "W",
+      "pass_test": true
+    },
+    "BOL incident flux to exits": {
+      "absolute_residual": 5.587935447692871e-09,
+      "units": "W",
+      "pass_test": true
+    },
+    "BOL gross DC to loads": {
+      "absolute_residual": 0.0,
+      "units": "W",
+      "pass_test": true
+    },
+    "BOL thermal port to radiator": {
+      "absolute_residual": 4.656612873077393e-10,
+      "units": "W",
+      "pass_test": true
+    },
+    "cap incident flux to exits": {
+      "absolute_residual": 3.3527612686157227e-08,
+      "units": "W",
+      "pass_test": true
+    },
+    "cap gross DC to loads": {
+      "absolute_residual": 0.0,
+      "units": "W",
+      "pass_test": true
+    },
+    "cap thermal port to radiator": {
+      "absolute_residual": 0.0,
+      "units": "W",
+      "pass_test": true
+    },
+    "head": {
+      "pass_test": true
+    },
+    "plate": {
+      "pass_test": true
+    },
+    "attitude_torque": {
+      "pass_test": true
+    },
+    "nominal_slot_duty": {
+      "pass_test": true
+    },
+    "tile_deployment_envelope": {
+      "pass_test": true
+    },
+    "100m_mode": {
+      "pass_test": true
+    }
+  },
+  "hydraulics": {
+    "flow_kg_s_bay": 2.0921985815602837,
+    "pipe_network": {
+      "trunk": {
+        "Re": 443978.3282468948,
+        "speed_m_s": 2.774864551543092,
+        "drop_Pa": 14156.988159202858
+      },
+      "headers": {
+        "Re": 170760.89547957492,
+        "speed_m_s": 3.28386337460721,
+        "drop_Pa": 30986.84917463821
+      },
+      "parallel_channel": {
+        "Re": 2774.8645515430926,
+        "speed_m_s": 0.17342903447144326,
+        "drop_Pa": 98.34015840498152
+      }
+    },
+    "allowance_fittings_and_plate_Pa": 25000,
+    "head_required_Pa": 70242.17749224605,
+    "head_available_Pa": 110000,
+    "fin_max_delta_K": 1.408799277113,
+    "coolant_film_drop_K": 2.6676538756880186,
+    "plate_upper_K": 314.23618013696654,
+    "plate_limit_K": 320,
+    "nominal_internal_plate_junction_K_at_0p0009_K_W": 343.4,
+    "accumulator_proof_stress_MPa": 102.59253560828733,
+    "Xe_density_in_tanks_kg_m3": 996.4130638170235,
+    "COPV_wrap_proof_membrane_MPa": 379.2857142857143
+  },
+  "orbit_attitude": {
+    "nominal_optical_SRP_N": 0.07466214196820482,
+    "thermal_recoil_bound_N": 0.01755744159537296,
+    "beam_recoil_N": 0.001663792521043744,
+    "beta_srp": 0.0001594412326689057,
+    "upper_beta_all": 0.00020048823694912313,
+    "sun_gravity_m_s2": 0.006711276050421911,
+    "circular_speed_srp_m_s": 30718.114806477777,
+    "dark_error_budget_m": 29.11276560621087,
+    "dark_uncontrolled_time_to_margin_s": 6578.240238947946,
+    "one_day_free_drift_m": 5022.170917413813,
+    "full_dark_hold_electric_W": 3634.1952032756726,
+    "battery_usable_kWh": 302.40000000000003,
+    "dark_hold_and_hotel_h": 44.24807764563966,
+    "bright_srp_only_hold_and_hotel_h": 33.14430927210237,
+    "full_EP_and_hotel_dark_h": 5.478260869565219,
+    "hotel_only_h": 94.5,
+    "ep_vector_thrust_N": 1.3433333333333333,
+    "grown_mass_worst_annual_EP_duty": 0.7770971071686823,
+    "annual_dv_at_90pct_duty_m_s": 463.26256613107665,
+    "balanced_wear_Xe_per_head_kg": 571.4691598516796,
+    "wheel_1deg_4h_peak_Nms": 140.94780736942516,
+    "wheel_torque_Nm": 0.019576084356864604,
+    "wheel_individual_Nms": 168.00000000000003,
+    "force_trim_nominal_torque_Nm": 0.03211551185831247,
+    "disturbance_torque_example_Nm": 0.008298110457342354,
+    "disposal_dr_km": 686618.2467148302
+  },
+  "structure": {
+    "apertures": [
+      {
+        "side_m": 100,
+        "replicated_mass_kg": 69774.1732272181,
+        "first_bending_Hz": 0.11100865412735363,
+        "tip_deflection_m": 3.603787697425602e-05,
+        "isolated_fault_power_W": 498792.4494857208,
+        "accepted": true
+      },
+      {
+        "side_m": 120,
+        "replicated_mass_kg": 100474.80944719406,
+        "first_bending_Hz": 0.07650310388971801,
+        "tip_deflection_m": 8.925360939576476e-05,
+        "isolated_fault_power_W": 718261.1272594379,
+        "accepted": true
+      },
+      {
+        "side_m": 140,
+        "replicated_mass_kg": 136757.37952534747,
+        "first_bending_Hz": 0.055896682758899294,
+        "tip_deflection_m": 0.00019224625478966607,
+        "isolated_fault_power_W": 977633.2009920126,
+        "accepted": true
+      },
+      {
+        "side_m": 150,
+        "replicated_mass_kg": 156991.88976124072,
+        "first_bending_Hz": 0.0485838959934045,
+        "tip_deflection_m": 0.0002710581016206307,
+        "isolated_fault_power_W": 1122283.0113428717,
+        "accepted": false
+      },
+      {
+        "side_m": 200,
+        "replicated_mass_kg": 279096.6929088724,
+        "first_bending_Hz": 0.02711409746931049,
+        "tip_deflection_m": 0.0011364875620291722,
+        "isolated_fault_power_W": 1995169.797942883,
+        "accepted": false
+      },
+      {
+        "side_m": 250,
+        "replicated_mass_kg": 436088.5826701131,
+        "first_bending_Hz": 0.017270191251665526,
+        "tip_deflection_m": 0.0034574880578202307,
+        "isolated_fault_power_W": 3117452.809285755,
+        "accepted": false
+      },
+      {
+        "side_m": 500,
+        "replicated_mass_kg": 1744354.3306804523,
+        "first_bending_Hz": 0.004275831396793293,
+        "tip_deflection_m": 0.10992830331961567,
+        "isolated_fault_power_W": 12469811.23714302,
+        "accepted": false
+      },
+      {
+        "side_m": 1000,
+        "replicated_mass_kg": 6977417.322721809,
+        "first_bending_Hz": 0.0010637049532851966,
+        "tip_deflection_m": 3.505986623267592,
+        "isolated_fault_power_W": 49879244.94857208,
+        "accepted": false
+      },
+      {
+        "side_m": 3000,
+        "replicated_mass_kg": 62796755.90449628,
+        "first_bending_Hz": 0.00011779872929460433,
+        "tip_deflection_m": 850.0247216118365,
+        "isolated_fault_power_W": 448913204.5371487,
+        "accepted": false
+      },
+      {
+        "side_m": 10000,
+        "replicated_mass_kg": 697741732.2721809,
+        "first_bending_Hz": 1.0589550686861764e-05,
+        "tip_deflection_m": 349523.92524809967,
+        "isolated_fault_power_W": 4987924494.857207,
+        "accepted": false
+      }
+    ],
+    "local_1x10m_membrane_mode_Hz": 4.114733639523898,
+    "chord_Euler_2m_bay_N": 58414.475655479844,
+    "thermal_slide_10m_Al_to_CFRP_for_100K_m": 0.022,
+    "pressure_sag_1m_strip_m": 4.694168804231077e-08,
+    "normal_slew_design_rad_s2": 2e-07
+  },
+  "transient": {
+    "PV_dark_K": {
+      "0": 333.1861808102903,
+      "10": 301.3270081369296,
+      "60": 228.22670931805177,
+      "300": 147.36784537599078,
+      "600": 118.70305709659048,
+      "1800": 83.14819262603753,
+      "3600": 66.16662410391113
+    },
+    "PV_cap_open_step_K": {
+      "0": 333.1861808102903,
+      "10": 365.6227499361189,
+      "60": 398.7360190908066,
+      "300": 399.41147447521035,
+      "600": 399.411475150947,
+      "1800": 399.4114777899986,
+      "3600": 399.41147513136553
+    },
+    "rad_dark_pre_freeze_K": {
+      "0": 281.9920938512113,
+      "10": 280.44495859935415,
+      "60": 273.18644698366654,
+      "300": 246.38393754490662,
+      "600": 223.87337058831136
+    },
+    "dark_195K_onset_s": 1216.3333835097424,
+    "drain_time_at_design_flow_s": 20.49789188653091
+  },
+  "dust": {
+    "threshold_g": 1e-06,
+    "one_face_grun_1AU_m2_yr": 1.4879868371813947,
+    "radial_proxy_m2_yr": 1.6632937397992293,
+    "cumulative_hits_one_projected_area_lifetime": 83164.68698996147,
+    "patch_loss_fraction": 0.07980041015991168,
+    "one_m2_tile_loss_if_every_hit_fatal": 0.9997555424048343,
+    "allowable_per_hit_fatal_probability_for_10pct_tile_loss": 0.012668900644157297
+  },
+  "off_design": {
+    "cap_1p443": {
+      "export_W": 642562.0222478692,
+      "loaded_front_K": 366.8081485235103,
+      "reason": "dispatch at limits"
+    },
+    "cap_1p63": {
+      "export_W": 575525.6962866773,
+      "loaded_front_K": 378.80780652611895,
+      "reason": "dispatch at limits"
+    },
+    "half_light": {
+      "export_W": 269734.5865267738,
+      "loaded_front_K": 278.79536918323197,
+      "reason": "dispatch at limits"
+    },
+    "60deg_cosine": {
+      "export_W": 269734.5865267738,
+      "loaded_front_K": 278.79536918323197,
+      "reason": "dispatch at limits"
+    },
+    "stronger_degradation": {
+      "export_W": 415409.6695846914,
+      "loaded_front_K": 336.51256914992683,
+      "reason": "dispatch at limits"
+    },
+    "aged_radiator": {
+      "export_W": 235623.93297020462,
+      "loaded_front_K": 378.80780652611895,
+      "reason": "dispatch at limits"
+    },
+    "lost_sky_and_coating": {
+      "export_W": 79158.26191210686,
+      "loaded_front_K": 378.80780652611895,
+      "reason": "dispatch at limits"
+    },
+    "degraded_cap_feather_50deg": {
+      "export_W": 373558.72342443233,
+      "loaded_front_K": 337.2633753420932,
+      "reason": "dispatch at limits"
+    },
+    "all_pumps_lost": {
+      "export_W": 0,
+      "loaded_front_K": null,
+      "reason": "housekeeping or thermal floor"
+    },
+    "poor_terminal_efficiency": {
+      "export_W": 354835.6139427632,
+      "loaded_front_K": 333.1861808102903,
+      "reason": "dispatch at limits"
+    },
+    "quarter_radiator_capacity_lost": {
+      "export_W": 498792.4494857208,
+      "loaded_front_K": 333.1861808102903,
+      "reason": "dispatch at limits"
+    },
+    "one_service_bay_isolated": {
+      "export_W": 488816.6004960064,
+      "reason": "area-scaled upper estimate; shared house load persists"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "regional": {
+    "precondition": "Presumed installed district in 2150 with regional purchases and R3 fractional spares.",
+    "growth_scenarios": {
+      "studied": {
+        "annual_gross_limit_kg": 17761005.954668507,
+        "peak_pairs": 26415932.138323404,
+        "peak_year": 2410,
+        "lifetime_mean_at_peak_TW": 2.1532406483568565
+      },
+      "outage_350K": {
+        "annual_gross_limit_kg": 11763849.500437187,
+        "peak_pairs": 17496365.401944842,
+        "peak_year": 2410,
+        "lifetime_mean_at_peak_TW": 1.4261804196307764
+      },
+      "expanded_R3": {
+        "annual_gross_limit_kg": 40000000,
+        "peak_pairs": 33390245.471424635,
+        "peak_year": 2413,
+        "lifetime_mean_at_peak_TW": 2.721737526853301
+      }
+    },
+    "workshop_only_district_year": null,
+    "funded_first_attempts_from_actual_receipts": 0,
+    "contracted_supplier_t_yr": 0
+  },
+  "collector": {
+    "candidate_pair_mass_kg": 2039.0671886793966,
+    "candidate_end_of_cassette_eligible_W": 96422.83835142308,
+    "candidate_junction_K": 352.6199710376651,
+    "candidate_endpoint_K": 337.2129393377187,
+    "steering_budget_m_s": {
+      "clear_worn": 220.91679712162792,
+      "aged_healthy": 380.3868977076179,
+      "aged_worn": 558.7137019367141,
+      "aged_new_slot": 220.90454438693874
+    },
+    "retuned_transition_m_s": null,
+    "operating_claim": "SWX combined test duty only; a new slot requires transfer and checkout."
+  },
+  "service_sensitivity": {
+    "assumptions": "96 V candidate, constant clear or persistently aged optics, 3 yr powered cruise at equivalent lane flux, fresh spare on arrival at year ten if delivered. Aged cases have 140 live tiles and full thruster power. Aged fixed-slot control exceeds the available impulse; these thermal ceilings earn no operating fleet credit.",
+    "measured_operation_GWh": 0,
+    "selected_failure_duty": null,
+    "cases": {
+      "clear_serviced": {
+        "annual_thermal_ceiling_GWh": [
+          0.7451099999999999,
+          0.74511,
+          0.74511,
+          0.7451099999999999,
+          0.7451099999999999,
+          0.7451099999999999,
+          0.74511,
+          0.7451099999999999,
+          0.7153056000000001,
+          0.7451099999999999,
+          0.7153056000000001,
+          0.7451099999999999,
+          0.7451099999999999,
+          0.7451099999999999,
+          0.74511,
+          0.74511,
+          0.7153056000000001,
+          0.7451099999999999,
+          0.7451099999999999,
+          0.74511
+        ],
+        "lifetime_ceiling_GWh": 14.8127868
+      },
+      "aged_serviced": {
+        "annual_thermal_ceiling_GWh": [
+          0.74511,
+          0.74511,
+          0.7451099999999999,
+          0.7451099999999999,
+          0.74511,
+          0.74511,
+          0.7341445937254053,
+          0.7127512853403793,
+          0.6643888017995989,
+          0.6720683978270563,
+          0.7153056000000001,
+          0.74511,
+          0.74511,
+          0.74511,
+          0.74511,
+          0.7451099999999999,
+          0.7153056000000001,
+          0.74511,
+          0.74511,
+          0.7341445937254053
+        ],
+        "lifetime_ceiling_GWh": 14.634538872417846
+      },
+      "aged_no_replacement_cassette": {
+        "annual_thermal_ceiling_GWh": [
+          0.74511,
+          0.74511,
+          0.7451099999999999,
+          0.7451099999999999,
+          0.74511,
+          0.74511,
+          0.7341445937254053,
+          0.7127512853403793,
+          0.6643888017995989,
+          0.6720683978270563,
+          0.6527167819156325,
+          0.633989241791367,
+          0.6158348977454742,
+          0.5981776868765996,
+          0.5810773419437585,
+          0.5645212263701103,
+          0.5265499854852906,
+          0.5329153868592255,
+          0.5177353046168214,
+          0.5030401949043604
+        ],
+        "lifetime_ceiling_GWh": 12.98057112720108
+      }
+    }
+  }
+}

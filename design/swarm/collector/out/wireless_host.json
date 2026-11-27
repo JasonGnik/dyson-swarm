@@ -1,0 +1,195 @@
+{
+  "revision": "r2",
+  "BEAM_owned_optional_packages": {
+    "regional_source_mass_kg": 77,
+    "regional_source_waste_W": 1500,
+    "regional_radiator_one_face_capacity_W": 1865.0360457039874,
+    "dedicated_optical_cost_floor_kg": 706
+  },
+  "BEAM_component_reference": "../../beaming/out/beaming.json#receiver_and_optional_source_BOM",
+  "external_field_status": "zero baseline source heads; external host BOM and receiver waste budgets are optional allocations",
+  "product": "optional service-pallet power witness, co-manifested source and isolated receiver",
+  "port_id": "COL-r2-shaded-witness",
+  "transmitter_type": "fixed uncollimated diffuse optical head, engineering assumptions",
+  "aperture_m": 0.06,
+  "source_DC_W": 2.2222222222222223,
+  "delivered_to_emitter_W": 2,
+  "P_beamed_W": 0.63,
+  "baseline_generator_increment_kg": 0.18839999999999998,
+  "matched_receiver_increment_kg": 0.42376,
+  "parts": [
+    {
+      "name": "Wide-angle red LED package",
+      "material": "board",
+      "dims": "4 \u00d7 4 \u00d7 3 mm; four at 0.5 W DC",
+      "count": 4,
+      "unit_mass_kg": 0.00035,
+      "mass_kg": 0.0014,
+      "subsystem": "source",
+      "import_fraction": 0.9
+    },
+    {
+      "name": "Insulated low voltage driver and emitter PCB",
+      "material": "board",
+      "dims": "60 \u00d7 60 \u00d7 12 mm; current-limited 5 V branch",
+      "count": 1,
+      "unit_mass_kg": 0.035,
+      "mass_kg": 0.035,
+      "subsystem": "source",
+      "import_fraction": 0.9
+    },
+    {
+      "name": "Flat opal diffuser and retaining clip",
+      "material": "glass",
+      "dims": "60 \u00d7 60 \u00d7 1.5 mm",
+      "count": 1,
+      "unit_mass_kg": 0.014,
+      "mass_kg": 0.014,
+      "subsystem": "source",
+      "import_fraction": 0.1
+    },
+    {
+      "name": "Source extrusion and conductively bonded flange",
+      "material": "Al",
+      "dims": "100 \u00d7 100 \u00d7 12 mm ribbed housing",
+      "count": 1,
+      "unit_mass_kg": 0.12,
+      "mass_kg": 0.12,
+      "subsystem": "source",
+      "import_fraction": 0.1
+    },
+    {
+      "name": "Fused 5 V service pair",
+      "material": "cable",
+      "dims": "two 0.25 mm\u00b2 \u00d7 1.4 m including jacket and two plugs",
+      "count": 1,
+      "unit_mass_kg": 0.018,
+      "mass_kg": 0.018,
+      "subsystem": "source",
+      "import_fraction": 0.1
+    },
+    {
+      "name": "Shaded receiver Si segments",
+      "material": "Si",
+      "dims": "96 \u00d7 96 \u00d7 0.15 mm; two strings of four",
+      "count": 8,
+      "unit_mass_kg": 0.00322,
+      "mass_kg": 0.02576,
+      "subsystem": "receiver",
+      "import_fraction": 0.1
+    },
+    {
+      "name": "PV cover",
+      "material": "glass",
+      "dims": "400 \u00d7 200 \u00d7 0.6 mm",
+      "count": 1,
+      "unit_mass_kg": 0.118,
+      "mass_kg": 0.118,
+      "subsystem": "receiver",
+      "import_fraction": 0.1
+    },
+    {
+      "name": "Receiver tile support",
+      "material": "Al",
+      "dims": "400 \u00d7 200 \u00d7 1 mm perforated leaf with cleats",
+      "count": 1,
+      "unit_mass_kg": 0.188,
+      "mass_kg": 0.188,
+      "subsystem": "receiver",
+      "import_fraction": 0.1
+    },
+    {
+      "name": "Receiver energy harvester and storage",
+      "material": "board",
+      "dims": "45 \u00d7 35 \u00d7 10 mm, 10 mF 3 V store",
+      "count": 1,
+      "unit_mass_kg": 0.02,
+      "mass_kg": 0.02,
+      "subsystem": "receiver",
+      "import_fraction": 0.9
+    },
+    {
+      "name": "Service pallet strain and temperature logger",
+      "material": "board",
+      "dims": "40 \u00d7 30 \u00d7 9 mm",
+      "count": 1,
+      "unit_mass_kg": 0.012,
+      "mass_kg": 0.012,
+      "subsystem": "receiver",
+      "import_fraction": 0.9
+    },
+    {
+      "name": "Optically black shroud",
+      "material": "Al",
+      "dims": "400 \u00d7 200 mm opening \u00d7 60 mm deep, three 0.3 mm folded sides",
+      "count": 1,
+      "unit_mass_kg": 0.042,
+      "mass_kg": 0.042,
+      "subsystem": "receiver",
+      "import_fraction": 0.1
+    },
+    {
+      "name": "Nonconducting service clip and wire",
+      "material": "PI",
+      "dims": "four 40 \u00d7 18 \u00d7 4 mm clips plus 0.4 m internal flex",
+      "count": 1,
+      "unit_mass_kg": 0.018,
+      "mass_kg": 0.018,
+      "subsystem": "receiver",
+      "import_fraction": 0.1
+    }
+  ],
+  "materials_by_mass_kg": {
+    "Si": 0.09698,
+    "Al": 0.371204,
+    "Fe": 0.0,
+    "Mg": 0.0,
+    "Ti": 0.0,
+    "Cu": 0.0288,
+    "C": 0.0,
+    "O": 0.079932,
+    "polyimide": 0.0243,
+    "Ga": 0.0,
+    "In": 0.0,
+    "Ge": 0.0,
+    "Ag": 0.0,
+    "resin": 0.008208,
+    "other_electronics": 0.002736
+  },
+  "scenarios": [
+    {
+      "gap_m": 1.0,
+      "fraction": 0.024647431293237942,
+      "received_optical_W": 0.013975093543265912,
+      "net_rail_W": 0.0019019169314210796,
+      "logger_load_W": 0.00025,
+      "heat_on_receiving_user_W": 0.013975093543265912,
+      "successful": true
+    },
+    {
+      "gap_m": 2.0,
+      "fraction": 0.006313652793940786,
+      "received_optical_W": 0.0035798411341644255,
+      "net_rail_W": 0.0004648772383868902,
+      "logger_load_W": 0.00025,
+      "heat_on_receiving_user_W": 0.0035798411341644255,
+      "successful": true
+    },
+    {
+      "gap_m": 3.0,
+      "fraction": 0.00281898661213449,
+      "received_optical_W": 0.0015983654090802558,
+      "net_rail_W": 0.00019095803415125458,
+      "logger_load_W": 0.00025,
+      "heat_on_receiving_user_W": 0.0015983654090802558,
+      "successful": false
+    }
+  ],
+  "requires": "existing common civil service pallet with fixed opposing pads; direct solar occulted, dark-background differential check, receiver cold start and radiation testing unverified",
+  "remote_engine_Earth_Moon_firm_W": 0,
+  "commissioned_W": 0,
+  "nominal_life_yr": 5,
+  "net_energy_at_named_logger_Wh_in_5yr_at_80pct": 8.766,
+  "assumed_embodied_input_kWh": 369.74464,
+  "external_receiver_recovery_unqualified": true
+}

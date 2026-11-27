@@ -1,0 +1,1118 @@
+{
+  "revision": "r3",
+  "antenna_article": {
+    "consumer_port": {
+      "port_id": "ARCH-r2-wired-local-v1",
+      "topology": "wired-local-load/no-stellar-transmitter",
+      "current_ports": {
+        "optical": {
+          "firm_W": 0.0,
+          "instantaneous_ceiling_W": 0.0,
+          "duty_weighted_ceiling_W": 0.0,
+          "boundary": "incident at distant station"
+        },
+        "RF": {
+          "firm_W": 0.0,
+          "instantaneous_ceiling_W": 0.0,
+          "duty_weighted_ceiling_W": 0.0,
+          "boundary": "incident at corona"
+        },
+        "station_bus": {
+          "firm_W": 0.0,
+          "instantaneous_ceiling_W": 0.0,
+          "duty_weighted_ceiling_W": 0.0,
+          "boundary": "DC at active station bus"
+        }
+      },
+      "firm_requested_W": 0,
+      "positive_north_exhaust": "south",
+      "axial_corridor_deg": 5,
+      "radius_Rsun": 6.0,
+      "wavelength_m": 1.064e-06,
+      "incident_W_per_article_on": 176978.50190658643,
+      "station_DC_W_per_article_on": 53093.550571975924,
+      "incident_irradiance_W_m2": 11000.0,
+      "bus_to_local_sunward": 0.02838064297898844,
+      "conditional_single_pass_bus_to_outward_base": 1.3175986178883381e-06,
+      "conditional_single_pass_optical_to_outward_base": 3.952795853665014e-07,
+      "verified_nonzero_coupling": false,
+      "current_active_thrust_credit_N": 0.0,
+      "one_pole_duty_ceiling": 0.16116584446496515,
+      "hypothetical_optical_ceiling_W": 1e+25,
+      "status": "Proposed experiment, UNVERIFIED. No transmitter on published route."
+    },
+    "firm_remote_W": 0.0,
+    "receiver_heat_W": 123884.95133461051,
+    "model_cases": {
+      "no_useful_return": {
+        "eta_c_basal_bus": 0,
+        "double_cap_optical_W": null,
+        "double_cap_bus_W": null,
+        "kg_per_basal_W_on": null
+      },
+      "ideal_handoff_and_lossless_return": {
+        "eta_c_basal_bus": 0.02838064297898844,
+        "double_cap_optical_W": 2.5488791159011327e+25,
+        "double_cap_bus_W": 7.646637347703398e+24,
+        "kg_per_basal_W_on": 17931.095038657866
+      },
+      "single_pass_step_no_cascade": {
+        "eta_c_basal_bus": 1.3175986178883381e-06,
+        "double_cap_optical_W": 5.4902021907797886e+29,
+        "double_cap_bus_W": 1.6470606572339363e+29,
+        "kg_per_basal_W_on": 386229918.28121895
+      },
+      "single_pass_step_100Mm_cascade": {
+        "eta_c_basal_bus": 2.2505878917346092e-07,
+        "double_cap_optical_W": 3.214219202487383e+30,
+        "double_cap_bus_W": 9.642657607462147e+29,
+        "kg_per_basal_W_on": 2261169218.8667884
+      },
+      "single_pass_step_10Mm_cascade": {
+        "eta_c_basal_bus": 2.785554145873717e-14,
+        "double_cap_optical_W": 2.596927734904968e+37,
+        "double_cap_bus_W": 7.790783204714904e+36,
+        "kg_per_basal_W_on": 1.8269111992250988e+16
+      },
+      "single_pass_step_1Mm_cascade": {
+        "eta_c_basal_bus": 2.350000052269556e-83,
+        "double_cap_optical_W": 3.0782479394043922e+106,
+        "double_cap_bus_W": 9.234743818213176e+105,
+        "kg_per_basal_W_on": 2.1655148731719566e+85
+      }
+    },
+    "status": "R3a engineering sensitivity with an external shaded receiver. No installed transmitter."
+  },
+  "alfven_interface_v2": {
+    "requested_injected_wave_W": 2.1e+23,
+    "source": "design/v3_STATUS.md v2 and engine/alfven/out/results.json",
+    "firm_W": 0,
+    "ports": [
+      {
+        "antenna_coupling": 0.0,
+        "antenna_bus_W": null,
+        "incident_shaded_optical_W": null,
+        "receiver_heat_W": null,
+        "minimum_dedicated_solar_fraction": null,
+        "bus_over_historical_relay_capacity": null,
+        "selected_available_W": 0.0
+      },
+      {
+        "antenna_coupling": 0.1,
+        "antenna_bus_W": 2.1e+24,
+        "incident_shaded_optical_W": 6.000000000000001e+24,
+        "receiver_heat_W": 3.900000000000001e+24,
+        "minimum_dedicated_solar_fraction": 0.2798925212718317,
+        "bus_over_historical_relay_capacity": 1563725.623230799,
+        "selected_available_W": 0.0
+      },
+      {
+        "antenna_coupling": 0.5,
+        "antenna_bus_W": 4.2e+23,
+        "incident_shaded_optical_W": 1.2000000000000002e+24,
+        "receiver_heat_W": 7.800000000000001e+23,
+        "minimum_dedicated_solar_fraction": 0.05597850425436634,
+        "bus_over_historical_relay_capacity": 312745.1246461598,
+        "selected_available_W": 0.0
+      },
+      {
+        "antenna_coupling": 1.0,
+        "antenna_bus_W": 2.1e+23,
+        "incident_shaded_optical_W": 6.000000000000001e+23,
+        "receiver_heat_W": 3.900000000000001e+23,
+        "minimum_dedicated_solar_fraction": 0.02798925212718317,
+        "bus_over_historical_relay_capacity": 156372.5623230799,
+        "selected_available_W": 0.0
+      }
+    ],
+    "assumptions": "Optional shaded optical receiver 35% incident-to-DC; hypothetical 16% PV, 35% DC-to-optical with perfect path capture. No installed antenna, optical route, or thermal receiver. Zero coupling has no finite solution.",
+    "external_request_v1_status": "Superseded. Earlier RF cases retained for the requested sensitivity.",
+    "superseded_by": "v2_withdrawn_planning_option (v3 disposition)"
+  },
+  "topology_id": "wired-local-load/no-stellar-transmitter",
+  "port_id": "ARCH-r2-wired-local-v1",
+  "status": "v3 owner disposition: passive photon cap, 0 W firm. Historical active cases are demand sensitivities only.",
+  "ports": {
+    "optical": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "incident at distant station"
+    },
+    "RF": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "incident at corona"
+    },
+    "station_bus": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "DC at active station bus"
+    }
+  },
+  "R_RF": [
+    {
+      "acceleration_m_s2": 1e-12,
+      "approximate_feed_kg_s": 1599610414604.261,
+      "central_incident_RF_W": 3.848478376438842e+24,
+      "primary_kinetic_W": 4.946297611848049e+24,
+      "return_kinetic_W": 7.480792784103109e+23
+    },
+    {
+      "acceleration_m_s2": 1e-11,
+      "approximate_feed_kg_s": 15996098451522.67,
+      "central_incident_RF_W": 3.8484770064029474e+25,
+      "primary_kinetic_W": 4.946299372459371e+25,
+      "return_kinetic_W": 7.480760775447156e+24
+    },
+    {
+      "acceleration_m_s2": 4.5e-11,
+      "approximate_feed_kg_s": 71982440817318.69,
+      "central_incident_RF_W": 1.7318145996022058e+26,
+      "primary_kinetic_W": 2.2258347860748944e+26,
+      "return_kinetic_W": 3.3663411041711717e+25
+    }
+  ],
+  "S": {
+    "thrust_N": 2.8215374150034374e+17,
+    "panel_count": 40770538711098688,
+    "control_W_per_panel": 1.0,
+    "full_control_DC_W": 4.077053871109869e+16,
+    "assumed_control_range_DC_W": [
+      4077053871109869.0,
+      407705387110986880
+    ],
+    "nominal_external_propulsive_W": 0,
+    "local_PV_area_m2_per_panel": 0.0017387439818314886,
+    "central_station_required": false
+  },
+  "targets_demand_only": [
+    {
+      "acceleration_m_s2": 1e-12,
+      "thrust_N": 1.9884098706980508e+18,
+      "gross_kg_s": 1599610414604.261,
+      "ash_escape_kg_s": 399642510896.81134,
+      "H_return_kg_s": 1199707810953.1958,
+      "primary_kinetic_W": 4.946297611848049e+24,
+      "return_kinetic_W": 7.480792784103109e+23,
+      "installed_return_kinetic_W": 8.976951340923731e+23,
+      "spare_kinetic_W": 1.496158556820622e+23,
+      "fusion_W": 2.3375970983761697e+25,
+      "station_core_waste_W": 1.781311057411108e+25,
+      "work_in_escaping_flow_W": 4.331121437497764e+23,
+      "flow_over_central_full_shell": 259.9005461452823,
+      "mechanisms": {
+        "RF_low": {
+          "finite_solution": false,
+          "required_target_W": null
+        },
+        "RF_central": {
+          "finite_solution": true,
+          "required_target_W": 3.848478376438842e+24,
+          "target_over_L": 0.010053496281188196,
+          "total_external_delivered_steady_W": 3.848488376438842e+24,
+          "total_external_delivered_if_peak_reserve_W": 4.0355081960414195e+24,
+          "external_reserve_DC_W": 1.8701981960257773e+23,
+          "central_column_shells_at_reference_flux": 270.2519525055161
+        },
+        "RF_high": {
+          "finite_solution": true,
+          "required_target_W": 8.208039361510455e+23,
+          "target_over_L": 0.0021442109094854897,
+          "total_external_delivered_steady_W": 8.208139361510454e+23,
+          "total_external_delivered_if_peak_reserve_W": 1.0078337557536231e+24,
+          "external_reserve_DC_W": 1.8701981960257773e+23,
+          "central_column_shells_at_reference_flux": 57.63936929646878
+        },
+        "EM_25": {
+          "finite_solution": true,
+          "required_target_W": 1.7324485749991057e+24,
+          "target_over_L": 0.004525727729882721,
+          "total_external_delivered_steady_W": 1.7324585749991058e+24,
+          "total_external_delivered_if_peak_reserve_W": 1.9194783946016835e+24,
+          "external_reserve_DC_W": 1.8701981960257773e+23,
+          "central_column_shells_at_reference_flux": null
+        },
+        "EM_50": {
+          "finite_solution": true,
+          "required_target_W": 8.662242874995528e+23,
+          "target_over_L": 0.0022628638649413607,
+          "total_external_delivered_steady_W": 8.662342874995528e+23,
+          "total_external_delivered_if_peak_reserve_W": 1.0532541071021305e+24,
+          "external_reserve_DC_W": 1.8701981960257773e+23,
+          "central_column_shells_at_reference_flux": null
+        }
+      }
+    },
+    {
+      "acceleration_m_s2": 1e-11,
+      "thrust_N": 1.9884098706980508e+19,
+      "gross_kg_s": 15996098451522.67,
+      "ash_escape_kg_s": 3996423686264.0435,
+      "H_return_kg_s": 11997073838642.002,
+      "primary_kinetic_W": 4.946299372459371e+25,
+      "return_kinetic_W": 7.480760775447156e+24,
+      "installed_return_kinetic_W": 8.976912930536588e+24,
+      "spare_kinetic_W": 1.4961521550894314e+24,
+      "fusion_W": 2.3375962662052132e+26,
+      "station_core_waste_W": 1.7813103645836685e+26,
+      "work_in_escaping_flow_W": 4.33111989564375e+24,
+      "flow_over_central_full_shell": 2599.004536222011,
+      "mechanisms": {
+        "RF_low": {
+          "finite_solution": false,
+          "required_target_W": null
+        },
+        "RF_central": {
+          "finite_solution": true,
+          "required_target_W": 3.8484770064029474e+25,
+          "target_over_L": 0.10053492702202056,
+          "total_external_delivered_steady_W": 3.8484780064029476e+25,
+          "total_external_delivered_if_peak_reserve_W": 4.035497025789126e+25,
+          "external_reserve_DC_W": 1.8701901938617893e+24,
+          "central_column_shells_at_reference_flux": 2702.5185629739453
+        },
+        "RF_high": {
+          "finite_solution": true,
+          "required_target_W": 8.208036439496233e+24,
+          "target_over_L": 0.021442101461588904,
+          "total_external_delivered_steady_W": 8.208046439496233e+24,
+          "total_external_delivered_if_peak_reserve_W": 1.0078236633358023e+25,
+          "external_reserve_DC_W": 1.8701901938617893e+24,
+          "central_column_shells_at_reference_flux": 576.3934877718891
+        },
+        "EM_25": {
+          "finite_solution": true,
+          "required_target_W": 1.7324479582575e+25,
+          "target_over_L": 0.0452572611875,
+          "total_external_delivered_steady_W": 1.7324489582575e+25,
+          "total_external_delivered_if_peak_reserve_W": 1.919467977643679e+25,
+          "external_reserve_DC_W": 1.8701901938617893e+24,
+          "central_column_shells_at_reference_flux": null
+        },
+        "EM_50": {
+          "finite_solution": true,
+          "required_target_W": 8.6622397912875e+24,
+          "target_over_L": 0.02262863059375,
+          "total_external_delivered_steady_W": 8.6622497912875e+24,
+          "total_external_delivered_if_peak_reserve_W": 1.0532439985149289e+25,
+          "external_reserve_DC_W": 1.8701901938617893e+24,
+          "central_column_shells_at_reference_flux": null
+        }
+      }
+    },
+    {
+      "acceleration_m_s2": 4.5e-11,
+      "thrust_N": 8.94784441814123e+19,
+      "gross_kg_s": 71982440817318.69,
+      "ash_escape_kg_s": 17983906034914.94,
+      "H_return_kg_s": 53986830612989.016,
+      "primary_kinetic_W": 2.2258347860748944e+26,
+      "return_kinetic_W": 3.3663411041711717e+25,
+      "installed_return_kinetic_W": 4.039609325005406e+25,
+      "spare_kinetic_W": 6.732682208342344e+24,
+      "fusion_W": 1.0519182874301743e+27,
+      "station_core_waste_W": 8.01589637119388e+26,
+      "work_in_escaping_flow_W": 1.949003893078758e+25,
+      "flow_over_central_full_shell": 11695.520053187425,
+      "mechanisms": {
+        "RF_low": {
+          "finite_solution": false,
+          "required_target_W": null
+        },
+        "RF_central": {
+          "finite_solution": true,
+          "required_target_W": 1.7318145996022058e+26,
+          "target_over_L": 0.452407157680827,
+          "total_external_delivered_steady_W": 1.731814699602206e+26,
+          "total_external_delivered_if_peak_reserve_W": 1.8159732272064853e+26,
+          "external_reserve_DC_W": 8.415852760427929e+24,
+          "central_column_shells_at_reference_flux": 12161.333159240432
+        },
+        "RF_high": {
+          "finite_solution": true,
+          "required_target_W": 3.6936162841395314e+25,
+          "target_over_L": 0.0964894536086607,
+          "total_external_delivered_steady_W": 3.6936172841395316e+25,
+          "total_external_delivered_if_peak_reserve_W": 4.535202560182324e+25,
+          "external_reserve_DC_W": 8.415852760427929e+24,
+          "central_column_shells_at_reference_flux": 2593.770615176381
+        },
+        "EM_25": {
+          "finite_solution": true,
+          "required_target_W": 7.796015572315032e+25,
+          "target_over_L": 0.20365766907824012,
+          "total_external_delivered_steady_W": 7.796016572315031e+25,
+          "total_external_delivered_if_peak_reserve_W": 8.637601848357825e+25,
+          "external_reserve_DC_W": 8.415852760427929e+24,
+          "central_column_shells_at_reference_flux": null
+        },
+        "EM_50": {
+          "finite_solution": true,
+          "required_target_W": 3.898007786157516e+25,
+          "target_over_L": 0.10182883453912006,
+          "total_external_delivered_steady_W": 3.8980087861575155e+25,
+          "total_external_delivered_if_peak_reserve_W": 4.739594062200308e+25,
+          "external_reserve_DC_W": 8.415852760427929e+24,
+          "central_column_shells_at_reference_flux": null
+        }
+      }
+    }
+  ],
+  "target_source": "round1/engine_interface.json contains the complete demand and legacy-route columns; no finite selected element count for positive beam targets",
+  "capacity_if_dedicated": {
+    "station_DC_W": 0.0,
+    "RF_W": 0.0,
+    "direct_optical_target_W": 0.0
+  },
+  "station_worker_comparison": {
+    "wavelength_m": 1.064e-06,
+    "receiver_location": "distributed about north pole at 0.4 AU",
+    "peak_incident_flux_W_m2": 40000.0,
+    "face_to_bus_efficiency": 0.35,
+    "area_normal_to_feeds_m2_per_incident_W": 2.5e-05,
+    "direct_sunlight_to_incident_range": [
+      0.1,
+      0.25
+    ],
+    "scope": "station only; separately allocate lift",
+    "trial_beam_axial_momentum": "zero net assumed; verify against actual feed and IR directions",
+    "reference_peak_incident_W": 1.544336678627041e+20,
+    "reference_area_m2": 3860841696567602.5,
+    "reference_continuous_incident_W": 1.537685558252628e+20,
+    "maximum_single_face_inside_5deg_W": 3.444167270656861e+24,
+    "clear_cap_half_angle_deg": 5.0,
+    "trial_min_jet_hole_deg": 0.7333642535119712,
+    "cap_reserved_radius_m": 8970359711.61672,
+    "acceleration_north_m_s2": -1.3610508818560136e-16,
+    "nominal_receiver_heat_W": 1.00278014301772e+20,
+    "station_sized_mass_kg": 2.714920241093129e+18
+  },
+  "station": {
+    "hotel_range_W": [
+      1e+18,
+      1e+20
+    ],
+    "hotel_planning_W": 1e+19,
+    "hotel_receiver": {
+      "dc_W": 1e+19,
+      "incident_W": 4.191474494470969e+19,
+      "receiver_area_m2": 2794316329676315161,
+      "receiver_conversion_heat_W": 3.191474494470969e+19,
+      "external_parasitic_heat_W": 13971581648381575805,
+      "equivalent_two_face_radiating_planform_m2": 4.9798322747748664e+16,
+      "mean_incident_flux_W_m2": 14.999999999844313,
+      "installed_tile_mass_kg": 1.5558753323637723e+19
+    },
+    "legacy_peak_receiver": {
+      "dc_W": 1.4e+25,
+      "incident_W": 5.86806429225449e+25,
+      "receiver_area_m2": 3912042861504663400100881,
+      "receiver_conversion_heat_W": 4.46806429225449e+25,
+      "external_parasitic_heat_W": 19560214307523317000504405,
+      "equivalent_two_face_radiating_planform_m2": 6.971765184656645e+22,
+      "mean_incident_flux_W_m2": 14.999999999993596,
+      "installed_tile_mass_kg": 2.1782254652857967e+25
+    },
+    "faults": {
+      "active_pairs": 10,
+      "spare_return_modules": 2,
+      "return_power_margin": 0.2,
+      "trip_latency_s": 0.001,
+      "sensor_latency_s": 0.1,
+      "throttle_slew_per_s": 0.01,
+      "propulsion_storage_J": 0,
+      "station_count": 1,
+      "safe_mode": "Trip matched pairs locally; on feed, bus or sensing loss, coast both-off and verify restart envelope before ramping."
+    },
+    "reference_peak_external_DC_W": 1.4e+25,
+    "peak_source": "engine v0 legacy return allowance, separate from target-specific reserves",
+    "max_reserve_as_DC_by_target": [
+      1.8701981960257773e+23,
+      1.8701901938617893e+24,
+      8.415852760427929e+24
+    ],
+    "receiver_parasitic": "Heat ledger assumes shaded optics and an effective cold sink, independent radiator support and no transport loss."
+  },
+  "legacy_relay": {
+    "duty_weighted": {
+      "optical_incident_W": 5.628926397076682e+18,
+      "station_DC_W": 1.3429465942121032e+18,
+      "coronal_RF_W": 5.371786376848413e+17
+    },
+    "instant_RF_upper_before_receiver_and_path_W": 5.197118900896709e+18,
+    "firm_W": 0.0,
+    "status": "R1 counterfactual, field cannot be sustained"
+  },
+  "redesigned_hardware": {
+    "r1_all_angle_optical_incident_W": 6.50882496029649e+22,
+    "dedicated_RF_incident_W_at_1e_minus_6_capture": 2.44992e+19,
+    "dedicated_capture_fractions_for_demo": [
+      4.081765935214211e-06,
+      4.0817659352142105e-05
+    ],
+    "status": "different BOMs, 16% then 50% then 80% unqualified RF screen, no installed hardware"
+  },
+  "installed_relay_field_capacity": {
+    "optical_incident_W": 0.0,
+    "station_DC_W": 0.0,
+    "coronal_RF_W": 0.0,
+    "collector_count": 0,
+    "service_host_count": 0,
+    "sun_to_incident_RF": 0.0,
+    "sun_to_station_bus": 0.0
+  },
+  "legacy_consumer_migration": "Select legacy_relay explicitly to study v1. For the wired topology skip positive-flux inversions when available RF equals zero.",
+  "requested_RF_W": [
+    1e+20,
+    1e+21
+  ],
+  "requested_band_Hz": [
+    700000000.0,
+    1400000000.0
+  ],
+  "firm_induced_lift_kg_s": 0.0,
+  "legacy_200MHz_efficiency": [
+    0,
+    0.1125,
+    0.53
+  ],
+  "acknowledgement": {
+    "required_revision": "r2",
+    "required_topology_id": "wired-local-load/no-stellar-transmitter",
+    "reported_revision": "2 integrated",
+    "reported_topology": null,
+    "acknowledged": true,
+    "antenna_port": "ARCH-r2-wired-local-v1",
+    "antenna_topology": "wired-local-load/no-stellar-transmitter",
+    "antenna_acknowledged": true,
+    "legacy_RF_consumer_acknowledged": false,
+    "parent_status_mentions_r1_relay": true,
+    "consumer_sha256": "a738c02e8af237caddd7fb04c98f25e251e687daea214c52714ea77b87e927ba"
+  },
+  "latest_atmosphere_research": {
+    "source": "engine/atmos/REPORT.md",
+    "best_reported_experiment_GHz": 3,
+    "interpretation": "1D RF wind exists for some trial initial states; heating power to mass flux and convergence do not establish engine thrust. Selected source is zero."
+  },
+  "input_sha256": {
+    "swarm/collector/out/element.json": "470996a4941db483be469ad4fb64a11c32ad30b32db0343310b863a5159c201f",
+    "swarm/collector/out/hosts.json": "85c7a0b62ead8021b14b2dc7ff822c8255d899eae65f3c0ea007b5e14ca832a8",
+    "swarm/collector/out/assembly_details.json": "6ffce72e7621084fdd71d4159f8993be7192f3df89d3b267f022de6b885170fd",
+    "swarm/beaming/out/transmitter_spec.json": "88b41aa270ed597fe4ea2a3c4b0b563e0fd35b2f3021295a1ac0de069d629380",
+    "swarm/beaming/out/beaming.json": "d8ebe3042b9799a6d8265484cfd76d2c16444875a64df0bf2b27f2e5bcb15286",
+    "swarm/mercury/out/mercury.json": "be80181e8b3a1cf635fcebd79b3025dacaa9644b003992c236b8e66066fadb8f",
+    "swarm/mercury/out/replication.json": "367721953ece2db731981ccc092516069ef9c15719eb4027c4d3fa6919340101",
+    "swarm/moon/out/moon.json": "88c2db394a76acc82e778dd552032642e4ee66b3bc8dbd4272a91f3d6a6ceff9",
+    "swarm/logistics/out/logistics.json": "d2fb3e6d80a174b7e347a68b589490d75f0fbaa6a49e4fd393e3ca705789f57c",
+    "swarm/collector/params.yaml": "3bff36ba3aa903c63facda1f16cc951d2d55da6380d2098e0d8195e7ffbbc185",
+    "swarm/collector/out/selection.json": "927fe32816f3622ab4b0b5364e9a2b68bf4a1a8d3258a85df3080daab5c21285",
+    "swarm/collector/out/industrial_generator.json": "5c4e7ce285a8cb8d8083a7bc05e6af600830275dad510d7119735d8dab48350a",
+    "engine/alfven/out/results.json": "af773b6f1551594e98ae43b648899265034f9373f3f4641d58fee0d66ab8f24c",
+    "engine/alfven_antenna/out/results.json": "6007c7f80c19f360e37a692ad115393a6f7a66613e6172b5f1598f1586634a7a",
+    "engine/alfven_antenna/out/engine_interface.json": "ececa770f98994002c0c40b4d925f783fecda9fd017908112c597509dbd55731",
+    "swarm/collector/calcs/r2_selection.py": "3c79d744882d6dc8b2ec77f823734b34b2d791849e53655f78c88b4cf35cb65d",
+    "swarm/collector/calcs/r2_physics.py": "6df6a1353da4f8b8b5916b9c9be63db09a41dd07af009582e89c16c66e50d6af",
+    "swarm/collector/calcs/r2_inventory.py": "82a74f5a0d26bba7eb26568648ad0a6c974dee12e7cf8d72ca4bde0c1b734b1d",
+    "sim/statite_cap.py": "d1a918c935b4795c644b0f9011a6e13ac81899dba2ecfeb2dbc1d57ea100ecb0",
+    "sim/nbody.py": "27bf3d26596c3e6e4a57df4033ba0f5505496dac671e3ae8448db95840c2ebb1",
+    "sim/out/statite_cap_v3.json": "dcef878f5b3cd510f5605019501e72e4e49e67e34d587d818a07b8f4560fb830",
+    "calcs/out/01_mirrors.json": "d7f52e206a201886e518f62eb45d7ee4667d9e9c5a7693164b24ce8ea0618f72",
+    "calcs/out/02_engine.json": "753639ecf152feb55d74962d8d521990a63308aa6380137795a3ec19f4232896",
+    "v3/out/lift_compare.json": "64b46f7c217cf7537e6593d6d20200227342735592b4bf958decb612aea0e950",
+    "v3_STATUS.md": "45e3bc26f15358287a1191c67b94b319c68eecadea195bb2ae02b0eebbca5bb9",
+    "engine/lift_em/out/engine_interface.json": "a738c02e8af237caddd7fb04c98f25e251e687daea214c52714ea77b87e927ba",
+    "engine/atmos/REPORT.md": "db4ca0a07ce59d453061ff75e87cce79cffc6696ac10c94c5e15dde64865951f",
+    "swarm/logistics/params.yaml": "c2518fcaf8d034626e5bb6386edb089a9581210ebfc067027ce3c5d74fbcde1e",
+    "swarm/calcs/swarm_common.py": "2c693ede4e2639a4f2df1fc288022410f8dff737c0dc3d9e9ac80955ece5da3f",
+    "swarm/architecture/params.yaml": "9aad8e30edd4fbc2d2d3d43e78d27703116e48f7bdc485a847980ae36d8c8e7b",
+    "swarm/mercury/out/mercury_r1.json": "95355d4600505d59a7245ac4bf7631838e7bbe17f58d7391935dec23bef1fa82",
+    "swarm/logistics/notes/r1/logistics.json": "b48bb3bdcc6ebb5583f63f57ad8e0e26ef3fc6ba23359d2d3a700a3e25be4eb3",
+    "swarm/architecture/calcs/r2_recoil.py": "2186a83a49a0228f3d16527779e671abf73dcb7ce59859c65d1d230e335ebdc0",
+    "swarm/architecture/calcs/r2_economics.py": "02ba2cf38424e0d2e105ca57ba2d51b1c6a1a081aa6d7399cd7102906e999f8c",
+    "swarm/architecture/calcs/r2_host.py": "29b18dac84fb4055fe12588d61537c7abcdd53cfb501ec4b34e8703de5cf30e5",
+    "swarm/architecture/calcs/r2_release.py": "ec7e302ecdf68388a5529f4f7163bee5f9509eff29aa2ac3379bb483262bbe0e",
+    "swarm/architecture/calcs/r2_port.py": "8b06d831965b76a4c4b0bf2c94462e233d946a5b963e016ced39b617a3ca2724",
+    "swarm/architecture/calcs/r2_selected.py": "5cb823177e0f0646de468b14f1226a21e7d9a301838a7a593c65446e4670dc1e",
+    "swarm/architecture/calcs/r2_orbits.py": "b75adbcd809837ff385f2aea85fb852b258062d0ba17796c5d45204983462d23",
+    "swarm/architecture/calcs/r2_tables.py": "ea6b1b5572253528474f7fe6d6a7e48f5052dce6cf4835a9e620a062ba4b821e",
+    "swarm/architecture/calcs/r2_light.py": "a32e4d035c69e78c55b1ee381b9a5a38d4dee26f53fef11e5e6908d0d808cf98",
+    "swarm/architecture/calcs/r2_thermal.py": "3f57ad51ae9d71889cfa8abb67bfccfac0fc2e0aa5ca40abe5456cda84c6ce3a",
+    "swarm/architecture/calcs/r2_io.py": "8fb884bbf12e68f6af79338fc02e4ba78a8b43d3f4c0bd0d9b87bf2e24fde6c2",
+    "swarm/architecture/calcs/r2_surface.py": "ce615b62c60b78fa8a22ebafb8c015e63399322f310981cd8c81e69cf52f75c8",
+    "swarm/architecture/calcs/r2_dawn.py": "13da2bb7c68097ab4404be6482030607c826a71d5d29f401653ca045b82efa71",
+    "swarm/architecture/calcs/r2_local.py": "f0735aa14b3cb72b3f412d2d2325c1b6e67da6290be2e2c0f15f1f7d2132ef37",
+    "swarm/architecture/calcs/r2_final_trade.py": "e7709719cb7bd4837cbae7c296b491c5b98b7207ed09d56976695d7754585e89"
+  },
+  "input_sha256_r3": {
+    "collector/out/industrial_generator.json": "a41c036f237dcba26636087b46074aca16f78edf9a2783ae08f6506f0aada6f5",
+    "beaming/out/beaming.json": "d8ebe3042b9799a6d8265484cfd76d2c16444875a64df0bf2b27f2e5bcb15286",
+    "beaming/out/transmitter_spec.json": "88b41aa270ed597fe4ea2a3c4b0b563e0fd35b2f3021295a1ac0de069d629380",
+    "../engine/alfven_antenna/out/engine_interface.json": "ececa770f98994002c0c40b4d925f783fecda9fd017908112c597509dbd55731",
+    "../engine/alfven_antenna/out/results.json": "1b655aa53ff0e5226c0266fc432dea09fa5ba037359bdc9229cea2a5229d5517",
+    "../v3_STATUS.md": "fe591929e4e060e71c291543600c0da0ac71fbbeebbef246d802fa207ae824d7",
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "mercury/out/reference_history.json": "41a395ddffab2d869f915bd5c7d91b0d0171e05be74a7d013e93158a292ce9df",
+    "moon/out/moon.json": "3b5527b4697bc0074e399ec7175d2161b01839791497f0adcfaf9ae8486ae8b7",
+    "collector/out/industrial_control.json": "385a9589f317d7e537b189b1d9b2df457b2685633bb1e5abdb1fdd3d7c9e9204",
+    "../sim/out/statite_cap_v3.json": "c76754ba06b1e66e2733f8ac4f2c9290ae0bef6e597a450bf6c45302c41f20bf"
+  },
+  "engine_owner_revision": "v3",
+  "firm_propulsion_demand_W": 0.0,
+  "v2_withdrawn_planning_option": {
+    "location": "North, 5 < colatitude < 30 deg; 2\u201310 solar radii. Historical ideal axial estimate. Positive north recoil actually requires southern exhaust.",
+    "options": [
+      {
+        "eta_electrical_to_basal": 0.5,
+        "basal_W": 2.1e+23,
+        "antenna_bus_W": 4.2e+23,
+        "bus_fraction_Lsun": 0.00109717868338558,
+        "incident_optical_W": 1.4e+24,
+        "incident_optical_fraction_Lsun": 0.0036572622779519333,
+        "receiver_conversion_heat_W": 9.8e+23,
+        "whole_cold_heat_if_scaled_like_article_W": 1.1979371044293229e+24,
+        "receiver_field_fraction_of_6R_north_annulus": 8.931006887386587,
+        "illuminated_area_at_article_flux_m2": 1.2727272727272728e+20,
+        "minimum_simultaneous_article_bus_equivalents": 7910565322442125312,
+        "one_pole_duty_fleet_equivalents": 49083385804873523200,
+        "cases": [
+          {
+            "case": "lossless propagation floor",
+            "propagation_capture": 1.0,
+            "simultaneous_links": 164705882352941170688,
+            "dedicated_generators": 20588235294117646336,
+            "head_mass_kg": 116282352941176466505728,
+            "generator_mass_kg": 2.8178446205412186e+22,
+            "current_grade_generator_mass_kg": 1.9787682119869926e+22,
+            "TX_only_fraction_Mercury": 0.3522533487055117,
+            "TX_plus_generators_fraction_Mercury": 0.4376141260385588,
+            "captured_sunlight_W": 3.8008070396485338e+25,
+            "additional_trim_incident_W": 3.37692293184212e+24,
+            "PV_and_trim_interception_fraction_Lsun": 0.10811126783784601,
+            "captured_fraction_Lsun": 0.09928963008486243,
+            "generator_bus_draw_W": 3.431372549019608e+24,
+            "aperture_exit_W": 1.4e+24,
+            "escaped_or_spilled_W": 0.0,
+            "generator_heat_and_optical_losses_W": 3.660807039648534e+25,
+            "earliest_operational_reference_year": null,
+            "earliest_reference_capacity_equivalent": {
+              "qualified_year": null,
+              "bounded": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_economically_positive": {
+                "year": 3387,
+                "basis": "inside published annual series"
+              },
+              "unconstrained_earliest_including_negative": {
+                "year": 2439,
+                "basis": "inside published annual series"
+              },
+              "interpretation": "Generator-equivalent inventory in compute campaign. Redirecting it removes compute revenue and requires a new head factory, receivers and transfers. These dates cannot commission an engine."
+            }
+          },
+          {
+            "case": "extended receivers, assumed 85 percent interception",
+            "propagation_capture": 0.85,
+            "simultaneous_links": 193771626297577865216,
+            "dedicated_generators": 24221453287197233152,
+            "head_mass_kg": 136802768166089972842496,
+            "generator_mass_kg": 3.315111318283787e+22,
+            "current_grade_generator_mass_kg": 2.3279626023376387e+22,
+            "TX_only_fraction_Mercury": 0.41441570435942554,
+            "TX_plus_generators_fraction_Mercury": 0.5148401482806575,
+            "captured_sunlight_W": 4.471537693704158e+25,
+            "additional_trim_incident_W": 3.972850508049554e+24,
+            "PV_and_trim_interception_fraction_Lsun": 0.12718972686805416,
+            "captured_fraction_Lsun": 0.11681132951160286,
+            "generator_bus_draw_W": 4.0369088811995395e+24,
+            "aperture_exit_W": 1.647058823529412e+24,
+            "escaped_or_spilled_W": 2.470588235294118e+23,
+            "generator_heat_and_optical_losses_W": 4.306831811351217e+25,
+            "earliest_operational_reference_year": null,
+            "earliest_reference_capacity_equivalent": {
+              "qualified_year": null,
+              "bounded": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_economically_positive": {
+                "year": 3393,
+                "basis": "ARCH extrapolation of final two unconstrained production rows",
+                "extra_years": 2
+              },
+              "unconstrained_earliest_including_negative": {
+                "year": 2440,
+                "basis": "inside published annual series"
+              },
+              "interpretation": "Generator-equivalent inventory in compute campaign. Redirecting it removes compute revenue and requires a new head factory, receivers and transfers. These dates cannot commission an engine."
+            }
+          },
+          {
+            "case": "fixed 16.09 m2 receiver per independent footprint, ideal diffraction upper",
+            "propagation_capture": 2.9457600074474667e-08,
+            "simultaneous_links": 5591286524921649607955447808,
+            "dedicated_generators": 698910815615206200994430976,
+            "head_mass_kg": 3947448286594684623216546152448,
+            "generator_mass_kg": 9.565764398379868e+29,
+            "current_grade_generator_mass_kg": 6.717343595487323e+29,
+            "TX_only_fraction_Mercury": 11957978.511995045,
+            "TX_plus_generators_fraction_Mercury": 14855729.079496747,
+            "captured_sunlight_W": 1.290263643351576e+33,
+            "additional_trim_incident_W": 1.1463672951308282e+32,
+            "PV_and_trim_interception_fraction_Lsun": 3670063.669970373,
+            "captured_fraction_Lsun": 3370594.6796018183,
+            "generator_bus_draw_W": 1.164851359358677e+32,
+            "aperture_exit_W": 4.752593546183402e+31,
+            "escaped_or_spilled_W": 4.752593406183402e+31,
+            "generator_heat_and_optical_losses_W": 1.242737707889742e+33,
+            "earliest_operational_reference_year": null,
+            "earliest_reference_capacity_equivalent": {
+              "qualified_year": null,
+              "bounded": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_economically_positive": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_earliest_including_negative": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "interpretation": "Generator-equivalent inventory in compute campaign. Redirecting it removes compute revenue and requires a new head factory, receivers and transfers. These dates cannot commission an engine."
+            }
+          }
+        ]
+      },
+      {
+        "eta_electrical_to_basal": 1.32e-06,
+        "basal_W": 2.1e+23,
+        "antenna_bus_W": 1.590909090909091e+29,
+        "bus_fraction_Lsun": 415.5979861309015,
+        "incident_optical_W": 5.3030303030303036e+29,
+        "incident_optical_fraction_Lsun": 1385.3266204363383,
+        "receiver_conversion_heat_W": 3.7121212121212125e+29,
+        "whole_cold_heat_if_scaled_like_article_W": 4.537640547080769e+29,
+        "receiver_field_fraction_of_6R_north_annulus": 3382957.1543131014,
+        "illuminated_area_at_article_flux_m2": 4.820936639118458e+25,
+        "minimum_simultaneous_article_bus_equivalents": 2996426258500805451579392,
+        "one_pole_duty_fleet_equivalents": 18592191592755123657375744,
+        "cases": [
+          {
+            "case": "lossless propagation floor",
+            "propagation_capture": 1.0,
+            "simultaneous_links": 62388591800356513345699840,
+            "dedicated_generators": 7798573975044564168212480,
+            "head_mass_kg": 44046345811051698422064087040,
+            "generator_mass_kg": 1.0673653865686436e+28,
+            "current_grade_generator_mass_kg": 7.495334136314368e+27,
+            "TX_only_fraction_Mercury": 133429.29875208778,
+            "TX_plus_generators_fraction_Mercury": 165762.92652975715,
+            "captured_sunlight_W": 1.4396996362305056e+31,
+            "additional_trim_incident_W": 1.2791374741826215e+30,
+            "PV_and_trim_interception_fraction_Lsun": 40951.23781736592,
+            "captured_fraction_Lsun": 37609.7083654782,
+            "generator_bus_draw_W": 1.2997623291740942e+30,
+            "aperture_exit_W": 5.3030303030303036e+29,
+            "escaped_or_spilled_W": 0.0,
+            "generator_heat_and_optical_losses_W": 1.3866693332002024e+31,
+            "earliest_operational_reference_year": null,
+            "earliest_reference_capacity_equivalent": {
+              "qualified_year": null,
+              "bounded": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_economically_positive": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_earliest_including_negative": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "interpretation": "Generator-equivalent inventory in compute campaign. Redirecting it removes compute revenue and requires a new head factory, receivers and transfers. These dates cannot commission an engine."
+            }
+          },
+          {
+            "case": "extended receivers, assumed 85 percent interception",
+            "propagation_capture": 0.85,
+            "simultaneous_links": 73398343294537070482030592,
+            "dedicated_generators": 9174792911817133810253824,
+            "head_mass_kg": 51819230365943171760313597952,
+            "generator_mass_kg": 1.2557239841984041e+28,
+            "current_grade_generator_mass_kg": 8.818040160369844e+27,
+            "TX_only_fraction_Mercury": 156975.6455906915,
+            "TX_plus_generators_fraction_Mercury": 195015.2076820672,
+            "captured_sunlight_W": 1.6937642779182417e+31,
+            "additional_trim_incident_W": 1.504867616685437e+30,
+            "PV_and_trim_interception_fraction_Lsun": 48177.92684395991,
+            "captured_fraction_Lsun": 44246.715724092,
+            "generator_bus_draw_W": 1.5291321519695225e+30,
+            "aperture_exit_W": 6.238859180035651e+29,
+            "escaped_or_spilled_W": 9.358288770053478e+28,
+            "generator_heat_and_optical_losses_W": 1.6313756861178852e+31,
+            "earliest_operational_reference_year": null,
+            "earliest_reference_capacity_equivalent": {
+              "qualified_year": null,
+              "bounded": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_economically_positive": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_earliest_including_negative": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "interpretation": "Generator-equivalent inventory in compute campaign. Redirecting it removes compute revenue and requires a new head factory, receivers and transfers. These dates cannot commission an engine."
+            }
+          },
+          {
+            "case": "fixed 16.09 m2 receiver per independent footprint, ideal diffraction upper",
+            "propagation_capture": 2.9457600074474667e-08,
+            "simultaneous_links": 2117911562470321651952018475974656,
+            "dedicated_generators": 264738945308790206494002309496832,
+            "head_mass_kg": 1495245563104047086278125044038107136,
+            "generator_mass_kg": 3.623395605446919e+35,
+            "current_grade_generator_mass_kg": 2.544448331623986e+35,
+            "TX_only_fraction_Mercury": 4529537315149.639,
+            "TX_plus_generators_fraction_Mercury": 5627170105869.98,
+            "captured_sunlight_W": 4.887362285422636e+38,
+            "additional_trim_incident_W": 4.342300360344046e+37,
+            "PV_and_trim_interception_fraction_Lsun": 1390175632564.5352,
+            "captured_fraction_Lsun": 1276740408940.0825,
+            "generator_bus_draw_W": 4.412315755146504e+37,
+            "aperture_exit_W": 1.8002248280997733e+37,
+            "escaped_or_spilled_W": 1.8002247750694704e+37,
+            "generator_heat_and_optical_losses_W": 4.707339802612659e+38,
+            "earliest_operational_reference_year": null,
+            "earliest_reference_capacity_equivalent": {
+              "qualified_year": null,
+              "bounded": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_economically_positive": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "unconstrained_earliest_including_negative": {
+                "year": null,
+                "basis": "no crossing in published series"
+              },
+              "interpretation": "Generator-equivalent inventory in compute campaign. Redirecting it removes compute revenue and requires a new head factory, receivers and transfers. These dates cannot commission an engine."
+            }
+          }
+        ]
+      }
+    ],
+    "receiver_flux_and_thermal": [
+      {
+        "incident_W_m2": 1748298.3898811548,
+        "shield_absorbed_W_m2": 279727.74238098477,
+        "shield_equilibrium_K": 1552.1233036525184,
+        "maximum_cold_leak_fraction_for_50W_m2": 2.8599237000612283e-05,
+        "full_receiver_unshaded_incident_solar_W": 28128293.629714902
+      },
+      {
+        "incident_W_m2": 4000000.0,
+        "shield_absorbed_W_m2": 640000.0,
+        "shield_equilibrium_K": 1908.9182408207296,
+        "maximum_cold_leak_fraction_for_50W_m2": 1.25e-05,
+        "full_receiver_unshaded_incident_solar_W": 64355818.87512234
+      },
+      {
+        "incident_W_m2": 100000000.0,
+        "shield_absorbed_W_m2": 16000000.0,
+        "shield_equilibrium_K": 4268.470949964465,
+        "maximum_cold_leak_fraction_for_50W_m2": 5e-07,
+        "full_receiver_unshaded_incident_solar_W": 1608895471.8780584
+      }
+    ],
+    "assumed_delivered_optical_to_bus": 0.3,
+    "required_ideal_85pct_receiver_diameter_m": 62138.709408786046,
+    "high_capture_first_dark_disk_diameter_m": 50535.89957304036,
+    "high_capture_note": "An ideal circular pupil encloses only 83.8% inside its first dark ring. 85% requires a larger aperture; finite BPP widens it further. Field overlap and occultation unpriced.",
+    "open_flux_required_to_favorable_area": 1492.6514675271542,
+    "annular_basal_limit_W": 3.9982003144444425e+20,
+    "break_even_optical_to_basal_range": [
+      0.007036496350364964,
+      0.01759124087591241
+    ],
+    "modeled_optical_to_basal": 3.952795853665014e-07,
+    "passive_N_per_intercepted_W": 2.41e-09,
+    "active_modeled_N_per_intercepted_W_range": [
+      5.1e-14,
+      1.3e-13
+    ],
+    "mechanism_status": "No verified positive wave coupling; even the optimistic area and photon economics reject operation. No reference calendar date for either link."
+  },
+  "v3_optional_research_link": {
+    "host": "Conditional industrial silicon generator at 0.65 AU; remove the compute rack and install independent R2 dedicated optical packages. No installed or qualified link.",
+    "receiver": "R3a 6 solar radii, 82 degree inclination, southern colatitudes 150-175 deg (orbit reaches 172); projected circular-equivalent active area, face behind solar shield.",
+    "wavelength_required_m": 1.064e-06,
+    "pupil_m": 5,
+    "commercial_center_nm": 1074,
+    "commercial_half_range_nm": 6,
+    "commercial_spectrum_matches_requested": false,
+    "required_change": "Requalify a 1064 nm source at these ratings or obtain engine-owner acceptance of a new measured receiver spectrum.",
+    "representative_range_m": 97328168473.9006,
+    "distance_AU": 0.6505986216146097,
+    "range_triangle_bounds_AU": [
+      0.622097196434227,
+      0.6779028035657729
+    ],
+    "segment_minimum_axis_angle_deg": 20.0,
+    "incidence_to_sun_direction_at_receiver_deg": 87.54195084601217,
+    "photosphere_angular_radius_deg": 9.594068226860461,
+    "limb_clearance_m": 3474659281.2208815,
+    "receiver_area_m2": 16.088954718780585,
+    "equivalent_receiver_diameter_m": 4.526046109067476,
+    "first_dark_radius_m": 25267.94978652018,
+    "ideal_pupil_capture_upper": 2.9457600074474667e-08,
+    "airy_small_disk_check": 2.9457599512864592e-08,
+    "core_small_disk_BPP_sensitivity": 8.447357629205381e-10,
+    "BEAM_centroid_over_receiver_radius_trial": 0.1,
+    "centroid_geometry_rad": 2.32514706689522e-12,
+    "interpretation": "The tiny-aperture angular registration convention is conservative. Broad-spot small-disk irradiance can tolerate offsets far larger than one receiver radius; the diffraction bound already grants perfect centering.",
+    "required_incident_on_W": 176978.50190658643,
+    "duty_ceiling": 0.16116584446496515,
+    "average_incident_W": 28522.889711919448,
+    "annual_incident_kWh": 250031.65121468587,
+    "annual_bus_kWh": 75009.49536440575,
+    "generator_bus_W": 173780.85488867026,
+    "source_DC_W": 20833.333333333336,
+    "aperture_exit_W": 8500.0,
+    "heat_per_head_W": 12333.333333333336,
+    "package_mass_kg": 706,
+    "heads_per_generator_electrical_ceiling": 8,
+    "single_head_incident_ceiling_W": 0.0002503896006330347,
+    "single_host_incident_ceiling_W": 0.0020031168050642775,
+    "ideal_minimum_simultaneous_heads": 706812510,
+    "ideal_minimum_generators": 88351564,
+    "minimum_source_mass_kg": 499009632060,
+    "minimum_on_source_DC_W": 14725260625000.002,
+    "minimum_annual_source_electric_kWh": 20803550651472.246,
+    "field_status": "Laboratory-equivalent package mass floor; observing geometry, deck/radiator integration, spectrum and cold-side survival are unqualified. Decline flight service.",
+    "source_BOM": [
+      {
+        "name": "commercial 10 kW cabinet",
+        "material": "supplier integrated",
+        "dimensions_m": "0.430 x 0.808 x 0.900 cabinet",
+        "count": 1,
+        "unit_kg": 250,
+        "total_kg": 250,
+        "import_fraction": 1,
+        "life_yr": 8
+      },
+      {
+        "name": "passive optical assembly allowance",
+        "material": "SiC glass and CFRP",
+        "dimensions_m": "5.4 x 5.4 x 2.2 envelope",
+        "count": 1,
+        "unit_kg": 195,
+        "total_kg": 195,
+        "import_fraction": 0.72,
+        "life_yr": 15
+      },
+      {
+        "name": "acquisition metrology and mechanisms allowance",
+        "material": "ceramic optics electronics Al",
+        "dimensions_m": "0.7 x 0.5 x 0.4 envelope",
+        "count": 1,
+        "unit_kg": 58,
+        "total_kg": 58,
+        "import_fraction": 0.9,
+        "life_yr": 8
+      },
+      {
+        "name": "conversion and field services",
+        "material": "SiC Cu Al",
+        "dimensions_m": "0.8 x 0.6 x 0.25",
+        "count": 1,
+        "unit_kg": 32,
+        "total_kg": 32,
+        "import_fraction": 0.75,
+        "life_yr": 8
+      },
+      {
+        "name": "coolant skid",
+        "material": "Al stainless and fluid",
+        "dimensions_m": "1.0 x 0.6 x 0.40",
+        "count": 1,
+        "unit_kg": 40,
+        "total_kg": 40,
+        "import_fraction": 0.55,
+        "life_yr": 10
+      },
+      {
+        "name": "radiator modules",
+        "material": "Al composite",
+        "dimensions_m": "2 x 2 x 0.04",
+        "count": 9,
+        "unit_kg": 12,
+        "total_kg": 108,
+        "import_fraction": 0.25,
+        "life_yr": 15
+      },
+      {
+        "name": "brackets and harness",
+        "material": "Al Ti and Cu",
+        "dimensions_m": "2 x 0.5 x 0.3",
+        "count": 1,
+        "unit_kg": 23,
+        "total_kg": 23,
+        "import_fraction": 0.35,
+        "life_yr": 15
+      }
+    ],
+    "receiver_hardware": {
+      "chord_Euler_N": 1172900.1755978558,
+      "symmetric_chord_load_N": 688654.1083826474,
+      "bias_processed_W": 272207.6849040386,
+      "bias_edge_V": 1511.7335986196772,
+      "bias_buffer_J": 6805192.122600964,
+      "off_window_J": 123384338.67273027,
+      "recharge_W": 6123.280746428173,
+      "mass_kg": {
+        "tungsten_spine": 3860000.0,
+        "tungsten_spokes": 277920.0,
+        "molybdenum_collectors": 287369.3476011375,
+        "shield_and_baffles": 5365098.373710313,
+        "receiver_and_coldplate": 64.35581887512234,
+        "radiator_pipes_and_pumps": 2500.5084378837687,
+        "cathodes_feed_and_isolators": 1152,
+        "switchgear_and_control": 1150.602470952029,
+        "bias_energy_buffer": 3402.5960613004822,
+        "off_window_battery": 342.7342740909174,
+        "truss_and_insulators": 17220000.0,
+        "xenon_one_year": 95.33937751143533
+      },
+      "total_kg": 27019095.857752062,
+      "bus_W": 53093.550571975924,
+      "optical_W": 176978.50190658643,
+      "both_wings_W": 2013.5426903514578,
+      "inward_W": 1506.829103270116,
+      "wire_heat_W": 18325.08906733136,
+      "wire_R_ohm": 1.832508906733136,
+      "spine_K": 1977.8017976303324,
+      "spoke_max_K": 1977.8038898078312,
+      "contact_heat_W": 3601.265264628425,
+      "aux_W": 26493.664991630103,
+      "converter_loss_W": 2659.988558034581,
+      "collector_thermal_J_A_m2": 0.002027550929010109,
+      "one_collector_m2": 139499.68330152304,
+      "collector_footprint_fill": 0.004933792034931405,
+      "receiver_m2": 16.088954718780585,
+      "cold_heat_W": 151435.08151443966,
+      "radiator_m2": 416.75140631396147,
+      "shield_m2": 335318.64835689456,
+      "shield_K": 1552.1233036525184,
+      "projected_area_m2": 1651200.2726917032,
+      "beta_upper": 9.358121152485007e-05,
+      "hover_loading_kg_m2": 0.001531298029979547,
+      "orbital_period_s": 147090.26552934275,
+      "geometric_duty": 0.16116584446496515,
+      "Xe_kg_s_on": 1.874542696528955e-05,
+      "tube_crossing_s": 0.14579624360879515,
+      "band_fraction": 0.0001493420412675305,
+      "band_fraction_1mHz_to_1Hz": 0.05434682199615888,
+      "one_period_track_m": 17833106.91444423,
+      "laser_force_N": 0.0005903367385799493,
+      "fail_periapsis_m": 4173418819.7175035,
+      "lorentz_peak_N": 7.992303932679252,
+      "worst_emf_V": 10078.223990797847,
+      "solar_force_upper_N": 19258.595078587525,
+      "tidal_accel_m_s2": 7.116336566579327e-05,
+      "eta_local_both": 0.03792443090845492,
+      "eta_local_inward": 0.02838064297898844
+    },
+    "receiver_shield_cases": [
+      {
+        "incident_W_m2": 1748298.3898811548,
+        "shield_absorbed_W_m2": 279727.74238098477,
+        "shield_equilibrium_K": 1552.1233036525184,
+        "maximum_cold_leak_fraction_for_50W_m2": 2.8599237000612283e-05,
+        "full_receiver_unshaded_incident_solar_W": 28128293.629714902
+      },
+      {
+        "incident_W_m2": 4000000.0,
+        "shield_absorbed_W_m2": 640000.0,
+        "shield_equilibrium_K": 1908.9182408207296,
+        "maximum_cold_leak_fraction_for_50W_m2": 1.25e-05,
+        "full_receiver_unshaded_incident_solar_W": 64355818.87512234
+      },
+      {
+        "incident_W_m2": 100000000.0,
+        "shield_absorbed_W_m2": 16000000.0,
+        "shield_equilibrium_K": 4268.470949964465,
+        "maximum_cold_leak_fraction_for_50W_m2": 5e-07,
+        "full_receiver_unshaded_incident_solar_W": 1608895471.8780584
+      }
+    ],
+    "bare_solar_flux_at_2_6_10_Rsun_W_m2": [
+      15734685.508930394,
+      1748298.3898811548,
+      629387.4203572158
+    ],
+    "incident_beam_flux_W_m2": 11000.0,
+    "receiver_conversion_heat_W": 123884.95133461051,
+    "qualified_annual_kWh": 0.0,
+    "firm_W": 0.0,
+    "southern_pass_geometry": {
+      "orbit_inclination_deg": 82,
+      "closest_pole_deg": 8,
+      "representative_southern_colatitude_deg": 160,
+      "plane": "four azimuthal source sectors in the equatorial lane, full field per sector if sector redundancy is bought",
+      "pass_range_bounds_AU": [
+        0.6365074580309941,
+        0.6505986216146097
+      ],
+      "sector_spacing_deg": 90,
+      "guaranteed_geometry": "Nearest sector has nonnegative horizontal dot with article. Thus the entire segment stays at least the article polar angle from the axis. The upper range includes quadrature. Thermal baffle acceptance and continuous tracking untested.",
+      "four_fully_redundant_source_heads": 2827250040
+    },
+    "alternative_1064nm_R1_head": {
+      "source": "beaming/notes/round1/transmitter_spec.json; historical unqualified comparator",
+      "launched_W": 14000,
+      "DC_W": 40000,
+      "mass_floor_kg_without_external_cooling": 277,
+      "perfect_center_single_head_W": 0.0004124064010426453,
+      "ideal_simultaneous_heads": 429136167
+    },
+    "local_enclosed_optical_injection_trade": {
+      "status": "Alternate science boundary, conditional design only. No interplanetary delivery or open-air high-flux pointing. Frequency-qualified source and high-temperature enclosure required.",
+      "host": "shielded R3a laboratory, attached lateral optical input, inside a common shade at 6 solar radii and outside 5 degrees; local power would replace lane electricity",
+      "enclosed_optical_path_m_assumed": 8,
+      "input_plane_m2": 16.088954718780585,
+      "contained_transfer_fraction_assumed": 0.75,
+      "independent_BEAM_packages": 28,
+      "packages_mass_kg": 19768,
+      "conditioned_generator_bus_equivalents": 4,
+      "source_on_input_W": 578361.1173417857,
+      "internal_baffle_spill_W": 58992.833968862134,
+      "source_and_transport_heat_W": 401382.61543519923,
+      "source_only_extra_radiator_m2_at_300K": 1104.6104230256915,
+      "assumed_diluted_solar_input_on_W": 6144037.4973112885,
+      "minimum_admitted_sunlight_area_at_6R_m2": 3.5142956905250857,
+      "nominal_generator_sunlight_density_W_m2": 2953.7700422411463,
+      "source_electric_kWh_yr": 817096.8993943982,
+      "requirements": "Diffuse admitted solar light over protected generator wings; actual shade area, rejection of PV heat, spectral acceptance, flight masses and support for 4\u2013100 MW/m2 remain unsolved. The generator power equivalence does not license normal wings in direct sunlight."
+    },
+    "reference_generator_inventory_year_only": {
+      "year": null,
+      "basis": "no crossing in published series"
+    },
+    "operational_date": null
+  },
+  "reference_calendar_source": "regional 25-year requested doubling, site/ore limited, finite service life",
+  "reference_calendar_epoch": 2150
+}

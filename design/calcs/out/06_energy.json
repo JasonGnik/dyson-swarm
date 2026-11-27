@@ -1,0 +1,63 @@
+{
+  "inputs": {
+    "mine": {
+      "value": 5.0,
+      "unit": "megajoule / kilogram"
+    },
+    "refine": {
+      "value": 70.0,
+      "unit": "megajoule / kilogram"
+    },
+    "form": {
+      "value": 15.0,
+      "unit": "megajoule / kilogram"
+    },
+    "place": {
+      "value": 0.0,
+      "unit": "megajoule / kilogram"
+    },
+    "launch": {
+      "value": 11.2890625,
+      "unit": "megajoule / kilogram"
+    }
+  },
+  "total_build_per_kg": {
+    "value": 101.2890625,
+    "unit": "megajoule / kilogram"
+  },
+  "build_per_segment": {
+    "value": 195917973825.52542,
+    "unit": "joule"
+  },
+  "cap_build_energy": {
+    "value": 7.987681336053603e+27,
+    "unit": "joule"
+  },
+  "cap_replacement_electric_power": {
+    "value": 5.062286952146933e+18,
+    "unit": "watt"
+  },
+  "gross_reflected_power_per_kg": {
+    "value": 1759241.3614542917,
+    "unit": "watt / kilogram"
+  },
+  "baseline_harvested_power": {
+    "value": 0.0,
+    "unit": "watt"
+  },
+  "baseline_electric_payback": null,
+  "factory_diversion_sensitivity": {
+    "fraction": 0.01,
+    "electrical_power_per_kg": {
+      "value": 2924.73876341776,
+      "unit": "watt / kilogram"
+    },
+    "payback": {
+      "value": 0.40083139285184327,
+      "unit": "day"
+    },
+    "lifetime_eroi": 45561.55113017869,
+    "status": "ASSUMPTION: reuses v2 factory capture and conversion factors. Diverting cap reflections changes recycling and thrust and requires re-tracing."
+  },
+  "build_status": "ASSUMPTION: inherited v2 processing allowances plus Mercury escape. Placement and shade production energy are UNVERIFIED."
+}

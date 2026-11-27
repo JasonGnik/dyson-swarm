@@ -1,0 +1,1787 @@
+{
+  "name": "mercury_service_site",
+  "description": "Two civil utility branches, three radiator groups per branch. Dry exterior aprons shown as extent solids; all other shapes are equipment envelopes.",
+  "accounting": {
+    "utility_rows": [
+      {
+        "part": "shielded cooling panel",
+        "count": 120,
+        "kg": 48000.0,
+        "earth_baseline_kg": 4799.999999999999,
+        "earth_kg_range": [
+          9529.942128494975,
+          21524.95391845791
+        ],
+        "conditional_local_kg_range": [
+          26475.04608154209,
+          38470.05787150502
+        ]
+      },
+      {
+        "part": "pump and shade station",
+        "count": 24,
+        "kg": 24000.0,
+        "earth_baseline_kg": 7200.000000000002,
+        "earth_kg_range": [
+          7200.000000000002,
+          7200.000000000002
+        ],
+        "conditional_local_kg_range": [
+          16800.0,
+          16800.0
+        ]
+      },
+      {
+        "part": "bus isolation and power equipment",
+        "count": 8,
+        "kg": 8000.0,
+        "earth_baseline_kg": 2960.0,
+        "earth_kg_range": [
+          2960.0,
+          2960.0
+        ],
+        "conditional_local_kg_range": [
+          5040.0,
+          5040.0
+        ]
+      },
+      {
+        "part": "covered receiving and inspection bay",
+        "count": 4,
+        "kg": 24000.0,
+        "earth_baseline_kg": 1679.9999999999989,
+        "earth_kg_range": [
+          1679.9999999999989,
+          1679.9999999999989
+        ],
+        "conditional_local_kg_range": [
+          22320.0,
+          22320.0
+        ]
+      },
+      {
+        "part": "cargo handling and metrology cart",
+        "count": 8,
+        "kg": 16000.0,
+        "earth_baseline_kg": 3680.0,
+        "earth_kg_range": [
+          3680.0,
+          3680.0
+        ],
+        "conditional_local_kg_range": [
+          12320.0,
+          12320.0
+        ]
+      },
+      {
+        "part": "return-goods and critical spares store",
+        "count": 4,
+        "kg": 12000.0,
+        "earth_baseline_kg": 1319.9999999999998,
+        "earth_kg_range": [
+          1319.9999999999998,
+          1319.9999999999998
+        ],
+        "conditional_local_kg_range": [
+          10680.0,
+          10680.0
+        ]
+      },
+      {
+        "part": "utility trenches and powered connectors",
+        "count": 8,
+        "kg": 12000.0,
+        "earth_baseline_kg": 2040.0000000000007,
+        "earth_kg_range": [
+          2040.0000000000007,
+          2040.0000000000007
+        ],
+        "conditional_local_kg_range": [
+          9960.0,
+          9960.0
+        ]
+      }
+    ],
+    "exterior_aprons_t": 56.682086399999996,
+    "deduplication": "Aprons are within the residual. Coupon and cart detail views are subsets."
+  },
+  "part_counts": {
+    "shielded cooling panel": 120,
+    "pump and shade station": 24,
+    "covered receiving and inspection bay": 4,
+    "Exterior ceramic standing area": 4,
+    "return-goods and critical spares store": 4,
+    "cargo handling and metrology cart": 8,
+    "bus isolation and power equipment": 8,
+    "utility trenches and powered connectors": 8
+  },
+  "dimensions_m": {
+    "shielded cooling panel": [
+      10.0,
+      10.0,
+      0.12
+    ],
+    "pump and shade station": [
+      6.0,
+      4.0,
+      3.0
+    ],
+    "covered receiving and inspection bay": [
+      24.0,
+      12.0,
+      6.0
+    ],
+    "Exterior ceramic standing area": [
+      12.0,
+      6.0,
+      0.08
+    ],
+    "return-goods and critical spares store": [
+      12.0,
+      8.0,
+      5.0
+    ],
+    "cargo handling and metrology cart": [
+      5.0,
+      3.0,
+      2.0
+    ],
+    "bus isolation and power equipment": [
+      3.0,
+      2.0,
+      2.0
+    ],
+    "utility trenches and powered connectors": [
+      50.0,
+      1.0,
+      1.0
+    ]
+  },
+  "bounds_mm": [
+    153500.0,
+    206000.0,
+    6000.0
+  ],
+  "placements": [
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        0,
+        42
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        13,
+        42
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        26,
+        42
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        39,
+        42
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        0,
+        96
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        13,
+        96
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        26,
+        96
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        39,
+        96
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        0.0,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        11.5,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        23.0,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        34.5,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        46.0,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        0,
+        150
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        13,
+        150
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        26,
+        150
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        39,
+        150
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "covered receiving and inspection bay",
+      "center_xy_m": [
+        0,
+        -27
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Exterior ceramic standing area",
+      "center_xy_m": [
+        0,
+        -18
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "return-goods and critical spares store",
+      "center_xy_m": [
+        0,
+        -43
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "cargo handling and metrology cart",
+      "center_xy_m": [
+        -4,
+        -10
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "bus isolation and power equipment",
+      "center_xy_m": [
+        -4,
+        -52
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "cargo handling and metrology cart",
+      "center_xy_m": [
+        4,
+        -10
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "bus isolation and power equipment",
+      "center_xy_m": [
+        4,
+        -52
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "covered receiving and inspection bay",
+      "center_xy_m": [
+        30,
+        -27
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Exterior ceramic standing area",
+      "center_xy_m": [
+        30,
+        -18
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "return-goods and critical spares store",
+      "center_xy_m": [
+        30,
+        -43
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "cargo handling and metrology cart",
+      "center_xy_m": [
+        26,
+        -10
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "bus isolation and power equipment",
+      "center_xy_m": [
+        26,
+        -52
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "cargo handling and metrology cart",
+      "center_xy_m": [
+        34,
+        -10
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "bus isolation and power equipment",
+      "center_xy_m": [
+        34,
+        -52
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "utility trenches and powered connectors",
+      "center_xy_m": [
+        55,
+        -25
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 90
+    },
+    {
+      "part": "utility trenches and powered connectors",
+      "center_xy_m": [
+        55,
+        26
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 90
+    },
+    {
+      "part": "utility trenches and powered connectors",
+      "center_xy_m": [
+        55,
+        77
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 90
+    },
+    {
+      "part": "utility trenches and powered connectors",
+      "center_xy_m": [
+        55,
+        128
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 90
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        0.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        11.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        23.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        34.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        86,
+        42
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        99,
+        42
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        112,
+        42
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        125,
+        42
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        54.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        65.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        77.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        88.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        86,
+        96
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        99,
+        96
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        112,
+        96
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        125,
+        96
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        86.0,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        97.5,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        109.0,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        120.5,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        108.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        119.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        131.0
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "shielded cooling panel",
+      "center_xy_m": [
+        132.0,
+        142.5
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        86,
+        150
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        99,
+        150
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        112,
+        150
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "pump and shade station",
+      "center_xy_m": [
+        125,
+        150
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "covered receiving and inspection bay",
+      "center_xy_m": [
+        86,
+        -27
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Exterior ceramic standing area",
+      "center_xy_m": [
+        86,
+        -18
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "return-goods and critical spares store",
+      "center_xy_m": [
+        86,
+        -43
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "cargo handling and metrology cart",
+      "center_xy_m": [
+        82,
+        -10
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "bus isolation and power equipment",
+      "center_xy_m": [
+        82,
+        -52
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "cargo handling and metrology cart",
+      "center_xy_m": [
+        90,
+        -10
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "bus isolation and power equipment",
+      "center_xy_m": [
+        90,
+        -52
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "covered receiving and inspection bay",
+      "center_xy_m": [
+        116,
+        -27
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "Exterior ceramic standing area",
+      "center_xy_m": [
+        116,
+        -18
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "return-goods and critical spares store",
+      "center_xy_m": [
+        116,
+        -43
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "cargo handling and metrology cart",
+      "center_xy_m": [
+        112,
+        -10
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "bus isolation and power equipment",
+      "center_xy_m": [
+        112,
+        -52
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "cargo handling and metrology cart",
+      "center_xy_m": [
+        120,
+        -10
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "bus isolation and power equipment",
+      "center_xy_m": [
+        120,
+        -52
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 0
+    },
+    {
+      "part": "utility trenches and powered connectors",
+      "center_xy_m": [
+        141,
+        -25
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 90
+    },
+    {
+      "part": "utility trenches and powered connectors",
+      "center_xy_m": [
+        141,
+        26
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 90
+    },
+    {
+      "part": "utility trenches and powered connectors",
+      "center_xy_m": [
+        141,
+        77
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 90
+    },
+    {
+      "part": "utility trenches and powered connectors",
+      "center_xy_m": [
+        141,
+        128
+      ],
+      "base_z_m": 0,
+      "yaw_deg": 90
+    }
+  ]
+}

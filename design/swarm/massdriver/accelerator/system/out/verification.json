@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "input_hashes": 14,
+  "regional_history_years": 6001,
+  "mercury_energy_and_outage_cases": 28,
+  "lunar_flux_cases": 6,
+  "procurement_variants": 6,
+  "geometry": [
+    {
+      "assembly": "mercury_service_site",
+      "solid_count": 180,
+      "extent_mm": [
+        153500.0,
+        206000.0,
+        6000.0
+      ]
+    },
+    {
+      "assembly": "apron_section",
+      "solid_count": 12,
+      "extent_mm": [
+        1996.0,
+        1496.0,
+        80.0
+      ]
+    },
+    {
+      "assembly": "parked_handling_cart",
+      "solid_count": 1,
+      "extent_mm": [
+        5000.0,
+        3000.0,
+        2000.0
+      ]
+    }
+  ],
+  "plate_pixels": [
+    1920,
+    1080
+  ],
+  "scope": "Arithmetic and digital exchange only. Material, thermal, service and flight qualification remain open."
+}

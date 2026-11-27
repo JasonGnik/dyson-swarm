@@ -1,0 +1,1341 @@
+{
+  "baseline": {
+    "S": {
+      "first_pass": {
+        "value": 68.39610711148343,
+        "unit": "year"
+      },
+      "with_replacement": {
+        "value": 68.5674080789675,
+        "unit": "year"
+      },
+      "factory_at_completion": {
+        "value": 7.748604305754472e+19,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 7.748604305754463e+19,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 7.748604305754469e+17,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 3.8743021528772397e+17,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 1422512026395901.8,
+        "unit": "year"
+      },
+      "linear_max_active_mirror_stock": {
+        "value": 250000.0,
+        "unit": "kilogram"
+      },
+      "finished_mass_fraction_of_mercury": {
+        "value": 0.000215460305109797,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.0025796601532895565,
+        "unit": "dimensionless"
+      }
+    },
+    "R": {
+      "first_pass": {
+        "value": 66.45873950739215,
+        "unit": "year"
+      },
+      "with_replacement": {
+        "value": 66.63004047487621,
+        "unit": "year"
+      },
+      "factory_at_completion": {
+        "value": 2.941233159809657e+19,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 2.941233159809647e+19,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 2.94123315980965e+17,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1.4706165799048298e+17,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 539960407986825.8,
+        "unit": "year"
+      },
+      "linear_max_active_mirror_stock": {
+        "value": 250000.0,
+        "unit": "kilogram"
+      },
+      "finished_mass_fraction_of_mercury": {
+        "value": 8.178492138784432e-05,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.0009791933727032812,
+        "unit": "dimensionless"
+      }
+    },
+    "R0": {
+      "first_pass": {
+        "value": 66.45873950739215,
+        "unit": "year"
+      },
+      "with_replacement": {
+        "value": 66.63004047487621,
+        "unit": "year"
+      },
+      "factory_at_completion": {
+        "value": 2.941233159809657e+19,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 2.941233159809647e+19,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 2.94123315980965e+17,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1.4706165799048298e+17,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 539960407986825.8,
+        "unit": "year"
+      },
+      "linear_max_active_mirror_stock": {
+        "value": 250000.0,
+        "unit": "kilogram"
+      },
+      "finished_mass_fraction_of_mercury": {
+        "value": 8.178492138784432e-05,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.0009791933727032812,
+        "unit": "dimensionless"
+      }
+    },
+    "C": {
+      "first_pass": {
+        "value": 71.06390969338024,
+        "unit": "year"
+      },
+      "with_replacement": {
+        "value": 71.23521066086431,
+        "unit": "year"
+      },
+      "factory_at_completion": {
+        "value": 2.9412331598096705e+20,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 2.9412331598096695e+20,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 2.941233159809672e+18,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1.4706165799048366e+18,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 5399604079868258.0,
+        "unit": "year"
+      },
+      "linear_max_active_mirror_stock": {
+        "value": 250000.0,
+        "unit": "kilogram"
+      },
+      "finished_mass_fraction_of_mercury": {
+        "value": 0.0008178492138784432,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.009791933727032886,
+        "unit": "dimensionless"
+      }
+    },
+    "C_corrected": {
+      "first_pass": {
+        "value": 71.06390969338024,
+        "unit": "year"
+      },
+      "with_replacement": {
+        "value": 71.23521066086431,
+        "unit": "year"
+      },
+      "factory_at_completion": {
+        "value": 2.9412331598096705e+20,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 2.9412331598096695e+20,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 2.941233159809672e+18,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1.4706165799048366e+18,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 5399604079868258.0,
+        "unit": "year"
+      },
+      "linear_max_active_mirror_stock": {
+        "value": 250000.0,
+        "unit": "kilogram"
+      },
+      "finished_mass_fraction_of_mercury": {
+        "value": 0.0008178492138784432,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.009791933727032886,
+        "unit": "dimensionless"
+      }
+    },
+    "R_station": {
+      "first_pass": {
+        "value": 77.87642659153846,
+        "unit": "year"
+      },
+      "with_replacement": null,
+      "factory_at_completion": {
+        "value": 8.140501666157559e+21,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 8.140501666157559e+21,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 8.140501666157566e+19,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 4.070250833078783e+19,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 1.6281003332315123e+17,
+        "unit": "year"
+      },
+      "linear_max_active_mirror_stock": null,
+      "finished_mass_fraction_of_mercury": {
+        "value": 0.024659966878184728,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.04907333408758759,
+        "unit": "dimensionless"
+      }
+    },
+    "R0_station": {
+      "first_pass": {
+        "value": 71.5610031491735,
+        "unit": "year"
+      },
+      "with_replacement": null,
+      "factory_at_completion": {
+        "value": 3.461580164214873e+20,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 3.461580164214872e+20,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 3.461580164214875e+18,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1.730790082107438e+18,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 6923160328429731.0,
+        "unit": "year"
+      },
+      "linear_max_active_mirror_stock": null,
+      "finished_mass_fraction_of_mercury": {
+        "value": 0.0010486141480763578,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.002086742154671956,
+        "unit": "dimensionless"
+      }
+    },
+    "C_corrected_station": {
+      "first_pass": {
+        "value": 77.83367303237158,
+        "unit": "year"
+      },
+      "with_replacement": null,
+      "factory_at_completion": {
+        "value": 7.968330742598313e+21,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 7.968330742598313e+21,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 7.96833074259832e+19,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 3.98416537129916e+19,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 1.593666148519662e+17,
+        "unit": "year"
+      },
+      "linear_max_active_mirror_stock": null,
+      "finished_mass_fraction_of_mercury": {
+        "value": 0.024138410658866166,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.048035437211143686,
+        "unit": "dimensionless"
+      }
+    }
+  },
+  "doubling_sensitivity": {
+    "1": {
+      "S": {
+        "first_pass": {
+          "value": 49.80859589997886,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 49.854399589591985,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 1.017816981067288e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 7.3419975555917545e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1.0178169810672878e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 7.054969707528265e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1422512026395901.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.000215460305109797,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0025293497218649443,
+          "unit": "dimensionless"
+        }
+      },
+      "R": {
+        "first_pass": {
+          "value": 48.411080582578144,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 48.45688427219127,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 3.86345325842649e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 2.786892428319095e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 3.863453258426484e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.6779417333034576e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 539960407986825.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 8.178492138784432e-05,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.000960096422678294,
+          "unit": "dimensionless"
+        }
+      },
+      "R0": {
+        "first_pass": {
+          "value": 48.411080582578144,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 48.45688427219127,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 3.86345325842649e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 2.786892428319095e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 3.863453258426484e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.6779417333034576e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 539960407986825.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 8.178492138784432e-05,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.000960096422678294,
+          "unit": "dimensionless"
+        }
+      },
+      "C": {
+        "first_pass": {
+          "value": 51.733008677465506,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 51.778812367078636,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 3.863453258426508e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 2.7868924283191145e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 3.8634532584265103e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.6779417333034706e+18,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 5399604079868258.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0008178492138784432,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.009600964226783007,
+          "unit": "dimensionless"
+        }
+      },
+      "C_corrected": {
+        "first_pass": {
+          "value": 51.733008677465506,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 51.778812367078636,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 3.863453258426508e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 2.7868924283191145e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 3.8634532584265103e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.6779417333034706e+18,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 5399604079868258.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0008178492138784432,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.009600964226783007,
+          "unit": "dimensionless"
+        }
+      },
+      "R_station": {
+        "first_pass": {
+          "value": 56.64720084993808,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 1.1285131556481338e+22,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 8.140501666157588e+21,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1.1285131556481348e+20,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 7.822257120623113e+19,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1.6281003332315123e+17,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.024659966878184728,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.05850408017652937,
+          "unit": "dimensionless"
+        }
+      },
+      "R0_station": {
+        "first_pass": {
+          "value": 52.09158580923115,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 4.798769062215527e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 3.461580164214861e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 4.79876906221553e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 3.326253245632988e+18,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 6923160328429731.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0010486141480763578,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0024877651497404595,
+          "unit": "dimensionless"
+        }
+      },
+      "C_corrected_station": {
+        "first_pass": {
+          "value": 56.61636067604286,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 1.1046451976002272e+22,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 7.968330742598285e+21,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1.1046451976002281e+20,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 7.656817042356819e+19,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1.593666148519662e+17,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.024138410658866166,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.05726672381582059,
+          "unit": "dimensionless"
+        }
+      }
+    },
+    "2": {
+      "S": {
+        "first_pass": {
+          "value": 97.61719179995772,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 98.17848034134238,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 5.988716516985805e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 8.639891620345233e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 5.988716516985801e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.0755309844607453e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1422512026395901.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.000215460305109797,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.00279687817864555,
+          "unit": "dimensionless"
+        }
+      },
+      "R": {
+        "first_pass": {
+          "value": 94.8221611651563,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 95.38344970654094,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 2.273210878942071e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 3.279550061944554e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2.2732108789420634e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 7.878348557784466e+16,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 539960407986825.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 8.178492138784432e-05,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0010616454936111653,
+          "unit": "dimensionless"
+        }
+      },
+      "R0": {
+        "first_pass": {
+          "value": 94.8221611651563,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 95.38344970654094,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 2.273210878942071e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 3.279550061944554e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2.2732108789420634e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 7.878348557784466e+16,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 539960407986825.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 8.178492138784432e-05,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0010616454936111653,
+          "unit": "dimensionless"
+        }
+      },
+      "C": {
+        "first_pass": {
+          "value": 101.46601735493103,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 102.02730589631567,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 2.273210878942082e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 3.279550061944582e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2.2732108789420828e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 7.878348557784502e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 5399604079868258.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0008178492138784432,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.010616454936111743,
+          "unit": "dimensionless"
+        }
+      },
+      "C_corrected": {
+        "first_pass": {
+          "value": 101.46601735493103,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 102.02730589631567,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 2.273210878942082e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 3.279550061944582e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2.2732108789420828e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 7.878348557784502e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 5399604079868258.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0008178492138784432,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.010616454936111743,
+          "unit": "dimensionless"
+        }
+      },
+      "R_station": {
+        "first_pass": {
+          "value": 111.29440169987615,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 5.642565778240657e+21,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 8.140501666157572e+21,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 5.642565778240663e+19,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 1.955564280155774e+19,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1.6281003332315123e+17,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.024659966878184728,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.041582023527357015,
+          "unit": "dimensionless"
+        }
+      },
+      "R0_station": {
+        "first_pass": {
+          "value": 102.18317161846231,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 2.399384531107776e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 3.4615801642148784e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2.399384531107777e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 8.315633114082514e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 6923160328429731.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0010486141480763578,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.001768189648908417,
+          "unit": "dimensionless"
+        }
+      },
+      "C_corrected_station": {
+        "first_pass": {
+          "value": 111.23272135208573,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 5.523225988001165e+21,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 7.968330742598327e+21,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 5.52322598800117e+19,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 1.914204260589215e+19,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1.593666148519662e+17,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.024138410658866166,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.04070256723734355,
+          "unit": "dimensionless"
+        }
+      }
+    },
+    "5": {
+      "S": {
+        "first_pass": {
+          "value": 237.43333902545754,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 242.43333902545749,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 3.9440408016357106e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 1.4225120263958893e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 3.944040801635704e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 5.467601523334363e+16,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1422512026395901.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.000215460305109797,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.004427487898979379,
+          "unit": "dimensionless"
+        }
+      },
+      "R": {
+        "first_pass": {
+          "value": 230.445762438454,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 235.44576243845393,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 1.497088137640264e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 5.399604079868221e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1.4970881376402554e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.0754048433101784e+16,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 539960407986825.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 8.178492138784432e-05,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0016805961059933373,
+          "unit": "dimensionless"
+        }
+      },
+      "R0": {
+        "first_pass": {
+          "value": 230.445762438454,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 235.44576243845393,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 1.497088137640264e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 5.399604079868221e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1.4970881376402554e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.0754048433101784e+16,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 539960407986825.8,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 8.178492138784432e-05,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0016805961059933373,
+          "unit": "dimensionless"
+        }
+      },
+      "C": {
+        "first_pass": {
+          "value": 247.05540291289074,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 252.05540291289074,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 1.497088137640271e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 5.399604079868279e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1.4970881376402714e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.0754048433101878e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 5399604079868258.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0008178492138784432,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.016805961059933552,
+          "unit": "dimensionless"
+        }
+      },
+      "C_corrected": {
+        "first_pass": {
+          "value": 247.05540291289074,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 252.05540291289074,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 1.497088137640271e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 5.399604079868279e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1.4970881376402714e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 2.0754048433101878e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 5399604079868258.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": {
+          "value": 250000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0008178492138784432,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.016805961059933552,
+          "unit": "dimensionless"
+        }
+      },
+      "R_station": {
+        "first_pass": {
+          "value": 271.6263637752536,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 2.2570263112962608e+21,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 8.140501666157564e+21,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2.257026311296263e+19,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 3.1289028482492355e+18,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1.6281003332315123e+17,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.024659966878184728,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.03142878953785363,
+          "unit": "dimensionless"
+        }
+      },
+      "R0_station": {
+        "first_pass": {
+          "value": 248.848288571719,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 9.597538124431095e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 3.4615801642148725e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 9.597538124431094e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 1.3305012982532008e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 6923160328429731.0,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.0010486141480763578,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0013364443484091817,
+          "unit": "dimensionless"
+        }
+      },
+      "C_corrected_station": {
+        "first_pass": {
+          "value": 271.4721629057775,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 2.209290395200464e+21,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 7.96833074259832e+21,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2.209290395200466e+19,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 3.0627268169427405e+18,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1.593666148519662e+17,
+          "unit": "year"
+        },
+        "linear_max_active_mirror_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.024138410658866166,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.03076407329025712,
+          "unit": "dimensionless"
+        }
+      }
+    }
+  },
+  "commissioning_sensitivity": {
+    "tight_ore": {
+      "station_mass_equivalent_complete": {
+        "value": 2641.121281962393,
+        "unit": "year"
+      },
+      "commissioned": null,
+      "availability_adjusted_target": {
+        "value": 2.8418968841411883e+19,
+        "unit": "kilogram"
+      },
+      "max_active_mirror_stock": {
+        "value": 1.57788e+19,
+        "unit": "kilogram"
+      },
+      "finished_output_cap": {
+        "value": 99999999999.99998,
+        "unit": "kilogram / second"
+      }
+    },
+    "relaxed_ore": {
+      "station_mass_equivalent_complete": {
+        "value": 924.0750710025955,
+        "unit": "year"
+      },
+      "mirror_inventory_ready": {
+        "value": 927.0768802700314,
+        "unit": "year"
+      },
+      "commissioned": {
+        "value": 932.0768802700314,
+        "unit": "year"
+      },
+      "availability_adjusted_target": {
+        "value": 2.8418968841411883e+19,
+        "unit": "kilogram"
+      },
+      "max_active_mirror_stock": {
+        "value": 4.73364e+19,
+        "unit": "kilogram"
+      },
+      "finished_output_cap": {
+        "value": 300000000000.0,
+        "unit": "kilogram / second"
+      }
+    }
+  },
+  "seed": {
+    "value": 100000.0,
+    "unit": "kilogram"
+  },
+  "throughput": {
+    "value": 0.5,
+    "unit": "1 / year"
+  },
+  "closure_fraction": 0.99,
+  "status": "Assumes separate replication and output capacity; station rows use mirror-rate mass equivalents only"
+}

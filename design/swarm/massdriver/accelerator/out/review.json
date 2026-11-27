@@ -1,0 +1,52 @@
+{
+  "moon": {
+    "offered_kg_yr": 500000,
+    "expected_received_kg_yr": 450000.0,
+    "receipt_kg_per_work_h": 150.0,
+    "packaged_handlings_yr": 9000.0,
+    "reference_grid_MWh_yr": 767.8952991452991,
+    "escape_only_comparison_MWh_yr": 695.946581196581,
+    "tray_net_kg": 50.0,
+    "tray_gross_limit_kg": 54.8,
+    "stock_trays": 520,
+    "net_stock_kg": 26000.0,
+    "additional_tray_allowance_kg": 2544.0,
+    "depot_existing_kg": 35700.0
+  },
+  "route": {
+    "transfer_departure_excess_km_s": 5.725325932790387,
+    "arrival_match_km_s": 5.024130797774549,
+    "comparator_days": 68.19521933972383,
+    "parking_cargo_energy_MJ_kg": 4.858024293811085
+  },
+  "mercury": {
+    "per_drum_tare_budget_kg": 101.30246558170012,
+    "drum_net_cap_kg": 706.0214267747871,
+    "min_founding_bulk_density_kg_m3": 956.5570461930135,
+    "consignments_per_age": 18,
+    "old_steady_t_yr": 168.0154234773444,
+    "integer_steady_t_yr": 222.68110937717205,
+    "integer_surface_GWh_yr": 2.783513867214651,
+    "cruise_energy_MWh_per_four_visits": 1034.7797810878403,
+    "equivalent_cruise_years_per_founding_power_source": 2.0178580043872696,
+    "historical_GWh_per_four_visits": 0.7807530850351074
+  },
+  "thermal": {
+    "working_hours": 2615.948559,
+    "net_surface_heat_if_only_parking_cargo_export_MJ_kg": 40.141975706188916,
+    "unattributed_in_old_partition_MJ_kg": 15.391975706188912,
+    "break_even_sink_for_25MW_K": 288.0558412608884,
+    "old_budget_t": 8344.0
+  },
+  "input_sha256": {
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "massdriver/out/blk1_service.json": "4efd638c900c82bb4e6abe63d8fcf0f75d834444edbde61501a9db8fc15f758e",
+    "moon/params.yaml": "10b0689e3256839074cc1baccdd12c94283b276a5497bcc00b56acf7e61f9284",
+    "moon/out/industrial.json": "12288211de64dd040bba47883fd7b479de07645ede0ee85e7e52a5876dcf238c",
+    "massdriver/params.yaml": "9e776b5135bdf75b9cb797c1875648133e9d2dbd1b8a7f4a668fcb56b735486d"
+  },
+  "qualified_annual_receipts_t": {
+    "Moon": 0,
+    "Mercury": 0
+  }
+}

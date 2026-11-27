@@ -1,0 +1,15 @@
+RF station fault transfer:
+  reason: The modular fault screen uses v2 R and R0 operating points.
+  retire_when: Qualify the RF operating points with interlock, common-loss, inlet and reserve models.
+Distributed heat export:
+  reason: The historical station ledger assumes full heat export to independently supported radiators. The photon-only mission assigns zero station power.
+  retire_when: Close transport and radiator support power, mass and reliability budgets.
+Alpha Cen trajectory:
+  reason: The fixed-direction clock omits target motion, Galactic dynamics and cap reversal.
+  retire_when: Solve the moving-target trajectory with a qualified reversal schedule.
+Production and logistics:
+  reason: Processing, recovery and replication are scenario assumptions. Polar placement and shade production energy remain open.
+  retire_when: Close industrial throughput, availability and placement with measured or qualified mass and energy inputs.
+film durability 50 yr unverified:
+  reason: Commissioning assumes the graded film provides 50 years of service at the operating radius.
+  retire_when: Qualify the film and its optical and mechanical performance over the required exposure.

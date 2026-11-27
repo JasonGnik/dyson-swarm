@@ -1,0 +1,2714 @@
+{
+  "revision": "r2",
+  "seed_hardware": [
+    {
+      "name": "Opposed-drum digger",
+      "line": "mine",
+      "count": 2,
+      "each_kg": 1050.0,
+      "envelope_m": [
+        3.2,
+        2.1,
+        1.8
+      ],
+      "id": "M01",
+      "children": [
+        {
+          "sku": "M01-01",
+          "name": "frame",
+          "material": "AlMg",
+          "kg_per_machine": 260.0,
+          "dimensions": "2.1x1.4x0.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M01-02",
+          "name": "two drums",
+          "material": "FeSi",
+          "kg_per_machine": 280.0,
+          "dimensions": "D0.7x1.1 pair",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M01-03",
+          "name": "four traction pods",
+          "material": "P",
+          "kg_per_machine": 248.0,
+          "dimensions": "0.45x0.35x0.35 each",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M01-04",
+          "name": "hopper",
+          "material": "AlMg",
+          "kg_per_machine": 122.0,
+          "dimensions": "1.1x0.85x0.65",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M01-05",
+          "name": "drive controller battery",
+          "material": "P",
+          "kg_per_machine": 140.0,
+          "dimensions": "0.7x0.5x0.35",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Haul cart with covered hopper",
+      "line": "mine",
+      "count": 3,
+      "each_kg": 760.0,
+      "envelope_m": [
+        3.5,
+        2.2,
+        1.9
+      ],
+      "id": "M02",
+      "children": [
+        {
+          "sku": "M02-01",
+          "name": "hopper and chassis",
+          "material": "AlMg",
+          "kg_per_machine": 450.0,
+          "dimensions": "3.5x2.2x1.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M02-02",
+          "name": "track shoes",
+          "material": "FeSi",
+          "kg_per_machine": 130.0,
+          "dimensions": "two 2.4m loops",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M02-03",
+          "name": "drive and encoder",
+          "material": "P",
+          "kg_per_machine": 180.0,
+          "dimensions": "0.6x0.4x0.4",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Jaw mill and screen",
+      "line": "mine",
+      "count": 2,
+      "each_kg": 1380.0,
+      "envelope_m": [
+        2.5,
+        1.8,
+        2.2
+      ],
+      "id": "M03",
+      "children": [
+        {
+          "sku": "M03-01",
+          "name": "mill shell",
+          "material": "AlMg",
+          "kg_per_machine": 470.0,
+          "dimensions": "2.5x1.8x1.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M03-02",
+          "name": "replaceable jaw",
+          "material": "Alumina",
+          "kg_per_machine": 360.0,
+          "dimensions": "0.8x0.5x0.25 pair",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M03-03",
+          "name": "crusher shaft",
+          "material": "FeSi",
+          "kg_per_machine": 290.0,
+          "dimensions": "D0.16x1.5",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M03-04",
+          "name": "drive bearing and screen",
+          "material": "P",
+          "kg_per_machine": 260.0,
+          "dimensions": "0.9x0.6x0.6",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Weigh feeder and dust enclosure",
+      "line": "mine",
+      "count": 2,
+      "each_kg": 630.0,
+      "envelope_m": [
+        2.8,
+        1.3,
+        1.2
+      ],
+      "id": "M04",
+      "children": [
+        {
+          "sku": "M04-01",
+          "name": "duct",
+          "material": "AlMg",
+          "kg_per_machine": 400.0,
+          "dimensions": "2.8x1.3x1.2",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M04-02",
+          "name": "ceramic lining",
+          "material": "Silica",
+          "kg_per_machine": 100.0,
+          "dimensions": "2.2x0.65x0.05",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M04-03",
+          "name": "load cell seals and drive",
+          "material": "P",
+          "kg_per_machine": 130.0,
+          "dimensions": "0.5x0.4x0.4",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Sealed de-volatilizer and condenser",
+      "line": "refinery",
+      "count": 2,
+      "each_kg": 1150.0,
+      "envelope_m": [
+        2.4,
+        1.8,
+        2.2
+      ],
+      "id": "M05",
+      "children": [
+        {
+          "sku": "M05-01",
+          "name": "retort",
+          "material": "Magnesia",
+          "kg_per_machine": 430.0,
+          "dimensions": "D0.75x1.7",
+          "route": "separate oxide and sinter",
+          "yield_fraction": 0.82,
+          "elemental_fractions": {
+            "Mg": 0.603,
+            "O": 0.397
+          }
+        },
+        {
+          "sku": "M05-02",
+          "name": "furnace casing",
+          "material": "AlMg",
+          "kg_per_machine": 280.0,
+          "dimensions": "2x1.4x1.3",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M05-03",
+          "name": "trap pair",
+          "material": "Silica",
+          "kg_per_machine": 150.0,
+          "dimensions": "D0.35x0.7 each",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M05-04",
+          "name": "lock drive and assay manifold",
+          "material": "P",
+          "kg_per_machine": 290.0,
+          "dimensions": "0.7x0.6x0.7",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Electrolysis vessel with replaceable liner",
+      "line": "refinery",
+      "count": 2,
+      "each_kg": 3200.0,
+      "envelope_m": [
+        3.5,
+        2.5,
+        2.8
+      ],
+      "id": "M06",
+      "children": [
+        {
+          "sku": "M06-01",
+          "name": "hot liner",
+          "material": "Magnesia",
+          "kg_per_machine": 850.0,
+          "dimensions": "D1.3x1.1",
+          "route": "separate oxide and sinter",
+          "yield_fraction": 0.82,
+          "elemental_fractions": {
+            "Mg": 0.603,
+            "O": 0.397
+          }
+        },
+        {
+          "sku": "M06-02",
+          "name": "cold shell",
+          "material": "FeSi",
+          "kg_per_machine": 655.0,
+          "dimensions": "2x1.9x1.8",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M06-03",
+          "name": "electrode lid and inserts",
+          "material": "P",
+          "kg_per_machine": 390.0,
+          "dimensions": "D1.1x0.5",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M06-04",
+          "name": "insulation box",
+          "material": "Alumina",
+          "kg_per_machine": 475.0,
+          "dimensions": "2.3x2.2x2.2",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M06-05",
+          "name": "two cooled taps",
+          "material": "AlMg",
+          "kg_per_machine": 340.0,
+          "dimensions": "0.8x0.5x0.5 each",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M06-06",
+          "name": "base",
+          "material": "FeSi",
+          "kg_per_machine": 490.0,
+          "dimensions": "3.5x2.5x0.4",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hot bus and regulated supply",
+      "line": "refinery",
+      "count": 2,
+      "each_kg": 780.0,
+      "envelope_m": [
+        1.6,
+        1.3,
+        1.8
+      ],
+      "id": "M07",
+      "children": [
+        {
+          "sku": "M07-01",
+          "name": "bus",
+          "material": "Al99",
+          "kg_per_machine": 410.0,
+          "dimensions": "1.6x0.3x0.2",
+          "route": "refine, draw and resistance test",
+          "yield_fraction": 0.9,
+          "elemental_fractions": {
+            "Al": 0.995,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M07-02",
+          "name": "isolators",
+          "material": "Alumina",
+          "kg_per_machine": 75.0,
+          "dimensions": "0.4x0.25x0.25",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M07-03",
+          "name": "rectifier module",
+          "material": "P",
+          "kg_per_machine": 295.0,
+          "dimensions": "1x0.8x1.1",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Settler and casting station",
+      "line": "refinery",
+      "count": 2,
+      "each_kg": 1180.0,
+      "envelope_m": [
+        2.7,
+        1.9,
+        2.0
+      ],
+      "id": "M08",
+      "children": [
+        {
+          "sku": "M08-01",
+          "name": "tundish",
+          "material": "Alumina",
+          "kg_per_machine": 390.0,
+          "dimensions": "1.4x0.9x0.7",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M08-02",
+          "name": "mold and rails",
+          "material": "FeSi",
+          "kg_per_machine": 400.0,
+          "dimensions": "2.4x1.5x0.6",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M08-03",
+          "name": "frame",
+          "material": "AlMg",
+          "kg_per_machine": 220.0,
+          "dimensions": "2.7x1.9x2",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M08-04",
+          "name": "actuator and tooling",
+          "material": "P",
+          "kg_per_machine": 170.0,
+          "dimensions": "0.6x0.5x0.5",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Zone refining and distillation bay",
+      "line": "refinery",
+      "count": 2,
+      "each_kg": 1040.0,
+      "envelope_m": [
+        2.6,
+        1.6,
+        2.1
+      ],
+      "id": "M09",
+      "children": [
+        {
+          "sku": "M09-01",
+          "name": "trough",
+          "material": "Silica",
+          "kg_per_machine": 140.0,
+          "dimensions": "1.8x0.4x0.35",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M09-02",
+          "name": "heater and drive",
+          "material": "P",
+          "kg_per_machine": 210.0,
+          "dimensions": "0.55x0.7x0.7",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M09-03",
+          "name": "enclosure",
+          "material": "AlMg",
+          "kg_per_machine": 270.0,
+          "dimensions": "2.6x1.6x1.7",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M09-04",
+          "name": "pump and traps",
+          "material": "P",
+          "kg_per_machine": 190.0,
+          "dimensions": "0.8x0.7x0.9",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M09-05",
+          "name": "bed",
+          "material": "FeSi",
+          "kg_per_machine": 230.0,
+          "dimensions": "2.6x1.6x0.35",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gas trap and oxygen manifold",
+      "line": "refinery",
+      "count": 2,
+      "each_kg": 400.0,
+      "envelope_m": [
+        2.2,
+        1.3,
+        1.7
+      ],
+      "id": "M10",
+      "children": [
+        {
+          "sku": "M10-01",
+          "name": "trap housings",
+          "material": "AlMg",
+          "kg_per_machine": 200.0,
+          "dimensions": "2.2x1.3x1.7",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M10-02",
+          "name": "filter ceramics",
+          "material": "Alumina",
+          "kg_per_machine": 75.0,
+          "dimensions": "D0.3x0.45",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M10-03",
+          "name": "valve analysis and seals",
+          "material": "P",
+          "kg_per_machine": 125.0,
+          "dimensions": "0.55x0.4x0.4",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Strip caster and finishing rollers",
+      "line": "fab",
+      "count": 2,
+      "each_kg": 1050.0,
+      "envelope_m": [
+        3.8,
+        1.5,
+        1.7
+      ],
+      "id": "M11",
+      "children": [
+        {
+          "sku": "M11-01",
+          "name": "two hollow work rolls",
+          "material": "FeSi",
+          "kg_per_machine": 380.0,
+          "dimensions": "D0.24x1.15 each",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M11-02",
+          "name": "frame",
+          "material": "AlMg",
+          "kg_per_machine": 320.0,
+          "dimensions": "3.8x1.5x1.2",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M11-03",
+          "name": "feed die",
+          "material": "Alumina",
+          "kg_per_machine": 180.0,
+          "dimensions": "0.65x1.2x0.5",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M11-04",
+          "name": "gap gauge drive bearings",
+          "material": "P",
+          "kg_per_machine": 170.0,
+          "dimensions": "0.6x0.5x0.8",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Si layer deposition and anneal chamber",
+      "line": "fab",
+      "count": 2,
+      "each_kg": 1550.0,
+      "envelope_m": [
+        4.8,
+        1.8,
+        2.0
+      ],
+      "id": "M12",
+      "children": [
+        {
+          "sku": "M12-01",
+          "name": "ribbed shell and bed",
+          "material": "AlMg",
+          "kg_per_machine": 690.0,
+          "dimensions": "4.8x1.8x2",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M12-02",
+          "name": "six carrier rollers",
+          "material": "FeSi",
+          "kg_per_machine": 156.0,
+          "dimensions": "D0.15x1.1 each",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M12-03",
+          "name": "platen",
+          "material": "Silica",
+          "kg_per_machine": 240.0,
+          "dimensions": "1.3x1.1x0.25",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M12-04",
+          "name": "two deposition heads",
+          "material": "P",
+          "kg_per_machine": 310.0,
+          "dimensions": "1.2x0.5x0.45 each",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M12-05",
+          "name": "tension and inspection",
+          "material": "P",
+          "kg_per_machine": 154.0,
+          "dimensions": "0.6x0.6x0.8",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Mask aligner contact and bond station",
+      "line": "fab",
+      "count": 2,
+      "each_kg": 620.0,
+      "envelope_m": [
+        2.2,
+        1.5,
+        1.8
+      ],
+      "id": "M13",
+      "children": [
+        {
+          "sku": "M13-01",
+          "name": "stage",
+          "material": "AlMg",
+          "kg_per_machine": 260.0,
+          "dimensions": "2.2x1.5x1.2",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M13-02",
+          "name": "optical bench",
+          "material": "Silica",
+          "kg_per_machine": 120.0,
+          "dimensions": "1.3x0.7x0.18",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M13-03",
+          "name": "aligner and masks",
+          "material": "P",
+          "kg_per_machine": 240.0,
+          "dimensions": "0.6x0.6x0.5",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Extrusion and tube seam former",
+      "line": "fab",
+      "count": 2,
+      "each_kg": 760.0,
+      "envelope_m": [
+        3.5,
+        1.5,
+        1.6
+      ],
+      "id": "M14",
+      "children": [
+        {
+          "sku": "M14-01",
+          "name": "bed",
+          "material": "AlMg",
+          "kg_per_machine": 340.0,
+          "dimensions": "3.5x1.5x0.6",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M14-02",
+          "name": "tools",
+          "material": "FeSi",
+          "kg_per_machine": 245.0,
+          "dimensions": "0.9x0.6x0.45",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M14-03",
+          "name": "actuation and gauges",
+          "material": "P",
+          "kg_per_machine": 175.0,
+          "dimensions": "0.8x0.5x0.5",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Glass draw and cut line",
+      "line": "fab",
+      "count": 2,
+      "each_kg": 520.0,
+      "envelope_m": [
+        3.0,
+        1.4,
+        1.6
+      ],
+      "id": "M15",
+      "children": [
+        {
+          "sku": "M15-01",
+          "name": "frame",
+          "material": "AlMg",
+          "kg_per_machine": 200.0,
+          "dimensions": "3x1.4x1.6",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M15-02",
+          "name": "hot trough",
+          "material": "Alumina",
+          "kg_per_machine": 150.0,
+          "dimensions": "1.6x0.5x0.35",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M15-03",
+          "name": "cutter and drive",
+          "material": "P",
+          "kg_per_machine": 170.0,
+          "dimensions": "0.6x0.5x0.45",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Filtered load-lock and pump",
+      "line": "fab",
+      "count": 2,
+      "each_kg": 250.0,
+      "envelope_m": [
+        1.6,
+        1.2,
+        1.6
+      ],
+      "id": "M16",
+      "children": [
+        {
+          "sku": "M16-01",
+          "name": "pump casing",
+          "material": "AlMg",
+          "kg_per_machine": 115.0,
+          "dimensions": "1.6x1.2x1.6",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M16-02",
+          "name": "liners",
+          "material": "Alumina",
+          "kg_per_machine": 45.0,
+          "dimensions": "0.8x0.45x0.16",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M16-03",
+          "name": "pump and filters",
+          "material": "P",
+          "kg_per_machine": 90.0,
+          "dimensions": "0.5x0.4x0.45",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Tile packaging and inspection cell",
+      "line": "assembly",
+      "count": 2,
+      "each_kg": 680.0,
+      "envelope_m": [
+        2.4,
+        1.6,
+        1.9
+      ],
+      "id": "M17",
+      "children": [
+        {
+          "sku": "M17-01",
+          "name": "table and enclosure",
+          "material": "AlMg",
+          "kg_per_machine": 330.0,
+          "dimensions": "2.4x1.6x1.9",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M17-02",
+          "name": "pick head",
+          "material": "P",
+          "kg_per_machine": 105.0,
+          "dimensions": "0.5x0.5x0.6",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M17-03",
+          "name": "metrology optics",
+          "material": "P",
+          "kg_per_machine": 85.0,
+          "dimensions": "0.6x0.35x0.55",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M17-04",
+          "name": "fixtures",
+          "material": "AlMg",
+          "kg_per_machine": 100.0,
+          "dimensions": "0.7x0.6x0.6",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M17-05",
+          "name": "controller",
+          "material": "P",
+          "kg_per_machine": 60.0,
+          "dimensions": "0.4x0.4x0.3",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Assembly arm on gantry",
+      "line": "assembly",
+      "count": 2,
+      "each_kg": 980.0,
+      "envelope_m": [
+        6.0,
+        3.2,
+        2.8
+      ],
+      "id": "M18",
+      "children": [
+        {
+          "sku": "M18-01",
+          "name": "gantry",
+          "material": "AlMg",
+          "kg_per_machine": 480.0,
+          "dimensions": "6x3.2x2.8",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M18-02",
+          "name": "rails and joints",
+          "material": "FeSi",
+          "kg_per_machine": 260.0,
+          "dimensions": "5.2x0.22x0.16",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M18-03",
+          "name": "servos and control",
+          "material": "P",
+          "kg_per_machine": 240.0,
+          "dimensions": "0.7x0.5x0.5",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Vacuum thermal and electrical test chamber",
+      "line": "assembly",
+      "count": 1,
+      "each_kg": 1760.0,
+      "envelope_m": [
+        4.5,
+        3.0,
+        3.1
+      ],
+      "id": "M19",
+      "children": [
+        {
+          "sku": "M19-01",
+          "name": "vessel",
+          "material": "AlMg",
+          "kg_per_machine": 1100.0,
+          "dimensions": "4.5x3x3.1",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M19-02",
+          "name": "windows",
+          "material": "Silica",
+          "kg_per_machine": 210.0,
+          "dimensions": "D0.55x0.08 set",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M19-03",
+          "name": "pumps gauges and calibration",
+          "material": "P",
+          "kg_per_machine": 450.0,
+          "dimensions": "1.1x0.8x0.7",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Folding and cassette fixture",
+      "line": "assembly",
+      "count": 2,
+      "each_kg": 580.0,
+      "envelope_m": [
+        4.2,
+        2.0,
+        1.8
+      ],
+      "id": "M20",
+      "children": [
+        {
+          "sku": "M20-01",
+          "name": "folding jig",
+          "material": "AlMg",
+          "kg_per_machine": 370.0,
+          "dimensions": "4.2x2x1.8",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M20-02",
+          "name": "pads",
+          "material": "Alumina",
+          "kg_per_machine": 85.0,
+          "dimensions": "0.3x0.2x0.1 set",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M20-03",
+          "name": "positioners",
+          "material": "P",
+          "kg_per_machine": 125.0,
+          "dimensions": "0.6x0.4x0.4",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Optical checkout and leak cart",
+      "line": "assembly",
+      "count": 2,
+      "each_kg": 380.0,
+      "envelope_m": [
+        1.2,
+        0.9,
+        1.5
+      ],
+      "id": "M21",
+      "children": [
+        {
+          "sku": "M21-01",
+          "name": "table",
+          "material": "AlMg",
+          "kg_per_machine": 180.0,
+          "dimensions": "1.2x0.9x1.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M21-02",
+          "name": "optical blocks",
+          "material": "Silica",
+          "kg_per_machine": 45.0,
+          "dimensions": "0.45x0.25x0.15",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M21-03",
+          "name": "spectrometer and leak head",
+          "material": "P",
+          "kg_per_machine": 155.0,
+          "dimensions": "0.45x0.4x0.4",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Articulated PV wing",
+      "line": "power",
+      "count": 80,
+      "each_kg": 138.0,
+      "envelope_m": [
+        10.0,
+        5.0,
+        0.12
+      ],
+      "id": "M22",
+      "children": [
+        {
+          "sku": "M22-01",
+          "name": "silicon absorber strips",
+          "material": "Si",
+          "kg_per_machine": 20.0,
+          "dimensions": "50m2 x 172um equivalent",
+          "route": "zone refine, deposit and electrically bin",
+          "yield_fraction": 0.65,
+          "elemental_fractions": {
+            "Si": 1
+          }
+        },
+        {
+          "sku": "M22-02",
+          "name": "front glass",
+          "material": "Silica",
+          "kg_per_machine": 45.0,
+          "dimensions": "50m2 x 409um equivalent",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M22-03",
+          "name": "contact and dopant kit",
+          "material": "P",
+          "kg_per_machine": 10.0,
+          "dimensions": "one 50m2 lot",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M22-04",
+          "name": "two rib frames",
+          "material": "AlMg",
+          "kg_per_machine": 36.0,
+          "dimensions": "5x5x0.09 each",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M22-05",
+          "name": "gimbal drive",
+          "material": "P",
+          "kg_per_machine": 18.0,
+          "dimensions": "D0.30x0.36",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M22-06",
+          "name": "branch harness",
+          "material": "Al99",
+          "kg_per_machine": 9.0,
+          "dimensions": "10m",
+          "route": "refine, draw and resistance test",
+          "yield_fraction": 0.9,
+          "elemental_fractions": {
+            "Al": 0.995,
+            "Si": 0.005
+          }
+        }
+      ]
+    },
+    {
+      "name": "Field inverter and harness",
+      "line": "power",
+      "count": 8,
+      "each_kg": 280.0,
+      "envelope_m": [
+        2.1,
+        1.4,
+        1.6
+      ],
+      "id": "M23",
+      "children": [
+        {
+          "sku": "M23-01",
+          "name": "housing and bus",
+          "material": "AlMg",
+          "kg_per_machine": 120.0,
+          "dimensions": "2.1x1.4x1.6",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M23-02",
+          "name": "isolation ceramics",
+          "material": "Alumina",
+          "kg_per_machine": 35.0,
+          "dimensions": "0.4x0.3x0.16 set",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M23-03",
+          "name": "inverter and protection",
+          "material": "P",
+          "kg_per_machine": 125.0,
+          "dimensions": "0.7x0.6x0.5",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Survival battery drawer",
+      "line": "power",
+      "count": 8,
+      "each_kg": 240.0,
+      "envelope_m": [
+        1.4,
+        0.9,
+        0.8
+      ],
+      "id": "M24",
+      "children": [
+        {
+          "sku": "M24-01",
+          "name": "drawer",
+          "material": "AlMg",
+          "kg_per_machine": 50.0,
+          "dimensions": "1.4x0.9x0.8",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M24-02",
+          "name": "cells BMS and heaters",
+          "material": "P",
+          "kg_per_machine": 190.0,
+          "dimensions": "1.25x0.8x0.7",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Power trunks and disconnects",
+      "line": "power",
+      "count": 10,
+      "each_kg": 180.0,
+      "envelope_m": [
+        50.0,
+        0.12,
+        0.1
+      ],
+      "id": "M25",
+      "children": [
+        {
+          "sku": "M25-01",
+          "name": "conductor",
+          "material": "Al99",
+          "kg_per_machine": 115.0,
+          "dimensions": "50m equivalent",
+          "route": "refine, draw and resistance test",
+          "yield_fraction": 0.9,
+          "elemental_fractions": {
+            "Al": 0.995,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M25-02",
+          "name": "standoffs",
+          "material": "Alumina",
+          "kg_per_machine": 35.0,
+          "dimensions": "0.2x0.12x0.10 set",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M25-03",
+          "name": "disconnect and insulation",
+          "material": "P",
+          "kg_per_machine": 30.0,
+          "dimensions": "0.3x0.25x0.2",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Process radiator panels",
+      "line": "thermal",
+      "count": 40,
+      "each_kg": 118.0,
+      "envelope_m": [
+        6.0,
+        4.0,
+        0.09
+      ],
+      "id": "M26",
+      "children": [
+        {
+          "sku": "M26-01",
+          "name": "channel skin and frame",
+          "material": "AlMg",
+          "kg_per_machine": 99.0,
+          "dimensions": "6x4x0.09",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M26-02",
+          "name": "couplings",
+          "material": "P",
+          "kg_per_machine": 15.0,
+          "dimensions": "4m header kit",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M26-03",
+          "name": "finish",
+          "material": "Alumina",
+          "kg_per_machine": 4.0,
+          "dimensions": "24m2 x 0.167kg/m2",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        }
+      ]
+    },
+    {
+      "name": "Clean-room radiator panels",
+      "line": "thermal",
+      "count": 20,
+      "each_kg": 174.0,
+      "envelope_m": [
+        6.0,
+        6.0,
+        0.09
+      ],
+      "id": "M27",
+      "children": [
+        {
+          "sku": "M27-01",
+          "name": "channel skin and frame",
+          "material": "AlMg",
+          "kg_per_machine": 148.0,
+          "dimensions": "6x6x0.09",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M27-02",
+          "name": "couplings",
+          "material": "P",
+          "kg_per_machine": 20.0,
+          "dimensions": "6m header kit",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        },
+        {
+          "sku": "M27-03",
+          "name": "finish",
+          "material": "Alumina",
+          "kg_per_machine": 6.0,
+          "dimensions": "36m2 x 0.167kg/m2",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        }
+      ]
+    },
+    {
+      "name": "Drainback pumps and accumulators",
+      "line": "thermal",
+      "count": 4,
+      "each_kg": 420.0,
+      "envelope_m": [
+        1.8,
+        1.1,
+        1.5
+      ],
+      "id": "M28",
+      "children": [
+        {
+          "sku": "M28-01",
+          "name": "pressure shell",
+          "material": "AlMg",
+          "kg_per_machine": 205.0,
+          "dimensions": "1.8x1.1x1.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M28-02",
+          "name": "mounts",
+          "material": "FeSi",
+          "kg_per_machine": 65.0,
+          "dimensions": "0.8x0.5x0.25",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M28-03",
+          "name": "pump seals and coolant",
+          "material": "P",
+          "kg_per_machine": 150.0,
+          "dimensions": "0.65x0.45x0.45",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Shade baffle and piping cassettes",
+      "line": "thermal",
+      "count": 6,
+      "each_kg": 270.0,
+      "envelope_m": [
+        12.0,
+        4.0,
+        0.35
+      ],
+      "id": "M29",
+      "children": [
+        {
+          "sku": "M29-01",
+          "name": "baffle and pipes",
+          "material": "AlMg",
+          "kg_per_machine": 205.0,
+          "dimensions": "12x4x0.35",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M29-02",
+          "name": "ceramic feet",
+          "material": "Alumina",
+          "kg_per_machine": 35.0,
+          "dimensions": "0.3x0.2x0.20 set",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M29-03",
+          "name": "couplings and coating",
+          "material": "P",
+          "kg_per_machine": 30.0,
+          "dimensions": "1 cassette",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Machine tool and additive repair bed",
+      "line": "general",
+      "count": 2,
+      "each_kg": 1660.0,
+      "envelope_m": [
+        3.8,
+        2.0,
+        2.1
+      ],
+      "id": "M30",
+      "children": [
+        {
+          "sku": "M30-01",
+          "name": "bed ways and clamping",
+          "material": "FeSi",
+          "kg_per_machine": 780.0,
+          "dimensions": "3.8x2x0.6",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M30-02",
+          "name": "frame and carriage",
+          "material": "AlMg",
+          "kg_per_machine": 410.0,
+          "dimensions": "2x1.5x1.2",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M30-03",
+          "name": "precision spindle and control",
+          "material": "P",
+          "kg_per_machine": 470.0,
+          "dimensions": "0.9x0.6x0.7",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Reference metrology and controllers",
+      "line": "general",
+      "count": 2,
+      "each_kg": 600.0,
+      "envelope_m": [
+        1.3,
+        0.9,
+        1.7
+      ],
+      "id": "M31",
+      "children": [
+        {
+          "sku": "M31-01",
+          "name": "rack",
+          "material": "AlMg",
+          "kg_per_machine": 180.0,
+          "dimensions": "1.3x0.9x1.7",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M31-02",
+          "name": "datum block",
+          "material": "Silica",
+          "kg_per_machine": 85.0,
+          "dimensions": "0.65x0.4x0.2",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M31-03",
+          "name": "clock reference computer",
+          "material": "P",
+          "kg_per_machine": 335.0,
+          "dimensions": "0.6x0.55x0.6",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Utility and consumables skids",
+      "line": "general",
+      "count": 3,
+      "each_kg": 660.0,
+      "envelope_m": [
+        2.4,
+        1.8,
+        1.7
+      ],
+      "id": "M32",
+      "children": [
+        {
+          "sku": "M32-01",
+          "name": "frame",
+          "material": "AlMg",
+          "kg_per_machine": 330.0,
+          "dimensions": "2.4x1.8x1.7",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M32-02",
+          "name": "process vessel",
+          "material": "Silica",
+          "kg_per_machine": 165.0,
+          "dimensions": "D0.65x1.2",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M32-03",
+          "name": "supplies",
+          "material": "P",
+          "kg_per_machine": 165.0,
+          "dimensions": "0.7x0.5x0.55",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Unpressurized hall shell and sunshade",
+      "line": "civil",
+      "count": 6,
+      "each_kg": 620.0,
+      "envelope_m": [
+        12.0,
+        8.0,
+        4.5
+      ],
+      "id": "M33",
+      "children": [
+        {
+          "sku": "M33-01",
+          "name": "truss",
+          "material": "AlMg",
+          "kg_per_machine": 390.0,
+          "dimensions": "12x8x4.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M33-02",
+          "name": "cloth panels",
+          "material": "Silica",
+          "kg_per_machine": 140.0,
+          "dimensions": "180m2 equivalent",
+          "route": "purify, draw or cast glass",
+          "yield_fraction": 0.85,
+          "elemental_fractions": {
+            "Si": 0.4674,
+            "O": 0.5326
+          }
+        },
+        {
+          "sku": "M33-03",
+          "name": "anchors seals and foil",
+          "material": "P",
+          "kg_per_machine": 90.0,
+          "dimensions": "one 12m bay",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Service crane and leveling rover",
+      "line": "civil",
+      "count": 2,
+      "each_kg": 1650.0,
+      "envelope_m": [
+        4.2,
+        2.2,
+        2.6
+      ],
+      "id": "M34",
+      "children": [
+        {
+          "sku": "M34-01",
+          "name": "boom",
+          "material": "AlMg",
+          "kg_per_machine": 720.0,
+          "dimensions": "4.2x2.2x2.6",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M34-02",
+          "name": "joints tracks and base",
+          "material": "FeSi",
+          "kg_per_machine": 500.0,
+          "dimensions": "3.5x1.8x0.6",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M34-03",
+          "name": "drive hoist controls",
+          "material": "P",
+          "kg_per_machine": 430.0,
+          "dimensions": "0.8x0.7x0.7",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Survey and power anchors",
+      "line": "civil",
+      "count": 20,
+      "each_kg": 49.0,
+      "envelope_m": [
+        1.1,
+        0.5,
+        0.5
+      ],
+      "id": "M35",
+      "children": [
+        {
+          "sku": "M35-01",
+          "name": "mast",
+          "material": "AlMg",
+          "kg_per_machine": 14.0,
+          "dimensions": "1.1x0.5x0.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M35-02",
+          "name": "foot",
+          "material": "Alumina",
+          "kg_per_machine": 29.0,
+          "dimensions": "0.3x0.3x0.2",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M35-03",
+          "name": "survey head",
+          "material": "P",
+          "kg_per_machine": 6.0,
+          "dimensions": "0.15x0.12x0.12",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Freight staging enclosure",
+      "line": "port",
+      "count": 2,
+      "each_kg": 1900.0,
+      "envelope_m": [
+        12.0,
+        8.0,
+        4.5
+      ],
+      "id": "M36",
+      "children": [
+        {
+          "sku": "M36-01",
+          "name": "frame",
+          "material": "AlMg",
+          "kg_per_machine": 1100.0,
+          "dimensions": "12x8x4.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M36-02",
+          "name": "deck",
+          "material": "Alumina",
+          "kg_per_machine": 570.0,
+          "dimensions": "12x8x0.09",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M36-03",
+          "name": "door rollers and seals",
+          "material": "P",
+          "kg_per_machine": 230.0,
+          "dimensions": "one bay",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Handling lift and cradle",
+      "line": "port",
+      "count": 2,
+      "each_kg": 2250.0,
+      "envelope_m": [
+        5.4,
+        3.2,
+        2.8
+      ],
+      "id": "M37",
+      "children": [
+        {
+          "sku": "M37-01",
+          "name": "lift frame",
+          "material": "AlMg",
+          "kg_per_machine": 1060.0,
+          "dimensions": "5.4x3.2x2.8",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M37-02",
+          "name": "hoist rails",
+          "material": "FeSi",
+          "kg_per_machine": 750.0,
+          "dimensions": "4.8x0.5x0.3",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M37-03",
+          "name": "drives brakes sensors",
+          "material": "P",
+          "kg_per_machine": 440.0,
+          "dimensions": "0.9x0.7x0.6",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Weighing bay and service fixtures",
+      "line": "port",
+      "count": 3,
+      "each_kg": 900.0,
+      "envelope_m": [
+        3.6,
+        2.5,
+        2.2
+      ],
+      "id": "M38",
+      "children": [
+        {
+          "sku": "M38-01",
+          "name": "frame",
+          "material": "AlMg",
+          "kg_per_machine": 450.0,
+          "dimensions": "3.6x2.5x2.2",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M38-02",
+          "name": "ceramic feet",
+          "material": "Alumina",
+          "kg_per_machine": 210.0,
+          "dimensions": "0.4x0.4x0.2 set",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M38-03",
+          "name": "load cells and controls",
+          "material": "P",
+          "kg_per_machine": 240.0,
+          "dimensions": "0.75x0.45x0.5",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Rotating spares fixtures and stores",
+      "line": "reserve",
+      "count": 7,
+      "each_kg": 700.0,
+      "envelope_m": [
+        2.4,
+        1.4,
+        1.5
+      ],
+      "id": "M39",
+      "children": [
+        {
+          "sku": "M39-01",
+          "name": "fixtures",
+          "material": "AlMg",
+          "kg_per_machine": 280.0,
+          "dimensions": "2.4x1.4x1.5",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M39-02",
+          "name": "tool blanks",
+          "material": "FeSi",
+          "kg_per_machine": 140.0,
+          "dimensions": "1.4x0.6x0.3",
+          "route": "cast, grind and inspect",
+          "yield_fraction": 0.8,
+          "elemental_fractions": {
+            "Fe": 0.985,
+            "Si": 0.015
+          }
+        },
+        {
+          "sku": "M39-03",
+          "name": "initial service stores",
+          "material": "P",
+          "kg_per_machine": 280.0,
+          "dimensions": "one inventory box",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    },
+    {
+      "name": "Thermal vault liner and charging loop",
+      "line": "reserve",
+      "count": 1,
+      "each_kg": 700.0,
+      "envelope_m": [
+        6.4,
+        4.3,
+        3.4
+      ],
+      "id": "M40",
+      "children": [
+        {
+          "sku": "M40-01",
+          "name": "shell",
+          "material": "AlMg",
+          "kg_per_machine": 360.0,
+          "dimensions": "6.4x4.3x3.4",
+          "route": "cast, roll or machine and inspect",
+          "yield_fraction": 0.87,
+          "elemental_fractions": {
+            "Al": 0.97,
+            "Mg": 0.025,
+            "Si": 0.005
+          }
+        },
+        {
+          "sku": "M40-02",
+          "name": "feet",
+          "material": "Alumina",
+          "kg_per_machine": 95.0,
+          "dimensions": "0.4x0.35x0.25 set",
+          "route": "grade oxide, press and sinter",
+          "yield_fraction": 0.84,
+          "elemental_fractions": {
+            "Al": 0.52925,
+            "O": 0.47075
+          }
+        },
+        {
+          "sku": "M40-03",
+          "name": "blanket isolation valves and loop",
+          "material": "P",
+          "kg_per_machine": 245.0,
+          "dimensions": "one vault kit",
+          "route": "purchased finished and incoming-inspected",
+          "yield_fraction": 1
+        }
+      ]
+    }
+  ],
+  "eligible_local_mass_fraction": 0.75226,
+  "total_productive_block_kg": 100000,
+  "boot_rack": {
+    "parts": [
+      {
+        "name": "phase-change storage",
+        "mass_kg": 4200,
+        "material": "84 sealed 50 kg water cells with expansion volume",
+        "envelope": "2.8 x 1.7 x 1.4 m envelope"
+      },
+      {
+        "name": "low-pressure can and compliant bags",
+        "mass_kg": 380,
+        "material": "Al can and bought expansion bags",
+        "envelope": "3.0 x 1.9 x 1.55 m"
+      },
+      {
+        "name": "multilayer shell and supports",
+        "mass_kg": 230,
+        "material": "Al foil, low-conductivity supports",
+        "envelope": "3.4 x 2.3 x 1.9 m"
+      },
+      {
+        "name": "battery and cold start controller",
+        "mass_kg": 340,
+        "material": "imported cells, silicone wiring, Si logic",
+        "envelope": "1.1 x 0.8 x 0.65 m"
+      },
+      {
+        "name": "photovoltaics and DC isolation",
+        "mass_kg": 900,
+        "material": "four hinged Si/glass wings and DC regulators",
+        "envelope": "4 wings 4 x 4 m each"
+      },
+      {
+        "name": "unloading winch and anchor frame",
+        "mass_kg": 1020,
+        "material": "Al frame, Fe drum, bought brakes",
+        "envelope": "2.1 x 1.4 x 1.1 m"
+      },
+      {
+        "name": "unloading rover and leveling legs",
+        "mass_kg": 1600,
+        "material": "Al chassis, Fe feet, bought motors",
+        "envelope": "2.4 x 1.5 x 1.4 m"
+      },
+      {
+        "name": "radio, independent bus and heaters",
+        "mass_kg": 380,
+        "material": "Si controls, Al harness, patch radio",
+        "envelope": "0.9 x 0.6 x 0.6 m"
+      },
+      {
+        "name": "dust cover, rail skid and restraints",
+        "mass_kg": 950,
+        "material": "Al ribs, foil and ceramic standoffs",
+        "envelope": "3.8 x 2.5 x 2.2 m"
+      }
+    ],
+    "planning_MJ": 1120.5600000000002,
+    "old_doubled_leak_endurance_days": 47.9027924450841,
+    "double_leak_endurance_days": 146.47957670452058,
+    "tested_gap_days": 125,
+    "pass_dark": true,
+    "remaining_usable_MJ_after_test": 164.31747697202866,
+    "recharge_hours_at_20kW": 18.30980392156863,
+    "first_light_peak_kW": 32.256,
+    "two_missed_racks_survive_repeated_cycles": true,
+    "assumptions": "Arrival sunlit or warm-stowed with descent power and precharged batteries. Offload by autonomous winch; qualification conditional."
+  },
+  "wear_by_SKU": {
+    "M01-W": {
+      "sku": "M01-W",
+      "machine": "Opposed-drum digger",
+      "subsystem": "mine",
+      "kit": "drum teeth and drive bearing",
+      "unit_kg": 9,
+      "life_run_h": 3500,
+      "shelf_yr": 7,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M02-W": {
+      "sku": "M02-W",
+      "machine": "Haul cart with covered hopper",
+      "subsystem": "mine",
+      "kit": "cart track pin and dust seal",
+      "unit_kg": 9,
+      "life_run_h": 3500,
+      "shelf_yr": 7,
+      "installed_count": 3,
+      "delivery_lead_yr": 2
+    },
+    "M03-W": {
+      "sku": "M03-W",
+      "machine": "Jaw mill and screen",
+      "subsystem": "mine",
+      "kit": "jaw inserts and eccentric bearing",
+      "unit_kg": 9,
+      "life_run_h": 3500,
+      "shelf_yr": 7,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M04-W": {
+      "sku": "M04-W",
+      "machine": "Weigh feeder and dust enclosure",
+      "subsystem": "mine",
+      "kit": "feeder belt and load-cell flexure",
+      "unit_kg": 9,
+      "life_run_h": 3500,
+      "shelf_yr": 7,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M05-W": {
+      "sku": "M05-W",
+      "machine": "Sealed de-volatilizer and condenser",
+      "subsystem": "refinery",
+      "kit": "retort hot seal and condenser filter",
+      "unit_kg": 14,
+      "life_run_h": 2500,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M06-W": {
+      "sku": "M06-W",
+      "machine": "Electrolysis vessel with replaceable liner",
+      "subsystem": "refinery",
+      "kit": "anode insert and liner patch",
+      "unit_kg": 14,
+      "life_run_h": 2500,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M07-W": {
+      "sku": "M07-W",
+      "machine": "Hot bus and regulated supply",
+      "subsystem": "refinery",
+      "kit": "bus contact and switching module",
+      "unit_kg": 14,
+      "life_run_h": 2500,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M08-W": {
+      "sku": "M08-W",
+      "machine": "Settler and casting station",
+      "subsystem": "refinery",
+      "kit": "tap plug and caster seal",
+      "unit_kg": 14,
+      "life_run_h": 2500,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M09-W": {
+      "sku": "M09-W",
+      "machine": "Zone refining and distillation bay",
+      "subsystem": "refinery",
+      "kit": "zone source and vacuum seal",
+      "unit_kg": 14,
+      "life_run_h": 2500,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M10-W": {
+      "sku": "M10-W",
+      "machine": "Gas trap and oxygen manifold",
+      "subsystem": "refinery",
+      "kit": "gas-trap filter and oxygen-compatible valve seat",
+      "unit_kg": 14,
+      "life_run_h": 2500,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M11-W": {
+      "sku": "M11-W",
+      "machine": "Strip caster and finishing rollers",
+      "subsystem": "fab",
+      "kit": "roll bearings and gap encoder",
+      "unit_kg": 6,
+      "life_run_h": 3800,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M12-W": {
+      "sku": "M12-W",
+      "machine": "Si layer deposition and anneal chamber",
+      "subsystem": "fab",
+      "kit": "deposition mask and feed nozzle",
+      "unit_kg": 6,
+      "life_run_h": 3800,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M13-W": {
+      "sku": "M13-W",
+      "machine": "Mask aligner contact and bond station",
+      "subsystem": "fab",
+      "kit": "bond tool and optical fiducial",
+      "unit_kg": 6,
+      "life_run_h": 3800,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M14-W": {
+      "sku": "M14-W",
+      "machine": "Extrusion and tube seam former",
+      "subsystem": "fab",
+      "kit": "die insert and seam wheel",
+      "unit_kg": 6,
+      "life_run_h": 3800,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M15-W": {
+      "sku": "M15-W",
+      "machine": "Glass draw and cut line",
+      "subsystem": "fab",
+      "kit": "draw die and cutter edge",
+      "unit_kg": 6,
+      "life_run_h": 3800,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M16-W": {
+      "sku": "M16-W",
+      "machine": "Filtered load-lock and pump",
+      "subsystem": "fab",
+      "kit": "filter cartridge and pump shaft seal",
+      "unit_kg": 6,
+      "life_run_h": 3800,
+      "shelf_yr": 6,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M17-W": {
+      "sku": "M17-W",
+      "machine": "Tile packaging and inspection cell",
+      "subsystem": "assembly",
+      "kit": "test socket and inspection lamp",
+      "unit_kg": 4,
+      "life_run_h": 5500,
+      "shelf_yr": 8,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M18-W": {
+      "sku": "M18-W",
+      "machine": "Assembly arm on gantry",
+      "subsystem": "assembly",
+      "kit": "robot joint bearing and encoder",
+      "unit_kg": 4,
+      "life_run_h": 5500,
+      "shelf_yr": 8,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M19-W": {
+      "sku": "M19-W",
+      "machine": "Vacuum thermal and electrical test chamber",
+      "subsystem": "assembly",
+      "kit": "chamber flange gasket and thermometry coupon",
+      "unit_kg": 4,
+      "life_run_h": 5500,
+      "shelf_yr": 8,
+      "installed_count": 1,
+      "delivery_lead_yr": 2
+    },
+    "M20-W": {
+      "sku": "M20-W",
+      "machine": "Folding and cassette fixture",
+      "subsystem": "assembly",
+      "kit": "fold-hinge pad and fixture gauge",
+      "unit_kg": 4,
+      "life_run_h": 5500,
+      "shelf_yr": 8,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M21-W": {
+      "sku": "M21-W",
+      "machine": "Optical checkout and leak cart",
+      "subsystem": "assembly",
+      "kit": "lamp and leak-reference cartridge",
+      "unit_kg": 4,
+      "life_run_h": 5500,
+      "shelf_yr": 8,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M22-W": {
+      "sku": "M22-W",
+      "machine": "Articulated PV wing",
+      "subsystem": "power",
+      "kit": "PV gimbal connector and position pickup",
+      "unit_kg": 1.1,
+      "life_run_h": 9500,
+      "shelf_yr": 8,
+      "installed_count": 80,
+      "delivery_lead_yr": 2
+    },
+    "M23-W": {
+      "sku": "M23-W",
+      "machine": "Field inverter and harness",
+      "subsystem": "power",
+      "kit": "DC switch contact and fuse",
+      "unit_kg": 1.1,
+      "life_run_h": 9500,
+      "shelf_yr": 8,
+      "installed_count": 8,
+      "delivery_lead_yr": 2
+    },
+    "M24-W": {
+      "sku": "M24-W",
+      "machine": "Survival battery drawer",
+      "subsystem": "power",
+      "kit": "battery management board and bus fuse",
+      "unit_kg": 1.1,
+      "life_run_h": 9500,
+      "shelf_yr": 8,
+      "installed_count": 8,
+      "delivery_lead_yr": 2
+    },
+    "M25-W": {
+      "sku": "M25-W",
+      "machine": "Power trunks and disconnects",
+      "subsystem": "power",
+      "kit": "trunk contactor and insulation sleeve",
+      "unit_kg": 1.1,
+      "life_run_h": 9500,
+      "shelf_yr": 8,
+      "installed_count": 10,
+      "delivery_lead_yr": 2
+    },
+    "M26-W": {
+      "sku": "M26-W",
+      "machine": "Process radiator panels",
+      "subsystem": "thermal",
+      "kit": "hot manifold seal and emissivity repair film",
+      "unit_kg": 1.5,
+      "life_run_h": 10000,
+      "shelf_yr": 8,
+      "installed_count": 40,
+      "delivery_lead_yr": 2
+    },
+    "M27-W": {
+      "sku": "M27-W",
+      "machine": "Clean-room radiator panels",
+      "subsystem": "thermal",
+      "kit": "cold-loop seal and radiator repair film",
+      "unit_kg": 1.5,
+      "life_run_h": 10000,
+      "shelf_yr": 8,
+      "installed_count": 20,
+      "delivery_lead_yr": 2
+    },
+    "M28-W": {
+      "sku": "M28-W",
+      "machine": "Drainback pumps and accumulators",
+      "subsystem": "thermal",
+      "kit": "pump face seal and accumulator fluid",
+      "unit_kg": 1.5,
+      "life_run_h": 10000,
+      "shelf_yr": 8,
+      "installed_count": 4,
+      "delivery_lead_yr": 2
+    },
+    "M29-W": {
+      "sku": "M29-W",
+      "machine": "Shade baffle and piping cassettes",
+      "subsystem": "thermal",
+      "kit": "reflective film and coupling seal",
+      "unit_kg": 1.5,
+      "life_run_h": 10000,
+      "shelf_yr": 8,
+      "installed_count": 6,
+      "delivery_lead_yr": 2
+    },
+    "M30-W": {
+      "sku": "M30-W",
+      "machine": "Machine tool and additive repair bed",
+      "subsystem": "general",
+      "kit": "spindle bearing and position encoder",
+      "unit_kg": 8,
+      "life_run_h": 6500,
+      "shelf_yr": 8,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M31-W": {
+      "sku": "M31-W",
+      "machine": "Reference metrology and controllers",
+      "subsystem": "general",
+      "kit": "reference sensor and calibration target",
+      "unit_kg": 8,
+      "life_run_h": 6500,
+      "shelf_yr": 8,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M32-W": {
+      "sku": "M32-W",
+      "machine": "Utility and consumables skids",
+      "subsystem": "general",
+      "kit": "clean gas filter and regulating valve",
+      "unit_kg": 8,
+      "life_run_h": 6500,
+      "shelf_yr": 8,
+      "installed_count": 3,
+      "delivery_lead_yr": 2
+    },
+    "M33-W": {
+      "sku": "M33-W",
+      "machine": "Unpressurized hall shell and sunshade",
+      "subsystem": "civil",
+      "kit": "roof fastener and membrane patch",
+      "unit_kg": 1,
+      "life_run_h": 12000,
+      "shelf_yr": 12,
+      "installed_count": 6,
+      "delivery_lead_yr": 2
+    },
+    "M34-W": {
+      "sku": "M34-W",
+      "machine": "Service crane and leveling rover",
+      "subsystem": "civil",
+      "kit": "crane rope and motor brake",
+      "unit_kg": 1,
+      "life_run_h": 12000,
+      "shelf_yr": 12,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M35-W": {
+      "sku": "M35-W",
+      "machine": "Survey and power anchors",
+      "subsystem": "civil",
+      "kit": "survey alignment pin and anchor witness",
+      "unit_kg": 1,
+      "life_run_h": 12000,
+      "shelf_yr": 12,
+      "installed_count": 20,
+      "delivery_lead_yr": 2
+    },
+    "M36-W": {
+      "sku": "M36-W",
+      "machine": "Freight staging enclosure",
+      "subsystem": "port",
+      "kit": "cargo-door rollers and brush seal",
+      "unit_kg": 5,
+      "life_run_h": 6500,
+      "shelf_yr": 8,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M37-W": {
+      "sku": "M37-W",
+      "machine": "Handling lift and cradle",
+      "subsystem": "port",
+      "kit": "lift bearing and brake lining",
+      "unit_kg": 5,
+      "life_run_h": 6500,
+      "shelf_yr": 8,
+      "installed_count": 2,
+      "delivery_lead_yr": 2
+    },
+    "M38-W": {
+      "sku": "M38-W",
+      "machine": "Weighing bay and service fixtures",
+      "subsystem": "port",
+      "kit": "calibrated load cell and checking mass",
+      "unit_kg": 5,
+      "life_run_h": 6500,
+      "shelf_yr": 8,
+      "installed_count": 3,
+      "delivery_lead_yr": 2
+    },
+    "M39-W": {
+      "sku": "M39-W",
+      "machine": "Rotating spares fixtures and stores",
+      "subsystem": "reserve",
+      "kit": "tool-crib desiccant and seal",
+      "unit_kg": 1.5,
+      "life_run_h": 8500,
+      "shelf_yr": 10,
+      "installed_count": 7,
+      "delivery_lead_yr": 2
+    },
+    "M40-W": {
+      "sku": "M40-W",
+      "machine": "Thermal vault liner and charging loop",
+      "subsystem": "reserve",
+      "kit": "vault isolation seat and thermal switch",
+      "unit_kg": 1.5,
+      "life_run_h": 8500,
+      "shelf_yr": 10,
+      "installed_count": 1,
+      "delivery_lead_yr": 2
+    }
+  },
+  "machining_reject_kg": 13676.595173822454
+}

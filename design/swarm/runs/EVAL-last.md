@@ -1,0 +1,11 @@
+**The selected collector fails the remote-power requirement.** It produces 213.9 kW gross and supplies a 100 kW wired compute load, but carries zero beam transmitters. Firm delivery to the stellar engine, factories and Earth is **0 W**.
+
+The [evaluation report](/workspace/dyson-swarm/design/swarm/evals/results.md) records **93 PASS, 1 FAIL, 65 WARN and 13 KNOWN_LIMIT** across all seven subsystems. All 18 regression tests passed with zero harness execution errors. The results describe the frozen **07:18 UTC** snapshot. Suppliers published further changes during the run, and the [machine-readable results](/workspace/dyson-swarm/design/swarm/evals/results.json) identify each changed input. Rerun from the swarm root with `python evals/run_evals.py`.
+
+- **Collector thermal balance.** Independent calculations gave 337.7 K at the PV, 312.7 K at the radiator and 332.5 K at the electronics junction, within the modeled operating limits.
+- **Industrial orbit.** At 0.65 AU, the worst 20-year interval in the 100-year simulation required 96.77 m/s against 100 m/s allocated. The 3.23 m/s margin excludes control transients and outages.
+- **Freight.** Independent propagation covered 54 legs across 36 routes. Maximum endpoint disagreement was 0.292 km. The lunar manifest now matches the 28-tonne seed.
+- **Mercury growth.** The conditional factory schedule implies a 6.52-year equivalent doubling time. Qualified surface-to-orbit throughput remains 0 kg/year.
+- **Program BOM.** All 4,673 spreadsheet lines reconciled across 79 scenarios. The 899.21 kg near-Earth pilot and 902.35 kg industrial collector matched their respective supplier bills. Three supplier sign-offs were pending.
+- **Reproducibility.** Of 43 freshly regenerated JSON publications, 29 matched and 14 differed. The report identifies the affected producers and fields.
+- **Evidence gaps.** Pint checked 161,467 values. Another 14,007 values or drawing entries lacked an unambiguous unit interpretation, and 119 candidate literature claims lacked a locally attached URL.

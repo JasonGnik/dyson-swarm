@@ -1,0 +1,44 @@
+{
+  "lunar_tray": {
+    "valid_STEP": true,
+    "solids": 18,
+    "triangles": 256,
+    "worst_bound_difference_mm": 6.556510925292969e-06
+  },
+  "magnesium_drum": {
+    "valid_STEP": true,
+    "solids": 40,
+    "triangles": 6996,
+    "worst_bound_difference_mm": 5.662441253662109e-07
+  },
+  "mercury_block": {
+    "valid_STEP": true,
+    "solids": 496,
+    "triangles": 5952,
+    "worst_bound_difference_mm": 2.9103830456733704e-11
+  },
+  "moon_court": {
+    "valid_STEP": true,
+    "solids": 1171,
+    "triangles": 44600,
+    "worst_bound_difference_mm": 2.980232238769531e-07
+  },
+  "radiator_cassette": {
+    "valid_STEP": true,
+    "solids": 141,
+    "triangles": 14292,
+    "worst_bound_difference_mm": 7.729980211479415e-09
+  },
+  "surface_spreaders": {
+    "valid_STEP": true,
+    "solids": 4,
+    "triangles": 48,
+    "worst_bound_difference_mm": 3.725290284584126e-07
+  },
+  "transfer_pallet": {
+    "valid_STEP": true,
+    "solids": 47,
+    "triangles": 1700,
+    "worst_bound_difference_mm": 2.384185791015625e-05
+  }
+}

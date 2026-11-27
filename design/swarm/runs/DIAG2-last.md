@@ -1,0 +1,12 @@
+Published and visually verified all **nine round-three figures** after all four designers signed off. Every figure shows both **qualified today** and **reference**. The material-flow diagram reconciles all 66 localized generator part lines against the final project BOM. The story poster uses archived Moon and Mercury concept thumbnails with current round-three figures.
+
+[Six-stage story poster](/workspace/dyson-swarm/design/swarm/renders/diagram_story.png) · [Engine-options comparison](/workspace/dyson-swarm/design/swarm/renders/diagram_engine_options.png) · [All nine figures and sources](/workspace/dyson-swarm/design/swarm/diagrams/README.md) · [Verification record](/workspace/dyson-swarm/design/swarm/diagrams/release.json)
+
+- **Qualified today.** Zero commissioned collectors, zero delivered swarm power and no qualified lunar or Mercury mass-driver freight service.
+- **Moon.** The reference starts with a **28 t** pilot. The mature **8,827 t** works assume **450 t/year** received near Earth–Moon L2 and have no commissioning date.
+- **Mercury.** The reference assumes a **100,000 t** district and separate freight port ready in **2150**. The first generator–computer pair enters service in **2155**.
+- **One generator.** The **961.1 kg** current-grade design uses magnesium, carries zero xenon and supplies **100 kW** to attached compute. The **1,368.7 kg** localized design requires **47.58 kg** from Earth.
+- **Bounded fleet.** In **2413**, **33.39 million** operating pairs deliver **2.72 TW** to compute and intercept **1.61 × 10⁻¹³** of the Sun’s light. Factories use local generation.
+- **Ten-percent capture.** The two exterior bands would need **6.29 × 10¹⁹ pairs** with the updated cap. **3427** is an unconstrained inventory extrapolation. Dense-lane failure recovery and Earth’s heat balance remain open.
+- **Photon cap.** The reference produces **3.87 × 10¹⁷ N** from reflected light, or **3.30 × 10⁻⁹ N per intercepted watt**. It requires no swarm electricity and has no commissioning date.
+- **Alfvén options.** The withdrawn **2.1 × 10²³ W** wave-power request would consume **11.7%** of solar luminosity even under favorable coupling. The separate test requests **177 kW** of incident light while on and has **0 W** of firm supply.

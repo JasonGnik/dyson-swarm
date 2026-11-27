@@ -1,0 +1,25 @@
+# Engineering accounting conventions. Purchased hardware uses the LOG R2 trial.
+capture_fractions: [1.0e-6, 1.0e-3, 1.0e-2, 0.1]
+purchased_hardware_MJ_kg: 400
+lunar_hardware_MJ_kg: 150
+# Illustrative procurement-energy scenarios only, not measurements. Includes production and conditioning,
+# excludes chemical energy released in flight. Fuel provenance and utilities are uncontracted.
+fluid_production_MJ_kg: {oxygen: 2, hydrogen: 200, methane: 5, 'storable mixture': 50}
+# Trace gas extraction depends strongly on allocation of the energy of a multi-product air plant.
+# No defensible project-specific estimate. Retain mass and report an incomplete production-energy total.
+sources:
+  Ag: {earth_reserve_kg: 610000000, chapter: silver, basis: '2026 USGS, world reserves, 610,000 metric tonnes of silver'}
+  Cu: {earth_reserve_kg: 980000000000, chapter: copper, basis: '2026 USGS, world reserves, 980,000 THOUSAND metric tonnes of copper'}
+  Li: {earth_reserve_kg: 37000000000, chapter: lithium, basis: '2026 USGS, world reserves, 37,000,000 metric tonnes of lithium'}
+  Au: {earth_reserve_kg: 66000000, chapter: gold, basis: '2026 USGS, world reserves, 66,000 metric tonnes of gold'}
+  Ni: {lower_bound_reserve_kg: 140000000000, chapter: nickel, basis: '2026 USGS, world reserves greater than 140 million metric tonnes; quotient is an upper bound'}
+other_sources:
+  Moon: https://pubs.usgs.gov/circ/1507/cir1507.pdf
+  Mercury: https://science.nasa.gov/photojournal/surface-chemistry-maps/
+  asteroid: https://science.nasa.gov/blogs/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass/
+  Xe: https://ntrs.nasa.gov/api/citations/20150023080/downloads/20150023080.pdf
+  Ga: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf
+  In: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf
+  stoichiometry: https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?all=all
+  MMH: https://webbook.nist.gov/cgi/cbook.cgi?ID=60-34-4
+  MON: https://ntrs.nasa.gov/api/citations/20090029348/downloads/20090029348.pdf

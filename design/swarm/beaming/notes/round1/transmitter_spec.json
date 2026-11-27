@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "status": "ASSUMPTION; sizing interface, unqualified, independent space-to-space terminal",
+  "type": "packaged near-IR optical terminal",
+  "frequency_Hz": 281759828947368.4,
+  "wavelength_m": 1.064e-06,
+  "aperture_m": 5,
+  "dc_nameplate_W": 40000,
+  "launched_W": 14000.0,
+  "dc_to_beam_efficiency": 0.35,
+  "waste_heat_W": 26000.0,
+  "installed_mass_kg": 277.0,
+  "mass_per_dc_input_W_kg_W": 0.006925,
+  "mass_per_launched_W_kg_W": 0.019785714285714285,
+  "mass_boundary": "Includes filled local cold plate and connections. COL owns external pumps, distribution, radiators, spacecraft bus, and system mass reserve.",
+  "heat_interface": "26 kW at full load; design target plate 320 K, radiator 310 K; demonstrate junction and fluid temperature drops.",
+  "pointing_requirement": "Total centroid displacement <= 0.10 receiver radius, conditional capture bound. Angle in rad <= 0.05 * receiver diameter / range (common length unit).",
+  "phasing_requirement": "Independent intensities; no inter-collector carrier phase or RF/optical clock lock required.",
+  "time_sync_requirement": "Contact scheduling and local receiver readiness only; absolute scheduling accuracy depends on link occultation and operational margin.",
+  "external_dimensions_m": [
+    5.4,
+    5.4,
+    2.2
+  ],
+  "projected_disk_area_m2": 19.634954084936208,
+  "cad_parts": [
+    {
+      "name": "primary reflector assembly",
+      "material": "coated SiC sandwich",
+      "dimensions_m": "disc D5.0 x 0.08",
+      "count": 1,
+      "unit_kg": 80
+    },
+    {
+      "name": "backplane sectors",
+      "material": "CFRP and Al honeycomb",
+      "dimensions_m": "60 degree sector R2.6 x 0.18",
+      "count": 6,
+      "unit_kg": 7
+    },
+    {
+      "name": "terminal support yoke",
+      "material": "Al alloy box sections",
+      "dimensions_m": "5.4 x 0.35 x 0.25 hollow",
+      "count": 2,
+      "unit_kg": 8
+    },
+    {
+      "name": "sealed conversion head",
+      "material": "rare-earth glass silica and Al enclosure",
+      "dimensions_m": "0.8 x 0.6 x 0.45",
+      "count": 1,
+      "unit_kg": 82
+    },
+    {
+      "name": "DC isolation and instrumentation box",
+      "material": "SiC electronics Al and Cu",
+      "dimensions_m": "0.5 x 0.4 x 0.25",
+      "count": 1,
+      "unit_kg": 12
+    },
+    {
+      "name": "liquid cold plate",
+      "material": "Al with working fluid",
+      "dimensions_m": "0.8 x 0.6 x 0.06",
+      "count": 1,
+      "unit_kg": 12
+    },
+    {
+      "name": "quick disconnect line set",
+      "material": "steel and coolant",
+      "dimensions_m": "2.2 long x 0.035 OD",
+      "count": 2,
+      "unit_kg": 2.5
+    },
+    {
+      "name": "instrument enclosure and passive cover",
+      "material": "Al and silica",
+      "dimensions_m": "0.45 x 0.3 x 0.2",
+      "count": 1,
+      "unit_kg": 6
+    },
+    {
+      "name": "light baffle sectors",
+      "material": "blackened Al foil and ribs",
+      "dimensions_m": "60 degree sector R2.65 x 0.45",
+      "count": 6,
+      "unit_kg": 2
+    },
+    {
+      "name": "power and data loom",
+      "material": "Cu polyimide",
+      "dimensions_m": "2.2 x 0.05 x 0.03",
+      "count": 2,
+      "unit_kg": 2
+    },
+    {
+      "name": "mounting feet",
+      "material": "Ti alloy",
+      "dimensions_m": "0.16 x 0.14 x 0.10",
+      "count": 4,
+      "unit_kg": 1.5
+    }
+  ],
+  "aggregation": "N installed terminals times nameplate, constrained by host DC, heat rejection and deck clearance. Do not scale down fixed hardware mass at part load."
+}

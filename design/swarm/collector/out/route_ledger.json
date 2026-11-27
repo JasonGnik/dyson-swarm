@@ -1,0 +1,206 @@
+{
+  "revision": "r2",
+  "shared_allocation": [
+    {
+      "year": 5,
+      "load_GWh": 3.9111559166666656,
+      "input_GWh": 1.6630996556605797,
+      "net_GWh": 2.248056261006086,
+      "EROI": 2.3517267310798418,
+      "year_rail_kW": 100.00000000000001,
+      "first_positive_yr_from_commissioning": 2.0852480670584965,
+      "first_positive_yr_from_build": 2.4852480670584964,
+      "retired_and_replacement_freight_input_GWh": 0.02169561244645947,
+      "year_import_kg": 53.39190427776947,
+      "through_life_import_kg": 3153.397086863162,
+      "repair_visit": true,
+      "isolated_tiles": 1,
+      "zero_freight_conditional": true
+    },
+    {
+      "year": 10,
+      "load_GWh": 7.813726499999998,
+      "input_GWh": 2.324241054635932,
+      "net_GWh": 5.489485445364066,
+      "EROI": 3.361839979727893,
+      "year_rail_kW": 100.0,
+      "first_positive_yr_from_commissioning": 2.0852480670584965,
+      "first_positive_yr_from_build": 2.4852480670584964,
+      "retired_and_replacement_freight_input_GWh": 0.19037283065247798,
+      "year_import_kg": 282.6520146944361,
+      "through_life_import_kg": 4148.274082002009,
+      "repair_visit": true,
+      "isolated_tiles": 1,
+      "zero_freight_conditional": true
+    },
+    {
+      "year": 20,
+      "load_GWh": 15.631745666666665,
+      "input_GWh": 3.043491299663024,
+      "net_GWh": 12.58825436700364,
+      "EROI": 5.13612300071218,
+      "year_rail_kW": 100.00000000000001,
+      "first_positive_yr_from_commissioning": 2.0852480670584965,
+      "first_positive_yr_from_build": 2.4852480670584964,
+      "retired_and_replacement_freight_input_GWh": 0.007043411763589098,
+      "year_import_kg": 16.452454694436135,
+      "through_life_import_kg": 5277.8983660297,
+      "repair_visit": false,
+      "isolated_tiles": 1,
+      "zero_freight_conditional": true
+    },
+    {
+      "year": 25,
+      "load_GWh": 19.53431625,
+      "input_GWh": 4.521839750471278,
+      "net_GWh": 15.012476499528722,
+      "EROI": 4.319993039993087,
+      "year_rail_kW": 100.00000000000001,
+      "first_positive_yr_from_commissioning": 2.0852480670584965,
+      "first_positive_yr_from_build": 2.4852480670584964,
+      "retired_and_replacement_freight_input_GWh": 0.02169561244645947,
+      "year_import_kg": 53.39190427776947,
+      "through_life_import_kg": 8157.522764071035,
+      "repair_visit": true,
+      "isolated_tiles": 1,
+      "zero_freight_conditional": true
+    }
+  ],
+  "LOG_additional_full_accepted_launch_GWh": 2.6549417293233084,
+  "launch_sensitivity": {
+    "one_extra_dedicated_launch": [
+      {
+        "year": 5,
+        "all_input_GWh": 4.318041384983888,
+        "load_GWh": 3.9111559166666656,
+        "net_GWh": -0.4068854683172227,
+        "EROI": 0.9057708270855905,
+        "positive_year_from_build": null,
+        "whole_flights_added": 1
+      },
+      {
+        "year": 10,
+        "all_input_GWh": 4.97918278395924,
+        "load_GWh": 7.813726499999998,
+        "net_GWh": 2.8345437160407574,
+        "EROI": 1.5692789035928594,
+        "positive_year_from_build": 5.928005362701954,
+        "whole_flights_added": 1
+      },
+      {
+        "year": 20,
+        "all_input_GWh": 5.698433028986333,
+        "load_GWh": 15.631745666666665,
+        "net_GWh": 9.933312637680332,
+        "EROI": 2.743165636439413,
+        "positive_year_from_build": 5.928005362701954,
+        "whole_flights_added": 1
+      },
+      {
+        "year": 25,
+        "all_input_GWh": 7.176781479794586,
+        "load_GWh": 19.53431625,
+        "net_GWh": 12.357534770205413,
+        "EROI": 2.721876972985265,
+        "positive_year_from_build": 5.928005362701954,
+        "whole_flights_added": 1
+      }
+    ],
+    "every_visit_separate_dedicated_flight": [
+      {
+        "year": 5,
+        "all_input_GWh": 9.627924843630504,
+        "load_GWh": 3.9111559166666656,
+        "net_GWh": -5.716768926963839,
+        "EROI": 0.40623041623077777,
+        "positive_year_from_build": null,
+        "whole_flights_added": 3
+      },
+      {
+        "year": 10,
+        "all_input_GWh": 20.90883315989909,
+        "load_GWh": 7.813726499999998,
+        "net_GWh": -13.095106659899091,
+        "EROI": 0.3737045697502571,
+        "positive_year_from_build": null,
+        "whole_flights_added": 7
+      },
+      {
+        "year": 20,
+        "all_input_GWh": 34.902792051542725,
+        "load_GWh": 15.631745666666665,
+        "net_GWh": -19.27104638487606,
+        "EROI": 0.4478651920907208,
+        "positive_year_from_build": null,
+        "whole_flights_added": 12
+      },
+      {
+        "year": 25,
+        "all_input_GWh": 47.000907419644214,
+        "load_GWh": 19.53431625,
+        "net_GWh": -27.466591169644214,
+        "EROI": 0.41561572578991435,
+        "positive_year_from_build": null,
+        "whole_flights_added": 16
+      }
+    ]
+  },
+  "full_launch_equivalents_affordable_above_shared_at_20y": 4.741442807564796,
+  "LOG_conditional_dated_Earth_to_inner_lane": {
+    "5": {
+      "origin": "earth",
+      "year": 2054,
+      "stacks": 2,
+      "useful_load_kW": 190.0,
+      "lifetime_useful_GWh": 8.3277,
+      "expected_total_input_GWh": 9.526939685655458,
+      "net_useful_less_input_GWh": -1.1992396856554581,
+      "first_positive_years_from_dispatch": null,
+      "accepted_flight_kg": 0,
+      "delivered_by_model": true
+    },
+    "10": {
+      "origin": "earth",
+      "year": 2054,
+      "stacks": 2,
+      "useful_load_kW": 190.0,
+      "lifetime_useful_GWh": 16.6554,
+      "expected_total_input_GWh": 9.619223350340606,
+      "net_useful_less_input_GWh": 7.036176649659394,
+      "first_positive_years_from_dispatch": 8.275438206431911,
+      "accepted_flight_kg": 0,
+      "delivered_by_model": true
+    },
+    "20": {
+      "origin": "earth",
+      "year": 2054,
+      "stacks": 2,
+      "useful_load_kW": 190.0,
+      "lifetime_useful_GWh": 33.3108,
+      "expected_total_input_GWh": 10.04432518899869,
+      "net_useful_less_input_GWh": 23.26647481100131,
+      "first_positive_years_from_dispatch": 8.530671847568168,
+      "accepted_flight_kg": 0,
+      "delivered_by_model": false
+    }
+  },
+  "MERC_seed_and_support": {
+    "seed_and_support_transport_only_GWh": 402.8618055555556,
+    "total_meter_across_sites_GWh": 3.237628324823458
+  },
+  "matched_arch_LOG_20yr_record": {
+    "year": 20,
+    "useful_GWh": 15.654599096003896,
+    "all_input_GWh": 3.0434912996630246,
+    "net_GWh": 12.611107796340871,
+    "ratio": 5.143631952467606,
+    "build_to_positive_yr": 2.482187833822016,
+    "all_input_plus_full_F9_GWh": 5.698433028986333,
+    "net_after_extra_dedicated_launch_GWh": 9.956166067017563,
+    "build_to_positive_plus_full_launch_yr": 5.919951269330344,
+    "imported_through_life_kg": 5277.8983660297
+  },
+  "actual_receipts_kg": 0,
+  "dated_firm_commissioning_year": null,
+  "datums": "20-year COL ledger uses its own dispatch & visit availability. LOG/ARCH projection uses seasonal dispatch. Dated Earth -> inner lane is a different host and two-unit campaign."
+}

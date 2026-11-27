@@ -1,0 +1,119 @@
+{
+  "input_sha256": {
+    "mercury/out/parts.json": "9c650984e54837f2eb7a46c0105e90e2f578ed2a5c1d6100dac29b1a4db1bc33",
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "collector/out/industrial_localization.json": "8ff96f1ba5a85c33e50caecebcb881d4d93d8b144e33bdbaee5867ce2b76dfa9",
+    "collector/out/hosts.json": "85c7a0b62ead8021b14b2dc7ff822c8255d899eae65f3c0ea007b5e14ca832a8",
+    "collector/out/assembly_details.json": "6ffce72e7621084fdd71d4159f8993be7192f3df89d3b267f022de6b885170fd",
+    "mercury/out/mercury_r2.json": "be80181e8b3a1cf635fcebd79b3025dacaa9644b003992c236b8e66066fadb8f"
+  },
+  "factory": {
+    "early cell": {
+      "earth_kg": 26374.0,
+      "local_fraction": 0.73626,
+      "earth_by_family_kg": {
+        "Other industrial supply": 8648.0,
+        "Bearings and motion assemblies": 8366.0,
+        "Optics, sensors and gauges": 3780.0,
+        "Other electronics and electrical": 1890.0,
+        "PV junctions and process kits": 3020.0,
+        "Compute packages, memory and boards": 670.0
+      }
+    },
+    "mature cell": {
+      "earth_kg": 24989.68,
+      "local_fraction": 0.7501032,
+      "earth_by_family_kg": {
+        "Other industrial supply": 8213.4,
+        "Bearings and motion assemblies": 7716.28,
+        "Optics, sensors and gauges": 3480.0,
+        "Other electronics and electrical": 1890.0,
+        "PV junctions and process kits": 3020.0,
+        "Compute packages, memory and boards": 670.0
+      }
+    },
+    "support group": {
+      "earth_kg": 19350.0,
+      "local_fraction": 0.8065,
+      "earth_by_family_kg": {
+        "Bearings and motion assemblies": 1759.9999999999998,
+        "Other industrial supply": 9610.0,
+        "Optics, sensors and gauges": 3240.0,
+        "PV junctions and process kits": 2240.0000000000005,
+        "Other electronics and electrical": 2500.0
+      }
+    }
+  },
+  "shipments": [
+    {
+      "age_yr": 0,
+      "attempt_mass_kg": 6459.2438516254915,
+      "success_fraction": 0.9119999999999999,
+      "old_earth_equivalent_kg_per_accepted": 1114.4496158553313,
+      "earth_kg_per_accepted": 1247.4899667325244,
+      "earth_kg_by_family_per_attempt": {
+        "PV junctions and process kits": 80.52480000000001,
+        "Other industrial supply": 777.9927415000622,
+        "Optics, sensors and gauges": 12.236108159999999,
+        "Bearings and motion assemblies": 34.168000000000006,
+        "Other electronics and electrical": 37.248,
+        "Compute packages, memory and boards": 195.5412
+      },
+      "packages_per_accepted": 10947.368421052632,
+      "surface_MJ_per_accepted": 1592654.8889779083
+    },
+    {
+      "age_yr": 8,
+      "attempt_mass_kg": 836.7334298287342,
+      "success_fraction": 0.9119999999999999,
+      "old_earth_equivalent_kg_per_accepted": 411.29856504412925,
+      "earth_kg_per_accepted": 412.34023171079593,
+      "earth_kg_by_family_per_attempt": {
+        "Compute packages, memory and boards": 195.5412,
+        "Optics, sensors and gauges": 4.18,
+        "Other industrial supply": 155.61309132024587,
+        "Other electronics and electrical": 20.72
+      },
+      "packages_per_accepted": 10947.368421052632,
+      "surface_MJ_per_accepted": 160492.47411346957
+    },
+    {
+      "age_yr": 10,
+      "attempt_mass_kg": 1201.4794819028393,
+      "success_fraction": 0.9119999999999999,
+      "old_earth_equivalent_kg_per_accepted": 196.92247972613495,
+      "earth_kg_per_accepted": 299.0132691998192,
+      "earth_kg_by_family_per_attempt": {
+        "PV junctions and process kits": 80.52480000000001,
+        "Other industrial supply": 161.0533015102351,
+        "Other electronics and electrical": 16.5,
+        "Optics, sensors and gauges": 2.4539999999999997,
+        "Bearings and motion assemblies": 12.168
+      },
+      "packages_per_accepted": 0.0,
+      "surface_MJ_per_accepted": 291162.66984108766
+    },
+    {
+      "age_yr": 16,
+      "attempt_mass_kg": 836.7334298287342,
+      "success_fraction": 0.9119999999999999,
+      "old_earth_equivalent_kg_per_accepted": 411.29856504412925,
+      "earth_kg_per_accepted": 412.34023171079593,
+      "earth_kg_by_family_per_attempt": {
+        "Compute packages, memory and boards": 195.5412,
+        "Optics, sensors and gauges": 4.18,
+        "Other industrial supply": 155.61309132024587,
+        "Other electronics and electrical": 20.72
+      },
+      "packages_per_accepted": 10947.368421052632,
+      "surface_MJ_per_accepted": 160492.47411346957
+    }
+  ],
+  "lifetime_earth_kg_per_accepted": 2371.1836993539355,
+  "low_handling_price_GWh_t": 190.51887029899967,
+  "net_before_Earth_freight_GWh": 4.842965267523807,
+  "sensitivity_net_GWh_per_life": -446.9122744047908,
+  "break_even_GWh_per_landed_t": 2.0424251688485144,
+  "qualified_landed_kg": 0,
+  "manufacturing_energy_repricing": "Open. Purchased changes held at parent production proxy."
+}

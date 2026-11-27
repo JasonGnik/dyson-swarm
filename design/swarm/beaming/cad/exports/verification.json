@@ -1,0 +1,38 @@
+{
+  "revision": "r2",
+  "status": "Concept geometry and assumed engineering balances",
+  "assemblies": 14,
+  "STEP_valid_solids": 2951,
+  "STEP_max_solid_bound_error_mm": 1.0451639553821224e-09,
+  "GLB_mesh_batches": 2481,
+  "feeder_kg": 355.80760000000004,
+  "user_kW": 308.386311408,
+  "thermal_expansion_margin_mm": 24.00000000000002,
+  "feeder_heat_residual_W": -1.2732925824820995e-11,
+  "RF_card_stack_mm": 1.195,
+  "RF_card_allowance_mm": 0.6,
+  "r2_plates": [
+    "feeder_hero",
+    "feeder_exploded",
+    "feeder_cutaway",
+    "transmitter_hero",
+    "transmitter_exploded",
+    "tile_cutaway",
+    "receiver_hero",
+    "relay_or_coronal_emitter",
+    "receiver_cutaway",
+    "rf_section",
+    "rf_mounts",
+    "bay_rear",
+    "network"
+  ],
+  "sources": {
+    "params.yaml": "a086171a23a4fe21bd6d69ebf26ac5cebb3f5bfc715cc58ffaa9cfce4a1caa62",
+    "out/transmitter_spec.json": "88b41aa270ed597fe4ea2a3c4b0b563e0fd35b2f3021295a1ac0de069d629380",
+    "out/beaming.json": "d8ebe3042b9799a6d8265484cfd76d2c16444875a64df0bf2b27f2e5bcb15286",
+    "notes/cad_spec.md": "75d89ab9fc7ae36b4a0b80135b6bd3f8eede907063a27a76aaa2a0780d64798b",
+    "notes/design.md": "2b3a850b643eb38a48a271c343475ac4f599a6150c0013f482dfe24a2db8e4c3",
+    "out/verification.json": "9a3bd3e9829c4dd90cc30b32b0abd189fad29a78f902ed8a055ccc8203fa2f28",
+    "out/network.png": "f67807e38accd8121532bc8c0bb6759603a538a3cb389c74e2b1c9a3c07cd03e"
+  }
+}

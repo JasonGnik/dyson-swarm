@@ -1,0 +1,264 @@
+{
+  "sources_reported_concept_inputs": {
+    "metzger_bootstrap_horizon": {
+      "value": 20.0,
+      "unit": "year"
+    }
+  },
+  "seed": {
+    "value": 100000.0,
+    "unit": "kilogram"
+  },
+  "factory_mass_closure_assumed": 0.99,
+  "landed_factory_import_rate_cap_assumed": {
+    "value": 10.0,
+    "unit": "metric_ton / year"
+  },
+  "net_electrical_power_per_factory_mass": {
+    "value": 3.0,
+    "unit": "watt / kilogram"
+  },
+  "seed_net_electrical_process_power": {
+    "value": 0.3,
+    "unit": "megawatt"
+  },
+  "factory_specific_electrical_energy": {
+    "value": 100.0,
+    "unit": "megajoule / kilogram"
+  },
+  "engineering_doubling": {
+    "value": 1.3862943611198906,
+    "unit": "year"
+  },
+  "doubling_at_fixed_replication_share": {
+    "value": 2.772588722239781,
+    "unit": "year"
+  },
+  "replication_capacity_share": 0.5,
+  "reference_pilot_production": {
+    "value": 17.545748316203923,
+    "unit": "year"
+  },
+  "collector_service_window": {
+    "value": 5.0,
+    "unit": "year"
+  },
+  "phases": {
+    "phase2": {
+      "cumulative_collector_mass_floor": {
+        "value": 2.4795030102272354e+20,
+        "unit": "kilogram"
+      },
+      "collector_specific_energy": {
+        "value": 287.8608937631904,
+        "unit": "megajoule / kilogram"
+      },
+      "collector_rate_design_specific_energy": {
+        "value": 287.8608937631904,
+        "unit": "megajoule / kilogram"
+      },
+      "collector_all_capacity_rate": {
+        "value": 0.32888385345556126,
+        "unit": "1 / year"
+      },
+      "no_retirement_optimal_switch_lower_bound": {
+        "switch_factory_mass": {
+          "value": 3.7695724253034296e+20,
+          "unit": "kilogram"
+        },
+        "switch_time": {
+          "value": 71.7314759497995,
+          "unit": "year"
+        },
+        "collector_mass_made_before_switch": {
+          "value": 0.0,
+          "unit": "kilogram"
+        },
+        "post_switch_production_time": {
+          "value": 1.9999999999999998,
+          "unit": "year"
+        },
+        "total_time": {
+          "value": 73.7314759497995,
+          "unit": "year"
+        },
+        "landed_vitamins_after_seed": {
+          "value": 3.7695724253034317e+18,
+          "unit": "kilogram"
+        },
+        "peak_landed_vitamins_before_switch": {
+          "value": 1884786212651716.5,
+          "unit": "metric_ton / year"
+        },
+        "collector_output_at_switch": {
+          "value": 3928535456161.488,
+          "unit": "kilogram / second"
+        },
+        "new_factory_plus_collector_mass": {
+          "value": 6.249075435530664e+20,
+          "unit": "kilogram"
+        }
+      },
+      "conditional_unlimited_factory_imports": {
+        "time_after_pilot_at_factory_gate": {
+          "value": 144.81327015994867,
+          "unit": "year"
+        },
+        "active_collector_mass": {
+          "value": 2.4795030102272354e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_collector_mass": {
+          "value": 3.475150217290782e+20,
+          "unit": "kilogram"
+        },
+        "factory_mass_including_seed": {
+          "value": 5.283248448924453e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports_after_seed": {
+          "value": 5.283248448924456e+18,
+          "unit": "kilogram"
+        },
+        "collector_output_rate": {
+          "value": 8.687875543226955e+19,
+          "unit": "kilogram / year"
+        }
+      },
+      "landed_factory_import_cap_case": {
+        "time_after_pilot_at_factory_gate": {
+          "value": 301565794024287.9,
+          "unit": "year"
+        },
+        "active_collector_mass": {
+          "value": 2.4795030102272354e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_collector_mass": {
+          "value": 7.477332940647677e+33,
+          "unit": "kilogram"
+        },
+        "factory_mass_including_seed": {
+          "value": 3.015657940242768e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports_after_seed": {
+          "value": 3.0156579402427694e+18,
+          "unit": "kilogram"
+        },
+        "collector_output_rate": {
+          "value": 4.9590060204545114e+19,
+          "unit": "kilogram / year"
+        }
+      }
+    },
+    "phase3": {
+      "cumulative_collector_mass_floor": {
+        "value": 1.1361345038820844e+23,
+        "unit": "kilogram"
+      },
+      "collector_specific_energy": {
+        "value": 738.444945626708,
+        "unit": "megajoule / kilogram"
+      },
+      "collector_rate_design_specific_energy": {
+        "value": 738.444945626708,
+        "unit": "megajoule / kilogram"
+      },
+      "collector_all_capacity_rate": {
+        "value": 0.12820563071178245,
+        "unit": "1 / year"
+      },
+      "no_retirement_optimal_switch_lower_bound": {
+        "switch_factory_mass": {
+          "value": 4.430907197969389e+23,
+          "unit": "kilogram"
+        },
+        "switch_time": {
+          "value": 85.87027204415786,
+          "unit": "year"
+        },
+        "collector_mass_made_before_switch": {
+          "value": 0.0,
+          "unit": "kilogram"
+        },
+        "post_switch_production_time": {
+          "value": 2.0,
+          "unit": "year"
+        },
+        "total_time": {
+          "value": 87.87027204415786,
+          "unit": "year"
+        },
+        "landed_vitamins_after_seed": {
+          "value": 4.4309071979693925e+21,
+          "unit": "kilogram"
+        },
+        "peak_landed_vitamins_before_switch": {
+          "value": 2.2154535989846963e+18,
+          "unit": "metric_ton / year"
+        },
+        "collector_output_at_switch": {
+          "value": 1800096496378185.0,
+          "unit": "kilogram / second"
+        },
+        "new_factory_plus_collector_mass": {
+          "value": 5.567041701851473e+23,
+          "unit": "kilogram"
+        }
+      },
+      "conditional_unlimited_factory_imports": {
+        "time_after_pilot_at_factory_gate": {
+          "value": 173.09086234866535,
+          "unit": "year"
+        },
+        "active_collector_mass": {
+          "value": 1.1361345038820844e+23,
+          "unit": "kilogram"
+        },
+        "cumulative_collector_mass": {
+          "value": 1.5923505846744332e+23,
+          "unit": "kilogram"
+        },
+        "factory_mass_including_seed": {
+          "value": 6.210142939252714e+23,
+          "unit": "kilogram"
+        },
+        "factory_imports_after_seed": {
+          "value": 6.210142939252719e+21,
+          "unit": "kilogram"
+        },
+        "collector_output_rate": {
+          "value": 3.980876461686083e+22,
+          "unit": "kilogram / year"
+        }
+      },
+      "landed_factory_import_cap_case": {
+        "time_after_pilot_at_factory_gate": {
+          "value": 3.5447257583755136e+17,
+          "unit": "year"
+        },
+        "active_collector_mass": {
+          "value": 1.1361345038820844e+23,
+          "unit": "kilogram"
+        },
+        "cumulative_collector_mass": {
+          "value": 4.027285240890009e+39,
+          "unit": "kilogram"
+        },
+        "factory_mass_including_seed": {
+          "value": 3.5447257583755105e+23,
+          "unit": "kilogram"
+        },
+        "factory_imports_after_seed": {
+          "value": 3.5447257583755136e+21,
+          "unit": "kilogram"
+        },
+        "collector_output_rate": {
+          "value": 2.2722690077641683e+22,
+          "unit": "kilogram / year"
+        }
+      }
+    }
+  }
+}

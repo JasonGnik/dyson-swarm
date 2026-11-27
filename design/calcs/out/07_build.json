@@ -1,0 +1,790 @@
+{
+  "replacement_inventory": {
+    "stock": {
+      "value": 8.301079513791067e+19,
+      "unit": "kilogram"
+    },
+    "initial_virgin_ore": {
+      "value": 8.301079513791066e+20,
+      "unit": "kilogram"
+    },
+    "replacement_rate": {
+      "value": 52609067316.84961,
+      "unit": "kilogram / second"
+    },
+    "selected_recycle_fraction": 0.999,
+    "scenarios": [
+      {
+        "retired_panel_recycle_fraction": 0,
+        "virgin_ore_rate": {
+          "value": 1.6602159027582132e+25,
+          "unit": "kilogram / megayear"
+        },
+        "mercury_masses_per_Myr": 50.29280854134116,
+        "total_mercury_masses_in_first_10_Myr": 502.93060005383865,
+        "within_first_10_Myr_budget": false,
+        "minimum_life_replacements_only": {
+          "value": 25146.40427067058,
+          "unit": "year"
+        },
+        "minimum_life_including_first_stock": {
+          "value": 25209.797847496087,
+          "unit": "year"
+        }
+      },
+      {
+        "retired_panel_recycle_fraction": 0.9,
+        "virgin_ore_rate": {
+          "value": 1.6602159027582126e+24,
+          "unit": "kilogram / megayear"
+        },
+        "mercury_masses_per_Myr": 5.0292808541341145,
+        "total_mercury_masses_in_first_10_Myr": 50.29532318176822,
+        "within_first_10_Myr_budget": false,
+        "minimum_life_replacements_only": {
+          "value": 2514.6404270670573,
+          "unit": "year"
+        },
+        "minimum_life_including_first_stock": {
+          "value": 2520.979784749608,
+          "unit": "year"
+        }
+      },
+      {
+        "retired_panel_recycle_fraction": 0.99,
+        "virgin_ore_rate": {
+          "value": 1.660215902758215e+23,
+          "unit": "kilogram / megayear"
+        },
+        "mercury_masses_per_Myr": 0.5029280854134122,
+        "total_mercury_masses_in_first_10_Myr": 5.031795494561188,
+        "within_first_10_Myr_budget": false,
+        "minimum_life_replacements_only": {
+          "value": 251.46404270670604,
+          "unit": "year"
+        },
+        "minimum_life_including_first_stock": {
+          "value": 252.09797847496105,
+          "unit": "year"
+        }
+      },
+      {
+        "retired_panel_recycle_fraction": 0.999,
+        "virgin_ore_rate": {
+          "value": 1.6602159027582147e+22,
+          "unit": "kilogram / megayear"
+        },
+        "mercury_masses_per_Myr": 0.05029280854134121,
+        "total_mercury_masses_in_first_10_Myr": 0.505442725840479,
+        "within_first_10_Myr_budget": true,
+        "minimum_life_replacements_only": {
+          "value": 25.1464042706706,
+          "unit": "year"
+        },
+        "minimum_life_including_first_stock": {
+          "value": 25.20979784749611,
+          "unit": "year"
+        }
+      }
+    ],
+    "minimum_recycle_at_required_life": 0.9980166441515133,
+    "minimum_recycle_replacements_only": 0.9980116441515132,
+    "budget": {
+      "value": 3.3011e+23,
+      "unit": "kilogram"
+    },
+    "horizon": {
+      "value": 10.0,
+      "unit": "megayear"
+    },
+    "status": "Cap stock and replacements only. Constant annualized turnover. Recovery is usable finished material per retired kg after collection and reprocessing. Initial stock is virgin. Other mining uses, net recovery and durability UNVERIFIED."
+  },
+  "baseline": {
+    "S_cap": {
+      "first_pass": {
+        "value": 68.60256715155373,
+        "unit": "year"
+      },
+      "with_replacement": {
+        "value": 68.6025671515815,
+        "unit": "year"
+      },
+      "factory_at_completion": {
+        "value": 7.886025538211008e+19,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 7.886025538210998e+19,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 7.886025538211005e+17,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 3.943012769105507e+17,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 1577205107620302.8,
+        "unit": "year"
+      },
+      "linear_max_active_element_stock": {
+        "value": 2500000.0,
+        "unit": "kilogram"
+      },
+      "finished_mass_fraction_of_mercury": {
+        "value": 0.00023889084057137055,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 0.0026254103379158115,
+        "unit": "dimensionless"
+      }
+    },
+    "Earth_shade_mass_equivalent": {
+      "first_pass": {
+        "value": 29.095867030627062,
+        "unit": "year"
+      },
+      "with_replacement": null,
+      "factory_at_completion": {
+        "value": 208011453551.62848,
+        "unit": "kilogram"
+      },
+      "cumulative_output": {
+        "value": 208011353551.62848,
+        "unit": "kilogram"
+      },
+      "factory_imports": {
+        "value": 2080113535.5162866,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1040057267.7581433,
+        "unit": "kilogram / year"
+      },
+      "linear_first_pass": {
+        "value": 4160227.0710325735,
+        "unit": "year"
+      },
+      "linear_max_active_element_stock": null,
+      "finished_mass_fraction_of_mercury": {
+        "value": 6.30127392540755e-13,
+        "unit": "dimensionless"
+      },
+      "mercury_feedstock_fraction": {
+        "value": 6.925100044022892e-12,
+        "unit": "dimensionless"
+      }
+    }
+  },
+  "doubling_sensitivity": {
+    "1": {
+      "S_cap": {
+        "first_pass": {
+          "value": 49.95752533795444,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 49.95752533795444,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 1.0932352735117625e+20,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 7.88602553810154e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1.0932352735117624e+18,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 7.577729475233596e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1577205107620302.8,
+          "unit": "year"
+        },
+        "linear_max_active_element_stock": {
+          "value": 2500000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.00023889084057137055,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0027167697006689234,
+          "unit": "dimensionless"
+        }
+      },
+      "Earth_shade_mass_equivalent": {
+        "first_pass": {
+          "value": 21.459464971516606,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 288365066477.539,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 208011353551.62885,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2883649664.7753925,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 1998794328.0088754,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 4160227.0710325735,
+          "unit": "year"
+        },
+        "linear_max_active_element_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 6.30127392540755e-13,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 7.16608055596332e-12,
+          "unit": "dimensionless"
+        }
+      }
+    },
+    "2": {
+      "S_cap": {
+        "first_pass": {
+          "value": 97.91505067590887,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 97.91505076190019,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 5.466176530463516e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 7.886025773123342e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 5.466176530463511e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 1.8944324252668666e+17,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1577205107620302.8,
+          "unit": "year"
+        },
+        "linear_max_active_element_stock": {
+          "value": 2500000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.00023889084057137055,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0025528391292718266,
+          "unit": "dimensionless"
+        }
+      },
+      "Earth_shade_mass_equivalent": {
+        "first_pass": {
+          "value": 40.91893094363624,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 144182583238.76947,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 208011353551.6288,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 1441824832.387696,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 499698755.28901386,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 4160227.0710325735,
+          "unit": "year"
+        },
+        "linear_max_active_element_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 6.30127392540755e-13,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 6.733677240685438e-12,
+          "unit": "dimensionless"
+        }
+      }
+    },
+    "5": {
+      "S_cap": {
+        "first_pass": {
+          "value": 238.17798621533538,
+          "unit": "year"
+        },
+        "with_replacement": {
+          "value": 238.18503406660872,
+          "unit": "year"
+        },
+        "factory_at_completion": {
+          "value": 2.18860785938619e+19,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 7.89373426296763e+19,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 2.188607859386182e+17,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 3.0340547341697516e+16,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 1577205107620302.8,
+          "unit": "year"
+        },
+        "linear_max_active_element_stock": {
+          "value": 2500000.0,
+          "unit": "kilogram"
+        },
+        "finished_mass_fraction_of_mercury": {
+          "value": 0.00023889084057137055,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 0.0024568799615421713,
+          "unit": "dimensionless"
+        }
+      },
+      "Earth_shade_mass_equivalent": {
+        "first_pass": {
+          "value": 95.68769438917127,
+          "unit": "year"
+        },
+        "with_replacement": null,
+        "factory_at_completion": {
+          "value": 57673093295.50773,
+          "unit": "kilogram"
+        },
+        "cumulative_output": {
+          "value": 208011353551.6286,
+          "unit": "kilogram"
+        },
+        "factory_imports": {
+          "value": 576729932.9550778,
+          "unit": "kilogram"
+        },
+        "peak_factory_import_rate": {
+          "value": 79951884.0239038,
+          "unit": "kilogram / year"
+        },
+        "linear_first_pass": {
+          "value": 4160227.0710325735,
+          "unit": "year"
+        },
+        "linear_max_active_element_stock": null,
+        "finished_mass_fraction_of_mercury": {
+          "value": 6.30127392540755e-13,
+          "unit": "dimensionless"
+        },
+        "mercury_feedstock_fraction": {
+          "value": 6.474235251518701e-12,
+          "unit": "dimensionless"
+        }
+      }
+    }
+  },
+  "commissioning_sensitivity": {
+    "tight_ore": {
+      "shade_mass_equivalent_complete": {
+        "value": 29.095867030626877,
+        "unit": "year"
+      },
+      "element_inventory_ready": {
+        "value": 87.8565044105087,
+        "unit": "year"
+      },
+      "commissioned": {
+        "value": 92.8565044105087,
+        "unit": "year"
+      },
+      "lifetime_margin": {
+        "value": 23.695466341575194,
+        "unit": "year"
+      },
+      "feasible": true,
+      "availability_adjusted_target": {
+        "value": 8.301079513791067e+19,
+        "unit": "kilogram"
+      },
+      "max_active_element_stock": {
+        "value": 1.57788e+20,
+        "unit": "kilogram"
+      },
+      "finished_output_cap": {
+        "value": 99999999999.99998,
+        "unit": "kilogram / second"
+      },
+      "minimum_lifetime_at_output_cap": {
+        "value": 26.304533658424806,
+        "unit": "year"
+      }
+    },
+    "relaxed_ore": {
+      "shade_mass_equivalent_complete": {
+        "value": 29.095867030626877,
+        "unit": "year"
+      },
+      "element_inventory_ready": {
+        "value": 72.98681006267424,
+        "unit": "year"
+      },
+      "commissioned": {
+        "value": 77.98681006267424,
+        "unit": "year"
+      },
+      "lifetime_margin": {
+        "value": 41.2318221138584,
+        "unit": "year"
+      },
+      "feasible": true,
+      "availability_adjusted_target": {
+        "value": 8.301079513791067e+19,
+        "unit": "kilogram"
+      },
+      "max_active_element_stock": {
+        "value": 4.73364e+20,
+        "unit": "kilogram"
+      },
+      "finished_output_cap": {
+        "value": 300000000000.0,
+        "unit": "kilogram / second"
+      },
+      "minimum_lifetime_at_output_cap": {
+        "value": 8.768177886141602,
+        "unit": "year"
+      }
+    }
+  },
+  "deployment_status": "BLOCKING OPEN: static support assumes the dry ceiling includes film, structure, vanes and controls. Hardware mass, ballast transfer, force transients and unloading after loss of recycled light are UNVERIFIED.",
+  "commissioning_scope": "Conditional stock accumulation and checkout dates. Flight commissioning is UNVERIFIED.",
+  "film_life_sensitivity_yr": {
+    "5": {
+      "tight_ore": {
+        "shade_mass_equivalent_complete": {
+          "value": 29.095867030626877,
+          "unit": "year"
+        },
+        "commissioned": null,
+        "lifetime_margin": {
+          "value": -21.304533658424806,
+          "unit": "year"
+        },
+        "feasible": false,
+        "availability_adjusted_target": {
+          "value": 8.301079513791067e+19,
+          "unit": "kilogram"
+        },
+        "max_active_element_stock": {
+          "value": 1.57788e+19,
+          "unit": "kilogram"
+        },
+        "finished_output_cap": {
+          "value": 99999999999.99998,
+          "unit": "kilogram / second"
+        },
+        "minimum_lifetime_at_output_cap": {
+          "value": 26.304533658424806,
+          "unit": "year"
+        }
+      },
+      "relaxed_ore": {
+        "shade_mass_equivalent_complete": {
+          "value": 29.095867030626877,
+          "unit": "year"
+        },
+        "commissioned": null,
+        "lifetime_margin": {
+          "value": -3.7681778861416024,
+          "unit": "year"
+        },
+        "feasible": false,
+        "availability_adjusted_target": {
+          "value": 8.301079513791067e+19,
+          "unit": "kilogram"
+        },
+        "max_active_element_stock": {
+          "value": 4.73364e+19,
+          "unit": "kilogram"
+        },
+        "finished_output_cap": {
+          "value": 300000000000.0,
+          "unit": "kilogram / second"
+        },
+        "minimum_lifetime_at_output_cap": {
+          "value": 8.768177886141602,
+          "unit": "year"
+        }
+      }
+    },
+    "15": {
+      "tight_ore": {
+        "shade_mass_equivalent_complete": {
+          "value": 29.095867030626877,
+          "unit": "year"
+        },
+        "commissioned": null,
+        "lifetime_margin": {
+          "value": -11.304533658424806,
+          "unit": "year"
+        },
+        "feasible": false,
+        "availability_adjusted_target": {
+          "value": 8.301079513791067e+19,
+          "unit": "kilogram"
+        },
+        "max_active_element_stock": {
+          "value": 4.73364e+19,
+          "unit": "kilogram"
+        },
+        "finished_output_cap": {
+          "value": 99999999999.99998,
+          "unit": "kilogram / second"
+        },
+        "minimum_lifetime_at_output_cap": {
+          "value": 26.304533658424806,
+          "unit": "year"
+        }
+      },
+      "relaxed_ore": {
+        "shade_mass_equivalent_complete": {
+          "value": 29.095867030626877,
+          "unit": "year"
+        },
+        "element_inventory_ready": {
+          "value": 73.02894078830994,
+          "unit": "year"
+        },
+        "commissioned": {
+          "value": 78.02894078830994,
+          "unit": "year"
+        },
+        "lifetime_margin": {
+          "value": 6.231822113858398,
+          "unit": "year"
+        },
+        "feasible": true,
+        "availability_adjusted_target": {
+          "value": 8.301079513791067e+19,
+          "unit": "kilogram"
+        },
+        "max_active_element_stock": {
+          "value": 1.420092e+20,
+          "unit": "kilogram"
+        },
+        "finished_output_cap": {
+          "value": 300000000000.0,
+          "unit": "kilogram / second"
+        },
+        "minimum_lifetime_at_output_cap": {
+          "value": 8.768177886141602,
+          "unit": "year"
+        }
+      }
+    },
+    "50": {
+      "tight_ore": {
+        "shade_mass_equivalent_complete": {
+          "value": 29.095867030626877,
+          "unit": "year"
+        },
+        "element_inventory_ready": {
+          "value": 87.8565044105087,
+          "unit": "year"
+        },
+        "commissioned": {
+          "value": 92.8565044105087,
+          "unit": "year"
+        },
+        "lifetime_margin": {
+          "value": 23.695466341575194,
+          "unit": "year"
+        },
+        "feasible": true,
+        "availability_adjusted_target": {
+          "value": 8.301079513791067e+19,
+          "unit": "kilogram"
+        },
+        "max_active_element_stock": {
+          "value": 1.57788e+20,
+          "unit": "kilogram"
+        },
+        "finished_output_cap": {
+          "value": 99999999999.99998,
+          "unit": "kilogram / second"
+        },
+        "minimum_lifetime_at_output_cap": {
+          "value": 26.304533658424806,
+          "unit": "year"
+        }
+      },
+      "relaxed_ore": {
+        "shade_mass_equivalent_complete": {
+          "value": 29.095867030626877,
+          "unit": "year"
+        },
+        "element_inventory_ready": {
+          "value": 72.98681006267424,
+          "unit": "year"
+        },
+        "commissioned": {
+          "value": 77.98681006267424,
+          "unit": "year"
+        },
+        "lifetime_margin": {
+          "value": 41.2318221138584,
+          "unit": "year"
+        },
+        "feasible": true,
+        "availability_adjusted_target": {
+          "value": 8.301079513791067e+19,
+          "unit": "kilogram"
+        },
+        "max_active_element_stock": {
+          "value": 4.73364e+20,
+          "unit": "kilogram"
+        },
+        "finished_output_cap": {
+          "value": 300000000000.0,
+          "unit": "kilogram / second"
+        },
+        "minimum_lifetime_at_output_cap": {
+          "value": 8.768177886141602,
+          "unit": "year"
+        }
+      }
+    },
+    "100": {
+      "tight_ore": {
+        "shade_mass_equivalent_complete": {
+          "value": 29.095867030626877,
+          "unit": "year"
+        },
+        "element_inventory_ready": {
+          "value": 87.85649921223401,
+          "unit": "year"
+        },
+        "commissioned": {
+          "value": 92.85649921223401,
+          "unit": "year"
+        },
+        "lifetime_margin": {
+          "value": 73.6954663415752,
+          "unit": "year"
+        },
+        "feasible": true,
+        "availability_adjusted_target": {
+          "value": 8.301079513791067e+19,
+          "unit": "kilogram"
+        },
+        "max_active_element_stock": {
+          "value": 3.15576e+20,
+          "unit": "kilogram"
+        },
+        "finished_output_cap": {
+          "value": 99999999999.99998,
+          "unit": "kilogram / second"
+        },
+        "minimum_lifetime_at_output_cap": {
+          "value": 26.304533658424806,
+          "unit": "year"
+        }
+      },
+      "relaxed_ore": {
+        "shade_mass_equivalent_complete": {
+          "value": 29.095867030626877,
+          "unit": "year"
+        },
+        "element_inventory_ready": {
+          "value": 72.98681006267424,
+          "unit": "year"
+        },
+        "commissioned": {
+          "value": 77.98681006267424,
+          "unit": "year"
+        },
+        "lifetime_margin": {
+          "value": 91.2318221138584,
+          "unit": "year"
+        },
+        "feasible": true,
+        "availability_adjusted_target": {
+          "value": 8.301079513791067e+19,
+          "unit": "kilogram"
+        },
+        "max_active_element_stock": {
+          "value": 9.46728e+20,
+          "unit": "kilogram"
+        },
+        "finished_output_cap": {
+          "value": 300000000000.0,
+          "unit": "kilogram / second"
+        },
+        "minimum_lifetime_at_output_cap": {
+          "value": 8.768177886141602,
+          "unit": "year"
+        }
+      }
+    }
+  },
+  "lifetime_status": "DESIGN REQUIREMENT (ASSUMPTION/UNVERIFIED). Static statite film durability needs qualification.",
+  "cap_finished_mass": {
+    "value": 7.886025538101513e+19,
+    "unit": "kilogram"
+  },
+  "shade_finished_mass": {
+    "value": 208011353551.62866,
+    "unit": "kilogram"
+  },
+  "assumed_lifetime": {
+    "value": 50.0,
+    "unit": "year"
+  },
+  "seed": {
+    "value": 100000.0,
+    "unit": "kilogram"
+  },
+  "throughput": {
+    "value": 0.5,
+    "unit": "1 / year"
+  },
+  "closure_fraction": 0.99,
+  "status": "ASSUMPTION: inherited speculative factory model; shade uses film-rate mass equivalents. Unconstrained build omits ore and import throughput caps."
+}

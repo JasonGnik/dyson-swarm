@@ -1,0 +1,433 @@
+assembly,sku,part,family,mass_kg,mercury_kg,earth_surface_delivery_kg
+early cell,M01-01,frame,Other industrial supply,520.0,520.0,0.0
+early cell,M01-02,two drums,Other industrial supply,560.0,560.0,0.0
+early cell,M01-03,four traction pods,Bearings and motion assemblies,496.0,0.0,496.0
+early cell,M01-04,hopper,Other industrial supply,244.0,244.0,0.0
+early cell,M01-05,drive controller battery,Bearings and motion assemblies,280.0,0.0,280.0
+early cell,M02-01,hopper and chassis,Other industrial supply,1350.0,1350.0,0.0
+early cell,M02-02,track shoes,Other industrial supply,390.0,390.0,0.0
+early cell,M02-03,drive and encoder,Bearings and motion assemblies,540.0,0.0,540.0
+early cell,M03-01,mill shell,Other industrial supply,940.0,940.0,0.0
+early cell,M03-02,replaceable jaw,Other industrial supply,720.0,720.0,0.0
+early cell,M03-03,crusher shaft,Other industrial supply,580.0,580.0,0.0
+early cell,M03-04,drive bearing and screen,Bearings and motion assemblies,520.0,0.0,520.0
+early cell,M04-01,duct,Other industrial supply,800.0,800.0,0.0
+early cell,M04-02,ceramic lining,Other industrial supply,200.0,200.0,0.0
+early cell,M04-03,load cell seals and drive,"Optics, sensors and gauges",260.0,0.0,260.0
+early cell,M05-01,retort,Other industrial supply,860.0,860.0,0.0
+early cell,M05-02,furnace casing,Other industrial supply,560.0,560.0,0.0
+early cell,M05-03,trap pair,Other industrial supply,300.0,300.0,0.0
+early cell,M05-04,lock drive and assay manifold,"Optics, sensors and gauges",580.0,0.0,580.0
+early cell,M06-01,hot liner,Other industrial supply,1700.0,1700.0,0.0
+early cell,M06-02,cold shell,Other industrial supply,1310.0,1310.0,0.0
+early cell,M06-03,electrode lid and inserts,Other industrial supply,780.0,0.0,780.0
+early cell,M06-04,insulation box,Other industrial supply,950.0,950.0,0.0
+early cell,M06-05,two cooled taps,Other industrial supply,680.0,680.0,0.0
+early cell,M06-06,base,Other industrial supply,980.0,980.0,0.0
+early cell,M07-01,bus,Other electronics and electrical,820.0,820.0,0.0
+early cell,M07-02,isolators,Other industrial supply,150.0,150.0,0.0
+early cell,M07-03,rectifier module,Other electronics and electrical,590.0,0.0,590.0
+early cell,M08-01,tundish,Other industrial supply,780.0,780.0,0.0
+early cell,M08-02,mold and rails,Other industrial supply,800.0,800.0,0.0
+early cell,M08-03,frame,Other industrial supply,440.0,440.0,0.0
+early cell,M08-04,actuator and tooling,Bearings and motion assemblies,340.0,0.0,340.0
+early cell,M09-01,trough,Other industrial supply,280.0,280.0,0.0
+early cell,M09-02,heater and drive,Bearings and motion assemblies,420.0,0.0,420.0
+early cell,M09-03,enclosure,Other industrial supply,540.0,540.0,0.0
+early cell,M09-04,pump and traps,Other industrial supply,380.0,0.0,380.0
+early cell,M09-05,bed,Other industrial supply,460.0,460.0,0.0
+early cell,M10-01,trap housings,Other industrial supply,400.0,400.0,0.0
+early cell,M10-02,filter ceramics,Other industrial supply,150.0,150.0,0.0
+early cell,M10-03,valve analysis and seals,Other industrial supply,250.0,0.0,250.0
+early cell,M11-01,two hollow work rolls,Other industrial supply,760.0,760.0,0.0
+early cell,M11-02,frame,Other industrial supply,640.0,640.0,0.0
+early cell,M11-03,feed die,Other industrial supply,360.0,360.0,0.0
+early cell,M11-04,gap gauge drive bearings,"Optics, sensors and gauges",340.0,0.0,340.0
+early cell,M12-01,ribbed shell and bed,Other industrial supply,1380.0,1380.0,0.0
+early cell,M12-02,six carrier rollers,Bearings and motion assemblies,312.0,312.0,0.0
+early cell,M12-03,platen,Other industrial supply,480.0,480.0,0.0
+early cell,M12-04,two deposition heads,PV junctions and process kits,620.0,0.0,620.0
+early cell,M12-05,tension and inspection,Other industrial supply,308.0,0.0,308.0
+early cell,M13-01,stage,Other industrial supply,520.0,520.0,0.0
+early cell,M13-02,optical bench,"Optics, sensors and gauges",240.0,240.0,0.0
+early cell,M13-03,aligner and masks,"Optics, sensors and gauges",480.0,0.0,480.0
+early cell,M14-01,bed,Other industrial supply,680.0,680.0,0.0
+early cell,M14-02,tools,Other industrial supply,490.0,490.0,0.0
+early cell,M14-03,actuation and gauges,"Optics, sensors and gauges",350.0,0.0,350.0
+early cell,M15-01,frame,Other industrial supply,400.0,400.0,0.0
+early cell,M15-02,hot trough,Other industrial supply,300.0,300.0,0.0
+early cell,M15-03,cutter and drive,Bearings and motion assemblies,340.0,0.0,340.0
+early cell,M16-01,pump casing,Other industrial supply,230.0,230.0,0.0
+early cell,M16-02,liners,Other industrial supply,90.0,90.0,0.0
+early cell,M16-03,pump and filters,Other industrial supply,180.0,0.0,180.0
+early cell,M17-01,table and enclosure,Other industrial supply,660.0,660.0,0.0
+early cell,M17-02,pick head,Other industrial supply,210.0,0.0,210.0
+early cell,M17-03,metrology optics,"Optics, sensors and gauges",170.0,0.0,170.0
+early cell,M17-04,fixtures,Other industrial supply,200.0,200.0,0.0
+early cell,M17-05,controller,Bearings and motion assemblies,120.0,0.0,120.0
+early cell,M18-01,gantry,Other industrial supply,960.0,960.0,0.0
+early cell,M18-02,rails and joints,Other industrial supply,520.0,520.0,0.0
+early cell,M18-03,servos and control,Bearings and motion assemblies,480.0,0.0,480.0
+early cell,M19-01,vessel,Other industrial supply,1100.0,1100.0,0.0
+early cell,M19-02,windows,Other industrial supply,210.0,210.0,0.0
+early cell,M19-03,pumps gauges and calibration,"Optics, sensors and gauges",450.0,0.0,450.0
+early cell,M20-01,folding jig,Other industrial supply,740.0,740.0,0.0
+early cell,M20-02,pads,Other industrial supply,170.0,170.0,0.0
+early cell,M20-03,positioners,Bearings and motion assemblies,250.0,0.0,250.0
+early cell,M21-01,table,Other industrial supply,360.0,360.0,0.0
+early cell,M21-02,optical blocks,"Optics, sensors and gauges",90.0,90.0,0.0
+early cell,M21-03,spectrometer and leak head,"Optics, sensors and gauges",310.0,0.0,310.0
+early cell,M22-01,silicon absorber strips,PV junctions and process kits,1600.0,0.0,1600.0
+early cell,M22-02,front glass,Other industrial supply,3600.0,3600.0,0.0
+early cell,M22-03,contact and dopant kit,PV junctions and process kits,800.0,0.0,800.0
+early cell,M22-04,two rib frames,Other industrial supply,2880.0,2880.0,0.0
+early cell,M22-05,gimbal drive,Bearings and motion assemblies,1440.0,0.0,1440.0
+early cell,M22-06,branch harness,Other industrial supply,720.0,720.0,0.0
+early cell,M23-01,housing and bus,Other electronics and electrical,960.0,960.0,0.0
+early cell,M23-02,isolation ceramics,Other industrial supply,280.0,280.0,0.0
+early cell,M23-03,inverter and protection,Other electronics and electrical,1000.0,0.0,1000.0
+early cell,M24-01,drawer,Other industrial supply,400.0,400.0,0.0
+early cell,M24-02,cells BMS and heaters,Other industrial supply,1520.0,0.0,1520.0
+early cell,M25-01,conductor,Other industrial supply,1150.0,1150.0,0.0
+early cell,M25-02,standoffs,Other industrial supply,350.0,350.0,0.0
+early cell,M25-03,disconnect and insulation,Other electronics and electrical,300.0,0.0,300.0
+early cell,M26-01,channel skin and frame,Other industrial supply,3960.0,3960.0,0.0
+early cell,M26-02,couplings,Other industrial supply,600.0,0.0,600.0
+early cell,M26-03,finish,Other industrial supply,160.0,160.0,0.0
+early cell,M27-01,channel skin and frame,Other industrial supply,2960.0,2960.0,0.0
+early cell,M27-02,couplings,Other industrial supply,400.0,0.0,400.0
+early cell,M27-03,finish,Other industrial supply,120.0,120.0,0.0
+early cell,M28-01,pressure shell,Other industrial supply,820.0,820.0,0.0
+early cell,M28-02,mounts,Other industrial supply,260.0,260.0,0.0
+early cell,M28-03,pump seals and coolant,Other industrial supply,600.0,0.0,600.0
+early cell,M29-01,baffle and pipes,Other industrial supply,1230.0,1230.0,0.0
+early cell,M29-02,ceramic feet,Other industrial supply,210.0,210.0,0.0
+early cell,M29-03,couplings and coating,Other industrial supply,180.0,0.0,180.0
+early cell,M30-01,bed ways and clamping,Other industrial supply,1560.0,1560.0,0.0
+early cell,M30-02,frame and carriage,Other industrial supply,820.0,820.0,0.0
+early cell,M30-03,precision spindle and control,Bearings and motion assemblies,940.0,0.0,940.0
+early cell,M31-01,rack,Other industrial supply,360.0,360.0,0.0
+early cell,M31-02,datum block,Other industrial supply,170.0,170.0,0.0
+early cell,M31-03,clock reference computer,"Compute packages, memory and boards",670.0,0.0,670.0
+early cell,M32-01,frame,Other industrial supply,990.0,990.0,0.0
+early cell,M32-02,process vessel,Other industrial supply,495.0,495.0,0.0
+early cell,M32-03,supplies,Other industrial supply,495.0,0.0,495.0
+early cell,M33-01,truss,Other industrial supply,2340.0,2340.0,0.0
+early cell,M33-02,cloth panels,Other industrial supply,840.0,840.0,0.0
+early cell,M33-03,anchors seals and foil,Other industrial supply,540.0,0.0,540.0
+early cell,M34-01,boom,Other industrial supply,1440.0,1440.0,0.0
+early cell,M34-02,joints tracks and base,Other industrial supply,1000.0,1000.0,0.0
+early cell,M34-03,drive hoist controls,Bearings and motion assemblies,860.0,0.0,860.0
+early cell,M35-01,mast,Other industrial supply,280.0,280.0,0.0
+early cell,M35-02,foot,Other industrial supply,580.0,580.0,0.0
+early cell,M35-03,survey head,"Optics, sensors and gauges",120.0,0.0,120.0
+early cell,M36-01,frame,Other industrial supply,2200.0,2200.0,0.0
+early cell,M36-02,deck,Other industrial supply,1140.0,1140.0,0.0
+early cell,M36-03,door rollers and seals,Bearings and motion assemblies,460.0,0.0,460.0
+early cell,M37-01,lift frame,Other industrial supply,2120.0,2120.0,0.0
+early cell,M37-02,hoist rails,Bearings and motion assemblies,1500.0,1500.0,0.0
+early cell,M37-03,drives brakes sensors,Bearings and motion assemblies,880.0,0.0,880.0
+early cell,M38-01,frame,Other industrial supply,1350.0,1350.0,0.0
+early cell,M38-02,ceramic feet,Other industrial supply,630.0,630.0,0.0
+early cell,M38-03,load cells and controls,"Optics, sensors and gauges",720.0,0.0,720.0
+early cell,M39-01,fixtures,Other industrial supply,1960.0,1960.0,0.0
+early cell,M39-02,tool blanks,Other industrial supply,980.0,980.0,0.0
+early cell,M39-03,initial service stores,Other industrial supply,1960.0,0.0,1960.0
+early cell,M40-01,shell,Other industrial supply,360.0,360.0,0.0
+early cell,M40-02,feet,Other industrial supply,95.0,95.0,0.0
+early cell,M40-03,blanket isolation valves and loop,Other industrial supply,245.0,0.0,245.0
+mature cell,M01-01,frame,Other industrial supply,520.0,520.0,0.0
+mature cell,M01-02,two drums,Other industrial supply,560.0,560.0,0.0
+mature cell,M01-03,four traction pods,Bearings and motion assemblies,496.0,158.72000000000003,337.28
+mature cell,M01-04,hopper,Other industrial supply,244.0,244.0,0.0
+mature cell,M01-05,drive controller battery,Bearings and motion assemblies,280.0,0.0,280.0
+mature cell,M02-01,hopper and chassis,Other industrial supply,1350.0,1350.0,0.0
+mature cell,M02-02,track shoes,Other industrial supply,390.0,390.0,0.0
+mature cell,M02-03,drive and encoder,Bearings and motion assemblies,540.0,0.0,540.0
+mature cell,M03-01,mill shell,Other industrial supply,940.0,940.0,0.0
+mature cell,M03-02,replaceable jaw,Other industrial supply,720.0,720.0,0.0
+mature cell,M03-03,crusher shaft,Other industrial supply,580.0,580.0,0.0
+mature cell,M03-04,drive bearing and screen,Bearings and motion assemblies,520.0,208.0,312.0
+mature cell,M04-01,duct,Other industrial supply,800.0,800.0,0.0
+mature cell,M04-02,ceramic lining,Other industrial supply,200.0,200.0,0.0
+mature cell,M04-03,load cell seals and drive,"Optics, sensors and gauges",260.0,0.0,260.0
+mature cell,M05-01,retort,Other industrial supply,860.0,860.0,0.0
+mature cell,M05-02,furnace casing,Other industrial supply,560.0,560.0,0.0
+mature cell,M05-03,trap pair,Other industrial supply,300.0,300.0,0.0
+mature cell,M05-04,lock drive and assay manifold,"Optics, sensors and gauges",580.0,145.0,435.0
+mature cell,M06-01,hot liner,Other industrial supply,1700.0,1700.0,0.0
+mature cell,M06-02,cold shell,Other industrial supply,1310.0,1310.0,0.0
+mature cell,M06-03,electrode lid and inserts,Other industrial supply,780.0,351.0,429.0
+mature cell,M06-04,insulation box,Other industrial supply,950.0,950.0,0.0
+mature cell,M06-05,two cooled taps,Other industrial supply,680.0,680.0,0.0
+mature cell,M06-06,base,Other industrial supply,980.0,980.0,0.0
+mature cell,M07-01,bus,Other electronics and electrical,820.0,820.0,0.0
+mature cell,M07-02,isolators,Other industrial supply,150.0,150.0,0.0
+mature cell,M07-03,rectifier module,Other electronics and electrical,590.0,0.0,590.0
+mature cell,M08-01,tundish,Other industrial supply,780.0,780.0,0.0
+mature cell,M08-02,mold and rails,Other industrial supply,800.0,800.0,0.0
+mature cell,M08-03,frame,Other industrial supply,440.0,440.0,0.0
+mature cell,M08-04,actuator and tooling,Bearings and motion assemblies,340.0,112.19999999999999,227.8
+mature cell,M09-01,trough,Other industrial supply,280.0,280.0,0.0
+mature cell,M09-02,heater and drive,Bearings and motion assemblies,420.0,0.0,420.0
+mature cell,M09-03,enclosure,Other industrial supply,540.0,540.0,0.0
+mature cell,M09-04,pump and traps,Other industrial supply,380.0,83.60000000000002,296.4
+mature cell,M09-05,bed,Other industrial supply,460.0,460.0,0.0
+mature cell,M10-01,trap housings,Other industrial supply,400.0,400.0,0.0
+mature cell,M10-02,filter ceramics,Other industrial supply,150.0,150.0,0.0
+mature cell,M10-03,valve analysis and seals,Other industrial supply,250.0,0.0,250.0
+mature cell,M11-01,two hollow work rolls,Other industrial supply,760.0,760.0,0.0
+mature cell,M11-02,frame,Other industrial supply,640.0,640.0,0.0
+mature cell,M11-03,feed die,Other industrial supply,360.0,360.0,0.0
+mature cell,M11-04,gap gauge drive bearings,"Optics, sensors and gauges",340.0,85.0,255.0
+mature cell,M12-01,ribbed shell and bed,Other industrial supply,1380.0,1380.0,0.0
+mature cell,M12-02,six carrier rollers,Bearings and motion assemblies,312.0,312.0,0.0
+mature cell,M12-03,platen,Other industrial supply,480.0,480.0,0.0
+mature cell,M12-04,two deposition heads,PV junctions and process kits,620.0,0.0,620.0
+mature cell,M12-05,tension and inspection,Other industrial supply,308.0,0.0,308.0
+mature cell,M13-01,stage,Other industrial supply,520.0,520.0,0.0
+mature cell,M13-02,optical bench,"Optics, sensors and gauges",240.0,240.0,0.0
+mature cell,M13-03,aligner and masks,"Optics, sensors and gauges",480.0,0.0,480.0
+mature cell,M14-01,bed,Other industrial supply,680.0,680.0,0.0
+mature cell,M14-02,tools,Other industrial supply,490.0,490.0,0.0
+mature cell,M14-03,actuation and gauges,"Optics, sensors and gauges",350.0,70.0,280.0
+mature cell,M15-01,frame,Other industrial supply,400.0,400.0,0.0
+mature cell,M15-02,hot trough,Other industrial supply,300.0,300.0,0.0
+mature cell,M15-03,cutter and drive,Bearings and motion assemblies,340.0,74.80000000000001,265.2
+mature cell,M16-01,pump casing,Other industrial supply,230.0,230.0,0.0
+mature cell,M16-02,liners,Other industrial supply,90.0,90.0,0.0
+mature cell,M16-03,pump and filters,Other industrial supply,180.0,0.0,180.0
+mature cell,M17-01,table and enclosure,Other industrial supply,660.0,660.0,0.0
+mature cell,M17-02,pick head,Other industrial supply,210.0,0.0,210.0
+mature cell,M17-03,metrology optics,"Optics, sensors and gauges",170.0,0.0,170.0
+mature cell,M17-04,fixtures,Other industrial supply,200.0,200.0,0.0
+mature cell,M17-05,controller,Bearings and motion assemblies,120.0,0.0,120.0
+mature cell,M18-01,gantry,Other industrial supply,960.0,960.0,0.0
+mature cell,M18-02,rails and joints,Other industrial supply,520.0,520.0,0.0
+mature cell,M18-03,servos and control,Bearings and motion assemblies,480.0,96.0,384.0
+mature cell,M19-01,vessel,Other industrial supply,1100.0,1100.0,0.0
+mature cell,M19-02,windows,Other industrial supply,210.0,210.0,0.0
+mature cell,M19-03,pumps gauges and calibration,"Optics, sensors and gauges",450.0,0.0,450.0
+mature cell,M20-01,folding jig,Other industrial supply,740.0,740.0,0.0
+mature cell,M20-02,pads,Other industrial supply,170.0,170.0,0.0
+mature cell,M20-03,positioners,Bearings and motion assemblies,250.0,0.0,250.0
+mature cell,M21-01,table,Other industrial supply,360.0,360.0,0.0
+mature cell,M21-02,optical blocks,"Optics, sensors and gauges",90.0,90.0,0.0
+mature cell,M21-03,spectrometer and leak head,"Optics, sensors and gauges",310.0,0.0,310.0
+mature cell,M22-01,silicon absorber strips,PV junctions and process kits,1600.0,0.0,1600.0
+mature cell,M22-02,front glass,Other industrial supply,3600.0,3600.0,0.0
+mature cell,M22-03,contact and dopant kit,PV junctions and process kits,800.0,0.0,800.0
+mature cell,M22-04,two rib frames,Other industrial supply,2880.0,2880.0,0.0
+mature cell,M22-05,gimbal drive,Bearings and motion assemblies,1440.0,0.0,1440.0
+mature cell,M22-06,branch harness,Other industrial supply,720.0,720.0,0.0
+mature cell,M23-01,housing and bus,Other electronics and electrical,960.0,960.0,0.0
+mature cell,M23-02,isolation ceramics,Other industrial supply,280.0,280.0,0.0
+mature cell,M23-03,inverter and protection,Other electronics and electrical,1000.0,0.0,1000.0
+mature cell,M24-01,drawer,Other industrial supply,400.0,400.0,0.0
+mature cell,M24-02,cells BMS and heaters,Other industrial supply,1520.0,0.0,1520.0
+mature cell,M25-01,conductor,Other industrial supply,1150.0,1150.0,0.0
+mature cell,M25-02,standoffs,Other industrial supply,350.0,350.0,0.0
+mature cell,M25-03,disconnect and insulation,Other electronics and electrical,300.0,0.0,300.0
+mature cell,M26-01,channel skin and frame,Other industrial supply,3960.0,3960.0,0.0
+mature cell,M26-02,couplings,Other industrial supply,600.0,0.0,600.0
+mature cell,M26-03,finish,Other industrial supply,160.0,160.0,0.0
+mature cell,M27-01,channel skin and frame,Other industrial supply,2960.0,2960.0,0.0
+mature cell,M27-02,couplings,Other industrial supply,400.0,0.0,400.0
+mature cell,M27-03,finish,Other industrial supply,120.0,120.0,0.0
+mature cell,M28-01,pressure shell,Other industrial supply,820.0,820.0,0.0
+mature cell,M28-02,mounts,Other industrial supply,260.0,260.0,0.0
+mature cell,M28-03,pump seals and coolant,Other industrial supply,600.0,0.0,600.0
+mature cell,M29-01,baffle and pipes,Other industrial supply,1230.0,1230.0,0.0
+mature cell,M29-02,ceramic feet,Other industrial supply,210.0,210.0,0.0
+mature cell,M29-03,couplings and coating,Other industrial supply,180.0,0.0,180.0
+mature cell,M30-01,bed ways and clamping,Other industrial supply,1560.0,1560.0,0.0
+mature cell,M30-02,frame and carriage,Other industrial supply,820.0,820.0,0.0
+mature cell,M30-03,precision spindle and control,Bearings and motion assemblies,940.0,0.0,940.0
+mature cell,M31-01,rack,Other industrial supply,360.0,360.0,0.0
+mature cell,M31-02,datum block,Other industrial supply,170.0,170.0,0.0
+mature cell,M31-03,clock reference computer,"Compute packages, memory and boards",670.0,0.0,670.0
+mature cell,M32-01,frame,Other industrial supply,990.0,990.0,0.0
+mature cell,M32-02,process vessel,Other industrial supply,495.0,495.0,0.0
+mature cell,M32-03,supplies,Other industrial supply,495.0,0.0,495.0
+mature cell,M33-01,truss,Other industrial supply,2340.0,2340.0,0.0
+mature cell,M33-02,cloth panels,Other industrial supply,840.0,840.0,0.0
+mature cell,M33-03,anchors seals and foil,Other industrial supply,540.0,0.0,540.0
+mature cell,M34-01,boom,Other industrial supply,1440.0,1440.0,0.0
+mature cell,M34-02,joints tracks and base,Other industrial supply,1000.0,1000.0,0.0
+mature cell,M34-03,drive hoist controls,Bearings and motion assemblies,860.0,0.0,860.0
+mature cell,M35-01,mast,Other industrial supply,280.0,280.0,0.0
+mature cell,M35-02,foot,Other industrial supply,580.0,580.0,0.0
+mature cell,M35-03,survey head,"Optics, sensors and gauges",120.0,0.0,120.0
+mature cell,M36-01,frame,Other industrial supply,2200.0,2200.0,0.0
+mature cell,M36-02,deck,Other industrial supply,1140.0,1140.0,0.0
+mature cell,M36-03,door rollers and seals,Bearings and motion assemblies,460.0,0.0,460.0
+mature cell,M37-01,lift frame,Other industrial supply,2120.0,2120.0,0.0
+mature cell,M37-02,hoist rails,Bearings and motion assemblies,1500.0,1500.0,0.0
+mature cell,M37-03,drives brakes sensors,Bearings and motion assemblies,880.0,0.0,880.0
+mature cell,M38-01,frame,Other industrial supply,1350.0,1350.0,0.0
+mature cell,M38-02,ceramic feet,Other industrial supply,630.0,630.0,0.0
+mature cell,M38-03,load cells and controls,"Optics, sensors and gauges",720.0,0.0,720.0
+mature cell,M39-01,fixtures,Other industrial supply,1960.0,1960.0,0.0
+mature cell,M39-02,tool blanks,Other industrial supply,980.0,980.0,0.0
+mature cell,M39-03,initial service stores,Other industrial supply,1960.0,0.0,1960.0
+mature cell,M40-01,shell,Other industrial supply,360.0,360.0,0.0
+mature cell,M40-02,feet,Other industrial supply,95.0,95.0,0.0
+mature cell,M40-03,blanket isolation valves and loop,Other industrial supply,245.0,0.0,245.0
+support group,S01,precision grinder and tracer,Bearings and motion assemblies,8000,6240.0,1759.9999999999998
+support group,S02,vacuum refining and sheet line,Other industrial supply,12000,9600.0,2399.9999999999995
+support group,S03,"anneal, contact and inspection line",Other industrial supply,8000,5760.0,2240.0
+support group,S04,assay benches and controls,"Optics, sensors and gauges",2000,600.0,1400.0
+support group,S05,solar rack,PV junctions and process kits,8000,5760.0,2240.0000000000005
+support group,S06,shielded cooling panel,Other industrial supply,8000,7200.0,799.9999999999998
+support group,S07,pump and shade station,Other industrial supply,4000,2800.0,1200.0000000000002
+support group,S08,bus isolation and power equipment,Other electronics and electrical,4000,2520.0,1480.0
+support group,S09,covered receiving and inspection bay,Other industrial supply,12000,11160.0,839.9999999999994
+support group,S10,cargo handling and metrology cart,"Optics, sensors and gauges",8000,6160.0,1839.9999999999998
+support group,S11,return-goods and critical spares store,Other industrial supply,6000,5340.0,659.9999999999999
+support group,S12,utility trenches and powered connectors,Other electronics and electrical,6000,4980.0,1020.0000000000002
+support group,S13,maintenance gantry,Other industrial supply,7000,5950.0,1050.0000000000002
+support group,S14,structural supports and service stock,Other industrial supply,7000,6580.0,420.0000000000004
+shipment age 0,generator,Diced active cells,PV junctions and process kits,80.52480000000001,0.0,80.52480000000001
+shipment age 0,generator,Segmented cover slips,Other industrial supply,72.9316,72.78573680000001,0.1458632
+shipment age 0,generator,Blanket carrier,Other industrial supply,53.59375,53.29375,0.3
+shipment age 0,generator,Cell bond pads,Other industrial supply,15.0,14.62,0.38
+shipment age 0,generator,Rear dielectric emitter,Other industrial supply,11.625,11.3925,0.2325
+shipment age 0,generator,Serpentine traces,Other industrial supply,9.057484800000003,9.047484800000003,0.01
+shipment age 0,generator,Bypass dies with bonds,Other industrial supply,3.6,2.3,1.3
+shipment age 0,generator,String blocking and fuse,Other industrial supply,0.45,0.27,0.18
+shipment age 0,generator,Cassette strain relief and latch,Other industrial supply,12.35,12.112499999999999,0.23750000000000002
+shipment age 0,generator,Fold hinge tapes,Other industrial supply,3.0,2.8,0.2
+shipment age 0,generator,Wing longitudinal tube segments,Other industrial supply,151.45995174074827,151.14082624572248,0.31912549502577414
+shipment age 0,generator,Deployable battens,Other industrial supply,27.12122702502357,27.06408271129183,0.0571443137317369
+shipment age 0,generator,Keyed sleeve and captive pin,Other industrial supply,9.152,8.975999999999999,0.176
+shipment age 0,generator,Perimeter tension cable,Other industrial supply,14.335087278330226,14.059412522977722,0.27567475535250435
+shipment age 0,generator,Cross ties,Other industrial supply,1.4580000000000002,1.4549280000000002,0.003072
+shipment age 0,generator,Spring takeup and load cell,"Optics, sensors and gauges",5.6,0.0,5.6
+shipment age 0,generator,Wing root gimbal and bearing,Bearings and motion assemblies,22.0,0.0,22.0
+shipment age 0,generator,Cant motor encoder and fail-feather spring,Other industrial supply,11.04,0.0,11.04
+shipment age 0,generator,Deployment drums brakes and ratchets,Other industrial supply,14.4,14.3712,0.028800000000000003
+shipment age 0,generator,Hub yoke and panel frames,Other industrial supply,34,33.932,0.068
+shipment age 0,generator,Grapple sockets and mating guides,Other industrial supply,4.784000000000001,4.692000000000001,0.09200000000000001
+shipment age 0,generator,Cassette edge jumper plug,Other industrial supply,3.6999999999999997,3.5199999999999996,0.18
+shipment age 0,generator,Tether points guide saddles fasteners,Other industrial supply,9.36,9.18,0.18
+shipment age 0,generator,Wing quadrant MPPT power stages,Other electronics and electrical,50.0,45.4,4.6
+shipment age 0,generator,MPPT cold spreaders,Other industrial supply,47.519999999999996,47.42496,0.09504
+shipment age 0,generator,MPPT radiating fins,Other industrial supply,75.6,75.44879999999999,0.1512
+shipment age 0,generator,MPPT laminated graphite spreader,Other industrial supply,324.0,323.6,0.4
+shipment age 0,generator,Local cassette tap pair,Other industrial supply,15.120000000000001,15.089760000000002,0.030240000000000003
+shipment age 0,generator,Wing HV trunk pair,Other industrial supply,17.172,17.137656,0.034344
+shipment age 0,generator,Trunk and tap insulation,Other industrial supply,10.2,9.774999999999999,0.42500000000000004
+shipment age 0,generator,1 kV rail isolators and bus bars,Other electronics and electrical,9.3,8.4,0.9
+shipment age 0,generator,Flight and power supervision computer,"Compute packages, memory and boards",2.8499999999999996,0.0,2.8499999999999996
+shipment age 0,generator,Star tracker and baffle,"Optics, sensors and gauges",1.7,0.0,1.7
+shipment age 0,generator,Sun head,"Optics, sensors and gauges",0.304,0.0,0.304
+shipment age 0,generator,IMU and holdover clock,"Optics, sensors and gauges",0.58,0.0,0.58
+shipment age 0,generator,Crosslink transceiver with shutter,Other industrial supply,2.8,0.0,2.8
+shipment age 0,generator,Wheel motor and rotor,Other industrial supply,7.589999999999999,7.292999999999999,0.297
+shipment age 0,generator,Variable reflectance trim patches,Other industrial supply,1.5552,0.2591999999999999,1.296
+shipment age 0,generator,Battery modules,Other electronics and electrical,20.0,0.0,20.0
+shipment age 0,generator,Isolated battery boost and 48 V rails,Other electronics and electrical,3.6,2.88,0.72
+shipment age 0,generator,Local harness telemetry and heater straps,Other industrial supply,2.592,2.484,0.10800000000000001
+shipment age 0,generator,Bus thermal shield and emitter,Other electronics and electrical,14,13.972,0.028
+shipment age 0,generator,Vane reflective foil,Other industrial supply,2.3327999999999998,2.3281343999999997,0.0046656
+shipment age 0,generator,Vane rear oxide emitter and optical overcoat,"Optics, sensors and gauges",1.05408,1.05197184,0.00210816
+shipment age 0,generator,Vane edge rails,Other industrial supply,4.812517821439903,4.802892785797024,0.009625035642879807
+shipment age 0,generator,Vane radial battens,Other industrial supply,3.151968454478657,3.1456645175696996,0.006303936908957314
+shipment age 0,generator,Vane outrigger and telescoping sleeve,Other industrial supply,13.44,13.41312,0.02688
+shipment age 0,generator,Vane root azimuth and elevation set,"Optics, sensors and gauges",11.5,11.05,0.44999999999999996
+shipment age 0,generator,Vane tip driver and sun-angle resolver,Bearings and motion assemblies,1.6,1.1800000000000002,0.42
+shipment age 0,generator,Vane feed and telemetry loom,Other industrial supply,2.592,2.484,0.10800000000000001
+shipment age 0,generator,Vane folding latches and cleats,Other industrial supply,2.184,2.1420000000000003,0.042
+shipment age 0,generator,Mg propulsion head,Other industrial supply,9.0,7.4,1.6
+shipment age 0,generator,Dry electron emitter insert,Other industrial supply,0.592,0.0,0.592
+shipment age 0,generator,Solid feed cartridge housing,Other industrial supply,5.2,5.0,0.2
+shipment age 0,generator,Magnesium feedstock,Other industrial supply,64.0,64.0,0
+shipment age 0,generator,Heater shutter and feed drive,Bearings and motion assemblies,2.3,1.9499999999999997,0.35
+shipment age 0,generator,Power processor and isolation,Other electronics and electrical,5.6,4.199999999999999,1.4
+shipment age 0,generator,Pod balancing gimbal,Bearings and motion assemblies,5.06,4.861999999999999,0.198
+shipment age 0,generator,Axial telescoping pod mast,Other industrial supply,8.4,8.3832,0.016800000000000002
+shipment age 0,generator,Propulsion HV feeder pair,Other industrial supply,0.13392,0.12392000000000002,0.01
+shipment age 0,generator,Propulsion isolation jacket and shield,Other industrial supply,0.432,0.414,0.018
+shipment age 0,generator,Pod radiator petals,Other industrial supply,27.0,26.946,0.054
+shipment age 0,generator,Pod solid spreader straps,Other industrial supply,17.496,17.445999999999998,0.05
+shipment age 0,generator,Pod radiator coating and root clamps,Other industrial supply,1.28,1.2544,0.0256
+shipment age 0,generator,Sealed Ti water heat pipe and wick,Other industrial supply,2.16,0.0,2.16
+shipment age 0,generator,Water charge in heat pipes,Other industrial supply,0.32,0.0,0.32
+shipment age 0,compute host,Radiating tile faceplate,Other industrial supply,505.44000000000005,480.168,25.272000000000027
+shipment age 0,compute host,Emitter finish and dielectric,Other industrial supply,11.7,0.0,11.7
+shipment age 0,compute host,Tile ribs and keyed clips,Other industrial supply,34.32,32.604,1.7160000000000015
+shipment age 0,compute host,Solid TIM and copper spreader,Other industrial supply,91.8528,0.0,91.8528
+shipment age 0,compute host,Compute package,"Compute packages, memory and boards",47.923199999999994,0.0,47.923199999999994
+shipment age 0,compute host,Card SRAM local POL and board,"Compute packages, memory and boards",144.768,0.0,144.768
+shipment age 0,compute host,Leaf backbone segments,Other industrial supply,29.4,0.0,29.4
+shipment age 0,compute host,Leaf root hinge and service actuator,Bearings and motion assemblies,11.2,0.0,11.2
+shipment age 0,compute host,Regulated 1 kV to 48 V converter,Other industrial supply,52.0,0.0,52.0
+shipment age 0,compute host,Converter dry radiator fins,Other industrial supply,25.92,24.624000000000002,1.2960000000000012
+shipment age 0,compute host,Endpoint graphite spreader,Other industrial supply,28.8,0.0,28.8
+shipment age 0,compute host,Root to endpoint conductor,Other industrial supply,2.592,2.4624,0.12960000000000013
+shipment age 0,compute host,Leaf distribution trunk conductors,Other industrial supply,63.504,60.328799999999994,3.175200000000003
+shipment age 0,compute host,Tile 48 V feeds and fuses,Other industrial supply,22.3392,0.0,22.3392
+shipment age 0,compute host,Rack protected disconnect,Other electronics and electrical,9.6,0.0,9.6
+shipment age 0,compute host,Hub to leaf harness insulation,Other industrial supply,2.2,0.0,2.2
+shipment age 0,compute host,Data switch and optical connector,"Optics, sensors and gauges",3.6,0.0,3.6
+shipment age 0,compute host,Leaf shielding and service ties,Other industrial supply,9.203999999999999,8.743799999999998,0.46020000000000033
+shipment age 0,transport,stage_dry_kg,Other industrial supply,880.2098623268005,440.10493116340024,440.10493116340024
+shipment age 0,transport,packaging_kg,Other industrial supply,412.6043200000001,371.3438880000001,41.26043200000001
+shipment age 0,transport,cruise_propellant_kg,Other industrial supply,2701.3990821786697,2701.3990821786697,0.0
+shipment age 8,generator,Flight and power supervision computer,"Compute packages, memory and boards",2.8499999999999996,0.0,2.8499999999999996
+shipment age 8,generator,IMU and holdover clock,"Optics, sensors and gauges",0.58,0.0,0.58
+shipment age 8,generator,Variable reflectance trim patches,Other industrial supply,1.5552,0.2591999999999999,1.296
+shipment age 8,generator,Battery modules,Other electronics and electrical,20.0,0.0,20.0
+shipment age 8,generator,Isolated battery boost and 48 V rails,Other electronics and electrical,3.6,2.88,0.72
+shipment age 8,generator,Local harness telemetry and heater straps,Other industrial supply,2.592,2.484,0.10800000000000001
+shipment age 8,compute host,Solid TIM and copper spreader,Other industrial supply,91.8528,0.0,91.8528
+shipment age 8,compute host,Compute package,"Compute packages, memory and boards",47.923199999999994,0.0,47.923199999999994
+shipment age 8,compute host,Card SRAM local POL and board,"Compute packages, memory and boards",144.768,0.0,144.768
+shipment age 8,compute host,Data switch and optical connector,"Optics, sensors and gauges",3.6,0.0,3.6
+shipment age 8,transport,stage_dry_kg,Other industrial supply,114.02279183010542,57.01139591505271,57.01139591505271
+shipment age 8,transport,packaging_kg,Other industrial supply,53.44895405193161,48.104058646738444,5.344895405193161
+shipment age 8,transport,cruise_propellant_kg,Other industrial supply,349.9404839466972,349.9404839466972,0.0
+shipment age 10,generator,Diced active cells,PV junctions and process kits,80.52480000000001,0.0,80.52480000000001
+shipment age 10,generator,Segmented cover slips,Other industrial supply,72.9316,72.78573680000001,0.1458632
+shipment age 10,generator,Blanket carrier,Other industrial supply,53.59375,53.29375,0.3
+shipment age 10,generator,Cell bond pads,Other industrial supply,15.0,14.62,0.38
+shipment age 10,generator,Rear dielectric emitter,Other industrial supply,11.625,11.3925,0.2325
+shipment age 10,generator,Serpentine traces,Other industrial supply,9.057484800000003,9.047484800000003,0.01
+shipment age 10,generator,Bypass dies with bonds,Other industrial supply,3.6,2.3,1.3
+shipment age 10,generator,String blocking and fuse,Other industrial supply,0.45,0.27,0.18
+shipment age 10,generator,Cassette strain relief and latch,Other industrial supply,12.35,12.112499999999999,0.23750000000000002
+shipment age 10,generator,Fold hinge tapes,Other industrial supply,3.0,2.8,0.2
+shipment age 10,generator,Cant motor encoder and fail-feather spring,Other industrial supply,11.04,0.0,11.04
+shipment age 10,generator,Wing quadrant MPPT power stages,Other electronics and electrical,50.0,45.4,4.6
+shipment age 10,generator,1 kV rail isolators and bus bars,Other electronics and electrical,9.3,8.4,0.9
+shipment age 10,generator,Star tracker and baffle,"Optics, sensors and gauges",1.7,0.0,1.7
+shipment age 10,generator,Sun head,"Optics, sensors and gauges",0.304,0.0,0.304
+shipment age 10,generator,Crosslink transceiver with shutter,Other industrial supply,2.8,0.0,2.8
+shipment age 10,generator,Wheel motor and rotor,Other industrial supply,7.589999999999999,7.292999999999999,0.297
+shipment age 10,generator,Vane root azimuth and elevation set,"Optics, sensors and gauges",11.5,11.05,0.44999999999999996
+shipment age 10,generator,Vane tip driver and sun-angle resolver,Bearings and motion assemblies,1.6,1.1800000000000002,0.42
+shipment age 10,generator,Mg propulsion head,Other industrial supply,9.0,7.4,1.6
+shipment age 10,generator,Dry electron emitter insert,Other industrial supply,0.592,0.0,0.592
+shipment age 10,generator,Solid feed cartridge housing,Other industrial supply,5.2,5.0,0.2
+shipment age 10,generator,Heater shutter and feed drive,Bearings and motion assemblies,2.3,1.9499999999999997,0.35
+shipment age 10,generator,Power processor and isolation,Other electronics and electrical,5.6,4.199999999999999,1.4
+shipment age 10,generator,Pod balancing gimbal,Bearings and motion assemblies,5.06,4.861999999999999,0.198
+shipment age 10,compute host,Leaf root hinge and service actuator,Bearings and motion assemblies,11.2,0.0,11.2
+shipment age 10,compute host,Regulated 1 kV to 48 V converter,Other industrial supply,52.0,0.0,52.0
+shipment age 10,compute host,Rack protected disconnect,Other electronics and electrical,9.6,0.0,9.6
+shipment age 10,transport,stage_dry_kg,Other industrial supply,163.727227775746,81.863613887873,81.863613887873
+shipment age 10,transport,packaging_kg,Other industrial supply,76.74824422362065,69.07341980125858,7.6748244223620645
+shipment age 10,transport,cruise_propellant_kg,Other industrial supply,502.48537510347256,502.48537510347256,0.0
+shipment age 16,generator,Flight and power supervision computer,"Compute packages, memory and boards",2.8499999999999996,0.0,2.8499999999999996
+shipment age 16,generator,IMU and holdover clock,"Optics, sensors and gauges",0.58,0.0,0.58
+shipment age 16,generator,Variable reflectance trim patches,Other industrial supply,1.5552,0.2591999999999999,1.296
+shipment age 16,generator,Battery modules,Other electronics and electrical,20.0,0.0,20.0
+shipment age 16,generator,Isolated battery boost and 48 V rails,Other electronics and electrical,3.6,2.88,0.72
+shipment age 16,generator,Local harness telemetry and heater straps,Other industrial supply,2.592,2.484,0.10800000000000001
+shipment age 16,compute host,Solid TIM and copper spreader,Other industrial supply,91.8528,0.0,91.8528
+shipment age 16,compute host,Compute package,"Compute packages, memory and boards",47.923199999999994,0.0,47.923199999999994
+shipment age 16,compute host,Card SRAM local POL and board,"Compute packages, memory and boards",144.768,0.0,144.768
+shipment age 16,compute host,Data switch and optical connector,"Optics, sensors and gauges",3.6,0.0,3.6
+shipment age 16,transport,stage_dry_kg,Other industrial supply,114.02279183010542,57.01139591505271,57.01139591505271
+shipment age 16,transport,packaging_kg,Other industrial supply,53.44895405193161,48.104058646738444,5.344895405193161
+shipment age 16,transport,cruise_propellant_kg,Other industrial supply,349.9404839466972,349.9404839466972,0.0

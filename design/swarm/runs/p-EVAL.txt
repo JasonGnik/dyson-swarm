@@ -1,0 +1,12 @@
+
+NOTE: you are NOT a designer - ignore the designer deliverables list in the common text. TASK EVAL - AUTOMATED EVALS for the whole swarm program, dir swarm/evals/ (write only there + STATUS.md). Read-only: every subsystem dir. Do not edit their calcs; report bugs in results.md "Bugs found" with suggested fixes and the owning subsystem.
+Build swarm/evals/run_evals.py (+ pytest test_*.py) producing results.md (table PASS/FAIL/WARN/KNOWN_LIMIT with numbers + sources, summary counts per subsystem) and results.json. Checks:
+ - Units/reproducibility: every quantity in */out/*.json reparses with pint with right dimensions; re-run each subsystem's calcs and confirm outputs reproduce.
+ - Collector: energy balance (absorbed = electric + waste heat + reflected; electric = beamed + hotel + losses; nothing >100%); independent Stefan-Boltzmann temperatures of PV/radiator/electronics at baseline radius vs material limits; mass budget sums (parts list == subsystem totals == element mass); specific power; beta / statite or Kepler orbit; REBOUND(+reboundx radiation pressure if relevant) 100-yr integration of one element with Mercury/Venus/Earth/Jupiter perturbers: drift vs the station-keeping dv budget.
+ - Beaming: independent diffraction/Goubau recomputation for every link, aperture products, receiver flux & temperature, end-to-end efficiency chain, Earth beam safety limits, 200 MHz coronal aperture.
+ - Moon & Mercury: ISRU energy per kg vs thermodynamic minimum (Gibbs energies of oxide reduction - cite), plant mass per throughput sanity, mass driver energy 0.5 v^2/eta and length v^2/(2a), coil power, launch cadence vs output, doubling-time math, heat rejection areas, Mercury mass fraction recomputed; scarce elements.
+ - Logistics: rocket-equation checks of every leg (delta-v, Isp, propellant), Starship tanker counts, transfer times vs Hohmann/known missions, timeline monotonic & consistent with subsystem rates.
+ - Architecture/engine interface: intercept fraction from ring geometry, shading, conjunction rates, power delivered vs requirement, Shkadov thrust change sign.
+ - Cross-subsystem consistency: element mass/power/materials identical across collector, mercury, bom, architecture; growth curves consistent; BOM totals == sum of subsystem masses.
+ - Literature: every literature number has a URL; flag missing.
+Iterate until the harness is correct (a FAIL must reflect the design, not a harness bug). Must be re-runnable: `python evals/run_evals.py`.

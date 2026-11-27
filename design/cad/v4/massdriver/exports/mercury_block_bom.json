@@ -1,0 +1,122 @@
+{
+  "name": "mercury_block",
+  "role": "One BLK1 utility block. Individual item envelopes on assumed local grade. Capital 276 t/block per owner; exclusive of site preparation and external services.",
+  "materials_density_assumptions_kg_m3": {
+    "alloy": 2700,
+    "oxide": 2600,
+    "steel": 7850,
+    "liner": 1200,
+    "lock": 2700,
+    "instrument": 1650,
+    "court": 0
+  },
+  "dimensions_note": "box L W H; rectangular tube L W H thickness; disc radius height; ring outer radius inner radius height",
+  "components": [
+    {
+      "part": "Radiator panel envelope",
+      "count": 400,
+      "geometry": "box",
+      "dimensions_mm": [
+        10000,
+        10000,
+        120
+      ],
+      "material": "Al channels, ceramic face, fluid and manifold",
+      "unit_kg": 400.0,
+      "total_kg": 160000.0,
+      "earth_kg": 15999.999999999998
+    },
+    {
+      "part": "Pump and shade station envelope",
+      "count": 80,
+      "geometry": "box",
+      "dimensions_mm": [
+        6000,
+        4000,
+        3000
+      ],
+      "material": "Al baffle, ceramic feet, imported pumps",
+      "unit_kg": 1000.0,
+      "total_kg": 80000.0,
+      "earth_kg": 24000.000000000004
+    },
+    {
+      "part": "Receipt hall envelope",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        24000,
+        12000,
+        6000
+      ],
+      "material": "Al frame, ceramic supports, glass isolation",
+      "unit_kg": 6000.0,
+      "total_kg": 12000.0,
+      "earth_kg": 839.9999999999994
+    },
+    {
+      "part": "Return store envelope",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        12000,
+        8000,
+        5000
+      ],
+      "material": "Al racks, oxide footing, purchased seals",
+      "unit_kg": 3000.0,
+      "total_kg": 6000.0,
+      "earth_kg": 659.9999999999999
+    },
+    {
+      "part": "Isolation skid envelope",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        3000,
+        2000,
+        2000
+      ],
+      "material": "Al conductors, ceramic bushings, purchased switches",
+      "unit_kg": 1000.0,
+      "total_kg": 4000.0,
+      "earth_kg": 1480.0
+    },
+    {
+      "part": "Handling cart envelope",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        5000,
+        3000,
+        2000
+      ],
+      "material": "Al frame, Fe rails, purchased drive and instruments",
+      "unit_kg": 2000.0,
+      "total_kg": 8000.0,
+      "earth_kg": 1840.0
+    },
+    {
+      "part": "Trench envelope",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        50000,
+        1000,
+        1000
+      ],
+      "material": "Al conductors, ceramic ducts, purchased control boxes",
+      "unit_kg": 1500.0,
+      "total_kg": 6000.0,
+      "earth_kg": 1020.0000000000003
+    }
+  ],
+  "geometric_kg": null,
+  "modeled_solids": 496,
+  "bounds_mm": [
+    365000.0,
+    276200.0,
+    7000.0
+  ],
+  "owner_kg": 276000.0
+}

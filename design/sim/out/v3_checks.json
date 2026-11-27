@@ -1,0 +1,181 @@
+{
+  "S_polar": {
+    "1": {
+      "peak_ratio": 0.003521787991661468,
+      "tilt_deg": 0.00041353420842169127,
+      "planet": "Neptune",
+      "binding_metric": "delta_e",
+      "status": "PASS",
+      "earth_max_abs_delta_e": 1.0547975059609083e-06,
+      "earth_scalar_status": "PASS",
+      "acceleration_m_s2": 1.943895720179087e-13,
+      "burn_Myr": 1,
+      "end_Myr": 1
+    },
+    "10": {
+      "peak_ratio": 0.0035217903227300873,
+      "tilt_deg": 0.0004579253848802789,
+      "planet": "Neptune",
+      "binding_metric": "delta_e",
+      "status": "PASS",
+      "earth_max_abs_delta_e": 1.0547643276986873e-06,
+      "earth_scalar_status": "PASS",
+      "acceleration_m_s2": 1.943895720179087e-13,
+      "burn_Myr": 10,
+      "end_Myr": 10
+    },
+    "100": {
+      "peak_ratio": 0.0037255986255355263,
+      "tilt_deg": 0.0004899263677785118,
+      "planet": "Neptune",
+      "binding_metric": "delta_e",
+      "status": "PASS",
+      "earth_max_abs_delta_e": 1.1580116385315198e-06,
+      "earth_scalar_status": "PASS",
+      "acceleration_m_s2": 1.943895720179087e-13,
+      "burn_Myr": 100,
+      "end_Myr": 100
+    }
+  },
+  "S_alpha_cen": {
+    "peak_ratio": 0.05006907724924383,
+    "tilt_deg": 0.00016049509402363496,
+    "planet": "Neptune",
+    "binding_metric": "delta_e",
+    "status": "PASS",
+    "earth_max_abs_delta_e": 1.048132668583085e-05,
+    "earth_scalar_status": "PASS",
+    "acceleration_m_s2": 5.6329900930104056e-14,
+    "burn_Myr": 54.29496885721665,
+    "end_Myr": 54.29496885721665
+  },
+  "R_RF_polar": {
+    "peak_ratio": 0.0,
+    "tilt_deg": 0.0,
+    "planet": "Mercury",
+    "binding_metric": "delta_e",
+    "status": "PASS",
+    "earth_max_abs_delta_e": 0.0,
+    "earth_scalar_status": "PASS",
+    "acceleration_m_s2": 0.0,
+    "burn_Myr": 1.0,
+    "end_Myr": 4.0,
+    "energy_bound_acceleration_m_s2": 0.0,
+    "supply_bound_acceleration_m_s2": 0.0,
+    "cap_m_s2": 3.788129903955537e-11
+  },
+  "nbody_S_polar": {
+    "years": 3000000.0,
+    "step_days": 8,
+    "neptune_ratio_nbody_over_secular": 0.9663124653102599,
+    "max_abs_ratio_dev": 7.778626831995595,
+    "earth_max_abs_delta_e": 1.4523536856630992e-06,
+    "by_planet": {
+      "Mercury": {
+        "nbody_peak_delta_e_xy": 1.8323706945725925e-05,
+        "secular_peak_delta_e_xy": 2.087309017276054e-06,
+        "ratio": 8.778626831995595
+      },
+      "Venus": {
+        "nbody_peak_delta_e_xy": 2.521725408546617e-06,
+        "secular_peak_delta_e_xy": 1.054107232897494e-06,
+        "ratio": 2.392285461902186
+      },
+      "Earth": {
+        "nbody_peak_delta_e_xy": 2.277260361833421e-06,
+        "secular_peak_delta_e_xy": 1.0850480999386028e-06,
+        "ratio": 2.0987644344635776
+      },
+      "Mars": {
+        "nbody_peak_delta_e_xy": 4.510269224396829e-06,
+        "secular_peak_delta_e_xy": 1.391371987732025e-06,
+        "ratio": 3.241598410895632
+      },
+      "Jupiter": {
+        "nbody_peak_delta_e_xy": 3.0829144766549747e-06,
+        "secular_peak_delta_e_xy": 2.7805370055705523e-06,
+        "ratio": 1.108747867940127
+      },
+      "Saturn": {
+        "nbody_peak_delta_e_xy": 4.358331762534438e-06,
+        "secular_peak_delta_e_xy": 2.5217888106479933e-06,
+        "ratio": 1.7282699265425525
+      },
+      "Uranus": {
+        "nbody_peak_delta_e_xy": 1.115848991083443e-05,
+        "secular_peak_delta_e_xy": 1.239283722810176e-05,
+        "ratio": 0.900398327312139
+      },
+      "Neptune": {
+        "nbody_peak_delta_e_xy": 3.342759472996219e-05,
+        "secular_peak_delta_e_xy": 3.459294579132784e-05,
+        "ratio": 0.9663124653102599
+      }
+    }
+  },
+  "oort_S": {
+    "unbound_fraction": null,
+    "shower_ratio_q1": 100.0,
+    "note": "C_oort polar step, 3 Myr thrust + 2 Myr coast. Interpolated in log acceleration. S is below the sampled positive-acceleration grid for unbound_fraction.",
+    "brackets": {
+      "unbound_fraction": [],
+      "shower_ratio_q1": [
+        {
+          "acceleration_m_s2": 1.61e-13,
+          "value": 71.48520175430401,
+          "numerator_estimator": "backward perihelion importance",
+          "approximate_95_percent_sampling_interval": [
+            65.39776741677913,
+            77.5726360918289
+          ],
+          "raw_numerator_events": 5627,
+          "integration_step_yr": 2000.0
+        },
+        {
+          "acceleration_m_s2": 3.0000000000000003e-13,
+          "value": 180.6360311053319,
+          "numerator_estimator": "backward perihelion importance",
+          "approximate_95_percent_sampling_interval": [
+            164.98287255228186,
+            196.28918965838196
+          ],
+          "raw_numerator_events": 7836,
+          "integration_step_yr": 2000.0
+        }
+      ]
+    },
+    "grid_edges_m_s2": {
+      "unbound_fraction": [
+        5e-13,
+        3.18e-08
+      ],
+      "shower_ratio_q1": [
+        1.0000000000000002e-14,
+        3.18e-08
+      ]
+    }
+  },
+  "retention_S": {
+    "30AU_bound": true,
+    "50AU_bound": true,
+    "min_binding_margin": 0.3998059534772238,
+    "max_step_change_in_min_binding_margin": 0.00027105980423902665,
+    "remaining_solar_mass_fraction": 1.0
+  },
+  "earth_brightening": {
+    "earth_gain_uniform": 1.178616610557643,
+    "earth_gain_local_design": 1.19445480767543,
+    "earth_cap_ir_over_bare": {
+      "inner": 0.02274332488977745,
+      "outer": 0.009361285034321277
+    },
+    "unshaded_bolometric_ratio": 1.2265594175995287,
+    "net_flux_ratio": 1.0,
+    "max_residual_fraction": 0.001,
+    "blocking_fraction": 0.1896760062780808
+  },
+  "film_life_required_yr": {
+    "tight": 26.304533658424813,
+    "relaxed": 8.768177886141602
+  }
+}

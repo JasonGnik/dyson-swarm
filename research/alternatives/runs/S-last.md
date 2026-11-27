@@ -1,0 +1,12 @@
+Completed the [stellar-engine survey](/workspace/dyson-swarm/research/alternatives/S_survey/SURVEY.md), with 40 comparison rows and 28 numerical results.
+
+- **Best-supported passive option:** McInnes’s ring-supported reflector can be passively stable in the published model. Its ideal acceleration is **2.14 × 10⁻¹³ m/s²**.
+- **Photon ceiling:** One solar luminosity of perfectly directed light gives **6.42 × 10⁻¹³ m/s²**, including for a swarm-powered laser.
+- **Caplan:** The ideal headline recomputes to **1.21 × 10⁻⁹ m/s²**. With the simulated quiet-Sun lift efficiencies, the two-jet design gives **9.08 × 10⁻¹⁸ to 1.82 × 10⁻¹⁵ m/s²**, even with a full solar luminosity available before losses.
+- **Star Tug:** Gravity transfers thrust without Caplan’s return jet. The tug still needs active position control and a workable supply of lifted gas.
+- **Sunlight-powered mass exhaust:** The ideal cold-photosphere ceiling is **3.12 × 10⁻¹⁰ m/s²** per full solar luminosity of useful power. The survey found no demonstrated extraction system that reaches it.
+- **Planet retention:** Neptune still sets the project’s eight-planet limit. The modeled steering trajectory reaches 4.37 ly in **6.52 Myr** with thin margin, and the Oort cloud is vulnerable even at many passive thrust levels.
+- **Moving Earth:** Repeated Kuiper-belt flybys can trade Jupiter’s orbital energy for a wider Earth orbit. Ejecting the entire estimated belt as propellant gives the Sun only **0.037 m/s** in the stated scenario.
+- **Evidence gaps:** Full primary inputs for the Star Tug performance range, Criswell’s lifting methods, and Fogg’s engine remain unverified. No identifiable Fernandes whole-star engine surfaced.
+- **Reproducibility:** [survey.py](/workspace/dyson-swarm/research/alternatives/S_survey/survey.py) ran in the requested Pint environment and regenerated identical [JSON](/workspace/dyson-swarm/research/alternatives/S_survey/out/survey.json) and [Markdown](/workspace/dyson-swarm/research/alternatives/S_survey/out/survey.md) outputs.
+- [Source access](/workspace/dyson-swarm/research/alternatives/S_survey/sources.md), [search log](/workspace/dyson-swarm/research/alternatives/S_survey/prior_art.md), and [checkpoint](/workspace/dyson-swarm/research/alternatives/S_survey/STATUS.md) are saved in the survey folder.

@@ -1,0 +1,31 @@
+account,location,part,material,count,unit_kg,mass_kg,earth_kg
+"8,344 t capital",Mercury surface,Longeron top flange,alloy,4,9.028800000000002,36.11520000000001,0
+"8,344 t capital",Mercury parking berth,Longeron top flange,alloy,4,9.028800000000002,36.11520000000001,0
+"8,344 t capital",Mercury surface,Longeron bottom flange,alloy,4,9.028800000000002,36.11520000000001,0
+"8,344 t capital",Mercury parking berth,Longeron bottom flange,alloy,4,9.028800000000002,36.11520000000001,0
+"8,344 t capital",Mercury surface,Longeron web,alloy,4,5.78664,23.14656,0
+"8,344 t capital",Mercury parking berth,Longeron web,alloy,4,5.78664,23.14656,0
+"8,344 t capital",Mercury surface,Contact pad,liner,12,0.221616,2.659392,2.659392
+"8,344 t capital",Mercury parking berth,Contact pad,liner,12,0.221616,2.659392,2.659392
+"8,344 t capital",Mercury surface,Crossmember web,alloy,10,2.6399142000000007,26.399142000000005,0
+"8,344 t capital",Mercury parking berth,Crossmember web,alloy,10,2.6399142000000007,26.399142000000005,0
+"8,344 t capital",Mercury surface,Crossmember flange,alloy,10,2.25828,22.5828,0
+"8,344 t capital",Mercury parking berth,Crossmember flange,alloy,10,2.25828,22.5828,0
+"8,344 t capital",Mercury surface,Ground handling foot,steel,8,2.4335,19.468,19.468
+"8,344 t capital",Mercury parking berth,Ground handling foot,steel,8,2.4335,19.468,19.468
+"8,344 t capital",Mercury surface,Foot stanchion,alloy,8,0.29753999999999997,2.3803199999999998,0
+"8,344 t capital",Mercury parking berth,Foot stanchion,alloy,8,0.29753999999999997,2.3803199999999998,0
+"8,344 t capital",Mercury surface,Outboard keeper base,alloy,8,0.40824000000000005,3.2659200000000004,0
+"8,344 t capital",Mercury parking berth,Outboard keeper base,alloy,8,0.40824000000000005,3.2659200000000004,0
+"8,344 t capital",Mercury surface,Removable keeper,lock,8,0.263736,2.109888,2.109888
+"8,344 t capital",Mercury parking berth,Removable keeper,lock,8,0.263736,2.109888,2.109888
+"8,344 t capital",Mercury surface,Retained keeper pin,steel,8,0.01664651407320892,0.13317211258567135,0.13317211258567135
+"8,344 t capital",Mercury parking berth,Retained keeper pin,steel,8,0.01664651407320892,0.13317211258567135,0.13317211258567135
+"8,344 t capital",Mercury surface,Wear strip support,alloy,4,5.194368000000001,20.777472000000003,0
+"8,344 t capital",Mercury parking berth,Wear strip support,alloy,4,5.194368000000001,20.777472000000003,0
+"8,344 t capital",Mercury surface,Slip pad for cargo rack,liner,4,2.452896,9.811584,9.811584
+"8,344 t capital",Mercury parking berth,Slip pad for cargo rack,liner,4,2.452896,9.811584,9.811584
+"8,344 t capital",Mercury surface,Pallet serial plaque,instrument,2,0.0446985,0.089397,0.089397
+"8,344 t capital",Mercury parking berth,Pallet serial plaque,instrument,2,0.0446985,0.089397,0.089397
+"8,344 t capital",Mercury surface,Separate bearing pad,oxide,8,4.0625,32.5,0
+"8,344 t capital",unassigned,Unresolved balance,unknown,1,8343557.391905775,8343557.391905775,

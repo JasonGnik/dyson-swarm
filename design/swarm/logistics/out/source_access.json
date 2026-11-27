@@ -1,0 +1,293 @@
+{
+  "revision": "r2",
+  "urls": [
+    {
+      "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf",
+      "resolved": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e370d25a6e9"
+    },
+    {
+      "url": "https://www.spacex.com/vehicles/starship/",
+      "resolved": "https://www.spacex.com/vehicles/starship/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://www.spacex.com/2337.c79c2132bc6aff75.js",
+      "resolved": "https://www.spacex.com/2337.c79c2132bc6aff75.js",
+      "http_status": 200,
+      "type": "text/javascript",
+      "signature": "227573652073747269637422"
+    },
+    {
+      "url": "https://www.spacex.com/humanspaceflight/moon/",
+      "resolved": "https://www.spacex.com/humanspaceflight/moon/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://www.spacex.com/4831.a9d444ed7b0e4d98.js",
+      "resolved": "https://www.spacex.com/4831.a9d444ed7b0e4d98.js",
+      "http_status": 200,
+      "type": "text/javascript",
+      "signature": "227573652073747269637422"
+    },
+    {
+      "url": "https://www.spacex.com/media/starship_users_guide_v1.pdf?trk=public_post_comment-text",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://content.spacex.com/api/spacex-website/missions/starship-flight-15",
+      "resolved": "https://content.spacex.com/api/spacex-website/missions/starship-flight-15",
+      "http_status": 200,
+      "type": "application/json",
+      "signature": "7b226964223a343839372c22"
+    },
+    {
+      "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf?emrc=6a1efbb623e05",
+      "resolved": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf?emrc=6a1efbb623e05",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e360d25e2e3"
+    },
+    {
+      "url": "https://www.nasa.gov/mission/artemis-ii/",
+      "resolved": "https://www.nasa.gov/mission/artemis-ii/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/?linkId=1034951512",
+      "resolved": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/?linkId=1034951512",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+      "resolved": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/citations/20250010956",
+      "resolved": "https://ntrs.nasa.gov/citations/20250010956",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/artemis/2020/10/28/lunar-living-nasas-artemis-base-camp-concept/",
+      "resolved": "https://www.nasa.gov/blogs/artemis/2020/10/28/lunar-living-nasas-artemis-base-camp-concept/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/?linkId=922745339",
+      "resolved": "https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/?linkId=922745339",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://www.nasa.gov/goddard/esc/lcrns/",
+      "resolved": "https://www.nasa.gov/goddard/esc/lcrns/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+      "resolved": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/citations/20205008294",
+      "resolved": "https://ntrs.nasa.gov/citations/20205008294",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20190025283/downloads/20190025283.pdf",
+      "resolved": "https://ntrs.nasa.gov/api/citations/20190025283/downloads/20190025283.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e350d25e2e3"
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasa-calls-for-proposals-to-accelerate-lunar-surface-technologies/",
+      "resolved": "https://www.nasa.gov/news-release/nasa-calls-for-proposals-to-accelerate-lunar-surface-technologies/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/11/111521-fy21-afr-final-tagged-1.pdf?emrc=6a09c9e37487b",
+      "resolved": "https://www.nasa.gov/wp-content/uploads/2023/11/111521-fy21-afr-final-tagged-1.pdf?emrc=6a09c9e37487b",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e360d25e2e3"
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/?linkId=1034414042",
+      "resolved": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/?linkId=1034414042",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/01/sls-5558-artemis-ii-sls-reference-guide-final-review-508-012026.pdf",
+      "resolved": "https://www.nasa.gov/wp-content/uploads/2026/01/sls-5558-artemis-ii-sls-reference-guide-final-review-508-012026.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e370d25e2e3"
+    },
+    {
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+      "resolved": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "resolved": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://www.esa.int/articles/how-we-heat-proofed-esa-s-mercury-mission",
+      "resolved": "https://www.esa.int/articles/how-we-heat-proofed-esa-s-mercury-mission",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20205007709/downloads/MercuryLander_2020PMCS.pdf",
+      "resolved": "https://ntrs.nasa.gov/api/citations/20205007709/downloads/MercuryLander_2020PMCS.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e360d25e2e3"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20140008861/downloads/20140008861.pdf?attachment=true",
+      "resolved": "https://ntrs.nasa.gov/api/citations/20140008861/downloads/20140008861.pdf?attachment=true",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e350d25e2e3"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/11/02-adams-dart-scarf-230323.pdf",
+      "resolved": "https://www.nasa.gov/wp-content/uploads/2023/11/02-adams-dart-scarf-230323.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e370d0a25b5"
+    },
+    {
+      "url": "https://www.nasa.gov/space-technology-mission-directorate/tdm/solar-electric-propulsion/",
+      "resolved": "https://www.nasa.gov/space-technology-mission-directorate/tdm/solar-electric-propulsion/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2024/08/29/nasa-composite-booms-deploy-mission-sets-sail-in-space/",
+      "resolved": "https://www.nasa.gov/blogs/smallsatellites/2024/08/29/nasa-composite-booms-deploy-mission-sets-sail-in-space/",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21646f6374797065206874"
+    },
+    {
+      "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "resolved": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "resolved": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "resolved": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "http_status": 200,
+      "type": "text/html",
+      "signature": "3c21444f4354595045206874"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20140013174/downloads/20140013174.pdf?attachment=true",
+      "resolved": "https://ntrs.nasa.gov/api/citations/20140013174/downloads/20140013174.pdf?attachment=true",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e340d25e2e3"
+    },
+    {
+      "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp",
+      "resolved": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp",
+      "http_status": 200,
+      "type": "model/vnd.valve.source.compiled-map",
+      "signature": "4441462f53504b2002000000"
+    },
+    {
+      "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "resolved": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "http_status": 200,
+      "type": "text/plain",
+      "signature": "4b504c2f50434b0a0a505f63"
+    },
+    {
+      "url": "https://new.spacex.com/vehicles/falcon-9",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "resolved": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e370d0a25b5"
+    },
+    {
+      "url": "https://www.spacex.com/assets/media/Capabilities%26Services.pdf",
+      "resolved": "https://www.spacex.com/assets/media/Capabilities%26Services.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e370d0a25b5"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20150023080/downloads/20150023080.pdf",
+      "resolved": "https://ntrs.nasa.gov/api/citations/20150023080/downloads/20150023080.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e350d25e2e3"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20040008600/downloads/20040008600.pdf",
+      "resolved": "https://ntrs.nasa.gov/api/citations/20040008600/downloads/20040008600.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e350d25e2e3"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20170001473/downloads/20170001473.pdf",
+      "resolved": "https://ntrs.nasa.gov/api/citations/20170001473/downloads/20170001473.pdf",
+      "http_status": 200,
+      "type": "application/pdf",
+      "signature": "255044462d312e360d25e2e3"
+    }
+  ]
+}

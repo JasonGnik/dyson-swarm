@@ -1,0 +1,1419 @@
+{
+  "revision": "r3",
+  "status": "R3 conditional sparse cap-off industrial article; no accepted slot, qualified Mg engine or factory origin",
+  "topology_id": "ARCH-r2-wired-local-v1",
+  "port_id": "ARCH-r2-wired-local-v1",
+  "near_Earth_altitude_km": null,
+  "service_regime": "conditional sparse cap-off industrial lane",
+  "P_electric_definition": "gross MPP at cell terminals in the specified light field, beginning of operation after transport",
+  "P_beamed_definition": "radiated RF/optical export; no source terminals installed",
+  "product": "625 m\u00b2 industrial Si PV generator with separately metered photon vanes and solid-Mg backup",
+  "baseline_PV": "Si",
+  "aperture_m": 25,
+  "area_m2": 625,
+  "orbit_radius_AU": 0.65,
+  "deployed_planform": "Four 6.25 x 25 m panels. 25 m is equivalent square, not span.",
+  "P_sun_intercepted_W": 1846106.2764007165,
+  "P_electric_W": 179922.30821592518,
+  "P_wired_bus_W": 173780.85488867026,
+  "P_electric_dispatched_W": 113657.38262100526,
+  "P_bus_dispatched_W": 110200.81496915776,
+  "P_named_load_W": 100000.0,
+  "named_load": "co-located 100 kW compute package rails; separate host bill in hosts.json",
+  "P_tx_input_W": 0.0,
+  "P_beamed_W": 0.0,
+  "firm_external_W": 0.0,
+  "firm_commissioned_load_W": 0,
+  "transmitter_count": 0,
+  "mass_kg": 961.1159886793965,
+  "dry_mass_kg": 901.1159886793965,
+  "propellant_kg": 60,
+  "wet_with_growth_kg": 1134.116866641688,
+  "mass_reserve_fraction": 0.18,
+  "areal_density_kg_m2": 1.5377855818870345,
+  "specific_power_W_kg": 187.2014515783304,
+  "bus_specific_power_W_kg": 180.8115325679376,
+  "lifetime_yr": 20,
+  "life_basis": "activated with scheduled exchanges; 7.23 yr stowed qualification stress",
+  "installed_system_mass_kg": 2057.4791886793964,
+  "host_incremental_kg": 1096.3632,
+  "parts": [
+    {
+      "name": "Diced active cells",
+      "subsystem": "PV cassette",
+      "material": "silicon",
+      "dims": "60 \u00d7 60 mm; Si 60 \u00b5m; supported ELO 20 \u00b5m nominal at 132 g/m\u00b2; CIGS/perovskite deposited stack 2.5/3 \u00b5m nominal",
+      "count": 160000,
+      "unit_mass_kg": 0.00050328,
+      "mass_kg": 80.52480000000001,
+      "import_fraction": 0,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.995,
+        "Ag": 0.005
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Segmented cover slips",
+      "subsystem": "PV cassette",
+      "material": "glass",
+      "dims": "61 \u00d7 61 \u00d7 0.050 mm",
+      "count": 160000,
+      "unit_mass_kg": 0.0004558225,
+      "mass_kg": 72.9316,
+      "import_fraction": 0,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.467,
+        "O": 0.533
+      },
+      "current_mercury_fraction": 1
+    },
+    {
+      "name": "Blanket carrier",
+      "subsystem": "PV cassette",
+      "material": "PI",
+      "dims": "1.25 \u00d7 5 m \u00d7 25 \u00b5m",
+      "count": 100,
+      "unit_mass_kg": 0.22187500000000002,
+      "mass_kg": 22.1875,
+      "import_fraction": 1,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "polyimide": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Cell bond pads",
+      "subsystem": "PV cassette",
+      "material": "epoxy",
+      "dims": "60 \u00d7 60 \u00d7 0.020 mm",
+      "count": 160000,
+      "unit_mass_kg": 8.280000000000001e-05,
+      "mass_kg": 13.248000000000001,
+      "import_fraction": 0.9,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "resin": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Rear dielectric emitter",
+      "subsystem": "PV cassette",
+      "material": "coating",
+      "dims": "1.25 \u00d7 5 m \u00d7 12 \u00b5m",
+      "count": 100,
+      "unit_mass_kg": 0.11625,
+      "mass_kg": 11.625,
+      "import_fraction": 0.3,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "O": 0.34,
+        "Si": 0.28,
+        "Al": 0.25,
+        "resin": 0.13
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Serpentine traces",
+      "subsystem": "PV cassette",
+      "material": "Cu",
+      "dims": "65 \u00d7 1.6 \u00d7 0.06 mm; two per cell",
+      "count": 320000,
+      "unit_mass_kg": 5.5848000000000005e-05,
+      "mass_kg": 17.871360000000003,
+      "import_fraction": 0,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Cu": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Bypass dies with bonds",
+      "subsystem": "PV cassette",
+      "material": "board",
+      "dims": "4 \u00d7 4 \u00d7 1 mm; one per two cells",
+      "count": 80000,
+      "unit_mass_kg": 4.5e-05,
+      "mass_kg": 3.6,
+      "import_fraction": 1,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "String blocking and fuse",
+      "subsystem": "PV cassette",
+      "material": "board",
+      "dims": "18 \u00d7 8 \u00d7 3 mm; one per string",
+      "count": 500,
+      "unit_mass_kg": 0.0009,
+      "mass_kg": 0.45,
+      "import_fraction": 1,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Cassette strain relief and latch",
+      "subsystem": "PV cassette",
+      "material": "Ti",
+      "dims": "two 120 \u00d7 20 \u00d7 3 mm perforated rails and cleats",
+      "count": 100,
+      "unit_mass_kg": 0.095,
+      "mass_kg": 9.5,
+      "import_fraction": 0.1,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Ti": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Fold hinge tapes",
+      "subsystem": "PV cassette",
+      "material": "PI",
+      "dims": "0.015 \u00d7 1.25 m \u00d7 0.12 mm; eight per cassette",
+      "count": 800,
+      "unit_mass_kg": 0.0032,
+      "mass_kg": 2.56,
+      "import_fraction": 0.9,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "polyimide": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Wing longitudinal tube segments",
+      "subsystem": "structure",
+      "material": "CFRP",
+      "dims": "2.5 m \u00d7 100 mm OD \u00d7 0.8 mm wall; twin per wing",
+      "count": 80,
+      "unit_mass_kg": 0.997267171955544,
+      "mass_kg": 79.78137375644353,
+      "import_fraction": 0.4,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "C": 0.65,
+        "resin": 0.35
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Deployable battens",
+      "subsystem": "structure",
+      "material": "CFRP",
+      "dims": "6.25 m \u00d7 35 mm OD \u00d7 0.55 mm; two 3.125 m nested halves",
+      "count": 24,
+      "unit_mass_kg": 0.5952532680389261,
+      "mass_kg": 14.286078432934225,
+      "import_fraction": 0.4,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "C": 0.65,
+        "resin": 0.35
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Keyed sleeve and captive pin",
+      "subsystem": "structure",
+      "material": "Ti",
+      "dims": "130 \u00d7 \u00d8102 \u00d7 0.7 mm split perforated sleeve",
+      "count": 80,
+      "unit_mass_kg": 0.088,
+      "mass_kg": 7.039999999999999,
+      "import_fraction": 0.1,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Ti": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Perimeter tension cable",
+      "subsystem": "structure",
+      "material": "steel",
+      "dims": "3 mm diameter \u00d7 25 m",
+      "count": 8,
+      "unit_mass_kg": 1.3783737767625217,
+      "mass_kg": 11.026990214100174,
+      "import_fraction": 0.1,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.71,
+        "Cr": 0.18,
+        "Ni": 0.11
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Cross ties",
+      "subsystem": "structure",
+      "material": "CFRP",
+      "dims": "2 mm diameter \u00d7 6.25 m",
+      "count": 24,
+      "unit_mass_kg": 0.032,
+      "mass_kg": 0.768,
+      "import_fraction": 0.4,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "C": 0.65,
+        "resin": 0.35
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Spring takeup and load cell",
+      "subsystem": "structure",
+      "material": "board",
+      "dims": "120 \u00d7 70 \u00d7 55 mm with 80 mm stroke",
+      "count": 16,
+      "unit_mass_kg": 0.35,
+      "mass_kg": 5.6,
+      "import_fraction": 0.75,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Wing root gimbal and bearing",
+      "subsystem": "structure",
+      "material": "Al",
+      "dims": "0.50 m dia \u00d7 0.18 m machined ring",
+      "count": 4,
+      "unit_mass_kg": 5.5,
+      "mass_kg": 22.0,
+      "import_fraction": 0.05,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 0.95
+    },
+    {
+      "name": "Cant motor encoder and fail-feather spring",
+      "subsystem": "structure",
+      "material": "magnet",
+      "dims": "0.18 \u00d7 0.14 \u00d7 0.12 m",
+      "count": 4,
+      "unit_mass_kg": 2.4,
+      "mass_kg": 9.6,
+      "import_fraction": 0.7,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.64,
+        "Cu": 0.2,
+        "rare_earths": 0.1,
+        "resin": 0.06
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Deployment drums brakes and ratchets",
+      "subsystem": "structure",
+      "material": "Al",
+      "dims": "\u00d80.24 \u00d7 0.32 m",
+      "count": 8,
+      "unit_mass_kg": 1.8,
+      "mass_kg": 14.4,
+      "import_fraction": 0.2,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 0.8
+    },
+    {
+      "name": "Hub yoke and panel frames",
+      "subsystem": "structure",
+      "material": "Al",
+      "dims": "1.6 \u00d7 1.4 \u00d7 0.95 m six 2 mm ribbed faces, lightened",
+      "count": 1,
+      "unit_mass_kg": 34,
+      "mass_kg": 34,
+      "import_fraction": 0.04,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 0.96
+    },
+    {
+      "name": "Grapple sockets and mating guides",
+      "subsystem": "repair",
+      "material": "Ti",
+      "dims": "\u00d80.08 \u00d7 0.14 m hollow 4 mm wall",
+      "count": 8,
+      "unit_mass_kg": 0.46,
+      "mass_kg": 3.68,
+      "import_fraction": 0.15,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Ti": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Cassette edge jumper plug",
+      "subsystem": "repair",
+      "material": "board",
+      "dims": "45 \u00d7 25 \u00d7 12 mm double break",
+      "count": 100,
+      "unit_mass_kg": 0.037,
+      "mass_kg": 3.6999999999999997,
+      "import_fraction": 0.75,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Tether points guide saddles fasteners",
+      "subsystem": "repair",
+      "material": "steel",
+      "dims": "\u00d812 \u00d7 45 mm equivalent per station",
+      "count": 400,
+      "unit_mass_kg": 0.018,
+      "mass_kg": 7.199999999999999,
+      "import_fraction": 0.1,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.71,
+        "Cr": 0.18,
+        "Ni": 0.11
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Wing quadrant MPPT power stages",
+      "subsystem": "generator PMAD",
+      "material": "board",
+      "dims": "0.32 \u00d7 0.20 \u00d7 0.055 m; 5 per wing; up to 22 kW each",
+      "count": 20,
+      "unit_mass_kg": 2.5,
+      "mass_kg": 50.0,
+      "import_fraction": 0.85,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "MPPT cold spreaders",
+      "subsystem": "generator PMAD",
+      "material": "Al",
+      "dims": "0.55 \u00d7 0.40 \u00d7 0.004 m per power stage",
+      "count": 20,
+      "unit_mass_kg": 2.376,
+      "mass_kg": 47.519999999999996,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "MPPT radiating fins",
+      "subsystem": "generator PMAD",
+      "material": "Al",
+      "dims": "2 \u00d7 0.5 m \u00d7 0.7 mm folded pairs; edge-on",
+      "count": 40,
+      "unit_mass_kg": 1.89,
+      "mass_kg": 75.6,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "MPPT laminated graphite spreader",
+      "subsystem": "generator PMAD",
+      "material": "graphite",
+      "dims": "eight 0.10 mm sheets over 2 \u00d7 0.5 m fin, central clamped pad",
+      "count": 40,
+      "unit_mass_kg": 1.6,
+      "mass_kg": 64.0,
+      "import_fraction": 0.75,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "C": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Local cassette tap pair",
+      "subsystem": "generator PMAD",
+      "material": "Al",
+      "dims": "two 8 mm\u00b2 \u00d7 3.5 m conductors per cassette",
+      "count": 100,
+      "unit_mass_kg": 0.1512,
+      "mass_kg": 15.120000000000001,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "Wing HV trunk pair",
+      "subsystem": "generator PMAD",
+      "material": "Al",
+      "dims": "two 30 mm\u00b2 \u00d7 26.5 m up to full quadrant current",
+      "count": 4,
+      "unit_mass_kg": 4.293,
+      "mass_kg": 17.172,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "Trunk and tap insulation",
+      "subsystem": "generator PMAD",
+      "material": "PI",
+      "dims": "1200 V double wall, equivalent 0.8 mm radial plus saddles",
+      "count": 1,
+      "unit_mass_kg": 8.5,
+      "mass_kg": 8.5,
+      "import_fraction": 0.8,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "polyimide": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "1 kV rail isolators and bus bars",
+      "subsystem": "generator PMAD",
+      "material": "board",
+      "dims": "0.20 \u00d7 0.16 \u00d7 0.09 m",
+      "count": 6,
+      "unit_mass_kg": 1.55,
+      "mass_kg": 9.3,
+      "import_fraction": 0.72,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Flight and power supervision computer",
+      "subsystem": "flight services",
+      "material": "board",
+      "dims": "0.19 \u00d7 0.13 \u00d7 0.055 m redundant isolated lanes",
+      "count": 3,
+      "unit_mass_kg": 0.95,
+      "mass_kg": 2.8499999999999996,
+      "import_fraction": 0.95,
+      "exchange_interval_yr": 8,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Star tracker and baffle",
+      "subsystem": "flight services",
+      "material": "board",
+      "dims": "\u00d895 \u00d7 170 mm",
+      "count": 2,
+      "unit_mass_kg": 0.85,
+      "mass_kg": 1.7,
+      "import_fraction": 1,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Sun head",
+      "subsystem": "flight services",
+      "material": "board",
+      "dims": "38 \u00d7 24 \u00d7 15 mm",
+      "count": 8,
+      "unit_mass_kg": 0.038,
+      "mass_kg": 0.304,
+      "import_fraction": 1,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "IMU and holdover clock",
+      "subsystem": "flight services",
+      "material": "board",
+      "dims": "80 \u00d7 70 \u00d7 40 mm",
+      "count": 2,
+      "unit_mass_kg": 0.29,
+      "mass_kg": 0.58,
+      "import_fraction": 1,
+      "exchange_interval_yr": 8,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Crosslink transceiver with shutter",
+      "subsystem": "flight services",
+      "material": "board",
+      "dims": "0.14 m aperture \u00d7 0.24 m body",
+      "count": 2,
+      "unit_mass_kg": 1.4,
+      "mass_kg": 2.8,
+      "import_fraction": 1,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Wheel motor and rotor",
+      "subsystem": "flight services",
+      "material": "magnet",
+      "dims": "\u00d8180 \u00d7 85 mm skew tetrahedron",
+      "count": 4,
+      "unit_mass_kg": 1.65,
+      "mass_kg": 6.6,
+      "import_fraction": 0.85,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.64,
+        "Cu": 0.2,
+        "rare_earths": 0.1,
+        "resin": 0.06
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Variable reflectance trim patches",
+      "subsystem": "flight services",
+      "material": "PI",
+      "dims": "0.50 \u00d7 0.50 \u00d7 0.00022 m",
+      "count": 16,
+      "unit_mass_kg": 0.081,
+      "mass_kg": 1.296,
+      "import_fraction": 0.9,
+      "exchange_interval_yr": 8,
+      "package": "generator",
+      "composition": {
+        "polyimide": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Battery modules",
+      "subsystem": "flight services",
+      "material": "LiFePO4",
+      "dims": "four isolated 210 \u00d7 135 \u00d7 105 mm, 5 kg charge-limited LiFePO4 packs; sunlit EP only",
+      "count": 4,
+      "unit_mass_kg": 5.0,
+      "mass_kg": 20.0,
+      "import_fraction": 1,
+      "exchange_interval_yr": 8,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.24,
+        "Li": 0.025,
+        "P": 0.13,
+        "O": 0.28,
+        "C": 0.09,
+        "Al": 0.1,
+        "Cu": 0.065,
+        "electrolyte_separator": 0.07
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Isolated battery boost and 48 V rails",
+      "subsystem": "flight services",
+      "material": "board",
+      "dims": "0.24 \u00d7 0.17 \u00d7 0.08 m, two 1.2 kW lanes",
+      "count": 2,
+      "unit_mass_kg": 1.8,
+      "mass_kg": 3.6,
+      "import_fraction": 0.9,
+      "exchange_interval_yr": 8,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Local harness telemetry and heater straps",
+      "subsystem": "flight services",
+      "material": "cable",
+      "dims": "eight 2.5 m looms with 6 mm jacket and bus-bond clips",
+      "count": 8,
+      "unit_mass_kg": 0.27,
+      "mass_kg": 2.16,
+      "import_fraction": 0.6,
+      "exchange_interval_yr": 8,
+      "package": "generator",
+      "composition": {
+        "Cu": 0.65,
+        "polyimide": 0.35
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Bus thermal shield and emitter",
+      "subsystem": "flight services",
+      "material": "Al",
+      "dims": "two 1.4 \u00d7 1.6 \u00d7 0.001 m plates, stand-offs & MLI",
+      "count": 2,
+      "unit_mass_kg": 7,
+      "mass_kg": 14,
+      "import_fraction": 0.15,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 0.85
+    },
+    {
+      "name": "Vane reflective foil",
+      "subsystem": "photon control",
+      "material": "Al",
+      "dims": "3 \u00d7 3 m \u00d7 12 \u00b5m rolled foil; quadrant seams and 25 mm free edge",
+      "count": 8,
+      "unit_mass_kg": 0.29159999999999997,
+      "mass_kg": 2.3327999999999998,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "Vane rear oxide emitter and optical overcoat",
+      "subsystem": "photon control",
+      "material": "film_finish",
+      "dims": "3 \u00d7 3 m, 6 \u00b5m equivalent opaque-back emitter plus 0.1 \u00b5m front protection",
+      "count": 8,
+      "unit_mass_kg": 0.13176,
+      "mass_kg": 1.05408,
+      "import_fraction": 0.03,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Si": 0.467,
+        "O": 0.533
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Vane edge rails",
+      "subsystem": "photon control",
+      "material": "Al",
+      "dims": "3 m \u00d7 20 mm OD \u00d7 0.30 mm; four sliding rails per sail",
+      "count": 32,
+      "unit_mass_kg": 0.15039118191999698,
+      "mass_kg": 4.812517821439903,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "Vane radial battens",
+      "subsystem": "photon control",
+      "material": "Al",
+      "dims": "two 2.12 m semicrosses each axis, 16 mm OD \u00d7 0.35 mm",
+      "count": 32,
+      "unit_mass_kg": 0.09849901420245803,
+      "mass_kg": 3.151968454478657,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "Vane outrigger and telescoping sleeve",
+      "subsystem": "photon control",
+      "material": "Al",
+      "dims": "folded struts, 4 \u00d7 4.0 m and 4 \u00d7 7.5 m tubes, 44 mm OD \u00d7 0.65 mm; average includes collars",
+      "count": 8,
+      "unit_mass_kg": 1.68,
+      "mass_kg": 13.44,
+      "import_fraction": 0.05,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 0.95
+    },
+    {
+      "name": "Vane root azimuth and elevation set",
+      "subsystem": "photon control",
+      "material": "magnet",
+      "dims": "two \u00d875 \u00d7 50 mm geared motors, encoder, flexure and bearings in 0.22 \u00d7 0.16 \u00d7 0.12 m yoke",
+      "count": 8,
+      "unit_mass_kg": 1.25,
+      "mass_kg": 10.0,
+      "import_fraction": 0.65,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.64,
+        "Cu": 0.2,
+        "rare_earths": 0.1,
+        "resin": 0.06
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Vane tip driver and sun-angle resolver",
+      "subsystem": "photon control",
+      "material": "board",
+      "dims": "70 \u00d7 50 \u00d7 20 mm sealed board plus two sun diodes",
+      "count": 8,
+      "unit_mass_kg": 0.2,
+      "mass_kg": 1.6,
+      "import_fraction": 0.9,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Vane feed and telemetry loom",
+      "subsystem": "photon control",
+      "material": "cable",
+      "dims": "35 m per tip \u00d7 two 0.16 mm\u00b2 Cu power wires plus twisted data and insulation",
+      "count": 8,
+      "unit_mass_kg": 0.27,
+      "mass_kg": 2.16,
+      "import_fraction": 0.65,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Cu": 0.65,
+        "polyimide": 0.35
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Vane folding latches and cleats",
+      "subsystem": "photon control",
+      "material": "steel",
+      "dims": "eight 50 \u00d7 12 \u00d7 5 mm pieces per vane including cloth-edge clips",
+      "count": 8,
+      "unit_mass_kg": 0.21,
+      "mass_kg": 1.68,
+      "import_fraction": 0.1,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.71,
+        "Cr": 0.18,
+        "Ni": 0.11
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Mg propulsion head",
+      "subsystem": "metal propulsion",
+      "material": "Hall",
+      "dims": "\u00d8180 \u00d7 180 mm field yoke, discharge channel and evaporator; 1.2 kW total pod input incl heaters",
+      "count": 2,
+      "unit_mass_kg": 4.5,
+      "mass_kg": 9.0,
+      "import_fraction": 0.85,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.46,
+        "Al": 0.18,
+        "Cu": 0.13,
+        "ceramics": 0.2,
+        "other_electronics": 0.03
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Dry electron emitter insert",
+      "subsystem": "metal propulsion",
+      "material": "emitter",
+      "dims": "four \u00d818 \u00d7 42 mm tungsten-based inserts per pod, isolated heater contacts",
+      "count": 8,
+      "unit_mass_kg": 0.074,
+      "mass_kg": 0.592,
+      "import_fraction": 0.9,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "W": 0.55,
+        "Al": 0.23,
+        "O": 0.19,
+        "other_electronics": 0.03
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Solid feed cartridge housing",
+      "subsystem": "metal propulsion",
+      "material": "cartridge",
+      "dims": "\u00d8225 \u00d7 660 mm slotted can, followers, dust seal, 205 mm usable bore",
+      "count": 2,
+      "unit_mass_kg": 2.6,
+      "mass_kg": 5.2,
+      "import_fraction": 0.45,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Al": 0.7,
+        "Mg": 0.12,
+        "Fe": 0.18
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Magnesium feedstock",
+      "subsystem": "metal propulsion",
+      "material": "Mg",
+      "dims": "\u00d8200 mm billet at 1740 kg/m\u00b3, 548.8 mm long; 10% unavailable heel allowance",
+      "count": 2,
+      "unit_mass_kg": 30.0,
+      "mass_kg": 60.0,
+      "import_fraction": 1,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Mg": 1.0
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Heater shutter and feed drive",
+      "subsystem": "metal propulsion",
+      "material": "board",
+      "dims": "145 \u00d7 100 \u00d7 80 mm baseplate, metering insert and motor",
+      "count": 2,
+      "unit_mass_kg": 1.15,
+      "mass_kg": 2.3,
+      "import_fraction": 0.8,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Power processor and isolation",
+      "subsystem": "metal propulsion",
+      "material": "board",
+      "dims": "260 \u00d7 180 \u00d7 90 mm; protected 1 kV supply, 1.2 kW each",
+      "count": 2,
+      "unit_mass_kg": 2.8,
+      "mass_kg": 5.6,
+      "import_fraction": 0.8,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Si": 0.14,
+        "Cu": 0.25,
+        "Al": 0.31,
+        "O": 0.14,
+        "resin": 0.12,
+        "other_electronics": 0.04
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Pod balancing gimbal",
+      "subsystem": "metal propulsion",
+      "material": "magnet",
+      "dims": "\u00d8225 \u00d7 170 mm two-axis fork with harness loops, limited to outward hemisphere",
+      "count": 2,
+      "unit_mass_kg": 2.2,
+      "mass_kg": 4.4,
+      "import_fraction": 0.7,
+      "exchange_interval_yr": 10,
+      "package": "generator",
+      "composition": {
+        "Fe": 0.64,
+        "Cu": 0.2,
+        "rare_earths": 0.1,
+        "resin": 0.06
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Axial telescoping pod mast",
+      "subsystem": "metal propulsion",
+      "material": "Al",
+      "dims": "5 m \u00d7 80 mm OD \u00d7 1.1 mm wall with keyed collars",
+      "count": 2,
+      "unit_mass_kg": 4.2,
+      "mass_kg": 8.4,
+      "import_fraction": 0.05,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 0.95
+    },
+    {
+      "name": "Propulsion HV feeder pair",
+      "subsystem": "metal propulsion",
+      "material": "Al",
+      "dims": "two 2 mm\u00b2 Al \u00d7 6.2 m each pod, at 1 kV",
+      "count": 2,
+      "unit_mass_kg": 0.06696,
+      "mass_kg": 0.13392,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "Propulsion isolation jacket and shield",
+      "subsystem": "metal propulsion",
+      "material": "PI",
+      "dims": "6.2 m \u00d7 2 poles plus telemetry overbraid each pod",
+      "count": 2,
+      "unit_mass_kg": 0.18,
+      "mass_kg": 0.36,
+      "import_fraction": 0.8,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "polyimide": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Pod radiator petals",
+      "subsystem": "metal propulsion",
+      "material": "Al",
+      "dims": "four 0.5 \u00d7 1 m \u00d7 2.5 mm skins per pod, emitter both faces",
+      "count": 8,
+      "unit_mass_kg": 3.375,
+      "mass_kg": 27.0,
+      "import_fraction": 0.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Al": 1
+      },
+      "current_mercury_fraction": 1.0
+    },
+    {
+      "name": "Pod solid spreader straps",
+      "subsystem": "metal propulsion",
+      "material": "graphite",
+      "dims": "0.18 m \u00d7 0.40 m \u00d7 3 mm per petal; distributed heat sources at root",
+      "count": 8,
+      "unit_mass_kg": 0.432,
+      "mass_kg": 3.456,
+      "import_fraction": 0.75,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "C": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Pod radiator coating and root clamps",
+      "subsystem": "metal propulsion",
+      "material": "coating",
+      "dims": "2 faces per petal, 30 \u00b5m film; 0.4 m keyed bent-edge clamp",
+      "count": 8,
+      "unit_mass_kg": 0.16,
+      "mass_kg": 1.28,
+      "import_fraction": 0.3,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "O": 0.34,
+        "Si": 0.28,
+        "Al": 0.25,
+        "resin": 0.13
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Sealed Ti water heat pipe and wick",
+      "subsystem": "metal propulsion",
+      "material": "Ti",
+      "dims": "1.1 m x 12.7 mm OD x 0.5 mm wall, Ti screen wick; two per petal",
+      "count": 16,
+      "unit_mass_kg": 0.135,
+      "mass_kg": 2.16,
+      "import_fraction": 1.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "Ti": 1
+      },
+      "current_mercury_fraction": 0.0
+    },
+    {
+      "name": "Water charge in heat pipes",
+      "subsystem": "metal propulsion",
+      "material": "water",
+      "dims": "20 mL deionized per independent sealed tube",
+      "count": 16,
+      "unit_mass_kg": 0.02,
+      "mass_kg": 0.32,
+      "import_fraction": 1.0,
+      "exchange_interval_yr": 20,
+      "package": "generator",
+      "composition": {
+        "H": 0.1119,
+        "O": 0.8881
+      },
+      "current_mercury_fraction": 0.0
+    }
+  ],
+  "materials_by_mass_kg": {
+    "Si": 131.44464856,
+    "Ag": 0.4026240000000001,
+    "O": 62.976499440000005,
+    "polyimide": 36.4155,
+    "resin": 61.23213826628222,
+    "Al": 338.84065627591855,
+    "Cu": 52.765360000000015,
+    "other_electronics": 4.0471200000000005,
+    "Ti": 22.38,
+    "C": 130.89904392309555,
+    "Fe": 43.59396305201113,
+    "Cr": 3.583258238538031,
+    "Ni": 2.189768923551019,
+    "rare_earths": 3.06,
+    "Li": 0.5,
+    "P": 2.6,
+    "electrolyte_separator": 1.4000000000000001,
+    "ceramics": 1.8,
+    "W": 0.3256,
+    "Mg": 60.624,
+    "H": 0.035808,
+    "Xe": 0,
+    "Ga": 0,
+    "Ge": 0,
+    "In": 0
+  },
+  "mass_by_subsystem_kg": {
+    "PV cassette": 234.49826000000002,
+    "flight services": 55.89,
+    "generator PMAD": 287.212,
+    "metal propulsion": 130.20192,
+    "photon control": 40.23136627591856,
+    "repair": 14.579999999999998,
+    "structure": 198.50244240347791
+  },
+  "blanket_areal_density_kg_m2": 0.375197216,
+  "first_fill_precision_import_kg": 346.7524022971611,
+  "operating_point": {
+    "tech": "Si",
+    "r_AU": 0.65,
+    "cosine": 0.9168370471662237,
+    "cant_deg": 23.532025932609795,
+    "PV_K": 403.6248946986179,
+    "open_K": 412.0,
+    "PV_limit_K": 413,
+    "max_MPP_gross_W": 179922.30821592518,
+    "max_MPP_bus_W": 173780.85488867026,
+    "dispatched_gross_W": 113657.38262100526,
+    "bus_W": 110200.81496915776,
+    "root_loss_W": 40.951927588177355,
+    "endpoint_loss_W": 2194.1465269875334,
+    "leaf_loss_W": 2801.1379375720785,
+    "POL_loss_W": 4712.041884816761,
+    "tap_loss_W": 514.9481907529364,
+    "MPPT_loss_W": 2715.418426326058,
+    "gen_trunk_loss_W": 226.20103476850724,
+    "rail_W": 100000.0,
+    "hot_string_V": 96.01620883273195,
+    "PV_retention": 0.9932727300785684,
+    "plate_K": 307.637374413132,
+    "junction_K": 327.46394054960325,
+    "mppt_fin_K": 272.9883692074523,
+    "endpoint_fin_K": 339.91884859436465,
+    "thermal_pass": true,
+    "eligible_load_W": 100000.0,
+    "PV_direct_incident_W": 1846106.2764007165,
+    "PV_direct_reflected_W": 258454.87869610032,
+    "PV_secondary_incident_W": 0.0,
+    "PV_secondary_reflected_W": 0.0,
+    "PV_emitted_W": 1462440.0257212361,
+    "PV_transmitted_W": 0.0,
+    "rack_net_electrical_heat_W": 107513.17982238883,
+    "rack_external_absorbed_W": 13772.959747791112,
+    "rack_emitted_W": 121286.13957017993,
+    "rack_direct_incident_W": 21133.05128968022,
+    "rack_direct_reflected_W": 18914.080904263796,
+    "rack_secondary_incident_W": 0.0,
+    "rack_secondary_reflected_W": 0.0,
+    "PV_to_rack_net_IR_W": 11553.989362374688,
+    "panel_residual_W": 1.9099388737231493e-10,
+    "rack_residual_W": 1.4551915228366852e-11
+  },
+  "provenance": "R2 physical parts retained where identified; all new dimensions, efficiencies, processing grades and 20-year life are unverified design assumptions.",
+  "source": "four-wing generator with wet flight bus; attached compute and launch package incremental",
+  "propellant_material": "Mg",
+  "current_grade_earth_import_kg": 597.6331824034779,
+  "current_grade_earth_import_fraction": 0.621811716216109,
+  "reference_earth_import_kg": 47.580486496661855,
+  "reference_earth_import_fraction": 0.034764097504202056,
+  "reference_mass_kg": 1368.6673871200205,
+  "propulsion": "hybrid photon trim and gas-free Mg EP, design reference only",
+  "solar_trim_area_m2": 72,
+  "additional_solar_incident_on_trim_W": 164021.9709751887,
+  "reference_mercury_made_fraction": 0.9652359024957979,
+  "material_recipes": {
+    "silicon": {
+      "Si": 0.995,
+      "Ag": 0.005
+    },
+    "glass": {
+      "Si": 0.467,
+      "O": 0.533
+    },
+    "PI": {
+      "polyimide": 1
+    },
+    "epoxy": {
+      "resin": 1
+    },
+    "coating": {
+      "O": 0.34,
+      "Si": 0.28,
+      "Al": 0.25,
+      "resin": 0.13
+    },
+    "Cu": {
+      "Cu": 1
+    },
+    "board": {
+      "Si": 0.14,
+      "Cu": 0.25,
+      "Al": 0.31,
+      "O": 0.14,
+      "resin": 0.12,
+      "other_electronics": 0.04
+    },
+    "Ti": {
+      "Ti": 1
+    },
+    "CFRP": {
+      "C": 0.65,
+      "resin": 0.35
+    },
+    "steel": {
+      "Fe": 0.71,
+      "Cr": 0.18,
+      "Ni": 0.11
+    },
+    "Al": {
+      "Al": 1
+    },
+    "magnet": {
+      "Fe": 0.64,
+      "Cu": 0.2,
+      "rare_earths": 0.1,
+      "resin": 0.06
+    },
+    "graphite": {
+      "C": 1
+    },
+    "LiFePO4": {
+      "Fe": 0.24,
+      "Li": 0.025,
+      "P": 0.13,
+      "O": 0.28,
+      "C": 0.09,
+      "Al": 0.1,
+      "Cu": 0.065,
+      "electrolyte_separator": 0.07
+    },
+    "cable": {
+      "Cu": 0.65,
+      "polyimide": 0.35
+    },
+    "film_finish": {
+      "Si": 0.467,
+      "O": 0.533
+    },
+    "Hall": {
+      "Fe": 0.46,
+      "Al": 0.18,
+      "Cu": 0.13,
+      "ceramics": 0.2,
+      "other_electronics": 0.03
+    },
+    "emitter": {
+      "W": 0.55,
+      "Al": 0.23,
+      "O": 0.19,
+      "other_electronics": 0.03
+    },
+    "cartridge": {
+      "Al": 0.7,
+      "Mg": 0.12,
+      "Fe": 0.18
+    },
+    "Mg": {
+      "Mg": 1.0
+    },
+    "water": {
+      "H": 0.1119,
+      "O": 0.8881
+    }
+  },
+  "engineering_reference": "industrial_localization.json",
+  "control_reference": "industrial_control.json"
+}

@@ -1,0 +1,1157 @@
+{
+  "revision": "r2",
+  "optional_surge": {
+    "generated_kWh": 561142.9487615112,
+    "loads_kWh": {
+      "critical_from_sun": 12497.467508958971,
+      "pack_charge_input": 719.5212665632962,
+      "lit_increment": 7436.699999998942,
+      "accepted_assay_bus": 24000.0,
+      "furnace_ramp": 260.5695207570207,
+      "first_article": 95.0,
+      "production": 22800.0
+    },
+    "curtailed_kWh": 493333.69046521327,
+    "essential_unserved_kWh": 0.0,
+    "first_loss_h": null,
+    "loss_events": 0,
+    "lockout_h": 0,
+    "supervised_recoveries": 0,
+    "minimum_pack_kWh": 732.3676144559953,
+    "end_pack_kWh": 856.8000000000001,
+    "critical_from_battery_kWh": 642.5324910410245,
+    "productive_h": 2400.0,
+    "customer_h": 3000.0,
+    "starts": 5,
+    "completed_starts": 5,
+    "interrupted_starts": 0,
+    "rejected_first_article_h": 10,
+    "cold_peak_kW": 12.4,
+    "warm_peak_kW": 12.0,
+    "months": [
+      {
+        "customer_h": 649,
+        "starts": 5,
+        "reject_h": 10,
+        "productive_h": 587
+      },
+      {
+        "customer_h": 672,
+        "productive_h": 672
+      },
+      {
+        "customer_h": 744,
+        "productive_h": 744
+      },
+      {
+        "customer_h": 720,
+        "productive_h": 397
+      },
+      {
+        "customer_h": 215
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "surge_products": {
+    "raw_feed_kg_yr": 7289.766517401746,
+    "mre_feed_kg_h": 0.07107947709190174,
+    "glass_stock_kg_yr": 4902.1875,
+    "alloy_stock_kg_yr": 14.714944022446833,
+    "coupons_attempted": 57,
+    "coupons_conditionally_accepted": 22,
+    "good_area_m2": 5.5,
+    "imported_film_kg": 1.80405,
+    "outputs_kg_yr": {
+      "glass_and_alloy_accepted": 1380.0,
+      "glass_and_alloy_surplus": 3416.902444022447,
+      "machining_and_receiver_rejects": 119.99999999999991,
+      "coupon_mass_good": 7.333150000000001,
+      "fab_rejects_and_source_loss": 12.2834,
+      "measured_O2_at_instrument": 14.183404503047251,
+      "uncaptured_O2": 1.934100614051898,
+      "MRE_slag": 136.62612768703465,
+      "alloy_sample_and_trim": 3.132168193983528,
+      "glass_cull": 1080.0000000000002,
+      "quarantined_first_batches": 25.710794770919016,
+      "screen_rejects": 1093.4649776102617
+    },
+    "local_buyer": {
+      "Replaceable hopper tiles": {
+        "planned_customer": "screen workshop",
+        "annual_order_units": 48,
+        "candidate_material": "glass",
+        "accepted_units_if_tests_pass": 48,
+        "unit_kg": 5.0,
+        "conditional_received_kg": 240.0,
+        "confirmed_received_kg": 0
+      },
+      "Kiln plinth blocks": {
+        "planned_customer": "kiln maintenance bay",
+        "annual_order_units": 10,
+        "candidate_material": "glass",
+        "accepted_units_if_tests_pass": 10,
+        "unit_kg": 20.0,
+        "conditional_received_kg": 200.0,
+        "confirmed_received_kg": 0
+      },
+      "Fixture ballast blanks": {
+        "planned_customer": "metrology fixture rack",
+        "annual_order_units": 4,
+        "candidate_material": "glass",
+        "accepted_units_if_tests_pass": 4,
+        "unit_kg": 10.0,
+        "conditional_received_kg": 40.0,
+        "confirmed_received_kg": 0
+      },
+      "Service apron pavers": {
+        "planned_customer": "surface robot service apron",
+        "annual_order_units": 72,
+        "candidate_material": "glass",
+        "accepted_units_if_tests_pass": 72,
+        "unit_kg": 12.5,
+        "conditional_received_kg": 900.0,
+        "confirmed_received_kg": 0
+      }
+    },
+    "free_material_after_orders_kg": {
+      "glass": 3402.1875000000005,
+      "alloy": 14.714944022446833
+    },
+    "conditional_displaced_landed_kg_yr": 1380.0,
+    "qualified_oxygen_kg_yr": 0,
+    "qualified_6N_silicon_kg_yr": 0,
+    "qualified_water_kg_yr": 0,
+    "qualified_export_kg_yr": 0
+  },
+  "ranks": [
+    {
+      "case": "four-rack prospector (fault failed)",
+      "years": 5,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 108000.0,
+      "landed_imports_kg": 11076.5,
+      "annual_imports_kg": [
+        11016.5,
+        15,
+        15,
+        15,
+        15
+      ],
+      "imports_kg_per_commissioned_kW": 1384.5625,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -97261716.13612835,
+      "EROI_with_freight": 0.0011091744362180323,
+      "machinery_only_EROI": 0.23400893784137589,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 35.101340676206384,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -45840.27777777778,
+        "50+63": -239679.02777777775,
+        "50+12000": -36967506.94444444,
+        "50+31496.4": -96954035.58057281,
+        "150+0": -353520.8333333333,
+        "150+63": -547359.5833333334,
+        "150+12000": -37275187.5,
+        "150+31496.4": -97261716.13612837,
+        "400+0": -1122722.2222222222,
+        "400+63": -1316560.9722222222,
+        "400+12000": -38044388.88888889,
+        "400+31496.4": -98030917.52501726
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "four-rack prospector (fault failed)",
+      "years": 10,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 228000.0,
+      "landed_imports_kg": 14916.5,
+      "annual_imports_kg": [
+        11016.5,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        180.0,
+        3615.0,
+        15
+      ],
+      "imports_kg_per_commissioned_kW": 1864.5625,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -130897840.35973082,
+      "EROI_with_freight": 0.0017387877124333728,
+      "machinery_only_EROI": 0.3668420876210908,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 55.02631314316361,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": 20826.388888888905,
+        "50+63": -240212.36111111112,
+        "50+12000": -49700840.277777776,
+        "50+31496.4": -130483493.13750863,
+        "150+0": -393520.8333333334,
+        "150+63": -654559.5833333333,
+        "150+12000": -50115187.5,
+        "150+31496.4": -130897840.35973085,
+        "400+0": -1429388.8888888888,
+        "400+63": -1690427.6388888888,
+        "400+12000": -51151055.55555555,
+        "400+31496.4": -131933708.4152864
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "four-rack prospector (fault failed)",
+      "years": 20,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 468000.0,
+      "landed_imports_kg": 19963.5,
+      "annual_imports_kg": [
+        11016.5,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        180.0,
+        3615.0,
+        15,
+        939.0,
+        15,
+        15,
+        15,
+        180.0,
+        223.0,
+        3615.0,
+        15,
+        15,
+        15
+      ],
+      "imports_kg_per_commissioned_kW": 2495.4375,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -175024288.00465837,
+      "EROI_with_freight": 0.002666783853131923,
+      "machinery_only_EROI": 0.5626267938988654,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 84.39401908482982,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": 190729.1666666667,
+        "50+63": -158632.08333333337,
+        "50+12000": -66354270.83333333,
+        "50+31496.4": -174469746.3379917,
+        "150+0": -363812.5,
+        "150+63": -713173.75,
+        "150+12000": -66908812.5,
+        "150+31496.4": -175024288.00465837,
+        "400+0": -1750166.6666666665,
+        "400+63": -2099527.9166666665,
+        "400+12000": -68295166.66666667,
+        "400+31496.4": -176410642.17132506
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "prospector",
+      "years": 5,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 108000.0,
+      "landed_imports_kg": 14226.5,
+      "annual_imports_kg": [
+        14166.5,
+        15,
+        15,
+        15,
+        15
+      ],
+      "imports_kg_per_commissioned_kW": 1778.3125,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -124952286.78830226,
+      "EROI_with_freight": 0.0008635834985955108,
+      "machinery_only_EROI": 0.18219519910027066,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 27.329279865040593,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -89590.27777777778,
+        "50+63": -338554.02777777775,
+        "50+12000": -47511256.94444444,
+        "50+31496.4": -124557106.23274672,
+        "150+0": -484770.8333333334,
+        "150+63": -733734.5833333333,
+        "150+12000": -47906437.5,
+        "150+31496.4": -124952286.78830227,
+        "400+0": -1472722.2222222222,
+        "400+63": -1721685.9722222222,
+        "400+12000": -48894388.88888889,
+        "400+31496.4": -125940238.17719117
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "prospector",
+      "years": 10,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 228000.0,
+      "landed_imports_kg": 20766.5,
+      "annual_imports_kg": [
+        14166.5,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        180.0,
+        6315.0,
+        15
+      ],
+      "imports_kg_per_commissioned_kW": 2595.8125,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -182323185.85662523,
+      "EROI_with_freight": 0.0012489647707852746,
+      "machinery_only_EROI": 0.2635013122095683,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 39.525196831435245,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -60423.611111111124,
+        "50+63": -423837.3611111111,
+        "50+12000": -69282090.27777778,
+        "50+31496.4": -181746338.63440305,
+        "150+0": -637270.8333333333,
+        "150+63": -1000684.5833333333,
+        "150+12000": -69858937.5,
+        "150+31496.4": -182323185.85662526,
+        "400+0": -2079388.888888889,
+        "400+63": -2442802.638888889,
+        "400+12000": -71301055.55555555,
+        "400+31496.4": -183765303.9121808
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "prospector",
+      "years": 20,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 468000.0,
+      "landed_imports_kg": 28513.5,
+      "annual_imports_kg": [
+        14166.5,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        180.0,
+        6315.0,
+        15,
+        939.0,
+        15,
+        15,
+        15,
+        180.0,
+        223.0,
+        6315.0,
+        15,
+        15,
+        15
+      ],
+      "imports_kg_per_commissioned_kW": 3564.1875,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -250184408.34627324,
+      "EROI_with_freight": 0.001867127481789298,
+      "machinery_only_EROI": 0.3939186701036351,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 59.08780051554527,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": 71979.16666666669,
+        "50+63": -427007.08333333326,
+        "50+12000": -94973020.83333333,
+        "50+31496.4": -249392366.67960662,
+        "150+0": -720062.5,
+        "150+63": -1219048.75,
+        "150+12000": -95765062.5,
+        "150+31496.4": -250184408.3462733,
+        "400+0": -2700166.6666666665,
+        "400+63": -3199152.9166666665,
+        "400+12000": -97745166.66666667,
+        "400+31496.4": -252164512.51293996
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "process pilot",
+      "years": 5,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 108000.0,
+      "landed_imports_kg": 28141.483649999995,
+      "annual_imports_kg": [
+        28010.16485,
+        20.3297,
+        20.3297,
+        20.3297,
+        70.3297
+      ],
+      "imports_kg_per_commissioned_kW": 3517.6854562499993,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -247274140.08486405,
+      "EROI_with_freight": 0.0004365715324596625,
+      "machinery_only_EROI": 0.09210601801373045,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 13.815902702059565,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -282853.9395833332,
+        "50+63": -775329.9034583331,
+        "50+12000": -94087799.43958332,
+        "50+31496.4": -246492432.20569742,
+        "150+0": -1064561.8187499999,
+        "150+63": -1557037.7826249998,
+        "150+12000": -94869507.31874998,
+        "150+31496.4": -247274140.08486408,
+        "400+0": -3018831.5166666657,
+        "400+63": -3511307.4805416656,
+        "400+12000": -96823777.01666665,
+        "400+31496.4": -249228409.78278077
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "process pilot",
+      "years": 10,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 228000.0,
+      "landed_imports_kg": 37973.13214999999,
+      "annual_imports_kg": [
+        28010.16485,
+        20.3297,
+        20.3297,
+        20.3297,
+        70.3297,
+        154.3297,
+        70.3297,
+        400.3297,
+        9136.3297,
+        70.3297
+      ],
+      "imports_kg_per_commissioned_kW": 4746.641518749999,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -333580793.2329877,
+      "EROI_with_freight": 0.000683025745942119,
+      "machinery_only_EROI": 0.14410188704963073,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 21.61528305744461,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -299404.61319444433,
+        "50+63": -963934.4258194442,
+        "50+12000": -126876511.77986108,
+        "50+31496.4": -332525984.00659883,
+        "150+0": -1354213.8395833329,
+        "150+63": -2018743.652208333,
+        "150+12000": -127931321.00624996,
+        "150+31496.4": -333580793.23298776,
+        "400+0": -3991236.9055555547,
+        "400+63": -4655766.718180554,
+        "400+12000": -130568344.07222219,
+        "400+31496.4": -336217816.29896
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "process pilot",
+      "years": 20,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 468000.0,
+      "landed_imports_kg": 51391.42915000001,
+      "annual_imports_kg": [
+        28010.16485,
+        20.3297,
+        20.3297,
+        20.3297,
+        70.3297,
+        154.3297,
+        70.3297,
+        400.3297,
+        9136.3297,
+        70.3297,
+        2759.3297,
+        70.3297,
+        146.3297,
+        20.3297,
+        400.3297,
+        674.3297,
+        9186.3297,
+        70.3297,
+        20.3297,
+        70.3297
+      ],
+      "imports_kg_per_commissioned_kW": 6423.928643750001,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -451296444.37913173,
+      "EROI_with_freight": 0.0010359380996509831,
+      "machinery_only_EROI": 0.21855784487363294,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 32.78367673104494,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -245769.8493055557,
+        "50+63": -1145119.8594305557,
+        "50+12000": -171550533.68263894,
+        "50+31496.4": -449868904.6805208,
+        "150+0": -1673309.547916667,
+        "150+63": -2572659.5580416676,
+        "150+12000": -172978073.38125002,
+        "150+31496.4": -451296444.37913185,
+        "400+0": -5242158.7944444455,
+        "400+63": -6141508.804569446,
+        "400+12000": -176546922.6277778,
+        "400+31496.4": -454865293.6256596
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "100t reference",
+      "years": 5,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 108000.0,
+      "landed_imports_kg": 103045.93459999998,
+      "annual_imports_kg": [
+        100040.6594,
+        81.3188,
+        401.3188,
+        81.3188,
+        2441.3188
+      ],
+      "imports_kg_per_commissioned_kW": 12880.741824999997,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -905733502.3684417,
+      "EROI_with_freight": 0.00011922615569900451,
+      "machinery_only_EROI": 0.025153830765488546,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 3.773074614823282,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -1323193.5361111106,
+        "50+63": -3126497.3916111104,
+        "50+12000": -344809642.20277774,
+        "50+31496.4": -902871115.2962196,
+        "150+0": -4185580.6083333325,
+        "150+63": -5988884.463833332,
+        "150+12000": -347672029.2749999,
+        "150+31496.4": -905733502.3684418,
+        "400+0": -11341548.288888885,
+        "400+63": -13144852.144388884,
+        "400+12000": -354827996.9555555,
+        "400+31496.4": -912889470.0489974
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "100t reference",
+      "years": 10,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 228000.0,
+      "landed_imports_kg": 122232.52859999995,
+      "annual_imports_kg": [
+        100040.6594,
+        81.3188,
+        401.3188,
+        81.3188,
+        2441.3188,
+        249.3188,
+        401.3188,
+        2761.3188,
+        15693.3188,
+        81.3188
+      ],
+      "imports_kg_per_commissioned_kW": 15279.066074999993,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -1074276275.934021,
+      "EROI_with_freight": 0.0002121908726717809,
+      "machinery_only_EROI": 0.04476713410639533,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 6.715070115959299,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -1469674.0083333324,
+        "50+63": -3608743.2588333315,
+        "50+12000": -408911436.00833315,
+        "50+31496.4": -1070880927.9173546,
+        "150+0": -4865022.024999998,
+        "150+63": -7004091.275499997,
+        "150+12000": -412306784.0249998,
+        "150+31496.4": -1074276275.9340212,
+        "400+0": -13353392.066666659,
+        "400+63": -15492461.317166658,
+        "400+12000": -420795154.0666665,
+        "400+31496.4": -1082764645.975688
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "100t reference",
+      "years": 20,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 468000.0,
+      "landed_imports_kg": 153273.71659999999,
+      "annual_imports_kg": [
+        100040.6594,
+        81.3188,
+        401.3188,
+        81.3188,
+        2441.3188,
+        249.3188,
+        401.3188,
+        2761.3188,
+        15693.3188,
+        81.3188,
+        6769.3188,
+        81.3188,
+        2441.3188,
+        81.3188,
+        3081.3188,
+        2329.3188,
+        15693.3188,
+        81.3188,
+        401.3188,
+        81.3188
+      ],
+      "imports_kg_per_commissioned_kW": 19159.214574999998,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -1346908723.3757398,
+      "EROI_with_freight": 0.0003473416097225319,
+      "machinery_only_EROI": 0.07328066578637397,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 10.992099867956096,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -1660801.6194444443,
+        "50+63": -4343091.659944444,
+        "50+12000": -512573190.286111,
+        "50+31496.4": -1342651120.136851,
+        "150+0": -5918404.858333332,
+        "150+63": -8600694.898833333,
+        "150+12000": -516830793.5249999,
+        "150+31496.4": -1346908723.37574,
+        "400+0": -16562412.955555554,
+        "400+63": -19244702.996055555,
+        "400+12000": -527474801.6222222,
+        "400+31496.4": -1357552731.4729621
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "eight-block district",
+      "years": 5,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 108000.0,
+      "landed_imports_kg": 726927.4767999998,
+      "annual_imports_kg": [
+        702885.2752,
+        650.5504,
+        3210.5504,
+        650.5504,
+        19530.5504
+      ],
+      "imports_kg_per_commissioned_kW": 90865.93459999998,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -6390062366.773621,
+      "EROI_with_freight": 1.6900957846375682e-05,
+      "machinery_only_EROI": 0.0035656927035007916,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 0.5348539055251187,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -9988214.955555553,
+        "50+63": -22709445.79955555,
+        "50+12000": -2433079804.2888885,
+        "50+31496.4": -6369869936.862511,
+        "150+0": -30180644.86666666,
+        "150+63": -42901875.71066666,
+        "150+12000": -2453272234.1999993,
+        "150+31496.4": -6390062366.7736225,
+        "400+0": -80661719.64444442,
+        "400+63": -93382950.48844442,
+        "400+12000": -2503753308.977777,
+        "400+31496.4": -6440543441.551399
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "eight-block district",
+      "years": 10,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 228000.0,
+      "landed_imports_kg": 880420.2287999996,
+      "annual_imports_kg": [
+        702885.2752,
+        650.5504,
+        3210.5504,
+        650.5504,
+        19530.5504,
+        1994.5504,
+        3210.5504,
+        22090.5504,
+        125546.5504,
+        650.5504
+      ],
+      "imports_kg_per_commissioned_kW": 110052.52859999995,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -7739244555.298256,
+      "EROI_with_freight": 2.945937185912194e-05,
+      "machinery_only_EROI": 0.006215213850161371,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 0.9322820775242056,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -12000058.733333327,
+        "50+63": -27407412.73733332,
+        "50+12000": -2946734154.733332,
+        "50+31496.4": -7714788437.831591,
+        "150+0": -36456176.19999998,
+        "150+63": -51863530.203999974,
+        "150+12000": -2971190272.1999984,
+        "150+31496.4": -7739244555.298257,
+        "400+0": -97596469.86666662,
+        "400+63": -113003823.87066661,
+        "400+12000": -3032330565.8666654,
+        "400+31496.4": -7800384848.964924
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    },
+    {
+      "case": "eight-block district",
+      "years": 20,
+      "named_load": "Connecting Ridge assay and inspection drawer",
+      "conditional_lifetime_useful_kWh": 468000.0,
+      "landed_imports_kg": 1128749.7327999994,
+      "annual_imports_kg": [
+        702885.2752,
+        650.5504,
+        3210.5504,
+        650.5504,
+        19530.5504,
+        1994.5504,
+        3210.5504,
+        22090.5504,
+        125546.5504,
+        650.5504,
+        54154.5504,
+        650.5504,
+        19530.5504,
+        650.5504,
+        24650.5504,
+        18634.5504,
+        125546.5504,
+        650.5504,
+        3210.5504,
+        650.5504
+      ],
+      "imports_kg_per_commissioned_kW": 141093.71659999993,
+      "machinery_payback_yr": null,
+      "with_freight_payback_yr": null,
+      "full_end_net_kWh": -9921984134.832,
+      "EROI_with_freight": 4.716576040282645e-05,
+      "machinery_only_EROI": 0.009950832920365504,
+      "maximum_embodied_plus_freight_MJ_kg_for_parity": 1.4926249380548255,
+      "net_kWh_by_manufacturing_and_freight_MJ_kg": {
+        "50+0": -15209079.622222213,
+        "50+63": -34962199.94622221,
+        "50+12000": -3777708188.955553,
+        "50+31496.4": -9890629975.587559,
+        "150+0": -46563238.86666664,
+        "150+63": -66316359.19066663,
+        "150+12000": -3809062348.199998,
+        "150+31496.4": -9921984134.832003,
+        "400+0": -124948636.9777777,
+        "400+63": -144701757.3017777,
+        "400+12000": -3887447746.311109,
+        "400+31496.4": -10000369532.943115
+      },
+      "accepted_daughter_growth_per_year": 0,
+      "return_boundary": "conditional operations; freight at average input of the LOG dedicated pilot, uniformly allocated to all options and resupply. Replacements charged on service due dates; no external value credited to research heat."
+    }
+  ],
+  "daughter_closure": [
+    {
+      "ballast_design": "R1 alloy",
+      "forming_yield_by_part": {
+        "Anchor shoe blocks": 0.86,
+        "Removable base counterweight": 0.95,
+        "Replaceable hopper tiles": 0.84,
+        "Kiln plinth blocks": 0.85,
+        "Fixture ballast blanks": 0.8,
+        "Radiator foot tiles": 0.9,
+        "Service apron pavers": 0.92,
+        "Crane ground pads": 0.85
+      },
+      "stock_required_kg": {
+        "glass": 4338.394490359605,
+        "alloy": 300.0
+      },
+      "target_fraction_of_eligible": 0.3,
+      "eligible_mass_kg": 13920.0,
+      "whole_part_counts": {
+        "Anchor shoe blocks": 96,
+        "Removable base counterweight": 2,
+        "Replaceable hopper tiles": 48,
+        "Kiln plinth blocks": 30,
+        "Fixture ballast blanks": 24,
+        "Radiator foot tiles": 52,
+        "Service apron pavers": 120,
+        "Crane ground pads": 4
+      },
+      "local_qualified_if_pass_kg": {
+        "glass": 3850.0,
+        "alloy": 240.0
+      },
+      "required_import_kg": 95910.0,
+      "conditional_commissioned_blocks_25yr": 1,
+      "conditional_capacity_additions_per_year": 0.04,
+      "all_daughter_mass_fraction": 0.0409,
+      "required_robot_h": 1532.0,
+      "commission_energy_kWh": 3800,
+      "confirmed_commissioned_years": [],
+      "hypothetical_10t_yr_funded_commission_years": [
+        25
+      ],
+      "actual_growth_per_yr": 0
+    },
+    {
+      "ballast_design": "R1 alloy",
+      "forming_yield_by_part": {
+        "Anchor shoe blocks": 0.86,
+        "Removable base counterweight": 0.95,
+        "Replaceable hopper tiles": 0.84,
+        "Kiln plinth blocks": 0.85,
+        "Fixture ballast blanks": 0.8,
+        "Radiator foot tiles": 0.9,
+        "Service apron pavers": 0.92,
+        "Crane ground pads": 0.85
+      },
+      "stock_required_kg": {
+        "glass": 8743.945843464307,
+        "alloy": 600.0
+      },
+      "target_fraction_of_eligible": 0.6,
+      "eligible_mass_kg": 13920.0,
+      "whole_part_counts": {
+        "Anchor shoe blocks": 192,
+        "Removable base counterweight": 4,
+        "Replaceable hopper tiles": 96,
+        "Kiln plinth blocks": 60,
+        "Fixture ballast blanks": 48,
+        "Radiator foot tiles": 105,
+        "Service apron pavers": 240,
+        "Crane ground pads": 9
+      },
+      "local_qualified_if_pass_kg": {
+        "glass": 7757.5,
+        "alloy": 480.0
+      },
+      "required_import_kg": 91762.5,
+      "conditional_commissioned_blocks_25yr": 0,
+      "conditional_capacity_additions_per_year": 0.0,
+      "all_daughter_mass_fraction": 0.082375,
+      "required_robot_h": 1815.5,
+      "commission_energy_kWh": 3800,
+      "confirmed_commissioned_years": [],
+      "hypothetical_10t_yr_funded_commission_years": [],
+      "actual_growth_per_yr": 0
+    },
+    {
+      "ballast_design": "R1 alloy",
+      "forming_yield_by_part": {
+        "Anchor shoe blocks": 0.86,
+        "Removable base counterweight": 0.95,
+        "Replaceable hopper tiles": 0.84,
+        "Kiln plinth blocks": 0.85,
+        "Fixture ballast blanks": 0.8,
+        "Radiator foot tiles": 0.9,
+        "Service apron pavers": 0.92,
+        "Crane ground pads": 0.85
+      },
+      "stock_required_kg": {
+        "glass": 12439.133546558955,
+        "alloy": 850.0
+      },
+      "target_fraction_of_eligible": 0.85,
+      "eligible_mass_kg": 13920.0,
+      "whole_part_counts": {
+        "Anchor shoe blocks": 272,
+        "Removable base counterweight": 6,
+        "Replaceable hopper tiles": 136,
+        "Kiln plinth blocks": 85,
+        "Fixture ballast blanks": 68,
+        "Radiator foot tiles": 149,
+        "Service apron pavers": 340,
+        "Crane ground pads": 13
+      },
+      "local_qualified_if_pass_kg": {
+        "glass": 11037.5,
+        "alloy": 680.0
+      },
+      "required_import_kg": 88282.5,
+      "conditional_commissioned_blocks_25yr": 0,
+      "conditional_capacity_additions_per_year": 0.0,
+      "all_daughter_mass_fraction": 0.117175,
+      "required_robot_h": 2051.75,
+      "commission_energy_kWh": 3800,
+      "confirmed_commissioned_years": [],
+      "hypothetical_10t_yr_funded_commission_years": [],
+      "actual_growth_per_yr": 0
+    },
+    {
+      "ballast_design": "glass ceramic thickened",
+      "forming_yield_by_part": {
+        "Anchor shoe blocks": 0.86,
+        "Removable base counterweight": 0.95,
+        "Replaceable hopper tiles": 0.84,
+        "Kiln plinth blocks": 0.85,
+        "Fixture ballast blanks": 0.8,
+        "Radiator foot tiles": 0.9,
+        "Service apron pavers": 0.92,
+        "Crane ground pads": 0.85
+      },
+      "stock_required_kg": {
+        "glass": 4638.394490359605
+      },
+      "target_fraction_of_eligible": 0.3,
+      "eligible_mass_kg": 13920.0,
+      "whole_part_counts": {
+        "Anchor shoe blocks": 96,
+        "Removable base counterweight": 2,
+        "Replaceable hopper tiles": 48,
+        "Kiln plinth blocks": 30,
+        "Fixture ballast blanks": 24,
+        "Radiator foot tiles": 52,
+        "Service apron pavers": 120,
+        "Crane ground pads": 4
+      },
+      "local_qualified_if_pass_kg": {
+        "glass": 4090.0
+      },
+      "required_import_kg": 95910.0,
+      "conditional_commissioned_blocks_25yr": 2,
+      "conditional_capacity_additions_per_year": 0.08,
+      "all_daughter_mass_fraction": 0.0409,
+      "required_robot_h": 1532.0,
+      "commission_energy_kWh": 3800,
+      "confirmed_commissioned_years": [],
+      "hypothetical_10t_yr_funded_commission_years": [
+        14,
+        24
+      ],
+      "actual_growth_per_yr": 0
+    },
+    {
+      "ballast_design": "glass ceramic thickened",
+      "forming_yield_by_part": {
+        "Anchor shoe blocks": 0.86,
+        "Removable base counterweight": 0.95,
+        "Replaceable hopper tiles": 0.84,
+        "Kiln plinth blocks": 0.85,
+        "Fixture ballast blanks": 0.8,
+        "Radiator foot tiles": 0.9,
+        "Service apron pavers": 0.92,
+        "Crane ground pads": 0.85
+      },
+      "stock_required_kg": {
+        "glass": 9343.945843464307
+      },
+      "target_fraction_of_eligible": 0.6,
+      "eligible_mass_kg": 13920.0,
+      "whole_part_counts": {
+        "Anchor shoe blocks": 192,
+        "Removable base counterweight": 4,
+        "Replaceable hopper tiles": 96,
+        "Kiln plinth blocks": 60,
+        "Fixture ballast blanks": 48,
+        "Radiator foot tiles": 105,
+        "Service apron pavers": 240,
+        "Crane ground pads": 9
+      },
+      "local_qualified_if_pass_kg": {
+        "glass": 8237.5
+      },
+      "required_import_kg": 91762.5,
+      "conditional_commissioned_blocks_25yr": 2,
+      "conditional_capacity_additions_per_year": 0.08,
+      "all_daughter_mass_fraction": 0.082375,
+      "required_robot_h": 1815.5,
+      "commission_energy_kWh": 3800,
+      "confirmed_commissioned_years": [],
+      "hypothetical_10t_yr_funded_commission_years": [
+        15,
+        24
+      ],
+      "actual_growth_per_yr": 0
+    },
+    {
+      "ballast_design": "glass ceramic thickened",
+      "forming_yield_by_part": {
+        "Anchor shoe blocks": 0.86,
+        "Removable base counterweight": 0.95,
+        "Replaceable hopper tiles": 0.84,
+        "Kiln plinth blocks": 0.85,
+        "Fixture ballast blanks": 0.8,
+        "Radiator foot tiles": 0.9,
+        "Service apron pavers": 0.92,
+        "Crane ground pads": 0.85
+      },
+      "stock_required_kg": {
+        "glass": 13289.133546558955
+      },
+      "target_fraction_of_eligible": 0.85,
+      "eligible_mass_kg": 13920.0,
+      "whole_part_counts": {
+        "Anchor shoe blocks": 272,
+        "Removable base counterweight": 6,
+        "Replaceable hopper tiles": 136,
+        "Kiln plinth blocks": 85,
+        "Fixture ballast blanks": 68,
+        "Radiator foot tiles": 149,
+        "Service apron pavers": 340,
+        "Crane ground pads": 13
+      },
+      "local_qualified_if_pass_kg": {
+        "glass": 11717.5
+      },
+      "required_import_kg": 88282.5,
+      "conditional_commissioned_blocks_25yr": 2,
+      "conditional_capacity_additions_per_year": 0.08,
+      "all_daughter_mass_fraction": 0.117175,
+      "required_robot_h": 2051.75,
+      "commission_energy_kWh": 3800,
+      "confirmed_commissioned_years": [],
+      "hypothetical_10t_yr_funded_commission_years": [
+        14,
+        23
+      ],
+      "actual_growth_per_yr": 0
+    }
+  ],
+  "prospector": {
+    "generated_kWh": 248909.65431292113,
+    "loads_kWh": {
+      "critical_from_sun": 9700.322393260622,
+      "pack_charge_input": 565.5964241212407,
+      "lit_increment": 10162.81499999998,
+      "accepted_assay_bus": 24000.0
+    },
+    "curtailed_kWh": 204480.92049551103,
+    "essential_unserved_kWh": 0.0,
+    "first_loss_h": null,
+    "loss_events": 0,
+    "lockout_h": 0,
+    "supervised_recoveries": 0,
+    "minimum_pack_kWh": 566.9189645228313,
+    "end_pack_kWh": 666.4000000000001,
+    "critical_from_battery_kWh": 505.0776067402683,
+    "productive_h": 0.0,
+    "customer_h": 3000.0,
+    "starts": 0,
+    "completed_starts": 0,
+    "interrupted_starts": 0,
+    "rejected_first_article_h": 0,
+    "cold_peak_kW": 10.497692756512329,
+    "warm_peak_kW": 0.0,
+    "months": [
+      {
+        "customer_h": 631
+      },
+      {
+        "customer_h": 672
+      },
+      {
+        "customer_h": 744
+      },
+      {
+        "customer_h": 720
+      },
+      {
+        "customer_h": 233
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "reference_100t_thermal_screen": {
+    "generated_kWh": 1997220.260159358,
+    "loads_kWh": {
+      "critical_from_sun": 41657.06265723432,
+      "pack_charge_input": 2399.705870958229,
+      "lit_increment": 82410.0,
+      "accepted_assay_bus": 24000.0
+    },
+    "curtailed_kWh": 1846753.491631169,
+    "essential_unserved_kWh": 0.0,
+    "first_loss_h": null,
+    "loss_events": 0,
+    "lockout_h": 0,
+    "supervised_recoveries": 0,
+    "minimum_pack_kWh": 708.2367419848647,
+    "end_pack_kWh": 1142.4,
+    "critical_from_battery_kWh": 2142.9373427656847,
+    "productive_h": 0.0,
+    "customer_h": 3000.0,
+    "starts": 0,
+    "completed_starts": 0,
+    "interrupted_starts": 0,
+    "rejected_first_article_h": 0,
+    "cold_peak_kW": 28.400000000000006,
+    "warm_peak_kW": 0.0,
+    "months": [
+      {
+        "customer_h": 646
+      },
+      {
+        "customer_h": 672
+      },
+      {
+        "customer_h": 744
+      },
+      {
+        "customer_h": 720
+      },
+      {
+        "customer_h": 218
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "energy_sensitivities_MJ_kg": [
+    50,
+    150,
+    400,
+    12000,
+    31496.36645962733
+  ],
+  "growth_physical_limit": "No additional dated lunar cargo or local buyer for a new factory. All actual commissioned growth is zero."
+}

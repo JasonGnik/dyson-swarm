@@ -1,0 +1,1059 @@
+{
+  "status": "UNVERIFIED concept CAD - v3",
+  "units": {
+    "STEP": "mm",
+    "STL": "mm (unitless format)",
+    "GLB": "m"
+  },
+  "nominal_axial_span_km": 44.0,
+  "directions": {
+    "Sun": "-X",
+    "hydrogen_return": "-X",
+    "helium_exhaust": "+X"
+  },
+  "envelopes_km_from_yaml": {
+    "collector_outer_diameter": 24.0,
+    "collector_inner_diameter": 20.0,
+    "collector_length": 3.0,
+    "separator_diameter": 12.0,
+    "separator_length": 7.0,
+    "core_diameter": 16.0,
+    "core_length": 12.0,
+    "nozzle_inlet_diameter": 8.0,
+    "nozzle_exit_diameter": 18.0,
+    "nozzle_wall": 0.75,
+    "nozzle_length": 13.0,
+    "return_diameter": 5.0,
+    "return_bore": 3.0,
+    "return_length": 10.0,
+    "radiator_length": 12.0,
+    "radiator_width": 9.0,
+    "radiator_thickness": 0.3,
+    "assembly_clearance": 0.5
+  },
+  "solid_count": 1670,
+  "subsystems": {
+    "01 Magnetic intake": {
+      "count": 356,
+      "bounds_km": [
+        [
+          -16.983,
+          -11.99994,
+          -12.0
+        ],
+        [
+          -13.10151,
+          11.99994,
+          12.0
+        ]
+      ],
+      "parts": {
+        "Annular cryostat jacket": {
+          "count": 7,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            0.25,
+            23.64,
+            23.64
+          ]
+        },
+        "Coil case band": {
+          "count": 7,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            0.115,
+            23.68,
+            23.68
+          ]
+        },
+        "Jacket flange bead": {
+          "count": 14,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.07,
+            23.542,
+            23.542
+          ]
+        },
+        "Cryostat support saddle": {
+          "count": 112,
+          "mass": "illustrative; unallocated",
+          "material": "Ceramic enamel",
+          "envelope_km": [
+            0.27,
+            0.26439,
+            0.27331
+          ]
+        },
+        "Plasma-facing liner petal": {
+          "count": 28,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            2.67,
+            2.8268,
+            2.8268
+          ]
+        },
+        "Collector longeron": {
+          "count": 32,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            1.41285,
+            1.06263,
+            1.06263
+          ]
+        },
+        "Collector diagonal": {
+          "count": 32,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            1.42443,
+            4.58258,
+            4.58258
+          ]
+        },
+        "Collector circumferential chord": {
+          "count": 48,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.095,
+            4.57629,
+            4.57629
+          ]
+        },
+        "Collector lattice node": {
+          "count": 48,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.18,
+            0.17988,
+            0.18
+          ]
+        },
+        "Collector to separator spoke": {
+          "count": 16,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            1.01741,
+            4.74868,
+            4.74868
+          ]
+        },
+        "Collector cryogenic supply": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Coolant alloy",
+          "envelope_km": [
+            2.6478,
+            4.60092,
+            4.60092
+          ]
+        },
+        "Collector cryogenic supply elbow": {
+          "count": 4,
+          "mass": "illustrative; unallocated",
+          "material": "Coolant alloy",
+          "envelope_km": [
+            0.1728,
+            0.17268,
+            0.1728
+          ]
+        }
+      }
+    },
+    "02 H / He separator": {
+      "count": 123,
+      "bounds_km": [
+        [
+          -14.92993,
+          -6.09798,
+          -5.72
+        ],
+        [
+          -5.57736,
+          6.22646,
+          5.72
+        ]
+      ],
+      "parts": {
+        "Annular separator vessel": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            2.07667,
+            10.54,
+            10.54
+          ]
+        },
+        "Separator winding": {
+          "count": 18,
+          "mass": "illustrative; unallocated",
+          "material": "Copper / REBCO winding pack",
+          "envelope_km": [
+            0.17,
+            10.89,
+            10.89
+          ]
+        },
+        "Winding spacer": {
+          "count": 18,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            0.07,
+            10.73,
+            10.73
+          ]
+        },
+        "Separator end flange": {
+          "count": 6,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.157,
+            11.44,
+            11.44
+          ]
+        },
+        "Separator load shoe": {
+          "count": 36,
+          "mass": "illustrative; unallocated",
+          "material": "Ceramic enamel",
+          "envelope_km": [
+            1.70333,
+            0.38536,
+            0.40326
+          ]
+        },
+        "Separator valve body": {
+          "count": 12,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            0.78,
+            0.61203,
+            0.62103
+          ]
+        },
+        "Separator valve actuator": {
+          "count": 12,
+          "mass": "illustrative; unallocated",
+          "material": "Gold polyimide MLI",
+          "envelope_km": [
+            0.38,
+            0.39598,
+            0.39598
+          ]
+        },
+        "Hydrogen return duct": {
+          "count": 6,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            1.57512,
+            0.96506,
+            2.97964
+          ]
+        },
+        "Hydrogen return duct elbow": {
+          "count": 4,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            0.5184,
+            0.51805,
+            0.5184
+          ]
+        },
+        "Helium feed crossover": {
+          "count": 4,
+          "mass": "illustrative; unallocated",
+          "material": "Service orange",
+          "envelope_km": [
+            1.0158,
+            0.91023,
+            0.58
+          ]
+        },
+        "Helium feed crossover elbow": {
+          "count": 2,
+          "mass": "illustrative; unallocated",
+          "material": "Service orange",
+          "envelope_km": [
+            0.6264,
+            0.62598,
+            0.6264
+          ]
+        },
+        "Separator plumbing manifold": {
+          "count": 2,
+          "mass": "illustrative; unallocated",
+          "material": "Coolant alloy",
+          "envelope_km": [
+            6.15,
+            0.26,
+            0.26
+          ]
+        }
+      }
+    },
+    "03 Linear fusion core": {
+      "count": 291,
+      "bounds_km": [
+        [
+          -6.0,
+          -7.84539,
+          -7.84601
+        ],
+        [
+          6.0,
+          7.87494,
+          7.84601
+        ]
+      ],
+      "parts": {
+        "Vacuum vessel with axial bore": {
+          "count": 1,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            11.42,
+            10.08,
+            10.08
+          ]
+        },
+        "Reactor end bulkhead": {
+          "count": 2,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.39,
+            14.9,
+            14.9
+          ]
+        },
+        "Plasma port collar": {
+          "count": 2,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            0.44,
+            6.88,
+            6.88
+          ]
+        },
+        "Axial field coil band": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            0.54,
+            15.47907,
+            15.47907
+          ]
+        },
+        "REBCO winding turn": {
+          "count": 32,
+          "mass": "illustrative; unallocated",
+          "material": "Copper / REBCO winding pack",
+          "envelope_km": [
+            0.106,
+            15.58507,
+            15.58507
+          ]
+        },
+        "Field coil retaining lip": {
+          "count": 16,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.059,
+            15.57907,
+            15.57907
+          ]
+        },
+        "Winding case clamp": {
+          "count": 144,
+          "mass": "illustrative; unallocated",
+          "material": "Ceramic enamel",
+          "envelope_km": [
+            0.46,
+            0.44136,
+            0.4414
+          ]
+        },
+        "Removable blanket cassette": {
+          "count": 54,
+          "mass": "illustrative; unallocated",
+          "material": "Ceramic enamel",
+          "envelope_km": [
+            3.4,
+            1.93558,
+            1.93241
+          ]
+        },
+        "Core axial tie bar": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            11.5,
+            0.23,
+            0.23
+          ]
+        },
+        "Radial injector or service penetration": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            0.69,
+            1.95869,
+            1.95869
+          ]
+        },
+        "Injector flange": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.98,
+            0.97581,
+            0.97581
+          ]
+        },
+        "Injector services pack": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Gold polyimide MLI",
+          "envelope_km": [
+            0.64,
+            0.51899,
+            0.47401
+          ]
+        }
+      }
+    },
+    "04 Helium magnetic nozzle": {
+      "count": 274,
+      "bounds_km": [
+        [
+          5.926,
+          -8.975,
+          -8.975
+        ],
+        [
+          19.5,
+          9.0203,
+          8.975
+        ]
+      ],
+      "parts": {
+        "Throat transition case": {
+          "count": 1,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            0.64,
+            8.0,
+            8.0
+          ]
+        },
+        "Throat winding stack": {
+          "count": 5,
+          "mass": "illustrative; unallocated",
+          "material": "Copper / REBCO winding pack",
+          "envelope_km": [
+            0.16,
+            8.04,
+            8.04
+          ]
+        },
+        "Nozzle field coil hoop": {
+          "count": 10,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            0.31,
+            17.76,
+            17.76
+          ]
+        },
+        "Nozzle winding band": {
+          "count": 10,
+          "mass": "illustrative; unallocated",
+          "material": "Copper / REBCO winding pack",
+          "envelope_km": [
+            0.15,
+            17.95,
+            17.95
+          ]
+        },
+        "Nozzle hoop rim": {
+          "count": 20,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.086,
+            17.868,
+            17.868
+          ]
+        },
+        "Nozzle structural longeron": {
+          "count": 48,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            3.69527,
+            2.03651,
+            2.03651
+          ]
+        },
+        "Nozzle bay diagonal": {
+          "count": 48,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            3.69092,
+            4.57442,
+            4.57442
+          ]
+        },
+        "Nozzle coil mount": {
+          "count": 120,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            0.32,
+            0.35037,
+            0.4396
+          ]
+        },
+        "Core to nozzle transition strut": {
+          "count": 12,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.828,
+            1.00124,
+            1.00124
+          ]
+        }
+      }
+    },
+    "05 Hydrogen return accelerator": {
+      "count": 106,
+      "bounds_km": [
+        [
+          -24.5,
+          -2.5,
+          -2.5
+        ],
+        [
+          -14.565,
+          2.5,
+          2.5
+        ]
+      ],
+      "parts": {
+        "Accelerator beam vacuum tube": {
+          "count": 1,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            9.87,
+            3.24,
+            3.24
+          ]
+        },
+        "Sunward emitter face": {
+          "count": 1,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.32,
+            5.0,
+            5.0
+          ]
+        },
+        "Drift-tube RF cell": {
+          "count": 12,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            0.43493,
+            4.46,
+            4.46
+          ]
+        },
+        "Return field winding": {
+          "count": 36,
+          "mass": "illustrative; unallocated",
+          "material": "Copper / REBCO winding pack",
+          "envelope_km": [
+            0.132,
+            4.672,
+            4.672
+          ]
+        },
+        "RF drive module": {
+          "count": 48,
+          "mass": "illustrative; unallocated",
+          "material": "Gold polyimide MLI",
+          "envelope_km": [
+            0.52037,
+            0.41562,
+            0.42461
+          ]
+        },
+        "Accelerator rail": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            9.75,
+            0.15,
+            0.15
+          ]
+        }
+      }
+    },
+    "06 Port radiator": {
+      "count": 154,
+      "bounds_km": [
+        [
+          -6.085,
+          -17.85121,
+          -4.6526
+        ],
+        [
+          6.085,
+          -5.55,
+          -3.125
+        ]
+      ],
+      "parts": {
+        "Radiator heat-pipe header": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Heat-pipe header",
+          "envelope_km": [
+            12.0,
+            0.26,
+            0.26
+          ]
+        },
+        "Radiator tile cassette": {
+          "count": 18,
+          "mass": "illustrative; unallocated",
+          "material": "Radiator ceramic",
+          "envelope_km": [
+            1.92,
+            2.92,
+            0.3
+          ]
+        },
+        "Tile heat-pipe rib": {
+          "count": 90,
+          "mass": "illustrative; unallocated",
+          "material": "Heat-pipe header",
+          "envelope_km": [
+            0.062,
+            2.8,
+            0.062
+          ]
+        },
+        "Tile frame rail": {
+          "count": 18,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.12,
+            2.93,
+            0.352
+          ]
+        },
+        "Radiator support boom": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.33,
+            9.53242,
+            0.39999
+          ]
+        },
+        "Radiator hinge barrel": {
+          "count": 2,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.76,
+            0.63,
+            0.63
+          ]
+        },
+        "Core coolant supply and return trunk": {
+          "count": 12,
+          "mass": "illustrative; unallocated",
+          "material": "Coolant alloy",
+          "envelope_km": [
+            0.19,
+            2.22,
+            1.37738
+          ]
+        },
+        "Core coolant supply and return trunk elbow": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Coolant alloy",
+          "envelope_km": [
+            0.2052,
+            0.20506,
+            0.2052
+          ]
+        }
+      }
+    },
+    "07 Starboard radiator": {
+      "count": 154,
+      "bounds_km": [
+        [
+          -6.085,
+          5.55,
+          -4.6526
+        ],
+        [
+          6.085,
+          17.85121,
+          -3.125
+        ]
+      ],
+      "parts": {
+        "Radiator heat-pipe header": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Heat-pipe header",
+          "envelope_km": [
+            12.0,
+            0.26,
+            0.26
+          ]
+        },
+        "Radiator tile cassette": {
+          "count": 18,
+          "mass": "illustrative; unallocated",
+          "material": "Radiator ceramic",
+          "envelope_km": [
+            1.92,
+            2.92,
+            0.3
+          ]
+        },
+        "Tile heat-pipe rib": {
+          "count": 90,
+          "mass": "illustrative; unallocated",
+          "material": "Heat-pipe header",
+          "envelope_km": [
+            0.062,
+            2.8,
+            0.062
+          ]
+        },
+        "Tile frame rail": {
+          "count": 18,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.12,
+            2.93,
+            0.352
+          ]
+        },
+        "Radiator support boom": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.33,
+            9.53242,
+            0.39999
+          ]
+        },
+        "Radiator hinge barrel": {
+          "count": 2,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.76,
+            0.63,
+            0.63
+          ]
+        },
+        "Core coolant supply and return trunk": {
+          "count": 12,
+          "mass": "illustrative; unallocated",
+          "material": "Coolant alloy",
+          "envelope_km": [
+            0.19,
+            2.22,
+            1.37738
+          ]
+        },
+        "Core coolant supply and return trunk elbow": {
+          "count": 8,
+          "mass": "illustrative; unallocated",
+          "material": "Coolant alloy",
+          "envelope_km": [
+            0.2052,
+            0.20506,
+            0.2052
+          ]
+        }
+      }
+    },
+    "08 Structural spine": {
+      "count": 114,
+      "bounds_km": [
+        [
+          -24.185,
+          -8.595,
+          -8.595
+        ],
+        [
+          7.61013,
+          8.595,
+          8.595
+        ]
+      ],
+      "parts": {
+        "Box spine longeron": {
+          "count": 32,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            7.7731,
+            3.22198,
+            3.22198
+          ]
+        },
+        "Spine gusset node": {
+          "count": 32,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.47,
+            0.46969,
+            0.47
+          ]
+        },
+        "Box spine diagonal": {
+          "count": 24,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            7.87451,
+            12.05091,
+            12.05091
+          ]
+        },
+        "Box spine cross brace": {
+          "count": 24,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            7.85116,
+            12.03997,
+            12.03997
+          ]
+        },
+        "Spine load distribution collar": {
+          "count": 2,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.27,
+            17.19,
+            17.19
+          ]
+        }
+      }
+    },
+    "09 Station services": {
+      "count": 98,
+      "bounds_km": [
+        [
+          -5.695,
+          -7.105,
+          5.345
+        ],
+        [
+          5.2,
+          6.57,
+          6.96
+        ]
+      ],
+      "parts": {
+        "Service pallet": {
+          "count": 14,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.95,
+            0.88,
+            0.39
+          ]
+        },
+        "Kapton power converter": {
+          "count": 14,
+          "mass": "illustrative; unallocated",
+          "material": "Gold polyimide MLI",
+          "envelope_km": [
+            0.84,
+            0.69,
+            0.41
+          ]
+        },
+        "Power converter rib": {
+          "count": 42,
+          "mass": "illustrative; unallocated",
+          "material": "Graphite composite",
+          "envelope_km": [
+            0.058,
+            0.72,
+            0.09
+          ]
+        },
+        "Power bus conduit": {
+          "count": 2,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            9.04,
+            0.22,
+            0.22
+          ]
+        },
+        "Cryoplant dewar": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Machined silver",
+          "envelope_km": [
+            0.54,
+            1.4,
+            0.54
+          ]
+        },
+        "Dewar band": {
+          "count": 6,
+          "mass": "illustrative; unallocated",
+          "material": "Blue cryostat",
+          "envelope_km": [
+            0.59,
+            0.08,
+            0.59
+          ]
+        },
+        "Habitat pressure module": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Ceramic enamel",
+          "envelope_km": [
+            0.8,
+            0.62,
+            0.62
+          ]
+        },
+        "Control module optical port": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Optical glazing",
+          "envelope_km": [
+            0.26,
+            0.13,
+            0.26
+          ]
+        },
+        "Docking catwalk": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Titanium truss",
+          "envelope_km": [
+            0.42,
+            0.74,
+            0.18
+          ]
+        },
+        "Berth access tunnel": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Ceramic enamel",
+          "envelope_km": [
+            0.09,
+            0.44,
+            0.09
+          ]
+        },
+        "Docking capture collar": {
+          "count": 3,
+          "mass": "illustrative; unallocated",
+          "material": "Service orange",
+          "envelope_km": [
+            0.16,
+            0.09,
+            0.16
+          ]
+        },
+        "Docked maintenance tender": {
+          "count": 1,
+          "mass": "illustrative; unallocated",
+          "material": "Ceramic enamel",
+          "envelope_km": [
+            0.095,
+            0.23,
+            0.073
+          ]
+        },
+        "Tender canopy": {
+          "count": 1,
+          "mass": "illustrative; unallocated",
+          "material": "Optical glazing",
+          "envelope_km": [
+            0.049,
+            0.065,
+            0.024
+          ]
+        }
+      }
+    }
+  },
+  "mass_budget_kg_from_engine_hardware_mass_kg": {
+    "magnetic_collector": 40000000000000.0,
+    "reactor": 30000000000000.0,
+    "accelerators": 30000000000000.0
+  },
+  "radiators": {
+    "display": "Representative station panels; full field requires independent support",
+    "required_footprint_m2": 1.628100313231512e+21,
+    "sphere_area_fraction": 0.03618265982059711,
+    "radius_AU": 0.4,
+    "source": "calcs/out/02_engine.json, realistic scenario"
+  },
+  "notes": [
+    "Hardware mass budget categories are unallocated to shop parts.",
+    "Part envelopes are maximum per-type world-aligned tessellated dimensions.",
+    "Drum paths, field geometry, blanket, structural joints and coolant circuits are illustrative.",
+    "STL contains individual closed part shells with intended overlaps at mechanical joints.",
+    "Open CASCADE's strict millimetre-scale STEP check can flag imported curve parameters. Run station_v3.py --verify-step to validate the reopened solids with a 0.1 mm same-parameter repair where needed."
+  ]
+}

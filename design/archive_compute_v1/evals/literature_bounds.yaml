@@ -1,0 +1,25 @@
+# FAIL for reference constants; WARN for engineering screens and concept comparisons.
+world_energy:
+  {doc: mission, path: reference.world_energy_demand_iea_2025, unit: TW, min: 19, max: 22, severity: FAIL, source: "https://www.iea.org/files/1027b259-ce5a-4f0d-8d03-3ba0338eaa18/WorldEnergyOutlook2026.pdf", basis: "IEA global energy demand, average primary-energy-equivalent power; broad screening band."}
+solar_luminosity:
+  {param: L_sun_W, unit: W, min: 3.82799e26, max: 3.82801e26, severity: FAIL, source: "https://arxiv.org/abs/1605.09788", basis: "IAU 2015 nominal conversion constant 3.828e26 W, with rounding allowance."}
+mercury_escape:
+  {doc: materials, path: surface.escape_speed, unit: km/s, min: 4.24, max: 4.26, severity: FAIL, source: "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html", basis: "NASA Mercury surface escape speed, about 4.25 km/s."}
+mercury_Al:
+  {doc: materials, path: surface.elemental_mass_fractions.Al, unit: dimensionless, min: 0.04, max: 0.12, severity: WARN, source: "https://arxiv.org/abs/1712.02187", basis: "Broad bulk-regolith screen centered on MESSENGER XRS/GRS averages and regional variability; not ore-grade bounds."}
+mercury_Si:
+  {doc: materials, path: surface.elemental_mass_fractions.Si, unit: dimensionless, min: 0.23, max: 0.36, severity: WARN, source: "https://arxiv.org/abs/1712.02187", basis: "Broad bulk-regolith screen around MESSENGER Si abundance; not an extraction yield."}
+mercury_Fe:
+  {doc: materials, path: surface.elemental_mass_fractions.Fe, unit: dimensionless, min: 0.005, max: 0.04, severity: WARN, source: "https://arxiv.org/abs/1712.02187", basis: "Broad low-Fe bulk-regolith screen based on MESSENGER measurements."}
+thin_film_pv:
+  {doc: collector, path: cell_reference_efficiency, unit: dimensionless, min: 0.15, max: 0.25, severity: WARN, source: "https://doi.org/10.1002/PIP.2573", basis: "Ambient terrestrial CIGS/CdTe comparator with screening margin; excludes hot near-Sun aperture efficiencies."}
+mass_driver:
+  {doc: logistics, path: launcher_and_transfers.launcher_efficiency, unit: dimensionless, min: 0.50, max: 0.90, severity: WARN, source: "https://ntrs.nasa.gov/citations/19790024059", basis: "Evaluator sensitivity band for electric-to-payload kinetic efficiency informed by concept work. Full-scale Mercury efficiency is unverified."}
+microwave_dc_to_dc:
+  {doc: beam, path: ground_networks.geo_zenith.2.45_GHz.per_site.end_to_end, unit: dimensionless, min: 0.45, max: 0.72, severity: WARN, source: "https://ntrs.nasa.gov/api/citations/19900012479/downloads/19900012479.pdf", basis: "Concept and test comparator around 54% DC-to-DC, with margin for different links; excludes PV."}
+starship_leo:
+  {doc: logistics, path: starship_lambert.LEO_payload_design_floor, unit: metric_ton, min: 100, max: 250, severity: WARN, source: "https://www.spacex.com/vehicles/starship/", basis: "Advertised LEO performance across vehicle and recoverability assumptions, not demonstrated Mercury payload."}
+replication_doubling:
+  {doc: factory, path: engineering_doubling, unit: year, min: 0.5, max: 5, severity: WARN, source: "https://pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf", basis: "Evaluator order-of-magnitude screen for concept growth. Armstrong and Sandberg's power feedback and deployment delay do not measure factory mass doubling."}
+metzger_bootstrap:
+  {doc: factory, path: sources_reported_concept_inputs.metzger_bootstrap_horizon, unit: year, min: 15, max: 25, severity: WARN, source: "https://arxiv.org/abs/1612.03238", basis: "Staged lunar industrial bootstrap over about two decades; no empirical factory doubling time is inferred."}

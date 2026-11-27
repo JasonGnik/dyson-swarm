@@ -1,0 +1,1778 @@
+{
+  "radius": {
+    "value": 0.55,
+    "unit": "astronomical_unit"
+  },
+  "collector_side": {
+    "value": 0.05,
+    "unit": "kilometer"
+  },
+  "collector_mass": {
+    "value": 725.0,
+    "unit": "kilogram"
+  },
+  "center_keep_out_all_pairs": {
+    "value": 250.0,
+    "unit": "meter"
+  },
+  "position_error_per_unit": {
+    "value": 50.0,
+    "unit": "meter"
+  },
+  "slot_pitch_nominal": {
+    "value": 0.35000000000000003,
+    "unit": "kilometer"
+  },
+  "lane_pitch": {
+    "value": 0.5,
+    "unit": "kilometer"
+  },
+  "radial_excursion_sum_budget_inside_keep_out": {
+    "value": 0.25,
+    "unit": "kilometer"
+  },
+  "period": {
+    "value": 149.18203418389572,
+    "unit": "day"
+  },
+  "orbital_speed": {
+    "value": 40.108618434522526,
+    "unit": "kilometer / second"
+  },
+  "baseline_cases": {
+    "phase2": {
+      "nominal_aperture_fraction": {
+        "value": 0.010050335853501442,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 3.420004152037566e+17,
+        "unit": "dimensionless"
+      },
+      "slots_per_full_ring": {
+        "value": 1469680751.0,
+        "unit": "dimensionless"
+      },
+      "rings": {
+        "value": 232703882.0,
+        "unit": "dimensionless"
+      },
+      "unique_lane_span_required": {
+        "value": 116351940.5,
+        "unit": "kilometer"
+      },
+      "lanes_available_in_reference_band": {
+        "value": 1645577.0,
+        "unit": "dimensionless"
+      },
+      "max_nominal_aperture_fraction_using_unique_lanes": {
+        "value": 7.107144677597324e-05,
+        "unit": "dimensionless"
+      },
+      "min_peak_rings_per_lane_in_reference_band": {
+        "value": 142.0,
+        "unit": "dimensionless"
+      },
+      "inner_lane": {
+        "value": 0.54725,
+        "unit": "astronomical_unit"
+      },
+      "outer_lane": {
+        "value": 0.55275,
+        "unit": "astronomical_unit"
+      },
+      "same_slot_spacing": {
+        "value": 0.3500000001690602,
+        "unit": "kilometer"
+      },
+      "redundant_control_mass_within_collector_allowance": {
+        "value": 3.420004152037566e+18,
+        "unit": "kilogram"
+      },
+      "additional_relay_mass": {
+        "value": 1.669923902362095e+16,
+        "unit": "kilogram"
+      },
+      "permanent_control_losses": {
+        "value": 342000415.20375663,
+        "unit": "1 / year"
+      },
+      "retirements_at_steady_inventory": {
+        "value": 6.840008304075132e+16,
+        "unit": "1 / year"
+      },
+      "ideal_unshaded_electric_power": {
+        "value": 1.2559314888188536e+23,
+        "unit": "watt"
+      },
+      "kinetic_gas_randomized_shell": {
+        "shell_width": {
+          "value": 822788.2888499908,
+          "unit": "kilometer"
+        },
+        "mean_relative_speed": {
+          "value": 51.06787907552782,
+          "unit": "kilometer / second"
+        },
+        "contact_envelope": {
+          "center_distance": {
+            "value": 0.07071067811865475,
+            "unit": "kilometer"
+          },
+          "per_collector_rate": {
+            "value": 0.3386337862058115,
+            "unit": "1 / day"
+          },
+          "per_collector_probability_one_orbit": {
+            "value": 1.0,
+            "unit": "dimensionless"
+          },
+          "fleet_pair_rate": {
+            "value": 670213515534.7667,
+            "unit": "1 / second"
+          },
+          "mean_wait_per_collector": {
+            "value": 70.87302265053232,
+            "unit": "hour"
+          }
+        },
+        "keep_out_conjunction": {
+          "center_distance": {
+            "value": 0.25,
+            "unit": "kilometer"
+          },
+          "per_collector_rate": {
+            "value": 4.232922327572644,
+            "unit": "1 / day"
+          },
+          "per_collector_probability_one_orbit": {
+            "value": 1.0,
+            "unit": "dimensionless"
+          },
+          "fleet_pair_rate": {
+            "value": 8377668944184.583,
+            "unit": "1 / second"
+          },
+          "mean_wait_per_collector": {
+            "value": 5.669841812042586,
+            "unit": "hour"
+          }
+        }
+      },
+      "comms": {
+        "relay_groups": {
+          "value": 333984780472419.0,
+          "unit": "dimensionless"
+        },
+        "total_nodes_including_relays": {
+          "value": 3.4266838476470144e+17,
+          "unit": "dimensionless"
+        },
+        "collectors_per_relay_max": {
+          "value": 1024.0,
+          "unit": "dimensionless"
+        },
+        "per_collector_payload_rate": {
+          "value": 17.066666666666666,
+          "unit": "bit / second"
+        },
+        "full_group_payload_rate": {
+          "value": 17.476266666666668,
+          "unit": "kilobit / second"
+        },
+        "fleet_raw_payload_rate": {
+          "value": 5836807086.144113,
+          "unit": "gigabit / second"
+        }
+      },
+      "scenario_id": "phase2_unique_radial_lanes",
+      "selected": true,
+      "shading": {
+        "ray_samples": {
+          "value": 100000.0,
+          "unit": "dimensionless"
+        },
+        "seeded_configurations": {
+          "value": 100000.0,
+          "unit": "dimensionless"
+        },
+        "collectors": {
+          "value": 2418472841188327.0,
+          "unit": "dimensionless"
+        },
+        "nominal_aperture_fraction": {
+          "value": 7.107144677597324e-05,
+          "unit": "dimensionless"
+        },
+        "sampled_unshaded_optical_depth": {
+          "value": 6e-05,
+          "unit": "dimensionless"
+        },
+        "sampled_captured_fraction": {
+          "value": 6e-05,
+          "unit": "dimensionless"
+        },
+        "sampled_capture_standard_error": {
+          "value": 2.4494162569885914e-05,
+          "unit": "dimensionless"
+        },
+        "sampled_shading_loss": {
+          "value": 0.0,
+          "unit": "dimensionless"
+        },
+        "analytic_captured_fraction": {
+          "value": 7.10706977829974e-05,
+          "unit": "dimensionless"
+        },
+        "analytic_shading_loss": {
+          "value": 3.553574823178529e-05,
+          "unit": "dimensionless"
+        }
+      },
+      "Lacki_orbit_over_nominal_fraction": {
+        "value": 40.63925381897073,
+        "unit": "year"
+      }
+    },
+    "phase3": {
+      "nominal_aperture_fraction": {
+        "value": 4.60517018598809,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.5670820743201164e+20,
+        "unit": "dimensionless"
+      },
+      "slots_per_full_ring": {
+        "value": 1469680751.0,
+        "unit": "dimensionless"
+      },
+      "rings": {
+        "value": 106627379671.0,
+        "unit": "dimensionless"
+      },
+      "unique_lane_span_required": {
+        "value": 53313689835.0,
+        "unit": "kilometer"
+      },
+      "lanes_available_in_reference_band": {
+        "value": 1645577.0,
+        "unit": "dimensionless"
+      },
+      "max_nominal_aperture_fraction_using_unique_lanes": {
+        "value": 7.107144677597324e-05,
+        "unit": "dimensionless"
+      },
+      "min_peak_rings_per_lane_in_reference_band": {
+        "value": 64797.0,
+        "unit": "dimensionless"
+      },
+      "inner_lane": {
+        "value": 0.54725,
+        "unit": "astronomical_unit"
+      },
+      "outer_lane": {
+        "value": 0.55275,
+        "unit": "astronomical_unit"
+      },
+      "same_slot_spacing": {
+        "value": 0.3500000001690602,
+        "unit": "kilometer"
+      },
+      "redundant_control_mass_within_collector_allowance": {
+        "value": 1.5670820743201164e+21,
+        "unit": "kilogram"
+      },
+      "additional_relay_mass": {
+        "value": 7.651767941016194e+18,
+        "unit": "kilogram"
+      },
+      "permanent_control_losses": {
+        "value": 156708207432.01166,
+        "unit": "1 / year"
+      },
+      "retirements_at_steady_inventory": {
+        "value": 3.134164148640233e+19,
+        "unit": "1 / year"
+      },
+      "ideal_unshaded_electric_power": {
+        "value": 5.754810916032428e+25,
+        "unit": "watt"
+      },
+      "kinetic_gas_randomized_shell": {
+        "shell_width": {
+          "value": 822788.2888499908,
+          "unit": "kilometer"
+        },
+        "mean_relative_speed": {
+          "value": 51.06787907552782,
+          "unit": "kilometer / second"
+        },
+        "contact_envelope": {
+          "center_distance": {
+            "value": 0.07071067811865475,
+            "unit": "kilometer"
+          },
+          "per_collector_rate": {
+            "value": 155.1655824178219,
+            "unit": "1 / day"
+          },
+          "per_collector_probability_one_orbit": {
+            "value": 1.0,
+            "unit": "dimensionless"
+          },
+          "fleet_pair_rate": {
+            "value": 1.407159738185239e+17,
+            "unit": "1 / second"
+          },
+          "mean_wait_per_collector": {
+            "value": 0.15467347607650542,
+            "unit": "hour"
+          }
+        },
+        "keep_out_conjunction": {
+          "center_distance": {
+            "value": 0.25,
+            "unit": "kilometer"
+          },
+          "per_collector_rate": {
+            "value": 1939.5697802227735,
+            "unit": "1 / day"
+          },
+          "per_collector_probability_one_orbit": {
+            "value": 1.0,
+            "unit": "dimensionless"
+          },
+          "fleet_pair_rate": {
+            "value": 1.7589496727315487e+18,
+            "unit": "1 / second"
+          },
+          "mean_wait_per_collector": {
+            "value": 0.012373878086120433,
+            "unit": "hour"
+          }
+        }
+      },
+      "comms": {
+        "relay_groups": {
+          "value": 1.5303535882032387e+17,
+          "unit": "dimensionless"
+        },
+        "total_nodes_including_relays": {
+          "value": 1.5701427814965228e+20,
+          "unit": "dimensionless"
+        },
+        "collectors_per_relay_max": {
+          "value": 1024.0,
+          "unit": "dimensionless"
+        },
+        "per_collector_payload_rate": {
+          "value": 17.066666666666666,
+          "unit": "bit / second"
+        },
+        "full_group_payload_rate": {
+          "value": 17.476266666666668,
+          "unit": "kilobit / second"
+        },
+        "fleet_raw_payload_rate": {
+          "value": 2674486740172.999,
+          "unit": "gigabit / second"
+        }
+      },
+      "scenario_id": "phase3_unique_radial_lanes",
+      "selected": false,
+      "shading": {
+        "ray_samples": {
+          "value": 100000.0,
+          "unit": "dimensionless"
+        },
+        "seeded_configurations": {
+          "value": 100000.0,
+          "unit": "dimensionless"
+        },
+        "collectors": {
+          "value": 2418472841188327.0,
+          "unit": "dimensionless"
+        },
+        "nominal_aperture_fraction": {
+          "value": 7.107144677597324e-05,
+          "unit": "dimensionless"
+        },
+        "sampled_unshaded_optical_depth": {
+          "value": 4e-05,
+          "unit": "dimensionless"
+        },
+        "sampled_captured_fraction": {
+          "value": 4e-05,
+          "unit": "dimensionless"
+        },
+        "sampled_capture_standard_error": {
+          "value": 1.9999599995999918e-05,
+          "unit": "dimensionless"
+        },
+        "sampled_shading_loss": {
+          "value": 0.0,
+          "unit": "dimensionless"
+        },
+        "analytic_captured_fraction": {
+          "value": 7.10706977829974e-05,
+          "unit": "dimensionless"
+        },
+        "analytic_shading_loss": {
+          "value": 3.553574823178529e-05,
+          "unit": "dimensionless"
+        }
+      },
+      "Lacki_orbit_over_nominal_fraction": {
+        "value": 0.08869121731029188,
+        "unit": "year"
+      }
+    }
+  },
+  "candidate_radius": {
+    "value": 0.29,
+    "unit": "astronomical_unit"
+  },
+  "candidate_outer_edge_mercury_perihelion_clearance": {
+    "value": 2402639.221575409,
+    "unit": "kilometer"
+  },
+  "poisson_aperture_fraction_for_99_percent_interception": {
+    "value": 4.60517018598809,
+    "unit": "dimensionless"
+  },
+  "same_radius_node_example": {
+    "mutual_inclination": {
+      "value": 60.0,
+      "unit": "degree"
+    },
+    "v_rel": {
+      "value": 40.10861843452252,
+      "unit": "kilometer / second"
+    },
+    "keep_out_arrival_time_offset_abs_minimum": {
+      "value": 0.007197334285300206,
+      "unit": "second"
+    },
+    "intersections_per_ring_pair": {
+      "value": 2.0,
+      "unit": "dimensionless"
+    },
+    "best_minimum_arrival_offset_at_nominal_slot_pitch": {
+      "value": 0.004363152031419087,
+      "unit": "second"
+    },
+    "best_minimum_center_clearance_at_nominal_slot_pitch": {
+      "value": 0.15155444566227677,
+      "unit": "kilometer"
+    },
+    "min_slot_pitch_for_full_keep_out_at_example_angle": {
+      "value": 0.5773502691896257,
+      "unit": "kilometer"
+    },
+    "one_lane_semimajor_axis_shift_impulse_first_order": {
+      "value": 0.00012186797921790365,
+      "unit": "meter / second"
+    },
+    "one_lane_beta_change_at_fixed_speed_first_order": {
+      "value": 6.060853347688919e-09,
+      "unit": "dimensionless"
+    },
+    "adjacent_lane_relative_period": {
+      "value": 44807751.17302286,
+      "unit": "year"
+    }
+  },
+  "station_keeping": {
+    "solar_flux": {
+      "value": 4499.723852590331,
+      "unit": "watt / meter ** 2"
+    },
+    "hybrid_radial_acceleration": {
+      "value": 8.086613701844431e-05,
+      "unit": "meter / second ** 2"
+    },
+    "hybrid_lightness_number": {
+      "value": 0.004125069464853239,
+      "unit": "dimensionless"
+    },
+    "hybrid_circular_speed": {
+      "value": 40.078749831515545,
+      "unit": "kilometer / second"
+    },
+    "solar_gravity": {
+      "value": 0.01960358188084994,
+      "unit": "meter / second ** 2"
+    },
+    "srp_absorbing": {
+      "value": 5.1756769501063344e-05,
+      "unit": "meter / second ** 2"
+    },
+    "beta_absorbing": {
+      "value": 0.002640169016848025,
+      "unit": "dimensionless"
+    },
+    "srp_perfect_specular_facing_sun": {
+      "value": 0.00010351353900212669,
+      "unit": "meter / second ** 2"
+    },
+    "beta_perfect_specular": {
+      "value": 0.00528033803369605,
+      "unit": "dimensionless"
+    },
+    "assumed_fractional_beta_mismatch": {
+      "value": 0.01,
+      "unit": "dimensionless"
+    },
+    "fixed_radius_circular_speed_mismatch": {
+      "value": 0.8300621998318385,
+      "unit": "meter / second"
+    },
+    "fixed_radius_phase_drift_per_day": {
+      "value": 71.71737406547085,
+      "unit": "kilometer"
+    },
+    "steerable_specular_area_fraction": {
+      "value": 0.0064,
+      "unit": "dimensionless"
+    },
+    "patch_tilt": {
+      "value": 45.0,
+      "unit": "degree"
+    },
+    "patch_transverse_authority": {
+      "value": 2.0611747305042981e-07,
+      "unit": "meter / second ** 2"
+    },
+    "patch_radial_acceleration_at_tilt": {
+      "value": 2.0611747305042984e-07,
+      "unit": "meter / second ** 2"
+    },
+    "mercury_perihelion": {
+      "value": 0.3075106512,
+      "unit": "astronomical_unit"
+    },
+    "mercury_aphelion": {
+      "value": 0.46668534880000007,
+      "unit": "astronomical_unit"
+    },
+    "mercury_perihelion_hill_radius": {
+      "value": 175304.30704182692,
+      "unit": "kilometer"
+    },
+    "mercury_flyby_impact_parameter": {
+      "value": 10000.0,
+      "unit": "kilometer"
+    },
+    "mercury_flyby_speed": {
+      "value": 10.0,
+      "unit": "kilometer / second"
+    },
+    "mercury_flyby_peak_acceleration": {
+      "value": 0.22032,
+      "unit": "meter / second ** 2"
+    },
+    "mercury_flyby_impulse": {
+      "value": 440.64,
+      "unit": "meter / second"
+    },
+    "mercury_circular_baseline_nonbounding": {
+      "min_circular_separation": {
+        "value": 24369792.3327714,
+        "unit": "kilometer"
+      },
+      "peak_total_acceleration": {
+        "value": 4.366791788120202e-08,
+        "unit": "meter / second ** 2"
+      },
+      "peak_tangential_acceleration": {
+        "value": 1.035096118327402e-08,
+        "unit": "meter / second ** 2"
+      },
+      "mean_total_acceleration": {
+        "value": 1.030757048003213e-08,
+        "unit": "meter / second ** 2"
+      },
+      "force_cancellation_annualized": {
+        "value": 0.32528218618066196,
+        "unit": "meter / second"
+      }
+    },
+    "venus_circular_baseline": {
+      "min_circular_separation": {
+        "value": 25930645.652379166,
+        "unit": "kilometer"
+      },
+      "peak_total_acceleration": {
+        "value": 4.553904440616295e-07,
+        "unit": "meter / second ** 2"
+      },
+      "peak_tangential_acceleration": {
+        "value": 2.0697549245165708e-07,
+        "unit": "meter / second ** 2"
+      },
+      "mean_total_acceleration": {
+        "value": 6.266505030898243e-08,
+        "unit": "meter / second ** 2"
+      },
+      "force_cancellation_annualized": {
+        "value": 1.977558591630744,
+        "unit": "meter / second"
+      }
+    },
+    "mercury_near_perihelion_candidate_outer_edge_circular_proxy": {
+      "min_circular_separation": {
+        "value": 2402639.221575409,
+        "unit": "kilometer"
+      },
+      "peak_total_acceleration": {
+        "value": 3.8061905693678267e-06,
+        "unit": "meter / second ** 2"
+      },
+      "peak_tangential_acceleration": {
+        "value": 1.5082758258660267e-06,
+        "unit": "meter / second ** 2"
+      },
+      "mean_total_acceleration": {
+        "value": 1.035055789311716e-07,
+        "unit": "meter / second ** 2"
+      },
+      "force_cancellation_annualized": {
+        "value": 3.2663876576783406,
+        "unit": "meter / second"
+      }
+    },
+    "venus_circular_candidate_outer_edge": {
+      "min_circular_separation": {
+        "value": 64609175.12186418,
+        "unit": "kilometer"
+      },
+      "peak_total_acceleration": {
+        "value": 5.007897921107061e-08,
+        "unit": "meter / second ** 2"
+      },
+      "peak_tangential_acceleration": {
+        "value": 3.00157467634693e-08,
+        "unit": "meter / second ** 2"
+      },
+      "mean_total_acceleration": {
+        "value": 1.9551838474961956e-08,
+        "unit": "meter / second ** 2"
+      },
+      "force_cancellation_annualized": {
+        "value": 0.6170090978574594,
+        "unit": "meter / second"
+      }
+    }
+  },
+  "links": {
+    "neighbor": {
+      "distance": {
+        "value": 0.35000000000000003,
+        "unit": "kilometer"
+      },
+      "light_time": {
+        "value": 1.1674743331935322,
+        "unit": "microsecond"
+      }
+    },
+    "collector_to_relay_range_proxy": {
+      "distance": {
+        "value": 179.20000000000002,
+        "unit": "kilometer"
+      },
+      "light_time": {
+        "value": 0.0005977468585950885,
+        "unit": "second"
+      },
+      "aperture_each_end": {
+        "value": 0.1,
+        "unit": "meter"
+      },
+      "wavelength": {
+        "value": 1550.0,
+        "unit": "nanometer"
+      },
+      "transmit_optical_power": {
+        "value": 1.0,
+        "unit": "watt"
+      },
+      "lumped_throughput": {
+        "value": 0.1,
+        "unit": "dimensionless"
+      },
+      "budget_photons_per_bit": {
+        "value": 1000.0,
+        "unit": "dimensionless"
+      },
+      "received_power": {
+        "value": 7.995402943710002e-05,
+        "unit": "watt"
+      },
+      "photon_budget_ceiling": {
+        "value": 623871.7515582092,
+        "unit": "megabit / second"
+      }
+    },
+    "trunk_range_proxy": {
+      "distance": {
+        "value": 100000.0,
+        "unit": "kilometer"
+      },
+      "light_time": {
+        "value": 0.33356409519815206,
+        "unit": "second"
+      },
+      "aperture_each_end": {
+        "value": 0.1,
+        "unit": "meter"
+      },
+      "wavelength": {
+        "value": 1550.0,
+        "unit": "nanometer"
+      },
+      "transmit_optical_power": {
+        "value": 1.0,
+        "unit": "watt"
+      },
+      "lumped_throughput": {
+        "value": 0.1,
+        "unit": "dimensionless"
+      },
+      "budget_photons_per_bit": {
+        "value": 1000.0,
+        "unit": "dimensionless"
+      },
+      "received_power": {
+        "value": 2.567534963862996e-10,
+        "unit": "watt"
+      },
+      "photon_budget_ceiling": {
+        "value": 2.0034168963958217,
+        "unit": "megabit / second"
+      }
+    },
+    "swarm_diameter_light_time": {
+      "value": 548.905262219772,
+      "unit": "second"
+    },
+    "earth_min_geometric_light_time": {
+      "value": 3.742535878771173,
+      "unit": "minute"
+    },
+    "earth_max_geometric_light_time": {
+      "value": 12.890956915767374,
+      "unit": "minute"
+    }
+  },
+  "shading_sweep": [
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 3.420004152037566e+17,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.010050335853501442,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.00946,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.00942,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0003054711704891314,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.0042283298097252064,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.010000248691730348,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.0050085000077817465,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 4.48000344164419e+17,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.013165346359752575,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.01287,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.01277,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0003550623480460861,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.007770007770007692,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.013079387014014822,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.006554043357775985,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 5.868539903726794e+17,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.017245826139418514,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.01674,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.01667,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.00040487172166008337,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.004181600955794562,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.017098391759588712,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.008573769341720938,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 7.687440657187107e+17,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.022591013643232443,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.02311,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.02285,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0004725238353776453,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.011250540891388994,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.02233829949838303,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.011211204156952093,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.0070093213517071e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.02959289356757497,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.02904,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.02855,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0005266393215474895,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.016873278236914646,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.029160029495653633,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.014651926278391514,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.3191227334433574e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.03876494271270398,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.0378,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.0373,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0005992387671037313,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.013227513227513255,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.03802412984003173,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.01913489849371841,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.7279728687628856e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.05077978535920388,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.0511,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.04969,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0006871746786662035,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.0275929549902153,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.04951324752345951,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.024966142646408618,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 2.2635423978983747e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.0665185195870744,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.06545,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.06304,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0007685438074696849,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.03682200152788384,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.06435596767733819,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.032534705068698044,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 2.965106848437787e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.08713533184035042,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.08606,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.08255,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0008702614406027651,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.04078549848942592,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.08344894773726177,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.042330358302724025,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 3.8841148417699727e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.1141421381903897,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.11494,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.10839,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.000983064636226937,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.05698625369758137,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.10787140422053888,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.05496156105037875,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 5.087961033177017e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.14951945939156724,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.15123,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.14041,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0010986129068056682,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.07154665079679956,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.1388815371999068,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.07117062505287941,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 6.664928440512078e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.19586166065556349,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.19239,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.17479,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.001200993155267756,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.09148084619782737,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.1778780655074434,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.09184054170670541,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 8.73066260285592e+18,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.2565672071773065,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.25647,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.22633,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0013232714426753113,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.11751861816196818,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.22630196715367581,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.11798427602996131,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.1436652345970336e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.336087887636794,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.33452,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.28481,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0014272114906347972,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.14860098050938653,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.2854457005010587,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.15070260904808364,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.4981339084138166e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.44025528226645966,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.4374,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.35394,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0015121722005115687,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.19080932784636495,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.35613505412601276,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.19109169777618684,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.9624669349419065e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.5767084167370647,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.57313,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.43622,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0015682222788877857,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.2388812311342977,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.43826374213764807,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.24007908416077905,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 2.570715774545087e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.7554539634894695,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.75657,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.53107,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0015780831888718668,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.29805569874565463,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.5302115752402188,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.2981725574145435,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 3.367485829100389e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 0.989600072391781,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 0.99133,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.62724,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0015290846359832407,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.36727426790271656,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.6282838698453931,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.3651292232984822,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 4.41120754051414e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 1.2963176455575895,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 1.29911,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.72674,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0014092159962191743,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.4405862475079092,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.7264716610066176,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.43960224090236255,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 5.778421336575344e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 1.6980995505815688,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 1.70055,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.81644,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.001224196578985581,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.5198965040722119,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.8169767333033503,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.5188996348349427,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 7.569390656939586e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 2.2244101155045364,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 2.22241,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.89162,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0009830247992802625,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.5988049009858667,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.8918748269877477,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.5990611041802084,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 9.915454685642806e+19,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 2.9138458697926795,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 2.90751,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.94508,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.000720442874904041,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.6749521067855313,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.9457373264509409,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.6754414162415718,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.298865999641594e+20,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 3.816965987399338,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 3.82159,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.97923,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.0004509834486985078,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.7437637213829846,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.9780076670957634,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.7437799482358334,
+        "unit": "dimensionless"
+      }
+    },
+    {
+      "ray_samples": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "seeded_configurations": {
+        "value": 100000.0,
+        "unit": "dimensionless"
+      },
+      "collectors": {
+        "value": 1.7014377439168207e+20,
+        "unit": "dimensionless"
+      },
+      "nominal_aperture_fraction": {
+        "value": 5.0,
+        "unit": "dimensionless"
+      },
+      "sampled_unshaded_optical_depth": {
+        "value": 4.99976,
+        "unit": "dimensionless"
+      },
+      "sampled_captured_fraction": {
+        "value": 0.99312,
+        "unit": "dimensionless"
+      },
+      "sampled_capture_standard_error": {
+        "value": 0.00026139368010722825,
+        "unit": "dimensionless"
+      },
+      "sampled_shading_loss": {
+        "value": 0.8013664655903483,
+        "unit": "dimensionless"
+      },
+      "analytic_captured_fraction": {
+        "value": 0.9932628950078177,
+        "unit": "dimensionless"
+      },
+      "analytic_shading_loss": {
+        "value": 0.8013523861004044,
+        "unit": "dimensionless"
+      }
+    }
+  ]
+}

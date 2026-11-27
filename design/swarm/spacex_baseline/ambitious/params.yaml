@@ -1,0 +1,135 @@
+# Scenario ASSUMPTIONS unless a project ledger or primary source is identified in notes/.
+start: 2026
+end: 2500
+sun_W: 3.828e+26
+# km, seconds, tonnes, kW unless explicitly marked. JPL and IAU constants.
+orbit: {mu_sun: 132712440041.27942, au: 149597870.7, mu_earth: 398600.4355, r_earth: 6378.1, mu_mercury: 22031.86855, r_mercury: 2439.4, mercury_AU: 0.38709927, g0: 9.80665}
+ship: {dry_t: 120, prop_capacity_t: 1600, isp_s: 365, tanker_net: 0.75, leo_alt_km: 300, apogee_km: 300000, maneuver_margin_kms: 0.25, moon_kms: 6.30, moon_cargo_t: 100}
+# Effective net tanker includes bay loading, transfer losses, boil-off and reserves.
+cargo: {sep_kms: 25, sep_isp_s: 2500, sep_eff: 0.62, sep_duty: 0.72, burn_years: 4, bus_kg_kW: 15, tank_kg_kg: 0.07, land_kms: 4.95, land_isp_s: 335, land_inert: 0.105, surface_pack: 1.12, trim_kms: 0.45, kick_isp_s: 355, kick_inert: 0.09, seconds_yr: 31557600}
+industry:
+  # Both sites carry an import maintenance commitment. No free regional source.
+  moon_initial_t: 28
+  moon_remnant_t: 26.377
+  campus_t: 880.1
+  campus_upkeep_t: 55.462
+  moon_rail_yard_t: 1000   # extra surface integration, terminal and guideway envelope per ten campuses
+  moon_orbital_shop_t: 38.244 # MD including trays
+  moon_receipt: 0.90
+  mercury_seed_aux_t: 20
+  mercury_core_t: 100000
+  port_t: 8896
+  port_local: 0.67983583 # MD lower wet-cassette reclassification of 31.533 t per site
+  wear_t_t: 0.0045446
+  overhaul: 0.015
+  renewal_years: 20
+  service_kg: 2371.184
+  additional_stage_import_kg_attempt: 833.10170 # MD whole flight stages
+  initial_kg: 1247.49
+  acceptance: 0.912
+  port_lifetime_kg_attempt: 12371.17274
+  gross_work_MJ_kg: 250
+  product_TJ: 2.923 # 2.205 TJ baseline scaled by MD tender ratio as process reserve
+  power_MJ_t: 57550
+  port_t_yr: 3031.27
+  inbound_buffer_years: 2
+  driver_ceiling_t: 1.0e+9
+products:
+  earth_aperture_m2: 625
+  earth_capture_W: 850625
+  earth_rail_W: 100000
+  lunar_laminate_t: 1.6146  # 625 m2 at 104.16 t / 40320 m2
+  lunar_metal_t: 0.35
+  lunar_kit_t: 1.65  # Earth host, controls, harness, packing, checkout
+  lunar_lane_dv_kms: 9
+  lunar_capture_W: 1846110
+  lunar_rail_W: 60000
+  mercury_capture_W: 1846110
+  mercury_rail_W: 96000
+  duty: 0.90
+  earth_life: 10
+  moon_life: 10
+  mercury_life: 20
+  pkg_small_per_attempt: 29952 # three lots of 9984
+  small_good_per_wafer: 126
+  large_good_per_wafer: 45   # screen for high-power Earth/Moon compute
+  large_pkg_W: 400
+  large_spare_factor: 1.10
+  max_fab_W_yr: 1.0e+12
+  max_wafer_yr: 12000000
+# Budgets below cover full-load-equivalent launch buys only. Fiscal and
+# industrial limits intentionally differ. No booking, qualification or funding.
+cases:
+  AMBITIOUS-SpaceX-plan:
+    fleet: {2026: 4, 2027: 52, 2028: 250, 2029: 1500, 2030: 10000, 2040: 30000}
+    access: [2028, 2029, 2034] # Earth collector, Moon cargo, Mercury tugs
+    mature_payload_t: 200
+    v4: 2030
+    usd_kg: 100
+    budget_Busd_yr: 600
+    project_share: 0.90
+    moon_share: 0.11
+    mercury_share: 0.19
+    earth_pack_t: 1.15
+    earth_line_double: 1.0
+    line_cap_yr: 10000000
+    ship_builds_yr: 1000
+    lunar_commission_double: 3
+    moon_factory_limit: 10000 # campuses
+    seed_t: 100000
+    core_double: 6
+    core_local: 0.76
+    fab_share: 0.85
+    fab_full: 2030
+    power_factor: 1
+    inward_years: 5
+  AMBITIOUS-ENGINEERED:
+    fleet: {2026: 4, 2029: 30, 2034: 300, 2042: 1500, 2050: 5000}
+    access: [2031, 2032, 2040]
+    mature_payload_t: 150
+    v4: 2040
+    usd_kg: 350
+    budget_Busd_yr: 180
+    project_share: 0.60
+    moon_share: 0.15
+    mercury_share: 0.32
+    earth_pack_t: 2.66423
+    earth_line_double: 2.5
+    line_cap_yr: 500000
+    ship_builds_yr: 100
+    lunar_commission_double: 5
+    moon_factory_limit: 2000
+    seed_t: 34000
+    core_double: 12
+    core_local: 0.75
+    fab_share: 0.12
+    fab_full: 2045
+    power_factor: 1
+    inward_years: 6
+  CAUTIOUS:
+    fleet: {2026: 4, 2032: 30, 2042: 300, 2058: 1500, 2074: 5000}
+    access: [2036, 2038, 2054]
+    mature_payload_t: 100
+    v4: 9999
+    usd_kg: 900
+    budget_Busd_yr: 115
+    project_share: 0.46
+    moon_share: 0.18
+    mercury_share: 0.38
+    earth_pack_t: 2.66423
+    earth_line_double: 5
+    line_cap_yr: 100000
+    ship_builds_yr: 45
+    lunar_commission_double: 10
+    moon_factory_limit: 500
+    seed_t: 1000
+    core_double: 24
+    core_local: 0.73
+    fab_share: 0.025
+    fab_full: 2064
+    power_factor: 0.85
+    inward_years: 8
+bulk: {sep_kms: 34, burn_years: 6, extra_years: 2, booking_share: 0.75, readiness_lag: 3}
+earth_bulk: {booking_share: 0.70, sep_kms: 9.0, burn_years: 2, ready_lag: 6, transit: 3}
+# Reserve recurring imports for production after each district. New landers must unload and test every seed.
+seed_accept_years: {AMBITIOUS-SpaceX-plan: 5, AMBITIOUS-ENGINEERED: 3, CAUTIOUS: 2}

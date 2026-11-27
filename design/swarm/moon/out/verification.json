@@ -1,0 +1,204 @@
+{
+  "revision": "r3",
+  "checks_passed": 68,
+  "checks": {
+    "pilot kg": {
+      "recomputed": 28000.0,
+      "published_or_expected": 28000
+    },
+    "robust prospector kg": {
+      "recomputed": 14159.0,
+      "published_or_expected": 14159
+    },
+    "freight manifest kg": {
+      "recomputed": 28000,
+      "published_or_expected": 28000.0
+    },
+    "raw feed and films kg": {
+      "recomputed": 2329.6652263067817,
+      "published_or_expected": 2329.6652263067817
+    },
+    "accepted products kg": {
+      "recomputed": 1380.0,
+      "published_or_expected": 1380.0
+    },
+    "bus energy kWh": {
+      "recomputed": 561142.9487614912,
+      "published_or_expected": 561142.9487615112
+    },
+    "initial to final battery kWh": {
+      "recomputed": 856.7999999999989,
+      "published_or_expected": 856.8000000000001
+    },
+    "served science kWh": {
+      "recomputed": 24000.0,
+      "published_or_expected": 24000.0
+    },
+    "pressure shell kg": {
+      "recomputed": 109.25343983793297,
+      "published_or_expected": 109.25343983793297
+    },
+    "instrument oxygen kg": {
+      "recomputed": 4.491411425964963,
+      "published_or_expected": 4.491411425964963
+    },
+    "MRE short gap voltage V": {
+      "recomputed": 4.616666666666667,
+      "published_or_expected": 4.616666666666666
+    },
+    "cold failed tile capacity exceeds peak": true,
+    "warm failed tile capacity exceeds peak": true,
+    "off-axis cap light forces instrument hold": true,
+    "three battery variants distinguish failure, near-empty and retained reserve": true,
+    "black start must earn recovery": true,
+    "no funded daughter additions": {
+      "recomputed": 0,
+      "published_or_expected": 0
+    },
+    "finite assembly time after receipt": true,
+    "all phases zero external purchases and freighting": true,
+    "phase and rank import totals kg": {
+      "recomputed": 51391.42915,
+      "published_or_expected": 51391.42915000001
+    },
+    "phase 20y service kWh": {
+      "recomputed": 468000.0,
+      "published_or_expected": 468000.0
+    },
+    "lifetime input/output ratio check": {
+      "recomputed": 0.001035938099650983,
+      "published_or_expected": 0.0010359380996509831
+    },
+    "comparative lifetime mass kg": {
+      "recomputed": 4032.070849999989,
+      "published_or_expected": 4032.070849999989
+    },
+    "annual mass for PW kg/year": {
+      "recomputed": 4204017660575.1543,
+      "published_or_expected": 4204017660575.1543
+    },
+    "current peer fingerprints": true,
+    "five versioned physical supplier interfaces": true,
+    "reference interface revision": true,
+    "five disjoint feeds": true,
+    "hourly industrial mass balance kg": {
+      "recomputed": 403.4838079694591,
+      "published_or_expected": 403.4838079694591
+    },
+    "mature MRE Faraday gas kg per hour": {
+      "recomputed": 6.425100574804487,
+      "published_or_expected": 6.425100574804487
+    },
+    "normal industrial currents and voltage within design": true,
+    "mature baseline and compound case fit": true,
+    "undersized radiator and rack cases rejected": true,
+    "phase_2 total hardware kg": {
+      "recomputed": 906477.0,
+      "published_or_expected": 906477.0
+    },
+    "phase_2 produced glass kg": {
+      "recomputed": 182400.0,
+      "published_or_expected": 182400.0
+    },
+    "phase_2 freight energy reserved kWh": {
+      "recomputed": 76789.5299145299,
+      "published_or_expected": 76789.52991453109
+    },
+    "phase_2 hardware within envelope": true,
+    "phase_2 qualification isolated": true,
+    "phase_2 receiver-normalized PW gap": {
+      "recomputed": 93422614.67944787,
+      "published_or_expected": 93422614.67944787
+    },
+    "phase_3 total hardware kg": {
+      "recomputed": 8827377.0,
+      "published_or_expected": 8827377.0
+    },
+    "phase_3 produced glass kg": {
+      "recomputed": 1824000.0,
+      "published_or_expected": 1824000.0
+    },
+    "phase_3 freight energy reserved kWh": {
+      "recomputed": 767895.299145299,
+      "published_or_expected": 767895.2991453109
+    },
+    "phase_3 hardware within envelope": true,
+    "phase_3 qualification isolated": true,
+    "phase_3 receiver-normalized PW gap": {
+      "recomputed": 9342261.467944788,
+      "published_or_expected": 9342261.467944788
+    },
+    "plant electricity split kW": {
+      "recomputed": 1226.7132175338884,
+      "published_or_expected": 1226.7132175338882
+    },
+    "phase_2 yearly landed process makeup and ore kg": {
+      "recomputed": 1214486.261988072,
+      "published_or_expected": 1214486.261988072
+    },
+    "phase_2 depot dry kg": {
+      "recomputed": 3570.0,
+      "published_or_expected": 3570.0
+    },
+    "phase_2 qualified warehouse throughput kg": {
+      "recomputed": 0,
+      "published_or_expected": 0
+    },
+    "phase_2 local hardware allocations kg": {
+      "recomputed": 364412.0,
+      "published_or_expected": 364412.0
+    },
+    "phase_2 reception capacity is sufficient": true,
+    "phase_3 yearly landed process makeup and ore kg": {
+      "recomputed": 12144862.61988072,
+      "published_or_expected": 12144862.61988072
+    },
+    "phase_3 depot dry kg": {
+      "recomputed": 35700.0,
+      "published_or_expected": 35700.0
+    },
+    "phase_3 qualified warehouse throughput kg": {
+      "recomputed": 0,
+      "published_or_expected": 0
+    },
+    "phase_3 local hardware allocations kg": {
+      "recomputed": 3644120.0,
+      "published_or_expected": 3644120.0
+    },
+    "phase_3 reception capacity is sufficient": true,
+    "complete radiator station loss stress": true,
+    "bad current efficiency forces derating": true,
+    "receiver power compared at equal customer service": true,
+    "all growth needs procurement and parent acceptance": true,
+    "replacement iridium 500 vs 1000 hot hours": {
+      "recomputed": 38.721984,
+      "published_or_expected": 38.721984
+    },
+    "current industrial Si and localization physical fields": true,
+    "Phase 1 flight comparator generator GW mass conversion": {
+      "recomputed": 4204017660575.1543,
+      "published_or_expected": 4204017660575.1543
+    },
+    "Phase 1 flight comparator host and generator mass conversion": {
+      "recomputed": 19955713892461.863,
+      "published_or_expected": 19955713892461.863
+    },
+    "Industrial Si current-grade generator GW mass conversion": {
+      "recomputed": 5341838920418.689,
+      "published_or_expected": 5341838920418.689
+    },
+    "Industrial Si current-grade host and generator mass conversion": {
+      "recomputed": 20574791886793.965,
+      "published_or_expected": 20574791886793.965
+    },
+    "Industrial Si localized reference generator GW mass conversion": {
+      "recomputed": 7606991043475.719,
+      "published_or_expected": 7606991043475.719
+    },
+    "Industrial Si localized reference host and generator mass conversion": {
+      "recomputed": 29087360928016.242,
+      "published_or_expected": 29087360928016.242
+    }
+  },
+  "boundary": "Design and scenario calculations. No hardware qualification or signed service."
+}

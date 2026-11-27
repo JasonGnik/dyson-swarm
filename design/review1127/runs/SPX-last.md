@@ -1,0 +1,11 @@
+**SpaceX’s stated launch ramp brings the Moon pilot and Mercury workshop forward. Factory growth pushes the first Mercury-built satellite pair later.** All dates are conditional. Results below give ambitious / cautious cases.
+
+- **Moon pilot:** 2029 / 2032, versus 2033. The full 8,827 t lunar plant commissions in **2051 / 2055**, including deliveries of spares and process supplies.
+- **Mercury workshop:** 2036 / 2044, versus 2057. Those earlier routes require **334 / 255 launches**. On the original trajectory, the larger rockets reduce 124 launches to **96 / 115**.
+- **Complete Earth campaign:** 3,981 / 4,255 launches deliver about 10,465 t to the Moon, 110 t to Mercury, and one independent near-Earth demonstration.
+- **Mercury industry:** the first daughter completes in 2059 / 2084. The district and port finish in **2287 / 2449**, putting the first locally built generator–compute pair in service in **2292 / 2454**, versus 2155.
+- **What sets the pace:** doubling the factory growth interval delays first power by another **228 / 364 years**. At only 100 t/year of regional precision deliveries, neither district completes.
+- **Swarm output:** one district peaks at **18,260 operating pairs**, intercepting **8.806 × 10⁻¹⁷** of sunlight. That result assumes a chip allocation, a working export port and twenty years of production.
+- **Evidence boundary:** SpaceX demonstrated 52 Starlink V3 orbital deliveries across Flights 14–15. Repeated ship-to-ship refueling, heavy lunar unloading and a Mercury precision supplier remain open. [Dated source ledger](/workspace/dyson-swarm/design/swarm/spacex_baseline/notes/sources.md)
+
+Both schedules passed the mass, energy, heat, launch-slot and retirement checks. The report includes 34 sensitivity runs. [SPX review](/workspace/dyson-swarm/design/review1127/SPX.md) · [Design and milestone table](/workspace/dyson-swarm/design/swarm/spacex_baseline/notes/design.md) · [Annual schedules and manifests](/workspace/dyson-swarm/design/swarm/spacex_baseline/out/schedules.json)

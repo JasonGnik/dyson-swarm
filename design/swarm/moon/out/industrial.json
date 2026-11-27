@@ -1,0 +1,1781 @@
+{
+  "revision": "r3",
+  "current_COL_industrial_readback": {
+    "normalized_fields": {
+      "industrial_revision": "r3",
+      "recipe_revision": "r3",
+      "gross_DC_W": 179922.30821592518,
+      "named_load_W": 100000.0,
+      "current_wet_kg": 961.1159886793965,
+      "current_installed_kg": 2057.4791886793964,
+      "localized_wet_kg": 1368.6673871200205,
+      "localized_host_with_growth_kg": 2908.736092801624
+    },
+    "source_fields_sha256": "adc1b43abb1eb4b99790bc7dd3f5e95ad8611eb89a2d9ea49c74c656f43b2d45"
+  },
+  "cell_cohort_procurement_trades": {
+    "local_8pct_incremental_fab": {
+      "rated_kW": 439.05785508219014,
+      "new_field_area_m2": 4031.999999999999,
+      "15m2_masts": 269,
+      "imported_kg": 31205.510999999995,
+      "imported_kg_per_new_kW": 71.07380186640421,
+      "charged_input_GWh": 276.013108856196,
+      "ten_year_reference_customer_GWh": 19.61466962441587,
+      "years_to_energy_parity_within_service_life": null,
+      "qualified_today_delivered_kWh": 0
+    },
+    "local_8pct_existing_campus": {
+      "rated_kW": 439.05785508219014,
+      "new_field_area_m2": 4031.999999999999,
+      "15m2_masts": 269,
+      "imported_kg": 84265.55131340522,
+      "imported_kg_per_new_kW": 191.9235707504447,
+      "charged_input_GWh": 743.8776327843303,
+      "ten_year_reference_customer_GWh": 19.61466962441587,
+      "years_to_energy_parity_within_service_life": null,
+      "qualified_today_delivered_kWh": 0
+    },
+    "imported_25pct_laminate": {
+      "rated_kW": 439.05785508219014,
+      "new_field_area_m2": 1290.2399999999998,
+      "15m2_masts": 87,
+      "imported_kg": 11577.525,
+      "imported_kg_per_new_kW": 26.369019175918687,
+      "charged_input_GWh": 102.13356460986024,
+      "ten_year_reference_customer_GWh": 19.61466962441587,
+      "years_to_energy_parity_within_service_life": null,
+      "qualified_today_delivered_kWh": 0
+    },
+    "local_8pct_first_campus": {
+      "rated_kW": 439.05785508219014,
+      "new_field_area_m2": 4031.999999999999,
+      "15m2_masts": 269,
+      "imported_kg": 964365.5513134052,
+      "imported_kg_per_new_kW": 2196.4429975472804,
+      "charged_input_GWh": 8480.535166428223,
+      "ten_year_reference_customer_GWh": 19.61466962441587,
+      "years_to_energy_parity_within_service_life": null,
+      "qualified_today_delivered_kWh": 0
+    }
+  },
+  "mre_insert_wear_cases_h": {
+    "500": {
+      "changes_per_year_mean": 1373.12,
+      "new_liner_Mo_and_seals_kg_yr": 26775.839999999997,
+      "gross_Ir_facing_kg_yr": 387.21984,
+      "fresh_Ir_if_90pct_reclaimed_kg_yr": 38.721984
+    },
+    "1000": {
+      "changes_per_year_mean": 686.56,
+      "new_liner_Mo_and_seals_kg_yr": 13387.919999999998,
+      "gross_Ir_facing_kg_yr": 193.60992,
+      "fresh_Ir_if_90pct_reclaimed_kg_yr": 19.360992
+    },
+    "2000": {
+      "changes_per_year_mean": 343.28,
+      "new_liner_Mo_and_seals_kg_yr": 6693.959999999999,
+      "gross_Ir_facing_kg_yr": 96.80496,
+      "fresh_Ir_if_90pct_reclaimed_kg_yr": 9.680496
+    }
+  },
+  "depot_parts_per_campus": [
+    {
+      "system": "Depot",
+      "article": "Stowage and restraint rack",
+      "per_campus": 4,
+      "size_m": "2.4 x 1.6 x 1.6, 750 kg working stock each",
+      "materials": "Al struts, fabric nests and latches",
+      "kg_each": 350.0,
+      "conditional_local_kg_each": 0.0,
+      "mass_kg_per_campus": 1400.0
+    },
+    {
+      "system": "Depot",
+      "article": "Berth-side handling arm",
+      "per_campus": 2,
+      "size_m": "2.4 reach, 0.6 dia base",
+      "materials": "Ti links, electric joints, compatible handling fixture",
+      "kg_each": 240.0,
+      "conditional_local_kg_each": 0.0,
+      "mass_kg_per_campus": 480.0
+    },
+    {
+      "system": "Depot",
+      "article": "Receiving assay and inventory drawer",
+      "per_campus": 1,
+      "size_m": "1.3 x 0.8 x 1.5",
+      "materials": "scale surrogate via calibrated inertial measurement, optical inspection and ID reader",
+      "kg_each": 190.0,
+      "conditional_local_kg_each": 0.0,
+      "mass_kg_per_campus": 190.0
+    },
+    {
+      "system": "Depot",
+      "article": "Ordinary carrier docking truss",
+      "per_campus": 1,
+      "size_m": "4 x 3 x 2.4",
+      "materials": "Al truss, compliant connector and low-speed fixtures",
+      "kg_each": 580.0,
+      "conditional_local_kg_each": 0.0,
+      "mass_kg_per_campus": 580.0
+    },
+    {
+      "system": "Depot",
+      "article": "Local PV and power regulation",
+      "per_campus": 1,
+      "size_m": "4 x 4 wing plus 1.2 x 0.8 x 1.2 cabinet",
+      "materials": "Si cells, Al truss, converters and 30 kWh buffer",
+      "kg_each": 440.0,
+      "conditional_local_kg_each": 0.0,
+      "mass_kg_per_campus": 440.0
+    },
+    {
+      "system": "Depot",
+      "article": "Coldplate and rejection panel",
+      "per_campus": 2,
+      "size_m": "2 x 3 x 0.08 active face",
+      "materials": "Al tubes, pumped coolant and optical coating",
+      "kg_each": 85.0,
+      "conditional_local_kg_each": 0.0,
+      "mass_kg_per_campus": 170.0
+    },
+    {
+      "system": "Depot",
+      "article": "Radio and service enclosure",
+      "per_campus": 1,
+      "size_m": "1.8 x 1.4 x 1.4",
+      "materials": "Al shielding, radios, interlocks and wiring",
+      "kg_each": 310.0,
+      "conditional_local_kg_each": 0.0,
+      "mass_kg_per_campus": 310.0
+    }
+  ],
+  "forming_yields": {
+    "Al": 0.84,
+    "Fe": 0.8,
+    "glass_ceramic": 0.86
+  },
+  "copy_finished_local_kg": {
+    "Al": 131480.0,
+    "Fe": 21537.8,
+    "glass_ceramic": 211394.19999999998
+  },
+  "copy_required_stock_kg": {
+    "Al": 156523.80952380953,
+    "Fe": 26922.249999999996,
+    "glass_ceramic": 245807.20930232556
+  },
+  "available_annual_construction_stock_after_orders_kg": {
+    "Al": 9566.303883484865,
+    "Fe": 6515.815881075664,
+    "glass_ceramic": 92680.0
+  },
+  "growth_cases_incremental_import_kg_year": {
+    "0_local_metals": {
+      "additional_import_kg_per_copy": 515688.0,
+      "new_campus_commission_years_within_25": [],
+      "active_campuses_by_year": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "final_growth_campuses_per_year": 0.0
+    },
+    "0_import_metal_parts": {
+      "additional_import_kg_per_copy": 668705.8,
+      "new_campus_commission_years_within_25": [],
+      "active_campuses_by_year": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "final_growth_campuses_per_year": 0.0
+    },
+    "50000_local_metals": {
+      "additional_import_kg_per_copy": 515688.0,
+      "new_campus_commission_years_within_25": [
+        23
+      ],
+      "active_campuses_by_year": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "final_growth_campuses_per_year": 0.04
+    },
+    "50000_import_metal_parts": {
+      "additional_import_kg_per_copy": 668705.8,
+      "new_campus_commission_years_within_25": [
+        20
+      ],
+      "active_campuses_by_year": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "final_growth_campuses_per_year": 0.04
+    },
+    "150000_local_metals": {
+      "additional_import_kg_per_copy": 515688.0,
+      "new_campus_commission_years_within_25": [
+        23
+      ],
+      "active_campuses_by_year": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "final_growth_campuses_per_year": 0.04
+    },
+    "150000_import_metal_parts": {
+      "additional_import_kg_per_copy": 668705.8,
+      "new_campus_commission_years_within_25": [
+        11,
+        14,
+        16,
+        20,
+        25
+      ],
+      "active_campuses_by_year": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "final_growth_campuses_per_year": 0.2
+    },
+    "500000_local_metals": {
+      "additional_import_kg_per_copy": 515688.0,
+      "new_campus_commission_years_within_25": [
+        23
+      ],
+      "active_campuses_by_year": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "final_growth_campuses_per_year": 0.04
+    },
+    "500000_import_metal_parts": {
+      "additional_import_kg_per_copy": 668705.8,
+      "new_campus_commission_years_within_25": [
+        9,
+        12,
+        14,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "active_campuses_by_year": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        10,
+        10,
+        10
+      ],
+      "final_growth_campuses_per_year": 0.36
+    }
+  },
+  "bad_melt_max_feed_fraction": 0.7804290169375782,
+  "bad_melt_uncapped_current_A_per_cell": 320.33662841113454,
+  "bad_melt_and_fab_sensitivity": {
+    "mre_feed_kg_h": 93.65148203250938,
+    "MRE_O2_at_header_kg_h": 4.5129014327877615,
+    "fab_good_m2_yr": 2304.0
+  },
+  "status": "Phase A installed-state scenarios; each customer and process acceptance is conditional.",
+  "phases": {
+    "phase_2": {
+      "qualified_today": {
+        "commissioned_surface_hardware_kg": 0,
+        "mine_feed_kg_yr": 0,
+        "product_before_freight_kg_yr": {
+          "cast_glass": 0,
+          "PV_laminate": 0,
+          "refined_6N_Si_after_fab": 0,
+          "mixed_FeSi_stock": 0,
+          "Fe_equivalent_in_cast_stock": 0,
+          "Al_equivalent_ingot": 0,
+          "Ti_equivalent_in_sponge": 0,
+          "instrument_grade_O2": 0
+        },
+        "good_cell_area_m2_yr": 0,
+        "delivered_freight_kg_yr": 0,
+        "customer_power_W": 0
+      },
+      "reference_design": {
+        "campuses": 1,
+        "surface_installed_hardware_kg": 906477.0,
+        "surface_budget_kg": 1000000.0,
+        "unassigned_margin_kg": 93523.0,
+        "mature_local_substitution_kg": 364412.0,
+        "minimum_imported_hardware_kg_if_local_substitution_succeeds": 542065.0,
+        "local_generation_added_kW": 4083.499396225727,
+        "site_total_generation_kW": 4185.58688113137,
+        "industrial_storage_pack_kWh": 10920,
+        "process_hours_per_campus_yr": 3000,
+        "industrial_power_while_producing_kW": 1226.7132175338882,
+        "annual_generated_industrial_bus_kWh": 19078860.257891133,
+        "warm_and_cold_rejection_limit_kW": [
+          1484.7385318245501,
+          325.5302381413416
+        ],
+        "annual_wear_and_capital_replacement_import_allowance_kg": 44976.11432533333,
+        "annual_waste_including_witness_kg": {
+          "glass_cull": 43344.000000000015,
+          "MRE_residue": 319589.76,
+          "Carbon_residue": 224546.00000000003,
+          "FFC_residue": 150148.20625,
+          "Alumina_residue": 182539.94499999998,
+          "metal_assay_trim": 4956.541433456339,
+          "Si_distillation_tails": 737.4499999999999,
+          "fab_source_losses_and_rejects": 4729.061568,
+          "oxygen_cleaning_purge": 2690.655966334218,
+          "anode_CO2": 18425.763416079768,
+          "carbon_dust_and_anode_butts": 1005.7572059830223,
+          "reagent_and_wear_purges": 3989.3827521737694
+        },
+        "single_new_cell_cohort_service": {
+          "customer": "new wired lunar workshop, flexible daytime absorption; requires separate field support and local load agreement",
+          "first_year_useful_kWh_upper_bound": 2051359.0549284548,
+          "ten_year_useful_kWh_upper_bound": 19614669.62441587,
+          "annual_cohort_nameplate_kW": 439.05785508219014,
+          "fab_only_operating_kWh_yr": 317856.0,
+          "all_workshop_operating_energy_kWh_yr": 4035974.0094576124,
+          "annual_buyer_acceptance_today_kWh": 0,
+          "separate_field_support_is_unbudgeted": true
+        },
+        "raw_feed_kg_yr": 1204000,
+        "first_article_quarantine_kg_yr": 856.424380053305,
+        "product_before_freight_kg_yr": {
+          "cast_glass": 182400.0,
+          "PV_laminate": 10415.8656,
+          "refined_6N_Si_after_fab": 1096.5839999999998,
+          "mixed_FeSi_stock": 16972.801277987423,
+          "Fe_equivalent_in_cast_stock": 9308.308401536664,
+          "Al_equivalent_ingot": 13666.14840497838,
+          "Ti_equivalent_in_sponge": 189.13203765729668,
+          "instrument_grade_O2": 22878.474293831736
+        },
+        "imported_process_makeup_kg_yr": {
+          "carbon_anodes": 6034.5432358981325,
+          "film_contacts_and_seals": 462.33599999999996,
+          "acid_equivalent": 1130.2927755,
+          "carbothermal_methane": 126.43997667376897,
+          "CaCl2": 23.650000000000002,
+          "tool_refractory_consumables": 1204.0,
+          "water_and_makeup_fluoride": 1505.0
+        },
+        "annual_screened_surplus_kWh": 15042886.248433193,
+        "annual_gross_avoided_freight_energy_GWh_if_surface_glass_displaces_imports": 1158.3663664596274,
+        "earth_freight_screen_initial_GWh_all_import": 7699.986700310559,
+        "good_cell_area_m2_yr": 4031.9999999999995,
+        "PV_cell_nameplate_added_W_yr": 439057.85508219013,
+        "glass_remaining_surface_kg_yr": 132400.0,
+        "freight": {
+          "destination": "proposed Earth\u2013Moon L2 vicinity materials depot",
+          "surface_tender_kg_yr": 50000.0,
+          "reference_received_kg_yr": 45000.0,
+          "unreceived_or_rejected_kg_yr": 5000.0,
+          "departure_kWh_yr": 76789.52991452989,
+          "input_energy_kWh_kg_received": 1.7064339981006644,
+          "departure_conversion_loss_kWh_yr": 26876.33547008546,
+          "launcher_hardware_kg": null,
+          "intercept_and_orbit_matching_hardware_kg": null,
+          "post_rendezvous_depot_hardware_kg": 3570.0,
+          "post_rendezvous_inspection_capacity_kg_yr": 80000,
+          "post_rendezvous_buffer_kg": 3000,
+          "post_rendezvous_work_h_yr": 450.0,
+          "post_rendezvous_energy_kWh_yr": 3102.0,
+          "capacity_multiple_for_PW_generator_equivalent": 93422614.67944787,
+          "capacity_multiple_for_PW_full_named_load_equivalent": 443460308.7213748,
+          "PW_by_collector_boundary": {
+            "Phase 1 flight comparator": {
+              "generator_DC_W_per_kg": 237.8676972216119,
+              "customer_W_per_installed_kg": 50.11096097031854,
+              "received_generator_kg_year": 4204017660575.1543,
+              "received_generator_plus_host_kg_year": 19955713892461.863,
+              "generator_capacity_multiple": 93422614.67944787,
+              "named_load_capacity_multiple": 443460308.72137475,
+              "average_departure_electric_GW_for_generator_increment": 818.3753895301235
+            },
+            "Industrial Si current-grade": {
+              "generator_DC_W_per_kg": 187.2014515783304,
+              "customer_W_per_installed_kg": 48.60316476113934,
+              "received_generator_kg_year": 5341838920418.689,
+              "received_generator_plus_host_kg_year": 20574791886793.965,
+              "generator_capacity_multiple": 118707531.56485976,
+              "named_load_capacity_multiple": 457217597.4843103,
+              "average_departure_electric_GW_for_generator_increment": 1039.8694440086472
+            },
+            "Industrial Si localized reference": {
+              "generator_DC_W_per_kg": 131.4580225327949,
+              "customer_W_per_installed_kg": 34.379193164850655,
+              "received_generator_kg_year": 7606991043475.719,
+              "received_generator_plus_host_kg_year": 29087360928016.242,
+              "generator_capacity_multiple": 169044245.41057152,
+              "named_load_capacity_multiple": 646385798.400361,
+              "average_departure_electric_GW_for_generator_increment": 1480.815439177985
+            }
+          }
+        },
+        "crew": 0,
+        "dedicated_landing_apron_m2": 320,
+        "ground_robot_counts": {
+          "excavators": 5,
+          "haulers": 5,
+          "service_rovers": 5
+        },
+        "downstream_attribution": "Industrial quantities exclude the separately operating retained Phase 1 pilot. Power and hardware totals explicitly identified above."
+      }
+    },
+    "phase_3": {
+      "qualified_today": {
+        "commissioned_surface_hardware_kg": 0,
+        "mine_feed_kg_yr": 0,
+        "product_before_freight_kg_yr": {
+          "cast_glass": 0,
+          "PV_laminate": 0,
+          "refined_6N_Si_after_fab": 0,
+          "mixed_FeSi_stock": 0,
+          "Fe_equivalent_in_cast_stock": 0,
+          "Al_equivalent_ingot": 0,
+          "Ti_equivalent_in_sponge": 0,
+          "instrument_grade_O2": 0
+        },
+        "good_cell_area_m2_yr": 0,
+        "delivered_freight_kg_yr": 0,
+        "customer_power_W": 0
+      },
+      "reference_design": {
+        "campuses": 10,
+        "surface_installed_hardware_kg": 8827377.0,
+        "surface_budget_kg": 10000000.0,
+        "unassigned_margin_kg": 1172623.0,
+        "mature_local_substitution_kg": 3644120.0,
+        "minimum_imported_hardware_kg_if_local_substitution_succeeds": 5183257.0,
+        "local_generation_added_kW": 40834.99396225727,
+        "site_total_generation_kW": 40937.08144716291,
+        "industrial_storage_pack_kWh": 109200,
+        "process_hours_per_campus_yr": 3000,
+        "industrial_power_while_producing_kW": 12267.132175338882,
+        "annual_generated_industrial_bus_kWh": 190788602.57891133,
+        "warm_and_cold_rejection_limit_kW": [
+          14847.385318245502,
+          3255.3023814134162
+        ],
+        "annual_wear_and_capital_replacement_import_allowance_kg": 449761.1432533333,
+        "annual_waste_including_witness_kg": {
+          "glass_cull": 433440.0000000001,
+          "MRE_residue": 3195897.6,
+          "Carbon_residue": 2245460.0000000005,
+          "FFC_residue": 1501482.0625,
+          "Alumina_residue": 1825399.4499999997,
+          "metal_assay_trim": 49565.41433456339,
+          "Si_distillation_tails": 7374.499999999999,
+          "fab_source_losses_and_rejects": 47290.61568,
+          "oxygen_cleaning_purge": 26906.55966334218,
+          "anode_CO2": 184257.6341607977,
+          "carbon_dust_and_anode_butts": 10057.572059830223,
+          "reagent_and_wear_purges": 39893.827521737694
+        },
+        "single_new_cell_cohort_service": {
+          "customer": "new wired lunar workshop, flexible daytime absorption; requires separate field support and local load agreement",
+          "first_year_useful_kWh_upper_bound": 20513590.549284548,
+          "ten_year_useful_kWh_upper_bound": 196146696.24415872,
+          "annual_cohort_nameplate_kW": 4390.578550821901,
+          "fab_only_operating_kWh_yr": 3178560.0,
+          "all_workshop_operating_energy_kWh_yr": 40359740.09457612,
+          "annual_buyer_acceptance_today_kWh": 0,
+          "separate_field_support_is_unbudgeted": true
+        },
+        "raw_feed_kg_yr": 12040000,
+        "first_article_quarantine_kg_yr": 8564.24380053305,
+        "product_before_freight_kg_yr": {
+          "cast_glass": 1824000.0,
+          "PV_laminate": 104158.65599999999,
+          "refined_6N_Si_after_fab": 10965.839999999998,
+          "mixed_FeSi_stock": 169728.01277987423,
+          "Fe_equivalent_in_cast_stock": 93083.08401536664,
+          "Al_equivalent_ingot": 136661.4840497838,
+          "Ti_equivalent_in_sponge": 1891.3203765729668,
+          "instrument_grade_O2": 228784.74293831736
+        },
+        "imported_process_makeup_kg_yr": {
+          "carbon_anodes": 60345.43235898133,
+          "film_contacts_and_seals": 4623.36,
+          "acid_equivalent": 11302.927755,
+          "carbothermal_methane": 1264.3997667376898,
+          "CaCl2": 236.50000000000003,
+          "tool_refractory_consumables": 12040.0,
+          "water_and_makeup_fluoride": 15050.0
+        },
+        "annual_screened_surplus_kWh": 150428862.48433194,
+        "annual_gross_avoided_freight_energy_GWh_if_surface_glass_displaces_imports": 11583.663664596274,
+        "earth_freight_screen_initial_GWh_all_import": 76999.86700310558,
+        "good_cell_area_m2_yr": 40319.99999999999,
+        "PV_cell_nameplate_added_W_yr": 4390578.550821901,
+        "glass_remaining_surface_kg_yr": 1324000.0,
+        "freight": {
+          "destination": "proposed Earth\u2013Moon L2 vicinity materials depot",
+          "surface_tender_kg_yr": 500000.0,
+          "reference_received_kg_yr": 450000.0,
+          "unreceived_or_rejected_kg_yr": 50000.0,
+          "departure_kWh_yr": 767895.299145299,
+          "input_energy_kWh_kg_received": 1.7064339981006644,
+          "departure_conversion_loss_kWh_yr": 268763.35470085463,
+          "launcher_hardware_kg": null,
+          "intercept_and_orbit_matching_hardware_kg": null,
+          "post_rendezvous_depot_hardware_kg": 35700.0,
+          "post_rendezvous_inspection_capacity_kg_yr": 800000,
+          "post_rendezvous_buffer_kg": 30000,
+          "post_rendezvous_work_h_yr": 450.0,
+          "post_rendezvous_energy_kWh_yr": 31020.0,
+          "capacity_multiple_for_PW_generator_equivalent": 9342261.467944788,
+          "capacity_multiple_for_PW_full_named_load_equivalent": 44346030.87213748,
+          "PW_by_collector_boundary": {
+            "Phase 1 flight comparator": {
+              "generator_DC_W_per_kg": 237.8676972216119,
+              "customer_W_per_installed_kg": 50.11096097031854,
+              "received_generator_kg_year": 4204017660575.1543,
+              "received_generator_plus_host_kg_year": 19955713892461.863,
+              "generator_capacity_multiple": 9342261.467944788,
+              "named_load_capacity_multiple": 44346030.87213747,
+              "average_departure_electric_GW_for_generator_increment": 818.3753895301235
+            },
+            "Industrial Si current-grade": {
+              "generator_DC_W_per_kg": 187.2014515783304,
+              "customer_W_per_installed_kg": 48.60316476113934,
+              "received_generator_kg_year": 5341838920418.689,
+              "received_generator_plus_host_kg_year": 20574791886793.965,
+              "generator_capacity_multiple": 11870753.156485977,
+              "named_load_capacity_multiple": 45721759.748431034,
+              "average_departure_electric_GW_for_generator_increment": 1039.8694440086472
+            },
+            "Industrial Si localized reference": {
+              "generator_DC_W_per_kg": 131.4580225327949,
+              "customer_W_per_installed_kg": 34.379193164850655,
+              "received_generator_kg_year": 7606991043475.719,
+              "received_generator_plus_host_kg_year": 29087360928016.242,
+              "generator_capacity_multiple": 16904424.541057155,
+              "named_load_capacity_multiple": 64638579.840036094,
+              "average_departure_electric_GW_for_generator_increment": 1480.815439177985
+            }
+          }
+        },
+        "crew": 0,
+        "dedicated_landing_apron_m2": 3200,
+        "ground_robot_counts": {
+          "excavators": 50,
+          "haulers": 50,
+          "service_rovers": 50
+        },
+        "downstream_attribution": "Industrial quantities exclude the separately operating retained Phase 1 pilot. Power and hardware totals explicitly identified above."
+      }
+    }
+  },
+  "parts_per_campus": [
+    {
+      "system": "Mine",
+      "article": "Opposed-drum excavator",
+      "per_campus": 5,
+      "size_m": "3.2 x 2.1 x 1.6",
+      "materials": "Al chassis and Ti drums; steel teeth; sealed motors",
+      "kg_each": 1700.0,
+      "conditional_local_kg_each": 320.0,
+      "mass_kg_per_campus": 8500.0,
+      "local_allocation_kg_each": {
+        "Al": 160.0,
+        "Fe": 80.0,
+        "glass_ceramic": 80.0
+      }
+    },
+    {
+      "system": "Mine",
+      "article": "Covered transfer truck",
+      "per_campus": 5,
+      "size_m": "4.2 x 2.4 x 2.0",
+      "materials": "Al bin and bogies; battery, wheels and contamination lid",
+      "kg_each": 2400.0,
+      "conditional_local_kg_each": 540.0,
+      "mass_kg_per_campus": 12000.0,
+      "local_allocation_kg_each": {
+        "Al": 270.0,
+        "Fe": 135.0,
+        "glass_ceramic": 135.0
+      }
+    },
+    {
+      "system": "Mine",
+      "article": "Screen and magnetic/electrostatic sorter",
+      "per_campus": 3,
+      "size_m": "4 x 2 x 2.2",
+      "materials": "steel rolls; ceramic sieves; electrode rack",
+      "kg_each": 2600.0,
+      "conditional_local_kg_each": 420.0,
+      "mass_kg_per_campus": 7800.0,
+      "local_allocation_kg_each": {
+        "Al": 210.0,
+        "Fe": 105.0,
+        "glass_ceramic": 105.0
+      }
+    },
+    {
+      "system": "Mine",
+      "article": "Feed silo and weigh screw",
+      "per_campus": 6,
+      "size_m": "2.3 dia x 4.2 high",
+      "materials": "Al cone, ceramic liner, weigh cells",
+      "kg_each": 1250.0,
+      "conditional_local_kg_each": 420.0,
+      "mass_kg_per_campus": 7500.0,
+      "local_allocation_kg_each": {
+        "Al": 210.0,
+        "Fe": 105.0,
+        "glass_ceramic": 105.0
+      }
+    },
+    {
+      "system": "MRE",
+      "article": "Twin-row cell cartridge",
+      "per_campus": 224,
+      "size_m": "0.56 x 0.55 x 0.65",
+      "materials": "MgO cup and depleted regolith shell; Mo cathode; Ir-faced anode and hood",
+      "kg_each": 190.0,
+      "conditional_local_kg_each": 38.0,
+      "mass_kg_per_campus": 42560.0,
+      "local_allocation_kg_each": {
+        "Al": 1.9000000000000001,
+        "Fe": 5.7,
+        "glass_ceramic": 30.4
+      }
+    },
+    {
+      "system": "MRE",
+      "article": "Isolated eight-cell DC rack",
+      "per_campus": 28,
+      "size_m": "1.5 x 0.8 x 1.8",
+      "materials": "Cu bus, SiC rectifiers, insulation monitor",
+      "kg_each": 340.0,
+      "conditional_local_kg_each": 30.0,
+      "mass_kg_per_campus": 9520.0,
+      "local_allocation_kg_each": {
+        "Al": 1.5,
+        "Fe": 4.5,
+        "glass_ceramic": 23.999999999999996
+      }
+    },
+    {
+      "system": "MRE",
+      "article": "Tap furnace, skimmer and sample lock",
+      "per_campus": 4,
+      "size_m": "3.8 x 1.8 x 2.1",
+      "materials": "hot ceramic trough, refractory mold, steel transfer frame",
+      "kg_each": 3100.0,
+      "conditional_local_kg_each": 600.0,
+      "mass_kg_per_campus": 12400.0,
+      "local_allocation_kg_each": {
+        "Al": 30.0,
+        "Fe": 90.0,
+        "glass_ceramic": 479.99999999999994
+      }
+    },
+    {
+      "system": "Carbon",
+      "article": "Sealed refractory retort bank",
+      "per_campus": 8,
+      "size_m": "1.8 x 1.4 x 2.1",
+      "materials": "SiC hearth, insulation, Mo heater and jacket",
+      "kg_each": 1500.0,
+      "conditional_local_kg_each": 260.0,
+      "mass_kg_per_campus": 12000.0,
+      "local_allocation_kg_each": {
+        "Al": 39.0,
+        "Fe": 52.0,
+        "glass_ceramic": 168.99999999999997
+      }
+    },
+    {
+      "system": "Carbon",
+      "article": "Methanator, condenser and electrolyzer skid",
+      "per_campus": 2,
+      "size_m": "3.2 x 1.8 x 2.1",
+      "materials": "Ni catalyst, steel, membranes, water and hydrogen loop",
+      "kg_each": 2800.0,
+      "conditional_local_kg_each": 230.0,
+      "mass_kg_per_campus": 5600.0,
+      "local_allocation_kg_each": {
+        "Al": 34.5,
+        "Fe": 46.0,
+        "glass_ceramic": 149.49999999999997
+      }
+    },
+    {
+      "system": "FFC",
+      "article": "Salt pot and cathode basket",
+      "per_campus": 2,
+      "size_m": "1.5 x 1.2 x 1.6",
+      "materials": "steel jacket, ceramic liner, graphite anode, CaCl2 bath",
+      "kg_each": 1200.0,
+      "conditional_local_kg_each": 120.0,
+      "mass_kg_per_campus": 2400.0,
+      "local_allocation_kg_each": {
+        "Al": 12.0,
+        "Fe": 24.0,
+        "glass_ceramic": 84.0
+      }
+    },
+    {
+      "system": "FFC",
+      "article": "Wash distiller and vacuum sinter furnace",
+      "per_campus": 1,
+      "size_m": "3.8 x 1.8 x 2.3",
+      "materials": "Ti-lined wash pot, steel vacuum shell and ceramic fixtures",
+      "kg_each": 3800.0,
+      "conditional_local_kg_each": 400.0,
+      "mass_kg_per_campus": 3800.0,
+      "local_allocation_kg_each": {
+        "Al": 40.0,
+        "Fe": 80.0,
+        "glass_ceramic": 280.0
+      }
+    },
+    {
+      "system": "Alumina",
+      "article": "Leach and filter module",
+      "per_campus": 2,
+      "size_m": "3 x 2 x 2.8",
+      "materials": "glass-lined tanks, graphite exchanger, filter press",
+      "kg_each": 3000.0,
+      "conditional_local_kg_each": 300.0,
+      "mass_kg_per_campus": 6000.0,
+      "local_allocation_kg_each": {
+        "Al": 45.0,
+        "Fe": 45.0,
+        "glass_ceramic": 210.0
+      }
+    },
+    {
+      "system": "Alumina",
+      "article": "Crystallizer, roaster and acid recovery",
+      "per_campus": 2,
+      "size_m": "3.5 x 2 x 3.4",
+      "materials": "ceramic calciner, corrosion-resistant absorber, alloy frame",
+      "kg_each": 4700.0,
+      "conditional_local_kg_each": 550.0,
+      "mass_kg_per_campus": 9400.0,
+      "local_allocation_kg_each": {
+        "Al": 82.5,
+        "Fe": 82.5,
+        "glass_ceramic": 385.0
+      }
+    },
+    {
+      "system": "Alumina",
+      "article": "Al salt pot, rectifier and tap",
+      "per_campus": 2,
+      "size_m": "2.8 x 1.8 x 1.8",
+      "materials": "graphite cathode and anode, fluoride salts, Al ladle",
+      "kg_each": 4200.0,
+      "conditional_local_kg_each": 470.0,
+      "mass_kg_per_campus": 8400.0,
+      "local_allocation_kg_each": {
+        "Al": 70.5,
+        "Fe": 70.5,
+        "glass_ceramic": 329.0
+      }
+    },
+    {
+      "system": "Silicon",
+      "article": "Feed refining and silicon-rich tap furnace",
+      "per_campus": 1,
+      "size_m": "3 x 2 x 2.3",
+      "materials": "cooled hearth, lined ladles and cast molds",
+      "kg_each": 3400.0,
+      "conditional_local_kg_each": 650.0,
+      "mass_kg_per_campus": 3400.0,
+      "local_allocation_kg_each": {
+        "Al": 130.0,
+        "Fe": 97.5,
+        "glass_ceramic": 422.5
+      }
+    },
+    {
+      "system": "Silicon",
+      "article": "Chlorosilane synthesis and separation skid",
+      "per_campus": 1,
+      "size_m": "4 x 2.4 x 6.5 incl two 0.35 dia columns",
+      "materials": "Ni alloy vacuum vessels, packing, guard beds and scrubber",
+      "kg_each": 5300.0,
+      "conditional_local_kg_each": 250.0,
+      "mass_kg_per_campus": 5300.0,
+      "local_allocation_kg_each": {
+        "Al": 50.0,
+        "Fe": 37.5,
+        "glass_ceramic": 162.5
+      }
+    },
+    {
+      "system": "Silicon",
+      "article": "Siemens bell and clean rod handling",
+      "per_campus": 2,
+      "size_m": "1.4 dia x 2.3",
+      "materials": "quartz liner, polished alloy, cooled conductors and shields",
+      "kg_each": 1900.0,
+      "conditional_local_kg_each": 110.0,
+      "mass_kg_per_campus": 3800.0,
+      "local_allocation_kg_each": {
+        "Al": 22.0,
+        "Fe": 16.5,
+        "glass_ceramic": 71.5
+      }
+    },
+    {
+      "system": "Glass",
+      "article": "Glass melter, roller and anneal lehr",
+      "per_campus": 2,
+      "size_m": "8 x 2 x 2.5",
+      "materials": "Mo heaters, refractory, SiC rolls and shields",
+      "kg_each": 7200.0,
+      "conditional_local_kg_each": 1900.0,
+      "mass_kg_per_campus": 14400.0,
+      "local_allocation_kg_each": {
+        "Al": 190.0,
+        "Fe": 190.0,
+        "glass_ceramic": 1520.0
+      }
+    },
+    {
+      "system": "Fab",
+      "article": "Absorber deposition chamber",
+      "per_campus": 4,
+      "size_m": "1.8 x 1.7 x 1.6 for 1 x 1 carrier",
+      "materials": "alloy chamber, source, mask, dry vacuum pumps",
+      "kg_each": 1400.0,
+      "conditional_local_kg_each": 110.0,
+      "mass_kg_per_campus": 5600.0,
+      "local_allocation_kg_each": {
+        "Al": 49.5,
+        "Fe": 11.0,
+        "glass_ceramic": 49.50000000000001
+      }
+    },
+    {
+      "system": "Fab",
+      "article": "Lock, preheat, contact, activation and test train",
+      "per_campus": 1,
+      "size_m": "13 x 3 x 3",
+      "materials": "steel chambers, ceramic platens, optical and electrical gauges",
+      "kg_each": 8400.0,
+      "conditional_local_kg_each": 800.0,
+      "mass_kg_per_campus": 8400.0,
+      "local_allocation_kg_each": {
+        "Al": 360.0,
+        "Fe": 80.0,
+        "glass_ceramic": 360.00000000000006
+      }
+    },
+    {
+      "system": "Fab",
+      "article": "Deposition clean enclosure and utility rack",
+      "per_campus": 1,
+      "size_m": "15 x 6 x 4",
+      "materials": "Al truss, clean skins, isolated gases and optical dust monitors",
+      "kg_each": 5400.0,
+      "conditional_local_kg_each": 1400.0,
+      "mass_kg_per_campus": 5400.0,
+      "local_allocation_kg_each": {
+        "Al": 630.0,
+        "Fe": 140.0,
+        "glass_ceramic": 630.0000000000001
+      }
+    },
+    {
+      "system": "Machine",
+      "article": "Closed machining and casting cell",
+      "per_campus": 3,
+      "size_m": "5 x 3 x 2.8",
+      "materials": "Al/Fe castings, purchased spindle, diamond tools and servo drives",
+      "kg_each": 4800.0,
+      "conditional_local_kg_each": 1500.0,
+      "mass_kg_per_campus": 14400.0,
+      "local_allocation_kg_each": {
+        "Al": 300.0,
+        "Fe": 675.0,
+        "glass_ceramic": 525.0
+      }
+    },
+    {
+      "system": "Machine",
+      "article": "Analysis and proof laboratory",
+      "per_campus": 1,
+      "size_m": "8 x 4 x 3",
+      "materials": "optical/IV, ICP-MS and GDMS rack, tensile rig, standards",
+      "kg_each": 7800.0,
+      "conditional_local_kg_each": 890.0,
+      "mass_kg_per_campus": 7800.0,
+      "local_allocation_kg_each": {
+        "Al": 178.0,
+        "Fe": 400.5,
+        "glass_ceramic": 311.50000000000006
+      }
+    },
+    {
+      "system": "Gas",
+      "article": "Oxygen compressor, purifier and header",
+      "per_campus": 2,
+      "size_m": "3.5 x 1.8 x 2.1",
+      "materials": "oil-free compressor, oxygen-clean steel, sensors",
+      "kg_each": 2200.0,
+      "conditional_local_kg_each": 200.0,
+      "mass_kg_per_campus": 4400.0,
+      "local_allocation_kg_each": {
+        "Al": 140.0,
+        "Fe": 40.0,
+        "glass_ceramic": 20.000000000000007
+      }
+    },
+    {
+      "system": "Gas",
+      "article": "Industrial oxygen sphere and cradle",
+      "per_campus": 8,
+      "size_m": "1.6 ID; 1.63 shell OD; 2.0 installed",
+      "materials": "Al sphere, valves, regulator and feet",
+      "kg_each": 540.0,
+      "conditional_local_kg_each": 70.0,
+      "mass_kg_per_campus": 4320.0,
+      "local_allocation_kg_each": {
+        "Al": 49.0,
+        "Fe": 14.0,
+        "glass_ceramic": 7.000000000000003
+      }
+    },
+    {
+      "system": "Power",
+      "article": "Wing and tracker",
+      "per_campus": 800,
+      "size_m": "5 x 3 x 0.13; center 6 above grade",
+      "materials": "imported Si laminate, battens, encoders and azimuth yoke",
+      "kg_each": 79.0,
+      "conditional_local_kg_each": 18.0,
+      "mass_kg_per_campus": 63200.0,
+      "local_allocation_kg_each": {
+        "Al": 13.5,
+        "Fe": 0.54,
+        "glass_ceramic": 3.96
+      }
+    },
+    {
+      "system": "Power",
+      "article": "Truss mast and four shoes",
+      "per_campus": 800,
+      "size_m": "6 x 0.40 mast; 4 shoes 0.30 x 0.25 x 0.04",
+      "materials": "Al pinned lattice and cast ceramic feet",
+      "kg_each": 78.0,
+      "conditional_local_kg_each": 55.0,
+      "mass_kg_per_campus": 62400.0,
+      "local_allocation_kg_each": {
+        "Al": 41.25,
+        "Fe": 1.65,
+        "glass_ceramic": 12.1
+      }
+    },
+    {
+      "system": "Power",
+      "article": "Feeder, protection and MPPT station",
+      "per_campus": 40,
+      "size_m": "2.4 x 1.2 x 2; four reels 250 long",
+      "materials": "Al pairs, SiC converter, fiber, disconnects",
+      "kg_each": 1200.0,
+      "conditional_local_kg_each": 410.0,
+      "mass_kg_per_campus": 48000.0,
+      "local_allocation_kg_each": {
+        "Al": 307.5,
+        "Fe": 12.299999999999999,
+        "glass_ceramic": 90.2
+      }
+    },
+    {
+      "system": "Storage",
+      "article": "140 kWh pack with heated box",
+      "per_campus": 78,
+      "size_m": "1.8 x 1 x 1",
+      "materials": "900 kg cells/BMS, 150 kg thermal enclosure",
+      "kg_each": 1050.0,
+      "conditional_local_kg_each": 70.0,
+      "mass_kg_per_campus": 81900.0,
+      "local_allocation_kg_each": {
+        "Al": 52.5,
+        "Fe": 7.0,
+        "glass_ceramic": 10.5
+      }
+    },
+    {
+      "system": "Storage",
+      "article": "Dark bus sectionalizer and auxiliary supply",
+      "per_campus": 4,
+      "size_m": "2 x 1.2 x 2",
+      "materials": "SiC switchgear, isolated black-start pack and charger",
+      "kg_each": 2250.0,
+      "conditional_local_kg_each": 130.0,
+      "mass_kg_per_campus": 9000.0,
+      "local_allocation_kg_each": {
+        "Al": 97.5,
+        "Fe": 13.0,
+        "glass_ceramic": 19.5
+      }
+    },
+    {
+      "system": "Thermal",
+      "article": "Warm radiator cassette",
+      "per_campus": 300,
+      "size_m": "2.5 x 4 x 0.08 one side",
+      "materials": "Al face, tubes, shade lip, ceramic feet and connectors",
+      "kg_each": 125.0,
+      "conditional_local_kg_each": 75.0,
+      "mass_kg_per_campus": 37500.0,
+      "local_allocation_kg_each": {
+        "Al": 55.5,
+        "Fe": 6.0,
+        "glass_ceramic": 13.5
+      }
+    },
+    {
+      "system": "Thermal",
+      "article": "Cold radiator cassette",
+      "per_campus": 220,
+      "size_m": "2.5 x 4 x 0.08 one side",
+      "materials": "Al face, tubes, shade lip, ceramic feet and connectors",
+      "kg_each": 125.0,
+      "conditional_local_kg_each": 75.0,
+      "mass_kg_per_campus": 27500.0,
+      "local_allocation_kg_each": {
+        "Al": 55.5,
+        "Fe": 6.0,
+        "glass_ceramic": 13.5
+      }
+    },
+    {
+      "system": "Thermal",
+      "article": "Pumped loop and drain tank",
+      "per_campus": 8,
+      "size_m": "2 x 1.5 x 2",
+      "materials": "duty and standby pumps, double-wall exchanger and valves",
+      "kg_each": 2300.0,
+      "conditional_local_kg_each": 420.0,
+      "mass_kg_per_campus": 18400.0,
+      "local_allocation_kg_each": {
+        "Al": 310.8,
+        "Fe": 33.6,
+        "glass_ceramic": 75.6
+      }
+    },
+    {
+      "system": "Thermal",
+      "article": "Insulated branch and valve set",
+      "per_campus": 40,
+      "size_m": "paired 40 long x 0.09 OD each",
+      "materials": "Al tube, flexible steel joints, insulation and isolation pair",
+      "kg_each": 430.0,
+      "conditional_local_kg_each": 210.0,
+      "mass_kg_per_campus": 17200.0,
+      "local_allocation_kg_each": {
+        "Al": 155.4,
+        "Fe": 16.8,
+        "glass_ceramic": 37.8
+      }
+    },
+    {
+      "system": "Mobility",
+      "article": "Service rover and manipulators",
+      "per_campus": 5,
+      "size_m": "3.8 x 2.4 x 2.4; arms 2.4 long",
+      "materials": "Al chassis, six drive hubs, tools, battery and cameras",
+      "kg_each": 3000.0,
+      "conditional_local_kg_each": 530.0,
+      "mass_kg_per_campus": 15000.0,
+      "local_allocation_kg_each": {
+        "Al": 328.6,
+        "Fe": 132.5,
+        "glass_ceramic": 68.9
+      }
+    },
+    {
+      "system": "Mobility",
+      "article": "Gantry and lifting rig",
+      "per_campus": 3,
+      "size_m": "9 span x 6 high x 8 long",
+      "materials": "Al box-truss, purchased hoist/brake, casting shoes",
+      "kg_each": 6000.0,
+      "conditional_local_kg_each": 2800.0,
+      "mass_kg_per_campus": 18000.0,
+      "local_allocation_kg_each": {
+        "Al": 1736.0,
+        "Fe": 700.0,
+        "glass_ceramic": 364.0
+      }
+    },
+    {
+      "system": "Landing",
+      "article": "Apron tile",
+      "per_campus": 1280,
+      "size_m": "0.5 x 0.5 x 0.060",
+      "materials": "pressed regolith glass ceramic; replaceable",
+      "kg_each": 37.5,
+      "conditional_local_kg_each": 37.5,
+      "mass_kg_per_campus": 48000.0,
+      "local_allocation_kg_each": {
+        "Al": 0.0,
+        "Fe": 0.0,
+        "glass_ceramic": 37.5
+      }
+    },
+    {
+      "system": "Landing",
+      "article": "Edge restraint and pad approach instrument",
+      "per_campus": 4,
+      "size_m": "4 x 1 x 1.5",
+      "materials": "ceramic curb; beacon, dust camera and cables",
+      "kg_each": 500.0,
+      "conditional_local_kg_each": 300.0,
+      "mass_kg_per_campus": 2000.0,
+      "local_allocation_kg_each": {
+        "Al": 0.0,
+        "Fe": 0.0,
+        "glass_ceramic": 300.0
+      }
+    },
+    {
+      "system": "Structures",
+      "article": "Service hall and dust partitions",
+      "per_campus": 4,
+      "size_m": "18 x 12 x 5 clear",
+      "materials": "Al frame, ceramic base, multilayer shutters; unpressurized",
+      "kg_each": 6800.0,
+      "conditional_local_kg_each": 3900.0,
+      "mass_kg_per_campus": 27200.0,
+      "local_allocation_kg_each": {
+        "Al": 351.0,
+        "Fe": 78.0,
+        "glass_ceramic": 3471.0
+      }
+    },
+    {
+      "system": "Structures",
+      "article": "Equipment foundation block",
+      "per_campus": 240,
+      "size_m": "0.8 x 0.5 x 0.25",
+      "materials": "glass ceramic with replaceable clamp",
+      "kg_each": 250.0,
+      "conditional_local_kg_each": 245.0,
+      "mass_kg_per_campus": 60000.0,
+      "local_allocation_kg_each": {
+        "Al": 22.05,
+        "Fe": 4.9,
+        "glass_ceramic": 218.05
+      }
+    },
+    {
+      "system": "Structures",
+      "article": "Road, bund and bay tile",
+      "per_campus": 1200,
+      "size_m": "0.6 x 0.4 x 0.065",
+      "materials": "glass ceramic paver and sand bed",
+      "kg_each": 40.0,
+      "conditional_local_kg_each": 39.0,
+      "mass_kg_per_campus": 48000.0,
+      "local_allocation_kg_each": {
+        "Al": 3.51,
+        "Fe": 0.78,
+        "glass_ceramic": 34.71
+      }
+    },
+    {
+      "system": "Freight",
+      "article": "Cargo pack and inspection bench",
+      "per_campus": 2,
+      "size_m": "4.5 x 1.8 x 2.1",
+      "materials": "Al frame, two load cells, clamp and serialized labeler",
+      "kg_each": 2300.0,
+      "conditional_local_kg_each": 670.0,
+      "mass_kg_per_campus": 4600.0,
+      "local_allocation_kg_each": {
+        "Al": 402.0,
+        "Fe": 100.5,
+        "glass_ceramic": 167.5
+      }
+    },
+    {
+      "system": "Freight",
+      "article": "Ordinary surface storage stillage",
+      "per_campus": 30,
+      "size_m": "1.5 x 1.2 x 1.2",
+      "materials": "Al frame, ceramic liner, seals, lid and ordinary handling lugs",
+      "kg_each": 150.0,
+      "conditional_local_kg_each": 74.0,
+      "mass_kg_per_campus": 4500.0,
+      "local_allocation_kg_each": {
+        "Al": 44.4,
+        "Fe": 11.1,
+        "glass_ceramic": 18.5
+      }
+    },
+    {
+      "system": "Control",
+      "article": "Communications and local safety sector",
+      "per_campus": 5,
+      "size_m": "2.2 x 1.3 x 2.2; antenna 6 high",
+      "materials": "radio, fiber, redundant PLC and night watchdog",
+      "kg_each": 1200.0,
+      "conditional_local_kg_each": 120.0,
+      "mass_kg_per_campus": 6000.0,
+      "local_allocation_kg_each": {
+        "Al": 78.0,
+        "Fe": 12.0,
+        "glass_ceramic": 29.999999999999996
+      }
+    },
+    {
+      "system": "Stores",
+      "article": "Commissioning reagents and process fluids locker",
+      "per_campus": 12,
+      "size_m": "1.6 x 1.2 x 1.4",
+      "materials": "salts, acids in separate containment, carbon, water, oil and gases",
+      "kg_each": 1200.0,
+      "conditional_local_kg_each": 80.0,
+      "mass_kg_per_campus": 14400.0,
+      "local_allocation_kg_each": {
+        "Al": 16.0,
+        "Fe": 12.0,
+        "glass_ceramic": 52.0
+      }
+    },
+    {
+      "system": "Stores",
+      "article": "Replaceable tools, seals and drive spares locker",
+      "per_campus": 20,
+      "size_m": "1.8 x 1.4 x 1.5",
+      "materials": "cartridges, bearings, instruments, PV and power spares",
+      "kg_each": 1500.0,
+      "conditional_local_kg_each": 110.0,
+      "mass_kg_per_campus": 30000.0,
+      "local_allocation_kg_each": {
+        "Al": 22.0,
+        "Fe": 16.5,
+        "glass_ceramic": 71.5
+      }
+    },
+    {
+      "system": "Power",
+      "article": "10 kV trunk pair, protection and standoffs",
+      "per_campus": 6,
+      "size_m": "1000 route per set, 95 mm2 Al per pole; 1.1 x 0.8 end box",
+      "materials": "Al conductor pair, ceramic supports, insulation, disconnects and harness",
+      "kg_each": 1100.0,
+      "conditional_local_kg_each": 590.0,
+      "mass_kg_per_campus": 6600.0,
+      "local_allocation_kg_each": {
+        "Al": 442.5,
+        "Fe": 17.7,
+        "glass_ceramic": 129.8
+      }
+    },
+    {
+      "system": "Power",
+      "article": "Campus trunk converter",
+      "per_campus": 4,
+      "size_m": "2.4 x 1.3 x 2.0; 1.2 MW allocation",
+      "materials": "SiC bridge, Al/Cu busbars, cold plate and enclosure",
+      "kg_each": 1400.0,
+      "conditional_local_kg_each": 250.0,
+      "mass_kg_per_campus": 5600.0,
+      "local_allocation_kg_each": {
+        "Al": 187.5,
+        "Fe": 7.5,
+        "glass_ceramic": 55.0
+      }
+    }
+  ],
+  "process_per_campus": {
+    "feed_kg_h": {
+      "MRE": 120,
+      "Carbon": 80,
+      "Alumina": 70,
+      "FFC": 50,
+      "Glass": 80
+    },
+    "product_kg_h": {
+      "cast_glass": 60.8,
+      "PV_laminate": 3.4719551999999996,
+      "refined_6N_Si_after_fab": 0.36552799999999996,
+      "mixed_FeSi_stock": 5.657600425995807,
+      "Fe_equivalent_in_cast_stock": 3.102769467178888,
+      "Al_equivalent_ingot": 4.5553828016594595,
+      "Ti_equivalent_in_sponge": 0.06304401255243222,
+      "instrument_grade_O2": 7.626158097943912
+    },
+    "waste_kg_h": {
+      "glass_cull": 14.400000000000006,
+      "MRE_residue": 106.176,
+      "Carbon_residue": 74.60000000000001,
+      "FFC_residue": 49.883125,
+      "Alumina_residue": 60.644499999999994,
+      "metal_assay_trim": 1.6466915061316743,
+      "Si_distillation_tails": 0.245,
+      "fab_source_losses_and_rejects": 1.5711168,
+      "oxygen_cleaning_purge": 0.8939056366558864,
+      "anode_CO2": 6.121516085076335,
+      "carbon_dust_and_anode_butts": 0.33413860663887784,
+      "reagent_and_wear_purges": 1.325376329625837
+    },
+    "imported_makeup_kg_h": {
+      "carbon_anodes": 2.0048316398332666,
+      "film_contacts_and_seals": 0.1536,
+      "acid_equivalent": 0.37551255000000006,
+      "carbothermal_methane": 0.04200663676869401,
+      "CaCl2": 0.007857142857142858,
+      "tool_refractory_consumables": 0.4,
+      "water_and_makeup_fluoride": 0.5
+    },
+    "total_material_residual_kg_h": 0.0,
+    "mre_A": 47836.93650939609,
+    "mre_cell_A": 213.55775227408967,
+    "mre_cell_V": 5.2279493575902904,
+    "mre_reduced_metal_content_kg_h": {
+      "Si": 5.0483164955145385,
+      "Fe": 2.3505829296809755
+    },
+    "carbothermal_reduced_metal_content_kg_h": {
+      "Si": 1.3462177321372102,
+      "Fe": 1.95881910806748
+    },
+    "alumina_metal_before_acceptance_kg_h": 4.951503045282021,
+    "FFC_titanium_before_acceptance_kg_h": 0.0700489028360358,
+    "mre_oxygen_evolved_kg_h": 6.425100574804487,
+    "carbon_oxygen_evolved_kg_h": 2.0949631597953102,
+    "mre_FE": 0.45,
+    "gross_refined_Si_kg_h": 0.45499999999999996,
+    "fab_attempt_m2_h": 1.92,
+    "fab_good_m2_h": 1.3439999999999999,
+    "laminate_retained_import_fraction": 0.023226106143305076,
+    "fab_import_makeup_kg_per_accepted_m2": 0.11428571428571428,
+    "power_kW": {
+      "Mine": 32.0,
+      "MRE": 397.83595814498346,
+      "Carbon": 176.75970527836247,
+      "FFC": 25.541075862392788,
+      "Alumina": 245.17555176979437,
+      "Silicon": 85.69999999999999,
+      "Glass": 112.0,
+      "Fab": 105.6,
+      "Gas": 10.100926478355131,
+      "Machine": 36
+    },
+    "process_warm_kW": 996.5064270492466,
+    "process_cold_kW": 230.20679048464172
+  },
+  "hardware_mass_by_system_kg": {
+    "Mine": 35800.0,
+    "MRE": 64480.0,
+    "Carbon": 17600.0,
+    "FFC": 6200.0,
+    "Alumina": 23800.0,
+    "Silicon": 12500.0,
+    "Glass": 14400.0,
+    "Fab": 19400.0,
+    "Machine": 22200.0,
+    "Gas": 8720.0,
+    "Power": 185800.0,
+    "Storage": 90900.0,
+    "Thermal": 100600.0,
+    "Mobility": 33000.0,
+    "Landing": 50000.0,
+    "Structures": 135200.0,
+    "Freight": 9100.0,
+    "Control": 6000.0,
+    "Stores": 44400.0
+  },
+  "restart_energy_by_system_kWh": {
+    "MRE charge": 5888.235294117647,
+    "MRE walls": 2425.2941176470586,
+    "carbothermal/FFC": 1094.1239316239316,
+    "Al melt and hearth": 1091.2698412698414,
+    "glass/anneal": 1466.666666666667,
+    "Si and process tooling": 478.7808641975309
+  },
+  "nominal_year_per_campus": {
+    "generated_kWh": 19078860.257891133,
+    "energy_kWh": {
+      "direct_survival": 125125.28802283837,
+      "battery_to_survival": 6274.711977161627,
+      "charge_input": 7026.553165914621,
+      "awake_increment": 72404,
+      "ramp": 62221.85357761338,
+      "curtailment": 15042886.248433193,
+      "witness": 12267.132175338884,
+      "processing": 3680139.6526013752,
+      "freight_service": 76789.52991453109
+    },
+    "hours": {
+      "ramp": 55,
+      "witness": 10,
+      "processing": 3000
+    },
+    "starts": 5,
+    "minimum_internal_kWh": 6213.507225188982,
+    "end_internal_kWh": 7425.6,
+    "unserved_essential_kWh": 0.0,
+    "service_locked_after_loss": false,
+    "thermal_peaks_kW": [
+      1200.0,
+      268.2067904846417
+    ],
+    "bus_residual_kWh": 3.2782554626464844e-07
+  },
+  "stress_runs_per_campus": {
+    "initial_cold_panels": {
+      "generated_kWh": 19078860.257891133,
+      "energy_kWh": {
+        "direct_survival": 125125.28802283837,
+        "battery_to_survival": 6274.711977161627,
+        "charge_input": 7026.553165914621,
+        "awake_increment": 191038,
+        "curtailment": 18755670.416702382
+      },
+      "hours": {},
+      "starts": 0,
+      "minimum_internal_kWh": 5642.307225188983,
+      "end_internal_kWh": 6854.400000000001,
+      "unserved_essential_kWh": 0.0,
+      "service_locked_after_loss": false,
+      "thermal_peaks_kW": [
+        0.0,
+        59.0
+      ],
+      "bus_residual_kWh": -3.725290298461914e-09
+    },
+    "initial_storage_compound": {
+      "generated_kWh": 10582536.77301623,
+      "energy_kWh": {
+        "direct_survival": 141546.8250955737,
+        "battery_to_survival": 15205.134904426295,
+        "charge_input": 17027.02676867435,
+        "awake_increment": 10320,
+        "curtailment": 10102077.638162088,
+        "ramp": 24888.741431045353,
+        "witness": 4906.8528701355535,
+        "processing": 276010.4739451256,
+        "freight_service": 5759.214743589765
+      },
+      "hours": {
+        "ramp": 22,
+        "witness": 4,
+        "processing": 225
+      },
+      "starts": 2,
+      "minimum_internal_kWh": 0.0,
+      "end_internal_kWh": 5616.8,
+      "unserved_essential_kWh": 928.039999999978,
+      "service_locked_after_loss": true,
+      "thermal_peaks_kW": [
+        1200.0,
+        268.2067904846417
+      ],
+      "bus_residual_kWh": -3.725290298461914e-09
+    },
+    "intermediate_storage_compound": {
+      "generated_kWh": 10582536.77301623,
+      "energy_kWh": {
+        "direct_survival": 141546.8250955737,
+        "battery_to_survival": 16133.174904426274,
+        "charge_input": 18066.265290510826,
+        "awake_increment": 87420,
+        "curtailment": 6295516.3542527575,
+        "ramp": 236443.0435949308,
+        "witness": 46615.102266287795,
+        "processing": 3680139.6526013752,
+        "freight_service": 76789.52991453109
+      },
+      "hours": {
+        "ramp": 209,
+        "witness": 38,
+        "processing": 3000
+      },
+      "starts": 19,
+      "minimum_internal_kWh": 165.51578947371647,
+      "end_internal_kWh": 6759.200000000001,
+      "unserved_essential_kWh": 0.0,
+      "service_locked_after_loss": false,
+      "thermal_peaks_kW": [
+        1200.0,
+        268.2067904846417
+      ],
+      "bus_residual_kWh": 2.6263296604156494e-07
+    },
+    "compound": {
+      "generated_kWh": 10582536.77301623,
+      "energy_kWh": {
+        "direct_survival": 141546.8250955737,
+        "battery_to_survival": 16133.174904426274,
+        "charge_input": 18066.26529051082,
+        "awake_increment": 87420,
+        "curtailment": 6295516.3542527575,
+        "ramp": 236443.0435949308,
+        "witness": 46615.102266287795,
+        "processing": 3680139.6526013752,
+        "freight_service": 76789.52991453109
+      },
+      "hours": {
+        "ramp": 209,
+        "witness": 38,
+        "processing": 3000
+      },
+      "starts": 19,
+      "minimum_internal_kWh": 736.7157894737206,
+      "end_internal_kWh": 7330.400000000001,
+      "unserved_essential_kWh": 0.0,
+      "service_locked_after_loss": false,
+      "thermal_peaks_kW": [
+        1200.0,
+        268.2067904846417
+      ],
+      "bus_residual_kWh": 2.6263296604156494e-07
+    },
+    "extended_output": {
+      "generated_kWh": 19078860.257891133,
+      "energy_kWh": {
+        "direct_survival": 125125.28802283837,
+        "battery_to_survival": 6274.711977161627,
+        "charge_input": 7026.553165914621,
+        "awake_increment": 191038,
+        "ramp": 211554.30216388544,
+        "curtailment": 8941023.095638584,
+        "witness": 41708.24939615223,
+        "processing": 9365955.415871847,
+        "freight_service": 195429.3536324817
+      },
+      "hours": {
+        "ramp": 187,
+        "witness": 34,
+        "processing": 7635
+      },
+      "starts": 17,
+      "minimum_internal_kWh": 6213.507225188982,
+      "end_internal_kWh": 7425.6,
+      "unserved_essential_kWh": 0.0,
+      "service_locked_after_loss": false,
+      "thermal_peaks_kW": [
+        1200.0,
+        268.2067904846417
+      ],
+      "bus_residual_kWh": -5.699694156646729e-07
+    },
+    "loss_of_two_radiator_strings": {
+      "generated_kWh": 19078860.257891133,
+      "energy_kWh": {
+        "direct_survival": 125125.28802283837,
+        "battery_to_survival": 6274.711977161627,
+        "charge_input": 7026.553165914621,
+        "awake_increment": 72404,
+        "ramp": 62221.85357761338,
+        "curtailment": 15042886.248433193,
+        "witness": 12267.132175338884,
+        "processing": 3680139.6526013752,
+        "freight_service": 76789.52991453109
+      },
+      "hours": {
+        "ramp": 55,
+        "witness": 10,
+        "processing": 3000
+      },
+      "starts": 5,
+      "minimum_internal_kWh": 6213.507225188982,
+      "end_internal_kWh": 7425.6,
+      "unserved_essential_kWh": 0.0,
+      "service_locked_after_loss": false,
+      "thermal_peaks_kW": [
+        1200.0,
+        268.2067904846417
+      ],
+      "bus_residual_kWh": 3.2782554626464844e-07
+    }
+  },
+  "power_for_PW_claim_received_GW": 818.3753895301235
+}

@@ -1,0 +1,13 @@
+
+TASK W4 - AUTOMATED EVALS for the swarm design. Files you own: swarm/evals/run_evals.py, swarm/evals/results.md, swarm/evals/results.json, swarm/evals/test_*.py (pytest), swarm/evals/known_limits.yaml. Read-only: everything else in swarm/ (calcs, out, notes, swarm_params.yaml) and ../evals/run_evals.py for style. Do not edit calcs - if you find a bug, report it in results.md under "Bugs found" with the fix suggested.
+Checks (each PASS/FAIL/WARN/KNOWN_LIMIT with the numbers and source):
+ - Units: every quantity in out/*.json reparses with pint, dimensions are right; re-run each calcs/*.py and confirm outputs reproduce.
+ - Energy balance per element: absorbed sunlight = electrical + waste heat (+ reflected); electrical = beamed + housekeeping + losses; nothing > 100%; Carnot/thermodynamic bounds respected for thermal options; PV efficiency at operating T consistent with cited temperature coefficient.
+ - Thermal equilibrium: independently recompute element and radiator temperatures by Stefan-Boltzmann at baseline radius (both faces, emissivities); check materials limits (polyimide, PV cells, solder, electronics).
+ - Beam diffraction: independently recompute spot sizes/Goubau parameter for each link (element->engine, ->factory, ->compute, RF coronal); transmitter/receiver aperture product consistent; pointing tolerance; receiver flux and temperature.
+ - Statite/orbit: beta value from areal density and optical properties; Kepler period; REBOUND: integrate a representative element orbit (with radiation pressure via reboundx if relevant, Mercury/Venus/Earth/Jupiter perturbers) 100 years, check radius drift and station-keeping delta-v budget consistent with calcs.
+ - Mass budget: subsystem masses sum to element mass; parts list in element.json sums; specific power consistent.
+ - Industry: swarm mass for each capture fraction = area * areal density; Mercury fraction recomputed; doubling-time math; mass driver energy 0.5 v^2/eta and length v^2/(2a); Elon comparison conversions (1 TW/yr, 1 PW/yr -> kg/yr).
+ - Architecture: intercept fraction recomputed from ring geometry, shading, conjunction rate sanity, power delivered to engine vs requirement in engine_interface.json, Shkadov thrust impact sign.
+ - Literature bounds: compare key inputs (PV W/kg, areal densities, rectenna/laser efficiencies, Mercury composition) with cited ranges; flag any number lacking a URL.
+Run with the venv python; write results.md (table + summary count) and results.json. Iterate until the eval harness itself is correct (a FAIL must reflect the design, not a harness bug).

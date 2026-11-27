@@ -1,0 +1,36 @@
+{
+  "status": "UNVERIFIED test load only; thin-layer transport check fails",
+  "credited_station_feed_kg_s": 0,
+  "axis": "ecliptic north",
+  "clear_half_angle_deg": 5,
+  "cap_AU": 0.688,
+  "station_AU": 0.4,
+  "reference_work_J_kg": 270761017680.0345,
+  "recommended_test_band_Hz": [
+    700000000.0,
+    1400000000.0
+  ],
+  "illustrative_frequency_Hz": 913655505.5121747,
+  "incident_RF_flux_W_m2": 146771.48252840168,
+  "incident_power_for_1e10_kg_s_W": 9.61397785735144e+21,
+  "open_area_for_1e10_kg_s_m2": 6.5503037045980936e+16,
+  "illustrative_aperture_m": 5000,
+  "first_null_diameter_at_0p4_AU_m": 9581719.495759476,
+  "pointing_0p1_spot_radius_rad": 8.006229843817787e-06,
+  "illustrative_incidence_deg": 0,
+  "capture_fraction": null,
+  "receiver": "solar plasma",
+  "ds10_revision": "2 integrated",
+  "ds10_interface_sha256": "f58028ccea23d0ed0cf404bcc27f5a7b7c1d326c235c839ce6c4ef892d616365",
+  "gateway_RF_per_collected_W": 0.0006783992314390768,
+  "full_belt_collected_W": 9.156097499999999e+24,
+  "conditional_gateway_W": 6.211489506981252e+21,
+  "conditional_native_RF_W": 9.156097499999999e+23,
+  "native_payload_installed": false,
+  "firm_engine_service_W": 0,
+  "collected_W_via_gateway": 1.4171563604158972e+25,
+  "collected_W_alternative_0p25_to_0p10": [
+    3.845591142940576e+22,
+    9.613977857351439e+22
+  ]
+}

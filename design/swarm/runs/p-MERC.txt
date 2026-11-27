@@ -1,0 +1,12 @@
+
+TASK MERC - THE MERCURY BASE AND SELF-REPLICATING FACTORY, dir swarm/mercury/. This is the bulk producer of collectors. Publish mercury/out/mercury.json early and refine: factory mass vs year, elements produced per year vs year, captured power (W and fraction of L_sun) vs year (arrays), materials extracted by element, Mercury mass fraction used vs capture fraction, doubling time (optimistic/central/pessimistic). Read collector/out/element.json (element mass, materials, W), moon/out/moon.json and logistics/out/*.json when present.
+Design in full with SOTA primary sources (MESSENGER composition papers - Nittler, Peplowski, Weider; Mercury thermal environment; Freitas & Gilbreath NASA CP-2255 1980 "Advanced Automation for Space Missions"; Freitas & Merkle "Kinematic Self-Replicating Machines"; Armstrong & Sandberg 2013 doi 10.1016/j.actaastro.2013.04.002; Lubin/others on mass drivers):
+1 Site: polar craters / terminator-following mobile plants / night side; thermal design for 700 K dayside & 100 K night; radiators.
+2 Mining: regolith/crust excavation rates, composition (Si, Mg, Al, Fe, S, Ca, Ti, Na, K; low Fe silicates, sulfides), scarce elements for PV/electronics (Ga, In, Ge, Ag, Cu, Te) - shortages and substitutes.
+3 Smelting/refining chains (MRE, carbothermal, sulfide processing), energy per kg per product, plant mass per throughput.
+4 Fabrication: PV film line, Al film rolling/deposition, booms, electronics (the hard part: chips - local fab vs import), transmitter tiles, assembly & test, packaging for launch.
+5 Self-replication: closure ratio, what's imported (from Moon/Earth), growth model (energy payback, mass throughput per kg factory/yr), doubling-time estimate from first principles with ranges; heat, mining-rate, launch-rate limits; logistic saturation.
+6 Mass driver to orbit: Mercury escape 4.25 km/s, accel, track length, coil design, power, cadence, sabot reuse, elements per launch; then sail/SEP to rings.
+7 Material budget: swarm mass to capture f = 1e-6, 1e-3, 1e-2, 0.1, 1 of L_sun -> fraction of Mercury; minable fraction; disassembly energy/binding energy; slag.
+8 Timeline: arrival of seed -> each capture milestone; sensitivity to doubling time.
+9 notes/cad_spec.md with real dims: factory complex layout (mine pits, refinery, PV fab hall, assembly hall, power/radiator fields, mass driver track/coils/sabot, launch cadence), plus replication-unit module. Views: base hero (Mercury curvature, Sun low), exploded/cutaway of factory module, mass driver detail.

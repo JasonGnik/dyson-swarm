@@ -1,0 +1,3 @@
+Wrote both research add-ons to [part3.md](/workspace/dyson-swarm/part3.md) with verified source links. I recommend a Shkadov mirror as a stretch mode for the Rust Dyson swarm simulator and a separate Rust CLI for testing settlement charters against life-support failures and delayed resupply.
+
+The note labels the mirror mass as an idealized estimate and marks a dedicated Shkadov simulator as **unverified**.

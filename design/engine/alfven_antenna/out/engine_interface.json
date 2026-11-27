@@ -1,0 +1,40 @@
+{
+  "port_id": "ARCH-r2-wired-local-v1",
+  "topology": "wired-local-load/no-stellar-transmitter",
+  "current_ports": {
+    "optical": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "incident at distant station"
+    },
+    "RF": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "incident at corona"
+    },
+    "station_bus": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "DC at active station bus"
+    }
+  },
+  "firm_requested_W": 0,
+  "positive_north_exhaust": "south",
+  "axial_corridor_deg": 5,
+  "radius_Rsun": 6.0,
+  "wavelength_m": 1.064e-06,
+  "incident_W_per_article_on": 176978.50190658643,
+  "station_DC_W_per_article_on": 53093.550571975924,
+  "incident_irradiance_W_m2": 11000.0,
+  "bus_to_local_sunward": 0.02838064297898844,
+  "conditional_single_pass_bus_to_outward_base": 1.3175986178883381e-06,
+  "conditional_single_pass_optical_to_outward_base": 3.952795853665014e-07,
+  "verified_nonzero_coupling": false,
+  "current_active_thrust_credit_N": 0.0,
+  "one_pole_duty_ceiling": 0.16116584446496515,
+  "hypothetical_optical_ceiling_W": 1e+25,
+  "status": "Proposed experiment, UNVERIFIED. No transmitter on published route."
+}

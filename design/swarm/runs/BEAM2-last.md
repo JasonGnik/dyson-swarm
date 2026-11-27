@@ -1,0 +1,11 @@
+**Round 2 selects a four-metre wired connection between the solar wings and the 100 kW compute rack.** The dawn–dusk near-Earth pilot has the highest modeled lifetime energy return. The 100 m feeder remains a separately priced option for customers that need physical separation.
+
+Published the [technical design](/workspace/dyson-swarm/design/swarm/beaming/notes/design.md), [iteration record](/workspace/dyson-swarm/design/swarm/beaming/notes/iterations.md), [CAD handoff](/workspace/dyson-swarm/design/swarm/beaming/notes/cad_spec.md), [collector interface](/workspace/dyson-swarm/design/swarm/beaming/out/transmitter_spec.json) and [network results](/workspace/dyson-swarm/design/swarm/beaming/out/beaming.json). All 27 numerical and interface checks passed against 11 current peer outputs. Two consecutive rebuilds produced identical deliverables. [Verification](/workspace/dyson-swarm/design/swarm/beaming/out/verification.json)
+
+- **Selected hardware.** The 899 kg generator supplies 207.4 kW at its bus. Generator and compute host together weigh 1,996 kg.
+- **Twenty-year return.** ARCH models 15.66 GWh at the compute rack, 1.36 GWh of input and first payback 1.51 years from build.
+- **Freight sensitivity.** Applying LOG’s conventional near-Earth transport cost leaves **12.60 GWh net**. The additional cost of dawn–dusk insertion remains open.
+- **Imports and growth.** ARCH prices 24.01 imported kg per conditional nameplate kW. LOG models 4.39 kW/year of pilot growth through 2040. Qualified growth is **0 kW/year**.
+- **100 m feeder.** It delivers 200.3 kW from the current 207.4 kW bus and weighs 355.8 kg. Independent endpoint cooling adds 36 kg at that load.
+- **Regional RF.** At 1 km, the best tested receiving field delivers a conditional 235 W from 1 kW launched. At 10 and 100 km, every tested field consumes more power than it exports.
+- **Planetary and engine service.** Firm delivery remains **0 W**. The remote receivers lack measured cold-start and low-flux performance, neither surface factory purchases external power, and the passive cap requires no external propulsion supply.

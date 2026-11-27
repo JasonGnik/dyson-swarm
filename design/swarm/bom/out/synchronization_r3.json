@@ -1,0 +1,125 @@
+{
+  "status": "complete",
+  "observations": [
+    {
+      "utc": "2026-11-27T08:09:17.905863+00:00",
+      "elapsed_s": 0.0,
+      "marker_bytes": {
+        "MOON": 0,
+        "MERC": 0,
+        "ARCH": 0,
+        "COL": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T08:12:17.907057+00:00",
+      "elapsed_s": 180.0,
+      "marker_bytes": {
+        "MOON": 0,
+        "MERC": 0,
+        "ARCH": 0,
+        "COL": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T08:18:58.346162+00:00",
+      "elapsed_s": 360.0,
+      "marker_bytes": {
+        "MOON": 0,
+        "MERC": 0,
+        "ARCH": 0,
+        "COL": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T08:21:58.348780+00:00",
+      "elapsed_s": 540.0,
+      "marker_bytes": {
+        "MOON": 0,
+        "MERC": 0,
+        "ARCH": 0,
+        "COL": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T08:24:58.350091+00:00",
+      "elapsed_s": 720.0,
+      "marker_bytes": {
+        "MOON": 0,
+        "MERC": 2676,
+        "ARCH": 0,
+        "COL": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T08:32:53.007468+00:00",
+      "elapsed_s": 900.0,
+      "marker_bytes": {
+        "MOON": 0,
+        "MERC": 2676,
+        "ARCH": 0,
+        "COL": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T08:35:53.009154+00:00",
+      "elapsed_s": 1080.0,
+      "marker_bytes": {
+        "MOON": 0,
+        "MERC": 2676,
+        "ARCH": 0,
+        "COL": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T08:38:53.010311+00:00",
+      "elapsed_s": 1260.0,
+      "marker_bytes": {
+        "MOON": 2572,
+        "MERC": 2676,
+        "ARCH": 0,
+        "COL": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T08:41:53.011755+00:00",
+      "elapsed_s": 1440.0,
+      "marker_bytes": {
+        "MOON": 2572,
+        "MERC": 2676,
+        "ARCH": 0,
+        "COL": 2091
+      }
+    },
+    {
+      "utc": "2026-11-27T08:46:07.238717+00:00",
+      "elapsed_s": 1620.0,
+      "marker_bytes": {
+        "MOON": 2572,
+        "MERC": 2676,
+        "ARCH": 0,
+        "COL": 2091
+      }
+    },
+    {
+      "utc": "2026-11-27T08:49:07.242669+00:00",
+      "elapsed_s": 1800.0,
+      "marker_bytes": {
+        "MOON": 2572,
+        "MERC": 2676,
+        "ARCH": 0,
+        "COL": 2091
+      }
+    },
+    {
+      "utc": "2026-11-27T08:52:07.244030+00:00",
+      "elapsed_s": 1980.0,
+      "marker_bytes": {
+        "MOON": 2572,
+        "MERC": 2676,
+        "ARCH": 2751,
+        "COL": 2091
+      }
+    }
+  ]
+}

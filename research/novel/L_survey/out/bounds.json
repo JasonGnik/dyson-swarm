@@ -1,0 +1,86 @@
+{
+  "escape_m_s": 617674.7002752088,
+  "full_luminosity_ceiling_m_s2": 3.116780410428477e-10,
+  "numeric_optimum_speed_ratio": 0.9999999997123172,
+  "numeric_optimum_ratio": 1.0,
+  "tested_mixtures": 500,
+  "max_sampled_mixture_ratio": 0.5691088810195497,
+  "cases": [
+    {
+      "efficiency": 0.1,
+      "speed_ratio": 0.25,
+      "terminal_m_s": 154418.6750688022,
+      "flow_kg_s": 188865816151957.16,
+      "acceleration_m_s2": 1.466720193142813e-11
+    },
+    {
+      "efficiency": 0.1,
+      "speed_ratio": 0.5,
+      "terminal_m_s": 308837.3501376044,
+      "flow_kg_s": 160535943729163.6,
+      "acceleration_m_s2": 2.4934243283427816e-11
+    },
+    {
+      "efficiency": 0.1,
+      "speed_ratio": 1.0,
+      "terminal_m_s": 617674.7002752088,
+      "flow_kg_s": 100334964830727.25,
+      "acceleration_m_s2": 3.116780410428477e-11
+    },
+    {
+      "efficiency": 0.1,
+      "speed_ratio": 2.0,
+      "terminal_m_s": 1235349.4005504176,
+      "flow_kg_s": 40133985932290.9,
+      "acceleration_m_s2": 2.4934243283427816e-11
+    },
+    {
+      "efficiency": 0.1,
+      "speed_ratio": 4.0,
+      "terminal_m_s": 2470698.801100835,
+      "flow_kg_s": 11804113509497.322,
+      "acceleration_m_s2": 1.466720193142813e-11
+    },
+    {
+      "efficiency": 1.0,
+      "speed_ratio": 0.25,
+      "terminal_m_s": 154418.6750688022,
+      "flow_kg_s": 1888658161519571.5,
+      "acceleration_m_s2": 1.4667201931428126e-10
+    },
+    {
+      "efficiency": 1.0,
+      "speed_ratio": 0.5,
+      "terminal_m_s": 308837.3501376044,
+      "flow_kg_s": 1605359437291635.8,
+      "acceleration_m_s2": 2.493424328342782e-10
+    },
+    {
+      "efficiency": 1.0,
+      "speed_ratio": 1.0,
+      "terminal_m_s": 617674.7002752088,
+      "flow_kg_s": 1003349648307272.4,
+      "acceleration_m_s2": 3.116780410428477e-10
+    },
+    {
+      "efficiency": 1.0,
+      "speed_ratio": 2.0,
+      "terminal_m_s": 1235349.4005504176,
+      "flow_kg_s": 401339859322908.94,
+      "acceleration_m_s2": 2.493424328342782e-10
+    },
+    {
+      "efficiency": 1.0,
+      "speed_ratio": 4.0,
+      "terminal_m_s": 2470698.801100835,
+      "flow_kg_s": 118041135094973.22,
+      "acceleration_m_s2": 1.4667201931428126e-10
+    }
+  ],
+  "balance_radius_au": {
+    "Corrected He baseline": 16050.100099767154,
+    "Fastest plausible": 7086.070292789266,
+    "Stretch": 1933.6542120290942,
+    "Model ceiling": 432.1739048534845
+  }
+}

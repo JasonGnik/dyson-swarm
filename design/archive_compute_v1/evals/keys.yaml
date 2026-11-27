@@ -1,0 +1,123 @@
+# Ordered exact paths; a unique recursive match of an alias is the fallback.
+files:
+  mission: "01"
+  collector: "02"
+  thermal: "03"
+  beam: "04"
+  materials: "05"
+  factory: "06"
+  logistics: "07"
+  swarm: "08"
+  integration: "09"
+keys:
+  baseline_cases: [phases, provisional_radius, baseline_scenarios]
+  local: [phase1_local, local_phase1]
+  earth: [phase1_earth, earth_phase1]
+  incident: [incident_target, intercepted_power]
+  electrical: [electrical_at_target, collector_electrical_power]
+  delivered: [delivered_power, useful_power]
+  count: [collector_count, number_of_collectors]
+  installed_mass: [installed_collector_mass, swarm_mass]
+  installed_area: [installed_projected_area, installed_area]
+  conversion: [reference.collector_conversion_efficiency, collector_conversion_efficiency]
+  earth_eta: [reference.earth_delivery_efficiency_assumption, earth_delivery_efficiency]
+  collector_mass: [reference.collector_mass, collector_mass]
+  collector_side: [side, collector_side]
+  collector_density: [areal_density, collector_areal_density]
+  collector_flux: [solar_flux, incident_flux]
+  collector_radius: [orbit_radius, radius]
+  collector_gross: [hybrid_bol.gross_dc, gross_dc]
+  collector_bus: [hybrid_bol.bus_dc, bus_dc]
+  statite: [statite.ideal_reflector_limit, ideal_reflector_limit]
+  materials_phases: [phases, phase_budgets]
+  factory_phases: [phases_independent_from_commissioned_seed, phases]
+  launcher: [launcher_and_transfers, launcher]
+  integration_collector_mass: [phase1.mass.collectors, phases.phase1.collector_mass, phase1.collector_mass, phase1_collector_mass]
+  integration_launched_mass: [phases.phase1.launched_mass, phase1.launched_mass, phase1_launched_mass]
+# A pipe separates alternate paths. Separate list items must all match.
+# Section-qualified parameter names distinguish phase radii and coverage semantics.
+interfaces:
+  orbit_radius_AU:
+    unit: astronomical_unit
+    paths:
+      mission: [phases.phase2.orbit.radius_in_au | provisional_radius.phase1_local.orbit.radius_in_au]
+      collector: [phases.phase2.orbit_radius | orbit_radius]
+      thermal: ["sites.{orbit_radius_AU:g}_AU"]
+      swarm: [radius]
+  phase1.orbit_radius_AU:
+    unit: astronomical_unit
+    paths:
+      mission: [phases.phase1.orbit.radius_in_au]
+      collector: [phases.phase1.orbit_radius]
+  comparisons.hot_orbit_AU:
+    unit: astronomical_unit
+    paths:
+      beam: [comparison_orbit_radius | orbit_radius]
+  collector_side_m:
+    unit: m
+    paths:
+      mission: [reference.collector_area]
+      collector: [baseline_side, side]
+      swarm: [collector_side]
+  collector_areal_density_kg_m2:
+    unit: kg/m^2
+    paths:
+      mission: [reference.collector_areal_density]
+      collector: [baseline_areal_density]
+      swarm: [collector_mass]
+  collector_conversion_eff:
+    unit: dimensionless
+    paths:
+      collector: [baseline_conversion_eff, cell_reference_efficiency]
+      thermal: [inputs.pv_reference_efficiency]
+  seed_mass_kg:
+    unit: kg
+    paths:
+      factory: [seed]
+      logistics: [starship_lambert.seed_mass, starship_hohmann.seed_mass]
+      integration: [mercury_seed.seed_mass]
+  phase1_delivered_W:
+    unit: W
+    paths:
+      mission: [phases.phase1.delivered_power | provisional_radius.phase1_local.delivered_power]
+      beam: [phase1_useful]
+      integration: [phase1.energy.credited_power]
+  phase2_fraction_Lsun:
+    unit: dimensionless
+    paths:
+      mission: [phases.phase2.fraction_of_solar_luminosity | provisional_radius.phase2.fraction_of_solar_luminosity]
+      thermal: [high_coverage_scenarios.phase2.assumed_thermalized_fraction]
+      integration: [mercury_phases.phase2.coverage_target]
+  phase3_fraction_Lsun:
+    unit: dimensionless
+    paths:
+      mission: [phase3_full_capture.target_fraction | provisional_radius.phase3_full_capture_reference.fraction_of_solar_luminosity]
+      integration: [full_capture.target_fraction]
+  mercury.near_full_fraction:
+    unit: dimensionless
+    paths:
+      mission: [phases.phase3.fraction_of_solar_luminosity]
+      thermal: [high_coverage_scenarios.phase3.assumed_thermalized_fraction]
+      integration: [mercury_phases.phase3.coverage_target]
+rubric:
+  design_only: ["09"]
+  sections:
+    "01": 'mission|architecture'
+    "02": 'collector'
+    "03": 'thermal|radiator'
+    "04": 'beam|power (use|transmission|delivery)'
+    "05": 'materials|mining|resources'
+    "06": 'manufacturing|replication|factor(y|ies)'
+    "07": 'logistics|transfer|launch'
+    "08": 'swarm|traffic|operations'
+    "09": "integration|critical path"
+  signals:
+    WHAT: ['\b(use|design|architecture|select|build|model|propose|assume|deploy|operate|start|capture)\w*\b']
+    HOW BIG: ['\d\s*(km|m²|m\^2|m ×|square|m\b|units|collectors|apertures|AU\b|%)']
+    MASS: ['\d\s*(kg|kilogram|metric ton|tonne|t\b)|\bmass\b[^\n]{0,100}\b(kg|t|tonnes?)\b']
+    ENERGY: ['\d\s*(?:[kMGTPE]?J|[kMGTPE]?W(?:h)?|watts?)\b|\b(?:[kMGTPE]?J|[kMGTPE]?Wh)/[a-z]']
+    COST: ['\$\s*\d|\d\s*(USD|dollars?)|\b(cost|priced?|budget)\b[^\n]{0,120}\b(unknown|pending|unpriced|excluded|TBD|estimate|available|deferred)\b']
+    HOW LONG: ['\d[ -]*(yr|year|day|hour|hr|min|month|h\b|s\b|seconds?)|\blifetime\b[^\n]{0,100}\d']
+    WHAT COULD BREAK: ['\b(fail\w*|risk\w*|unproven|unverified|untested|unvalidated|unstable|open|speculative|fault\w*|limit\w*|uncertain\w*)\b']
+    SOURCES: ['https?://|\bdoi:']
+    ASSUMPTIONS: ['\b(assum\w*|idealized|provisional|approximat\w*|scenario|extrapolat\w*)\b']

@@ -1,0 +1,9 @@
+{
+  "assumed_gross_static_kg": 1202.5270235562928,
+  "beam_max_stress_MPa": 21.03516588768306,
+  "midspan_deflection_mm": 5.46600217497774,
+  "nominal_four_foot_kPa": 35.88185473514745,
+  "required_area_per_three_effective_feet_m2": 0.049437222079536484,
+  "three_250mm_square_pads_kPa": 23.729866598177512,
+  "free_thermal_growth_mm": 8.74
+}

@@ -1,0 +1,12 @@
+Published the [BEAM design and trade tables](/workspace/dyson-swarm/design/swarm/beaming/notes/design.md), [collector transmitter interface](/workspace/dyson-swarm/design/swarm/beaming/out/transmitter_spec.json), [link and receiver calculations](/workspace/dyson-swarm/design/swarm/beaming/out/beaming.json), [CAD parts specification](/workspace/dyson-swarm/design/swarm/beaming/notes/cad_spec.md), [network diagram](/workspace/dyson-swarm/design/swarm/beaming/out/network.png), and [ten design iterations](/workspace/dyson-swarm/design/swarm/beaming/notes/iterations.md).
+
+**The design favors local generation for steady loads and independent optical links for separated space users.** At interplanetary distances, the receiving field can consume more electricity than the factory it serves. The final run checked 49 aperture cases and five destination power balances against the current sibling outputs. The largest energy-balance residual was below 2 µW.
+
+- **Transmitter.** The 5 m, 1064 nm terminal budgets 277 kg, 40 kW DC input, 14 kW launched and 26 kW of waste heat at nameplate. Active hardware remains specified at integration-envelope level.
+- **Collector.** COL adopted the interface. Its current 0.94 AU element supplies 1.425 MW DC to 50 partially loaded terminals and launches 499 kW.
+- **Local service.** One head can conditionally deliver 1 kW across 14,960 km from 14.13 kW DC. The 17 × 17 m receiver and backbone weigh 1.83 tonnes and require 13.0 kW of environmental heat to maintain the modeled 300 K operating point.
+- **Interplanetary capture.** At 1 AU, the selected transmitter needs a 169.7 km receiving diameter for 85% capture under the assumed pointing and beam-quality allowances.
+- **Earth delivery.** The far-contact 1 MW case requires about 105 GW of collector DC, a 329 km optical receiving field in space and a 23.3 km square ground rectenna. Firm capacity credited is **0 W**.
+- **Mercury.** Reducing the receiver’s nominal peak to 270 W/m² keeps the screened-site tile at 336.9 K under the combined open-circuit and full-interception fault, against a 340 K limit.
+- **Coronal heating.** At the v3 central flux, delivering 10²⁵ W would require **702 times the entire deposition-shell area**. The passive Shkadov baseline requires zero beamed propulsion power.
+- **Open problems.** Flight qualification, receiver conversion at actual flux and temperature, large-field support and wiring, and continuous unobstructed contacts remain unresolved.

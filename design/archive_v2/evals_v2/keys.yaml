@@ -1,0 +1,67 @@
+files:
+  mirrors: calcs/out/01_mirrors.json
+  engine: calcs/out/02_engine.json
+  cases: calcs/out/03_cases.json
+  planets: calcs/out/04_planets.json
+  logistics: calcs/out/05_logistics.json
+  energy: calcs/out/06_energy.json
+  build: calcs/out/07_build.json
+  mirror_cad: cad/mirror_cad.json
+  station_cad: cad/engine_station_cad.json
+interfaces:
+  lifting_mirror.radius_AU: [astronomical_unit, mirrors.lifting.radius, cases.cases.R.radius, cases.cases.C.radius, cases.cases.C_corrected.radius]
+  lifting_mirror.areal_density_g_m2: [g/m^2, mirrors.lifting.areal_density, mirror_cad.film_areal_density_g_m2]
+  lifting_mirror.side_m: [m, mirror_cad.dimensions_m.film_side]
+  lifting_mirror.electronics_W: [W, mirrors.lifting.pv_power]
+  engine.radius_AU: [astronomical_unit, engine.station.radius, station_cad.heliocentric_distance_AU]
+  engine.realistic_capture: [dimensionless, cases.cases.R.captured_fraction, planets.isotropic_random_mean_direct_blocked]
+  engine.radiator_K: [K, station_cad.radiator.temperature_K]
+  engine.radiator_emissivity: [dimensionless, station_cad.radiator.emissivity]
+  engine.radiator_faces: [dimensionless, station_cad.radiator.emitting_faces]
+  industry.seed_kg: [kg, build.seed]
+  industry.lunar_payload_kg: [kg, logistics.lunar_landed_payload_allowance]
+  industry.specific_throughput_per_yr: [1/yr, build.throughput]
+  industry.factory_mass_closure: [dimensionless, build.closure_fraction]
+case_sources:
+  R: realistic
+  R0: fallback
+  C: published_ceiling
+  C_corrected: corrected_ceiling
+engine_checks:
+  R: realistic
+  R0: fallback
+  R ideal: realistic_ideal
+  R0 ideal: fallback_ideal
+  C corrected: corrected_ceiling
+notes:
+  - 01_mirrors.md
+  - 02_engine.md
+  - 03_cases.md
+  - 04_planets.md
+  - 05_logistics.md
+  - 06_energy.md
+  - 07_build.md
+  - cad.md
+design_sections:
+  - 01 · Mirrors and statites
+  - 02 · Active engine and hover
+  - 03 · Thrust and trajectories
+  - 04 · Planet illumination and orbital response
+  - 05 · Staged industry and logistics
+  - 06 · Energy balance
+  - 07 · Factory growth and replacement
+rubric:
+  WHAT: '\b(mirror|reflector|jet|engine|station|factory|swarm|sail|band|cap|seed)\w*\b'
+  HOW BIG: '\b(?:kg|tonnes?|km|AU|mass|aperture|area|diameter|radius|scope)\b'
+  HOW MUCH: '(?:\d[^\n]{0,12}(?:%|W\b|N\b|MJ|km/s|K\b)|\b(?:thrust|energy|power|flux|temperature|acceleration)\b)'
+  HOW LONG: '(?:\b(?:lifetime|life|cutoff|coast|period|timescale|doubling|cadence|commissioning|free fall|e-fold|orbital cycles|long-term)\b|\d\s*(?:days?|years?|yr|Myr)\b)'
+  WHAT COULD BREAK: '\b(unverified|unresolved|conditional|contingent|unstable|requires?|could|open|risk|shortfall|failure|unpriced)\b'
+  sources: '\]\(https?://[^)]+\)'
+  assumptions: '\b(assum\w+|ideal\w*|approximation|schematic|proxy|model|conditional)\b'
+sim_files:
+  light_delivery: sim/out/light_delivery.json
+  hotspot_lift: sim/out/hotspot_lift.json
+  mirror_dynamics: sim/out/mirror_dynamics.json
+  station_dynamics: sim/out/station_dynamics.json
+  nbody: sim/out/nbody.json
+  planets8: sim/out/planets8.json

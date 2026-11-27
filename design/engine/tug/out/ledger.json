@@ -1,0 +1,402 @@
+{
+  "units": "SI unless key specifies otherwise",
+  "ring": [
+    {
+      "u_km_s": 250.0,
+      "vi_km_s": 445.14290237631207,
+      "vphi_km_s": 125.12768220256089,
+      "nozzle_cant_deg": 30.09696053824804,
+      "mass_per_flow_s": 949661.4048264559,
+      "mean_local_south_m_s": 215882.9730024808,
+      "escape_north_N_per_kg_s": 61946.52719472961,
+      "mean_hz_m2_s": 0.111328125,
+      "closest_sample_R": 9.664538990092646,
+      "cap_shell_colat_min_deg": 126.30517626062456,
+      "cap_shell_colat_max_deg": 152.67088018295948,
+      "max_asymptote_from_south_deg": 63.75073920959504,
+      "all_clear_3R": true,
+      "all_clear_5R": true,
+      "fraction_scalar_exhaust_at_infinity": 0.24778610877891846,
+      "beam_J_per_kg": 207641196013.28903,
+      "lift_J_per_kg": 2405884796262.3667,
+      "brake_heat_J_per_kg": 106904570194.69598,
+      "station_N_W": 2.983344749698178e-07,
+      "combined_N_W": 2.37022808947813e-08
+    },
+    {
+      "u_km_s": 450.0,
+      "vi_km_s": 445.14290237631207,
+      "vphi_km_s": 130.81466206156702,
+      "nozzle_cant_deg": 16.933010312034146,
+      "mass_per_flow_s": 1729342.4393862947,
+      "mean_local_south_m_s": 429671.5997359248,
+      "escape_north_N_per_kg_s": 379699.5405610497,
+      "mean_hz_m2_s": 0.013641357421875,
+      "closest_sample_R": 9.798469637935838,
+      "cap_shell_colat_min_deg": 171.05857455110544,
+      "cap_shell_colat_max_deg": 179.90297335543133,
+      "max_asymptote_from_south_deg": 13.183791318370805,
+      "all_clear_3R": true,
+      "all_clear_5R": true,
+      "fraction_scalar_exhaust_at_infinity": 0.8437767568023327,
+      "beam_J_per_kg": 672757475083.0565,
+      "lift_J_per_kg": 2405884796262.3667,
+      "brake_heat_J_per_kg": 107632339673.14444,
+      "station_N_W": 5.643928973277825e-07,
+      "combined_N_W": 1.2333343957988144e-07
+    },
+    {
+      "u_km_s": 618.0,
+      "vi_km_s": 445.14290237631207,
+      "vphi_km_s": 132.61160491756578,
+      "nozzle_cant_deg": 12.41499563998259,
+      "mass_per_flow_s": 2359279.355370371,
+      "mean_local_south_m_s": 602400.3724358599,
+      "escape_north_N_per_kg_s": 568849.0824264784,
+      "mean_hz_m2_s": -0.03643798828125,
+      "closest_sample_R": 9.812845623554377,
+      "cap_shell_colat_min_deg": 174.04776841782544,
+      "cap_shell_colat_max_deg": 179.7934569809031,
+      "max_asymptote_from_south_deg": 8.895916029788964,
+      "all_clear_3R": true,
+      "all_clear_5R": true,
+      "fraction_scalar_exhaust_at_infinity": 0.9204677709166317,
+      "beam_J_per_kg": 1268850498338.8704,
+      "lift_J_per_kg": 2405884796262.3667,
+      "brake_heat_J_per_kg": 107869020647.40973,
+      "station_N_W": 4.483184450581006e-07,
+      "combined_N_W": 1.5480001600719567e-07
+    },
+    {
+      "u_km_s": 1200.0,
+      "vi_km_s": 445.14290237631207,
+      "vphi_km_s": 134.92376263527004,
+      "nozzle_cant_deg": 6.468145488413032,
+      "mass_per_flow_s": 4502577.340407833,
+      "mean_local_south_m_s": 1190092.9192481549,
+      "escape_north_N_per_kg_s": 1173852.072342055,
+      "mean_hz_m2_s": -0.05975341796875,
+      "closest_sample_R": 9.82307983086015,
+      "cap_shell_colat_min_deg": 171.88112044442573,
+      "cap_shell_colat_max_deg": 179.75291958376874,
+      "max_asymptote_from_south_deg": 5.922174017764515,
+      "all_clear_3R": true,
+      "all_clear_5R": true,
+      "fraction_scalar_exhaust_at_infinity": 0.9782100602850458,
+      "beam_J_per_kg": 4784053156146.18,
+      "lift_J_per_kg": 2405884796262.3667,
+      "brake_heat_J_per_kg": 108178312629.8328,
+      "station_N_W": 2.4536769012149895e-07,
+      "combined_N_W": 1.6326317140870847e-07
+    },
+    {
+      "u_km_s": 5000.0,
+      "vi_km_s": 445.14290237631207,
+      "vphi_km_s": 136.814888829476,
+      "nozzle_cant_deg": 1.570968600572007,
+      "mass_per_flow_s": 18355664.601732254,
+      "mean_local_south_m_s": 4988610.993102644,
+      "escape_north_N_per_kg_s": 4984791.090735575,
+      "mean_hz_m2_s": 0.01025390625,
+      "closest_sample_R": 9.82628344657723,
+      "cap_shell_colat_min_deg": 171.2141497815798,
+      "cap_shell_colat_max_deg": 179.92552630083412,
+      "max_asymptote_from_south_deg": 5.005354508443602,
+      "all_clear_3R": true,
+      "all_clear_5R": true,
+      "fraction_scalar_exhaust_at_infinity": 0.996958218147115,
+      "beam_J_per_kg": 83056478405315.62,
+      "lift_J_per_kg": 2405884796262.3667,
+      "brake_heat_J_per_kg": 108435258670.71439,
+      "station_N_W": 6.001688473245631e-08,
+      "combined_N_W": 5.832732566706669e-08
+    }
+  ],
+  "hover": [
+    {
+      "u_km_s": 250.0,
+      "feasible": false,
+      "reason": "inlet exceeds outward primary"
+    },
+    {
+      "u_km_s": 450.0,
+      "feasible": true,
+      "primary_fraction": 0.9514679793918055,
+      "best_adjustable_return_km_s": 537.1517487769966,
+      "best_adjustable_return_N_W": 1.3733290882260366e-07,
+      "return_fraction": 0.048532020608194504,
+      "return_kinetic_J_kg": 4913867086.579694,
+      "return_all_hit": true,
+      "escape_north_N_per_kg_s": 422630.7127015166,
+      "station_N_W": 6.282066396205259e-07,
+      "combined_N_W": 1.3727827901122763e-07
+    },
+    {
+      "u_km_s": 618.0,
+      "feasible": true,
+      "primary_fraction": 0.8288679259794665,
+      "best_adjustable_return_km_s": 537.1517951507446,
+      "best_adjustable_return_N_W": 1.3845815491932253e-07,
+      "return_fraction": 0.17113207402053354,
+      "return_kinetic_J_kg": 32679723119.109127,
+      "return_all_hit": true,
+      "escape_north_N_per_kg_s": 508282.52238177625,
+      "station_N_W": 4.0058503586293255e-07,
+      "combined_N_W": 1.383181322280609e-07
+    },
+    {
+      "u_km_s": 1200.0,
+      "feasible": true,
+      "primary_fraction": 0.6695973208768297,
+      "best_adjustable_return_km_s": 537.1517706682715,
+      "best_adjustable_return_N_W": 1.193785198829509e-07,
+      "return_fraction": 0.33040267912317034,
+      "return_kinetic_J_kg": 237889928968.68265,
+      "return_all_hit": true,
+      "escape_north_N_per_kg_s": 800749.4810919553,
+      "station_N_W": 1.673788845893601e-07,
+      "combined_N_W": 1.1137084720233412e-07
+    },
+    {
+      "u_km_s": 5000.0,
+      "feasible": true,
+      "primary_fraction": 0.5410643005940006,
+      "best_adjustable_return_km_s": 537.1517629525277,
+      "best_adjustable_return_N_W": 4.900522320084742e-08,
+      "return_fraction": 0.45893569940599943,
+      "return_kinetic_J_kg": 5736696242574.993,
+      "return_all_hit": true,
+      "escape_north_N_per_kg_s": 2699934.213185417,
+      "station_N_W": 3.250720792675242e-08,
+      "combined_N_W": 3.159208465622637e-08
+    }
+  ],
+  "design_target": {
+    "target_a_m_s2": 1e-11,
+    "radial_feed_flight_hours": 3.5019791705871275,
+    "feed_lead_deg": 13.838232474368878,
+    "intake_time_error_radius_s": 52.46147201313656,
+    "max_specific_mass_heads_only_kg_per_dc_W": 5.3125235534256025e-06,
+    "q_kg_s": 34954963137433.65,
+    "retained_kg": 8.246852289787955e+19,
+    "per_tug_kg": 3.4361884540783145e+18,
+    "per_tug_gravity_z_N": 9.422032577840503e+17,
+    "per_tug_scalar_nozzle_N": 9.000903007889166e+17,
+    "per_tug_incident_W": 1.8480259331812304e+24,
+    "engine_incident_W": 4.435262239634953e+25,
+    "surface_incident_W": 8.409761436626309e+25,
+    "combined_W": 1.2845023676261262e+26,
+    "aperture_radius_km": 6957.0,
+    "inlet_density_kg_m3": 2.1518117478974022e-08,
+    "magnetic_pressure_Pa": 4642.276517265674,
+    "pressure_balance_T": 0.10801533885855077,
+    "relative_speed_km_s": 464.4760933512289,
+    "receiver_planform_m2": 1.1088155599087382e+21,
+    "receiver_kg": 2.494835009794661e+21,
+    "head_and_processor_kg": 2.1034231171468763e+22,
+    "head_mass_over_available": 255.0576927091973,
+    "waste_W": 4.14481103661002e+25,
+    "hot_radiator_lower_area_m2": 8.021497597267111e+19,
+    "solar_incident_flux_W_m2": 629387.4203572158,
+    "inlet_aperture_total_m2": 3649262641278127.0,
+    "mean_filling_of_shell": 5.999999999999999e-06
+  },
+  "reference_dry_fault": {
+    "analytic_rp_R": 9.801980198019807,
+    "integrated_rp_R": 9.801980198022445,
+    "time_to_peri_days": 1.804393514987816,
+    "period_days": 3.6087870299730906,
+    "screened_periods": 12,
+    "first_sample_bracketed_exclusion_entry_day": null,
+    "closest_other_center_km": 120792.59722011494,
+    "encounter_day": 10.82629039498752,
+    "other_slot": 1,
+    "tangential_retrograde_delta_v_for_solar_graze_km_s": 78.53097342735856
+  },
+  "fed_fault": {
+    "analytic_rp_R": 8.55077554747819,
+    "integrated_rp_R": 8.550775547478233,
+    "time_to_peri_days": 1.6361059758521879,
+    "period_days": 3.272211951702626,
+    "screened_periods": 12,
+    "first_sample_bracketed_exclusion_entry_day": null,
+    "closest_other_center_km": 118372.66304659557,
+    "encounter_day": 9.91074257180422,
+    "other_slot": 10,
+    "tangential_retrograde_delta_v_for_solar_graze_km_s": 73.71863301397623
+  },
+  "mass_axial_kg": 7.251674183060396e+18,
+  "mass_displaced_pull_kg": 7.2516741830603964e+19,
+  "specific_orbital_h_z_m2_s": 951266084869479.8,
+  "legacy_spins_per_Myr": 22.909751668327257,
+  "legacy_q_kg_s": 145000000000000.0,
+  "design_uncompensated_spins_per_Myr": 5.3294248957729,
+  "fleet_insertion_spins": 3.98433408516297e-07,
+  "full_belt_split_proxy_q_kg_s": 212577.86771104005,
+  "full_belt_split_proxy_a": 6.081478812471928e-20,
+  "case_1e25_kg_s": 2721284445900.517,
+  "case_1e25_a": 7.78511605119178e-13,
+  "polar_lane": [
+    {
+      "feasible": false,
+      "u_km_s": 618.0
+    },
+    {
+      "feasible": false,
+      "u_km_s": 1200.0
+    },
+    {
+      "feasible": true,
+      "u_km_s": 5000.0,
+      "colatitude_deg": 6.0,
+      "vphi_km_s": 93.83152275304627,
+      "cap_shell_colat_min_deg": 89.12790735959624,
+      "cap_shell_colat_max_deg": 99.06001280726304,
+      "directed_axis": [
+        0.9903090228460907,
+        -0.018802078342907966,
+        -0.13760276566845642
+      ],
+      "force_rho_z_m_s2": [
+        -11.820505981442768,
+        2.7269801475568287
+      ],
+      "mass_per_flow_s": 414161.1159759357,
+      "mass_at_a_1e_minus11_kg": 1.1933598363596753e+19,
+      "all_clear_3R": true,
+      "fallback_peri_R": 3.000000000000001,
+      "closest_sample_R": 9.92832346317437,
+      "escape_north_N_per_kg_s": 690086.9511228158,
+      "station_N_W": 8.308646891518702e-09,
+      "combined_N_W": 8.074746885890865e-09
+    }
+  ],
+  "nozzle_off_intake_still_on_1h": {
+    "delay_s": 3600,
+    "accumulated_mass_fraction": 0.0015258896712699182,
+    "release_d_R": 9.999737570069831,
+    "osculating_peri_R": 8.502766477778117,
+    "angular_momentum_ratio": 1.0000000000000002
+  },
+  "polar_fault": {
+    "analytic_rp_R": 3.000000000000001,
+    "integrated_rp_R": 2.9999999999992166,
+    "time_to_peri_days": 0.9598057628891541,
+    "period_days": 1.9196115257828974,
+    "screened_periods": 12,
+    "first_sample_bracketed_exclusion_entry_day": 7.662007675256369,
+    "closest_other_center_km": 5318.113029428872,
+    "encounter_day": 7.678446067310675,
+    "other_slot": 9,
+    "tangential_retrograde_delta_v_for_solar_graze_km_s": 34.9385508494567
+  },
+  "ring_best_over_410_to_5000_km_s": {
+    "u_km_s": 915.4630292856305,
+    "combined_N_W": 1.6997366133907907e-07
+  },
+  "hover_best_over_410_to_5000_km_s": {
+    "u_km_s": 551.1017249086933,
+    "combined_N_W": 1.3890300020749052e-07
+  },
+  "capture_min_for_north": 0.06569772568365528,
+  "supply": [
+    {
+      "available_kg_s": 1000000000.0,
+      "capture": 0.1,
+      "lifted_kg_s": 1000000000.0,
+      "delivered_W": 2.532769846096254e+21,
+      "signed_north_a_m_s2": 1.0503321548748892e-17
+    },
+    {
+      "available_kg_s": 1000000000.0,
+      "capture": 1.0,
+      "lifted_kg_s": 1000000000.0,
+      "delivered_W": 3.674735294601237e+21,
+      "signed_north_a_m_s2": 2.8608240725881043e-16
+    },
+    {
+      "available_kg_s": 6154702013.0,
+      "capture": 0.1,
+      "lifted_kg_s": 6154702013.0,
+      "delivered_W": 1.5588443670234314e+22,
+      "signed_north_a_m_s2": 6.464481427927107e-17
+    },
+    {
+      "available_kg_s": 6154702013.0,
+      "capture": 1.0,
+      "lifted_kg_s": 6154702013.0,
+      "delivered_W": 2.2616900714924385e+22,
+      "signed_north_a_m_s2": 1.7607519678396864e-15
+    },
+    {
+      "available_kg_s": 10000000000.0,
+      "capture": 0.1,
+      "lifted_kg_s": 10000000000.0,
+      "delivered_W": 2.532769846096254e+22,
+      "signed_north_a_m_s2": 1.0503321548748891e-16
+    },
+    {
+      "available_kg_s": 10000000000.0,
+      "capture": 1.0,
+      "lifted_kg_s": 10000000000.0,
+      "delivered_W": 3.6747352946012374e+22,
+      "signed_north_a_m_s2": 2.860824072588104e-15
+    },
+    {
+      "available_kg_s": 100000000000.0,
+      "capture": 0.1,
+      "lifted_kg_s": 100000000000.0,
+      "delivered_W": 2.532769846096254e+23,
+      "signed_north_a_m_s2": 1.050332154874889e-15
+    },
+    {
+      "available_kg_s": 100000000000.0,
+      "capture": 1.0,
+      "lifted_kg_s": 100000000000.0,
+      "delivered_W": 3.674735294601237e+23,
+      "signed_north_a_m_s2": 2.8608240725881045e-14
+    },
+    {
+      "available_kg_s": 1000000000000.0,
+      "capture": 0.1,
+      "lifted_kg_s": 1000000000000.0,
+      "delivered_W": 2.532769846096254e+24,
+      "signed_north_a_m_s2": 1.0503321548748891e-14
+    },
+    {
+      "available_kg_s": 1000000000000.0,
+      "capture": 1.0,
+      "lifted_kg_s": 1000000000000.0,
+      "delivered_W": 3.6747352946012376e+24,
+      "signed_north_a_m_s2": 2.8608240725881043e-13
+    },
+    {
+      "available_kg_s": 10000000000000.0,
+      "capture": 0.1,
+      "lifted_kg_s": 3948246626282.6655,
+      "delivered_W": 1e+25,
+      "signed_north_a_m_s2": 4.1469703869609826e-14
+    },
+    {
+      "available_kg_s": 10000000000000.0,
+      "capture": 1.0,
+      "lifted_kg_s": 2721284445900.517,
+      "delivered_W": 1e+25,
+      "signed_north_a_m_s2": 7.78511605119178e-13
+    },
+    {
+      "available_kg_s": 100000000000000.0,
+      "capture": 0.1,
+      "lifted_kg_s": 3948246626282.6655,
+      "delivered_W": 1e+25,
+      "signed_north_a_m_s2": 4.1469703869609826e-14
+    },
+    {
+      "available_kg_s": 100000000000000.0,
+      "capture": 1.0,
+      "lifted_kg_s": 2721284445900.517,
+      "delivered_W": 1e+25,
+      "signed_north_a_m_s2": 7.78511605119178e-13
+    }
+  ]
+}

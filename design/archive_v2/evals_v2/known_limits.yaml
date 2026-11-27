@@ -1,0 +1,51 @@
+solar lifting:
+  reason: 'UNVERIFIED. The binding-energy budget omits plasma hydrodynamics, radiative losses and induced mass-flow response.'
+  retire_when: 'Validate a coupled heating and outflow model against solar observations or experiments and demonstrate the assumed delivered-to-lift efficiency.'
+magnetic collection and return:
+  reason: 'UNVERIFIED. The collector, separator and return beam assume stationary feed and complete momentum transfer with no quantified plasma or beam losses.'
+  retire_when: 'Close a coupled electromagnetic and plasma momentum budget including capture, residual feed momentum, beam spreading and return impact.'
+fusion and heat rejection:
+  reason: 'UNVERIFIED. Triple-alpha Q is a reaction energy. Ignition, confinement, throughput, directed jet conversion and full radiator layout remain open.'
+  retire_when: 'Demonstrate a validated ignition, conversion and heat-transport model with a massed radiator design and sufficient view factor.'
+statite optics and control:
+  reason: 'UNVERIFIED. The recycled-light cap closes a radial, point-source force and heat screen. Finite-disk reflection, thermal exchange, lateral control and formation dynamics remain open.'
+  retire_when: 'Show simultaneous cap thrust, segment force balance and thermal stability in a finite-Sun optical and dynamics model.'
+stellar and Galactic evolution:
+  reason: 'UNVERIFIED. Equilibrium mass scalings and a secular Earth screen omit accessible helium, luminosity and irradiance evolution, planetary coupling and the Galactic potential.'
+  retire_when: 'Integrate evolving luminosity, accessible helium, thrust direction and planetary dynamics in an explicit Galactic potential.'
+factory replication and imports:
+  reason: 'UNVERIFIED. The supply and checkout sensitivity still uses fixed replication rates, local closure, mirror-rate station mass equivalents and independent replication capacity.'
+  retire_when: 'Demonstrate representative closed material and energy flows, replication schedules and quantified import capacity.'
+industrial scale and seed delivery:
+  reason: 'UNVERIFIED. Lunar landed payload is a target. Per-kg energy return leaves startup and peak receiver power, heat disposal, launch rate and supply logistics open.'
+  retire_when: 'Demonstrate the cargo architecture and close the scalable plant, transport, replacement and thermal budgets together.'
+published all-stream bound:
+  reason: 'Case C is an independent fixed-speed all-stream comparator normalized to Caplan’s lift scale. It has no closed station momentum, plasma or energy budget.'
+  retire_when: 'Supply an independently closed engine with a defensible all-stream momentum and energy architecture at that thrust.'
+distributed heat rejection:
+  reason: 'UNVERIFIED. Radiator mass is independently supported. The attached-radiator R version has no operating point at the stated assumptions even at zero primary momentum. Heat transport, support and view factors remain open.'
+  retire_when: 'Demonstrate a coupled heat-transport, optical and orbital layout with sufficient unobstructed radiating area.'
+earth eccentricity:
+  reason: 'The fixed-axis Stark screen assumes adiabatic mass loss. The one-mode g3 envelope is an illustrative precession sensitivity.'
+  retire_when: 'Validate directional burn envelopes against converged planetary integrations with multi-mode apsidal and nodal evolution.'
+lifting mirror flight configuration:
+  reason: 'The all-film mass allowance leaves no support or control mass. Finite solar disk, figure errors and aging can reduce hotspot flux.'
+  retire_when: 'Qualify a massed flight laminate and deployment and trace the aged mirror figure and pointing errors to delivered hotspot flux.'
+beam and shutdown dynamics:
+  reason: 'The hover solve assumes complete return-beam interception, ignores stream and deposition transients and uses a response-time target.'
+  retire_when: 'Validate transient force, energy and momentum closure across the Sun, station and streams with beam pointing, solar deposition, feed loss, restart and safe shutdown.'
+planetary illumination:
+  reason: 'A geometric corridor screens direct shading. Inclined orbits, glints, radiator infrared and plume exposure remain open.'
+  retire_when: 'Run a joint time-resolved exposure model against peak and integrated per-planet limits.'
+outer system retention:
+  reason: 'Circular perpendicular test particles screen binding. Real populations span orbital elements and face Galactic tides and stellar encounters.'
+  retire_when: 'Compare forced and unforced ensembles with tides, encounters, planetary perturbations and multiple thrust histories.'
+transfer handoff and pilot:
+  reason: 'Circular reference legs omit the surface-to-sail handoff and provide no local trajectory, launch-load qualification or landed pilot manifest.'
+  retire_when: 'Close end-to-end Mercury and lunar trajectories and traffic, then demonstrate a separately manifested regolith-simulant and mirror-deployment pilot.'
+R0 conversion and ash ledger:
+  reason: 'Solar return uses unit conversion to jet kinetic power, and the fallback exhaust solver uses helium-feed rest mass for partially burned exhaust.'
+  retire_when: 'Model solar return conversion and fit measured performance. Close a common relativistic rest-mass and energy ledger with ash, unburned feed, radiation and shutdown.'
+physics sim screening:
+  reason: 'Screening fidelity uses flat facets, fixed solar mass, one planetary epoch and a lift model without MHD.'
+  retire_when: 'Validate flight-like mirror figures and pointing, quantify lift with radiation MHD, and converge the trajectory envelopes across multiple initial epochs with evolving solar mass.'

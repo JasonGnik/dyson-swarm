@@ -1,0 +1,10 @@
+- Iteration 2 finished with **258 PASS, 0 FAIL, 2 WARN, and 7 KNOWN_LIMIT**, up from 255 PASS and 3 KNOWN_LIMIT. [Results](/workspace/dyson-swarm/design/evals/results.md)
+- Selected a 500 km Mercury orbit. One equatorial receiver gives 10.4% contact duty, a 2.61 m first-null spot, and 1.50% mean bus-to-ground efficiency.
+- The selected rack ring caps delivered DC at **1.11 GW**. The first racks offer 0.28 MW, and the combined-limit run reaches 5.2 MW after 500 years.
+- Rack transport now uses a 3.14 km/s launch and a 130 m/s insertion burn. Outbound swarm cargo has a separate transport budget and still needs endpoint tugs.
+- Phase 2 reaches about 0.91 million kg of conditional outbound inventory in 500 years. Its 1% coverage target has no operational date.
+- Phase 2 ray sampling now uses only separated lanes. Their nominal aperture ceiling is 0.0071%.
+- The selected Phase 3 reflector’s 400 K radiator budget raises 50-year feed demand to **236 modeled Mercury mantle inventories**.
+- Added selected-scenario acceptance checks. Phase 1 average power passes, while the launch window remains a known limit. Each known limit now has a scenario ID and a bounded violation range.
+- Reran the calculations and evals. The clean build reproduced nine JSON outputs and the CAD artifacts. Warnings remain for missing `make` and one DOI returning HTTP 403.
+- Updated the design, notes, and iteration log with the remaining verification work. [Design](/workspace/dyson-swarm/design/DESIGN.md) · [Iteration log](/workspace/dyson-swarm/design/evals/ITERATIONS.md)

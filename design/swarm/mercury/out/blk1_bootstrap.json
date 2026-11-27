@@ -1,0 +1,345 @@
+{
+  "input_sha256": {
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "mercury/out/mercury_r2.json": "be80181e8b3a1cf635fcebd79b3025dacaa9644b003992c236b8e66066fadb8f",
+    "mercury/out/parts.json": "9c650984e54837f2eb7a46c0105e90e2f578ed2a5c1d6100dac29b1a4db1bc33",
+    "bom/out/blk1_supply.json": "2ac2b033af1a0f6b3504140cf989d88c7cd22da92732fdc86d8ab1111320fd38",
+    "logistics/out/logistics.json": "d2fb3e6d80a174b7e347a68b589490d75f0fbaa6a49e4fd393e3ca705789f57c"
+  },
+  "seed": {
+    "lots": [
+      {
+        "year": 2057,
+        "assembly": "standalone machining and coupon pilot",
+        "earth_kg": 10000,
+        "basis": "LOG pilot slot, conditional"
+      },
+      {
+        "year": 2061,
+        "assembly": "survival, handling and prospect power",
+        "earth_kg": 10000,
+        "basis": "reassigned LOG pilot slot"
+      },
+      {
+        "year": 2069,
+        "assembly": "priority drives, digger, field circuit and controls",
+        "earth_kg": 10000,
+        "basis": "reassigned LOG pilot slot"
+      },
+      {
+        "year": 2075,
+        "assembly": "covered haul, mills and field assembly",
+        "earth_kg": 10000,
+        "basis": "reassigned LOG pilot slot"
+      },
+      {
+        "year": 2077,
+        "assembly": "refinery vessels and startup hot bus",
+        "earth_kg": 10000,
+        "basis": "new unbooked two-year delivery interval"
+      },
+      {
+        "year": 2079,
+        "assembly": "refinery controls, chemistry and metrology",
+        "earth_kg": 10000,
+        "basis": "new unbooked two-year delivery interval"
+      },
+      {
+        "year": 2081,
+        "assembly": "forming, foil and heat transport",
+        "earth_kg": 10000,
+        "basis": "new unbooked two-year delivery interval"
+      },
+      {
+        "year": 2083,
+        "assembly": "power sectors and heat rejection",
+        "earth_kg": 10000,
+        "basis": "new unbooked two-year delivery interval"
+      },
+      {
+        "year": 2085,
+        "assembly": "PV process and clean-room hardware",
+        "earth_kg": 10000,
+        "basis": "new unbooked two-year delivery interval"
+      },
+      {
+        "year": 2087,
+        "assembly": "tooling, spares and surface assembly",
+        "earth_kg": 10000,
+        "basis": "new unbooked two-year delivery interval"
+      },
+      {
+        "year": 2089,
+        "assembly": "remaining service plant and inventory",
+        "earth_kg": 10000,
+        "basis": "new unbooked two-year delivery interval"
+      }
+    ],
+    "founder_year": 2093,
+    "local_finish_kg": 10000,
+    "earth_productive_kg": 90000,
+    "auxiliary_pilot_and_boot_kg": 20000,
+    "startup_surface_MJ": 2314731.571604135,
+    "startup_feed_kg": 220994.06603932462,
+    "startup_civil_moved_kg": 280000,
+    "minimum_h": 2947.02391787838,
+    "available_h_assumed": 8719.828529999999,
+    "delivery_confirmation": false
+  },
+  "maintenance_kit_kg_per_cell_yr": 454.46136722391543,
+  "capacities_per_cell_yr": {
+    "shop": 46505.75216,
+    "mining": 494123.61669999996,
+    "refinery": 377859.23629999993,
+    "surface_MJ": 5755086.8297999995,
+    "web_m2": 13951.725647999996
+  },
+  "resource_intensities_per_kg": {
+    "shop": 1.0,
+    "mining": 17.781240442069098,
+    "refinery": 15.261240442069099,
+    "surface_MJ": 250.0,
+    "web_m2": 0.04
+  },
+  "stages": [
+    {
+      "start_t": 100,
+      "target": 1000,
+      "begin": 2093,
+      "accepted": 2149,
+      "doubling_yr": 16.857679757182947,
+      "local_build_fraction": 0.73626,
+      "build_earth_t": 237.36599999999996,
+      "maintenance_earth_t": 260.971909737742,
+      "surface_GWh": 94.47916666666666,
+      "ore_t": 20762.91762143501,
+      "peak_landed_t": 10.0,
+      "lots": 56
+    },
+    {
+      "start_t": 1000,
+      "target": 10000,
+      "begin": 2149,
+      "accepted": 2199,
+      "doubling_yr": 15.051499783199061,
+      "local_build_fraction": 0.7440644444444444,
+      "build_earth_t": 2303.42,
+      "maintenance_earth_t": 2527.1535376048764,
+      "surface_GWh": 953.3333333333333,
+      "ore_t": 209506.30878872456,
+      "peak_landed_t": 100.0,
+      "lots": 486
+    },
+    {
+      "start_t": 10000,
+      "target": 100000,
+      "begin": 2199,
+      "accepted": 2245,
+      "doubling_yr": 13.847379800543136,
+      "local_build_fraction": 0.75574288,
+      "build_earth_t": 21983.1408,
+      "maintenance_earth_t": 22752.55220163178,
+      "surface_GWh": 9293.4375,
+      "ore_t": 2042343.1327801181,
+      "peak_landed_t": 1000.0,
+      "lots": 4477
+    },
+    {
+      "start_t": 100000,
+      "target": "port",
+      "begin": 2245,
+      "accepted": 2258,
+      "doubling_yr": null,
+      "local_build_fraction": 0.6833812949640288,
+      "build_earth_t": 2816.6400000000003,
+      "maintenance_earth_t": 10104.506652519809,
+      "surface_GWh": 1971.9444444444441,
+      "ore_t": 433358.1835929942,
+      "peak_landed_t": 1000.0,
+      "lots": 1293
+    }
+  ],
+  "scenarios": [
+    {
+      "case": "staged",
+      "annual_inbound_cap_t": [
+        10,
+        100,
+        1000
+      ],
+      "productivity_multiplier": 1.0,
+      "wear_multiplier": 1.0,
+      "gates_t": {
+        "100": 2093,
+        "1000": 2149,
+        "10000": 2199,
+        "100000": 2245
+      },
+      "port_acceptance_conditional_year": 2258,
+      "end_plant_kg": 100000000.0,
+      "closing_WIP_kg": 0.0,
+      "accepted_blocks": {
+        "early cell": 90,
+        "support group": 100,
+        "mature cell": 810
+      },
+      "last_year": 2258,
+      "last_constraint": "finished",
+      "total_earth_after_founder_kg": 62985751.101494215
+    },
+    {
+      "case": "fixed 10 t/yr",
+      "annual_inbound_cap_t": [
+        10,
+        10,
+        10
+      ],
+      "productivity_multiplier": 1.0,
+      "wear_multiplier": 1.0,
+      "gates_t": {
+        "100": 2093,
+        "1000": 2149
+      },
+      "port_acceptance_conditional_year": null,
+      "end_plant_kg": 1200000.0,
+      "closing_WIP_kg": 787.716391796676,
+      "accepted_blocks": {
+        "early cell": 12
+      },
+      "last_year": 2208,
+      "last_constraint": "maintenance shortfall",
+      "total_earth_after_founder_kg": 1078337.909737742
+    },
+    {
+      "case": "fixed 100 t/yr",
+      "annual_inbound_cap_t": [
+        100,
+        100,
+        100
+      ],
+      "productivity_multiplier": 1.0,
+      "wear_multiplier": 1.0,
+      "gates_t": {
+        "100": 2093,
+        "1000": 2117,
+        "10000": 2167
+      },
+      "port_acceptance_conditional_year": null,
+      "end_plant_kg": 12700000.0,
+      "closing_WIP_kg": 9.080568032617345,
+      "accepted_blocks": {
+        "early cell": 90,
+        "support group": 12,
+        "mature cell": 25
+      },
+      "last_year": 2506,
+      "last_constraint": "maintenance shortfall",
+      "total_earth_after_founder_kg": 38930844.818779446
+    },
+    {
+      "case": "ample inbound",
+      "annual_inbound_cap_t": [
+        10000,
+        10000,
+        10000
+      ],
+      "productivity_multiplier": 1.0,
+      "wear_multiplier": 1.0,
+      "gates_t": {
+        "100": 2093,
+        "1000": 2117,
+        "10000": 2133,
+        "100000": 2147
+      },
+      "port_acceptance_conditional_year": 2148,
+      "end_plant_kg": 100000000.0,
+      "closing_WIP_kg": 0.0,
+      "accepted_blocks": {
+        "early cell": 90,
+        "support group": 100,
+        "mature cell": 810
+      },
+      "last_year": 2148,
+      "last_constraint": "finished",
+      "total_earth_after_founder_kg": 33014948.03051666
+    },
+    {
+      "case": "half shop hours",
+      "annual_inbound_cap_t": [
+        10,
+        100,
+        1000
+      ],
+      "productivity_multiplier": 0.5,
+      "wear_multiplier": 1.0,
+      "gates_t": {
+        "100": 2093,
+        "1000": 2168,
+        "10000": 2226,
+        "100000": 2278
+      },
+      "port_acceptance_conditional_year": 2291,
+      "end_plant_kg": 100000000.0,
+      "closing_WIP_kg": 0.0,
+      "accepted_blocks": {
+        "early cell": 90,
+        "support group": 100,
+        "mature cell": 810
+      },
+      "last_year": 2291,
+      "last_constraint": "finished",
+      "total_earth_after_founder_kg": 63800420.73184857
+    },
+    {
+      "case": "fourfold wear",
+      "annual_inbound_cap_t": [
+        10,
+        100,
+        1000
+      ],
+      "productivity_multiplier": 1.0,
+      "wear_multiplier": 4,
+      "gates_t": {
+        "100": 2093
+      },
+      "port_acceptance_conditional_year": null,
+      "end_plant_kg": 500000.0,
+      "closing_WIP_kg": 1242.874694895009,
+      "accepted_blocks": {
+        "early cell": 5
+      },
+      "last_year": 2137,
+      "last_constraint": "maintenance shortfall",
+      "total_earth_after_founder_kg": 389146.0957906763
+    },
+    {
+      "case": "missed first kits",
+      "annual_inbound_cap_t": [
+        10,
+        100,
+        1000
+      ],
+      "productivity_multiplier": 1.0,
+      "wear_multiplier": 1.0,
+      "gates_t": {
+        "100": 2093,
+        "1000": 2150,
+        "10000": 2200,
+        "100000": 2246
+      },
+      "port_acceptance_conditional_year": 2259,
+      "end_plant_kg": 100000000.0,
+      "closing_WIP_kg": 0.0,
+      "accepted_blocks": {
+        "early cell": 90,
+        "support group": 100,
+        "mature cell": 810
+      },
+      "last_year": 2259,
+      "last_constraint": "finished",
+      "total_earth_after_founder_kg": 62985751.101494215
+    }
+  ],
+  "qualified_factory_kg": 0,
+  "qualified_factory_date": null
+}

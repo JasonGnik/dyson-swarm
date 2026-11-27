@@ -1,0 +1,12 @@
+Published the [Round 3 Moon reference design](/workspace/dyson-swarm/design/swarm/moon/notes/design.md), [machine-readable handoff](/workspace/dyson-swarm/design/swarm/moon/out/moon.json), [CAD specification](/workspace/dyson-swarm/design/swarm/moon/notes/cad_spec.md), and [iteration record](/workspace/dyson-swarm/design/swarm/moon/notes/iterations.md). The 28 t pilot remains Phase 1. Phases 2 and 3 have separate **engineering reference** and **qualified today** columns. Two consecutive builds produced identical JSON and passed [68 independent checks](/workspace/dyson-swarm/design/swarm/moon/out/verification.json).
+
+The freight design covers surface packing, departure energy and heat, annual tonnage, and orbital warehousing after rendezvous. Hypervelocity launcher construction, sabot, aiming and interception specifications are excluded. Their unpriced hardware sits outside the reported base masses.
+
+- **Phase 2:** 906.5 t of assigned surface hardware, 4.19 MW installed PV and 10.92 MWh industrial storage. The simulated campus completes 3,000 production hours per year.
+- **Phase 3:** 8,827.4 t and 40.94 MW across ten industrial campuses and the retained pilot. Reference feed is 12,040 t/year, including startup batches.
+- **Annual Phase 3 products:** 228.8 t of clean oxygen, 136.7 t of aluminum content, 93.1 t of iron content, 1.89 t of titanium content and 10.97 t of 6N silicon remaining after cell fabrication.
+- **Solar fabrication:** 40,320 m²/year of accepted laminates, equivalent to 4.39 MW of new nameplate capacity at the assumed 8% efficiency. Full-area yield, purity and service life remain unverified.
+- **Survival:** The final campus retained 737 kWh of usable internal charge through two 168-hour blackouts with degraded PV and one failed battery rack. The earlier 60-rack design missed 928 kWh of essential demand.
+- **Growth:** At 500 t/year of hypothetical construction imports, buying finished metal parts reaches ten campuses in year 22. Making those parts locally delays the **first** daughter until year 23 because aluminum accumulates too slowly.
+- **Freight:** Phase 3 tenders 500 t/year and assumes 450 t/year accepted near Earth–Moon L2. Departure electricity is 768 MWh/year. Qualified lunar production and delivered freight today are both **zero**.
+- **Musk’s 1 PW/year claim:** The localized industrial collector requires **7.61 trillion kg/year** of accepted generators, or **16.9 million Phase 3 freight services**. Including the host at its named electrical load raises the requirement to **29.1 trillion kg/year**.

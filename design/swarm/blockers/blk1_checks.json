@@ -1,0 +1,30 @@
+{
+  "result": "PASS for accounting and scenario bounds; zero actual receipts",
+  "procurement_rows": 432,
+  "growth_years": 165,
+  "port_schedule_years": 266,
+  "total_earth_including_founder_t": 63095.75110149421,
+  "post_founder_surface_GWh": 12313.194444444438,
+  "steady_inbound_t_per_year": 999.2766941101181,
+  "spx_snapshot_sha256": {
+    "spacex_baseline/out/schedules.json": "b7e6b523d462f3b39ec96e79a57c02536f0f96351b8a3919881ed90cfea981d8"
+  },
+  "spx_cases": {
+    "AMBITIOUS": {
+      "workshop": 2036,
+      "district": 2287,
+      "first_pair": 2292,
+      "earth_t": 110,
+      "regional_t": 86582.35282657131,
+      "unmanifested_BLK1_earth_t": 62985.75110149421
+    },
+    "CAUTIOUS": {
+      "workshop": 2044,
+      "district": 2449,
+      "first_pair": 2454,
+      "earth_t": 110,
+      "regional_t": 95156.20943881205,
+      "unmanifested_BLK1_earth_t": 62985.75110149421
+    }
+  }
+}

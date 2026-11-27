@@ -1,0 +1,42 @@
+# All source URLs returned HTTP 200 in curl GET checks during the rework.
+# Literature anchors are evaluator inputs. Context-only entries have no design claim to test.
+solar_luminosity:
+  {at: params.constants.L_sun_W, unit: W, min: 3.82799e26, max: 3.82801e26, source: 'https://arxiv.org/abs/1605.09788', basis: 'IAU nominal luminosity.'}
+solar_mass:
+  {at: derived.solar_mass, unit: kg, min: 1.988e30, max: 1.989e30, source: 'https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html', basis: 'NASA mass comparator for GM/G.'}
+solar_radius:
+  {at: params.constants.R_sun_m, unit: m, min: 6.95699e8, max: 6.95701e8, source: 'https://arxiv.org/abs/1605.09788', basis: 'IAU nominal solar photospheric radius.'}
+solar_gm:
+  {at: params.constants.GM_sun_m3_s2, unit: m^3/s^2, min: 1.3271243e20, max: 1.3271245e20, source: 'https://arxiv.org/abs/1605.09788', basis: 'IAU nominal solar mass parameter.'}
+solar_escape:
+  {at: derived.solar_escape, unit: km/s, min: 617.6, max: 617.8, source: 'https://arxiv.org/abs/1605.09788', basis: '617.7 km/s derived from nominal GM and R.'}
+caplan_passive:
+  {at: cases.ideal_passive_comparisons.Caplan_parabolic.acceleration, unit: m/s^2, min: 3.2e-13, max: 5.0e-13, severity: WARN, source: 'https://archive.org/details/42308', basis: 'Caplan Eq. 2 order-of-magnitude claim, about 4e-13.'}
+caplan_max_acceleration:
+  {at: cases.cases.C.acceleration, unit: m/s^2, min: 8.0e-10, max: 1.25e-9, severity: WARN, source: 'https://archive.org/details/42308', basis: 'Caplan Eq. 7 all-stream ideal bound, about 1e-9.'}
+caplan_max_lift:
+  {at: engine.published_ceiling.gross_lift, unit: g/s, min: 3.33e17, max: 3.0e18, severity: WARN, source: 'https://archive.org/details/42308', basis: 'Caplan reports order 1e18 g/s. Factor-three band allows the explicit L/(GM/R) estimate.'}
+caplan_return_speed:
+  {value: 1.0e-4, unit: dimensionless, source: 'https://archive.org/details/42308', basis: 'Quoted H-return speed as a fraction of c, used as a negative control.'}
+shkadov_quoted:
+  {value: 6.5e-13, unit: m/s^2, source: 'https://www.dynamical-systems.org/zwicky/stellarengines.pdf', basis: 'Historical quote in Badescu and Cathcart after Eq. 34. The original sin² formula cannot reproduce it with nominal solar inputs.'}
+statite_loading:
+  {at: mirrors.ideal_loading_limit, unit: g/m^2, min: 1.52, max: 1.55, source: 'https://archive.org/details/42308', basis: 'About 1.53 g/m² for a perfect isolated reflector, derived from Eq. 1.'}
+mercury_escape:
+  {at: params.constants.mercury_escape_km_s, unit: km/s, min: 4.24, max: 4.26, source: 'https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html', basis: '4.25 from GM and mean radius. NASA fact sheet rounds directly to 4.3.'}
+moon_escape:
+  {at: params.constants.moon_escape_km_s, unit: km/s, min: 2.37, max: 2.39, source: 'https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html', basis: '2.38 km/s at the lunar surface.'}
+moon_mean_radius:
+  {value: 1737.4, unit: km, source: 'https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html', basis: 'Mean radius for independent lunar escape recomputation.'}
+starship_payload:
+  {at: logistics.lunar_landed_payload_allowance, unit: metric_ton, min: 100, max: 100, severity: WARN, source: 'https://new.spacex.com/humanspaceflight/moon', basis: 'SpaceX advertises up to 100 metric tonnes landed on the Moon with orbital refilling. This is an advertised maximum with delivered performance unverified.'}
+triple_alpha:
+  {at: engine.triple_alpha_energy, unit: MeV, min: 7.274, max: 7.276, source: 'https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ascii=html', basis: '7.275 MeV from the tabulated neutral He-4 and C-12 atomic mass difference.'}
+solar_wind:
+  {min: 1.0e9, max: 2.0e9, unit: kg/s, source: 'https://arxiv.org/abs/2002.10460', basis: 'Rounded natural solar wind scale from solar-cycle estimates. Used only to compare against induced gross lift.'}
+helium_fraction:
+  {at: params.engine.helium_feed_fraction, unit: dimensionless, min: 0.2369, max: 0.2477, severity: WARN, source: 'https://arxiv.org/abs/2105.01661', basis: 'Asplund et al. preferred photospheric Y = 0.2423 ± 0.0054 and protosolar Y = 0.2725. The alternative diffusion correction gives 0.2550. The 0.25 design feed is a composition scenario, with metals assigned to the return stream.'}
+speedup_fallback:
+  {at: cases.ideal_lift_cases.R0.acceleration, unit: m/s^2, min: 2.25e-11, max: 2.35e-11, source: '../research/speedup/SPEEDUP.md', basis: 'Read-only speed-up corrected baseline 2.30e-11 with ideal lift and delivery.'}
+speedup_fastest_plausible:
+  {at: cases.ideal_lift_cases.R.acceleration, unit: m/s^2, min: 1.15e-10, max: 1.21e-10, source: '../research/speedup/SPEEDUP.md', basis: 'Read-only speed-up He nozzle tier 1.18e-10 with ideal lift and delivery.'}

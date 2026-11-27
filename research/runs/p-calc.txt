@@ -1,0 +1,10 @@
+You are working in /workspace/dyson-swarm/research. Task: independently verify, fix if needed, and run the first-order stellar-engine script caplan_first_order.py. Do not create git repos or push. Only edit caplan_first_order.py and files under research/out/ and research/runs/calc_review.md.
+
+Context: Caplan 2019 (Acta Astronautica 165:96-104, doi:10.1016/j.actaastro.2019.08.027). Full preprint text is in papers/caplan2019.txt (note pdftotext lost superscripts, e.g. "10 g/s" on the mass-lifting line is 10^15 g/s). Badescu & Cathcart 2006 chapter text is papers/bc.txt (Shkadov thrust F = L(1-cos a)/(2c) eq 34; Shkadov's own 6.5e-13 m/s^2). The script uses pint via ../design/calcs/common.py and params from ../design/params.yaml and ../design/calcs/out/02_collector.json.
+
+Steps:
+1. Read the script and the paper sections 2 and 3 (lines ~200-800 of papers/caplan2019.txt). Check every formula and constant (L, M_sun, R_sun, GM, lift energy, statite areal density L/(2 pi c GM), passive a=(2/3)L/(cM), active a = mdot v / M, Eq.7 3.0e-7, kinematics d=a t^2/2).
+2. Check the counter-jet ("H return") momentum argument: for the engine to hover, the sunward jet must carry momentum flux >= the outward primary jet thrust. Caplan says ~1e-4 c for the H (3/4 of lifted mass) with ~1e-6 L at 1e15 g/s. Verify whether that is consistent, and state clearly.
+3. Run: ../design/.venv-dyson/bin/python caplan_first_order.py  (it writes out/caplan_first_order.json and .md). Fix any bugs you find (keep structure; add a short comment for every change).
+4. Write runs/calc_review.md: a table of each paper number vs our recomputed number (passive accel, 325 pc per 225 Myr, 0.6 pc in 10 Myr, max lift rate ~1e18 g/s, a~1e-9, 10 pc in 1 Myr, Caplan's own "~60 ly in first Myr" note from the Kurzgesagt sources page, dv 200 km/s in 5 Myr, mass loss 1e-8 Msun/yr, "order 100 Myr" operation, 0.1 Msun, 1e23 W ~1e-3 L for 1e15 g/s, rocket dv 340 km/s for a quarter of the mass, 900 km/s for half), with AGREE / MINOR (within factor 3) / DISAGREE and a one-line reason. Also list any bugs fixed.
+Be concise.

@@ -1,0 +1,49 @@
+system	article	per_campus	size_m	materials	kg_each	conditional_local_kg_each
+Mine	Opposed-drum excavator	5	3.2 x 2.1 x 1.6	Al chassis and Ti drums; steel teeth; sealed motors	1700	320
+Mine	Covered transfer truck	5	4.2 x 2.4 x 2.0	Al bin and bogies; battery, wheels and contamination lid	2400	540
+Mine	Screen and magnetic/electrostatic sorter	3	4 x 2 x 2.2	steel rolls; ceramic sieves; electrode rack	2600	420
+Mine	Feed silo and weigh screw	6	2.3 dia x 4.2 high	Al cone, ceramic liner, weigh cells	1250	420
+MRE	Twin-row cell cartridge	224	0.56 x 0.55 x 0.65	MgO cup and depleted regolith shell; Mo cathode; Ir-faced anode and hood	190	38
+MRE	Isolated eight-cell DC rack	28	1.5 x 0.8 x 1.8	Cu bus, SiC rectifiers, insulation monitor	340	30
+MRE	Tap furnace, skimmer and sample lock	4	3.8 x 1.8 x 2.1	hot ceramic trough, refractory mold, steel transfer frame	3100	600
+Carbon	Sealed refractory retort bank	8	1.8 x 1.4 x 2.1	SiC hearth, insulation, Mo heater and jacket	1500	260
+Carbon	Methanator, condenser and electrolyzer skid	2	3.2 x 1.8 x 2.1	Ni catalyst, steel, membranes, water and hydrogen loop	2800	230
+FFC	Salt pot and cathode basket	2	1.5 x 1.2 x 1.6	steel jacket, ceramic liner, graphite anode, CaCl2 bath	1200	120
+FFC	Wash distiller and vacuum sinter furnace	1	3.8 x 1.8 x 2.3	Ti-lined wash pot, steel vacuum shell and ceramic fixtures	3800	400
+Alumina	Leach and filter module	2	3 x 2 x 2.8	glass-lined tanks, graphite exchanger, filter press	3000	300
+Alumina	Crystallizer, roaster and acid recovery	2	3.5 x 2 x 3.4	ceramic calciner, corrosion-resistant absorber, alloy frame	4700	550
+Alumina	Al salt pot, rectifier and tap	2	2.8 x 1.8 x 1.8	graphite cathode and anode, fluoride salts, Al ladle	4200	470
+Silicon	Feed refining and silicon-rich tap furnace	1	3 x 2 x 2.3	cooled hearth, lined ladles and cast molds	3400	650
+Silicon	Chlorosilane synthesis and separation skid	1	4 x 2.4 x 6.5 incl two 0.35 dia columns	Ni alloy vacuum vessels, packing, guard beds and scrubber	5300	250
+Silicon	Siemens bell and clean rod handling	2	1.4 dia x 2.3	quartz liner, polished alloy, cooled conductors and shields	1900	110
+Glass	Glass melter, roller and anneal lehr	2	8 x 2 x 2.5	Mo heaters, refractory, SiC rolls and shields	7200	1900
+Fab	Absorber deposition chamber	4	1.8 x 1.7 x 1.6 for 1 x 1 carrier	alloy chamber, source, mask, dry vacuum pumps	1400	110
+Fab	Lock, preheat, contact, activation and test train	1	13 x 3 x 3	steel chambers, ceramic platens, optical and electrical gauges	8400	800
+Fab	Deposition clean enclosure and utility rack	1	15 x 6 x 4	Al truss, clean skins, isolated gases and optical dust monitors	5400	1400
+Machine	Closed machining and casting cell	3	5 x 3 x 2.8	Al/Fe castings, purchased spindle, diamond tools and servo drives	4800	1500
+Machine	Analysis and proof laboratory	1	8 x 4 x 3	optical/IV, ICP-MS and GDMS rack, tensile rig, standards	7800	890
+Gas	Oxygen compressor, purifier and header	2	3.5 x 1.8 x 2.1	oil-free compressor, oxygen-clean steel, sensors	2200	200
+Gas	Industrial oxygen sphere and cradle	8	1.6 ID; 1.63 shell OD; 2.0 installed	Al sphere, valves, regulator and feet	540	70
+Power	Wing and tracker	800	5 x 3 x 0.13; center 6 above grade	imported Si laminate, battens, encoders and azimuth yoke	79	18
+Power	Truss mast and four shoes	800	6 x 0.40 mast; 4 shoes 0.30 x 0.25 x 0.04	Al pinned lattice and cast ceramic feet	78	55
+Power	Feeder, protection and MPPT station	40	2.4 x 1.2 x 2; four reels 250 long	Al pairs, SiC converter, fiber, disconnects	1200	410
+Storage	140 kWh pack with heated box	78	1.8 x 1 x 1	900 kg cells/BMS, 150 kg thermal enclosure	1050	70
+Storage	Dark bus sectionalizer and auxiliary supply	4	2 x 1.2 x 2	SiC switchgear, isolated black-start pack and charger	2250	130
+Thermal	Warm radiator cassette	300	2.5 x 4 x 0.08 one side	Al face, tubes, shade lip, ceramic feet and connectors	125	75
+Thermal	Cold radiator cassette	220	2.5 x 4 x 0.08 one side	Al face, tubes, shade lip, ceramic feet and connectors	125	75
+Thermal	Pumped loop and drain tank	8	2 x 1.5 x 2	duty and standby pumps, double-wall exchanger and valves	2300	420
+Thermal	Insulated branch and valve set	40	paired 40 long x 0.09 OD each	Al tube, flexible steel joints, insulation and isolation pair	430	210
+Mobility	Service rover and manipulators	5	3.8 x 2.4 x 2.4; arms 2.4 long	Al chassis, six drive hubs, tools, battery and cameras	3000	530
+Mobility	Gantry and lifting rig	3	9 span x 6 high x 8 long	Al box-truss, purchased hoist/brake, casting shoes	6000	2800
+Landing	Apron tile	1280	0.5 x 0.5 x 0.060	pressed regolith glass ceramic; replaceable	37.5	37.5
+Landing	Edge restraint and pad approach instrument	4	4 x 1 x 1.5	ceramic curb; beacon, dust camera and cables	500	300
+Structures	Service hall and dust partitions	4	18 x 12 x 5 clear	Al frame, ceramic base, multilayer shutters; unpressurized	6800	3900
+Structures	Equipment foundation block	240	0.8 x 0.5 x 0.25	glass ceramic with replaceable clamp	250	245
+Structures	Road, bund and bay tile	1200	0.6 x 0.4 x 0.065	glass ceramic paver and sand bed	40	39
+Freight	Cargo pack and inspection bench	2	4.5 x 1.8 x 2.1	Al frame, two load cells, clamp and serialized labeler	2300	670
+Freight	Ordinary surface storage stillage	30	1.5 x 1.2 x 1.2	Al frame, ceramic liner, seals, lid and ordinary handling lugs	150	74
+Control	Communications and local safety sector	5	2.2 x 1.3 x 2.2; antenna 6 high	radio, fiber, redundant PLC and night watchdog	1200	120
+Stores	Commissioning reagents and process fluids locker	12	1.6 x 1.2 x 1.4	salts, acids in separate containment, carbon, water, oil and gases	1200	80
+Stores	Replaceable tools, seals and drive spares locker	20	1.8 x 1.4 x 1.5	cartridges, bearings, instruments, PV and power spares	1500	110
+Power	10 kV trunk pair, protection and standoffs	6	1000 route per set, 95 mm2 Al per pole; 1.1 x 0.8 end box	Al conductor pair, ceramic supports, insulation, disconnects and harness	1100	590
+Power	Campus trunk converter	4	2.4 x 1.3 x 2.0; 1.2 MW allocation	SiC bridge, Al/Cu busbars, cold plate and enclosure	1400	250

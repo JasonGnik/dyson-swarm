@@ -1,0 +1,59 @@
+# Python envs and caches
+.venv*/
+venv/
+**/venv/
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+.mypy_cache/
+node_modules/
+# eval replay/snapshot scratch copies
+**/.replay-*/
+**/.snapshot-*/
+# secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+auth.json
+**/auth*.json
+*credentials*
+*.token
+# Codex run logs (raw event streams, stderr, pids)
+*.jsonl
+*.err
+*.pid
+**/runs/full-*.txt
+harness/state/LEAD*
+# large meshes / binaries (regenerable from CAD scripts)
+*.stl
+*.blend1
+*.blend
+*.obj
+*.zip
+*.tar
+*.tar.gz
+*.npz
+*.h5
+# local Codex config is committed (.codex/agents, .codex/config.toml); never sessions
+.codex/sessions/
+
+# files > 10 MB (regenerable CAD exports / sim dumps; auto-listed)
+/design/cad/v3/exports/mirror_v3.glb
+/design/cad/v3/exports/station_v3.glb
+/design/cad/v3/exports/station_v3.step
+/design/cad/v4/exports/panel_v4.glb
+/design/cad/v4/exports/panel_v4.step
+/design/cad/v4/exports/station4_v4.step
+/design/cad/v4/moon/exports/campus.step
+/design/sim/out/nbody.json
+/design/swarm/beaming/cad/exports/feeder.step
+/design/swarm/logistics/cad/exports/seed_transporter.glb
+/design/swarm/logistics/cad/exports/seed_transporter.step
+/design/swarm/logistics/cad/r1/exports/seed_transporter.glb
+/design/swarm/mercury/cad/exports/mercury_seed.glb
+/design/swarm/mercury/cad/exports/mercury_seed.step
+/design/swarm/mercury/out/reference_history.json
+/design/swarm/moon/cad/exports/moon_base.step

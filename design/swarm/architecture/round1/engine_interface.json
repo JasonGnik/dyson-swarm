@@ -1,0 +1,594 @@
+{
+  "revision": "3 rear-field relay architecture",
+  "R_RF": [
+    {
+      "acceleration_m_s2": 1e-12,
+      "approximate_feed_kg_s": 1599610414604.261,
+      "central_incident_RF_W": 3.848478376438842e+24,
+      "primary_kinetic_W": 4.946297611848049e+24,
+      "return_kinetic_W": 7.480792784103109e+23
+    },
+    {
+      "acceleration_m_s2": 1e-11,
+      "approximate_feed_kg_s": 15996098451522.67,
+      "central_incident_RF_W": 3.8484770064029474e+25,
+      "primary_kinetic_W": 4.946299372459371e+25,
+      "return_kinetic_W": 7.480760775447156e+24
+    },
+    {
+      "acceleration_m_s2": 4.5e-11,
+      "approximate_feed_kg_s": 71982440817318.69,
+      "central_incident_RF_W": 1.7318145996022058e+26,
+      "primary_kinetic_W": 2.2258347860748944e+26,
+      "return_kinetic_W": 3.3663411041711717e+25
+    }
+  ],
+  "status": "conditional design screens, no demonstrated active-lift operating point",
+  "S": {
+    "thrust_N": 2.8215374150034374e+17,
+    "panel_count": 40770538711098688,
+    "control_W_per_panel": 1.0,
+    "full_control_DC_W": 4.077053871109869e+16,
+    "assumed_control_range_DC_W": [
+      4077053871109869.0,
+      407705387110986880
+    ],
+    "nominal_external_propulsive_W": 0,
+    "local_PV_area_m2_per_panel": 0.0017387439818314886,
+    "central_station_required": false
+  },
+  "targets": [
+    {
+      "acceleration_m_s2": 1e-12,
+      "thrust_N": 1.9884098706980508e+18,
+      "gross_kg_s": 1599610414604.261,
+      "ash_escape_kg_s": 399642510896.81134,
+      "H_return_kg_s": 1199707810953.1958,
+      "primary_kinetic_W": 4.946297611848049e+24,
+      "return_kinetic_W": 7.480792784103109e+23,
+      "installed_return_kinetic_W": 8.976951340923731e+23,
+      "spare_kinetic_W": 1.496158556820622e+23,
+      "fusion_W": 2.3375970983761697e+25,
+      "station_core_waste_W": 1.781311057411108e+25,
+      "work_in_escaping_flow_W": 4.331121437497764e+23,
+      "flow_over_central_full_shell": 259.9005461452823,
+      "mechanisms": {
+        "RF_low": {
+          "finite_solution": false,
+          "required_target_W": null,
+          "reason": "zero induced lift for all finite input"
+        },
+        "RF_central": {
+          "finite_solution": true,
+          "required_target_W": 3.848478376438842e+24,
+          "target_over_L": 0.010053496281188196,
+          "total_external_delivered_steady_W": 3.848488376438842e+24,
+          "total_external_delivered_if_peak_reserve_W": 4.0355081960414195e+24,
+          "external_reserve_DC_W": 1.8701981960257773e+23,
+          "required_intercepted_W": 6.474983779656944e+31,
+          "required_intercepted_over_L": 169147.95662635696,
+          "equivalent_full_belt_elements": 2632937683810091370807296,
+          "full_belt_power_ratio_required_over_available": 7164250.598320922,
+          "equivalent_elements_with_external_reserve": 2684117497823597634256896,
+          "native_v3_dedicated_RF_intercept_over_L": 0.10053496281188197,
+          "central_column_shells_at_reference_flux": 270.2519525055161,
+          "relayed_field_collector_equivalents": 2632937683810091370807296,
+          "relayed_field_service_node_equivalents": 26595330139495868661760,
+          "relayed_required_intercept_over_L": 169147.95662635696,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 230000279273692626944,
+            "equivalent_elements_with_external_reserve": 234471092080491724800,
+            "required_intercepted_W": 5.672887288323015e+27,
+            "required_intercepted_over_L": 14.819454776183424,
+            "full_belt_power_ratio_required_over_available": 619.5748011992026
+          }
+        },
+        "RF_high": {
+          "finite_solution": true,
+          "required_target_W": 8.208039361510455e+23,
+          "target_over_L": 0.0021442109094854897,
+          "total_external_delivered_steady_W": 8.208139361510454e+23,
+          "total_external_delivered_if_peak_reserve_W": 1.0078337557536231e+24,
+          "external_reserve_DC_W": 1.8701981960257773e+23,
+          "required_intercepted_W": 1.380990622519009e+31,
+          "required_intercepted_over_L": 36076.035071029495,
+          "equivalent_full_belt_elements": 561555422338262738403328,
+          "full_belt_power_ratio_required_over_available": 1527998.0970364038,
+          "equivalent_elements_with_external_reserve": 612735236351769001852928,
+          "native_v3_dedicated_RF_intercept_over_L": 0.021442109094854896,
+          "central_column_shells_at_reference_flux": 57.63936929646878,
+          "relayed_field_collector_equivalents": 561555422338262738403328,
+          "relayed_field_service_node_equivalents": 5672276993315784622080,
+          "relayed_required_intercept_over_L": 36076.035071029495,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 49054675604230045696,
+            "equivalent_elements_with_external_reserve": 53525488411029143552,
+            "required_intercepted_W": 1.2099187294329321e+27,
+            "required_intercepted_over_L": 3.160707234673281,
+            "full_belt_power_ratio_required_over_available": 132.14349557034888
+          }
+        },
+        "EM_25": {
+          "finite_solution": true,
+          "required_target_W": 1.7324485749991057e+24,
+          "target_over_L": 0.004525727729882721,
+          "total_external_delivered_steady_W": 1.7324585749991058e+24,
+          "total_external_delivered_if_peak_reserve_W": 1.9194783946016835e+24,
+          "external_reserve_DC_W": 1.8701981960257773e+23,
+          "required_intercepted_W": 1.1659288077527261e+31,
+          "required_intercepted_over_L": 30457.910338367976,
+          "equivalent_full_belt_elements": 474104337406474259005440,
+          "full_belt_power_ratio_required_over_available": 1290042.7928152469,
+          "equivalent_elements_with_external_reserve": 525284151419980589563904,
+          "native_v3_dedicated_RF_intercept_over_L": null,
+          "central_column_shells_at_reference_flux": null,
+          "relayed_field_collector_equivalents": 474104337406474259005440,
+          "relayed_field_service_node_equivalents": 4788932701075497025536,
+          "relayed_required_intercept_over_L": 30457.910338367976,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 41415385817472786432,
+            "equivalent_elements_with_external_reserve": 45886198624271884288,
+            "required_intercepted_W": 1.0214979585540337e+27,
+            "required_intercepted_over_L": 2.6684899648746963,
+            "full_belt_power_ratio_required_over_available": 111.5647751188794
+          }
+        },
+        "EM_50": {
+          "finite_solution": true,
+          "required_target_W": 8.662242874995528e+23,
+          "target_over_L": 0.0022628638649413607,
+          "total_external_delivered_steady_W": 8.662342874995528e+23,
+          "total_external_delivered_if_peak_reserve_W": 1.0532541071021305e+24,
+          "external_reserve_DC_W": 1.8701981960257773e+23,
+          "required_intercepted_W": 5.829677688307249e+30,
+          "required_intercepted_over_L": 15229.04307290295,
+          "equivalent_full_belt_elements": 237053537002439906951168,
+          "full_belt_power_ratio_required_over_available": 645025.1195638692,
+          "equivalent_elements_with_external_reserve": 288233351015946271064064,
+          "native_v3_dedicated_RF_intercept_over_L": null,
+          "central_column_shells_at_reference_flux": null,
+          "relayed_field_collector_equivalents": 237053537002439906951168,
+          "relayed_field_service_node_equivalents": 2394480171741817077760,
+          "relayed_required_intercept_over_L": 15229.04307290295,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 20707812436517359616,
+            "equivalent_elements_with_external_reserve": 25178625243316457472,
+            "required_intercepted_W": 5.107519273935643e+26,
+            "required_intercepted_over_L": 1.3342526838912339,
+            "full_belt_power_ratio_required_over_available": 55.782709543401474
+          }
+        }
+      }
+    },
+    {
+      "acceleration_m_s2": 1e-11,
+      "thrust_N": 1.9884098706980508e+19,
+      "gross_kg_s": 15996098451522.67,
+      "ash_escape_kg_s": 3996423686264.0435,
+      "H_return_kg_s": 11997073838642.002,
+      "primary_kinetic_W": 4.946299372459371e+25,
+      "return_kinetic_W": 7.480760775447156e+24,
+      "installed_return_kinetic_W": 8.976912930536588e+24,
+      "spare_kinetic_W": 1.4961521550894314e+24,
+      "fusion_W": 2.3375962662052132e+26,
+      "station_core_waste_W": 1.7813103645836685e+26,
+      "work_in_escaping_flow_W": 4.33111989564375e+24,
+      "flow_over_central_full_shell": 2599.004536222011,
+      "mechanisms": {
+        "RF_low": {
+          "finite_solution": false,
+          "required_target_W": null,
+          "reason": "zero induced lift for all finite input"
+        },
+        "RF_central": {
+          "finite_solution": true,
+          "required_target_W": 3.8484770064029474e+25,
+          "target_over_L": 0.10053492702202056,
+          "total_external_delivered_steady_W": 3.8484780064029476e+25,
+          "total_external_delivered_if_peak_reserve_W": 4.035497025789126e+25,
+          "external_reserve_DC_W": 1.8701901938617893e+24,
+          "required_intercepted_W": 6.474975417684963e+32,
+          "required_intercepted_over_L": 1691477.3818403769,
+          "equivalent_full_belt_elements": 26329342835620148034928640,
+          "full_belt_power_ratio_required_over_available": 71642413.4621083,
+          "equivalent_elements_with_external_reserve": 26841138785884289907032064,
+          "native_v3_dedicated_RF_intercept_over_L": 1.0053492702202056,
+          "central_column_shells_at_reference_flux": 2702.5185629739453,
+          "relayed_field_collector_equivalents": 26329342835620148034928640,
+          "relayed_field_service_node_equivalents": 265952957935557030182912,
+          "relayed_required_intercept_over_L": 1691477.3818403769,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 2299999822450117312512,
+            "equivalent_elements_with_external_reserve": 2344707759221927313408,
+            "required_intercepted_W": 5.672879962200484e+28,
+            "required_intercepted_over_L": 148.19435637932298,
+            "full_belt_power_ratio_required_over_available": 6195.740010632789
+          }
+        },
+        "RF_high": {
+          "finite_solution": true,
+          "required_target_W": 8.208036439496233e+24,
+          "target_over_L": 0.021442101461588904,
+          "total_external_delivered_steady_W": 8.208046439496233e+24,
+          "total_external_delivered_if_peak_reserve_W": 1.0078236633358023e+25,
+          "external_reserve_DC_W": 1.8701901938617893e+24,
+          "required_intercepted_W": 1.3809840739789329e+32,
+          "required_intercepted_over_L": 360758.6400153952,
+          "equivalent_full_belt_elements": 5615527594902112199245824,
+          "full_belt_power_ratio_required_over_available": 15279908.513993869,
+          "equivalent_elements_with_external_reserve": 6127323545166255145091072,
+          "native_v3_dedicated_RF_intercept_over_L": 0.21442101461588903,
+          "central_column_shells_at_reference_flux": 576.3934877718891,
+          "relayed_field_collector_equivalents": 5615527594902112199245824,
+          "relayed_field_service_node_equivalents": 56722500958607193931776,
+          "relayed_required_intercept_over_L": 360758.6400153952,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 490544429911305093120,
+            "equivalent_elements_with_external_reserve": 535252366683115159552,
+            "required_intercepted_W": 1.2099129921012227e+28,
+            "required_intercepted_over_L": 31.606922468683976,
+            "full_belt_power_ratio_required_over_available": 1321.428689571319
+          }
+        },
+        "EM_25": {
+          "finite_solution": true,
+          "required_target_W": 1.7324479582575e+25,
+          "target_over_L": 0.0452572611875,
+          "total_external_delivered_steady_W": 1.7324489582575e+25,
+          "total_external_delivered_if_peak_reserve_W": 1.919467977643679e+25,
+          "external_reserve_DC_W": 1.8701901938617893e+24,
+          "required_intercepted_W": 1.1659223357734033e+32,
+          "required_intercepted_over_L": 304577.41268897685,
+          "equivalent_full_belt_elements": 4741017056904997622513664,
+          "full_belt_power_ratio_required_over_available": 12900356.31888932,
+          "equivalent_elements_with_external_reserve": 5252813007169139494617088,
+          "native_v3_dedicated_RF_intercept_over_L": null,
+          "central_column_shells_at_reference_flux": null,
+          "relayed_field_collector_equivalents": 4741017056904997622513664,
+          "relayed_field_service_node_equivalents": 47889061180858557267968,
+          "relayed_required_intercept_over_L": 304577.41268897685,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 414151559239159316480,
+            "equivalent_elements_with_external_reserve": 458859496010969382912,
+            "required_intercepted_W": 1.0214922882990215e+28,
+            "required_intercepted_over_L": 26.684751522962944,
+            "full_belt_power_ratio_required_over_available": 1115.6415583156706
+          }
+        },
+        "EM_50": {
+          "finite_solution": true,
+          "required_target_W": 8.6622397912875e+24,
+          "target_over_L": 0.02262863059375,
+          "total_external_delivered_steady_W": 8.6622497912875e+24,
+          "total_external_delivered_if_peak_reserve_W": 1.0532439985149289e+25,
+          "external_reserve_DC_W": 1.8701901938617893e+24,
+          "required_intercepted_W": 5.82961504382138e+31,
+          "required_intercepted_over_L": 152288.7942482074,
+          "equivalent_full_belt_elements": 2370509896751701722923008,
+          "full_belt_power_ratio_required_over_available": 6450181.882600907,
+          "equivalent_elements_with_external_reserve": 2882305847015844131897344,
+          "native_v3_dedicated_RF_intercept_over_L": null,
+          "central_column_shells_at_reference_flux": null,
+          "relayed_field_collector_equivalents": 2370509896751701722923008,
+          "relayed_field_service_node_equivalents": 23944544411633349296128,
+          "relayed_required_intercept_over_L": 152288.7942482074,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 207075899147360600064,
+            "equivalent_elements_with_external_reserve": 251783835919170699264,
+            "required_intercepted_W": 5.107464389611655e+27,
+            "required_intercepted_over_L": 13.342383462935357,
+            "full_belt_power_ratio_required_over_available": 557.8211011417972
+          }
+        }
+      }
+    },
+    {
+      "acceleration_m_s2": 4.5e-11,
+      "thrust_N": 8.94784441814123e+19,
+      "gross_kg_s": 71982440817318.69,
+      "ash_escape_kg_s": 17983906034914.94,
+      "H_return_kg_s": 53986830612989.016,
+      "primary_kinetic_W": 2.2258347860748944e+26,
+      "return_kinetic_W": 3.3663411041711717e+25,
+      "installed_return_kinetic_W": 4.039609325005406e+25,
+      "spare_kinetic_W": 6.732682208342344e+24,
+      "fusion_W": 1.0519182874301743e+27,
+      "station_core_waste_W": 8.01589637119388e+26,
+      "work_in_escaping_flow_W": 1.949003893078758e+25,
+      "flow_over_central_full_shell": 11695.520053187425,
+      "mechanisms": {
+        "RF_low": {
+          "finite_solution": false,
+          "required_target_W": null,
+          "reason": "zero induced lift for all finite input"
+        },
+        "RF_central": {
+          "finite_solution": true,
+          "required_target_W": 1.7318145996022058e+26,
+          "target_over_L": 0.452407157680827,
+          "total_external_delivered_steady_W": 1.731814699602206e+26,
+          "total_external_delivered_if_peak_reserve_W": 1.8159732272064853e+26,
+          "external_reserve_DC_W": 8.415852760427929e+24,
+          "required_intercepted_W": 2.913738612770523e+33,
+          "required_intercepted_over_L": 7611647.368784021,
+          "equivalent_full_belt_elements": 118482029537107344218914816,
+          "full_belt_power_ratio_required_over_available": 322390824.59906906,
+          "equivalent_elements_with_external_reserve": 120785110461680186336215040,
+          "native_v3_dedicated_RF_intercept_over_L": 4.52407157680827,
+          "central_column_shells_at_reference_flux": 12161.333159240432,
+          "relayed_field_collector_equivalents": 118482029537107344218914816,
+          "relayed_field_service_node_equivalents": 1196788177142498415607808,
+          "relayed_required_intercept_over_L": 7611647.368784021,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 10349998045914309066752,
+            "equivalent_elements_with_external_reserve": 10551183686994556354560,
+            "required_intercepted_W": 2.552795698085531e+29,
+            "required_intercepted_over_L": 666.8745292804417,
+            "full_belt_power_ratio_required_over_available": 27880.8269362087
+          }
+        },
+        "RF_high": {
+          "finite_solution": true,
+          "required_target_W": 3.6936162841395314e+25,
+          "target_over_L": 0.0964894536086607,
+          "total_external_delivered_steady_W": 3.6936172841395316e+25,
+          "total_external_delivered_if_peak_reserve_W": 4.535202560182324e+25,
+          "external_reserve_DC_W": 8.415852760427929e+24,
+          "required_intercepted_W": 6.214425786250913e+32,
+          "required_intercepted_over_L": 1623413.2147990891,
+          "equivalent_full_belt_elements": 25269863821540077611253760,
+          "full_belt_power_ratio_required_over_available": 68759560.13549721,
+          "equivalent_elements_with_external_reserve": 27572944746112941203390464,
+          "native_v3_dedicated_RF_intercept_over_L": 0.9648945360866069,
+          "central_column_shells_at_reference_flux": 2593.770615176381,
+          "relayed_field_collector_equivalents": 25269863821540077611253760,
+          "relayed_field_service_node_equivalents": 255251149712526015463424,
+          "relayed_required_intercept_over_L": 1623413.2147990891,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 2207449029994442391552,
+            "equivalent_elements_with_external_reserve": 2408634671074689155072,
+            "required_intercepted_W": 5.444606233271115e+28,
+            "required_intercepted_over_L": 142.23109282317438,
+            "full_belt_power_ratio_required_over_available": 5946.42666624194
+          }
+        },
+        "EM_25": {
+          "finite_solution": true,
+          "required_target_W": 7.796015572315032e+25,
+          "target_over_L": 0.20365766907824012,
+          "total_external_delivered_steady_W": 7.796016572315031e+25,
+          "total_external_delivered_if_peak_reserve_W": 8.637601848357825e+25,
+          "external_reserve_DC_W": 8.415852760427929e+24,
+          "required_intercepted_W": 5.246647994099629e+32,
+          "required_intercepted_over_L": 1370597.6996080535,
+          "equivalent_full_belt_elements": 21334566521622134186311680,
+          "full_belt_power_ratio_required_over_available": 58051575.586956955,
+          "equivalent_elements_with_external_reserve": 23637647446194997778448384,
+          "native_v3_dedicated_RF_intercept_over_L": null,
+          "central_column_shells_at_reference_flux": null,
+          "relayed_field_collector_equivalents": 21334566521622134186311680,
+          "relayed_field_service_node_equivalents": 215500671935577088589824,
+          "relayed_required_intercept_over_L": 1370597.6996080535,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 1863681122545775411200,
+            "equivalent_elements_with_external_reserve": 2064866763626022174720,
+            "required_intercepted_W": 4.596713092246567e+28,
+            "required_intercepted_over_L": 120.08132424886539,
+            "full_belt_power_ratio_required_over_available": 5020.384604081125
+          }
+        },
+        "EM_50": {
+          "finite_solution": true,
+          "required_target_W": 3.898007786157516e+25,
+          "target_over_L": 0.10182883453912006,
+          "total_external_delivered_steady_W": 3.8980087861575155e+25,
+          "total_external_delivered_if_peak_reserve_W": 4.739594062200308e+25,
+          "external_reserve_DC_W": 8.415852760427929e+24,
+          "required_intercepted_W": 2.6233243335452507e+32,
+          "required_intercepted_over_L": 685298.9377077457,
+          "equivalent_full_belt_elements": 10667284629110269467951104,
+          "full_belt_power_ratio_required_over_available": 29025791.51663472,
+          "equivalent_elements_with_external_reserve": 12970365553683135207571456,
+          "native_v3_dedicated_RF_intercept_over_L": null,
+          "central_column_shells_at_reference_flux": null,
+          "relayed_field_collector_equivalents": 10667284629110269467951104,
+          "relayed_field_service_node_equivalents": 107750349788992614957056,
+          "relayed_required_intercept_over_L": 685298.9377077457,
+          "direct_steerable_comparison": {
+            "equivalent_full_belt_elements": 931840680800668745728,
+            "equivalent_elements_with_external_reserve": 1133026321880915509248,
+            "required_intercepted_W": 2.2983568409349383e+28,
+            "required_intercepted_over_L": 60.04066982588658,
+            "full_belt_power_ratio_required_over_available": 2510.1926240245243
+          }
+        }
+      }
+    }
+  ],
+  "full_shell_feed_ceiling_kg_s": 6154702013.246605,
+  "v3_supply_limited_acceleration_m_s2": 3.847231488864485e-15,
+  "specific_lift_work_J_kg": 270761017680.0,
+  "full_belt_collected_W": 9.037908e+24,
+  "representative_collected_W_per_element": 24592240.90061667,
+  "routes": {
+    "station_receiver_DC_per_collected_W": 1.4859042537411348e-07,
+    "optical_gateway_RF_at_column_per_collected_W": 5.9436170149645395e-08,
+    "requested_optical_target_per_collected_W": 6.228129780781882e-07,
+    "dedicated_native_RF_per_collected_W": 0.1,
+    "dedicated_native_RF_status": "UNVERIFIED alternative payload"
+  },
+  "capacity_if_dedicated": {
+    "station_DC_W": 1.3429465942121032e+18,
+    "RF_W": 5.371786376848413e+17,
+    "direct_optical_target_W": 5.628926397076682e+18,
+    "native_RF_sensitivity_W": 9.037908e+23
+  },
+  "station": {
+    "hotel_range_W": [
+      1e+18,
+      1e+20
+    ],
+    "hotel_planning_W": 1e+19,
+    "hotel_receiver": {
+      "dc_W": 1e+19,
+      "incident_W": 4.191474494470969e+19,
+      "receiver_area_m2": 2794316329676315161,
+      "receiver_conversion_heat_W": 3.191474494470969e+19,
+      "external_parasitic_heat_W": 13971581648381575805,
+      "equivalent_two_face_radiating_planform_m2": 4.9798322747748664e+16,
+      "mean_incident_flux_W_m2": 14.999999999844313,
+      "installed_tile_mass_kg": 1.5558753323637723e+19
+    },
+    "legacy_peak_receiver": {
+      "dc_W": 1.4e+25,
+      "incident_W": 5.86806429225449e+25,
+      "receiver_area_m2": 3912042861504663400100881,
+      "receiver_conversion_heat_W": 4.46806429225449e+25,
+      "external_parasitic_heat_W": 19560214307523317000504405,
+      "equivalent_two_face_radiating_planform_m2": 6.971765184656645e+22,
+      "mean_incident_flux_W_m2": 14.999999999993596,
+      "installed_tile_mass_kg": 2.1782254652857967e+25
+    },
+    "faults": {
+      "active_pairs": 10,
+      "spare_return_modules": 2,
+      "return_power_margin": 0.2,
+      "trip_latency_s": 0.001,
+      "sensor_latency_s": 0.1,
+      "throttle_slew_per_s": 0.01,
+      "propulsion_storage_J": 0,
+      "station_count": 1,
+      "safe_mode": "Trip matched pairs locally; on feed, bus or sensing loss, coast both-off and verify restart envelope before ramping."
+    },
+    "reference_peak_external_DC_W": 1.4e+25,
+    "peak_source": "engine v0 legacy return allowance, separate from target-specific reserves",
+    "max_reserve_as_DC_by_target": [
+      1.8701981960257773e+23,
+      1.8701901938617893e+24,
+      8.415852760427929e+24
+    ],
+    "receiver_parasitic": "Heat ledger assumes shaded optics and an effective cold sink, independent radiator support and no transport loss."
+  },
+  "engine_v0_demands": [
+    {
+      "target_W": 1e+24,
+      "optical_dedicated_elements": 65289635167371664556032,
+      "optical_gateway_RF_elements": 684149601393382518685696,
+      "EM_receiver_elements": 273659840557353034317824
+    },
+    {
+      "target_W": 1e+25,
+      "optical_dedicated_elements": 652896351673716729446400,
+      "optical_gateway_RF_elements": 6841496013933825455292416,
+      "EM_receiver_elements": 2736598405573530074742784
+    },
+    {
+      "target_W": 4e+25,
+      "optical_dedicated_elements": 2611585406694866917785600,
+      "optical_gateway_RF_elements": 27365984055735301821169664,
+      "EM_receiver_elements": 10946393622294120298971136
+    }
+  ],
+  "installed_relay_field_capacity": {
+    "optical_incident_W": 5.628926397076682e+18,
+    "station_DC_W": 1.3429465942121032e+18,
+    "coronal_RF_W": 5.371786376848413e+17,
+    "service_host_count": 3712227786354792,
+    "collector_count": 3.675105508491244e+17,
+    "scope": "All service nodes forward their available net DC. Conditional ultimate receiver, solar paths, flux, authorization and open-column supply.",
+    "sun_to_incident_RF": 5.9436170149645395e-08,
+    "sun_to_station_bus": 1.4859042537411348e-07
+  },
+  "one_hop_comparator_status": "requires an independently steerable export terminal; sunward direct links are occulted by the standard COL deck",
+  "direct_steerable_comparison": {
+    "capacity_if_dedicated": {
+      "station_DC_W": 1.5528723767453127e+22,
+      "RF_W": 6.211489506981252e+21,
+      "direct_optical_target_W": 6.50882496029649e+22,
+      "native_RF_sensitivity_W": 9.156097499999999e+23
+    },
+    "routes": {
+      "station_receiver_DC_per_collected_W": 0.0016959980785976917,
+      "optical_gateway_RF_at_column_per_collected_W": 0.0006783992314390768,
+      "dedicated_native_RF_per_collected_W": 0.1,
+      "dedicated_native_RF_status": "v3 trial separate payload, no installed element/BOM",
+      "requested_optical_target_per_collected_W": 0.007108732689113993
+    },
+    "full_belt_collected_W": 9.156097499999999e+24,
+    "engine_v0_demands": [
+      {
+        "target_W": 1e+24,
+        "optical_dedicated_elements": 5703376276054737920,
+        "optical_gateway_RF_elements": 59763890483635601408,
+        "EM_receiver_elements": 23905556193454243840
+      },
+      {
+        "target_W": 1e+25,
+        "optical_dedicated_elements": 57033762760547385344,
+        "optical_gateway_RF_elements": 597638904836356046848,
+        "EM_receiver_elements": 239055561934542471168
+      },
+      {
+        "target_W": 4e+25,
+        "optical_dedicated_elements": 228135051042189541376,
+        "optical_gateway_RF_elements": 2390555619345424187392,
+        "EM_receiver_elements": 956222247738169884672
+      }
+    ],
+    "representative_collected_W_per_element": 24664697.391834334
+  },
+  "later_RF_research_comparison": {
+    "status": "UNVERIFIED test load only; thin-layer transport check fails",
+    "credited_station_feed_kg_s": 0,
+    "recommended_test_band_Hz": [
+      700000000.0,
+      1400000000.0
+    ],
+    "incident_power_for_1e10_kg_s_W": 9.61397785735144e+21,
+    "required_over_installed_gateway": 17897.17085323093
+  },
+  "station_worker_comparison": {
+    "wavelength_m": 1.064e-06,
+    "receiver_location": "distributed about north pole at 0.4 AU",
+    "peak_incident_flux_W_m2": 40000.0,
+    "face_to_bus_efficiency": 0.35,
+    "area_normal_to_feeds_m2_per_incident_W": 2.5e-05,
+    "direct_sunlight_to_incident_range": [
+      0.1,
+      0.25
+    ],
+    "scope": "station only; separately allocate lift",
+    "trial_beam_axial_momentum": "zero net assumed; verify against actual feed and IR directions",
+    "reference_peak_incident_W": 1.544336678627041e+20,
+    "reference_area_m2": 3860841696567602.5,
+    "reference_continuous_incident_W": 1.537685558252628e+20,
+    "maximum_single_face_inside_5deg_W": 3.444167270656861e+24,
+    "clear_cap_half_angle_deg": 5.0,
+    "trial_min_jet_hole_deg": 0.7333642535119712,
+    "cap_reserved_radius_m": 8970359711.61672,
+    "acceleration_north_m_s2": -1.3610508818560136e-16,
+    "nominal_receiver_heat_W": 1.00278014301772e+20,
+    "station_sized_mass_kg": 2.714920241093129e+18
+  },
+  "reference_v3_zero_RF_efficiency": "no finite RF input reaches a positive acceleration in the low case",
+  "target_acceleration_basis": "Absolute magnitude, no cap thrust credit. Northbound escaping mass gives southward system acceleration.",
+  "input_sha256": {
+    "swarm/collector/out/element.json": "98718d49fea409486f62f6c46424bed259671707a0f5863b0f5ecccf40344be0",
+    "swarm/mercury/out/mercury.json": "95355d4600505d59a7245ac4bf7631838e7bbe17f58d7391935dec23bef1fa82",
+    "swarm/moon/out/moon.json": "5b936d85c8b57915f32d18053de3d9ca697957f5a7dfbe3fc2e68a408b918f66",
+    "swarm/beaming/out/transmitter_spec.json": "db512e8176641fbb9a2b28d574eae2c6cc5ed05c9f098b87507d6dfc157fe2b1",
+    "swarm/beaming/out/beaming.json": "e86b535aef76ff16855c5793618f2f8b2c8829f749ecc868106f2c8592c93d08",
+    "sim/out/statite_cap_v3.json": "e8a76fa22fe1d546b6ab0807905a82db436ea41aa061d3dd8b74b0da58a39fd5",
+    "v3/out/lift_compare.json": "64b46f7c217cf7537e6593d6d20200227342735592b4bf958decb612aea0e950",
+    "v3_STATUS.md": "99ec672f18961cf43c433007f891c18fce60ecc4127cc36665e05b4bfd8790e6",
+    "calcs/out/02_engine.json": "7a4916e5b53a98d7152d5e651f8743c629ec3ef1e6a6b77b41316146c90624fd",
+    "swarm/logistics/out/logistics.json": "b48bb3bdcc6ebb5583f63f57ad8e0e26ef3fc6ba23359d2d3a700a3e25be4eb3",
+    "engine/station/out/station_mass_budget.json": "0fab05aaca6233ed395062a70fa341899000798fd8e096a59ea7109ff7bd2998",
+    "swarm/collector/params.yaml": "90fa37bf5ac37913779c68a5a166258c0b71573a77a99d78dd0bdf1298fc643b",
+    "swarm/mercury/params.yaml": "47e9b591132819d5456842f19052f2d7c7dcdd4695da428ecf795d759fe0b39d",
+    "swarm/beaming/params.yaml": "c492ef6ee2abb3fd437a7a6b3ca4707c8e8cfb338b887a1e0b9ce8cd8fd0eff4",
+    "swarm/logistics/params.yaml": "9709ab28d7274ab13db083bdb3299977a4e2e8f848209a8bd62ea011a26d34e1",
+    "params.yaml": "93ee0191b4975a06747d66affd2563d091ca006c3d7761eb7e70a1f962534009",
+    "engine/lift_em/out/engine_interface.json": "a738c02e8af237caddd7fb04c98f25e251e687daea214c52714ea77b87e927ba"
+  }
+}

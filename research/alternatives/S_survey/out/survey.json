@@ -1,0 +1,406 @@
+{
+  "nominal_solar_mass_kg": 1.988409870698051e+30,
+  "nominal_solar_escape_m_s": 617674.7002752088,
+  "photon_limit_m_s2": 6.421630546272955e-13,
+  "rows": [
+    {
+      "architecture": "Shkadov spherical screen (30\u00b0 example)",
+      "source": "Shkadov 1987 Eq. 2 and Fig. 3 setup",
+      "stated": "6.5e-13 quoted by B\u0103descu\u2013Cathcart chapter \u00a73.4.1; match to this angle unverified",
+      "status": "recomputed",
+      "acceleration_m_s2": 4.013519091420596e-14,
+      "note": "IAU solar values. Original uses a spherical screen with specular reflection.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Shkadov spherical screen (hemisphere comparison)",
+      "source": "Shkadov Eq. 2; B\u0103descu\u2013Cathcart JBIS \u00a75.1",
+      "stated": "Hemisphere used in the authors\u2019 comparison",
+      "status": "recomputed",
+      "acceleration_m_s2": 1.6054076365682388e-13,
+      "note": "",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Shkadov parabolic suggestion (30\u00b0)",
+      "source": "Shkadov 1987 text following Eq. 2",
+      "stated": "Paper states twice the spherical thrust",
+      "status": "recomputed",
+      "acceleration_m_s2": 8.027038182841193e-14,
+      "note": "Literal scaling of the paper\u2019s claim for its 30\u00b0 example.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "B\u0103descu\u2013Cathcart A (hemisphere)",
+      "source": "JBIS 2000 Eq. 34; 2006 chapter Eq. 41",
+      "stated": "Chapter quotes 1.3e-12",
+      "status": "recomputed",
+      "acceleration_m_s2": 3.205511262786881e-13,
+      "note": "IAU luminosity and chapter Sun + planet masses.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "B\u0103descu\u2013Cathcart C (hemisphere)",
+      "source": "JBIS 2000 Eq. 40; 2006 chapter Eq. 42",
+      "stated": "Chapter finds virtually same thrust as A",
+      "status": "recomputed",
+      "acceleration_m_s2": 3.205487674717728e-13,
+      "note": "Chapter's quoted temperature ratio and unit inner emissivity.",
+      "diagnostics": {
+        "thermal_factor": 0.9999926414018796
+      }
+    },
+    {
+      "architecture": "B\u0103descu B and 2026 heat/PV update",
+      "source": "2006 chapter \u00a72; B\u0103descu 2026 \u00a7\u00a72\u20133",
+      "stated": "Power generation",
+      "status": "derived from symmetry",
+      "acceleration_m_s2": 0.0,
+      "note": "Zero directed thrust by spherical symmetry.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "B\u0103descu\u2013Cathcart Acta Galactic A/C",
+      "source": "Acta Astronautica 58:119\u2013129 (2006), abstract",
+      "stated": "Acceleration inputs UNVERIFIED for journal version",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "See same authors\u2019 independently recomputed chapter equations.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Caplan parabolic",
+      "source": "Caplan \u00a72 Eq. 1",
+      "stated": "~4e-13",
+      "status": "recomputed",
+      "acceleration_m_s2": 4.2810870308486365e-13,
+      "note": "Ideal reflectivity, published coefficient.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Svoronos\u2013Caplan parabolic correction",
+      "source": "2021 Comments, abstract",
+      "stated": "Prefactor 3/4 times reflectivity",
+      "status": "recomputed",
+      "acceleration_m_s2": 4.816222909704716e-13,
+      "note": "Ideal reflectivity.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "McInnes ring-supported disc",
+      "source": "McInnes 2026 \u00a7\u00a76.2, 7.1 and Appendix A",
+      "stated": "Loose source bound L/(3Mc)",
+      "status": "recomputed",
+      "acceleration_m_s2": 2.1405435154243183e-13,
+      "note": "Plane-mirror integral gives (1\u22123^(-3/2))L/(3Mc) at the stability boundary. The disc intercepts (1\u22121/\u221a3)/2 of sunlight. Planet illumination remains open.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Laser photon recoil / Shkadov hybrid",
+      "source": "Huang Eq. 3 as momentum scale; survey variant",
+      "stated": "No verified design figure",
+      "status": "derived ideal bound",
+      "acceleration_m_s2": 6.421630546272955e-13,
+      "note": "Per full Sun of perfectly directed light; shared photon budget.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Caplan natural He wind",
+      "source": "Caplan \u00a73.2",
+      "stated": "Order 1e-16",
+      "status": "recomputed",
+      "acceleration_m_s2": 6.030798024448649e-17,
+      "note": "",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Caplan electromagnetic wind acceleration",
+      "source": "Caplan \u00a73.2 pp. 18\u201319 (manuscript)",
+      "stated": "~7e-13",
+      "status": "recomputed",
+      "acceleration_m_s2": 7.784671944207214e-13,
+      "note": "Full luminosity into kinetic energy of the stated nascent wind throughput.",
+      "diagnostics": {
+        "gamma": 5.259224414573252
+      }
+    },
+    {
+      "architecture": "Caplan Eq. 7 all-exhaust",
+      "source": "Caplan \u00a73.2 Eq. 7 and n. 9",
+      "stated": "Order 1e-9",
+      "status": "recomputed",
+      "acceleration_m_s2": 1.2101998153685492e-09,
+      "note": "One Sun pays ideal lift only; separate fusion energy drives exhaust.",
+      "diagnostics": {
+        "lifted_kg_s": 2006699296614545.2
+      }
+    },
+    {
+      "architecture": "Caplan Fig. 3 with balanced H return (ideal)",
+      "source": "Caplan Fig. 3 \u00a7\u00a73.2\u20133.3; survey closure",
+      "stated": "Paper gives ~1e-4 c return",
+      "status": "recomputed",
+      "acceleration_m_s2": 2.302345250879354e-10,
+      "note": "One Sun pays ideal lift and return kinetic power; gravity and intake neglected in jet balance.",
+      "diagnostics": {
+        "balance_speed_km_s": 399.7232773333333,
+        "quoted_thrust_fraction": 0.07500000000000001,
+        "return_W_at_paper_example_flow": 5.991701191578782e+22,
+        "full_lift_return_power_fraction": 0.31409463340296956
+      }
+    },
+    {
+      "architecture": "Caplan Fig. 3 with simulated lift efficiency 3e-08",
+      "source": "Simulation \u00a72; survey closure",
+      "stated": "Quiet-Sun brackets and extreme all-corona ceiling",
+      "status": "recomputed",
+      "acceleration_m_s2": 9.076498529737735e-18,
+      "note": "Full luminosity available before lift losses, so gross upper screen.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Caplan Fig. 3 with simulated lift efficiency 6e-06",
+      "source": "Simulation \u00a72; survey closure",
+      "stated": "Quiet-Sun brackets and extreme all-corona ceiling",
+      "status": "recomputed",
+      "acceleration_m_s2": 1.8152963020038653e-15,
+      "note": "Full luminosity available before lift losses, so gross upper screen.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Caplan Fig. 3 with simulated lift efficiency 0.0024",
+      "source": "Simulation \u00a72; survey closure",
+      "stated": "Quiet-Sun brackets and extreme all-corona ceiling",
+      "status": "recomputed",
+      "acceleration_m_s2": 7.255729326668261e-13,
+      "note": "Full luminosity available before lift losses, so gross upper screen.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Project Shkadov S / R / R0",
+      "source": "HANDOFF and design case outputs",
+      "stated": "2.2475e-13 / 4.5173e-11 / 1.0002e-11",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "Project benchmarks entered as given.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Star Tug (published range)",
+      "source": "Svoronos 2020 abstract/preview; Vidal Table 1",
+      "stated": "7.2e-9\u20132.3e-6 (secondary, UNVERIFIED against full primary)",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "Missing case inputs; no verified mapping from preview to endpoints.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Star Tug orbital pulsing",
+      "source": "Svoronos 2020 introduction preview",
+      "stated": "No checked mean thrust",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "Requires phase duty, radial impulse and orbit reset.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Svoronos introduction gravity check",
+      "source": "Svoronos 2020 introduction preview",
+      "stated": "Nearly twice the pull for 1e-9 m/s\u00b2",
+      "status": "recomputed static pull",
+      "acceleration_m_s2": 1.8639528265590262e-09,
+      "note": "Illustrative static pull, not a powered Star Tug operating point.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Zwicky / Knill externally triggered stellar recoil",
+      "source": "B\u0103descu\u2013Cathcart chapter \u00a72; Knill original essay",
+      "stated": "Primary working point UNVERIFIED",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "Zwicky historical concept and Knill fictional scenario.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Criswell and ring-current star lifting",
+      "source": "Criswell 1985 bibliography; B\u0103descu\u2013Cathcart \u00a72",
+      "stated": "Primary thrust inputs UNVERIFIED",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "Extraction alone leaves axial momentum unspecified.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Matloff and Lazarus Stars",
+      "source": "Matloff \u00a7\u00a72\u20133; Scoggins & Kipping \u00a7\u00a72\u20133",
+      "stated": "Stellar mass removal / lifetime",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "Axial momentum unspecified.",
+      "diagnostics": {
+        "solar_binding_J_per_kg": 190761017680.0345
+      }
+    },
+    {
+      "architecture": "Fogg (Vidal\u2019s reconstruction)",
+      "source": "Vidal Table 1; Fogg primary UNVERIFIED",
+      "stated": "6e-11 and 20 km/s in Vidal",
+      "status": "recomputed",
+      "acceleration_m_s2": 5.968189351769998e-11,
+      "note": "Assumes solar escape speed as terminal directed speed, matching Vidal\u2019s convention.",
+      "diagnostics": {
+        "delta_v_km_s": 20.152565354753605
+      }
+    },
+    {
+      "architecture": "Vidal spider (continuous)",
+      "source": "Vidal \u00a73.1 Eqs. 1\u20132 and Table 1",
+      "stated": "3.4e-11",
+      "status": "recomputed",
+      "acceleration_m_s2": 3.373331075674692e-11,
+      "note": "Paper velocity convention; low-speed row needs finite terminal speed. Upper row uses paper\u2019s mass convention.",
+      "diagnostics": {
+        "delta_v_km_s": 11.39060290464715,
+        "escape_km_s": 753.6638794582105,
+        "lost_solar_masses": 0.032100000000000004
+      }
+    },
+    {
+      "architecture": "Vidal spider (10% duty)",
+      "source": "Vidal \u00a73.1 Eqs. 1\u20132 and Table 1",
+      "stated": "3.3e-12",
+      "status": "recomputed",
+      "acceleration_m_s2": 3.3504808530463064e-12,
+      "note": "Paper velocity convention; low-speed row needs finite terminal speed. Upper row uses paper\u2019s mass convention.",
+      "diagnostics": {
+        "delta_v_km_s": 1.131344539878607,
+        "escape_km_s": 753.6638794582105,
+        "lost_solar_masses": 0.0032100000000000006
+      }
+    },
+    {
+      "architecture": "Vidal spider (10% duty, relativistic exhaust)",
+      "source": "Vidal \u00a73.1 Eqs. 1\u20132 and Table 1",
+      "stated": "1e-9",
+      "status": "recomputed",
+      "acceleration_m_s2": 9.995658387583479e-10,
+      "note": "Paper velocity convention; low-speed row needs finite terminal speed. Upper row uses paper\u2019s mass convention.",
+      "diagnostics": {
+        "delta_v_km_s": 337.5197183712447,
+        "escape_km_s": 753.6638794582105,
+        "lost_solar_masses": 0.0032100000000000006
+      }
+    },
+    {
+      "architecture": "External stellar assist / solar exchange",
+      "source": "Vidal \u00a74; Hills 1984; Hansen\u2013Zuckerman; Fogg attribution",
+      "stated": "Geometry-dependent impulse",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "No common encounter geometry or sustained acceleration.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Korycansky Earth\u2013Jupiter via KBO",
+      "source": "Korycansky et al. \u00a72 and abstract",
+      "stated": "One Earth encounter per ~6000 yr for 1e22 g carrier",
+      "status": "derived from conservation",
+      "acceleration_m_s2": 0.0,
+      "note": "Isolated-system COM effect only. Individual bodies exchange orbital energy and momentum.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Korycansky Earth impulse equivalent",
+      "source": "Korycansky 2004 \u00a72, p. 117; 2001 \u00a72",
+      "stated": "Order 1e34 erg every 6000 years",
+      "status": "recomputed",
+      "acceleration_m_s2": 2.969064723556378e-14,
+      "note": "Equivalent tangential acceleration for circular Earth, averaged across discrete flybys.",
+      "diagnostics": {
+        "delta_v_m_s_per_pass": 0.005621793415206165
+      }
+    },
+    {
+      "architecture": "McInnes Earth sail",
+      "source": "McInnes 2002 abstract",
+      "stated": "Earth-sail COM acceleration, value UNVERIFIED",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "Solar-system COM recoil and Earth orbit modification are different observables.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Lu\u2013Love gravity tractor",
+      "source": "Lu & Love 2005, preprint p. 2",
+      "stated": "About 4.2e-3 m/s/yr scaled by (100 m/d)^2",
+      "status": "recomputed",
+      "acceleration_m_s2": 5.932711111111111e-11,
+      "note": "Asteroid acceleration only. Stellar application is the Star Tug.",
+      "diagnostics": {
+        "delta_v_m_s_per_year": 0.0018722212415999999
+      }
+    },
+    {
+      "architecture": "Kuiper belt as expendable reaction mass",
+      "source": "Pitjeva & Pitjev abstract; survey variant",
+      "stated": "No published whole-Sun acceleration located",
+      "status": "derived scenario",
+      "acceleration_m_s2": 1.1581056180325675e-15,
+      "note": "Illustrative 1 Myr spending the measured inventory at solar escape speed at infinity.",
+      "diagnostics": {
+        "belt_kg": 1.1765170699549016e+23,
+        "total_delta_v_m_s": 0.036547033851624555
+      }
+    },
+    {
+      "architecture": "Dyson-powered cold surface propellant",
+      "source": "Project A_speedlimit \u00a71; survey use",
+      "stated": "3.117e-10 times useful luminosity fraction",
+      "status": "derived ideal bound",
+      "acceleration_m_s2": 3.116780410428477e-10,
+      "note": "Ideal one-luminosity lift plus neutral cold terminal kinetic energy budget.",
+      "diagnostics": {
+        "escape_km_s": 617.6747002752088,
+        "ideal_mass_flow_kg_s": 1003349648307272.4
+      }
+    },
+    {
+      "architecture": "Hooper star harvesting (solar example)",
+      "source": "Hooper Eq. 2.3",
+      "stated": "~0.012c in 1 Gyr at perfect efficiency",
+      "status": "recomputed kinematic equivalent",
+      "acceleration_m_s2": 1.1045770705916493e-10,
+      "note": "Energy-only mean acceleration over paper interval, conditional on a momentum-export mechanism.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Lingam\u2013Loeb mass-energy to thrust",
+      "source": "Lingam & Loeb Eqs. 8\u201310",
+      "stated": "Speed envelope, depends on mass extraction duration and conversion",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "No single physical acceleration; useful relation for pure photons is a = \u00b5 q c / M.",
+      "diagnostics": {}
+    },
+    {
+      "architecture": "Huang Gaia search",
+      "source": "Huang et al. Eqs. 2\u20133, \u00a7\u00a7IV\u2013V",
+      "stated": "2.60e-4 threshold, not a propulsion claim",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "No acceleration calculated for a physical design.",
+      "diagnostics": {
+        "photon_equivalent_solar_luminosities": 404881592.18518287
+      }
+    },
+    {
+      "architecture": "Zuckerman / Hansen migration",
+      "source": "Zuckerman 1985, 2022; Hansen & Zuckerman 2021",
+      "stated": "Population or flight opportunity",
+      "status": "as stated, not recomputed",
+      "acceleration_m_s2": null,
+      "note": "No moving-star acceleration model.",
+      "diagnostics": {}
+    }
+  ]
+}

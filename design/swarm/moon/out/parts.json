@@ -1,0 +1,1158 @@
+{
+  "revision": "r2",
+  "parts": [
+    {
+      "assembly": "PV field",
+      "part": "Laminated cell wing",
+      "count": 20,
+      "dimensions_m": "5 x 3 x 0.013 folded ribs excluded",
+      "material_or_contents": "Si cells, coverglass, polyimide, Al traces",
+      "kg_each": 26.0,
+      "local_copy": "import",
+      "kg_total": 520.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Pantograph and battens",
+      "count": 20,
+      "dimensions_m": "5 x 3 deployed; 0.07 deep",
+      "material_or_contents": "6061 aluminium and CFRP",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 700.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Azimuth head and elevation yoke",
+      "count": 20,
+      "dimensions_m": "0.45 x 0.40 x 0.36",
+      "material_or_contents": "Ti shaft, steel bearing, motor, encoder",
+      "kg_each": 18.0,
+      "local_copy": "import",
+      "kg_total": 360.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Telescopic lattice mast",
+      "count": 20,
+      "dimensions_m": "6 high x 0.40 basal width",
+      "material_or_contents": "Al tube, steel pinned collars",
+      "kg_each": 48.0,
+      "local_copy": "import",
+      "kg_total": 960.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Anchor shoe blocks",
+      "count": 80,
+      "dimensions_m": "0.30 x 0.25 x 0.040 each",
+      "material_or_contents": "glass ceramic, drilled inserts carried by mast",
+      "kg_each": 7.5,
+      "local_copy": "glass",
+      "kg_total": 600.0
+    },
+    {
+      "assembly": "Storage",
+      "part": "Cell strings with pack monitoring",
+      "count": 9,
+      "dimensions_m": "1.60 x 0.88 x 0.82",
+      "material_or_contents": "Li-ion 140 kWh allocation, Cu and Al bus",
+      "kg_each": 900.0,
+      "local_copy": "import",
+      "kg_total": 8100.0
+    },
+    {
+      "assembly": "Storage",
+      "part": "Heated pack enclosure",
+      "count": 9,
+      "dimensions_m": "1.8 x 1.0 x 1.0",
+      "material_or_contents": "Al double skin, insulation, disconnect",
+      "kg_each": 150.0,
+      "local_copy": "import",
+      "kg_total": 1350.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Feeder reel",
+      "count": 4,
+      "dimensions_m": "0.9 diameter x 0.55; 250 m deployed",
+      "material_or_contents": "paired insulated Al conductor and abrasion jacket",
+      "kg_each": 170.0,
+      "local_copy": "import",
+      "kg_total": 680.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Converter and protection rack",
+      "count": 2,
+      "dimensions_m": "1.4 x 0.8 x 1.7",
+      "material_or_contents": "SiC, Al coldplate, Cu/Al bars",
+      "kg_each": 370.0,
+      "local_copy": "import",
+      "kg_total": 740.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Fiber and sensor reel",
+      "count": 2,
+      "dimensions_m": "0.65 diameter x 0.4; 400 m deployed",
+      "material_or_contents": "silica fiber, polymer, copper",
+      "kg_each": 68.0,
+      "local_copy": "import",
+      "kg_total": 136.0
+    },
+    {
+      "assembly": "Diggers",
+      "part": "Drums with teeth",
+      "count": 2,
+      "dimensions_m": "0.66 diameter x 0.64 each",
+      "material_or_contents": "Ti shell, hardfaced steel teeth",
+      "kg_each": 42.0,
+      "local_copy": "import",
+      "kg_total": 84.0
+    },
+    {
+      "assembly": "Diggers",
+      "part": "Arms and sealed drum drives",
+      "count": 2,
+      "dimensions_m": "0.85 x 0.2 x 0.24",
+      "material_or_contents": "Al box, steel gears and motors",
+      "kg_each": 37.0,
+      "local_copy": "import",
+      "kg_total": 74.0
+    },
+    {
+      "assembly": "Diggers",
+      "part": "Chassis with power and avionics",
+      "count": 1,
+      "dimensions_m": "2.2 x 1.55 x 0.52",
+      "material_or_contents": "Al, harness, Li-ion, cameras and controller",
+      "kg_each": 270.0,
+      "local_copy": "import",
+      "kg_total": 270.0
+    },
+    {
+      "assembly": "Diggers",
+      "part": "Wheel and drive",
+      "count": 4,
+      "dimensions_m": "0.55 diameter x 0.22",
+      "material_or_contents": "Ti mesh, steel hub and motor",
+      "kg_each": 23.0,
+      "local_copy": "import",
+      "kg_total": 92.0
+    },
+    {
+      "assembly": "Haulers",
+      "part": "Tipping body and lid",
+      "count": 1,
+      "dimensions_m": "1.5 x 1.15 x 0.55",
+      "material_or_contents": "Al alloy and replaceable liners",
+      "kg_each": 135.0,
+      "local_copy": "import",
+      "kg_total": 135.0
+    },
+    {
+      "assembly": "Haulers",
+      "part": "Chassis, pack and actuators",
+      "count": 1,
+      "dimensions_m": "2.7 x 1.8 x 0.65",
+      "material_or_contents": "Al frame, steel gearing and Li-ion cells",
+      "kg_each": 375.0,
+      "local_copy": "import",
+      "kg_total": 375.0
+    },
+    {
+      "assembly": "Haulers",
+      "part": "Wheel and motor",
+      "count": 4,
+      "dimensions_m": "0.68 diameter x 0.26",
+      "material_or_contents": "Ti mesh, Al rim, motor",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 140.0
+    },
+    {
+      "assembly": "Prep",
+      "part": "Screw feeder and airless transfer sleeve",
+      "count": 1,
+      "dimensions_m": "2.2 long x 0.35 diameter",
+      "material_or_contents": "stainless screw and Al housing",
+      "kg_each": 180.0,
+      "local_copy": "import",
+      "kg_total": 180.0
+    },
+    {
+      "assembly": "Prep",
+      "part": "Replaceable hopper tiles",
+      "count": 12,
+      "dimensions_m": "0.40 x 0.25 x 0.020",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 5.0,
+      "local_copy": "glass",
+      "kg_total": 60.0
+    },
+    {
+      "assembly": "Glass shop",
+      "part": "Casting dies",
+      "count": 2,
+      "dimensions_m": "0.65 x 0.55 x 0.15",
+      "material_or_contents": "steel backing and ceramic insert",
+      "kg_each": 55.0,
+      "local_copy": "import",
+      "kg_total": 110.0
+    },
+    {
+      "assembly": "Glass shop",
+      "part": "Kiln plinth blocks",
+      "count": 8,
+      "dimensions_m": "0.40 x 0.25 x 0.08",
+      "material_or_contents": "glass ceramic, outside insulated jacket",
+      "kg_each": 20.0,
+      "local_copy": "glass",
+      "kg_total": 160.0
+    },
+    {
+      "assembly": "Gas shop",
+      "part": "Oxygen buffer sphere",
+      "count": 1,
+      "dimensions_m": "1.65 max equipment envelope; 1.600 bore, 1.610 pressure shell OD",
+      "material_or_contents": "oxygen-clean Al alloy, valve, mounts",
+      "kg_each": 150.0,
+      "local_copy": "import",
+      "kg_total": 150.0
+    },
+    {
+      "assembly": "Machine shop",
+      "part": "Fixture ballast blanks",
+      "count": 4,
+      "dimensions_m": "0.23 x 0.20 x 0.06",
+      "material_or_contents": "encapsulated cast mixed alloy trimmed to mass",
+      "kg_each": 10.0,
+      "local_copy": "alloy",
+      "kg_total": 40.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Warm radiator tile and header",
+      "count": 4,
+      "dimensions_m": "2.5 x 4 x 0.08 one active face",
+      "material_or_contents": "Al faces and tube, high-emittance coating",
+      "kg_each": 90.0,
+      "local_copy": "import",
+      "kg_total": 360.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Cold radiator tile and header",
+      "count": 10,
+      "dimensions_m": "2.5 x 4 x 0.08 one active face",
+      "material_or_contents": "Al faces and tube, high-emittance coating",
+      "kg_each": 90.0,
+      "local_copy": "import",
+      "kg_total": 900.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Shade and strut set",
+      "count": 14,
+      "dimensions_m": "4.4 x 2.8 folded perimeter shade; 0.22 m lip all four edges",
+      "material_or_contents": "Al foil, glass fiber, Al",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 490.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Radiator foot tiles",
+      "count": 56,
+      "dimensions_m": "0.3 x 0.25 x 0.04",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 7.5,
+      "local_copy": "glass",
+      "kg_total": 420.0
+    },
+    {
+      "assembly": "Civils",
+      "part": "Service apron pavers",
+      "count": 24,
+      "dimensions_m": "0.4 x 0.25 x 0.05",
+      "material_or_contents": "sintered glass ceramic",
+      "kg_each": 12.5,
+      "local_copy": "glass",
+      "kg_total": 300.0
+    },
+    {
+      "assembly": "Communications",
+      "part": "Terminal and mast",
+      "count": 1,
+      "dimensions_m": "1.2 dish diameter; 4 mast height",
+      "material_or_contents": "Al dish, S/X band radio, clock, fiber gateway",
+      "kg_each": 215.0,
+      "local_copy": "import",
+      "kg_total": 215.0
+    },
+    {
+      "assembly": "Communications",
+      "part": "Local mesh node",
+      "count": 3,
+      "dimensions_m": "0.4 x 0.32 x 0.45",
+      "material_or_contents": "Al enclosure, antenna, battery",
+      "kg_each": 30.0,
+      "local_copy": "import",
+      "kg_total": 90.0
+    },
+    {
+      "assembly": "Freight handling",
+      "part": "Lidded export stillage",
+      "count": 2,
+      "dimensions_m": "1.4 x 1.1 x 1.1",
+      "material_or_contents": "Al honeycomb, glass cloth, padded nests",
+      "kg_each": 85.0,
+      "local_copy": "import",
+      "kg_total": 170.0
+    },
+    {
+      "assembly": "Civils",
+      "part": "Crane ground pads",
+      "count": 4,
+      "dimensions_m": "0.50 x 0.40 x 0.10",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 50.0,
+      "local_copy": "glass",
+      "kg_total": 200.0
+    },
+    {
+      "assembly": "Survey",
+      "part": "Manipulator service crawler",
+      "count": 1,
+      "dimensions_m": "2.5 x 1.6 x 1.3; 2 m arm",
+      "material_or_contents": "Al truss, gear motors, stereo head, drawbar",
+      "kg_each": 750.0,
+      "local_copy": "import",
+      "kg_total": 750.0
+    },
+    {
+      "assembly": "Survey",
+      "part": "Core and grade package",
+      "count": 1,
+      "dimensions_m": "0.8 x 0.6 x 1.1",
+      "material_or_contents": "steel drill and sampler, XRF, contamination blanks",
+      "kg_each": 320.0,
+      "local_copy": "import",
+      "kg_total": 320.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Foldout ramp and winch",
+      "count": 1,
+      "dimensions_m": "5.0 x 1.9 x 0.18 ramp; 2.4 m packed",
+      "material_or_contents": "Al honeycomb, cable, powered capstan, lander sockets",
+      "kg_each": 625.0,
+      "local_copy": "import",
+      "kg_total": 625.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Knockdown A-frame",
+      "count": 1,
+      "dimensions_m": "3.4 x 2.8 x 3.4; four ground shoes",
+      "material_or_contents": "Al tubular legs, steel winch, load cell",
+      "kg_each": 380.0,
+      "local_copy": "import",
+      "kg_total": 380.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Black-start station",
+      "count": 1,
+      "dimensions_m": "1.1 x 0.7 x 0.7",
+      "material_or_contents": "isolated 12 kWh Li-ion pack, auxiliary PV charge input, 48 V bus",
+      "kg_each": 120.0,
+      "local_copy": "import",
+      "kg_total": 120.0
+    },
+    {
+      "assembly": "Prep",
+      "part": "Sample crusher and screen",
+      "count": 1,
+      "dimensions_m": "1.4 x 1.1 x 1.4",
+      "material_or_contents": "steel jaws, ceramic screen, sealed Al hopper",
+      "kg_each": 370.0,
+      "local_copy": "import",
+      "kg_total": 370.0
+    },
+    {
+      "assembly": "Glass shop",
+      "part": "Batch glass kiln and press",
+      "count": 1,
+      "dimensions_m": "1.6 x 1.2 x 1.6; 0.30 m bore",
+      "material_or_contents": "refractory pot, Mo elements, steel die press, load cells",
+      "kg_each": 600.0,
+      "local_copy": "import",
+      "kg_total": 600.0
+    },
+    {
+      "assembly": "Glass shop",
+      "part": "Anneal and inspection bench",
+      "count": 1,
+      "dimensions_m": "1.7 x 0.8 x 1.2",
+      "material_or_contents": "steel frame, ceramic oven, polarimeter, gauges",
+      "kg_each": 280.0,
+      "local_copy": "import",
+      "kg_total": 280.0
+    },
+    {
+      "assembly": "MRE cells",
+      "part": "Twin test cartridge and furnace",
+      "count": 1,
+      "dimensions_m": "1.2 x 0.8 x 1.1; two 0.16 m bore pots",
+      "material_or_contents": "MgO liner, Mo plates, Ir faced anodes, ceramic spacers, Mo heater",
+      "kg_each": 325.0,
+      "local_copy": "import",
+      "kg_total": 325.0
+    },
+    {
+      "assembly": "MRE cells",
+      "part": "Isolated programmable supplies",
+      "count": 2,
+      "dimensions_m": "0.5 x 0.45 x 0.36; 0-10 V, 50 A",
+      "material_or_contents": "SiC, laminated Cu bus and floating measurement leads",
+      "kg_each": 38.0,
+      "local_copy": "import",
+      "kg_total": 76.0
+    },
+    {
+      "assembly": "Gas shop",
+      "part": "Gas cleanup and metering skid",
+      "count": 1,
+      "dimensions_m": "1.0 x 0.65 x 1.1",
+      "material_or_contents": "oxygen-clean steel trap, oil-free compressor, analyzer, valves",
+      "kg_each": 170.0,
+      "local_copy": "import",
+      "kg_total": 170.0
+    },
+    {
+      "assembly": "Machine shop",
+      "part": "Repair fixture and grinding bench",
+      "count": 1,
+      "dimensions_m": "1.7 x 1.0 x 1.4",
+      "material_or_contents": "diamond cutter, steel frame, clamp and gauge blocks",
+      "kg_each": 495.0,
+      "local_copy": "import",
+      "kg_total": 495.0
+    },
+    {
+      "assembly": "Assay and fab",
+      "part": "Sealed coupon deposition bench",
+      "count": 1,
+      "dimensions_m": "1.6 x 1.1 x 1.5; one 0.25 m2 carrier",
+      "material_or_contents": "steel lock, Si source, masks, dry pumps, thermal stage",
+      "kg_each": 540.0,
+      "local_copy": "import",
+      "kg_total": 540.0
+    },
+    {
+      "assembly": "Assay and fab",
+      "part": "Wired assay and inspection drawer",
+      "count": 1,
+      "dimensions_m": "1.4 x 0.8 x 1.5; 8 kW DC receptacle",
+      "material_or_contents": "XRF, optical microscopy, IV, mass spectrometer, computer, cold plate",
+      "kg_each": 410.0,
+      "local_copy": "import",
+      "kg_total": 410.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Loop pump and drainback package",
+      "count": 2,
+      "dimensions_m": "1.1 x 0.7 x 1.0; two pumps per package",
+      "material_or_contents": "metal pump, exchanger, drainback tank, glycol or silicone oil",
+      "kg_each": 165.0,
+      "local_copy": "import",
+      "kg_total": 330.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Twin tube branch kit",
+      "count": 4,
+      "dimensions_m": "35 m supply/return x 0.04 jacket",
+      "material_or_contents": "Al pipe, flexible steel joints, insulation and coolant",
+      "kg_each": 65.0,
+      "local_copy": "import",
+      "kg_total": 260.0
+    },
+    {
+      "assembly": "Civils",
+      "part": "Portable service canopy",
+      "count": 1,
+      "dimensions_m": "4.2 x 3.2 x 2.6",
+      "material_or_contents": "Al truss, dust shutters and foil skins",
+      "kg_each": 320.0,
+      "local_copy": "import",
+      "kg_total": 320.0
+    },
+    {
+      "assembly": "Freight handling",
+      "part": "Receipt scale and rack",
+      "count": 1,
+      "dimensions_m": "1.5 x 1.1 x 0.8",
+      "material_or_contents": "Al rack, load cells, QR tag reader and clamp",
+      "kg_each": 105.0,
+      "local_copy": "import",
+      "kg_total": 105.0
+    },
+    {
+      "assembly": "Maintenance",
+      "part": "Hot cartridge and electrode pack",
+      "count": 4,
+      "dimensions_m": "0.32 x 0.24 x 0.30",
+      "material_or_contents": "MgO, Mo, Ir-facing, oxygen-compatible seals",
+      "kg_each": 25.0,
+      "local_copy": "import",
+      "kg_total": 100.0
+    },
+    {
+      "assembly": "Maintenance",
+      "part": "Spares, targets and fluids lockers",
+      "count": 4,
+      "dimensions_m": "0.85 x 0.65 x 0.75",
+      "material_or_contents": "drives, pump, contact parts, Si, seals, wash water and standards",
+      "kg_each": 160.0,
+      "local_copy": "import",
+      "kg_total": 640.0
+    }
+  ],
+  "seed_total_kg": 26377.0,
+  "landed_budget_kg": 28000,
+  "mass_margin_kg": 1623.0,
+  "prospector_parts": [
+    {
+      "assembly": "PV field",
+      "part": "Laminated cell wing",
+      "count": 8,
+      "dimensions_m": "5 x 3 x 0.013 folded ribs excluded",
+      "material_or_contents": "Si cells, coverglass, polyimide, Al traces",
+      "kg_each": 26.0,
+      "local_copy": "import",
+      "kg_total": 208.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Pantograph and battens",
+      "count": 8,
+      "dimensions_m": "5 x 3 deployed; 0.07 deep",
+      "material_or_contents": "6061 aluminium and CFRP",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 280.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Azimuth head and elevation yoke",
+      "count": 8,
+      "dimensions_m": "0.45 x 0.40 x 0.36",
+      "material_or_contents": "Ti shaft, steel bearing, motor, encoder",
+      "kg_each": 18.0,
+      "local_copy": "import",
+      "kg_total": 144.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Telescopic lattice mast",
+      "count": 8,
+      "dimensions_m": "6 high x 0.40 basal width",
+      "material_or_contents": "Al tube, steel pinned collars",
+      "kg_each": 48.0,
+      "local_copy": "import",
+      "kg_total": 384.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Anchor shoe blocks",
+      "count": 32,
+      "dimensions_m": "0.30 x 0.25 x 0.040 each",
+      "material_or_contents": "glass ceramic, drilled inserts carried by mast",
+      "kg_each": 7.5,
+      "local_copy": "glass",
+      "kg_total": 240.0
+    },
+    {
+      "assembly": "Storage",
+      "part": "Cell strings with pack monitoring",
+      "count": 7,
+      "dimensions_m": "1.60 x 0.88 x 0.82",
+      "material_or_contents": "Li-ion 140 kWh allocation, Cu and Al bus",
+      "kg_each": 900.0,
+      "local_copy": "import",
+      "kg_total": 6300.0
+    },
+    {
+      "assembly": "Storage",
+      "part": "Heated pack enclosure",
+      "count": 7,
+      "dimensions_m": "1.8 x 1.0 x 1.0",
+      "material_or_contents": "Al double skin, insulation, disconnect",
+      "kg_each": 150.0,
+      "local_copy": "import",
+      "kg_total": 1050.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Feeder reel",
+      "count": 2,
+      "dimensions_m": "0.9 diameter x 0.55; 250 m deployed",
+      "material_or_contents": "paired insulated Al conductor and abrasion jacket",
+      "kg_each": 170.0,
+      "local_copy": "import",
+      "kg_total": 340.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Converter and protection rack",
+      "count": 1,
+      "dimensions_m": "1.4 x 0.8 x 1.7",
+      "material_or_contents": "SiC, Al coldplate, Cu/Al bars",
+      "kg_each": 370.0,
+      "local_copy": "import",
+      "kg_total": 370.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Fiber and sensor reel",
+      "count": 1,
+      "dimensions_m": "0.65 diameter x 0.4; 400 m deployed",
+      "material_or_contents": "silica fiber, polymer, copper",
+      "kg_each": 68.0,
+      "local_copy": "import",
+      "kg_total": 68.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Cold radiator tile and header",
+      "count": 8,
+      "dimensions_m": "2.5 x 4 x 0.08 one active face",
+      "material_or_contents": "Al faces and tube, high-emittance coating",
+      "kg_each": 90.0,
+      "local_copy": "import",
+      "kg_total": 720.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Shade and strut set",
+      "count": 8,
+      "dimensions_m": "4.4 x 2.8 folded perimeter shade; 0.22 m lip all four edges",
+      "material_or_contents": "Al foil, glass fiber, Al",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 280.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Radiator foot tiles",
+      "count": 32,
+      "dimensions_m": "0.3 x 0.25 x 0.04",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 7.5,
+      "local_copy": "glass",
+      "kg_total": 240.0
+    },
+    {
+      "assembly": "Communications",
+      "part": "Terminal and mast",
+      "count": 1,
+      "dimensions_m": "1.2 dish diameter; 4 mast height",
+      "material_or_contents": "Al dish, S/X band radio, clock, fiber gateway",
+      "kg_each": 215.0,
+      "local_copy": "import",
+      "kg_total": 215.0
+    },
+    {
+      "assembly": "Communications",
+      "part": "Local mesh node",
+      "count": 2,
+      "dimensions_m": "0.4 x 0.32 x 0.45",
+      "material_or_contents": "Al enclosure, antenna, battery",
+      "kg_each": 30.0,
+      "local_copy": "import",
+      "kg_total": 60.0
+    },
+    {
+      "assembly": "Civils",
+      "part": "Crane ground pads",
+      "count": 4,
+      "dimensions_m": "0.50 x 0.40 x 0.10",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 50.0,
+      "local_copy": "glass",
+      "kg_total": 200.0
+    },
+    {
+      "assembly": "Survey",
+      "part": "Manipulator service crawler",
+      "count": 1,
+      "dimensions_m": "2.5 x 1.6 x 1.3; 2 m arm",
+      "material_or_contents": "Al truss, gear motors, stereo head, drawbar",
+      "kg_each": 750.0,
+      "local_copy": "import",
+      "kg_total": 750.0
+    },
+    {
+      "assembly": "Survey",
+      "part": "Core and grade package",
+      "count": 1,
+      "dimensions_m": "0.8 x 0.6 x 1.1",
+      "material_or_contents": "steel drill and sampler, XRF, contamination blanks",
+      "kg_each": 320.0,
+      "local_copy": "import",
+      "kg_total": 320.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Foldout ramp and winch",
+      "count": 1,
+      "dimensions_m": "5.0 x 1.9 x 0.18 ramp; 2.4 m packed",
+      "material_or_contents": "Al honeycomb, cable, powered capstan, lander sockets",
+      "kg_each": 625.0,
+      "local_copy": "import",
+      "kg_total": 625.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Knockdown A-frame",
+      "count": 1,
+      "dimensions_m": "3.4 x 2.8 x 3.4; four ground shoes",
+      "material_or_contents": "Al tubular legs, steel winch, load cell",
+      "kg_each": 380.0,
+      "local_copy": "import",
+      "kg_total": 380.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Black-start station",
+      "count": 1,
+      "dimensions_m": "1.1 x 0.7 x 0.7",
+      "material_or_contents": "isolated 12 kWh Li-ion pack, auxiliary PV charge input, 48 V bus",
+      "kg_each": 120.0,
+      "local_copy": "import",
+      "kg_total": 120.0
+    },
+    {
+      "assembly": "Assay and fab",
+      "part": "Wired assay and inspection drawer",
+      "count": 1,
+      "dimensions_m": "1.4 x 0.8 x 1.5; 8 kW DC receptacle",
+      "material_or_contents": "XRF, optical microscopy, IV, mass spectrometer, computer, cold plate",
+      "kg_each": 410.0,
+      "local_copy": "import",
+      "kg_total": 410.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Loop pump and drainback package",
+      "count": 1,
+      "dimensions_m": "1.1 x 0.7 x 1.0; two pumps per package",
+      "material_or_contents": "metal pump, exchanger, drainback tank, glycol or silicone oil",
+      "kg_each": 165.0,
+      "local_copy": "import",
+      "kg_total": 165.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Twin tube branch kit",
+      "count": 2,
+      "dimensions_m": "35 m supply/return x 0.04 jacket",
+      "material_or_contents": "Al pipe, flexible steel joints, insulation and coolant",
+      "kg_each": 65.0,
+      "local_copy": "import",
+      "kg_total": 130.0
+    },
+    {
+      "assembly": "Maintenance",
+      "part": "Spares, targets and fluids lockers",
+      "count": 1,
+      "dimensions_m": "0.85 x 0.65 x 0.75",
+      "material_or_contents": "drives, pump, contact parts, Si, seals, wash water and standards",
+      "kg_each": 160.0,
+      "local_copy": "import",
+      "kg_total": 160.0
+    }
+  ],
+  "retired_light_prospector_parts": [
+    {
+      "assembly": "PV field",
+      "part": "Laminated cell wing",
+      "count": 8,
+      "dimensions_m": "5 x 3 x 0.013 folded ribs excluded",
+      "material_or_contents": "Si cells, coverglass, polyimide, Al traces",
+      "kg_each": 26.0,
+      "local_copy": "import",
+      "kg_total": 208.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Pantograph and battens",
+      "count": 8,
+      "dimensions_m": "5 x 3 deployed; 0.07 deep",
+      "material_or_contents": "6061 aluminium and CFRP",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 280.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Azimuth head and elevation yoke",
+      "count": 8,
+      "dimensions_m": "0.45 x 0.40 x 0.36",
+      "material_or_contents": "Ti shaft, steel bearing, motor, encoder",
+      "kg_each": 18.0,
+      "local_copy": "import",
+      "kg_total": 144.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Telescopic lattice mast",
+      "count": 8,
+      "dimensions_m": "6 high x 0.40 basal width",
+      "material_or_contents": "Al tube, steel pinned collars",
+      "kg_each": 48.0,
+      "local_copy": "import",
+      "kg_total": 384.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Anchor shoe blocks",
+      "count": 32,
+      "dimensions_m": "0.30 x 0.25 x 0.040 each",
+      "material_or_contents": "glass ceramic, drilled inserts carried by mast",
+      "kg_each": 7.5,
+      "local_copy": "glass",
+      "kg_total": 240.0
+    },
+    {
+      "assembly": "Storage",
+      "part": "Cell strings with pack monitoring",
+      "count": 4,
+      "dimensions_m": "1.60 x 0.88 x 0.82",
+      "material_or_contents": "Li-ion 140 kWh allocation, Cu and Al bus",
+      "kg_each": 900.0,
+      "local_copy": "import",
+      "kg_total": 3600.0
+    },
+    {
+      "assembly": "Storage",
+      "part": "Heated pack enclosure",
+      "count": 4,
+      "dimensions_m": "1.8 x 1.0 x 1.0",
+      "material_or_contents": "Al double skin, insulation, disconnect",
+      "kg_each": 150.0,
+      "local_copy": "import",
+      "kg_total": 600.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Feeder reel",
+      "count": 2,
+      "dimensions_m": "0.9 diameter x 0.55; 250 m deployed",
+      "material_or_contents": "paired insulated Al conductor and abrasion jacket",
+      "kg_each": 170.0,
+      "local_copy": "import",
+      "kg_total": 340.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Converter and protection rack",
+      "count": 1,
+      "dimensions_m": "1.4 x 0.8 x 1.7",
+      "material_or_contents": "SiC, Al coldplate, Cu/Al bars",
+      "kg_each": 370.0,
+      "local_copy": "import",
+      "kg_total": 370.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Fiber and sensor reel",
+      "count": 1,
+      "dimensions_m": "0.65 diameter x 0.4; 400 m deployed",
+      "material_or_contents": "silica fiber, polymer, copper",
+      "kg_each": 68.0,
+      "local_copy": "import",
+      "kg_total": 68.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Cold radiator tile and header",
+      "count": 8,
+      "dimensions_m": "2.5 x 4 x 0.08 one active face",
+      "material_or_contents": "Al faces and tube, high-emittance coating",
+      "kg_each": 90.0,
+      "local_copy": "import",
+      "kg_total": 720.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Shade and strut set",
+      "count": 8,
+      "dimensions_m": "4.4 x 2.8 folded perimeter shade; 0.22 m lip all four edges",
+      "material_or_contents": "Al foil, glass fiber, Al",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 280.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Radiator foot tiles",
+      "count": 32,
+      "dimensions_m": "0.3 x 0.25 x 0.04",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 7.5,
+      "local_copy": "glass",
+      "kg_total": 240.0
+    },
+    {
+      "assembly": "Communications",
+      "part": "Terminal and mast",
+      "count": 1,
+      "dimensions_m": "1.2 dish diameter; 4 mast height",
+      "material_or_contents": "Al dish, S/X band radio, clock, fiber gateway",
+      "kg_each": 215.0,
+      "local_copy": "import",
+      "kg_total": 215.0
+    },
+    {
+      "assembly": "Communications",
+      "part": "Local mesh node",
+      "count": 2,
+      "dimensions_m": "0.4 x 0.32 x 0.45",
+      "material_or_contents": "Al enclosure, antenna, battery",
+      "kg_each": 30.0,
+      "local_copy": "import",
+      "kg_total": 60.0
+    },
+    {
+      "assembly": "Civils",
+      "part": "Crane ground pads",
+      "count": 4,
+      "dimensions_m": "0.50 x 0.40 x 0.10",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 50.0,
+      "local_copy": "glass",
+      "kg_total": 200.0
+    },
+    {
+      "assembly": "Survey",
+      "part": "Manipulator service crawler",
+      "count": 1,
+      "dimensions_m": "2.5 x 1.6 x 1.3; 2 m arm",
+      "material_or_contents": "Al truss, gear motors, stereo head, drawbar",
+      "kg_each": 750.0,
+      "local_copy": "import",
+      "kg_total": 750.0
+    },
+    {
+      "assembly": "Survey",
+      "part": "Core and grade package",
+      "count": 1,
+      "dimensions_m": "0.8 x 0.6 x 1.1",
+      "material_or_contents": "steel drill and sampler, XRF, contamination blanks",
+      "kg_each": 320.0,
+      "local_copy": "import",
+      "kg_total": 320.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Foldout ramp and winch",
+      "count": 1,
+      "dimensions_m": "5.0 x 1.9 x 0.18 ramp; 2.4 m packed",
+      "material_or_contents": "Al honeycomb, cable, powered capstan, lander sockets",
+      "kg_each": 625.0,
+      "local_copy": "import",
+      "kg_total": 625.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Knockdown A-frame",
+      "count": 1,
+      "dimensions_m": "3.4 x 2.8 x 3.4; four ground shoes",
+      "material_or_contents": "Al tubular legs, steel winch, load cell",
+      "kg_each": 380.0,
+      "local_copy": "import",
+      "kg_total": 380.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Black-start station",
+      "count": 1,
+      "dimensions_m": "1.1 x 0.7 x 0.7",
+      "material_or_contents": "isolated 12 kWh Li-ion pack, auxiliary PV charge input, 48 V bus",
+      "kg_each": 120.0,
+      "local_copy": "import",
+      "kg_total": 120.0
+    },
+    {
+      "assembly": "Assay and fab",
+      "part": "Wired assay and inspection drawer",
+      "count": 1,
+      "dimensions_m": "1.4 x 0.8 x 1.5; 8 kW DC receptacle",
+      "material_or_contents": "XRF, optical microscopy, IV, mass spectrometer, computer, cold plate",
+      "kg_each": 410.0,
+      "local_copy": "import",
+      "kg_total": 410.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Loop pump and drainback package",
+      "count": 1,
+      "dimensions_m": "1.1 x 0.7 x 1.0; two pumps per package",
+      "material_or_contents": "metal pump, exchanger, drainback tank, glycol or silicone oil",
+      "kg_each": 165.0,
+      "local_copy": "import",
+      "kg_total": 165.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Twin tube branch kit",
+      "count": 2,
+      "dimensions_m": "35 m supply/return x 0.04 jacket",
+      "material_or_contents": "Al pipe, flexible steel joints, insulation and coolant",
+      "kg_each": 65.0,
+      "local_copy": "import",
+      "kg_total": 130.0
+    },
+    {
+      "assembly": "Maintenance",
+      "part": "Spares, targets and fluids lockers",
+      "count": 1,
+      "dimensions_m": "0.85 x 0.65 x 0.75",
+      "material_or_contents": "drives, pump, contact parts, Si, seals, wash water and standards",
+      "kg_each": 160.0,
+      "local_copy": "import",
+      "kg_total": 160.0
+    }
+  ],
+  "reference_source": "calcs/r1_parts.tsv",
+  "replacement_service_lives_yr": {
+    "Cell strings with pack monitoring": 8,
+    "Azimuth head and elevation yoke": 10,
+    "Converter and protection rack": 10,
+    "Drums with teeth": 5,
+    "Arms and sealed drum drives": 8,
+    "Wheel and drive": 8,
+    "Wheel and motor": 8,
+    "Loop pump and drainback package": 7,
+    "Wired assay and inspection drawer": 10,
+    "Sealed coupon deposition bench": 8,
+    "Batch glass kiln and press": 10,
+    "Repair fixture and grinding bench": 10,
+    "Laminated cell wing": 15,
+    "Isolated programmable supplies": 12,
+    "Gas cleanup and metering skid": 8,
+    "Pump and heat exchanger rack": 7,
+    "Hot cartridge with electrode shoe": 2,
+    "Deposition and activation cluster": 8,
+    "Metrology and electrical test racks": 10,
+    "Melt and press furnace": 10,
+    "Spare pump, heater and coating replacements": 7,
+    "Replacement hot cartridges and seals": 4,
+    "Service rovers": 10
+  },
+  "replacement_manifest_by_operating_year": [
+    {},
+    {},
+    {},
+    {},
+    {
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Drums with teeth": 84.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Loop pump and drainback package": 330.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Cell strings with pack monitoring": 8100.0,
+      "Arms and sealed drum drives": 74.0,
+      "Wheel and drive": 92.0,
+      "Wheel and motor": 140.0,
+      "Gas cleanup and metering skid": 170.0,
+      "Sealed coupon deposition bench": 540.0
+    },
+    {
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Azimuth head and elevation yoke": 360.0,
+      "Converter and protection rack": 740.0,
+      "Drums with teeth": 84.0,
+      "Batch glass kiln and press": 600.0,
+      "Repair fixture and grinding bench": 495.0,
+      "Wired assay and inspection drawer": 410.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Isolated programmable supplies": 76.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {},
+    {
+      "Loop pump and drainback package": 330.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Laminated cell wing": 520.0,
+      "Drums with teeth": 84.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Cell strings with pack monitoring": 8100.0,
+      "Arms and sealed drum drives": 74.0,
+      "Wheel and drive": 92.0,
+      "Wheel and motor": 140.0,
+      "Gas cleanup and metering skid": 170.0,
+      "Sealed coupon deposition bench": 540.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Hot cartridge and electrode pack": 50
+    },
+    {},
+    {
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Azimuth head and elevation yoke": 360.0,
+      "Converter and protection rack": 740.0,
+      "Drums with teeth": 84.0,
+      "Batch glass kiln and press": 600.0,
+      "Repair fixture and grinding bench": 495.0,
+      "Wired assay and inspection drawer": 410.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Loop pump and drainback package": 330.0,
+      "Hot cartridge and electrode pack": 50
+    },
+    {
+      "Hot cartridge and electrode pack": 50
+    },
+    {},
+    {
+      "Cell strings with pack monitoring": 8100.0,
+      "Arms and sealed drum drives": 74.0,
+      "Wheel and drive": 92.0,
+      "Wheel and motor": 140.0,
+      "Isolated programmable supplies": 76.0,
+      "Gas cleanup and metering skid": 170.0,
+      "Sealed coupon deposition bench": 540.0,
+      "Hot cartridge and electrode pack": 50
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+**Round 3 removes xenon from the 0.65 AU industrial generator.** Eight steerable vanes handle routine corrections. Two solid-magnesium thrusters cover planetary encounters, acquisition and retirement. The Earth pilot retains its verified Round 2 configuration.
+
+The [industrial generator interface](/workspace/dyson-swarm/design/swarm/collector/out/industrial_generator.json), [control trades](/workspace/dyson-swarm/design/swarm/collector/out/industrial_control.json), [localization BOM](/workspace/dyson-swarm/design/swarm/collector/out/industrial_localization.json) and [marked CAD changes](/workspace/dyson-swarm/design/swarm/collector/notes/cad_spec.md) are published. All nine model checks passed, and the outputs and notes reproduced byte-for-byte.
+
+- **Standard article:** 961.12 kg, including 60 kg Mg and zero Xe. It retains the 100 kW clear-sun compute load.
+- **Solar control:** The 72 m² vanes meet the entire correction on 81.4% of nominal samples. The worst 20-year interval still needs 52.30 m/s from Mg.
+- **Maneuver margin:** The standard article provides 258.1 m/s against a 220.9 m/s budget. Persistent 10% shading exhausts that margin, limiting the design to sparse, cap-off service.
+- **Energy:** The degraded-case allowance for station-keeping thrust, hot standby and vane drives totals 40.77 MWh over 20 years.
+- **Earth imports:** Current flight-grade sourcing still requires 597.63 kg per generator. The heavier 1,368.67 kg reference uses local silicon cells, structural metal, glass, Mg and electronics packaging to reduce Earth purchases to **47.58 kg**, or **96.52% Mercury-made by installed mass**.
+- **Swarm scale:** At \(10^{-6}L_\odot\), the old 3,629-Earth-atmosphere xenon requirement falls to zero. The localized reference still needs approximately \(1.33\times10^{16}\) kg of Mg and \(9.87\times10^{15}\) kg of Earth components for first fill.
+- **Open qualification:** The gas-free Mg neutralizer, repeated hot starts, plume deposition and Mercury flight-grade manufacturing yields remain unproven. No depot refills or commissioned growth are credited.

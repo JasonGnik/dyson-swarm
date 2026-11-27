@@ -1,0 +1,18 @@
+RUN S - CAPLAN ENGINE STATION (you own files: station_detail.py, station_v3.py, station_blender.py, station_*.png/glb/step/stl under renders/ and exports/. Another Codex run is building the mirror in parallel in the same folder - don't touch mirror_* files).
+
+Build a detailed parametric assembly of the km-scale engine station (envelopes from cad.engine_station in params.yaml: collector 24/20 km dia x 3 km, separator 12x7 km, core 16x12 km, nozzle 8->18 km x 13 km, return accelerator 5/3 km x 10 km, radiators 12x9 km, axial span ~44 km; Sun at -X, H return jet -X, He exhaust +X - keep these directions) with real subcomponents:
+- Magnetic intake funnel: conical/parabolic funnel framed by a superconducting coil array (many discrete ring coils of decreasing diameter, each with cryostat jacket and coil-case), held by a space-frame support truss (lattice members, nodes), plus plasma-facing liner segments/petals.
+- H/He separator: 2-3 stages (e.g. mass-dependent magnetic/centrifugal separator drums) with coil rings, ducting splitting H stream (to return) and He stream (to core), plumbing manifolds.
+- Fusion core: toroidal or linear (mirror/FRC) chamber with visible coil windings (poloidal/toroidal field coil sets), blanket modules, ports, injectors, central solenoid if tokamak-like. Make it look like a real reactor at huge scale.
+- Magnetic nozzle: diverging field-coil hoops along a skeletal nozzle structure (ribs + longerons), with throat coil stack; plume shown as faint glowing volumetric/emissive cone in renders (+X).
+- H return accelerator: segmented linear accelerator (repeating drift-tube / coil segments with RF/power modules), ending in a beam emitter pointing -X (faint beam glow toward Sun).
+- Radiator panel arrays: multiple wings of panels with heat-pipe headers/manifolds and visible heat-pipe ribbing, coolant loop trunk lines to core, hinges/booms. Label "representative radiators - required area 1.6e21 m^2 is ~3.6% of a sphere at 0.4 AU, not drawable".
+- Docking/maintenance ports (a few berths with small ship-scale hardware and a callout noting their tiny scale), habitat/control module, power conditioning modules, cryoplant.
+- Structural spine truss tying everything along the axis (triangular/box lattice), with cross-bracing.
+Renders (1920px wide, renders/):
+ 1. station_hero.png - 3/4 view, dramatic lighting (Sun direction from -X, bright), plume glow, callouts for every major subsystem, km scale bar.
+ 2. station_side.png - clean orthographic-ish side elevation with dimensioned callouts (km) - engineering-drawing feel.
+ 3. station_core_detail.png - close-up of fusion core + separator coils.
+ 4. station_intake_detail.png - intake funnel coil array + truss close-up.
+ 5. station_exploded.png - axially exploded assembly with callouts.
+Exports: station_v3.step (assembly, named parts; truss can be simplified to member solids), station_v3.stl, station_v3.glb, station_v3_bom.json (parts, counts, envelopes; masses only where tied to engine.hardware_mass_kg, else marked illustrative).

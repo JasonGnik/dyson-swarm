@@ -1,0 +1,43 @@
+# Geometry and environment from design/params.yaml. All manufacturing and service inputs are assumptions.
+radius_AU: 0.688
+rim_deg: 75
+mission_rim_deg: 34.25
+legacy_mission_rim_deg: 35.102711953678714
+selected_rim_bias_deg: 0.020
+selected_pair_deg: 1.0
+meridional_vane_fraction: 0.05
+rings: 64
+panel_m: 1000
+pitch_m: 1100
+aperture: 0.9877039239531078   # CAD film + neutral vane as physical area / footprint; remainder treated as holes
+vane_footprint_fraction: 0.10
+vane_stop_deg: 5
+slope_per_axis_mrad: 2
+jitter_per_axis_mrad: 0.1
+limit_K: 400
+reserve_required: 0.5
+reflectance_fresh: 0.90
+reflectance_aged: 0.87
+emissivity:
+  audit: [0.225, 0.225]
+  protected: [0.03, 0.42]
+service:
+  dry_kg: 1285
+  radial_headroom: 0.02
+  skin_years: 5
+  structure_years: 50
+  aluminum_nm: 50
+  aluminum_density_kg_m3: 2700
+  dielectric_kg_m2: 3.0e-5
+  panel_recovery: 0.999
+  skin_recovery: 0.9999
+  robot_kg: 100
+  robot_years: 10
+  robot_width_m: 10
+  robot_speed_m_s: 0.1
+  robot_duty: 0.70
+  availability: 0.95
+  ore_product_fraction: 0.1
+  loss_target_nm_yr: 0.010
+  horizon_yr: 10000000
+  throughput_kg_s: 1.0e+11

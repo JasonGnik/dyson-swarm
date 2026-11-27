@@ -1,0 +1,320 @@
+{
+  "inputs": {
+    "element_side_m": 1000,
+    "areal_density_kg_m2": 0.006,
+    "pitch_m": 1600.0,
+    "reflectivity": 0.9,
+    "optically_active_fraction": 0.9,
+    "beta_full_aperture": 0.24245552141342824,
+    "beta_design_setpoint": 0.2182099692720854,
+    "one_axis_slot_sigma_m": 5.0,
+    "interval_s": 60,
+    "between_sample_bridge_m": 5,
+    "close_distance_m": 1414.213562373095,
+    "planet_data_sources": [
+      "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "https://ssd.jpl.nasa.gov/astro_par.html"
+    ]
+  },
+  "organised": {
+    "bands": [
+      {
+        "bounds_AU": [
+          0.23,
+          0.3
+        ],
+        "rings": 6544906,
+        "elements": 1018907071457608,
+        "isolated_unique_fraction": 0.04563170572481368
+      },
+      {
+        "bounds_AU": [
+          0.48,
+          0.68
+        ],
+        "rings": 18699733,
+        "elements": 6371602777675627,
+        "isolated_unique_fraction": 0.05938915888736703
+      }
+    ],
+    "rings": 25244639,
+    "elements": 7390509849133235,
+    "summed_aperture_fraction": 0.10793141286070364,
+    "unique_intercept_fraction": 0.10231083599058817,
+    "isolated_aperture_lost_to_incident_shadows_fraction": 0.05207544978003198,
+    "outermost_radial_path_blocking_fraction": 0.10231083599058817,
+    "retrace_additional_return_loss_fraction": 0.0,
+    "independent_return_blocking_given_illumination_fraction": 0.051155415576422225,
+    "independent_return_delivered_fraction_before_reflectivity": 0.09707708265751845,
+    "log10_probability_intercept_below_10pct_upper": -8625.055166113529,
+    "mass_kg": 4.434305909479942e+19,
+    "mass_in_mercury_masses": 0.0001343281303044422,
+    "nominal_geometric_crossings": 0,
+    "nominal_log10_close_pair_intervals_per_element_year_upper": -44.061409002026664,
+    "fast_recovery_log10_close_pair_intervals_per_element_year_upper": -26.750792634495923
+  },
+  "narrow_annulus": {
+    "bands": [
+      {
+        "bounds_AU": [
+          0.396,
+          0.404
+        ],
+        "rings": 747989,
+        "elements": 175768277702021,
+        "isolated_unique_fraction": 0.003509567570786824
+      }
+    ],
+    "rings": 747989,
+    "elements": 175768277702021,
+    "summed_aperture_fraction": 0.00351574054201547,
+    "unique_intercept_fraction": 0.003509567570786824,
+    "isolated_aperture_lost_to_incident_shadows_fraction": 0.0017558096665197809,
+    "outermost_radial_path_blocking_fraction": 0.003509567570786824,
+    "retrace_additional_return_loss_fraction": 0.0,
+    "independent_return_blocking_given_illumination_fraction": 0.001754781439283315,
+    "independent_return_delivered_fraction_before_reflectivity": 0.0035034090467536967,
+    "log10_probability_intercept_below_10pct_upper": -0.0
+  },
+  "one_day_edge_on_at_0p4_AU_full_aperture": {
+    "semimajor_shift_m": 21487111.718886327,
+    "inward_excursion_m": 1112634645.5127888,
+    "outward_excursion_m": 1155608868.9505682,
+    "max_radial_excursion_m": 1155608868.9505682,
+    "radial_speed_at_restart_m_s": 776.2385881646588
+  },
+  "one_day_edge_on_at_0p4_AU_design_setpoint": {
+    "semimajor_shift_m": 16862073.710191958,
+    "inward_excursion_m": 987775402.4878001,
+    "outward_excursion_m": 1021499549.9081907,
+    "max_radial_excursion_m": 1021499549.9081907,
+    "radial_speed_at_restart_m_s": 698.5755728204444
+  },
+  "passive_outage_spacing": {
+    "scope": "inter-ring radial clearance only",
+    "conservative_edge_sampled_guard_pitch_m": 2655042755.674885,
+    "one_day_excursions_by_band_edge_AU": {
+      "0.23": {
+        "semimajor_shift_m": 51142770.542318515,
+        "inward_excursion_m": 1276377845.1883388,
+        "outward_excursion_m": 1378663386.2729836,
+        "max_radial_excursion_m": 1378663386.2729836,
+        "radial_speed_at_restart_m_s": 2110.476628456809
+      },
+      "0.3": {
+        "semimajor_shift_m": 30003866.54348451,
+        "inward_excursion_m": 1130795253.1617713,
+        "outward_excursion_m": 1190802986.2487402,
+        "max_radial_excursion_m": 1190802986.2487402,
+        "radial_speed_at_restart_m_s": 1241.4569197391447
+      },
+      "0.48": {
+        "semimajor_shift_m": 11706551.89007434,
+        "inward_excursion_m": 905217194.4666293,
+        "outward_excursion_m": 928630298.246778,
+        "max_radial_excursion_m": 928630298.246778,
+        "radial_speed_at_restart_m_s": 485.1764550704751
+      },
+      "0.68": {
+        "semimajor_shift_m": 5831593.480633676,
+        "inward_excursion_m": 764403374.160224,
+        "outward_excursion_m": 776066561.1215138,
+        "max_radial_excursion_m": 776066561.1215138,
+        "radial_speed_at_restart_m_s": 241.77299002081716
+      }
+    },
+    "capacity": {
+      "bands": [
+        {
+          "bounds_AU": [
+            0.23,
+            0.3
+          ],
+          "rings": 3,
+          "elements": 452272408,
+          "isolated_unique_fraction": 2.204875616963402e-08
+        },
+        {
+          "bounds_AU": [
+            0.48,
+            0.68
+          ],
+          "rings": 11,
+          "elements": 3732631642,
+          "isolated_unique_fraction": 3.6147079807247996e-08
+        }
+      ],
+      "rings": 14,
+      "elements": 4184904050,
+      "summed_aperture_fraction": 5.819583673201249e-08,
+      "unique_intercept_fraction": 5.819583517988387e-08,
+      "isolated_aperture_lost_to_incident_shadows_fraction": 2.6670784580851148e-08,
+      "outermost_radial_path_blocking_fraction": 5.819583517988387e-08,
+      "retrace_additional_return_loss_fraction": 0.0,
+      "independent_return_blocking_given_illumination_fraction": 2.6670784580851148e-08,
+      "independent_return_delivered_fraction_before_reflectivity": 5.8195833627755285e-08,
+      "log10_probability_intercept_below_10pct_upper": -0.0
+    }
+  },
+  "secular_screen": {
+    "radii_AU": [
+      0.396,
+      0.4,
+      0.404
+    ],
+    "apsidal_by_planet_arcsec_per_year": {
+      "Venus": [
+        3.472044911647131,
+        3.5837614603881454,
+        3.699702737892826
+      ],
+      "Earth-Moon": [
+        1.148062311031878,
+        1.1738559792258347,
+        1.2001696077669615
+      ],
+      "Jupiter": [
+        1.877426081784618,
+        1.9063666034237972,
+        1.9354672573967822
+      ]
+    },
+    "apsidal_total_arcsec_per_year": [
+      6.4975333044636265,
+      6.663984043037778,
+      6.835339603056569
+    ],
+    "nodal_total_arcsec_per_year": [
+      -6.4975333044636265,
+      -6.663984043037778,
+      -6.835339603056569
+    ],
+    "apsidal_differential_across_annulus_arcsec_per_year": 0.33780629859294287,
+    "nodal_differential_across_annulus_arcsec_per_year": -0.33780629859294287,
+    "apsidal_differential_one_pitch_arcsec_per_year": 4.5151968537419674e-07,
+    "nodal_differential_one_pitch_arcsec_per_year": -4.5151968537419674e-07,
+    "linear_secular_da_AU_per_year": 0.0,
+    "initial_eccentricity_vector_forcing_by_planet_per_year_at_0p4_AU": {
+      "Venus": 7.793745934488114e-08,
+      "Earth-Moon": 4.654992109824011e-08,
+      "Jupiter": 4.294446468669484e-08
+    },
+    "phase_aligned_initial_ae_growth_upper_m_per_year_at_0p4_AU": 10018.97900751706
+  },
+  "stationkeeping": {
+    "sampled_band_edges": [
+      {
+        "radius_AU": 0.23,
+        "planet_tide_bound_by_planet_m_s2": {
+          "Mercury": 1.7432793974558406e-07,
+          "Venus": 5.730390142066052e-08,
+          "Earth-Moon": 1.9402831461846588e-08,
+          "Mars": 5.767060714590885e-10,
+          "Jupiter": 2.4750675098617148e-08,
+          "Saturn": 1.1470908311950855e-09,
+          "Uranus": 2.0245435942466296e-11,
+          "Neptune": 5.4284673215251805e-12
+        },
+        "velocity_dependent_light_allowance_m_s2": 8.961140276936459e-06,
+        "one_percent_residual_srp_m_s2": 0.0002446131081809117,
+        "environmental_delta_v_per_year_m_s": 291.55259968965413,
+        "with_residual_srp_delta_v_per_year_m_s": 8010.955222419593,
+        "full_dark_hold_acceleration_m_s2": 0.024470549562472542,
+        "unshadowed_outward_srp_reserve_m_s2": 0.0027179234242323525,
+        "illuminated_trim_tilt_rad_screen": 0.0003776880335677421,
+        "along_track_sigma_time_equivalent_s": 9.105331194733629e-05
+      },
+      {
+        "radius_AU": 0.3,
+        "planet_tide_bound_by_planet_m_s2": {
+          "Mercury": 1.7522518898219565e-05,
+          "Venus": 1.1103030833511542e-07,
+          "Earth-Moon": 3.39101495578241e-08,
+          "Mars": 9.0796095196692e-10,
+          "Jupiter": 3.376314344884081e-08,
+          "Saturn": 1.5325152791238218e-09,
+          "Uranus": 2.671667775877766e-11,
+          "Neptune": 7.131113667572854e-12
+        },
+        "velocity_dependent_light_allowance_m_s2": 4.611898376627569e-06,
+        "one_percent_residual_srp_m_s2": 0.0001437781491418914,
+        "environmental_delta_v_per_year_m_s": 704.2288135870713,
+        "with_residual_srp_delta_v_per_year_m_s": 5241.522132947223,
+        "full_dark_hold_acceleration_m_s2": 0.014400130578675258,
+        "unshadowed_outward_srp_reserve_m_s2": 0.0015975349904654604,
+        "illuminated_trim_tilt_rad_screen": 0.001552090120738285,
+        "along_track_sigma_time_equivalent_s": 0.00010399021034554961
+      },
+      {
+        "radius_AU": 0.48,
+        "planet_tide_bound_by_planet_m_s2": {
+          "Mercury": 5.5764822347975065e-06,
+          "Venus": 2.834570606172049e-07,
+          "Earth-Moon": 8.982786507957893e-08,
+          "Mars": 2.508374849928122e-09,
+          "Jupiter": 6.081158170372265e-08,
+          "Saturn": 2.6103043770254242e-09,
+          "Uranus": 4.405647848509308e-11,
+          "Neptune": 1.1621129630234182e-11
+        },
+        "velocity_dependent_light_allowance_m_s2": 1.4242288288453298e-06,
+        "one_percent_residual_srp_m_s2": 5.616333950855132e-05,
+        "environmental_delta_v_per_year_m_s": 234.79016018409467,
+        "with_residual_srp_delta_v_per_year_m_s": 2007.170363059154,
+        "full_dark_hold_acceleration_m_s2": 0.005623774002068916,
+        "unshadowed_outward_srp_reserve_m_s2": 0.0006240371056505705,
+        "illuminated_trim_tilt_rad_screen": 0.0013247166708544294,
+        "along_track_sigma_time_equivalent_s": 0.00013153836762077686
+      },
+      {
+        "radius_AU": 0.68,
+        "planet_tide_bound_by_planet_m_s2": {
+          "Mercury": 3.204982314854332e-08,
+          "Venus": 9.855022779148647e-06,
+          "Earth-Moon": 2.1465705804692524e-07,
+          "Mars": 4.892800531622134e-09,
+          "Jupiter": 9.882740124563778e-08,
+          "Saturn": 3.970299471293896e-09,
+          "Uranus": 6.456505392714031e-11,
+          "Neptune": 1.6804680728091125e-11
+        },
+        "velocity_dependent_light_allowance_m_s2": 5.962255516293716e-07,
+        "one_percent_residual_srp_m_s2": 2.7984501346821427e-05,
+        "environmental_delta_v_per_year_m_s": 341.0049994899931,
+        "with_residual_srp_delta_v_per_year_m_s": 1224.128699192445,
+        "full_dark_hold_acceleration_m_s2": 0.0028092559310510046,
+        "unshadowed_outward_srp_reserve_m_s2": 0.0003109389038535715,
+        "illuminated_trim_tilt_rad_screen": 0.0038613503363672257,
+        "along_track_sigma_time_equivalent_s": 0.00015656197299518938
+      }
+    ],
+    "mutual_gravity_bound_m_s2": 6.928590510373519e-11,
+    "mutual_gravity_delta_v_bound_per_year_m_s": 0.0021864968789016338,
+    "all_bands_environmental_delta_v_upper_m_s_per_year": 1156.9388593088051,
+    "all_bands_with_residual_srp_delta_v_upper_m_s_per_year": 8876.341482038742,
+    "fast_outage_handover_s": 10.0,
+    "fast_outage_turnaround_excursion_m": 12.23065540904558,
+    "fast_outage_braking_time_s": 89.99999999999997
+  },
+  "random_annulus_control": {
+    "mean_local_number_density_m^-3": 2.4288343803491533e-16,
+    "median_local_number_density_m^-3": 2.577637102935154e-16,
+    "local_number_density_p95_m^-3": 3.891888642803103e-16,
+    "mean_local_relative_speed_m_s": 7881.829715670853,
+    "rms_local_relative_speed_m_s": 9749.31689773568,
+    "local_velocity_dispersion_radial_azimuth_latitude_m_s": [
+      84.82191933554653,
+      552.6952330370128,
+      6648.344824457381
+    ],
+    "sphere_close_approach_distance_m": 1414.213562373095,
+    "sphere_kinetic_rate_per_mirror_year": 379.5847752612942,
+    "sphere_simulated_rate_per_mirror_year": 378.01484303371353,
+    "sphere_simulated_rate_mc_1sigma_per_mirror_year": 2.719931639608225,
+    "sphere_simulated_over_kinetic": 0.9958640800951514,
+    "sphere_mc_residual_sigma": -0.5771954723857782,
+    "aligned_plate_collision_rate_per_mirror_year": 2.937038111625064,
+    "swept_box_entries": 35188,
+    "kinetic_from_moments_per_year": 379.58477526129417
+  }
+}

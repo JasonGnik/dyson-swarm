@@ -1,0 +1,721 @@
+{
+  "ias15": [
+    {
+      "a_au": 1000.0,
+      "initial_e": 0.0,
+      "orbital_periods": 208.66981427604057,
+      "a_engine_over_solar_gravity": 0.0003,
+      "predicted_e_vector": [
+        0.3512731218919015,
+        0.07120658701194958,
+        0.0
+      ],
+      "ias15_e_vector": [
+        0.35120076354266594,
+        0.071158628008546,
+        4.033647252099648e-05
+      ],
+      "abs_vector_error": 9.572266046762435e-05
+    },
+    {
+      "a_au": 1000.0,
+      "initial_e": 0.75,
+      "orbital_periods": 208.66981427604057,
+      "a_engine_over_solar_gravity": 0.0003,
+      "predicted_e_vector": [
+        0.6810356692317903,
+        0.38451325944045944,
+        0.45272575220037325
+      ],
+      "ias15_e_vector": [
+        0.6809177675354894,
+        0.3844371291255543,
+        0.452924847186833
+      ],
+      "abs_vector_error": 0.00024358868707638321
+    }
+  ],
+  "stark_channel": {
+    "analytic_critical_a_over_r_stark": 0.4142135623730948,
+    "test_initial_a_au": [
+      4000.0,
+      4300.0
+    ],
+    "channel_open": [
+      false,
+      true
+    ],
+    "final_r_au": [
+      5300.890566701901,
+      3984159.931197739
+    ]
+  },
+  "kepler_flux": {
+    "kepler_exact": 0.0013205718261169134,
+    "kepler_backward_replicates": [
+      0.0013171187193914736,
+      0.0013316569483465329,
+      0.0013346558985333943,
+      0.0013206979477006383
+    ],
+    "relative_error": 0.004134990818449369
+  },
+  "inner_screen": {
+    "classical": {
+      "baseline/polar": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          43.94612818485649,
+          43.94612818485649,
+          43.94612818485649
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 7.854020918495924e-06
+      },
+      "baseline/alpha": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          22.078286776717114,
+          22.758363330683114,
+          23.487179858581086
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 7.854020918495924e-06
+      },
+      "fastest/polar": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          43.42952264838751,
+          43.42952264838751,
+          43.42952264838751
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 4.0294542103587786e-05
+      },
+      "fastest/alpha": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          10.842115748754331,
+          11.855564263098385,
+          12.941644974336263
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 4.0294542103587786e-05
+      },
+      "caplan/polar": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          43.42952264838751,
+          43.42952264838751,
+          43.42952264838751
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.000341479170369388
+      },
+      "caplan/alpha": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          10.842115748754331,
+          11.855564263098385,
+          12.941644974336263
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 0.000341479170369388
+      },
+      "stretch/polar": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          43.42952264838751,
+          43.42952264838751,
+          43.42952264838751
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.0005429518808873269
+      },
+      "stretch/alpha": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          10.842115748754331,
+          11.855564263098385,
+          12.941644974336263
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 0.0005429518808873269
+      },
+      "ceiling/polar": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          43.42952264838751,
+          43.42952264838751,
+          43.42952264838751
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.010859037617746538
+      },
+      "ceiling/alpha": {
+        "a_au": 45.0,
+        "initial_q_au": 45.0,
+        "initial_i_deg": 2.0,
+        "q_min_p05_p50_p95": [
+          10.842115748754331,
+          11.855564263098385,
+          12.941644974336263
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 0.010859037617746538
+      }
+    },
+    "scattered-60": {
+      "baseline/polar": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          31.35015660420798,
+          34.99999990760193,
+          35.0
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 2.8022370931423716e-05
+      },
+      "baseline/alpha": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          8.839179939287648,
+          23.884778997277266,
+          35.0
+        ],
+        "fraction_qmin_lt30": 0.6365966796875,
+        "epsilon_initial_aphelion": 2.8022370931423716e-05
+      },
+      "fastest/polar": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          31.30473529436318,
+          32.725185191533186,
+          34.96035671903013
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.00014376694651773908
+      },
+      "fastest/alpha": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          6.053802580656629,
+          12.988680174972304,
+          24.97031869592975
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 0.00014376694651773908
+      },
+      "caplan/polar": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          31.30473529436318,
+          32.725185191533186,
+          34.96035671903013
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.0012183639535401616
+      },
+      "caplan/alpha": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          6.053802580656629,
+          12.988680174972304,
+          24.97031869592975
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 0.0012183639535401616
+      },
+      "stretch/polar": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          31.30473529436318,
+          32.725185191533186,
+          34.96035671903013
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.0019371986861288569
+      },
+      "stretch/alpha": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          6.053802580656629,
+          12.988680174972304,
+          24.97031869592975
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 0.0019371986861288569
+      },
+      "ceiling/polar": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          31.30473529436318,
+          32.725185191533186,
+          34.96035671903013
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.03874397372257714
+      },
+      "ceiling/alpha": {
+        "a_au": 60.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          6.053802580656629,
+          12.988680174972304,
+          24.97031869592975
+        ],
+        "fraction_qmin_lt30": 1.0,
+        "epsilon_initial_aphelion": 0.03874397372257714
+      }
+    },
+    "scattered-100": {
+      "baseline/polar": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          32.14926366029828,
+          34.99999994964961,
+          35.0
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.00010559294790422298
+      },
+      "baseline/alpha": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          8.138072717593568,
+          28.670559795315143,
+          35.0
+        ],
+        "fraction_qmin_lt30": 0.52001953125,
+        "epsilon_initial_aphelion": 0.00010559294790422298
+      },
+      "fastest/polar": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          32.10438430330614,
+          33.410030444331575,
+          34.97828537003875
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.0005417377327260136
+      },
+      "fastest/alpha": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          7.2530180183003585,
+          16.834812192055328,
+          32.33649239198087
+        ],
+        "fraction_qmin_lt30": 0.9136962890625,
+        "epsilon_initial_aphelion": 0.0005417377327260136
+      },
+      "caplan/polar": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          32.10438430330614,
+          33.410030444331575,
+          34.97828537003875
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.004590997734966217
+      },
+      "caplan/alpha": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          7.2530180183003585,
+          16.834812192055328,
+          32.33649239198087
+        ],
+        "fraction_qmin_lt30": 0.9136962890625,
+        "epsilon_initial_aphelion": 0.004590997734966217
+      },
+      "stretch/polar": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          32.10438430330614,
+          33.410030444331575,
+          34.97828537003875
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.007299686398596283
+      },
+      "stretch/alpha": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          7.2530180183003585,
+          16.834812192055328,
+          32.33649239198087
+        ],
+        "fraction_qmin_lt30": 0.9136962890625,
+        "epsilon_initial_aphelion": 0.007299686398596283
+      },
+      "ceiling/polar": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          32.10438430330614,
+          33.410030444331575,
+          34.97828537003875
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.14599372797192567
+      },
+      "ceiling/alpha": {
+        "a_au": 100.0,
+        "initial_q_au": 35.0,
+        "initial_i_deg": 15.0,
+        "q_min_p05_p50_p95": [
+          7.2530180183003585,
+          16.834812192055328,
+          32.33649239198087
+        ],
+        "fraction_qmin_lt30": 0.9136962890625,
+        "epsilon_initial_aphelion": 0.14599372797192567
+      }
+    },
+    "Sedna-like": {
+      "baseline/polar": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          72.54543621070086,
+          75.9999999461945,
+          76.0
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.0030308996399427907
+      },
+      "baseline/alpha": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          23.83345131710753,
+          51.45346154093407,
+          76.0
+        ],
+        "fraction_qmin_lt30": 0.11346435546875,
+        "epsilon_initial_aphelion": 0.0030308996399427907
+      },
+      "fastest/polar": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          72.48454935588344,
+          74.17384100715608,
+          75.97677163056562
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.015549832935358663
+      },
+      "fastest/alpha": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          21.057511457756178,
+          46.788817792309914,
+          74.6357472409727
+        ],
+        "fraction_qmin_lt30": 0.20758056640625,
+        "epsilon_initial_aphelion": 0.015549832935358663
+      },
+      "caplan/polar": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          72.48454935588344,
+          74.17384100715608,
+          75.97677163056562
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.13177824521490392
+      },
+      "caplan/alpha": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          21.057511457756178,
+          46.788817792309914,
+          74.6357472409727
+        ],
+        "fraction_qmin_lt30": 0.20758056640625,
+        "epsilon_initial_aphelion": 0.13177824521490392
+      },
+      "stretch/polar": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          72.48454935588344,
+          74.17384100715608,
+          75.97677163056562
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.20952740989169724
+      },
+      "stretch/alpha": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          21.057511457756178,
+          46.788817792309914,
+          74.6357472409727
+        ],
+        "fraction_qmin_lt30": 0.20758056640625,
+        "epsilon_initial_aphelion": 0.20952740989169724
+      },
+      "ceiling/polar": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          72.48454935588344,
+          74.17384100715608,
+          75.97677163056562
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 4.1905481978339445
+      },
+      "ceiling/alpha": {
+        "a_au": 480.0,
+        "initial_q_au": 76.0,
+        "initial_i_deg": 11.927,
+        "q_min_p05_p50_p95": [
+          21.057511457756178,
+          46.788817792309914,
+          74.6357472409727
+        ],
+        "fraction_qmin_lt30": 0.20758056640625,
+        "epsilon_initial_aphelion": 4.1905481978339445
+      }
+    },
+    "inner-Oort-like": {
+      "baseline/polar": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          37.617424185597,
+          49.61787291793085,
+          75.46583713519288
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.03316055286540958
+      },
+      "baseline/alpha": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          0.03676237937189353,
+          31.240530542577776,
+          75.85647524175003
+        ],
+        "fraction_qmin_lt30": 0.492919921875,
+        "epsilon_initial_aphelion": 0.03316055286540958
+      },
+      "fastest/polar": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          37.617424185597,
+          49.61787291793085,
+          75.46583713519288
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 0.17012805383123178
+      },
+      "fastest/alpha": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          0.03676237937189353,
+          31.240530542577776,
+          75.85647524175003
+        ],
+        "fraction_qmin_lt30": 0.492919921875,
+        "epsilon_initial_aphelion": 0.17012805383123178
+      },
+      "caplan/polar": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          37.617424185597,
+          49.61787291793085,
+          75.46583713519288
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 1.4417631680612863
+      },
+      "caplan/alpha": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          0.03676237937189353,
+          31.240530542577776,
+          75.85647524175003
+        ],
+        "fraction_qmin_lt30": 0.492919921875,
+        "epsilon_initial_aphelion": 1.4417631680612863
+      },
+      "stretch/polar": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          37.617424185597,
+          49.61787291793085,
+          75.46583713519288
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 2.292403437217445
+      },
+      "stretch/alpha": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          0.03676237937189353,
+          31.240530542577776,
+          75.85647524175003
+        ],
+        "fraction_qmin_lt30": 0.492919921875,
+        "epsilon_initial_aphelion": 2.292403437217445
+      },
+      "ceiling/polar": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          37.617424185597,
+          49.61787291793085,
+          75.46583713519288
+        ],
+        "fraction_qmin_lt30": 0.0,
+        "epsilon_initial_aphelion": 45.8480687443489
+      },
+      "ceiling/alpha": {
+        "a_au": 1500.0,
+        "initial_q_au": 75.99999999999996,
+        "initial_i_deg": 45.0,
+        "q_min_p05_p50_p95": [
+          0.03676237937189353,
+          31.240530542577776,
+          75.85647524175003
+        ],
+        "fraction_qmin_lt30": 0.492919921875,
+        "epsilon_initial_aphelion": 45.8480687443489
+      }
+    }
+  },
+  "circular_45au_planet_rings": {
+    "g_rad_per_myr": 1.704958346993718,
+    "precession_period_myr": 3.6852427030011996,
+    "alpha_e_max": {
+      "baseline": 0.21175178381350748,
+      "fastest": 1.0863787169562555,
+      "caplan": 9.206599296239455,
+      "stretch": 14.638492881020733,
+      "ceiling": 292.7698576204146
+    }
+  },
+  "analytic_tiers": {
+    "baseline": {
+      "r_stark_au": 16057.076887794881,
+      "delta_v_3myr_kms": 2.1774744000000004,
+      "omega_at_10000au_per_myr": 3.655358283462923
+    },
+    "fastest": {
+      "r_stark_au": 7089.072229078466,
+      "delta_v_3myr_kms": 11.171390400000002,
+      "omega_at_10000au_per_myr": 18.753577280374998
+    },
+    "caplan": {
+      "r_stark_au": 2435.17628071415,
+      "delta_v_3myr_kms": 94.67280000000001,
+      "omega_at_10000au_per_myr": 158.9286210201271
+    },
+    "stretch": {
+      "r_stark_au": 1931.2204109235693,
+      "delta_v_3myr_kms": 150.529752,
+      "omega_at_10000au_per_myr": 252.6965074220021
+    },
+    "ceiling": {
+      "r_stark_au": 431.8340118360178,
+      "delta_v_3myr_kms": 3010.59504,
+      "omega_at_10000au_per_myr": 5053.93014844004
+    }
+  },
+  "tide_at_z_10000au_m_s2": 8.491712351109173e-15,
+  "alpha_ecliptic_latitude_deg": -42.59432542807212,
+  "period_au_myr": {
+    "3000": 0.16431987066062587,
+    "10000": 1.000018886746179,
+    "100000": 31.623373853038945
+  },
+  "vcirc_10000au_kms": 0.2978469182967693
+}

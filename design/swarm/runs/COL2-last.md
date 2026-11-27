@@ -1,0 +1,11 @@
+**Round 2 selected an Earth-built collector powering a co-located 100 kW computer in a 550 km dawn–dusk orbit.** It has a positive modeled lifetime energy return if launch and servicing costs can be shared. The Mercury-built silicon variant remains a candidate for sparse industrial service at 0.65 AU.
+
+The [technical design](/workspace/dyson-swarm/design/swarm/collector/notes/design.md), [CAD and parts schedule](/workspace/dyson-swarm/design/swarm/collector/notes/cad_spec.md), [iteration record](/workspace/dyson-swarm/design/swarm/collector/notes/iterations.md) and [generator interface](/workspace/dyson-swarm/design/swarm/collector/out/element.json) are published. A frozen-input rerun reproduced all 12 JSON files and three design notes byte-for-byte. All 17 collector checks passed. The run retained Moon’s last Round 2 input after its live publication advanced to Round 3.
+
+- **Generator:** 625 m² of III–V wings, 899 kg wet, or 1,061 kg with growth allowance—123 kg above the SYS target.
+- **Customer:** 207 kW available at the generator bus in reference sunlight. Delivering 100 kW at the compute rails draws 110.2 kW from that bus. The complete flight article weighs 1,996 kg.
+- **Twenty-year return:** 15.63 GWh delivered against 3.04 GWh of modeled inputs. Energy return is 5.14×, with payback 2.49 years from build.
+- **Launch sensitivity:** One additional dedicated launch moves payback to 5.93 years. A dedicated flight for every modeled service visit produces a **19.27 GWh deficit**. [Route ledger](/workspace/dyson-swarm/design/swarm/collector/out/route_ledger.json)
+- **Manufacturing and growth:** Initial Earth-sourced mass is 30.0 kg per conditional commissioned kW. No orbital shipment has been accepted, so commissioned growth remains zero.
+- **Fault limits:** The pilot retains 100 kW at modeled year 20 with one wing isolated. At 0.55 AU, a wing jammed facing the Sun reaches 447 K in roughly 17 seconds, before the assumed 35-second feather response.
+- **Remote power remains open:** The optional wireless article can conditionally power a 250 µW instrument across 2 m. Firm delivery to Earth, the Moon, Mercury and the engine remains **0 W**. Flight calorimetry, long-life radiation and impact exposure, and an accepted servicing manifest remain outstanding.

@@ -1,0 +1,935 @@
+{
+  "passed": 153,
+  "checks": {
+    "counterfactual_0p65AU_5e19 annular capacity ratio": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "counterfactual_0p65AU_5e19 fragment encounters/day": {
+      "actual": 0.26988218064232217,
+      "reference": 0.26988218064232217,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "counterfactual_0p65AU_5e19 branching threshold": {
+      "actual": 1.0,
+      "reference": 1,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "R3_band_1 annular capacity ratio": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "R3_band_1 fragment encounters/day": {
+      "actual": 0.0076432288880722895,
+      "reference": 0.0076432288880722895,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "R3_band_1 branching threshold": {
+      "actual": 1.0,
+      "reference": 1,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "R3_band_2 annular capacity ratio": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "R3_band_2 fragment encounters/day": {
+      "actual": 0.004991707077988077,
+      "reference": 0.004991707077988077,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "R3_band_2 branching threshold": {
+      "actual": 1.0,
+      "reference": 1,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "sparse_full_grid_200000 annular capacity ratio": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "sparse_full_grid_200000 fragment encounters/day": {
+      "actual": 2.466710938520877e-10,
+      "reference": 2.466710938520877e-10,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "sparse_full_grid_200000 branching threshold": {
+      "actual": 1.0,
+      "reference": 1,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "sparse_full_grid_500000 annular capacity ratio": {
+      "actual": 0.9999999999999999,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "sparse_full_grid_500000 fragment encounters/day": {
+      "actual": 3.946737501633405e-11,
+      "reference": 3.946737501633405e-11,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "sparse_full_grid_500000 branching threshold": {
+      "actual": 1.0,
+      "reference": 1,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_optical_trade annular capacity ratio": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_optical_trade fragment encounters/day": {
+      "actual": 0.006776017415080726,
+      "reference": 0.006776017415080726,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_optical_trade branching threshold": {
+      "actual": 1.0,
+      "reference": 1,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare packets escaping": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare net crossing all spheres": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare channel sum 0.3871": {
+      "actual": 0.983285685855148,
+      "reference": 0.983285685855148,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare absorbed proxy 0.3871": {
+      "actual": 0.983285685855148,
+      "reference": 0.983285685855148,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare channel sum 0.7233": {
+      "actual": 0.9847602176447392,
+      "reference": 0.9847602176447392,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare absorbed proxy 0.7233": {
+      "actual": 0.9847602176447392,
+      "reference": 0.9847602176447392,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare channel sum 1.0": {
+      "actual": 0.9890053857391452,
+      "reference": 0.9890053857391452,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare absorbed proxy 1.0": {
+      "actual": 0.9890053857391452,
+      "reference": 0.9890053857391452,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare channel sum 1.5237": {
+      "actual": 0.9880023153320349,
+      "reference": 0.9880023153320349,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare absorbed proxy 1.5237": {
+      "actual": 0.9880023153320349,
+      "reference": 0.9880023153320349,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare channel sum 5.2029": {
+      "actual": 1.0005002013555853,
+      "reference": 1.0005002013555853,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare absorbed proxy 5.2029": {
+      "actual": 1.0005002013555853,
+      "reference": 1.0005002013555853,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare channel sum 9.54": {
+      "actual": 1.0012500599881689,
+      "reference": 1.0012500599881689,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare absorbed proxy 9.54": {
+      "actual": 1.0012500599881689,
+      "reference": 1.0012500599881689,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare channel sum 19.19": {
+      "actual": 0.9997500147936871,
+      "reference": 0.9997500147936871,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare absorbed proxy 19.19": {
+      "actual": 0.9997500147936871,
+      "reference": 0.9997500147936871,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare channel sum 30.07": {
+      "actual": 0.9995000060252137,
+      "reference": 0.9995000060252137,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "bare absorbed proxy 30.07": {
+      "actual": 0.9995000060252137,
+      "reference": 0.9995000060252137,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only packets escaping": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only net crossing all spheres": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only channel sum 0.3871": {
+      "actual": 1.2367056203290943,
+      "reference": 1.236705620329094,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only absorbed proxy 0.3871": {
+      "actual": 1.2515607483860127,
+      "reference": 1.2515607483860127,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only channel sum 0.7233": {
+      "actual": 1.2396515058258015,
+      "reference": 1.2396515058258013,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only absorbed proxy 0.7233": {
+      "actual": 1.2567825253491975,
+      "reference": 1.2567825253491973,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only channel sum 1.0": {
+      "actual": 1.2305413083076266,
+      "reference": 1.2305413083076269,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only absorbed proxy 1.0": {
+      "actual": 1.2451633767070505,
+      "reference": 1.2451633767070507,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only channel sum 1.5237": {
+      "actual": 1.2223622556415707,
+      "reference": 1.2223622556415707,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only absorbed proxy 1.5237": {
+      "actual": 1.2331591695633566,
+      "reference": 1.2331591695633566,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only channel sum 5.2029": {
+      "actual": 1.2221212154116026,
+      "reference": 1.2221212154116028,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only absorbed proxy 5.2029": {
+      "actual": 1.232137348059852,
+      "reference": 1.2321373480598519,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only channel sum 9.54": {
+      "actual": 1.2227036366962893,
+      "reference": 1.2227036366962896,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only absorbed proxy 9.54": {
+      "actual": 1.232933736239272,
+      "reference": 1.232933736239272,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only channel sum 19.19": {
+      "actual": 1.2237589502348745,
+      "reference": 1.2237589502348747,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only absorbed proxy 19.19": {
+      "actual": 1.2342270642342759,
+      "reference": 1.2342270642342759,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only channel sum 30.07": {
+      "actual": 1.2255039581049334,
+      "reference": 1.2255039581049334,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "cap_only absorbed proxy 30.07": {
+      "actual": 1.236684222797467,
+      "reference": 1.236684222797467,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry packets escaping": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry net crossing all spheres": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry channel sum 0.3871": {
+      "actual": 1.3181920119262465,
+      "reference": 1.3181920119262465,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry absorbed proxy 0.3871": {
+      "actual": 1.3459332033558973,
+      "reference": 1.345933203355897,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry channel sum 0.7233": {
+      "actual": 1.462349815105197,
+      "reference": 1.4623498151051972,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry absorbed proxy 0.7233": {
+      "actual": 1.553054057191063,
+      "reference": 1.5530540571910627,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry channel sum 1.0": {
+      "actual": 1.4627819141956162,
+      "reference": 1.462781914195616,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry absorbed proxy 1.0": {
+      "actual": 1.631794470045439,
+      "reference": 1.6317944700454392,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry channel sum 1.5237": {
+      "actual": 0.9171851506783766,
+      "reference": 0.9171851506783765,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry absorbed proxy 1.5237": {
+      "actual": 1.0166073399037976,
+      "reference": 1.0166073399037978,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry channel sum 5.2029": {
+      "actual": 0.8086529487480801,
+      "reference": 0.8086529487480801,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry absorbed proxy 5.2029": {
+      "actual": 0.8627645320073196,
+      "reference": 0.8627645320073197,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry channel sum 9.54": {
+      "actual": 0.8047124737591784,
+      "reference": 0.8047124737591783,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry absorbed proxy 9.54": {
+      "actual": 0.8572601544469695,
+      "reference": 0.8572601544469695,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry channel sum 19.19": {
+      "actual": 0.8031973343611176,
+      "reference": 0.8031973343611178,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry absorbed proxy 19.19": {
+      "actual": 0.8550121768303889,
+      "reference": 0.8550121768303888,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry channel sum 30.07": {
+      "actual": 0.8023210280854838,
+      "reference": 0.8023210280854838,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "published_geometry absorbed proxy 30.07": {
+      "actual": 0.8536720989292947,
+      "reference": 0.8536720989292946,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak packets escaping": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak net crossing all spheres": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak channel sum 0.3871": {
+      "actual": 1.2446283012046762,
+      "reference": 1.2446283012046764,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak absorbed proxy 0.3871": {
+      "actual": 1.2590037660373108,
+      "reference": 1.259003766037311,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak channel sum 0.7233": {
+      "actual": 1.2544203598906833,
+      "reference": 1.2544203598906833,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak absorbed proxy 0.7233": {
+      "actual": 1.2748272875462328,
+      "reference": 1.274827287546233,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak channel sum 1.0": {
+      "actual": 1.2487337938819387,
+      "reference": 1.2487337938819387,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak absorbed proxy 1.0": {
+      "actual": 1.2673311872127127,
+      "reference": 1.2673311872127124,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak channel sum 1.5237": {
+      "actual": 1.1726548138505022,
+      "reference": 1.1726548138505022,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak absorbed proxy 1.5237": {
+      "actual": 1.3712561640430398,
+      "reference": 1.3712561640430396,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak channel sum 5.2029": {
+      "actual": 0.8826612999970079,
+      "reference": 0.8826612999970078,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak absorbed proxy 5.2029": {
+      "actual": 0.9561232243672899,
+      "reference": 0.95612322436729,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak channel sum 9.54": {
+      "actual": 0.8714508994957333,
+      "reference": 0.8714508994957333,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak absorbed proxy 9.54": {
+      "actual": 0.9402155524789516,
+      "reference": 0.9402155524789517,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak channel sum 19.19": {
+      "actual": 0.8625544744345207,
+      "reference": 0.8625544744345207,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak absorbed proxy 19.19": {
+      "actual": 0.9276135304024116,
+      "reference": 0.9276135304024115,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak channel sum 30.07": {
+      "actual": 0.8616220242149912,
+      "reference": 0.8616220242149911,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_low_leak absorbed proxy 30.07": {
+      "actual": 0.9261921756155622,
+      "reference": 0.9261921756155624,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault packets escaping": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault net crossing all spheres": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault channel sum 0.3871": {
+      "actual": 1.2707687259085065,
+      "reference": 1.2707687259085065,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault absorbed proxy 0.3871": {
+      "actual": 1.300231219026864,
+      "reference": 1.300231219026864,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault channel sum 0.7233": {
+      "actual": 1.3659755382151741,
+      "reference": 1.365975538215174,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault absorbed proxy 0.7233": {
+      "actual": 1.4317007087118079,
+      "reference": 1.431700708711808,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault channel sum 1.0": {
+      "actual": 1.5900741866490729,
+      "reference": 1.5900741866490726,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault absorbed proxy 1.0": {
+      "actual": 1.7517995698193372,
+      "reference": 1.7517995698193372,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault channel sum 1.5237": {
+      "actual": 0.9860673820218507,
+      "reference": 0.9860673820218508,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault absorbed proxy 1.5237": {
+      "actual": 1.1046937613146497,
+      "reference": 1.1046937613146497,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault channel sum 5.2029": {
+      "actual": 0.8471433477433021,
+      "reference": 0.8471433477433021,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault absorbed proxy 5.2029": {
+      "actual": 0.9063207929511297,
+      "reference": 0.9063207929511297,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault channel sum 9.54": {
+      "actual": 0.8396022109981243,
+      "reference": 0.8396022109981244,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault absorbed proxy 9.54": {
+      "actual": 0.8953245690131063,
+      "reference": 0.8953245690131062,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault channel sum 19.19": {
+      "actual": 0.839144539707336,
+      "reference": 0.839144539707336,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault absorbed proxy 19.19": {
+      "actual": 0.8946261236767814,
+      "reference": 0.8946261236767815,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault channel sum 30.07": {
+      "actual": 0.8374286140401862,
+      "reference": 0.8374286140401863,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_emissivity_fault absorbed proxy 30.07": {
+      "actual": 0.8919515896616357,
+      "reference": 0.8919515896616357,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic packets escaping": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic net crossing all spheres": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic channel sum 0.3871": {
+      "actual": 1.2470533078367025,
+      "reference": 1.2470533078367028,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic absorbed proxy 0.3871": {
+      "actual": 1.2629323866123916,
+      "reference": 1.2629323866123918,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic channel sum 0.7233": {
+      "actual": 1.2620488297972257,
+      "reference": 1.2620488297972259,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic absorbed proxy 0.7233": {
+      "actual": 1.2841358145240982,
+      "reference": 1.2841358145240982,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic channel sum 1.0": {
+      "actual": 1.2484138676514147,
+      "reference": 1.2484138676514145,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic absorbed proxy 1.0": {
+      "actual": 1.2653027175875178,
+      "reference": 1.265302717587518,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic channel sum 1.5237": {
+      "actual": 1.4186487385579145,
+      "reference": 1.4186487385579145,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic absorbed proxy 1.5237": {
+      "actual": 1.5182827255597695,
+      "reference": 1.5182827255597695,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic channel sum 5.2029": {
+      "actual": 1.372075493595431,
+      "reference": 1.3720754935954307,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic absorbed proxy 5.2029": {
+      "actual": 1.4517684605289312,
+      "reference": 1.4517684605289312,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic channel sum 9.54": {
+      "actual": 1.3610408589752196,
+      "reference": 1.3610408589752196,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic absorbed proxy 9.54": {
+      "actual": 1.4364333397185514,
+      "reference": 1.4364333397185514,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic channel sum 19.19": {
+      "actual": 1.3557527991981144,
+      "reference": 1.3557527991981144,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic absorbed proxy 19.19": {
+      "actual": 1.428896848520577,
+      "reference": 1.428896848520577,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic channel sum 30.07": {
+      "actual": 1.3566769833442232,
+      "reference": 1.3566769833442234,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "exterior_stowed_ecliptic absorbed proxy 30.07": {
+      "actual": 1.430199258875683,
+      "reference": 1.4301992588756829,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only packets escaping": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only net crossing all spheres": {
+      "actual": 1.0,
+      "reference": 1.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only channel sum 0.3871": {
+      "actual": 1.2219322626002305,
+      "reference": 1.2219322626002302,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only absorbed proxy 0.3871": {
+      "actual": 1.233322296871071,
+      "reference": 1.233322296871071,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only channel sum 0.7233": {
+      "actual": 1.2381667046462665,
+      "reference": 1.2381667046462663,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only absorbed proxy 0.7233": {
+      "actual": 1.2560810688714867,
+      "reference": 1.2560810688714867,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only channel sum 1.0": {
+      "actual": 1.226269233801423,
+      "reference": 1.2262692338014227,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only absorbed proxy 1.0": {
+      "actual": 1.2394443556818313,
+      "reference": 1.2394443556818313,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only channel sum 1.5237": {
+      "actual": 1.2217024954730973,
+      "reference": 1.2217024954730973,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only absorbed proxy 1.5237": {
+      "actual": 1.2328327315917293,
+      "reference": 1.2328327315917296,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only channel sum 5.2029": {
+      "actual": 1.2248060404175893,
+      "reference": 1.2248060404175893,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only absorbed proxy 5.2029": {
+      "actual": 1.2354817409054486,
+      "reference": 1.2354817409054486,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only channel sum 9.54": {
+      "actual": 1.2273330655123007,
+      "reference": 1.2273330655123007,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only absorbed proxy 9.54": {
+      "actual": 1.2394936345306977,
+      "reference": 1.2394936345306977,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only channel sum 19.19": {
+      "actual": 1.2273019658540258,
+      "reference": 1.2273019658540258,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only absorbed proxy 19.19": {
+      "actual": 1.2398510151228879,
+      "reference": 1.239851015122888,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only channel sum 30.07": {
+      "actual": 1.2280250067647451,
+      "reference": 1.2280250067647454,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "tilted_cap_only absorbed proxy 30.07": {
+      "actual": 1.2408839351706584,
+      "reference": 1.2408839351706584,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "capture reproduction four combined standard errors": {
+      "actual": 0.1001325,
+      "reference": 0.100016,
+      "abs_tolerance": 0.0016530474991105475,
+      "passed": true
+    },
+    "Earth heat proxy reproduction": {
+      "actual": 1.6317944700454392,
+      "reference": 1.6195706233374147,
+      "abs_tolerance": 0.08,
+      "passed": true
+    },
+    "unit Sun control": {
+      "actual": 0.9890053857391452,
+      "reference": 1.0,
+      "abs_tolerance": 0.05,
+      "passed": true
+    },
+    "CW exact radial solution 24": {
+      "actual": 0.0006187985441444289,
+      "reference": 0.0,
+      "abs_tolerance": 0.01,
+      "passed": true
+    },
+    "CW exact radial solution 72": {
+      "actual": 0.001850120211797465,
+      "reference": 0.0,
+      "abs_tolerance": 0.01,
+      "passed": true
+    },
+    "CW exact radial solution 168": {
+      "actual": 0.004244290307313434,
+      "reference": 0.0,
+      "abs_tolerance": 0.01,
+      "passed": true
+    },
+    "sparse 72-hour grid violations in sample": {
+      "actual": 0.0,
+      "reference": 0.0,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "older grid fails 72-hour test": {
+      "actual": 1,
+      "reference": 1,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    },
+    "sparse grid fails seven-day test": {
+      "actual": 1,
+      "reference": 1,
+      "abs_tolerance": 1e-07,
+      "passed": true
+    }
+  },
+  "input_sha256": {
+    "optics.py": "76e2c3b2fa47a5b878d5dbf81acef5e5abd054d09a533dcf159e121a791bb6ea",
+    "model.py": "7a678384188bd6e4e40bdfeb8b45cbcdbb8f8eff585bd07cb27ba2348d0e41b4",
+    "out/traffic.json": "74e8fce5c93758f48c0e52ae43f67c4d15029f668995171b2a78a79230e88a63",
+    "out/optics.json": "2f7605c0a24f9fe278874e1cb31e270797f73d39bbb8d4fce8d94d13456b459e",
+    "../collector/out/industrial_control.json": "385a9589f317d7e537b189b1d9b2df457b2685633bb1e5abdb1fdd3d7c9e9204",
+    "../collector/out/industrial_generator.json": "a41c036f237dcba26636087b46074aca16f78edf9a2783ae08f6506f0aada6f5",
+    "../architecture/out/dense_reference_current_cap.json": "151906342c782eb5d1642c258eebb848fd08e661212a6bd804593abf5f405f0e",
+    "../architecture/out/reference_orbits.json": "f8478f39a56bd9332ef9b221ceccb8cb8ec5bbed96fd843ee42e1d98438f1ef2",
+    "../../sim/out/statite_cap_v3.json": "c76754ba06b1e66e2733f8ac4f2c9290ae0bef6e597a450bf6c45302c41f20bf"
+  },
+  "qualification": "No admitted dense population. Finite sample, gray local Sun, averaged shells, mixed debris and bounded fault tests."
+}

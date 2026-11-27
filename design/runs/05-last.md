@@ -1,0 +1,7 @@
+Completed the [calculation](/workspace/dyson-swarm/design/calcs/05_mercury_materials.py) and [design note](/workspace/dyson-swarm/design/notes/05_mercury_materials.md). The [JSON output](/workspace/dyson-swarm/design/calcs/out/05_mercury_materials.json) reproduced byte-for-byte and passed mass and energy closure checks. I briefly used `/tmp` for source verification and removed those files.
+
+- **Regolith inventory** — Each dry tonne contains about 79 kg Al, 294 kg Si, 16 kg Fe and 353 kg O. Aluminum sets the mining rate for the provisional collector design.
+- **Phase 1 throughput** — Over 10 years, mine 6,580 tonnes per year to produce 559 tonnes of collectors per year, assuming lossless delivery after conversion.
+- **Phase 1 energy** — Processing, fabrication and surface escape total 1.44 PJ, or 4.55 MW average. Substituting the published small-plant electrolysis estimate raises demand to 20.0 MW.
+- **Mercury energetics** — Surface escape is 4.25 km/s and 9.03 MJ/kg. The two-layer model gives a 73.1% core mass fraction and 1.91 × 10³⁰ J of binding energy.
+- **Phase 2 and 3 feed** — Ideal interception requires 5.04 × 10¹⁹ and 5.04 × 10²¹ kg of crust-equivalent feed. Phase 3 alone uses 88% of the modeled crust if surface grades persist.

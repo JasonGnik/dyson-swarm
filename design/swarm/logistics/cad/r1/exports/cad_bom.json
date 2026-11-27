@@ -1,0 +1,1293 @@
+{
+  "status": "UNVERIFIED concept CAD - swarm v1",
+  "inputs_sha256": {
+    "logistics/params.yaml": "9709ab28d7274ab13db083bdb3299977a4e2e8f848209a8bd62ea011a26d34e1",
+    "logistics/notes/cad_spec.md": "972e199ba5cd4090527617ea6643f98413c62fe4b2acafceba4529fb94468969",
+    "logistics/notes/design.md": "f0e8c6fa6b5421771c29c452ca2a66dfb6403aead8fe6695e46ae8ea160c736c",
+    "logistics/out/logistics.json": "b48bb3bdcc6ebb5583f63f57ad8e0e26ef3fc6ba23359d2d3a700a3e25be4eb3",
+    "logistics/out/seed_manifest.json": "b56f9b6b0524e6bb3d75a08b40ea78267cbca343c5f18aa7aa01132cba498a6e",
+    "logistics/out/vehicle_bom.json": "f1881ec518b70d84169c696091fd9eb0338830f83b35920907ca33d90bf02fcf",
+    "collector/out/element.json": "98718d49fea409486f62f6c46424bed259671707a0f5863b0f5ecccf40344be0",
+    "collector/notes/cad_spec.md": "1119a06ceb330c2d6c4faea056869e1054e08bcbdbc5d68e2312239320af2e67"
+  },
+  "units": {
+    "step": "mm",
+    "glb": "m, glTF Y-up"
+  },
+  "step_reopen": {
+    "seed_transporter": {
+      "solids": 505,
+      "valid_solids": 505,
+      "subgroups": 22,
+      "size_m": [
+        70.0,
+        30.23,
+        36.7862
+      ],
+      "glb_size_m": [
+        70.0,
+        30.2299,
+        36.8034
+      ],
+      "named_solid_counts": {
+        "Central spine and load rings 01": 66,
+        "Photovoltaic wing 01": 1,
+        "Wing mast reel and drive 01": 1,
+        "Photovoltaic wing 02": 1,
+        "Wing mast reel and drive 02": 1,
+        "Photovoltaic wing 03": 1,
+        "Wing mast reel and drive 03": 1,
+        "Photovoltaic wing 04": 1,
+        "Wing mast reel and drive 04": 1,
+        "Photovoltaic wing 05": 1,
+        "Wing mast reel and drive 05": 1,
+        "Photovoltaic wing 06": 1,
+        "Wing mast reel and drive 06": 1,
+        "Photovoltaic wing 07": 1,
+        "Wing mast reel and drive 07": 1,
+        "Photovoltaic wing 08": 1,
+        "Wing mast reel and drive 08": 1,
+        "Photovoltaic wing 09": 1,
+        "Wing mast reel and drive 09": 1,
+        "Photovoltaic wing 10": 1,
+        "Wing mast reel and drive 10": 1,
+        "Photovoltaic wing 11": 1,
+        "Wing mast reel and drive 11": 1,
+        "Photovoltaic wing 12": 1,
+        "Wing mast reel and drive 12": 1,
+        "Gridded ion head and gimbal 01": 2,
+        "Isolated power processor 01": 1,
+        "Gridded ion head and gimbal 02": 2,
+        "Isolated power processor 02": 1,
+        "Gridded ion head and gimbal 03": 2,
+        "Isolated power processor 03": 1,
+        "Gridded ion head and gimbal 04": 2,
+        "Isolated power processor 04": 1,
+        "Gridded ion head and gimbal 05": 2,
+        "Isolated power processor 05": 1,
+        "Gridded ion head and gimbal 06": 2,
+        "Isolated power processor 06": 1,
+        "Gridded ion head and gimbal 07": 2,
+        "Isolated power processor 07": 1,
+        "Gridded ion head and gimbal 08": 2,
+        "Isolated power processor 08": 1,
+        "Gridded ion head and gimbal 09": 2,
+        "Isolated power processor 09": 1,
+        "Gridded ion head and gimbal 10": 2,
+        "Isolated power processor 10": 1,
+        "Gridded ion head and gimbal 11": 2,
+        "Isolated power processor 11": 1,
+        "Gridded ion head and gimbal 12": 2,
+        "Isolated power processor 12": 1,
+        "Gridded ion head and gimbal 13": 2,
+        "Isolated power processor 13": 1,
+        "Gridded ion head and gimbal 14": 2,
+        "Isolated power processor 14": 1,
+        "Gridded ion head and gimbal 15": 2,
+        "Isolated power processor 15": 1,
+        "Gridded ion head and gimbal 16": 2,
+        "Isolated power processor 16": 1,
+        "Gridded ion head and gimbal 17": 2,
+        "Isolated power processor 17": 1,
+        "Gridded ion head and gimbal 18": 2,
+        "Isolated power processor 18": 1,
+        "Gridded ion head and gimbal 19": 2,
+        "Isolated power processor 19": 1,
+        "Gridded ion head and gimbal 20": 2,
+        "Isolated power processor 20": 1,
+        "Gridded ion head and gimbal 21": 2,
+        "Isolated power processor 21": 1,
+        "Gridded ion head and gimbal 22": 2,
+        "Isolated power processor 22": 1,
+        "Gridded ion head and gimbal 23": 2,
+        "Isolated power processor 23": 1,
+        "Gridded ion head and gimbal 24": 2,
+        "Isolated power processor 24": 1,
+        "Gridded ion head and gimbal 25": 2,
+        "Isolated power processor 25": 1,
+        "Gridded ion head and gimbal 26": 2,
+        "Isolated power processor 26": 1,
+        "Gridded ion head and gimbal 27": 2,
+        "Isolated power processor 27": 1,
+        "Gridded ion head and gimbal 28": 2,
+        "Isolated power processor 28": 1,
+        "Gridded ion head and gimbal 29": 2,
+        "Isolated power processor 29": 1,
+        "Gridded ion head and gimbal 30": 2,
+        "Isolated power processor 30": 1,
+        "Gridded ion head and gimbal 31": 2,
+        "Isolated power processor 31": 1,
+        "Gridded ion head and gimbal 32": 2,
+        "Isolated power processor 32": 1,
+        "Gridded ion head and gimbal 33": 2,
+        "Isolated power processor 33": 1,
+        "Gridded ion head and gimbal 34": 2,
+        "Isolated power processor 34": 1,
+        "Gridded ion head and gimbal 35": 2,
+        "Isolated power processor 35": 1,
+        "Gridded ion head and gimbal 36": 2,
+        "Isolated power processor 36": 1,
+        "Gridded ion head and gimbal 37": 2,
+        "Isolated power processor 37": 1,
+        "Gridded ion head and gimbal 38": 2,
+        "Isolated power processor 38": 1,
+        "Gridded ion head and gimbal 39": 2,
+        "Isolated power processor 39": 1,
+        "Gridded ion head and gimbal 40": 2,
+        "Isolated power processor 40": 1,
+        "Gridded ion head and gimbal 41": 2,
+        "Isolated power processor 41": 1,
+        "Gridded ion head and gimbal 42": 2,
+        "Isolated power processor 42": 1,
+        "Gridded ion head and gimbal 43": 2,
+        "Isolated power processor 43": 1,
+        "Gridded ion head and gimbal 44": 2,
+        "Isolated power processor 44": 1,
+        "Gridded ion head and gimbal 45": 2,
+        "Isolated power processor 45": 1,
+        "Gridded ion head and gimbal 46": 2,
+        "Isolated power processor 46": 1,
+        "Gridded ion head and gimbal 47": 2,
+        "Isolated power processor 47": 1,
+        "Gridded ion head and gimbal 48": 2,
+        "Isolated power processor 48": 1,
+        "Xenon tank 01": 2,
+        "Xenon tank 02": 2,
+        "Xenon tank 03": 2,
+        "Xenon tank 04": 2,
+        "Xenon tank 05": 2,
+        "Xenon tank 06": 2,
+        "Xenon tank 07": 2,
+        "Xenon tank 08": 2,
+        "Xenon tank 09": 2,
+        "Xenon tank 10": 2,
+        "Xenon tank 11": 2,
+        "Xenon tank 12": 2,
+        "Xenon tank 13": 2,
+        "Xenon tank 14": 2,
+        "Shadowed radiator panel 01": 1,
+        "Shadowed radiator panel 02": 1,
+        "Shadowed radiator panel 03": 1,
+        "Shadowed radiator panel 04": 1,
+        "Shadowed radiator panel 05": 1,
+        "Shadowed radiator panel 06": 1,
+        "Shadowed radiator panel 07": 1,
+        "Shadowed radiator panel 08": 1,
+        "Shadowed radiator panel 09": 1,
+        "Shadowed radiator panel 10": 1,
+        "Gas distribution and filters 01": 1,
+        "Gas distribution and filters 02": 1,
+        "Gas distribution and filters 03": 1,
+        "Gas distribution and filters 04": 1,
+        "Cold plate and pumped loop 01": 1,
+        "Cold plate and pumped loop 02": 1,
+        "Electrical distribution and harness 01": 1,
+        "Electrical distribution and harness 02": 1,
+        "Energy storage 01": 1,
+        "Energy storage 02": 1,
+        "Energy storage 03": 1,
+        "Energy storage 04": 1,
+        "Pointing and safing 01": 1,
+        "Pointing and safing 02": 1,
+        "Pointing and safing 03": 1,
+        "Pointing and safing 04": 1,
+        "Guidance and clock 01": 1,
+        "Guidance and clock 02": 1,
+        "Sunshield quadrants 01": 2,
+        "Sunshield quadrants 02": 2,
+        "Sunshield quadrants 03": 2,
+        "Sunshield quadrants 04": 2,
+        "Deep space terminal 01": 3,
+        "Berthing robot and interface 01": 2,
+        "Deep space terminal 02": 3,
+        "Berthing robot and interface 02": 2,
+        "Debris blankets and brackets 01": 14,
+        "Primary deck and cargo rails 01": 44,
+        "Fuel tank 01": 1,
+        "Fuel tank 02": 1,
+        "Fuel tank 03": 1,
+        "Fuel tank 04": 1,
+        "Oxidizer tank 01": 1,
+        "Oxidizer tank 02": 1,
+        "Oxidizer tank 03": 1,
+        "Oxidizer tank 04": 1,
+        "Throttle engine including valve pack 01": 2,
+        "Throttle engine including valve pack 02": 2,
+        "Throttle engine including valve pack 03": 2,
+        "Throttle engine including valve pack 04": 2,
+        "Throttle engine including valve pack 05": 2,
+        "Throttle engine including valve pack 06": 2,
+        "Helium bottles and manifolds 01": 1,
+        "Helium bottles and manifolds 02": 1,
+        "Helium bottles and manifolds 03": 1,
+        "Helium bottles and manifolds 04": 1,
+        "Landing struts footpads 01": 4,
+        "Landing struts footpads 02": 4,
+        "Landing struts footpads 03": 4,
+        "Landing struts footpads 04": 4,
+        "Landing struts footpads 05": 4,
+        "Landing struts footpads 06": 4,
+        "Surface power pack 01": 1,
+        "Surface power pack 02": 1,
+        "Navigation and communications 01": 1,
+        "Navigation and communications 02": 1,
+        "Short arc solar wings 01": 3,
+        "Short arc solar wings 02": 3,
+        "Attitude jets feed and flight wiring 01": 1,
+        "Shield and thermal control 01": 1,
+        "Discharge winch and ramp 01": 1,
+        "Cruise cargo restraint frame 01": 48,
+        "Electrolysis vessel with replaceable liner shipping box 01": 1,
+        "Opposed-drum digger shipping box 01": 1,
+        "Unpressurized hall shell and sunshade shipping box 01": 1,
+        "Utility and consumables skids shipping box 01": 1,
+        "Articulated PV wing shipping box 01": 1,
+        "Articulated PV wing shipping box 02": 1,
+        "Articulated PV wing shipping box 03": 1,
+        "Articulated PV wing shipping box 04": 1,
+        "Articulated PV wing shipping box 05": 1,
+        "Articulated PV wing shipping box 06": 1,
+        "Articulated PV wing shipping box 07": 1,
+        "Articulated PV wing shipping box 08": 1,
+        "Articulated PV wing shipping box 09": 1,
+        "Shade baffle and piping cassettes shipping box 01": 1,
+        "Hot bus and regulated supply shipping box 01": 1,
+        "Clean-room radiator panels shipping box 01": 1,
+        "Drainback pumps and accumulators shipping box 01": 1,
+        "Process radiator panels shipping box 01": 1,
+        "Process radiator panels shipping box 02": 1,
+        "Process radiator panels shipping box 03": 1,
+        "Survival battery drawer shipping box 01": 1,
+        "Power trunks and disconnects shipping box 01": 1,
+        "Power trunks and disconnects shipping box 02": 1,
+        "repacked spares shipping box 01": 1,
+        "repacked spares shipping box 02": 1,
+        "repacked spares shipping box 03": 1,
+        "repacked spares shipping box 04": 1,
+        "Survey and power anchors shipping box 01": 1,
+        "Survey and power anchors shipping box 02": 1,
+        "Survey and power anchors shipping box 03": 1
+      }
+    },
+    "lunar_ascent": {
+      "solids": 37,
+      "valid_solids": 37,
+      "subgroups": 3,
+      "size_m": [
+        6.2569,
+        6.2569,
+        6.6
+      ],
+      "glb_size_m": [
+        6.2561,
+        6.2565,
+        6.6
+      ],
+      "named_solid_counts": {
+        "Load frame and rack 01": 18,
+        "Hydrogen tank 01": 1,
+        "Oxygen tank 01": 1,
+        "Hydrolox engine and gimbal 01": 2,
+        "Hydrolox engine and gimbal 02": 2,
+        "Hydrolox engine and gimbal 03": 2,
+        "Manifolds coolers valves pressurant 01": 1,
+        "Flight power and nav box 01": 1,
+        "Leg and base hardpoints 01": 2,
+        "Leg and base hardpoints 02": 2,
+        "Leg and base hardpoints 03": 2,
+        "Leg and base hardpoints 04": 2,
+        "Docking and disposal kit 01": 1
+      }
+    }
+  },
+  "flight_hardware_bom": {
+    "parts": [
+      {
+        "stage": "ascent",
+        "part": "Load frame and rack",
+        "count": 1,
+        "each_kg": 410.0,
+        "envelope_m": "4.0 dia x 3.5",
+        "material_and_function": "Al-Li truss and Ti latches supports detachable 10 t rack",
+        "line_mass_kg": 410.0
+      },
+      {
+        "stage": "ascent",
+        "part": "Hydrogen tank",
+        "count": 1,
+        "each_kg": 470.0,
+        "envelope_m": "3.1 dia x 5.2",
+        "material_and_function": "Al-Li vacuum-jacketed capsule MLI and vent mast",
+        "line_mass_kg": 470.0
+      },
+      {
+        "stage": "ascent",
+        "part": "Oxygen tank",
+        "count": 1,
+        "each_kg": 245.0,
+        "envelope_m": "2.55 dia x 3.1",
+        "material_and_function": "Al-Li insulated capsule",
+        "line_mass_kg": 245.0
+      },
+      {
+        "stage": "ascent",
+        "part": "Hydrolox engine and gimbal",
+        "count": 3,
+        "each_kg": 130.0,
+        "envelope_m": "0.85 dia x 1.3",
+        "material_and_function": "Ni alloy chamber Cu liner actuators",
+        "line_mass_kg": 390.0
+      },
+      {
+        "stage": "ascent",
+        "part": "Manifolds coolers valves pressurant",
+        "count": 1,
+        "each_kg": 220.0,
+        "envelope_m": "1.2 x 1.0 x 1.0",
+        "material_and_function": "Steel lines He COPV vacuum jacket and cryocouplers",
+        "line_mass_kg": 220.0
+      },
+      {
+        "stage": "ascent",
+        "part": "Flight power and nav box",
+        "count": 1,
+        "each_kg": 140.0,
+        "envelope_m": "0.85 x 0.6 x 0.55",
+        "material_and_function": "Al chassis Li-ion IMU lidar computer UHF",
+        "line_mass_kg": 140.0
+      },
+      {
+        "stage": "ascent",
+        "part": "Leg and base hardpoints",
+        "count": 4,
+        "each_kg": 85.0,
+        "envelope_m": "1.7 x 0.4 x 0.3",
+        "material_and_function": "Ti flexure Al tube unloaded at liftoff",
+        "line_mass_kg": 340.0
+      },
+      {
+        "stage": "ascent",
+        "part": "Docking and disposal kit",
+        "count": 1,
+        "each_kg": 180.0,
+        "envelope_m": "1.4 dia x 0.45",
+        "material_and_function": "Al guide ring valves small thrusters cabling",
+        "line_mass_kg": 180.0
+      },
+      {
+        "stage": "bus",
+        "part": "Central spine and load rings",
+        "count": 1,
+        "each_kg": 2100.0,
+        "envelope_m": "4.8 dia x 6.2",
+        "material_and_function": "Al-Li isogrid CFRP struts Ti docking fittings",
+        "line_mass_kg": 2100.0
+      },
+      {
+        "stage": "bus",
+        "part": "Photovoltaic wing",
+        "count": 12,
+        "each_kg": 290.0,
+        "envelope_m": "4 x 30 x 0.03 deployed",
+        "material_and_function": "III-V cells on polyimide with quartz cover and Al traces",
+        "line_mass_kg": 3480.0
+      },
+      {
+        "stage": "bus",
+        "part": "Wing mast reel and drive",
+        "count": 12,
+        "each_kg": 95.0,
+        "envelope_m": "0.8 dia x 4.2 stowed",
+        "material_and_function": "CFRP boom Ti root bearing and two axis motor",
+        "line_mass_kg": 1140.0
+      },
+      {
+        "stage": "bus",
+        "part": "Gridded ion head and gimbal",
+        "count": 48,
+        "each_kg": 32.0,
+        "envelope_m": "0.55 dia x 0.8",
+        "material_and_function": "Mo grids ceramic insulators Ti gimbal",
+        "line_mass_kg": 1536.0
+      },
+      {
+        "stage": "bus",
+        "part": "Isolated power processor",
+        "count": 48,
+        "each_kg": 31.0,
+        "envelope_m": "0.6 x 0.45 x 0.3",
+        "material_and_function": "SiC switches Al cold plate harness",
+        "line_mass_kg": 1488.0
+      },
+      {
+        "stage": "bus",
+        "part": "Xenon tank",
+        "count": 14,
+        "each_kg": 110.0,
+        "envelope_m": "1.45 dia sphere OD",
+        "material_and_function": "Ti liner CFRP overwrap isolation valve",
+        "line_mass_kg": 1540.0
+      },
+      {
+        "stage": "bus",
+        "part": "Gas distribution and filters",
+        "count": 4,
+        "each_kg": 65.0,
+        "envelope_m": "0.8 x 0.45 x 0.4",
+        "material_and_function": "SS regulators redundant feed strings",
+        "line_mass_kg": 260.0
+      },
+      {
+        "stage": "bus",
+        "part": "Shadowed radiator panel",
+        "count": 10,
+        "each_kg": 104.0,
+        "envelope_m": "4 x 8 x 0.045",
+        "material_and_function": "Al honeycomb heat pipes optical solar reflectors one face",
+        "line_mass_kg": 1040.0
+      },
+      {
+        "stage": "bus",
+        "part": "Cold plate and pumped loop",
+        "count": 2,
+        "each_kg": 230.0,
+        "envelope_m": "1.0 x 0.8 x 0.7",
+        "material_and_function": "Al cold plates stainless tubes separate pumped loops",
+        "line_mass_kg": 460.0
+      },
+      {
+        "stage": "bus",
+        "part": "Electrical distribution and harness",
+        "count": 2,
+        "each_kg": 225.0,
+        "envelope_m": "1.1 x 0.8 x 0.5",
+        "material_and_function": "Al/Cu trunk SiC breakers",
+        "line_mass_kg": 450.0
+      },
+      {
+        "stage": "bus",
+        "part": "Energy storage",
+        "count": 4,
+        "each_kg": 150.0,
+        "envelope_m": "0.8 x 0.6 x 0.45",
+        "material_and_function": "Li-ion 20 kWh module with Al case",
+        "line_mass_kg": 600.0
+      },
+      {
+        "stage": "bus",
+        "part": "Sunshield quadrants",
+        "count": 4,
+        "each_kg": 130.0,
+        "envelope_m": "4 x 4 x 0.12",
+        "material_and_function": "Titanium foil ceramic fabric and Al foil standoffs",
+        "line_mass_kg": 520.0
+      },
+      {
+        "stage": "bus",
+        "part": "Pointing and safing",
+        "count": 4,
+        "each_kg": 95.0,
+        "envelope_m": "0.6 x 0.55 x 0.5",
+        "material_and_function": "Steel momentum wheel star tracker IMU and small gas jets",
+        "line_mass_kg": 380.0
+      },
+      {
+        "stage": "bus",
+        "part": "Guidance and clock",
+        "count": 2,
+        "each_kg": 48.0,
+        "envelope_m": "0.6 x 0.4 x 0.35",
+        "material_and_function": "Rad-tolerant Si compute and memory on Al card cage",
+        "line_mass_kg": 96.0
+      },
+      {
+        "stage": "bus",
+        "part": "Deep space terminal",
+        "count": 2,
+        "each_kg": 110.0,
+        "envelope_m": "2 dia x 0.8 deployed",
+        "material_and_function": "CFRP dish X/Ka feed amplifier and ranging transponder",
+        "line_mass_kg": 220.0
+      },
+      {
+        "stage": "bus",
+        "part": "Berthing robot and interface",
+        "count": 2,
+        "each_kg": 170.0,
+        "envelope_m": "3 reach x 0.45 stowed cross section",
+        "material_and_function": "Al arm Ti soft-capture latch and load cell",
+        "line_mass_kg": 340.0
+      },
+      {
+        "stage": "bus",
+        "part": "Debris blankets and brackets",
+        "count": 1,
+        "each_kg": 550.0,
+        "envelope_m": "4.9 dia x 6.3 distributed",
+        "material_and_function": "Nextel multilayer shield cabling brackets and spares",
+        "line_mass_kg": 550.0
+      },
+      {
+        "stage": "lander",
+        "part": "Primary deck and cargo rails",
+        "count": 1,
+        "each_kg": 1050.0,
+        "envelope_m": "5.6 dia x 1.1",
+        "material_and_function": "Al-Li beams Ti locks robotic roll-off",
+        "line_mass_kg": 1050.0
+      },
+      {
+        "stage": "lander",
+        "part": "Fuel tank",
+        "count": 4,
+        "each_kg": 145.0,
+        "envelope_m": "2.65 dia sphere OD",
+        "material_and_function": "Ti bladder tank MMH standoff blanket",
+        "line_mass_kg": 580.0
+      },
+      {
+        "stage": "lander",
+        "part": "Oxidizer tank",
+        "count": 4,
+        "each_kg": 150.0,
+        "envelope_m": "2.65 dia sphere OD",
+        "material_and_function": "Ti diaphragm tank MON-3 standoff blanket",
+        "line_mass_kg": 600.0
+      },
+      {
+        "stage": "lander",
+        "part": "Throttle engine including valve pack",
+        "count": 6,
+        "each_kg": 120.0,
+        "envelope_m": "0.8 dia x 1.4",
+        "material_and_function": "Ni chamber and refractory nozzle 100 kN assumption",
+        "line_mass_kg": 720.0
+      },
+      {
+        "stage": "lander",
+        "part": "Helium bottles and manifolds",
+        "count": 4,
+        "each_kg": 80.0,
+        "envelope_m": "0.6 dia x 1.5",
+        "material_and_function": "CFRP Ti-lined bottle regulators stainless tubing",
+        "line_mass_kg": 320.0
+      },
+      {
+        "stage": "lander",
+        "part": "Landing struts footpads",
+        "count": 6,
+        "each_kg": 105.0,
+        "envelope_m": "3.2 x 0.9 x 0.5",
+        "material_and_function": "Al crush cartridge Ti foot joint deployed spread 9 m",
+        "line_mass_kg": 630.0
+      },
+      {
+        "stage": "lander",
+        "part": "Surface power pack",
+        "count": 2,
+        "each_kg": 180.0,
+        "envelope_m": "1.2 x 0.7 x 0.55",
+        "material_and_function": "Li-ion 24 kWh module charge from bus before release",
+        "line_mass_kg": 360.0
+      },
+      {
+        "stage": "lander",
+        "part": "Short arc solar wings",
+        "count": 2,
+        "each_kg": 100.0,
+        "envelope_m": "2 x 6 x 0.03",
+        "material_and_function": "III-V coverglass foldout Al hinge and drive",
+        "line_mass_kg": 200.0
+      },
+      {
+        "stage": "lander",
+        "part": "Navigation and communications",
+        "count": 2,
+        "each_kg": 90.0,
+        "envelope_m": "0.7 x 0.5 x 0.45",
+        "material_and_function": "Si computers Ka relay radar lidar and IMU",
+        "line_mass_kg": 180.0
+      },
+      {
+        "stage": "lander",
+        "part": "Attitude jets feed and flight wiring",
+        "count": 1,
+        "each_kg": 220.0,
+        "envelope_m": "4.5 dia x 0.25 distributed",
+        "material_and_function": "Ti brackets Cu wire valve clusters",
+        "line_mass_kg": 220.0
+      },
+      {
+        "stage": "lander",
+        "part": "Shield and thermal control",
+        "count": 1,
+        "each_kg": 450.0,
+        "envelope_m": "5.9 dia x 0.25 stowed",
+        "material_and_function": "Nextel Ti sunshield Al radiator straps thermostats",
+        "line_mass_kg": 450.0
+      },
+      {
+        "stage": "lander",
+        "part": "Discharge winch and ramp",
+        "count": 1,
+        "each_kg": 300.0,
+        "envelope_m": "4 x 1.6 x 0.35 folded",
+        "material_and_function": "Al telescoping rails brushless motor and bridles",
+        "line_mass_kg": 300.0
+      }
+    ],
+    "base_t": {
+      "ascent": 2.395,
+      "bus": 16.2,
+      "lander": 5.609999999999999
+    },
+    "design_dry_t": {
+      "ascent": 2.8261,
+      "bus": 19.116,
+      "lander": 6.619799999999999
+    },
+    "design_growth_fraction": 0.18,
+    "basis": "Engineering allocations; envelopes and masses unqualified."
+  },
+  "render_instance_counts": {
+    "Central spine and load rings": 1,
+    "Photovoltaic wing": 12,
+    "Wing mast reel and drive": 12,
+    "Gridded ion head and gimbal": 48,
+    "Isolated power processor": 48,
+    "Xenon tank": 14,
+    "Shadowed radiator panel": 10,
+    "Gas distribution and filters": 4,
+    "Cold plate and pumped loop": 2,
+    "Electrical distribution and harness": 2,
+    "Energy storage": 4,
+    "Pointing and safing": 4,
+    "Guidance and clock": 2,
+    "Sunshield quadrants": 4,
+    "Deep space terminal": 2,
+    "Berthing robot and interface": 2,
+    "Debris blankets and brackets": 1,
+    "Primary deck and cargo rails": 1,
+    "Fuel tank": 4,
+    "Oxidizer tank": 4,
+    "Throttle engine including valve pack": 6,
+    "Helium bottles and manifolds": 4,
+    "Landing struts footpads": 6,
+    "Surface power pack": 2,
+    "Navigation and communications": 2,
+    "Short arc solar wings": 2,
+    "Attitude jets feed and flight wiring": 1,
+    "Shield and thermal control": 1,
+    "Discharge winch and ramp": 1,
+    "Cruise cargo restraint frame": 1,
+    "Electrolysis vessel with replaceable liner shipping box": 1,
+    "Opposed-drum digger shipping box": 1,
+    "Unpressurized hall shell and sunshade shipping box": 1,
+    "Utility and consumables skids shipping box": 1,
+    "Articulated PV wing shipping box": 9,
+    "Shade baffle and piping cassettes shipping box": 1,
+    "Hot bus and regulated supply shipping box": 1,
+    "Clean-room radiator panels shipping box": 1,
+    "Drainback pumps and accumulators shipping box": 1,
+    "Process radiator panels shipping box": 3,
+    "Survival battery drawer shipping box": 1,
+    "Power trunks and disconnects shipping box": 2,
+    "repacked spares shipping box": 4,
+    "Survey and power anchors shipping box": 3,
+    "Load frame and rack": 1,
+    "Hydrogen tank": 1,
+    "Oxygen tank": 1,
+    "Hydrolox engine and gimbal": 3,
+    "Manifolds coolers valves pressurant": 1,
+    "Flight power and nav box": 1,
+    "Leg and base hardpoints": 4,
+    "Docking and disposal kit": 1
+  },
+  "rack_01": {
+    "box_placements_name_min_xyz_size_m": [
+      [
+        "Electrolysis vessel with replaceable liner",
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          2.8,
+          2.5
+        ]
+      ],
+      [
+        "Opposed-drum digger",
+        [
+          0.0,
+          2.8,
+          0.0
+        ],
+        [
+          3.2,
+          2.1,
+          1.8
+        ]
+      ],
+      [
+        "Unpressurized hall shell and sunshade",
+        [
+          3.5,
+          0.0,
+          0.0
+        ],
+        [
+          1.2,
+          4,
+          2
+        ]
+      ],
+      [
+        "Utility and consumables skids",
+        [
+          0.0,
+          2.8,
+          1.8
+        ],
+        [
+          2.4,
+          1.8,
+          1.7
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          2.4,
+          4.0,
+          1.8
+        ],
+        [
+          2.5,
+          0.65,
+          4.0
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          3.5,
+          0.0,
+          2.0
+        ],
+        [
+          0.65,
+          4.0,
+          2.5
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          4.15,
+          0.0,
+          2.0
+        ],
+        [
+          0.65,
+          4.0,
+          2.5
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          0.0,
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          0.65,
+          4.0
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          2.5,
+          0.0,
+          2.5
+        ],
+        [
+          0.65,
+          4.0,
+          2.5
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          0.0,
+          0.65,
+          2.5
+        ],
+        [
+          2.5,
+          0.65,
+          4.0
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          0.0,
+          1.3,
+          2.5
+        ],
+        [
+          2.5,
+          0.65,
+          4.0
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          0.0,
+          1.95,
+          2.5
+        ],
+        [
+          2.5,
+          0.65,
+          4.0
+        ]
+      ],
+      [
+        "Articulated PV wing",
+        [
+          0.0,
+          2.6,
+          3.5
+        ],
+        [
+          2.5,
+          0.65,
+          4.0
+        ]
+      ],
+      [
+        "Shade baffle and piping cassettes",
+        [
+          0.0,
+          3.25,
+          3.5
+        ],
+        [
+          2,
+          0.9,
+          3
+        ]
+      ],
+      [
+        "Hot bus and regulated supply",
+        [
+          3.15,
+          0.0,
+          4.5
+        ],
+        [
+          1.8,
+          1.6,
+          1.3
+        ]
+      ],
+      [
+        "Clean-room radiator panels",
+        [
+          4.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          3,
+          3
+        ]
+      ],
+      [
+        "Drainback pumps and accumulators",
+        [
+          3.2,
+          4.0,
+          0.0
+        ],
+        [
+          1.8,
+          1.1,
+          1.5
+        ]
+      ],
+      [
+        "Process radiator panels",
+        [
+          3.2,
+          4.65,
+          1.5
+        ],
+        [
+          2,
+          0.4,
+          3
+        ]
+      ],
+      [
+        "Process radiator panels",
+        [
+          0.0,
+          4.6,
+          1.8
+        ],
+        [
+          2,
+          0.4,
+          3
+        ]
+      ],
+      [
+        "Process radiator panels",
+        [
+          4.8,
+          1.6,
+          3.0
+        ],
+        [
+          0.4,
+          2,
+          3
+        ]
+      ],
+      [
+        "Survival battery drawer",
+        [
+          3.15,
+          1.6,
+          4.5
+        ],
+        [
+          1.4,
+          0.9,
+          0.8
+        ]
+      ],
+      [
+        "Power trunks and disconnects",
+        [
+          2.0,
+          4.65,
+          1.8
+        ],
+        [
+          1.1,
+          0.6,
+          1.4
+        ]
+      ],
+      [
+        "Power trunks and disconnects",
+        [
+          2.0,
+          4.65,
+          3.2
+        ],
+        [
+          1.1,
+          0.6,
+          1.4
+        ]
+      ],
+      [
+        "repacked spares",
+        [
+          2.4,
+          2.8,
+          1.8
+        ],
+        [
+          1.0,
+          1.0,
+          0.60375
+        ]
+      ],
+      [
+        "repacked spares",
+        [
+          3.15,
+          2.5,
+          4.5
+        ],
+        [
+          1.0,
+          1.0,
+          0.60375
+        ]
+      ],
+      [
+        "repacked spares",
+        [
+          4.15,
+          2.5,
+          4.5
+        ],
+        [
+          0.60375,
+          1.0,
+          1.0
+        ]
+      ],
+      [
+        "repacked spares",
+        [
+          0.0,
+          4.15,
+          4.8
+        ],
+        [
+          1.0,
+          1.0,
+          0.60375
+        ]
+      ],
+      [
+        "Survey and power anchors",
+        [
+          4.7,
+          3.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.5,
+          1.1
+        ]
+      ],
+      [
+        "Survey and power anchors",
+        [
+          4.7,
+          3.5,
+          0.0
+        ],
+        [
+          0.5,
+          0.5,
+          1.1
+        ]
+      ],
+      [
+        "Survey and power anchors",
+        [
+          2.0,
+          3.25,
+          3.5
+        ],
+        [
+          0.5,
+          0.5,
+          1.1
+        ]
+      ]
+    ],
+    "sum_shipping_boxes_m3": 141.04999999999998,
+    "rack_clear_dims_m": [
+      5.25,
+      5.25,
+      12.5
+    ],
+    "component_shipping_dims_m": {
+      "Electrolysis vessel with replaceable liner": [
+        3.5,
+        2.5,
+        2.8
+      ],
+      "Opposed-drum digger": [
+        3.2,
+        2.1,
+        1.8
+      ],
+      "Hot bus and regulated supply": [
+        1.6,
+        1.3,
+        1.8
+      ],
+      "Utility and consumables skids": [
+        2.4,
+        1.8,
+        1.7
+      ],
+      "Unpressurized hall shell and sunshade": [
+        4,
+        2,
+        1.2
+      ],
+      "Drainback pumps and accumulators": [
+        1.8,
+        1.1,
+        1.5
+      ],
+      "Shade baffle and piping cassettes": [
+        3,
+        2,
+        0.9
+      ],
+      "Survival battery drawer": [
+        1.4,
+        0.9,
+        0.8
+      ],
+      "Power trunks and disconnects": [
+        1.4,
+        1.1,
+        0.6
+      ],
+      "Clean-room radiator panels": [
+        3,
+        3,
+        0.4
+      ],
+      "Articulated PV wing": [
+        4.0,
+        2.5,
+        0.65
+      ],
+      "Process radiator panels": [
+        3,
+        2,
+        0.4
+      ],
+      "Survey and power anchors": [
+        1.1,
+        0.5,
+        0.5
+      ]
+    },
+    "rack": 1,
+    "hardware_kg": 9517.0,
+    "packed_spares_kg": 483.0,
+    "net_kg": 10000,
+    "hardware_units": {
+      "Electrolysis vessel with replaceable liner": 1,
+      "Opposed-drum digger": 1,
+      "Hot bus and regulated supply": 1,
+      "Utility and consumables skids": 1,
+      "Unpressurized hall shell and sunshade": 1,
+      "Drainback pumps and accumulators": 1,
+      "Shade baffle and piping cassettes": 1,
+      "Survival battery drawer": 1,
+      "Power trunks and disconnects": 2,
+      "Clean-room radiator panels": 1,
+      "Articulated PV wing": 9,
+      "Process radiator panels": 3,
+      "Survey and power anchors": 3
+    }
+  },
+  "drawing_materials": {
+    "alloy": [
+      "b9c9cc",
+      0.76,
+      0.3
+    ],
+    "dark": [
+      "344951",
+      0.72,
+      0.35
+    ],
+    "carbon": [
+      "30424c",
+      0.38,
+      0.38
+    ],
+    "gold": [
+      "cf9654",
+      0.67,
+      0.32
+    ],
+    "foil": [
+      "efd195",
+      0.73,
+      0.27
+    ],
+    "cell": [
+      "2e4b83",
+      0.46,
+      0.3
+    ],
+    "pvtrace": [
+      "9aacc9",
+      0.55,
+      0.29
+    ],
+    "silver": [
+      "d9e3e7",
+      0.68,
+      0.24
+    ],
+    "thermal": [
+      "dbe6e8",
+      0.32,
+      0.39
+    ],
+    "copper": [
+      "b97044",
+      0.74,
+      0.33
+    ],
+    "fuel": [
+      "b79564",
+      0.6,
+      0.31
+    ],
+    "oxid": [
+      "94acb7",
+      0.63,
+      0.32
+    ],
+    "grid": [
+      "617780",
+      0.57,
+      0.31
+    ],
+    "white": [
+      "e2ddd0",
+      0.26,
+      0.44
+    ],
+    "blue": [
+      "597980",
+      0.48,
+      0.44
+    ],
+    "amber": [
+      "c57942",
+      0.36,
+      0.39
+    ],
+    "rubber": [
+      "262d35",
+      0.11,
+      0.66
+    ],
+    "glass": [
+      "25444e",
+      0.48,
+      0.16
+    ]
+  },
+  "checks": {
+    "pv_area_m2": 1440.0,
+    "radiator_area_m2": 320.0,
+    "cruise_wet_kg": 121261.00984947785,
+    "radiator_headroom_kW": 41.37903047652145,
+    "electrical_headroom_at_1AU_kW": 185.8311065321472,
+    "rack_boxes": 30
+  },
+  "caveats": "Vendor masses and envelopes are LOG allocations. Sub-solids split a line item visually. No mass inferred from CAD volume. Rack frame represents support hardware within the interfaces, with no separately allocated mass. Surface dress is GLB-only. Public reference fleet is comparative scenery."
+}

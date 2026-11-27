@@ -1,0 +1,148 @@
+# Stellar-engine baseline: redirect the Solar System with solar mirrors or a star-fed jet.
+# Hardware and efficiency allowances are assumptions unless attributed in notes.
+constants:
+  L_sun_W: 3.828e+26
+  GM_sun_m3_s2: 1.3271244e+20
+  R_sun_m: 6.957e+8
+  G_m3_kg_s2: 6.67430e-11
+  AU_m: 1.495978707e+11
+  c_m_s: 299792458
+  sigma_SB: 5.670374419e-8
+  k_B_J_K: 1.380649e-23
+  g0_m_s2: 9.80665
+  M_mercury_kg: 3.3011e+23
+  R_mercury_m: 2.4397e+6
+  M_moon_kg: 7.342e+22
+  M_main_belt_kg: 2.389e+21
+  a_mercury_AU: 0.387098
+  earth_radius_AU: 1.0  # circular heliocentric orbit
+  mercury_escape_km_s: 4.25
+  moon_escape_km_s: 2.38
+  aluminum_density_kg_m3: 2700
+  atom_He4_u: 4.00260325413
+  atom_C12_u: 12.0
+lifting_mirror:
+  radius_AU: 0.4
+  side_m: 1000
+  areal_density_g_m2: 6
+  sensitivity_g_m2: [2, 6, 10]
+  reflectivity: 0.90
+  absorptance: 0.10
+  total_emissivity: 0.45
+  # ASSUMPTION: 200 °C screening limit for directly aluminised polyimide film.
+  # Derated by 90 °C from Dunmore's 290 °C film rating to allow for
+  # temperature nonuniformity and degradation. Flight laminate qualification is open.
+  # https://www.dunmore.com/products/aluminized-polyimide-film.html
+  temperature_limit_K: 473.15
+  intercept: 0.85
+  electronics_W: 100
+  pv_efficiency: 0.20
+  pv_kg_m2: 2
+statite:
+  max_rim_deg: 75  # cap coverage limit
+  max_planet_inclination_deg: 7.1  # circular ecliptic sightline envelope
+  aluminum_um: 0.25
+  reflectivity: 0.90
+  absorptance: 0.10
+  total_emissivity: 0.45
+  temperature_limit_K: 400
+engine:
+  radius_AU: 0.4
+  realistic_capture: 0.10
+  lift_efficiency: 0.50  # UNVERIFIED, dominant physics-simulation unknown
+  lift_efficiency_sensitivity: [0.1, 0.5, 1.0]
+  helium_feed_fraction: 0.25  # scenario: residual 75% (including trace metals) goes to return
+  helium_inventory_fraction: 0.25  # optimistic accessible inventory
+  primary_speed_over_c: 0.004
+  fusion_to_jet_efficiency: 0.25  # ASSUMPTION: end-to-end directed fusion conversion
+  ideal_lift_efficiency: 1.0  # Speed-up benchmark, paired with lossless optics
+  radius_mass_exponent: 0.8  # ASSUMPTION: equilibrium solar scaling
+  radiator_support: independent  # ASSUMPTION: distributed field, heat transport unclosed
+  fuel_cap_solar_mass: 0.10
+  luminosity_mass_exponent: 3.5
+  report_times_Myr: [1, 10, 100]
+  hardware_mass_kg: {magnetic_collector: 4.0e+13, reactor: 3.0e+13, accelerators: 3.0e+13}
+  radiator_K: 1500
+  radiator_emissivity: 0.90
+  radiator_faces: 2
+  radiator_kg_m2: 5
+  control_response_fraction: 0.10  # fraction of open-loop e-folding time
+planets:
+  thrust_latitude_deg: 90  # ASSUMPTION: ecliptic pole
+  in_plane_latitude_deg: 0
+  alpha_cen_latitude_deg: -42.59  # Speed-up study astrometry
+  earth_initial_eccentricity: 0.0167  # J2000 approximation used by the speed-up study
+  earth_max_delta_e: 0.01  # ASSUMPTION: strict screening threshold
+  mission_burn_Myr: 1  # ASSUMPTION: primary screened burn, independent of projections
+  retention:
+    primary_case: R
+    required_population: Planets and Kuiper belt within the 50 AU baseline screen
+    required_outer_AU: 50
+    outer_cloud_disposition: Outer Oort cloud beyond the modeled retention boundary is declared lost for mission planning. Gentler histories require separate verification.
+    radii_AU: [30, 50, 2000, 5000, 10000, 20000, 50000, 100000]
+    ramp_Myr: 0.001  # linear startup, included in powered duration
+    coast_Myr: 0.25
+    gentle_thrust_fraction: 0.1  # idle proportional aperture, preserve instantaneous jet settings
+  earth_g3_arcsec_per_yr: 17.368  # Laskar et al., one-mode sensitivity
+  short_period_allowance_factor: 10  # Speed-up study heuristic
+industry:
+  seed_kg: 1.0e+5  # ASSUMPTION: initial productive factory mass
+  seed_sensitivity_kg: [5.0e+4, 1.0e+5, 5.0e+5]  # ASSUMPTION: seed scenarios
+  lunar_payload_derate: 0.75  # illustrative usable productive-seed fraction
+  lunar_payload_kg: 1.0e+5  # SpaceX design target with on-orbit refilling
+  mass_driver_efficiency: 0.80
+  sep_Isp_s: 3000
+  sail_tangential_fraction: 0.20
+  asteroid_consumables_kg: 1.0e+8  # illustrative first campaign
+  asteroid_station_mass_fraction: 0.01
+  build_energy_MJ_kg: {mine: 5, refine: 70, form: 15, place: 0}
+  mirror_life_yr: 5  # ASSUMPTION: replacement interval
+  availability: 0.95  # ASSUMPTION: mirror operating availability
+  factory_beam_share: 0.01  # ASSUMPTION: reflected power allocated to factories
+  factory_intercept: 0.70  # ASSUMPTION: fraction intercepted at factory receivers
+  factory_conversion: 0.25  # ASSUMPTION: intercepted power converted to electricity
+  doubling_time_yr: 1.3862943611198906  # ASSUMPTION: speculative factory mass doubling time
+  doubling_sensitivity_yr: [1, 2, 5]  # ASSUMPTION: speculative doubling scenarios
+  specific_throughput_per_yr: 0.50  # ASSUMPTION: annual mirror output per unit factory mass
+  factory_mass_closure: 0.99  # ASSUMPTION: locally sourced fraction of new factory mass
+  commissioning_sensitivity:
+    max_factory_import_kg_s: 1.0e9
+    max_mirror_ore_kg_s: 1.0e12
+    relaxed_mirror_ore_multiplier: 3
+    checkout_yr: 5
+  mirror_recovery: 0.10  # kg finished product per kg ore, UNVERIFIED
+
+cad:
+  mirror:
+    # UNVERIFIED equivalent film density. Assign the full lifting-mirror
+    # areal-density allowance to the film for the requested mass estimate.
+    film_density_kg_m3: 1420
+    visual_film_thickness_m: 0.3
+    edge_cord_diameter_m: 0.8
+    hub_width_m: 4
+    hub_depth_m: 1.5
+    pv_thickness_m: 0.01
+    vane_length_m: 30
+    vane_width_m: 18
+    vane_thickness_m: 0.3
+    assembly_clearance_m: 0.02
+  engine_station:
+    # UNVERIFIED concept envelopes, including representative radiator tiles.
+    collector_outer_diameter_km: 24
+    collector_inner_diameter_km: 20
+    collector_length_km: 3
+    separator_diameter_km: 12
+    separator_length_km: 7
+    core_diameter_km: 16
+    core_length_km: 12
+    nozzle_inlet_diameter_km: 8
+    nozzle_exit_diameter_km: 18
+    nozzle_wall_km: 0.75
+    nozzle_length_km: 13
+    return_diameter_km: 5
+    return_bore_km: 3
+    return_length_km: 10
+    radiator_length_km: 12
+    radiator_width_km: 9
+    radiator_thickness_km: 0.3
+    assembly_clearance_km: 0.5

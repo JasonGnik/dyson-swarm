@@ -1,0 +1,167 @@
+{
+  "source_sha256": {
+    "collector/out/assembly_details.json": "6ffce72e7621084fdd71d4159f8993be7192f3df89d3b267f022de6b885170fd",
+    "collector/out/belt_fields.json": "5ed1a1555197a64846091fce80f7df0540f6d0d6182462dd062b65a9d0544330",
+    "collector/out/conversion_trade.json": "1a3a1b6af436c6a4431e9d19da77d206d464c21ae9f7ec6621beb401cf80c252",
+    "collector/out/element.json": "470996a4941db483be469ad4fb64a11c32ad30b32db0343310b863a5159c201f",
+    "collector/out/hosts.json": "85c7a0b62ead8021b14b2dc7ff822c8255d899eae65f3c0ea007b5e14ca832a8",
+    "collector/out/industrial_control.json": "de9e6d35eaa62c4d9c29e2d65f1ca4fce7fbca14f12ec82e8d381ab82c56e5d6",
+    "collector/out/industrial_generator.json": "a41c036f237dcba26636087b46074aca16f78edf9a2783ae08f6506f0aada6f5",
+    "collector/out/industrial_localization.json": "8ff96f1ba5a85c33e50caecebcb881d4d93d8b144e33bdbaee5867ce2b76dfa9",
+    "collector/out/orbit_trade.json": "8f389f646f544c0874d0a5d4092465a274a83a95cdb3cb30b8d48d3db56d6ad0",
+    "collector/out/peer_reconciliation.json": "1c3e2bc7cf8a3c6ec24b771d32c73615a04e7aae6cc6fbc4883ef9ae8ca50133",
+    "collector/out/route_ledger.json": "8c7563c639e617cde4fbbded5721d52ca4df1d32ace61fb4ba1c58257089fcae",
+    "collector/out/selection.json": "927fe32816f3622ab4b0b5364e9a2b68bf4a1a8d3258a85df3080daab5c21285",
+    "collector/out/verification.json": "bbfb537b3b81128d5d86e9b2d30a7ef2c8d5561771cb4ea74e4e6c9b57a14a64",
+    "collector/out/wireless_host.json": "f7ce92588fdfca3882f45d4d7ce5d872c8bfca010d4bdbda16ef0baf200b4208",
+    "collector/params.yaml": "4399a4ddb5c8a159bbd8a3084232ccdd58d885da11ed25aa5dccb2258ce35fa1",
+    "collector/notes/cad_spec.md": "f3aeb01fa8c32b9263630a121168bb414b4cf9c2e51dc726b18c31c8eec43a41",
+    "collector/notes/design.md": "fa19aa484cb3f040695b685c63300b8cd531774523ba663d706c4840ecaa2236",
+    "architecture/params.yaml": "2b72682174a427cbe64ef6fd3adac2f6352ad0566af672984b9aadca2ddb2811"
+  },
+  "assemblies": {
+    "industrial_generator": {
+      "reopened_solids": 789,
+      "metre_extents_xyz": [
+        62.019999980926514,
+        21.74132027309554,
+        10.222000002861023
+      ]
+    },
+    "industrial_compute": {
+      "reopened_solids": 1027,
+      "metre_extents_xyz": [
+        62.019999980926514,
+        28.0,
+        10.222000002861023
+      ]
+    },
+    "pilot_generator": {
+      "reopened_solids": 631,
+      "metre_extents_xyz": [
+        52.151998138427736,
+        14.102000236511234,
+        1.0525000095367434
+      ]
+    },
+    "pilot_compute": {
+      "reopened_solids": 869,
+      "metre_extents_xyz": [
+        52.151998138427736,
+        28.0,
+        6.000000000000002
+      ]
+    },
+    "compute_host": {
+      "reopened_solids": 238,
+      "metre_extents_xyz": [
+        0.7229999899864198,
+        28.0,
+        6.000000000000002
+      ]
+    },
+    "service_witness": {
+      "reopened_solids": 33,
+      "metre_extents_xyz": [
+        2.049499958753586,
+        0.400299996137619,
+        0.20014999806880954
+      ]
+    },
+    "rack_G": {
+      "reopened_solids": 194,
+      "metre_extents_xyz": [
+        3.4000000953674316,
+        1.7000000476837158,
+        1.7000000476837158
+      ]
+    },
+    "rack_U1": {
+      "reopened_solids": 172,
+      "metre_extents_xyz": [
+        3.4000000953674316,
+        1.7000000476837158,
+        1.7000000476837158
+      ]
+    },
+    "si_coupon": {
+      "reopened_solids": 14,
+      "metre_extents_xyz": [
+        0.12449999898672104,
+        0.0625,
+        0.0012870000355178523
+      ]
+    },
+    "compute_tile": {
+      "reopened_solids": 231,
+      "metre_extents_xyz": [
+        1.0,
+        1.0,
+        0.022924999240785896
+      ]
+    },
+    "mg_propulsion_pod": {
+      "reopened_solids": 39,
+      "metre_extents_xyz": [
+        2.440000057220459,
+        2.440000057220459,
+        0.5257500112056732
+      ]
+    },
+    "photon_vane": {
+      "reopened_solids": 12,
+      "metre_extents_xyz": [
+        3.0199999809265137,
+        3.0199999809265137,
+        0.16999999620020398
+      ]
+    }
+  },
+  "plates": {
+    "hero": "bc9419ef6467c2bd8a3b65bccd67ca9ae51ab10dc1e71d7c9cb971e000e167ba",
+    "exploded": "174fa9da2c991a3d4d52b846e0e6695d07bb08aaa7cc1dd55e866631e83f4f11",
+    "cutaway_pv_stack": "c5c8df5d650922065e5e9278674c8b64cc2d4d2af96cd43c422dc945cb223df3",
+    "detail_radiator": "fc861ca9d58e443f4a1873184eb3b2d2396383899b72ece989210a78da2d2c51",
+    "detail_transmitter": "cda970728c8837d3bb9eb942df7013626059b791d329f9f8505a6e3b0f4893b3",
+    "detail_bus_avionics_propulsion": "bd0236e36482e0980fb2b38136658807976d598bb4e2f60c50bff6c3aa1bd3e0",
+    "stowed": "1ed3c75be3b721b361d1f31e2dad03e22e5d3dbb39c029016fa05940a5aa089f",
+    "family_lineup": "facbc995d45241bc21a2eb6a9fde6b5aada88d9118ca346a8e36aac8f7931dac",
+    "compute_host": "5fa91bd7af3c728b8b8e2508874f1a0d0bcb4a659ea2e5f5a6a0c984946ea6f2",
+    "swarm_patch": "ef0d0a2c3cd6209d681b6133e20759ac2ad6d2ba340036d0c243db565fe9ff38"
+  },
+  "render_seconds": {
+    "hero": 8.54,
+    "exploded": 8.81,
+    "generator": 7.93,
+    "pilot": 8.49,
+    "compute_host": 9.47,
+    "cutaway_pv_stack": 242.17,
+    "detail_radiator": 9.89,
+    "detail_transmitter": 11.64,
+    "detail_bus_avionics_propulsion": 9.4,
+    "stowed": 10.55,
+    "swarm_patch": 7.15,
+    "pilot_host": 8.83,
+    "mppt_fin": 9.23,
+    "witness_source": 117.17,
+    "witness_receiver": 20.98,
+    "industrial_hub": 8.42
+  },
+  "selected_checks": {
+    "pv_area_m2": 625.0,
+    "diced_cells": 160000,
+    "wet_generator_kg": 961.1159886793965,
+    "host_kg": 1096.3632,
+    "industrial_xenon_kg": 0,
+    "industrial_mg_kg": 60,
+    "rack_envelope_m": [
+      3.4,
+      1.7,
+      1.7
+    ],
+    "pv_balance_residual_W": 1.9099388737231493e-10,
+    "host_balance_residual_W": 1.4551915228366852e-11,
+    "trial_grid_centres_m": 2000,
+    "patch_instances": 288
+  }
+}

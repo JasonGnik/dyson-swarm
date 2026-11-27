@@ -1,0 +1,52 @@
+{
+  "name": "moon_court",
+  "role": "One Connecting Ridge campus freight court, flat local datum. CAD2 installed inventory. Court boundary is a context marker.",
+  "materials_density_assumptions_kg_m3": {
+    "alloy": 2700,
+    "oxide": 2600,
+    "steel": 7850,
+    "liner": 1200,
+    "lock": 2700,
+    "instrument": 1650,
+    "court": 0
+  },
+  "dimensions_note": "box L W H; rectangular tube L W H thickness; disc radius height; ring outer radius inner radius height",
+  "components": [
+    {
+      "part": "Court extent only",
+      "count": 1,
+      "geometry": "box",
+      "dimensions_mm": [
+        32000,
+        18000,
+        90
+      ],
+      "material": "court",
+      "unit_kg": 0.0,
+      "total_kg": 0.0,
+      "mercury_bulk_candidate": false
+    }
+  ],
+  "geometric_kg": null,
+  "modeled_solids": 1171,
+  "bounds_mm": [
+    32000.0,
+    18000.0,
+    2200.0
+  ],
+  "owner_kg": 9100,
+  "owner_conditional_local_kg": 3560,
+  "owner_items": [
+    {
+      "item": "Packing bench",
+      "count": 2,
+      "unit_kg": 2300
+    },
+    {
+      "item": "Stillage",
+      "count": 30,
+      "unit_kg": 150
+    }
+  ],
+  "source_court": "CAD2 named freight_yard STEP, including thirty stillages and two benches; inherited mass 9100 kg."
+}

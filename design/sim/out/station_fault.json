@@ -1,0 +1,655 @@
+{
+  "architecture": {
+    "n_modules": 10,
+    "return_power_margin": 0.2,
+    "trip_latency_s": 0.001,
+    "sensor_latency_s": 0.1,
+    "throttle_slew_per_s": 0.01,
+    "common_loss": 0.1,
+    "station_count": 1
+  },
+  "cases": {
+    "R": {
+      "inputs": {
+        "thrust_N": 8.98217331829158e+19,
+        "mass_kg": 100000000000000.0,
+        "ash_kg_s": 19176581645034.91,
+        "hydrogen_kg_s": 57567186071629.766,
+        "feed_kg_s": 76756248095506.36,
+        "shared_power_W": 2.804201278977867e+26,
+        "dedicated_return_W": 0.0,
+        "radius_m": 59839148279.99999,
+        "solar_radius_m": 695700000.0,
+        "gm": 1.3271244e+20,
+        "luminosity_W": 3.828e+26
+      },
+      "faults": {
+        "nominal": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 0.0,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            0.0,
+            0.0
+          ],
+          "minimum_return_power_margin": 0.0,
+          "required_throttle_slew_per_s": 0.0,
+          "fault_phase_s": 0.0,
+          "restart_ramp_s": 0.0
+        },
+        "single_return_trip": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 10645.574672000905,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -89.82173688921799,
+            0.0
+          ],
+          "minimum_return_power_margin": 1.3216508965304863e-06,
+          "required_throttle_slew_per_s": 1.0000014012764644e-08,
+          "fault_phase_s": 0.001,
+          "restart_ramp_s": 0.0
+        },
+        "common_return_trip": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 10645.574672000905,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -89.82173688921799,
+            0.0
+          ],
+          "minimum_return_power_margin": 1.3216508965304863e-06,
+          "required_throttle_slew_per_s": 1.0000014012764644e-08,
+          "fault_phase_s": 0.001,
+          "restart_ramp_s": 0.0
+        },
+        "primary_surge": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 106490.87260520742,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -898.2173318291611,
+            0.0
+          ],
+          "minimum_return_power_margin": 1.3135581031827846e-05,
+          "required_throttle_slew_per_s": 1.0001388600098476e-07,
+          "fault_phase_s": 0.1,
+          "restart_ramp_s": 0.0
+        },
+        "pointing_bias": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 10649.087256220582,
+          "max_ray_impact_parameter_m": 59839138.306809105,
+          "clearance_velocity_m_s": [
+            -0.0449108646922856,
+            89.8217219189292
+          ],
+          "minimum_return_power_margin": 6.572085801531113e-10,
+          "required_throttle_slew_per_s": 1.0001388596059197e-08,
+          "fault_phase_s": 0.1,
+          "restart_ramp_s": 0.0
+        },
+        "all_return_trip_then_feed_off_1h": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 3608780.191582129,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -1033.5054034642399,
+            0.0
+          ],
+          "minimum_return_power_margin": 0.00014266301191638033,
+          "required_throttle_slew_per_s": 1.2212804360630635e-06,
+          "fault_phase_s": 3600.001,
+          "restart_ramp_s": 100.0
+        },
+        "feed_off_1s": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 328.33318309676986,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -1.8902141258768195,
+            0.0
+          ],
+          "minimum_return_power_margin": 3.211936748632058e-08,
+          "required_throttle_slew_per_s": 2.4979889301418336e-10,
+          "fault_phase_s": 1.0,
+          "restart_ramp_s": 100.0
+        },
+        "feed_off_60s": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 826.2374434773475,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -4.076932446654398,
+            0.0
+          ],
+          "minimum_return_power_margin": 7.415673863416982e-08,
+          "required_throttle_slew_per_s": 5.815007558154793e-10,
+          "fault_phase_s": 60.0,
+          "restart_ramp_s": 100.0
+        },
+        "feed_off_3600s": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 259176.56280396687,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -135.28041785303748,
+            0.0
+          ],
+          "minimum_return_power_margin": 1.1012286988160737e-05,
+          "required_throttle_slew_per_s": 9.349875077618539e-08,
+          "fault_phase_s": 3600.0,
+          "restart_ramp_s": 100.0
+        },
+        "two_return_trip": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 21291.14934400184,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -179.6434737784362,
+            0.0
+          ],
+          "minimum_return_power_margin": 2.643303004439153e-06,
+          "required_throttle_slew_per_s": 2.000002802552945e-08,
+          "fault_phase_s": 0.001,
+          "restart_ramp_s": 0.0
+        },
+        "all_primary_trip_then_feed_off_1h": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 3091554.708332664,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            762.9445298488206,
+            0.0
+          ],
+          "minimum_return_power_margin": 0.00011497568014928738,
+          "required_throttle_slew_per_s": 1.0342828876359748e-06,
+          "fault_phase_s": 3600.001,
+          "restart_ramp_s": 100.0
+        }
+      },
+      "all_screened_faults_pass_with_requested_reserve": true,
+      "current_bus_nominal_margin_shortfall": 0.0,
+      "minimum_margin_for_screen_at_requested_timing": 0.00014266301191638033,
+      "minimum_n_for_90_percent_service": 10,
+      "maximum_trip_latency_full_asymmetry_then_hour_coast_s": 0.0029077677754685283,
+      "maximum_sensor_latency_surge_and_pointing_s": 9.115802822634578,
+      "sustained_primary_surge_return_margin": 0.08043207071904271,
+      "sustained_surge_extra_primary_power_W": 4.227700336797348e+24,
+      "impact_s_both_off_analytic": 1410571.9148998875,
+      "coast_to_displacement_limit_s": 23229.105560499942,
+      "latest_symmetric_restart_s": 23112.35530865476,
+      "off_to_impact": {
+        "passes": false,
+        "impact": true,
+        "peak_displacement_m": 59143448279.999954,
+        "max_ray_impact_parameter_m": 0.0,
+        "clearance_velocity_m_s": [
+          -614073.6074628187,
+          0.0
+        ],
+        "minimum_return_power_margin": null,
+        "required_throttle_slew_per_s": null,
+        "fault_phase_s": 1410571.9148889836,
+        "restart_ramp_s": 0.0
+      },
+      "restart_after_16_3_days": {
+        "passes": false,
+        "impact": false,
+        "peak_displacement_m": 58136137547.333336,
+        "max_ray_impact_parameter_m": null,
+        "clearance_velocity_m_s": [
+          -388913.13283193164,
+          0.0
+        ],
+        "minimum_return_power_margin": 3.164718163274032,
+        "required_throttle_slew_per_s": 0.01803249299333203,
+        "fault_phase_s": 1408320.0,
+        "restart_ramp_s": 100.0
+      },
+      "full_return_loss_10ms_skew_then_hour_off": {
+        "passes": false,
+        "impact": false,
+        "peak_displacement_m": 33759816.314851016,
+        "max_ray_impact_parameter_m": 0.0,
+        "clearance_velocity_m_s": [
+          -9117.530312244113,
+          0.0
+        ],
+        "minimum_return_power_margin": 0.0013279210097266458,
+        "required_throttle_slew_per_s": 1.1371328119144068e-05,
+        "fault_phase_s": 3600.01,
+        "restart_ramp_s": 100.0
+      },
+      "unprotected_asymmetric_outage": {
+        "passes": false,
+        "impact": true,
+        "peak_displacement_m": 59143448279.99999,
+        "max_ray_impact_parameter_m": 0.0,
+        "clearance_velocity_m_s": [
+          -325956619.5520162,
+          0.0
+        ],
+        "minimum_return_power_margin": null,
+        "required_throttle_slew_per_s": null,
+        "fault_phase_s": 362.892152760219,
+        "restart_ramp_s": 0.0
+      },
+      "uncorrected_pointing_1h": {
+        "passes": false,
+        "impact": false,
+        "peak_displacement_m": 5955379995.745618,
+        "max_ray_impact_parameter_m": 13277746578.854454,
+        "clearance_velocity_m_s": [
+          -1616.419162899214,
+          3233577.6887595346
+        ],
+        "minimum_return_power_margin": 0.016330305309990224,
+        "required_throttle_slew_per_s": 0.0021599982602319118,
+        "fault_phase_s": 3600.0,
+        "restart_ramp_s": 0.0
+      },
+      "storage_assumptions_UNVERIFIED_J_kg": {
+        "SMES": 3000.0,
+        "flywheel": 100000.0,
+        "capacitor": 10000.0
+      },
+      "energy_storage": [
+        {
+          "duration_s": 1.0,
+          "ideal_hover_if_supplied_m": 1.5052493973488617e-11,
+          "energy_J": 2.804201278977867e+26,
+          "discharge_power_W": 2.804201278977867e+26,
+          "return_only_energy_J": 7.007368549388005e+25,
+          "gross_feed_buffer_kg": 76756248095506.36,
+          "energy_storage_mass_kg": {
+            "SMES": 9.34733759659289e+22,
+            "flywheel": 2.8042012789778667e+21,
+            "capacitor": 2.804201278977867e+22
+          },
+          "fits_dry_mass_even_without_feed": false
+        },
+        {
+          "duration_s": 60.0,
+          "ideal_hover_if_supplied_m": 5.418897830455897e-08,
+          "energy_J": 1.6825207673867201e+28,
+          "discharge_power_W": 2.804201278977867e+26,
+          "return_only_energy_J": 4.2044211296328033e+27,
+          "gross_feed_buffer_kg": 4605374885730382.0,
+          "energy_storage_mass_kg": {
+            "SMES": 5.608402557955733e+24,
+            "flywheel": 1.6825207673867202e+23,
+            "capacitor": 1.68252076738672e+24
+          },
+          "fits_dry_mass_even_without_feed": false
+        },
+        {
+          "duration_s": 3600.0,
+          "ideal_hover_if_supplied_m": 0.00019508058832624708,
+          "energy_J": 1.0095124604320321e+30,
+          "discharge_power_W": 2.804201278977867e+26,
+          "return_only_energy_J": 2.522652677779682e+29,
+          "gross_feed_buffer_kg": 2.7632249314382288e+17,
+          "energy_storage_mass_kg": {
+            "SMES": 3.3650415347734404e+26,
+            "flywheel": 1.0095124604320322e+25,
+            "capacitor": 1.0095124604320321e+26
+          },
+          "fits_dry_mass_even_without_feed": false
+        }
+      ],
+      "recommended_bridge_s": 0.0,
+      "requested_bridge_s": 1.0,
+      "recommended_storage_energy_J": 0.0,
+      "recommended_storage_mass_kg": 0.0,
+      "added_return_power_W": 1.401473709877601e+25,
+      "spare_return_module_equivalents": 2,
+      "alternatives": {
+        "statite_half_weight_perfect_reflector_area_m2": 3.265203704380644e+16,
+        "statite_half_weight_over_primary_thrust": 2.0631433326374755e-08,
+        "cone_angle_deg": 29.999999999999996,
+        "displaced_orbit_axial_support_N": 3209751858302.3276,
+        "displaced_orbit_period_s": 7983662.261637292,
+        "gravity_tractor_mean_axial_pull_N": 3209751858302.3276,
+        "jet_mean_axial_push_N": 7.778790274835277e+19,
+        "ring_example_station_count": 4,
+        "ring_fractional_loss_one_station": 0.25,
+        "ring_one_station_axial_push_lost_N": 1.9446975687088194e+19,
+        "ring_remaining_transverse_push_N": 1.1227716647864474e+19,
+        "ring_installed_module_count_for_independent_qualification": 40
+      }
+    },
+    "R0": {
+      "inputs": {
+        "thrust_N": 1.9887643465621803e+19,
+        "mass_kg": 100000000000000.0,
+        "ash_kg_s": 16584509495583.945,
+        "hydrogen_kg_s": 49753528486751.836,
+        "feed_kg_s": 66338037982335.78,
+        "shared_power_W": 1.1924283339830227e+25,
+        "dedicated_return_W": 3.9747767271856913e+24,
+        "radius_m": 59839148279.99999,
+        "solar_radius_m": 695700000.0,
+        "gm": 1.3271244e+20,
+        "luminosity_W": 3.828e+26
+      },
+      "faults": {
+        "nominal": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 0.0,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            0.0,
+            0.0
+          ],
+          "minimum_return_power_margin": 0.0,
+          "required_throttle_slew_per_s": 0.0,
+          "fault_phase_s": 0.0,
+          "restart_ramp_s": 0.0
+        },
+        "single_return_trip": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 2357.062336483704,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -19.88764717192401,
+            0.0
+          ],
+          "minimum_return_power_margin": 1.3506790993433881e-06,
+          "required_throttle_slew_per_s": 1.0000014012764603e-08,
+          "fault_phase_s": 0.001,
+          "restart_ramp_s": 0.0
+        },
+        "common_return_trip": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 2357.062336483704,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -19.88764717192401,
+            0.0
+          ],
+          "minimum_return_power_margin": 1.3506790993433881e-06,
+          "required_throttle_slew_per_s": 1.0000014012764603e-08,
+          "fault_phase_s": 0.001,
+          "restart_ramp_s": 0.0
+        },
+        "primary_surge": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 23578.397250501475,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -198.87643465622077,
+            0.0
+          ],
+          "minimum_return_power_margin": 1.3135662241037238e-05,
+          "required_throttle_slew_per_s": 1.000138714890492e-07,
+          "fault_phase_s": 0.1,
+          "restart_ramp_s": 0.0
+        },
+        "pointing_bias": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 2357.840066218643,
+          "max_ray_impact_parameter_m": 59839138.30680911,
+          "clearance_velocity_m_s": [
+            -0.009943822758973524,
+            19.8876438573163
+          ],
+          "minimum_return_power_margin": 6.572127286830209e-10,
+          "required_throttle_slew_per_s": 1.0001388596059204e-08,
+          "fault_phase_s": 0.1,
+          "restart_ramp_s": 0.0
+        },
+        "all_return_trip_then_feed_off_1h": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 1000536.2541004448,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -334.15857593750917,
+            0.0
+          ],
+          "minimum_return_power_margin": 0.00018138970201286853,
+          "required_throttle_slew_per_s": 1.5500649305832009e-06,
+          "fault_phase_s": 3600.001,
+          "restart_ramp_s": 100.0
+        },
+        "feed_off_1s": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 328.3331833936337,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -1.8902141279248201,
+            0.0
+          ],
+          "minimum_return_power_margin": 1.450667197477884e-07,
+          "required_throttle_slew_per_s": 1.128206382180277e-09,
+          "fault_phase_s": 1.0,
+          "restart_ramp_s": 100.0
+        },
+        "feed_off_60s": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 826.2374437722365,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -4.076932448702398,
+            0.0
+          ],
+          "minimum_return_power_margin": 3.3492798978684846e-07,
+          "required_throttle_slew_per_s": 2.6263241428504606e-09,
+          "fault_phase_s": 60.0,
+          "restart_ramp_s": 100.0
+        },
+        "feed_off_3600s": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 259176.5628041561,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -135.28041785508552,
+            0.0
+          ],
+          "minimum_return_power_margin": 4.973733547486425e-05,
+          "required_throttle_slew_per_s": 4.2228324542922766e-07,
+          "fault_phase_s": 3600.0,
+          "restart_ramp_s": 100.0
+        },
+        "two_return_trip": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 4714.124672967412,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            -39.77529434384806,
+            0.0
+          ],
+          "minimum_return_power_margin": 2.7013594651181805e-06,
+          "required_throttle_slew_per_s": 2.0000028025529248e-08,
+          "fault_phase_s": 0.001,
+          "restart_ramp_s": 0.0
+        },
+        "all_primary_trip_then_feed_off_1h": {
+          "passes": true,
+          "impact": false,
+          "peak_displacement_m": 483538.57279835537,
+          "max_ray_impact_parameter_m": 0.0,
+          "clearance_velocity_m_s": [
+            63.597703122527435,
+            0.0
+          ],
+          "minimum_return_power_margin": 7.978644174211347e-05,
+          "required_throttle_slew_per_s": 7.054982294736719e-07,
+          "fault_phase_s": 3600.001,
+          "restart_ramp_s": 100.0
+        }
+      },
+      "all_screened_faults_pass_with_requested_reserve": true,
+      "current_bus_nominal_margin_shortfall": 0.0,
+      "minimum_margin_for_screen_at_requested_timing": 0.00018138970201286853,
+      "minimum_n_for_90_percent_service": 10,
+      "maximum_trip_latency_full_asymmetry_then_hour_coast_s": 0.013132797321304679,
+      "maximum_sensor_latency_surge_and_pointing_s": 37.646619603037834,
+      "sustained_primary_surge_return_margin": null,
+      "sustained_surge_extra_primary_power_W": 2.39677117159984e+23,
+      "impact_s_both_off_analytic": 1410571.9148998875,
+      "coast_to_displacement_limit_s": 23229.105560499942,
+      "latest_symmetric_restart_s": 23112.35530865476,
+      "off_to_impact": {
+        "passes": false,
+        "impact": true,
+        "peak_displacement_m": 59143448279.999954,
+        "max_ray_impact_parameter_m": 0.0,
+        "clearance_velocity_m_s": [
+          -614073.6074628187,
+          0.0
+        ],
+        "minimum_return_power_margin": null,
+        "required_throttle_slew_per_s": null,
+        "fault_phase_s": 1410571.9148889836,
+        "restart_ramp_s": 0.0
+      },
+      "restart_after_16_3_days": {
+        "passes": false,
+        "impact": false,
+        "peak_displacement_m": 58136137547.333336,
+        "max_ray_impact_parameter_m": null,
+        "clearance_velocity_m_s": [
+          -388913.1328319336,
+          0.0
+        ],
+        "minimum_return_power_margin": 31.497148009317513,
+        "required_throttle_slew_per_s": 0.08144300967840634,
+        "fault_phase_s": 1408320.0,
+        "restart_ramp_s": 100.0
+      },
+      "full_return_loss_10ms_skew_then_hour_off": {
+        "passes": true,
+        "impact": false,
+        "peak_displacement_m": 7676219.7787078805,
+        "max_ray_impact_parameter_m": 0.0,
+        "clearance_velocity_m_s": [
+          -2124.062000586942,
+          0.0
+        ],
+        "minimum_return_power_margin": 0.001366675944915574,
+        "required_throttle_slew_per_s": 1.1700112600497782e-05,
+        "fault_phase_s": 3600.01,
+        "restart_ramp_s": 100.0
+      },
+      "unprotected_asymmetric_outage": {
+        "passes": false,
+        "impact": true,
+        "peak_displacement_m": 59143448279.99999,
+        "max_ray_impact_parameter_m": 0.0,
+        "clearance_velocity_m_s": [
+          -153378138.2867635,
+          0.0
+        ],
+        "minimum_return_power_margin": null,
+        "required_throttle_slew_per_s": null,
+        "fault_phase_s": 771.2168988486807,
+        "restart_ramp_s": 0.0
+      },
+      "uncorrected_pointing_1h": {
+        "passes": false,
+        "impact": false,
+        "peak_displacement_m": 1318595030.4144511,
+        "max_ray_impact_parameter_m": 8817796765.409569,
+        "clearance_velocity_m_s": [
+          -357.9600169323718,
+          715954.2212862096
+        ],
+        "minimum_return_power_margin": 0.016330421611824075,
+        "required_throttle_slew_per_s": 0.002159998254134034,
+        "fault_phase_s": 3600.0,
+        "restart_ramp_s": 0.0
+      },
+      "storage_assumptions_UNVERIFIED_J_kg": {
+        "SMES": 3000.0,
+        "flywheel": 100000.0,
+        "capacitor": 10000.0
+      },
+      "energy_storage": [
+        {
+          "duration_s": 1.0,
+          "ideal_hover_if_supplied_m": 5.427505667121578e-12,
+          "energy_J": 1.5899060067015915e+25,
+          "discharge_power_W": 1.5899060067015915e+25,
+          "return_only_energy_J": 3.97477672718569e+24,
+          "gross_feed_buffer_kg": 66338037982335.78,
+          "energy_storage_mass_kg": {
+            "SMES": 5.299686689005305e+21,
+            "flywheel": 1.5899060067015914e+20,
+            "capacitor": 1.5899060067015915e+21
+          },
+          "fits_dry_mass_even_without_feed": false
+        },
+        {
+          "duration_s": 60.0,
+          "ideal_hover_if_supplied_m": 1.9539020401637676e-08,
+          "energy_J": 9.539436040209549e+26,
+          "discharge_power_W": 1.5899060067015915e+25,
+          "return_only_energy_J": 2.384866036311414e+26,
+          "gross_feed_buffer_kg": 3980282278940147.0,
+          "energy_storage_mass_kg": {
+            "SMES": 3.1798120134031834e+23,
+            "flywheel": 9.53943604020955e+21,
+            "capacitor": 9.539436040209549e+22
+          },
+          "fits_dry_mass_even_without_feed": false
+        },
+        {
+          "duration_s": 3600.0,
+          "ideal_hover_if_supplied_m": 7.034054796463186e-05,
+          "energy_J": 5.723661624125729e+28,
+          "discharge_power_W": 1.5899060067015915e+25,
+          "return_only_energy_J": 1.4309196217868485e+28,
+          "gross_feed_buffer_kg": 2.388169367364088e+17,
+          "energy_storage_mass_kg": {
+            "SMES": 1.9078872080419097e+25,
+            "flywheel": 5.723661624125729e+23,
+            "capacitor": 5.723661624125729e+24
+          },
+          "fits_dry_mass_even_without_feed": false
+        }
+      ],
+      "recommended_bridge_s": 0.0,
+      "requested_bridge_s": 1.0,
+      "recommended_storage_energy_J": 0.0,
+      "recommended_storage_mass_kg": 0.0,
+      "added_return_power_W": 7.94955345437138e+23,
+      "spare_return_module_equivalents": 2,
+      "alternatives": {
+        "statite_half_weight_perfect_reflector_area_m2": 3.265203704380644e+16,
+        "statite_half_weight_over_primary_thrust": 9.318102985032622e-08,
+        "cone_angle_deg": 29.999999999999996,
+        "displaced_orbit_axial_support_N": 3209751858302.3276,
+        "displaced_orbit_period_s": 7983662.261637292,
+        "gravity_tractor_mean_axial_pull_N": 3209751858302.3276,
+        "jet_mean_axial_push_N": 1.7223204462636075e+19,
+        "ring_example_station_count": 4,
+        "ring_fractional_loss_one_station": 0.25,
+        "ring_one_station_axial_push_lost_N": 4.305801115659019e+18,
+        "ring_remaining_transverse_push_N": 2.485955433202725e+18,
+        "ring_installed_module_count_for_independent_qualification": 40
+      }
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "status": "complete",
+  "observations": [
+    {
+      "utc": "2026-11-27T06:28:40.740755+00:00",
+      "elapsed_s": 0.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 0,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 0,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T06:31:40.741688+00:00",
+      "elapsed_s": 180.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 0,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 0,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T06:38:37.468011+00:00",
+      "elapsed_s": 360.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 0,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T06:44:50.996797+00:00",
+      "elapsed_s": 540.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 0,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T06:47:50.999805+00:00",
+      "elapsed_s": 720.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 0,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T06:52:01.763739+00:00",
+      "elapsed_s": 900.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 0,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T06:55:01.766042+00:00",
+      "elapsed_s": 1080.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 2450,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T06:58:01.767325+00:00",
+      "elapsed_s": 1260.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 2450,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T07:01:01.768450+00:00",
+      "elapsed_s": 1440.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 2450,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T07:05:34.986150+00:00",
+      "elapsed_s": 1620.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 0,
+        "MERC": 0,
+        "LOG": 2450,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T07:08:34.988095+00:00",
+      "elapsed_s": 1800.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 2798,
+        "MERC": 0,
+        "LOG": 2450,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T07:12:08.985923+00:00",
+      "elapsed_s": 1980.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 2798,
+        "MERC": 0,
+        "LOG": 2450,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T07:15:08.997298+00:00",
+      "elapsed_s": 2160.0,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 2798,
+        "MERC": 0,
+        "LOG": 2450,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T07:18:09.015710+00:00",
+      "elapsed_s": 2340.1,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 2798,
+        "MERC": 0,
+        "LOG": 2450,
+        "ARCH": 0
+      }
+    },
+    {
+      "utc": "2026-11-27T07:21:09.017411+00:00",
+      "elapsed_s": 2520.1,
+      "marker_bytes": {
+        "COL": 0,
+        "BEAM": 2113,
+        "MOON": 2798,
+        "MERC": 2812,
+        "LOG": 2450,
+        "ARCH": 2533
+      }
+    },
+    {
+      "utc": "2026-11-27T07:24:36.969506+00:00",
+      "elapsed_s": 2700.1,
+      "marker_bytes": {
+        "COL": 2300,
+        "BEAM": 2113,
+        "MOON": 2798,
+        "MERC": 2812,
+        "LOG": 2450,
+        "ARCH": 2533
+      }
+    }
+  ]
+}

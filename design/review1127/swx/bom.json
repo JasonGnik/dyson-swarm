@@ -1,0 +1,291 @@
+{
+  "article_schedules": 98,
+  "catalog_lines": 2378,
+  "scenario_count": 121,
+  "rows": {
+    "weighed line": 9786,
+    "zero procurement": 5,
+    "unpriced hardware": 26
+  },
+  "unpriced_rows_by_scenario": {
+    "dated_program": [
+      "lunar recipients",
+      "lunar depots",
+      "lunar tankers",
+      "Mercury dry cargo flights",
+      "Mercury propellant flights",
+      "Falcon 9 near-Earth flight",
+      "Falcon Heavy inner-lane flight"
+    ],
+    "dated_program_full_cargo_envelope": [
+      "lunar recipients",
+      "lunar depots",
+      "lunar tankers",
+      "Mercury dry cargo flights",
+      "Mercury propellant flights",
+      "Falcon 9 near-Earth flight",
+      "Falcon Heavy inner-lane flight"
+    ],
+    "capture_1e-06_project_first_fill": [
+      "Departure service hardware",
+      "Orbit-matching and intercept hardware"
+    ],
+    "capture_0.001_project_first_fill": [
+      "Departure service hardware",
+      "Orbit-matching and intercept hardware"
+    ],
+    "capture_0.01_project_first_fill": [
+      "Departure service hardware",
+      "Orbit-matching and intercept hardware"
+    ],
+    "capture_0.1_project_first_fill": [
+      "Departure service hardware",
+      "Orbit-matching and intercept hardware"
+    ],
+    "moon_phase_2_freight_system": [
+      "Departure service hardware",
+      "Orbit-matching and intercept hardware"
+    ],
+    "moon_phase_3_freight_system": [
+      "Departure service hardware",
+      "Orbit-matching and intercept hardware"
+    ]
+  },
+  "scenarios": {
+    "one_current_grade_generator": {
+      "mass_kg": 961.1159886793965,
+      "source_kg": {
+        "Earth": 597.6331824034781,
+        "Mercury": 363.4828062759185
+      },
+      "unresolved_kg": 107.95475826628223,
+      "resolved_elements_kg": {
+        "Si": 131.44464856,
+        "Ag": 0.4026240000000001,
+        "O": 62.976499440000005,
+        "Al": 338.84065627591855,
+        "Cu": 52.765360000000015,
+        "Ti": 22.38,
+        "C": 130.89904392309555,
+        "Fe": 43.59396305201113,
+        "Cr": 3.583258238538031,
+        "Ni": 2.189768923551019,
+        "Li": 0.5,
+        "P": 2.6,
+        "W": 0.3256,
+        "Mg": 60.624,
+        "H": 0.035808
+      },
+      "unknown_energy_mass_kg": 0
+    },
+    "one_industrial_generator": {
+      "mass_kg": 1368.667387120021,
+      "source_kg": {
+        "Mercury": 1321.086900623359,
+        "Earth": 47.580486496661855
+      },
+      "unresolved_kg": 8.290513997965805,
+      "resolved_elements_kg": {
+        "Si": 157.45175035158624,
+        "Ag": 0.0012,
+        "O": 109.63335439567723,
+        "Cu": 5.893717483137958,
+        "Al": 903.7805867394723,
+        "Mg": 66.76855450000001,
+        "Fe": 109.07738097312911,
+        "Cr": 0.21657145596345076,
+        "Ni": 0.13234922308877548,
+        "Li": 0.5,
+        "P": 2.6,
+        "C": 1.7999999999999998,
+        "W": 0.3256,
+        "Ti": 2.16,
+        "H": 0.035808
+      },
+      "unknown_energy_mass_kg": 0
+    },
+    "one_earth_pilot": {
+      "mass_kg": 899.2081892461873,
+      "source_kg": {
+        "Earth": 899.2081892461873
+      },
+      "unresolved_kg": 106.30459826628221,
+      "resolved_elements_kg": {
+        "Ga": 13.685759999999998,
+        "As": 17.48736,
+        "In": 3.4214399999999996,
+        "P": 11.780800000000001,
+        "Ni": 32.616768476249035,
+        "Cu": 59.576260000000005,
+        "Au": 1.52064,
+        "Si": 50.56281720000001,
+        "O": 77.35380280000003,
+        "Al": 279.65479,
+        "Ti": 29.419999999999998,
+        "C": 132.48304392309555,
+        "Fe": 42.833614710334665,
+        "Cr": 3.606493870225689,
+        "Li": 1.9000000000000001,
+        "Xe": 35.0
+      },
+      "unknown_energy_mass_kg": 35.0
+    },
+    "regional_active_pair": {
+      "mass_kg": 2465.030587120021,
+      "source_kg": {
+        "Mercury": 1930.0179006233589,
+        "unassigned": 535.0126864966619
+      },
+      "unresolved_kg": 73.17482599796581,
+      "resolved_elements_kg": {
+        "Si": 196.83251835158623,
+        "Ag": 0.0012,
+        "O": 149.71612239567722,
+        "Cu": 178.979797483138,
+        "Al": 1627.6318587394721,
+        "Mg": 66.76855450000001,
+        "Fe": 116.2453809731291,
+        "Cr": 0.21657145596345076,
+        "Ni": 0.13234922308877548,
+        "Li": 0.5,
+        "P": 2.6,
+        "C": 49.71,
+        "W": 0.3256,
+        "Ti": 2.16,
+        "H": 0.035808
+      },
+      "unknown_energy_mass_kg": 0
+    },
+    "moon_pilot": {
+      "mass_kg": 26377.0,
+      "source_kg": {
+        "Earth": 26377.0
+      },
+      "unresolved_kg": 25514.26275,
+      "resolved_elements_kg": {
+        "Al": 855.996525,
+        "Cu": 6.3365,
+        "Mn": 0.2185,
+        "Ti": 0.02185,
+        "V": 0.054625,
+        "Zr": 0.10925
+      },
+      "unknown_energy_mass_kg": 0
+    },
+    "moon_phase_3": {
+      "mass_kg": 8827377.0,
+      "source_kg": {
+        "Moon": 3644120.0,
+        "Earth": 5183257.0
+      },
+      "unresolved_kg": 7296336.26275,
+      "resolved_elements_kg": {
+        "Al": 1315655.996525,
+        "Fe": 215378.0,
+        "Cu": 6.3365,
+        "Mn": 0.2185,
+        "Ti": 0.02185,
+        "V": 0.054625,
+        "Zr": 0.10925
+      },
+      "unknown_energy_mass_kg": 0
+    },
+    "mercury_regional_district_with_port": {
+      "mass_kg": 110000000.0,
+      "source_kg": {
+        "Mercury": 84094288.0,
+        "unassigned": 25905712.0
+      },
+      "unresolved_kg": 42296600.0,
+      "resolved_elements_kg": {
+        "Al": 42323808.375,
+        "Mg": 2329227.0,
+        "Si": 4712982.300000001,
+        "Fe": 11047563.0,
+        "O": 7289819.324999999
+      },
+      "unknown_energy_mass_kg": 0
+    },
+    "capture_1e-06": {
+      "mass_kg": 2.8380049539240138e+17,
+      "source_kg": {
+        "Mercury": 2.7393442729883914e+17,
+        "Earth": 9866068093562290.0
+      },
+      "unresolved_kg": 1719082372987096.2,
+      "resolved_elements_kg": {
+        "Si": 3.264846168666863e+16,
+        "Ag": 248826411497.60757,
+        "O": 2.273306179560153e+16,
+        "Cu": 1222093809758275.2,
+        "Al": 1.8740373348298762e+17,
+        "Mg": 1.3844816514264532e+16,
+        "Fe": 2.261777773591762e+16,
+        "Cr": 44907248516831.34,
+        "Ni": 27443318538063.594,
+        "Li": 103677671457336.5,
+        "P": 539123891578149.8,
+        "C": 373239617246411.4,
+        "W": 67514899653017.53,
+        "Ti": 447887540695693.7,
+        "H": 7424980119088.61
+      },
+      "unknown_energy_mass_kg": 0
+    }
+  },
+  "ore_per_generator_kg": {
+    "Al=0.06,shop=0.82": {
+      "Al": 28012.9334602996,
+      "Si": 1257.5990289514552,
+      "Mg": 1043.911108505316,
+      "Fe": 9938.746312120486,
+      "O": 533.6972157381479
+    },
+    "Al=0.071,shop=0.82": {
+      "Al": 23672.901515746144,
+      "Si": 1257.5990289514552,
+      "Mg": 1043.911108505316,
+      "Fe": 9938.746312120486,
+      "O": 533.6972157381479
+    },
+    "Al=0.062,shop=0.65": {
+      "Al": 34199.41256195385,
+      "Si": 1586.509544215682,
+      "Mg": 1316.9340138067062,
+      "Fe": 12538.110732213534,
+      "O": 673.2795644696635
+    },
+    "Al=0.03,shop=0.65": {
+      "Al": 70678.7859613713,
+      "Si": 1586.509544215682,
+      "Mg": 1316.9340138067062,
+      "Fe": 12538.110732213534,
+      "O": 673.2795644696635
+    }
+  },
+  "earth_reserve_ratio_generator_only": {
+    "Ag": 407.91214999607797,
+    "Li": 2802.099228576662,
+    "Cu": 1247.034499753342,
+    "Ni": 196.02370384331138
+  },
+  "lunar_cross_owner_differences": {
+    "phase_2": {
+      "BOM_kg": 247619.00561445483,
+      "process_output_kg": 256927.3140159915,
+      "missing_iron_kg": 9308.308401536664
+    },
+    "phase_3": {
+      "BOM_kg": 2476190.0561445486,
+      "process_output_kg": 2569273.1401599147,
+      "missing_iron_kg": 93083.08401536664
+    }
+  },
+  "audit": "All internally priced mass, chemistry, source, and known energy extensions passed. Boundary rows have no inferred value.",
+  "input_sha256": {
+    "bom/out/bom.json": "0e77d5a53ed5fb2eace16a14d81780df9dbf9bc74751ebb6a6a800847447bc6c",
+    "bom/out/bom.csv": "68a4c485ef624ec030bc76ee4e76b8c1af4b8cdfca660561002e68163d4fc5ae",
+    "collector/out/industrial_localization.json": "8ff96f1ba5a85c33e50caecebcb881d4d93d8b144e33bdbaee5867ce2b76dfa9",
+    "moon/out/industrial.json": "12288211de64dd040bba47883fd7b479de07645ede0ee85e7e52a5876dcf238c"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "current": {
+    "nominal": {
+      "beta": 0.00021297011423119163,
+      "full_20yr_m_s": 96.73588517025637,
+      "uncovered_20yr_m_s": 52.297845726967395,
+      "all_photon_time": 0.814032492260486,
+      "peak_EP_N": 0.007001751624077854,
+      "budget_m_s": 200.37230715870925
+    },
+    "worn": {
+      "beta": 0.00021297011423119163,
+      "full_20yr_m_s": 96.73588517025637,
+      "uncovered_20yr_m_s": 68.73343763603238,
+      "all_photon_time": 0.35136023670584365,
+      "peak_EP_N": 0.00698680456531853,
+      "budget_m_s": 220.91679704504048
+    },
+    "worn_phase90": {
+      "beta": 0.00021297011423119163,
+      "full_20yr_m_s": 95.68869523291734,
+      "uncovered_20yr_m_s": 67.20564744924822,
+      "all_photon_time": 0.3552505410810663,
+      "peak_EP_N": 0.005993461208688132,
+      "budget_m_s": 219.00705931156028
+    },
+    "worn_phase180": {
+      "beta": 0.00021297011423119163,
+      "full_20yr_m_s": 96.1864924713732,
+      "uncovered_20yr_m_s": 67.20243771472902,
+      "all_photon_time": 0.3472233637434591,
+      "peak_EP_N": 0.006029242006704509,
+      "budget_m_s": 219.00304714341127
+    },
+    "ten_percent_shadow": {
+      "beta": 0.00021297011423119163,
+      "full_20yr_m_s": 96.73588517025637,
+      "uncovered_20yr_m_s": 199.24410310793485,
+      "all_photon_time": 0.0,
+      "peak_EP_N": 0.006313015711358435,
+      "budget_m_s": 384.05512888491853
+    },
+    "aged_wings_nominal_vanes": {
+      "beta": 0.00021297011423119163,
+      "full_20yr_m_s": 96.73588517025637,
+      "uncovered_20yr_m_s": 196.30951816711323,
+      "all_photon_time": 0.0,
+      "peak_EP_N": 0.0056669077022444845,
+      "budget_m_s": 380.3868977088915
+    },
+    "aged_wings_worn_vanes": {
+      "beta": 0.00021297011423119163,
+      "full_20yr_m_s": 96.73588517025637,
+      "uncovered_20yr_m_s": 338.9709615393579,
+      "all_photon_time": 0.0,
+      "peak_EP_N": 0.0056477621067179415,
+      "budget_m_s": 558.7137019241974
+    },
+    "aged_wings_retuned_new_slot": {
+      "beta": 0.00017324595295112465,
+      "full_20yr_m_s": 96.72179656210939,
+      "uncovered_20yr_m_s": 68.7236354548163,
+      "all_photon_time": 0.352154735486699,
+      "peak_EP_N": 0.0069894578925718,
+      "budget_m_s": 220.90454431852038
+    }
+  },
+  "localized": {
+    "nominal": {
+      "beta": 0.00017775908344946461,
+      "full_20yr_m_s": 96.72356905461616,
+      "uncovered_20yr_m_s": 55.95448807170966,
+      "all_photon_time": 0.7697323361003808,
+      "peak_EP_N": 0.00848044699665205,
+      "budget_m_s": 204.94311008963706
+    },
+    "worn": {
+      "beta": 0.00017775908344946461,
+      "full_20yr_m_s": 96.72356905461616,
+      "uncovered_20yr_m_s": 71.72677482480528,
+      "all_photon_time": 0.28895098764417415,
+      "peak_EP_N": 0.00846867263829159,
+      "budget_m_s": 224.65846853100658
+    },
+    "worn_phase90": {
+      "beta": 0.00017775908344946461,
+      "full_20yr_m_s": 95.78433479289137,
+      "uncovered_20yr_m_s": 70.37409815800123,
+      "all_photon_time": 0.2859921645982302,
+      "peak_EP_N": 0.0073085403472124884,
+      "budget_m_s": 222.96762269750155
+    },
+    "worn_phase180": {
+      "beta": 0.00017775908344946461,
+      "full_20yr_m_s": 95.82465147253795,
+      "uncovered_20yr_m_s": 69.92639439468299,
+      "all_photon_time": 0.2836360647653489,
+      "peak_EP_N": 0.006679378686866801,
+      "budget_m_s": 222.40799299335373
+    },
+    "ten_percent_shadow": {
+      "beta": 0.00017775908344946461,
+      "full_20yr_m_s": 96.72356905461616,
+      "uncovered_20yr_m_s": 177.0048651817978,
+      "all_photon_time": 0.0,
+      "peak_EP_N": 0.007794545497836911,
+      "budget_m_s": 356.2560814772473
+    },
+    "aged_wings_nominal_vanes": {
+      "beta": 0.00017775908344946461,
+      "full_20yr_m_s": 96.72356905461616,
+      "uncovered_20yr_m_s": 175.26788280506392,
+      "all_photon_time": 0.0,
+      "peak_EP_N": 0.007138671519613762,
+      "budget_m_s": 354.08485350632986
+    },
+    "aged_wings_worn_vanes": {
+      "beta": 0.00017775908344946461,
+      "full_20yr_m_s": 96.72356905461616,
+      "uncovered_20yr_m_s": 291.7557153014882,
+      "all_photon_time": 0.0,
+      "peak_EP_N": 0.007124760355905249,
+      "budget_m_s": 499.6946441268602
+    },
+    "aged_wings_retuned_new_slot": {
+      "beta": 0.00014460264492552257,
+      "full_20yr_m_s": 96.70952404310074,
+      "uncovered_20yr_m_s": 71.72713065654038,
+      "all_photon_time": 0.2899372619928221,
+      "peak_EP_N": 0.008463697514753937,
+      "budget_m_s": 224.65891332067548
+    }
+  },
+  "retuned_slot": {
+    "fixed_angular_rate_radius_shift_m": 1287831.3713538612,
+    "fixed_radius_relative_advance_m_per_day": 63404.02855402241
+  },
+  "input_sha256": {
+    "collector/out/industrial_generator.json": "a41c036f237dcba26636087b46074aca16f78edf9a2783ae08f6506f0aada6f5",
+    "collector/out/industrial_control.json": "385a9589f317d7e537b189b1d9b2df457b2685633bb1e5abdb1fdd3d7c9e9204",
+    "collector/out/hosts.json": "85c7a0b62ead8021b14b2dc7ff822c8255d899eae65f3c0ea007b5e14ca832a8",
+    "collector/out/industrial_localization.json": "8ff96f1ba5a85c33e50caecebcb881d4d93d8b144e33bdbaee5867ce2b76dfa9",
+    "evals/orbit.py": "0cdb6d6e77c762e39a48d9e2926d215a2b062bb640158b30604e47b61f7dc8a7"
+  }
+}

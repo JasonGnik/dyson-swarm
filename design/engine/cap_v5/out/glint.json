@@ -1,0 +1,507 @@
+{
+  "cases": {
+    "ecliptic_fresh": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 7.004979019999977,
+        "core_clearance_lower_deg": 0.6123010193580625,
+        "core_excluded": true
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.3946760500000455,
+        "core_clearance_lower_deg": 8.189904003911174,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 1.5320420339170408e-05,
+        "core_clearance_lower_deg": 12.039381704789031,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 1.8496914200000807,
+        "core_clearance_lower_deg": 10.538482979659825,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 1.3043969499999324,
+        "core_clearance_lower_deg": 11.718564889985522,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 2.4859918700000243,
+        "core_clearance_lower_deg": 10.646825224327069,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 0.7726378300000427,
+        "core_clearance_lower_deg": 12.427921780369417,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 1.7700434699999046,
+        "core_clearance_lower_deg": 11.456159506571987,
+        "core_excluded": true
+      }
+    },
+    "solar_spin_fresh": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.3810537320324205,
+        "core_clearance_lower_deg": 4.2362263073256194,
+        "core_excluded": true
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.857860751065742,
+        "core_clearance_lower_deg": 7.726719302845479,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 7.251730570232624,
+        "core_clearance_lower_deg": 4.787666454976747,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.651191232756781,
+        "core_clearance_lower_deg": 6.7369831669031255,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.091069435177164,
+        "core_clearance_lower_deg": 6.931892404808291,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.5048286134856985,
+        "core_clearance_lower_deg": 7.627988480841395,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.479491563827949,
+        "core_clearance_lower_deg": 6.721068046541509,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.431210392174356,
+        "core_clearance_lower_deg": 6.794992584397536,
+        "core_excluded": true
+      }
+    },
+    "solar_spin_aged": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.3810537320324205,
+        "core_clearance_lower_deg": 3.324131408265389,
+        "core_excluded": true
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.857860751065742,
+        "core_clearance_lower_deg": 7.726719302845479,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 7.251730570232624,
+        "core_clearance_lower_deg": 4.787666454976747,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.651191232756781,
+        "core_clearance_lower_deg": 6.7369831669031255,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.091069435177164,
+        "core_clearance_lower_deg": 6.931892404808291,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.5048286134856985,
+        "core_clearance_lower_deg": 7.627988480841395,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.479491563827949,
+        "core_clearance_lower_deg": 6.721068046541509,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.431210392174356,
+        "core_clearance_lower_deg": 6.794992584397536,
+        "core_excluded": true
+      }
+    },
+    "mission_push": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 49.117653113786844,
+        "core_clearance_lower_deg": 0.3468070956635586,
+        "core_excluded": true
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 46.480806648757635,
+        "core_clearance_lower_deg": 5.66084234421728,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.399986813622625,
+        "core_clearance_lower_deg": 5.2403142188509015,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.744224614357,
+        "core_clearance_lower_deg": 5.276050536791329,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 46.551784708650246,
+        "core_clearance_lower_deg": 7.1480429830955465,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 45.40119323158834,
+        "core_clearance_lower_deg": 8.415266031348775,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.21020626885502,
+        "core_clearance_lower_deg": 6.6779729278616085,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 45.71585162032873,
+        "core_clearance_lower_deg": 8.19940807079989,
+        "core_excluded": true
+      }
+    },
+    "mission_brake": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 49.117653113786844,
+        "core_clearance_lower_deg": 0.3468070956635586,
+        "core_excluded": true
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 46.480806648757635,
+        "core_clearance_lower_deg": 5.66084234421728,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.399986813622625,
+        "core_clearance_lower_deg": 5.2403142188509015,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.744224614357,
+        "core_clearance_lower_deg": 5.276050536791329,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 46.551784708650246,
+        "core_clearance_lower_deg": 7.1480429830955465,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 45.40119323158834,
+        "core_clearance_lower_deg": 8.415266031348775,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.21020626885502,
+        "core_clearance_lower_deg": 6.6779729278616085,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 45.71585162032873,
+        "core_clearance_lower_deg": 8.19940807079989,
+        "core_excluded": true
+      }
+    },
+    "solar_spin_sparse_one_leaf": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.3810537320324205,
+        "core_clearance_lower_deg": 0.6963335412925536,
+        "core_excluded": true
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.857860751065742,
+        "core_clearance_lower_deg": 4.64211150073753,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 7.251730570232624,
+        "core_clearance_lower_deg": 2.1094716883304536,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.651191232756781,
+        "core_clearance_lower_deg": 4.375978050371138,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.091069435177164,
+        "core_clearance_lower_deg": 5.136900677636347,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.5048286134856985,
+        "core_clearance_lower_deg": 5.9317472003791485,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.479491563827949,
+        "core_clearance_lower_deg": 5.0856364999362835,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.431210392174356,
+        "core_clearance_lower_deg": 5.182473344538176,
+        "core_excluded": true
+      }
+    },
+    "previous_35deg_mission": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": -0.5029060662000229,
+        "orbit_latitude_limit_deg": 49.117653113786844,
+        "core_clearance_lower_deg": -0.4877354935271744,
+        "core_excluded": false
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 46.480806648757635,
+        "core_clearance_lower_deg": 4.815232708375086,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.399986813622625,
+        "core_clearance_lower_deg": 4.39307692582218,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.744224614357,
+        "core_clearance_lower_deg": 4.427685162648692,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 46.551784708650246,
+        "core_clearance_lower_deg": 6.2979851076160385,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 45.40119323158834,
+        "core_clearance_lower_deg": 7.564954374174921,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.21020626885502,
+        "core_clearance_lower_deg": 5.82751119057243,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 45.71585162032873,
+        "core_clearance_lower_deg": 7.348891001579208,
+        "core_excluded": true
+      }
+    },
+    "previous_sparse_bias": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": -0.07756946293508422,
+        "orbit_latitude_limit_deg": 3.3810537320324205,
+        "core_clearance_lower_deg": -1.8261333242865059,
+        "core_excluded": false
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.857860751065742,
+        "core_clearance_lower_deg": 3.137320941519006,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 7.251730570232624,
+        "core_clearance_lower_deg": 0.8031942014663255,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.651191232756781,
+        "core_clearance_lower_deg": 3.223430079825173,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.091069435177164,
+        "core_clearance_lower_deg": 4.261508346374703,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.5048286134856985,
+        "core_clearance_lower_deg": 5.104573157013074,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.479491563827949,
+        "core_clearance_lower_deg": 4.288183093180773,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.431210392174356,
+        "core_clearance_lower_deg": 4.396245135285947,
+        "core_excluded": true
+      }
+    },
+    "solar_spin_aged_one_leaf": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.3810537320324205,
+        "core_clearance_lower_deg": 0.8332220711331183,
+        "core_excluded": true
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 3.857860751065742,
+        "core_clearance_lower_deg": 7.726719302845479,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 7.251730570232624,
+        "core_clearance_lower_deg": 4.787666454976747,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.651191232756781,
+        "core_clearance_lower_deg": 6.7369831669031255,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.091069435177164,
+        "core_clearance_lower_deg": 6.931892404808291,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 5.5048286134856985,
+        "core_clearance_lower_deg": 7.627988480841395,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.479491563827949,
+        "core_clearance_lower_deg": 6.721068046541509,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 6.431210392174356,
+        "core_clearance_lower_deg": 6.794992584397536,
+        "core_excluded": true
+      }
+    },
+    "mission_aged": {
+      "Mercury": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 49.117653113786844,
+        "core_clearance_lower_deg": 0.3468070956635586,
+        "core_excluded": true
+      },
+      "Venus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 46.480806648757635,
+        "core_clearance_lower_deg": 5.66084234421728,
+        "core_excluded": true
+      },
+      "EMB": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.399986813622625,
+        "core_clearance_lower_deg": 5.2403142188509015,
+        "core_excluded": true
+      },
+      "Mars": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.744224614357,
+        "core_clearance_lower_deg": 5.276050536791329,
+        "core_excluded": true
+      },
+      "Jupiter": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 46.551784708650246,
+        "core_clearance_lower_deg": 7.1480429830955465,
+        "core_excluded": true
+      },
+      "Saturn": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 45.40119323158834,
+        "core_clearance_lower_deg": 8.415266031348775,
+        "core_excluded": true
+      },
+      "Uranus": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 47.21020626885502,
+        "core_clearance_lower_deg": 6.6779729278616085,
+        "core_excluded": true
+      },
+      "Neptune": {
+        "J2000_phase_coupled_gap_deg": null,
+        "orbit_latitude_limit_deg": 45.71585162032873,
+        "core_clearance_lower_deg": 8.19940807079989,
+        "core_excluded": true
+      }
+    }
+  },
+  "normal_error_radius_sigma": 6,
+  "gaussian_number_fraction_outside": 1.522997974471263e-08,
+  "limits": "Finite-disk, two-body J2000 osculating orbital planes and full perihelion/aphelion intervals. Tail power density and diffuse scatter unqualified."
+}

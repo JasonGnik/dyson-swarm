@@ -1,0 +1,176 @@
+{
+  "revision": "r2",
+  "direct": [
+    {
+      "tech": "Si",
+      "literature_reference_eff": 0.174,
+      "hot_voltage_V": 93.74418853928692,
+      "blanket_kg_m2": 0.375197216,
+      "gen_kg": 902.3509892461872,
+      "rail_W": 100000.00000000001,
+      "eligible": true,
+      "reason": "conditional"
+    },
+    {
+      "tech": "III-V",
+      "literature_reference_eff": 0.302,
+      "hot_voltage_V": 139.05600345171433,
+      "blanket_kg_m2": 0.370168736,
+      "gen_kg": 899.2081892461871,
+      "rail_W": 100000.00000000001,
+      "eligible": true,
+      "reason": "conditional"
+    },
+    {
+      "tech": "CIGS",
+      "literature_reference_eff": 0.103,
+      "hot_voltage_V": 73.27930561527282,
+      "blanket_kg_m2": 0.26061353600000003,
+      "gen_kg": 830.7361892461871,
+      "rail_W": 67668.38362354787,
+      "eligible": true,
+      "reason": "conditional"
+    },
+    {
+      "tech": "perovskite",
+      "literature_reference_eff": 0.2,
+      "hot_voltage_V": 125.93875429478655,
+      "blanket_kg_m2": 0.25813673600000003,
+      "gen_kg": 829.1881892461871,
+      "rail_W": 99999.99999999997,
+      "eligible": false,
+      "reason": "coupon only; unqualified hot life"
+    }
+  ],
+  "alternatives": [
+    {
+      "type": "4x concentrator / III-V",
+      "receiver_K": 450,
+      "sink_K": 405,
+      "assumed_optical_throughput": 0.88,
+      "internal_efficiency": 0.185,
+      "cavity_loss_W": 99954.87503934366,
+      "gross_W": 309315.8933374198,
+      "cold_waste_W": 1362661.908486471,
+      "extra_condenser_m2": 618.1422652788095,
+      "converter_plus_condenser_kg": 3416.9267958364285,
+      "source": "R1 trade assumptions; optimistic clear condenser, excludes flight services, process and deployed mechanism qualification",
+      "qualified_at_named_load_W": 0
+    },
+    {
+      "type": "closed Brayton",
+      "receiver_K": 1100,
+      "sink_K": 500,
+      "assumed_optical_throughput": 0.85,
+      "internal_efficiency": 0.26,
+      "cavity_loss_W": 198689.91964176,
+      "gross_W": 393337.3499690229,
+      "cold_waste_W": 1119498.611450296,
+      "extra_condenser_m2": 218.60694656044078,
+      "converter_plus_condenser_kg": 3780.8208396813225,
+      "source": "R1 trade assumptions; optimistic clear condenser, excludes flight services, process and deployed mechanism qualification",
+      "qualified_at_named_load_W": 0
+    },
+    {
+      "type": "thermionic",
+      "receiver_K": 1700,
+      "sink_K": 470,
+      "assumed_optical_throughput": 0.87,
+      "internal_efficiency": 0.12,
+      "cavity_loss_W": 156942.793339257,
+      "gross_W": 191382.5141907911,
+      "cold_waste_W": 1403471.770732468,
+      "extra_condenser_m2": 351.02065013125105,
+      "converter_plus_condenser_kg": 3178.0619503937532,
+      "source": "R1 trade assumptions; optimistic clear condenser, excludes flight services, process and deployed mechanism qualification",
+      "qualified_at_named_load_W": 0
+    },
+    {
+      "type": "TPV",
+      "receiver_K": 2450,
+      "sink_K": 325,
+      "assumed_optical_throughput": 0.85,
+      "internal_efficiency": 0.34,
+      "cavity_loss_W": 102120.18171340408,
+      "gross_W": 547197.9377782095,
+      "cold_waste_W": 1062207.761569465,
+      "extra_condenser_m2": 1161.9740865434371,
+      "converter_plus_condenser_kg": 6735.922259630312,
+      "source": "R1 trade assumptions; optimistic clear condenser, excludes flight services, process and deployed mechanism qualification",
+      "qualified_at_named_load_W": 0
+    },
+    {
+      "type": "integrated PV/RF tile + receiver",
+      "mass_options": [
+        {
+          "areal_mass_kg_m2": 0.8,
+          "converter_tile_kg": 500.0,
+          "scope": "PV subassembly only",
+          "flight_bus_and_customer_excluded": true
+        },
+        {
+          "areal_mass_kg_m2": 1.5,
+          "converter_tile_kg": 937.5,
+          "scope": "integrated tile prototype",
+          "flight_bus_and_customer_excluded": true
+        },
+        {
+          "areal_mass_kg_m2": 4.5,
+          "converter_tile_kg": 2812.5,
+          "scope": "integrated tile prototype",
+          "flight_bus_and_customer_excluded": true
+        }
+      ],
+      "assumptions": {
+        "DC_to_RF": 0.5,
+        "link_capture": 0.5,
+        "RF_to_DC": 0.6,
+        "local_converter": 0.95
+      },
+      "DC_required_per_100kW_customer": 701754.3859649124,
+      "waste_at_sender_per_100kW_W": 350877.1929824562,
+      "RF_receive_heat_per_100kW_W": 70175.43859649122,
+      "qualified_at_named_load_W": 0
+    },
+    {
+      "type": "solar pumped laser + electrical receiver",
+      "assumed_optical_eff": 0.045,
+      "receiver_electric_eff": 0.45,
+      "capture": 0.5,
+      "useful_electrical_upper_W": 20387.293583227558,
+      "receiver_waste_W": 24917.803268389238,
+      "qualified_at_named_load_W": 0
+    }
+  ],
+  "archived_detailed_heat_engines": "../round1/out/conversion_trade.json",
+  "first_customer_options": [
+    {
+      "type": "R1 remote external 10 kW block",
+      "source_DC_W": 281890,
+      "incremental_host_kg": 31810,
+      "firm_W": 0
+    },
+    {
+      "type": "R1 existing service host own PV",
+      "available_W": 30150,
+      "load_W": 10000,
+      "incremental_receiver_kg": 0,
+      "host_already_installed_required": true,
+      "firm_W": 0
+    },
+    {
+      "type": "R2 BEAM 100 m cable",
+      "source_W": 322000,
+      "load_connector_W": 308386.311408,
+      "feeder_kg": 355.80760000000004,
+      "load_heat_sink_external": true
+    },
+    {
+      "type": "R2 co-located",
+      "source_W": 110228.27827696457,
+      "meter_W": 100000,
+      "feeder_included": true,
+      "firm_W": 0
+    }
+  ]
+}

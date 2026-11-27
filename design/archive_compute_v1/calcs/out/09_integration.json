@@ -1,0 +1,1782 @@
+{
+  "phase1": {
+    "cost": {
+      "starship_USD_per_LEO_kg": [
+        20.0,
+        30.0
+      ],
+      "starship_USD_per_net_kg": [
+        40.0,
+        60.0
+      ],
+      "falcon9_USD_per_LEO_kg": 3245.6140350877195,
+      "falcon9_scaled_USD_per_net_kg": 6491.228070175439,
+      "rated_aged_collector_bus_W": 1142323120273.9092,
+      "annual_collector_only_replacement_USD_low_high": [
+        288917874660.2601,
+        31233964625850.562
+      ],
+      "launch_USD_low_high": [
+        468062000000,
+        75957292478558.58
+      ],
+      "hardware_USD_low_high": [
+        1326562235464.2148,
+        132656223546421.47
+      ],
+      "total_USD_low_high": [
+        1794624235464.2148,
+        208613516024980.06
+      ]
+    },
+    "architecture": "Earth-built clusters in Earth-trailing heliocentric orbits with co-located compute",
+    "delivery_path": "Earth launch to LEO, kick stage to Earth escape and heliocentric drift insertion, short wired DC buses to compute",
+    "mass": {
+      "collectors": {
+        "value": 4700848524.999999,
+        "unit": "kilogram"
+      },
+      "compute": {
+        "value": 1000000000.0,
+        "unit": "kilogram"
+      },
+      "cluster_radiators": {
+        "value": 5348711633.58293,
+        "unit": "kilogram"
+      },
+      "heat_transport": {
+        "value": 647424582.7085285,
+        "unit": "kilogram"
+      },
+      "data_terminals": {
+        "value": 4544100.0,
+        "unit": "kilogram"
+      },
+      "total_modeled_payload": {
+        "value": 11701528841.291456,
+        "unit": "kilogram"
+      }
+    },
+    "launches": 234031,
+    "terrestrial_production": {
+      "value": 10.0,
+      "unit": "year"
+    },
+    "commissioning": {
+      "value": 1.0,
+      "unit": "year"
+    },
+    "minimum_launch_cadence_to_build_inside_service_window": {
+      "value": 58507.75,
+      "unit": "1 / year"
+    },
+    "steady_payload_replacement_cadence_if_all_payload_retires_with_collectors": {
+      "value": 46806.2,
+      "unit": "1 / year"
+    },
+    "reference_cadence": {
+      "launch_cadence": {
+        "value": 1000.0,
+        "unit": "1 / year"
+      },
+      "deployment_only": {
+        "value": 234.031,
+        "unit": "year"
+      },
+      "first_TW_elapsed": null
+    },
+    "surge_case": {
+      "launch_cadence": {
+        "value": 50000.0,
+        "unit": "1 / year"
+      },
+      "deployment_only": {
+        "value": 4.68062,
+        "unit": "year"
+      },
+      "first_TW_elapsed": null
+    },
+    "collector_dc": {
+      "value": 1.0309465736082475,
+      "unit": "terawatt"
+    },
+    "energy": {
+      "energy_inputs": {
+        "terrestrial_production_embodied_energy_allowance": {
+          "value": 1.1701528841291456e+18,
+          "unit": "joule"
+        },
+        "earth_launch_and_insertion_allowance": {
+          "value": 1.170155e+19,
+          "unit": "joule"
+        }
+      },
+      "energy_input_total": {
+        "value": 1.2871702884129145e+19,
+        "unit": "joule"
+      },
+      "credited_power": {
+        "value": 1000000000000.0,
+        "unit": "watt"
+      },
+      "first_full_year_electric_energy_at_rated_load": {
+        "value": 3.15576e+19,
+        "unit": "joule"
+      },
+      "energy_payback_after_full_output": {
+        "value": 148.97804264038362,
+        "unit": "day"
+      }
+    },
+    "scenario_id": "earth_trailing_wired_compute",
+    "selected": true
+  },
+  "mercury_seed": {
+    "seed_mass": {
+      "value": 100000.0,
+      "unit": "kilogram"
+    },
+    "earth_launches": {
+      "value": 42.0,
+      "unit": "dimensionless"
+    },
+    "injection_campaign": {
+      "value": 1.0,
+      "unit": "year"
+    },
+    "arrives_at_year": {
+      "value": 11.949648684581007,
+      "unit": "year"
+    },
+    "commissioned_at_year": {
+      "value": 13.949648684581007,
+      "unit": "year"
+    },
+    "spacecraft_injected_mass": {
+      "value": 1083920.4504427782,
+      "unit": "kilogram"
+    },
+    "energy_by_leg": {
+      "earth_ascent": {
+        "value": 2100000000000000.0,
+        "unit": "joule"
+      },
+      "injection_and_landing_chemical": {
+        "value": 29644358878963.582,
+        "unit": "joule"
+      },
+      "solar_electric_cruise": {
+        "value": 345544633328533.6,
+        "unit": "joule"
+      },
+      "seed_production": {
+        "value": 10000000000000.0,
+        "unit": "joule"
+      }
+    }
+  },
+  "mercury_phases": {
+    "phase2": {
+      "coverage_target": {
+        "value": 0.01,
+        "unit": "dimensionless"
+      },
+      "incident_solar_power": {
+        "value": 3.828e+24,
+        "unit": "watt"
+      },
+      "mass": {
+        "active_collectors": {
+          "value": 2.4795030102272354e+20,
+          "unit": "kilogram"
+        },
+        "manufactured_including_retirements_and_pilot": {
+          "value": 3.475150217290789e+20,
+          "unit": "kilogram"
+        },
+        "gross_mass_driver_payload": {
+          "value": 4.343937771613486e+20,
+          "unit": "kilogram"
+        },
+        "installed_factory": {
+          "value": 5.283248448924453e+20,
+          "unit": "kilogram"
+        },
+        "factory_imports_at_assumed_closure": {
+          "value": 5.283248448924456e+18,
+          "unit": "kilogram"
+        },
+        "crust_feed": {
+          "value": 2.8610833846493014e+21,
+          "unit": "kilogram"
+        },
+        "mantle_feed": {
+          "value": 6.143311367214198e+21,
+          "unit": "kilogram"
+        },
+        "specialty_requiring_local_equivalents": {
+          "value": 5.212725325936184e+19,
+          "unit": "kilogram"
+        }
+      },
+      "modeled_mantle_fraction_consumed": {
+        "value": 7.38584079625553,
+        "unit": "percent"
+      },
+      "energy": {
+        "energy_inputs": {
+          "excavation": {
+            "value": 3.241582110670861e+26,
+            "unit": "joule"
+          },
+          "beneficiation": {
+            "value": 1.6207910553354302e+27,
+            "unit": "joule"
+          },
+          "bulk_reduction": {
+            "value": 1.2966328442683442e+29,
+            "unit": "joule"
+          },
+          "refining": {
+            "value": 7.744024744210796e+27,
+            "unit": "joule"
+          },
+          "aperture_fabrication": {
+            "value": 4.3139795800851176e+26,
+            "unit": "joule"
+          },
+          "specialty_fabrication_allowance": {
+            "value": 5.212725325936184e+27,
+            "unit": "joule"
+          },
+          "factory_replication": {
+            "value": 5.283248448924451e+28,
+            "unit": "joule"
+          },
+          "mercury_mass_driver": {
+            "value": 1.634217834035342e+28,
+            "unit": "joule"
+          },
+          "endpoint_capture_and_deployment": {
+            "value": 1.7375751086453944e+28,
+            "unit": "joule"
+          },
+          "earth_ascent": {
+            "value": 2100000000000000.0,
+            "unit": "joule"
+          },
+          "injection_and_landing_chemical": {
+            "value": 29644358878963.582,
+            "unit": "joule"
+          },
+          "solar_electric_cruise": {
+            "value": 345544633328533.6,
+            "unit": "joule"
+          },
+          "seed_production": {
+            "value": 10000000000000.0,
+            "unit": "joule"
+          }
+        },
+        "energy_input_total": {
+          "value": 2.315467956374468e+29,
+          "unit": "joule"
+        },
+        "credited_power": {
+          "value": 1.2496413126147413e+23,
+          "unit": "watt"
+        },
+        "first_full_year_electric_energy_at_rated_load": {
+          "value": 3.943568068697096e+30,
+          "unit": "joule"
+        },
+        "energy_payback_after_full_output": {
+          "value": 21.445671948175374,
+          "unit": "day"
+        }
+      },
+      "operations": {
+        "peak_mass_driver_throughput": {
+          "value": 3441277039139.1274,
+          "unit": "kilogram / second"
+        },
+        "steady_replacement_gross_flow": {
+          "value": 1964267728080.7437,
+          "unit": "kilogram / second"
+        },
+        "steady_replacement_shots_per_second": {
+          "value": 19642677280.807438,
+          "unit": "1 / second"
+        },
+        "one_way_endpoint_propellant_lower_bound": {
+          "value": 1.4094294567627532e+19,
+          "unit": "kilogram"
+        },
+        "peak_mass_driver_draw": {
+          "value": 1.2946309558041e+20,
+          "unit": "watt"
+        },
+        "peak_surface_process_and_launcher_draw": {
+          "value": 1.6966677167385194e+21,
+          "unit": "watt"
+        },
+        "disk_equivalent_surface_solar_electric_ceiling_at_aphelion": {
+          "value": 2.337306291910009e+16,
+          "unit": "watt"
+        },
+        "peak_surface_power_multiple_of_ceiling": {
+          "value": 72590.73073183019,
+          "unit": "dimensionless"
+        },
+        "optimistic_sustainable_collector_mass_on_surface_solar_only": {
+          "value": 1.3355321765398638e+16,
+          "unit": "kilogram"
+        },
+        "parallel_tracks_for_peak_at_assumed_cadence": 2064766223484,
+        "peak_shots_per_second": {
+          "value": 34412770391.39127,
+          "unit": "1 / second"
+        },
+        "endpoint_circularization_dv": {
+          "value": 1.6807397851020078,
+          "unit": "kilometer / second"
+        },
+        "unique_lane_capacity_fraction": {
+          "value": 7.107144677597324e-05,
+          "unit": "dimensionless"
+        },
+        "required_aperture_fraction": {
+          "value": 0.010050335853501442,
+          "unit": "dimensionless"
+        },
+        "ray_sample_capture": {
+          "value": 6e-05,
+          "unit": "dimensionless"
+        }
+      },
+      "conditional_elapsed_factory_gate": {
+        "value": 178.3086671607336,
+        "unit": "year"
+      },
+      "conditional_elapsed_after_deployment": {
+        "value": 180.3086671607336,
+        "unit": "year"
+      },
+      "import_capped_elapsed_after_deployment_mathematical_only": {
+        "value": 301565794024323.4,
+        "unit": "year"
+      },
+      "operational_milestone_elapsed": null,
+      "scenario_id": "legacy_surface_power_thick_phase2",
+      "selected": false
+    },
+    "phase3": {
+      "coverage_target": {
+        "value": 0.9900000000000001,
+        "unit": "dimensionless"
+      },
+      "incident_solar_power": {
+        "value": 3.78972e+26,
+        "unit": "watt"
+      },
+      "mass": {
+        "active_collectors": {
+          "value": 1.1361345038820844e+23,
+          "unit": "kilogram"
+        },
+        "manufactured_including_retirements_and_pilot": {
+          "value": 1.5923505846744332e+23,
+          "unit": "kilogram"
+        },
+        "gross_mass_driver_payload": {
+          "value": 1.9904382308430413e+23,
+          "unit": "kilogram"
+        },
+        "installed_factory": {
+          "value": 6.210142939252714e+23,
+          "unit": "kilogram"
+        },
+        "factory_imports_at_assumed_closure": {
+          "value": 6.210142939252719e+21,
+          "unit": "kilogram"
+        },
+        "crust_feed": {
+          "value": 2.8610833846493014e+21,
+          "unit": "kilogram"
+        },
+        "mantle_feed": {
+          "value": 7.625538852429797e+24,
+          "unit": "kilogram"
+        },
+        "specialty_requiring_local_equivalents": {
+          "value": 2.3885258770116495e+22,
+          "unit": "kilogram"
+        }
+      },
+      "modeled_mantle_fraction_consumed": {
+        "value": 9167.859576560486,
+        "unit": "percent"
+      },
+      "energy": {
+        "energy_inputs": {
+          "excavation": {
+            "value": 2.746223976893201e+29,
+            "unit": "joule"
+          },
+          "beneficiation": {
+            "value": 1.3731119884466005e+30,
+            "unit": "joule"
+          },
+          "bulk_reduction": {
+            "value": 1.0984895907572804e+32,
+            "unit": "joule"
+          },
+          "refining": {
+            "value": 3.5483940428885075e+30,
+            "unit": "joule"
+          },
+          "aperture_fabrication": {
+            "value": 1.9767110706303313e+29,
+            "unit": "joule"
+          },
+          "specialty_fabrication_allowance": {
+            "value": 2.3885258770116495e+30,
+            "unit": "joule"
+          },
+          "factory_replication": {
+            "value": 6.210142939252714e+31,
+            "unit": "joule"
+          },
+          "mercury_mass_driver": {
+            "value": 7.48815895947158e+30,
+            "unit": "joule"
+          },
+          "endpoint_capture_and_deployment": {
+            "value": 7.961752923372165e+30,
+            "unit": "joule"
+          },
+          "earth_ascent": {
+            "value": 2100000000000000.0,
+            "unit": "joule"
+          },
+          "injection_and_landing_chemical": {
+            "value": 29644358878963.582,
+            "unit": "joule"
+          },
+          "solar_electric_cruise": {
+            "value": 345544633328533.6,
+            "unit": "joule"
+          },
+          "seed_production": {
+            "value": 10000000000000.0,
+            "unit": "joule"
+          }
+        },
+        "energy_input_total": {
+          "value": 1.9518262576419805e+32,
+          "unit": "joule"
+        },
+        "credited_power": {
+          "value": 1.2371448994885938e+25,
+          "unit": "watt"
+        },
+        "first_full_year_electric_energy_at_rated_load": {
+          "value": 3.904132388010125e+32,
+          "unit": "joule"
+        },
+        "energy_payback_after_full_output": {
+          "value": 182.6025528214963,
+          "unit": "day"
+        }
+      },
+      "operations": {
+        "peak_mass_driver_throughput": {
+          "value": 1576829536183867.8,
+          "unit": "kilogram / second"
+        },
+        "steady_replacement_gross_flow": {
+          "value": 900048248189092.5,
+          "unit": "kilogram / second"
+        },
+        "steady_replacement_shots_per_second": {
+          "value": 9000482481890.926,
+          "unit": "1 / second"
+        },
+        "one_way_endpoint_propellant_lower_bound": {
+          "value": 6.458154839945905e+21,
+          "unit": "kilogram"
+        },
+        "peak_mass_driver_draw": {
+          "value": 5.932135966828575e+22,
+          "unit": "watt"
+        },
+        "peak_surface_process_and_launcher_draw": {
+          "value": 1.483167864799809e+24,
+          "unit": "watt"
+        },
+        "disk_equivalent_surface_solar_electric_ceiling_at_aphelion": {
+          "value": 2.337306291910009e+16,
+          "unit": "watt"
+        },
+        "peak_surface_power_multiple_of_ceiling": {
+          "value": 63456290.257439405,
+          "unit": "dimensionless"
+        },
+        "optimistic_sustainable_collector_mass_on_surface_solar_only": {
+          "value": 1.3355321765398638e+16,
+          "unit": "kilogram"
+        },
+        "parallel_tracks_for_peak_at_assumed_cadence": 946097721710321,
+        "peak_shots_per_second": {
+          "value": 15768295361838.678,
+          "unit": "1 / second"
+        },
+        "endpoint_circularization_dv": {
+          "value": 1.6807397851020078,
+          "unit": "kilometer / second"
+        },
+        "unique_lane_capacity_fraction": {
+          "value": 7.107144677597324e-05,
+          "unit": "dimensionless"
+        },
+        "required_aperture_fraction": {
+          "value": 4.60517018598809,
+          "unit": "dimensionless"
+        },
+        "ray_sample_capture": {
+          "value": 4e-05,
+          "unit": "dimensionless"
+        }
+      },
+      "conditional_elapsed_factory_gate": {
+        "value": 206.5862593494503,
+        "unit": "year"
+      },
+      "conditional_elapsed_after_deployment": {
+        "value": 208.5862593494503,
+        "unit": "year"
+      },
+      "import_capped_elapsed_after_deployment_mathematical_only": {
+        "value": 3.544725758375514e+17,
+        "unit": "year"
+      },
+      "operational_milestone_elapsed": null,
+      "scenario_id": "legacy_surface_power_thick_phase3",
+      "selected": false
+    }
+  },
+  "phase2_orbital_power_bootstrap": {
+    "unlimited_imports": {
+      "scenario_id": "low_mercury_orbit_unlimited_imports",
+      "selected": false,
+      "conditional_elapsed": null,
+      "ramp": [
+        {
+          "year_after_bootstrap": {
+            "value": 0.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 300000.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 583735.391479902,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 283735.391479902,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 47225.4605280269,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 0.0,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 19.75,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 300000.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 2064461.9256481074,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 1764461.9256481074,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 293680.4132480012,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 287024.4782334127,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 20.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 0.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 1781111.1921608269,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 1781111.1921608269,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 296451.5489685612,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 290015.08560054033,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 500.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 0.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 182.16923995347048,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 182.16923995347048,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 30.320596263905497,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 32.85187933151414,
+            "unit": "kilogram"
+          }
+        }
+      ],
+      "inventory_boundary": "Outbound inventory assumes endpoint tugs are supplied separately. Their power and deployment remain unprovisioned.",
+      "operational_milestone_elapsed": null,
+      "peak_beam_available_to_industry": {
+        "value": 1804663.0753977895,
+        "unit": "watt"
+      },
+      "peak_surface_budget_utilization": 1.0000000000000004,
+      "peak_outbound_endpoint_tug_power_unprovisioned": {
+        "value": 107881.50850748883,
+        "unit": "watt"
+      },
+      "rack_total_surface_specific_energy": {
+        "value": 400939658.1482335,
+        "unit": "joule / kilogram"
+      },
+      "outbound_surface_specific_energy": {
+        "value": 334886712.2703792,
+        "unit": "joule / kilogram"
+      },
+      "seed_orbital_hardware": {
+        "value": 47225.4605280269,
+        "unit": "kilogram"
+      },
+      "seed_surface_receiver_hardware": {
+        "value": 2837.3539147990205,
+        "unit": "kilogram"
+      },
+      "elapsed_after_first_beamed_power": {
+        "value": 500.0,
+        "unit": "year"
+      },
+      "final_collector_mass": {
+        "value": 32.85187933151414,
+        "unit": "kilogram"
+      },
+      "final_factory_mass": {
+        "value": 365.272254126418,
+        "unit": "kilogram"
+      },
+      "final_beam_available_to_industry": {
+        "value": 182.16923995347048,
+        "unit": "watt"
+      },
+      "final_surface_supply": {
+        "value": 182.16923995347048,
+        "unit": "watt"
+      },
+      "total_power_racks_made": {
+        "value": 3945229.5331530757,
+        "unit": "kilogram"
+      },
+      "total_collector_mass_made": {
+        "value": 4131052.1410423964,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1628.7365916208196,
+        "unit": "kilogram / year"
+      },
+      "landed_factory_imports": {
+        "value": 98165.48675969038,
+        "unit": "kilogram"
+      },
+      "peak_surface_draw": {
+        "value": 2064461.9256481077,
+        "unit": "watt"
+      },
+      "surface_heat_limited_draw": {
+        "value": 4.8859265294211654e+17,
+        "unit": "watt"
+      },
+      "minimum_surface_heat": {
+        "value": 2177354.3107777294,
+        "unit": "watt"
+      },
+      "ideal_surface_radiator_area": {
+        "value": 1666.6134951779502,
+        "unit": "meter ** 2"
+      },
+      "radiator_area_in_Mercury_surfaces": 2.228189779017901e-11
+    },
+    "landed_import_cap": {
+      "scenario_id": "low_mercury_orbit_landed_import_cap",
+      "selected": false,
+      "conditional_elapsed": null,
+      "ramp": [
+        {
+          "year_after_bootstrap": {
+            "value": 0.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 300000.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 583735.391479902,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 283735.391479902,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 47225.4605280269,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 0.0,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 19.75,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 300000.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 2064461.9256481074,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 1764461.9256481074,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 293680.4132480012,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 287024.4782334127,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 20.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 0.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 1781111.1921608269,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 1781111.1921608269,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 296451.5489685612,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 290015.08560054033,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 500.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 0.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 182.16923995347048,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 182.16923995347048,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 30.320596263905497,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 32.85187933151414,
+            "unit": "kilogram"
+          }
+        }
+      ],
+      "inventory_boundary": "Outbound inventory assumes endpoint tugs are supplied separately. Their power and deployment remain unprovisioned.",
+      "operational_milestone_elapsed": null,
+      "peak_beam_available_to_industry": {
+        "value": 1804663.0753977895,
+        "unit": "watt"
+      },
+      "peak_surface_budget_utilization": 1.0000000000000004,
+      "peak_outbound_endpoint_tug_power_unprovisioned": {
+        "value": 107881.50850748883,
+        "unit": "watt"
+      },
+      "rack_total_surface_specific_energy": {
+        "value": 400939658.1482335,
+        "unit": "joule / kilogram"
+      },
+      "outbound_surface_specific_energy": {
+        "value": 334886712.2703792,
+        "unit": "joule / kilogram"
+      },
+      "seed_orbital_hardware": {
+        "value": 47225.4605280269,
+        "unit": "kilogram"
+      },
+      "seed_surface_receiver_hardware": {
+        "value": 2837.3539147990205,
+        "unit": "kilogram"
+      },
+      "elapsed_after_first_beamed_power": {
+        "value": 500.0,
+        "unit": "year"
+      },
+      "final_collector_mass": {
+        "value": 32.85187933151414,
+        "unit": "kilogram"
+      },
+      "final_factory_mass": {
+        "value": 365.272254126418,
+        "unit": "kilogram"
+      },
+      "final_beam_available_to_industry": {
+        "value": 182.16923995347048,
+        "unit": "watt"
+      },
+      "final_surface_supply": {
+        "value": 182.16923995347048,
+        "unit": "watt"
+      },
+      "total_power_racks_made": {
+        "value": 3945229.5331530757,
+        "unit": "kilogram"
+      },
+      "total_collector_mass_made": {
+        "value": 4131052.1410423964,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1628.7365916208196,
+        "unit": "kilogram / year"
+      },
+      "landed_factory_imports": {
+        "value": 98165.48675969038,
+        "unit": "kilogram"
+      },
+      "peak_surface_draw": {
+        "value": 2064461.9256481077,
+        "unit": "watt"
+      },
+      "surface_heat_limited_draw": {
+        "value": 4.8859265294211654e+17,
+        "unit": "watt"
+      },
+      "minimum_surface_heat": {
+        "value": 2177354.3107777294,
+        "unit": "watt"
+      },
+      "ideal_surface_radiator_area": {
+        "value": 1666.6134951779502,
+        "unit": "meter ** 2"
+      },
+      "radiator_area_in_Mercury_surfaces": 2.228189779017901e-11
+    },
+    "surface_heat_cap": {
+      "scenario_id": "low_mercury_orbit_surface_heat_cap",
+      "selected": false,
+      "conditional_elapsed": null,
+      "ramp": [
+        {
+          "year_after_bootstrap": {
+            "value": 0.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 300000.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 583735.391479902,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 283735.391479902,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 47225.4605280269,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 0.0,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 19.75,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 300000.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 2064461.9256481074,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 1764461.9256481074,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 293680.4132480012,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 287024.4782334127,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 20.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 0.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 1781111.1921608269,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 1781111.1921608269,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 296451.5489685612,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 290015.08560054033,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 500.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 0.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 182.16923995347048,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 182.16923995347048,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 30.320596263905497,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 32.85187933151414,
+            "unit": "kilogram"
+          }
+        }
+      ],
+      "inventory_boundary": "Outbound inventory assumes endpoint tugs are supplied separately. Their power and deployment remain unprovisioned.",
+      "operational_milestone_elapsed": null,
+      "peak_beam_available_to_industry": {
+        "value": 1804663.0753977895,
+        "unit": "watt"
+      },
+      "peak_surface_budget_utilization": 1.0000000000000004,
+      "peak_outbound_endpoint_tug_power_unprovisioned": {
+        "value": 107881.50850748883,
+        "unit": "watt"
+      },
+      "rack_total_surface_specific_energy": {
+        "value": 400939658.1482335,
+        "unit": "joule / kilogram"
+      },
+      "outbound_surface_specific_energy": {
+        "value": 334886712.2703792,
+        "unit": "joule / kilogram"
+      },
+      "seed_orbital_hardware": {
+        "value": 47225.4605280269,
+        "unit": "kilogram"
+      },
+      "seed_surface_receiver_hardware": {
+        "value": 2837.3539147990205,
+        "unit": "kilogram"
+      },
+      "elapsed_after_first_beamed_power": {
+        "value": 500.0,
+        "unit": "year"
+      },
+      "final_collector_mass": {
+        "value": 32.85187933151414,
+        "unit": "kilogram"
+      },
+      "final_factory_mass": {
+        "value": 365.272254126418,
+        "unit": "kilogram"
+      },
+      "final_beam_available_to_industry": {
+        "value": 182.16923995347048,
+        "unit": "watt"
+      },
+      "final_surface_supply": {
+        "value": 182.16923995347048,
+        "unit": "watt"
+      },
+      "total_power_racks_made": {
+        "value": 3945229.5331530757,
+        "unit": "kilogram"
+      },
+      "total_collector_mass_made": {
+        "value": 4131052.1410423964,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1628.7365916208196,
+        "unit": "kilogram / year"
+      },
+      "landed_factory_imports": {
+        "value": 98165.48675969038,
+        "unit": "kilogram"
+      },
+      "peak_surface_draw": {
+        "value": 2064461.9256481077,
+        "unit": "watt"
+      },
+      "surface_heat_limited_draw": {
+        "value": 4.8859265294211654e+17,
+        "unit": "watt"
+      },
+      "minimum_surface_heat": {
+        "value": 2177354.3107777294,
+        "unit": "watt"
+      },
+      "ideal_surface_radiator_area": {
+        "value": 1666.6134951779502,
+        "unit": "meter ** 2"
+      },
+      "radiator_area_in_Mercury_surfaces": 2.228189779017901e-11
+    },
+    "combined_limits": {
+      "scenario_id": "low_mercury_orbit_combined_limits",
+      "selected": true,
+      "conditional_elapsed": null,
+      "ramp": [
+        {
+          "year_after_bootstrap": {
+            "value": 0.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 300000.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 583735.391479902,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 283735.391479902,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 47225.4605280269,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 0.0,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 19.75,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 300000.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 2064461.9256481074,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 1764461.9256481074,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 293680.4132480012,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 287024.4782334127,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 20.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 0.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 1781111.1921608269,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 1781111.1921608269,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 296451.5489685612,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 290015.08560054033,
+            "unit": "kilogram"
+          }
+        },
+        {
+          "year_after_bootstrap": {
+            "value": 500.0,
+            "unit": "year"
+          },
+          "seed_generation": {
+            "value": 0.0,
+            "unit": "watt"
+          },
+          "surface_supply": {
+            "value": 182.16923995347048,
+            "unit": "watt"
+          },
+          "beam_delivered": {
+            "value": 182.16923995347048,
+            "unit": "watt"
+          },
+          "deployed_power_hardware": {
+            "value": 30.320596263905497,
+            "unit": "kilogram"
+          },
+          "active_collector_mass": {
+            "value": 32.85187933151414,
+            "unit": "kilogram"
+          }
+        }
+      ],
+      "inventory_boundary": "Outbound inventory assumes endpoint tugs are supplied separately. Their power and deployment remain unprovisioned.",
+      "operational_milestone_elapsed": null,
+      "peak_beam_available_to_industry": {
+        "value": 1804663.0753977895,
+        "unit": "watt"
+      },
+      "peak_surface_budget_utilization": 1.0000000000000004,
+      "peak_outbound_endpoint_tug_power_unprovisioned": {
+        "value": 107881.50850748883,
+        "unit": "watt"
+      },
+      "rack_total_surface_specific_energy": {
+        "value": 400939658.1482335,
+        "unit": "joule / kilogram"
+      },
+      "outbound_surface_specific_energy": {
+        "value": 334886712.2703792,
+        "unit": "joule / kilogram"
+      },
+      "seed_orbital_hardware": {
+        "value": 47225.4605280269,
+        "unit": "kilogram"
+      },
+      "seed_surface_receiver_hardware": {
+        "value": 2837.3539147990205,
+        "unit": "kilogram"
+      },
+      "elapsed_after_first_beamed_power": {
+        "value": 500.0,
+        "unit": "year"
+      },
+      "final_collector_mass": {
+        "value": 32.85187933151414,
+        "unit": "kilogram"
+      },
+      "final_factory_mass": {
+        "value": 365.272254126418,
+        "unit": "kilogram"
+      },
+      "final_beam_available_to_industry": {
+        "value": 182.16923995347048,
+        "unit": "watt"
+      },
+      "final_surface_supply": {
+        "value": 182.16923995347048,
+        "unit": "watt"
+      },
+      "total_power_racks_made": {
+        "value": 3945229.5331530757,
+        "unit": "kilogram"
+      },
+      "total_collector_mass_made": {
+        "value": 4131052.1410423964,
+        "unit": "kilogram"
+      },
+      "peak_factory_import_rate": {
+        "value": 1628.7365916208196,
+        "unit": "kilogram / year"
+      },
+      "landed_factory_imports": {
+        "value": 98165.48675969038,
+        "unit": "kilogram"
+      },
+      "peak_surface_draw": {
+        "value": 2064461.9256481077,
+        "unit": "watt"
+      },
+      "surface_heat_limited_draw": {
+        "value": 4.8859265294211654e+17,
+        "unit": "watt"
+      },
+      "minimum_surface_heat": {
+        "value": 2177354.3107777294,
+        "unit": "watt"
+      },
+      "ideal_surface_radiator_area": {
+        "value": 1666.6134951779502,
+        "unit": "meter ** 2"
+      },
+      "radiator_area_in_Mercury_surfaces": 2.228189779017901e-11
+    }
+  },
+  "mercury_orbit_to_surface_link": {
+    "scenario_id": "equatorial_low_mercury_orbit",
+    "selected": true,
+    "orbit_radius": {
+      "value": 2939700.0,
+      "unit": "meter"
+    },
+    "slant_range": {
+      "value": 1005673.3603509137,
+      "unit": "meter"
+    },
+    "orbital_period": {
+      "value": 6746.948971029734,
+      "unit": "second"
+    },
+    "contact_duty": 0.10417675674436985,
+    "sunlit_duty": 0.6883890660083531,
+    "first_null_capture": 0.837784869,
+    "filled_pupil": {
+      "value": 1.0,
+      "unit": "meter"
+    },
+    "first_null_ground_diameter": {
+      "value": 2.6108889512086284,
+      "unit": "meter"
+    },
+    "emitted_per_channel": {
+      "value": 1000.0,
+      "unit": "watt"
+    },
+    "pupil_exitance": {
+      "value": 1273.2395447351628,
+      "unit": "watt / meter ** 2"
+    },
+    "on_axis_irradiance_at_max_range": {
+      "value": 685.9504309091509,
+      "unit": "watt / meter ** 2"
+    },
+    "mean_bus_to_ground_dc": 0.0150202554039422,
+    "aphelion_solar_flux": {
+      "value": 6249.753773309078,
+      "unit": "watt / meter ** 2"
+    },
+    "projected_aperture_ceiling": {
+      "value": 8449941760360.467,
+      "unit": "meter ** 2"
+    },
+    "rack_slots": 184706,
+    "rack_sun_normal_collecting_area": {
+      "value": 320.01260730325595,
+      "unit": "meter ** 2"
+    },
+    "ring_sun_normal_aperture": {
+      "value": 59108248.644555196,
+      "unit": "meter ** 2"
+    },
+    "geometric_annulus_dc_ceiling": {
+      "value": 158644104004036.0,
+      "unit": "watt"
+    },
+    "delivered_dc_ceiling": {
+      "value": 1109732517.8562193,
+      "unit": "watt"
+    },
+    "rack_muzzle_speed": {
+      "value": 3141.6538547009945,
+      "unit": "meter / second"
+    },
+    "rack_insertion_delta_v": {
+      "value": 130.32998095824632,
+      "unit": "meter / second"
+    },
+    "rack_gross_launch_mass_per_net_kg": 1.3030070055857237,
+    "rack_insertion_propellant_per_net_kg": 0.05300700558572375,
+    "rack_track_length": {
+      "100": {
+        "value": 5032.293873421412,
+        "unit": "meter"
+      },
+      "1000": {
+        "value": 503.2293873421412,
+        "unit": "meter"
+      }
+    },
+    "rack_rail_pulse_buffer": {
+      "value": 616874308.922351,
+      "unit": "joule"
+    },
+    "rack_transport_energy_per_kg": {
+      "value": 8559920.36010787,
+      "unit": "joule / kilogram"
+    }
+  },
+  "pilot_outbound": {
+    "one_way_payload_only_propellant": {
+      "value": 41211.33759217938,
+      "unit": "kilogram"
+    },
+    "average_launcher_draw_aphelion": {
+      "value": 0.5401823715636146,
+      "unit": "megawatt"
+    },
+    "energy_buffer_at_electrical_input_per_shot": {
+      "value": 3762.065480575101,
+      "unit": "megajoule"
+    }
+  },
+  "phase3_reflector_trade": [
+    {
+      "scenario_id": "reflector_2_g_m2",
+      "selected": false,
+      "conditional_converter_optical_input": {
+        "value": 2.8991358000000003e+26,
+        "unit": "watt"
+      },
+      "conditional_bus_output": {
+        "value": 1.1248646904000002e+26,
+        "unit": "watt"
+      },
+      "average_converter_irradiance": {
+        "value": 74000.86689799701,
+        "unit": "watt / meter ** 2"
+      },
+      "converter_and_distribution_heat": {
+        "value": 1.7742711096e+26,
+        "unit": "watt"
+      },
+      "minimum_clear_view_radiator_footprint": {
+        "value": 6.79040650556201e+22,
+        "unit": "meter ** 2"
+      },
+      "minimum_clear_view_radiator_mass": {
+        "value": 3.3952032527810046e+23,
+        "unit": "kilogram"
+      },
+      "replacement_campaign_mantle_feed": {
+        "value": 1.960953340613337e+25,
+        "unit": "kilogram"
+      },
+      "film_only_density": {
+        "value": 2.0,
+        "unit": "gram / meter ** 2"
+      },
+      "installed_film_and_support_density": {
+        "value": 4.0,
+        "unit": "gram / meter ** 2"
+      },
+      "face_on_lightness_number": 0.3636832820708154,
+      "reflector_precursor_mass_unqualified": {
+        "value": 1.410373866888105e+21,
+        "unit": "kilogram"
+      },
+      "converter_mass": {
+        "value": 1.1361345038820845e+21,
+        "unit": "kilogram"
+      },
+      "active_mass": {
+        "value": 3.4222354185630264e+23,
+        "unit": "kilogram"
+      },
+      "annual_steady_mass_turnover": {
+        "value": 6.844470837126053e+22,
+        "unit": "kilogram / year"
+      },
+      "minimum_mantle_feed_ignoring_crust": {
+        "value": 1.6341277838444473e+25,
+        "unit": "kilogram"
+      },
+      "active_mantle_inventory_multiple": 196.46420197135575,
+      "minimum_closed_loop_recovery_over_horizon": 1.0994910014191055,
+      "recycling_horizon": {
+        "value": 50.0,
+        "unit": "year"
+      },
+      "ideal_converter_irradiance_multiple": 90.0
+    },
+    {
+      "scenario_id": "reflector_6_g_m2",
+      "selected": true,
+      "conditional_converter_optical_input": {
+        "value": 2.8991358000000003e+26,
+        "unit": "watt"
+      },
+      "conditional_bus_output": {
+        "value": 1.1248646904000002e+26,
+        "unit": "watt"
+      },
+      "average_converter_irradiance": {
+        "value": 74000.86689799701,
+        "unit": "watt / meter ** 2"
+      },
+      "converter_and_distribution_heat": {
+        "value": 1.7742711096e+26,
+        "unit": "watt"
+      },
+      "minimum_clear_view_radiator_footprint": {
+        "value": 6.79040650556201e+22,
+        "unit": "meter ** 2"
+      },
+      "minimum_clear_view_radiator_mass": {
+        "value": 3.3952032527810046e+23,
+        "unit": "kilogram"
+      },
+      "replacement_campaign_mantle_feed": {
+        "value": 1.9622058216564922e+25,
+        "unit": "kilogram"
+      },
+      "film_only_density": {
+        "value": 6.0,
+        "unit": "gram / meter ** 2"
+      },
+      "installed_film_and_support_density": {
+        "value": 12.0,
+        "unit": "gram / meter ** 2"
+      },
+      "face_on_lightness_number": 0.1212277606902718,
+      "reflector_precursor_mass_unqualified": {
+        "value": 4.2311216006643146e+21,
+        "unit": "kilogram"
+      },
+      "converter_mass": {
+        "value": 1.1361345038820845e+21,
+        "unit": "kilogram"
+      },
+      "active_mass": {
+        "value": 3.45357706004943e+23,
+        "unit": "kilogram"
+      },
+      "annual_steady_mass_turnover": {
+        "value": 6.907154120098858e+22,
+        "unit": "kilogram / year"
+      },
+      "minimum_mantle_feed_ignoring_crust": {
+        "value": 1.6351715180470766e+25,
+        "unit": "kilogram"
+      },
+      "active_mantle_inventory_multiple": 196.5896856753947,
+      "minimum_closed_loop_recovery_over_horizon": 1.099491326314214,
+      "recycling_horizon": {
+        "value": 50.0,
+        "unit": "year"
+      },
+      "ideal_converter_irradiance_multiple": 90.0
+    },
+    {
+      "scenario_id": "reflector_10_g_m2",
+      "selected": false,
+      "conditional_converter_optical_input": {
+        "value": 2.8991358000000003e+26,
+        "unit": "watt"
+      },
+      "conditional_bus_output": {
+        "value": 1.1248646904000002e+26,
+        "unit": "watt"
+      },
+      "average_converter_irradiance": {
+        "value": 74000.86689799701,
+        "unit": "watt / meter ** 2"
+      },
+      "converter_and_distribution_heat": {
+        "value": 1.7742711096e+26,
+        "unit": "watt"
+      },
+      "minimum_clear_view_radiator_footprint": {
+        "value": 6.79040650556201e+22,
+        "unit": "meter ** 2"
+      },
+      "minimum_clear_view_radiator_mass": {
+        "value": 3.3952032527810046e+23,
+        "unit": "kilogram"
+      },
+      "replacement_campaign_mantle_feed": {
+        "value": 1.9634583026996474e+25,
+        "unit": "kilogram"
+      },
+      "film_only_density": {
+        "value": 10.0,
+        "unit": "gram / meter ** 2"
+      },
+      "installed_film_and_support_density": {
+        "value": 20.0,
+        "unit": "gram / meter ** 2"
+      },
+      "face_on_lightness_number": 0.07273665641416309,
+      "reflector_precursor_mass_unqualified": {
+        "value": 7.051869334440525e+21,
+        "unit": "kilogram"
+      },
+      "converter_mass": {
+        "value": 1.1361345038820845e+21,
+        "unit": "kilogram"
+      },
+      "active_mass": {
+        "value": 3.484918701535832e+23,
+        "unit": "kilogram"
+      },
+      "annual_steady_mass_turnover": {
+        "value": 6.969837403071664e+22,
+        "unit": "kilogram / year"
+      },
+      "minimum_mantle_feed_ignoring_crust": {
+        "value": 1.6362152522497058e+25,
+        "unit": "kilogram"
+      },
+      "active_mantle_inventory_multiple": 196.71516937943363,
+      "minimum_closed_loop_recovery_over_horizon": 1.0994916507948245,
+      "recycling_horizon": {
+        "value": 50.0,
+        "unit": "year"
+      },
+      "ideal_converter_irradiance_multiple": 90.0
+    }
+  ],
+  "full_capture": {
+    "target_fraction": 1.0,
+    "geometric_mass_floor": {
+      "incident_target": {
+        "value": 3.828e+26,
+        "unit": "watt"
+      },
+      "electrical_at_target": {
+        "value": 1.2496413126147412e+25,
+        "unit": "watt"
+      },
+      "fraction_of_solar_luminosity": {
+        "value": 1.0,
+        "unit": "dimensionless"
+      },
+      "incident_in_earth_sunlight_units": {
+        "value": 2205441818.8102646,
+        "unit": "dimensionless"
+      },
+      "electrical_in_earth_sunlight_units": {
+        "value": 71996113.09700891,
+        "unit": "dimensionless"
+      },
+      "ideal_projected_area": {
+        "value": 8.507188719584106e+16,
+        "unit": "kilometer ** 2"
+      },
+      "installed_projected_area": {
+        "value": 8.507188719584106e+16,
+        "unit": "kilometer ** 2"
+      },
+      "collector_count": 34028754878336421888,
+      "installed_collector_mass": {
+        "value": 2.4670847286793904e+22,
+        "unit": "kilogram"
+      },
+      "installed_collector_mass_fraction_of_mercury": {
+        "value": 0.07473523154946504,
+        "unit": "dimensionless"
+      }
+    },
+    "finite_random_overlap_solution": null
+  },
+  "timeline": [
+    {
+      "milestone": "Seed launch campaign ends",
+      "elapsed": {
+        "value": 1.0,
+        "unit": "year"
+      },
+      "status": "transport"
+    },
+    {
+      "milestone": "Seed arrives on Mercury",
+      "elapsed": {
+        "value": 11.949648684581007,
+        "unit": "year"
+      },
+      "status": "transport"
+    },
+    {
+      "milestone": "First Mercury orbital power",
+      "elapsed": {
+        "value": 16.199648684581007,
+        "unit": "year"
+      },
+      "status": "conditional"
+    },
+    {
+      "milestone": "Pilot deployed, legacy surface-only proxy",
+      "elapsed": {
+        "value": 33.49539700078493,
+        "unit": "year"
+      },
+      "status": "conditional"
+    },
+    {
+      "milestone": "First 1 TW at reference cadence",
+      "elapsed": null,
+      "status": "Launch cadence below service-window requirement"
+    },
+    {
+      "milestone": "First 1 TW with launch surge",
+      "elapsed": null,
+      "status": "Launch cadence below service-window requirement"
+    },
+    {
+      "milestone": "Phase 2 with unlimited imports",
+      "elapsed": null,
+      "status": "No modeled milestone"
+    },
+    {
+      "milestone": "Selected Phase 2 with combined limits",
+      "elapsed": null,
+      "status": "No modeled milestone"
+    },
+    {
+      "milestone": "Phase 2 with surface heat cap",
+      "elapsed": null,
+      "status": "No modeled milestone"
+    },
+    {
+      "milestone": "Phase 2 with capped imports",
+      "elapsed": null,
+      "status": "No modeled milestone"
+    },
+    {
+      "milestone": "99% capture, thick collectors",
+      "elapsed": null,
+      "status": "Mercury mantle budget exceeded"
+    },
+    {
+      "milestone": "100% capture",
+      "elapsed": null,
+      "status": "No finite solution under random overlap"
+    }
+  ],
+  "critical_path": {
+    "phase1": [
+      "qualify orbit insertion and thermal lifetime",
+      "Earth production",
+      "launch inside service window",
+      "commission cluster buses and heat rejection"
+    ],
+    "mercury": [
+      "seed launch and SEP delivery",
+      "commission refinery and launch pilot",
+      "qualify local replacements and replication",
+      "grow factories and replenish collectors",
+      "qualify orbital capacity, insertion and disposal",
+      "prove net capture"
+    ],
+    "bounds": "Legacy factory-gate estimates assume unconstrained power, local precursor supply and zero factory retirement. The orbital-power cases model deployment delays, retirement and two independent constraints on scaling. No operational Mercury date is claimed.",
+    "energy_boundary": "Comparative stock energy divided by rated output. Factory import delivery, operational stationkeeping, factory aging, radiator/relay/load mass for Mercury phases, and replacement after each milestone are outside the estimate."
+  }
+}

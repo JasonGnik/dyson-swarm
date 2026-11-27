@@ -1,0 +1,77 @@
+{
+  "seed": 73102,
+  "years": 5,
+  "lifting": {
+    "sample_count": 1600,
+    "case_R_mirror_count": 4499670066556881.5,
+    "mirrors_per_sample": 2812293791598.051,
+    "semimajor_axis_range_AU": [
+      0.396,
+      0.404
+    ],
+    "eccentricity_range": [
+      0,
+      0.005
+    ],
+    "inclination_range_deg": [
+      5,
+      20
+    ],
+    "beta": 0.24245552141342827,
+    "beta_over_design": 1.0,
+    "period_s": 9172718.966946349,
+    "design_period_s": 9172718.966939107,
+    "period_over_design": 1.0000000000007896,
+    "period_over_modified_kepler": 1.0000000000007896,
+    "radial_envelope_m": [
+      58988855393.46193,
+      60734429148.43454
+    ],
+    "tracking_spin_rad_s": 6.84986134408007e-07,
+    "centered_srp_torque_N_m": 0,
+    "peak_eccentric_tracking_control_torque_N_m": 2.4039658942338797e-06,
+    "srp_torque_per_m_pressure_center_offset_N_m_per_m": 53.91680592820929,
+    "angular_acceleration_per_m_offset_rad_s2_per_m": 1.0783361185641859e-07,
+    "feather_duration_s": 86400,
+    "post_feather_semimajor_axis_shift_m": 21487111.662071284,
+    "post_feather_max_radial_excursion_m": 1155607640.0733962,
+    "five_year_position_separation_m": 2250651331.864384,
+    "five_year_phase_drift_rad": -0.03364739155716734,
+    "nominal_single_orbit_verdict": "CONFIRMS"
+  },
+  "encounters": {
+    "mean_local_number_density_m^-3": 2.4288343803491533e-16,
+    "median_local_number_density_m^-3": 2.577637102935154e-16,
+    "local_number_density_p95_m^-3": 3.891888642803103e-16,
+    "mean_local_relative_speed_m_s": 7881.829715670853,
+    "rms_local_relative_speed_m_s": 9749.31689773568,
+    "local_velocity_dispersion_radial_azimuth_latitude_m_s": [
+      84.82191933554653,
+      552.6952330370128,
+      6648.344824457381
+    ],
+    "sphere_close_approach_distance_m": 1414.213562373095,
+    "sphere_kinetic_rate_per_mirror_year": 379.5847752612942,
+    "sphere_simulated_rate_per_mirror_year": 378.01484303371353,
+    "sphere_simulated_rate_mc_1sigma_per_mirror_year": 2.719931639608225,
+    "sphere_simulated_over_kinetic": 0.9958640800951514,
+    "sphere_mc_residual_sigma": -0.5771954723857782,
+    "aligned_plate_collision_rate_per_mirror_year": 2.937038111625064,
+    "swept_box_entries": 35188,
+    "half_radial_bin_width_plate_rate_per_mirror_year": 2.9618655670634726
+  },
+  "statite": {
+    "beta": 1.0,
+    "beta_over_design": 1.0,
+    "radius_m": 83648679202.6914,
+    "initial_offset_m": 1000,
+    "nominal_displacement_m": 0.0,
+    "final_radial_offset_m": 1000.000001546976,
+    "final_tracking_lateral_offset_m": 1000.0,
+    "final_lateral_displacement_at_1_m_s_m": 157787999.9999999,
+    "fixed_normal_lateral_period_s": 13556476.765410202,
+    "fixed_normal_lateral_period_over_linear": 0.9999852702530837,
+    "verdict": "CONFIRMS"
+  },
+  "swarm_verdict": "WEAKENS"
+}

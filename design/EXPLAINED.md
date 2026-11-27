@@ -1,0 +1,28 @@
+# How could sunlight move the Sun?
+
+The protected v5 mirror is the new candidate. Slightly tilted facets send light past the Sun. Steering vanes cancel the sideways push from the warm panels next door. The earlier v3 calculation below is the comparison. [Current design](DESIGN.md)
+
+Sunlight carries momentum. Usually, light leaves the Sun in every direction, so the pushes cancel. Put a cap of mirrors over the north ecliptic pole and more light leaves to the south. The Sun and the cap recoil north. This is **Case S**, the only engine that contributes thrust to the v3 design. [Engineering design](DESIGN.md) · [Case ledger](calcs/out/03_cases.json)
+
+## Why give up on the hot spot?
+
+Think of a magnifying glass held in sunlight. It makes a bright spot on paper. Look back through the glass from that spot and the Sun fills more of your view. Its surface still has the same brightness. A mirror works the same way. Each patch of mirror can fill another part of the sky with an image of the Sun. Once the sky is full, adding more mirrors cannot make that image brighter. The old engine needed 24.4 times the maximum extra light that passive mirrors could put on its chosen patch. Spreading the light over a larger patch worked, but most of that heat simply shone back out. [Light-delivery test](sim/out/light_delivery.json) · [Heating test](sim/out/hotspot_lift.json)
+
+## Why a cap works
+
+Each mirror faces the Sun. Sunlight pushes it outward while gravity pulls it inward. If its mass per square metre is right, the radial forces balance. Steering is needed to stay in place. Such a hovering mirror is called a *statite*. Panels in different rings receive different amounts of light, so they need different weights. Narrow gaps leave room to control each panel. [Cap trace](sim/out/statite_cap_v3.json)
+
+The cap extends 75° from the pole at 0.688 AU from the Sun. Some reflected light lands on the Sun and shines out again. Some slips past the Sun’s edge and keeps going south. Of the mirror slopes tested, 2 mrad gave the strongest push. More light escaped south and the mirrors ran cooler. The modeled shift from the path the Sun would otherwise take is **0.0102 light-years after 1 million years, 1.023 after 10 million, and 102.3 after 100 million**. Each figure assumes the cap keeps working the whole time. [Slope trade](v3/V11_STATUS.md) · [Displacements](calcs/out/03_cases.json)
+
+## Why lifting gas lost
+
+Gas can carry a lot of momentum. First it must climb out of the Sun’s gravity. Then it must still be moving in the right direction. The laser trials found no sustained extra wind from a quiet start. Radio heating did drive a wind in the model. Its strength changed with the starting atmosphere, and the grid missed the thin layer that supplies the gas. Magnetic waves drove a strong wind when the model put the waves directly where they were needed. The proposed antenna took 53.1 kW of electricity to get just 0.070 W back to that layer in a favorable calculation. [Laser and radio tests](engine/atmos/REPORT.md) · [Wave test](engine/alfven/REPORT.md) · [Antenna](engine/alfven_antenna/REPORT.md)
+
+Even a working wind would raise another question. Why catch gas that is already escaping? In the station trial, sending most of it back to the Sun threw away most of its push. Letting the same stream escape gave 275.6 times as much thrust. The orbiting tug had a different problem. Its engines and power electronics alone were too heavy for it to hold position. The next experiment worth studying is whether radio waves can heat an open bundle of magnetic field lines over the **south** pole and sustain extra gas flow there. Gas escaping south would push the Sun north. The power swarm owes the mission **0 W** of beam power. [Station](engine/station/REPORT.md) · [Tug](engine/tug/REPORT.md) · [Review decision](v3/runs/V10-last.md) · [Power interface](v3_STATUS.md)
+
+## What would have to work first?
+
+- **Put up the first mirrors.** A finished ring receives light recycled by its neighbors. The first panel sees only the bare Sun. The design starts light and adds removable ballast as the cap fills. Every modeled stage can balance on paper. Building a panel light enough, adding ballast and shedding it fast enough in a blackout remain the deployment blocker. [Deployment schedule](sim/out/statite_cap_v3.json)
+- **Keep Earth habitable.** Earth can still see the Sun around the cap. The solar disk delivers 1.194 times its usual light, and warm mirrors add infrared from elsewhere in the sky. A shade near Earth’s Sun-facing L1 point must block 18.97% of the brightened disk to restore the old total. Earth would receive a different mix of wavelengths. Shade operation and the climate response remain open. [Earth heat budget](calcs/out/01_mirrors.json)
+- **Keep replacing the film.** Panels must last 50 years. Of the mass retired, 99.9% must come back as usable material. Both are unverified requirements. Meeting them uses 0.505 Mercury masses of ore over the first 10 million years. With no recovery the same cap would use 502.9. [Material inventory](calcs/out/07_build.json)
+- **Keep the planets with us.** All eight pass the simulated thrust test. Neptune’s orbit changes the most relative to the limit. The model still needs to include the gravity of the cap itself. A smaller, tilted cap could shift the Sun 4.37 light-years in 54.3 million years if it could turn around halfway and brake. Alpha Centauri moves too. A rendezvous would require finding where the star will be and matching its motion. [Planet tests](sim/out/v3_checks.json) · [Fixed-displacement calculation](calcs/out/04_planets.json)

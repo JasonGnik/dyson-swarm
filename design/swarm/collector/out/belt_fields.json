@@ -1,0 +1,846 @@
+{
+  "revision": "r2",
+  "method": "ARCH legacy MC, matched shell opacity, thermalized mixed secondary split equally between faces; all hardware fixed. Conditional fields, directional sky and fragment stability remain unresolved.",
+  "cases": {
+    "v1_11_8": {
+      "albedo": 0.453,
+      "photons": 640000,
+      "layers": [
+        {
+          "radius_AU": 0.8270294550991659,
+          "population_weight": 4.105033192225021e+16,
+          "direct_W_m2": 2912.648495180448,
+          "secondary_two_face_sum_W_m2": 228.7572855144224,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 85254.45222056343,
+              "junction_K": 332.8975543886758,
+              "PV_K": 404.83327928011164,
+              "endpoint_K": 350.0000000000001
+            },
+            {
+              "aged": true,
+              "load_W": 71617.75288366602,
+              "junction_K": 339.3411241242389,
+              "PV_K": 404.93042028325704,
+              "endpoint_K": 350.00000000000006
+            }
+          ],
+          "legacy_aperture_W": [
+            93991.9383464123,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.8412696620197809,
+          "population_weight": 4.247615269637585e+16,
+          "direct_W_m2": 2775.4499882014657,
+          "secondary_two_face_sum_W_m2": 209.81331722070945,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 87150.06271443017,
+              "junction_K": 332.94630778709444,
+              "PV_K": 404.6828076169943,
+              "endpoint_K": 349.99999999999966
+            },
+            {
+              "aged": true,
+              "load_W": 73586.07891070526,
+              "junction_K": 339.50855204435396,
+              "PV_K": 404.7493279919227,
+              "endpoint_K": 350.0
+            }
+          ],
+          "legacy_aperture_W": [
+            158519.70038393274,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.8557550639475285,
+          "population_weight": 4.395149718406705e+16,
+          "direct_W_m2": 2676.841405590388,
+          "secondary_two_face_sum_W_m2": 193.24427025614392,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 89278.76832663722,
+              "junction_K": 333.0673961185471,
+              "PV_K": 401.3075373489858,
+              "endpoint_K": 349.9999999999999
+            },
+            {
+              "aged": true,
+              "load_W": 75305.28994515189,
+              "junction_K": 339.6678523775762,
+              "PV_K": 404.5908486906864,
+              "endpoint_K": 350.00000000000006
+            }
+          ],
+          "legacy_aperture_W": [
+            209856.63743351784,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.8704898827727126,
+          "population_weight": 4.547808551610976e+16,
+          "direct_W_m2": 2519.9114848272325,
+          "secondary_two_face_sum_W_m2": 143.3561335314031,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 95446.80390161523,
+              "junction_K": 333.4984227045002,
+              "PV_K": 392.86581256092387,
+              "endpoint_K": 350.0000000000002
+            },
+            {
+              "aged": true,
+              "load_W": 80438.33805154983,
+              "junction_K": 340.21574453499136,
+              "PV_K": 404.1159170647092,
+              "endpoint_K": 350.0000000000003
+            }
+          ],
+          "legacy_aperture_W": [
+            331292.1920726816,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.8854784130802564,
+          "population_weight": 4.705769756940867e+16,
+          "direct_W_m2": 2361.603536511412,
+          "secondary_two_face_sum_W_m2": 162.69389271983897,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 94344.62573982248,
+              "junction_K": 333.5091599335795,
+              "PV_K": 387.310919746909,
+              "endpoint_K": 350.00000000000017
+            },
+            {
+              "aged": true,
+              "load_W": 78622.05324589135,
+              "junction_K": 340.00952333074235,
+              "PV_K": 404.2843186200853,
+              "endpoint_K": 350.00000000000034
+            }
+          ],
+          "legacy_aperture_W": [
+            335612.2835593778,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.900725023401395,
+          "population_weight": 4.86921750421865e+16,
+          "direct_W_m2": 2408.853422513554,
+          "secondary_two_face_sum_W_m2": 135.121813603514,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 97005.71679582457,
+              "junction_K": 333.670245386441,
+              "PV_K": 387.9037246681594,
+              "endpoint_K": 349.9999999999997
+            },
+            {
+              "aged": true,
+              "load_W": 81377.3692971073,
+              "junction_K": 340.32765178217164,
+              "PV_K": 404.0287983699831,
+              "endpoint_K": 350.0
+            }
+          ],
+          "legacy_aperture_W": [
+            371233.8980781354,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.91623415748692,
+          "population_weight": 5.038342360124811e+16,
+          "direct_W_m2": 2208.092305923491,
+          "secondary_two_face_sum_W_m2": 98.53315128583321,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 100000.00000000001,
+              "junction_K": 332.3892439516836,
+              "PV_K": 377.43767423876,
+              "endpoint_K": 347.3688529403134
+            },
+            {
+              "aged": true,
+              "load_W": 86688.22144014777,
+              "junction_K": 341.1622023926234,
+              "PV_K": 394.3595252631462,
+              "endpoint_K": 349.99999999999983
+            }
+          ],
+          "legacy_aperture_W": [
+            479998.80973584537,
+            10947.311192454184
+          ]
+        },
+        {
+          "radius_AU": 0.9320103356023471,
+          "population_weight": 5.213341510383309e+16,
+          "direct_W_m2": 2133.9720365225085,
+          "secondary_two_face_sum_W_m2": 123.90805373356501,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 99907.0730897284,
+              "junction_K": 334.0533603594174,
+              "PV_K": 375.23504710677946,
+              "endpoint_K": 349.99999999999994
+            },
+            {
+              "aged": true,
+              "load_W": 84447.26132163825,
+              "junction_K": 340.8844873204458,
+              "PV_K": 392.2967358093451,
+              "endpoint_K": 350.00000000000034
+            }
+          ],
+          "legacy_aperture_W": [
+            454457.4789787823,
+            0.0
+          ]
+        }
+      ],
+      "mean_wired_W": [
+        93949.23443770822,
+        79375.3428618769
+      ],
+      "minimum_wired_W": [
+        85254.45222056343,
+        71617.75288366602
+      ],
+      "own_legacy_aperture_weighted_mean_W": [
+        314171.1475535702,
+        1485.8005727221525
+      ],
+      "own_legacy_aperture_min_W": [
+        93991.9383464123,
+        0.0
+      ]
+    },
+    "v1_9_10": {
+      "albedo": 0.5325,
+      "photons": 640000,
+      "layers": [
+        {
+          "radius_AU": 0.8270294550991659,
+          "population_weight": 4.105033192225021e+16,
+          "direct_W_m2": 2921.3908118243116,
+          "secondary_two_face_sum_W_m2": 237.49960215828568,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 84413.11643828783,
+              "junction_K": 332.880619179091,
+              "PV_K": 404.8999930187712,
+              "endpoint_K": 349.99999999999966
+            },
+            {
+              "aged": true,
+              "load_W": 70761.86524792128,
+              "junction_K": 339.2733067773961,
+              "PV_K": 405.00905534014606,
+              "endpoint_K": 350.00000000000006
+            }
+          ],
+          "legacy_aperture_W": [
+            225710.90106644097,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.8412696620197809,
+          "population_weight": 4.247615269637585e+16,
+          "direct_W_m2": 2800.796563436182,
+          "secondary_two_face_sum_W_m2": 214.03774642649557,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 86728.96527839242,
+              "junction_K": 332.9342084129256,
+              "PV_K": 404.7162610499723,
+              "endpoint_K": 349.9999999999997
+            },
+            {
+              "aged": true,
+              "load_W": 73151.07738177454,
+              "junction_K": 339.4701752695713,
+              "PV_K": 404.78938516850025,
+              "endpoint_K": 350.0000000000003
+            }
+          ],
+          "legacy_aperture_W": [
+            307883.08638923935,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.8557550639475285,
+          "population_weight": 4.395149718406705e+16,
+          "direct_W_m2": 2676.841405590388,
+          "secondary_two_face_sum_W_m2": 197.3268956840906,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 88857.66346929011,
+              "junction_K": 333.0493493079159,
+              "PV_K": 401.49125123416405,
+              "endpoint_K": 350.0000000000001
+            },
+            {
+              "aged": true,
+              "load_W": 74901.53803750641,
+              "junction_K": 339.6293476832151,
+              "PV_K": 404.6280971725336,
+              "endpoint_K": 350.00000000000034
+            }
+          ],
+          "legacy_aperture_W": [
+            376522.32203604013,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.8704898827727126,
+          "population_weight": 4.547808551610976e+16,
+          "direct_W_m2": 2521.226678712842,
+          "secondary_two_face_sum_W_m2": 147.3017151882307,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 95018.64263613593,
+              "junction_K": 333.4685555332763,
+              "PV_K": 393.10910004069433,
+              "endpoint_K": 350.0000000000002
+            },
+            {
+              "aged": true,
+              "load_W": 80037.50057010689,
+              "junction_K": 340.1690725800012,
+              "PV_K": 404.1531000606632,
+              "endpoint_K": 350.0000000000001
+            }
+          ],
+          "legacy_aperture_W": [
+            523810.0734439052,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.8854784130802564,
+          "population_weight": 4.705769756940867e+16,
+          "direct_W_m2": 2378.1271349907706,
+          "secondary_two_face_sum_W_m2": 156.33866253547023,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 94920.26934492963,
+              "junction_K": 333.53822062405146,
+              "PV_K": 387.684310807178,
+              "endpoint_K": 350.0000000000003
+            },
+            {
+              "aged": true,
+              "load_W": 79248.28099311092,
+              "junction_K": 340.0790995961138,
+              "PV_K": 404.22630380281214,
+              "endpoint_K": 349.99999999999994
+            }
+          ],
+          "legacy_aperture_W": [
+            542998.0757401705,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.900725023401395,
+          "population_weight": 4.86921750421865e+16,
+          "direct_W_m2": 2406.3966622662174,
+          "secondary_two_face_sum_W_m2": 128.97991298517246,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 97682.08778007003,
+              "junction_K": 333.72349499569583,
+              "PV_K": 387.49145435678633,
+              "endpoint_K": 349.9999999999999
+            },
+            {
+              "aged": true,
+              "load_W": 82005.95570742796,
+              "junction_K": 340.4045741367513,
+              "PV_K": 403.97040036160786,
+              "endpoint_K": 349.99999999999983
+            }
+          ],
+          "legacy_aperture_W": [
+            572752.5456011525,
+            0.0
+          ]
+        },
+        {
+          "radius_AU": 0.91623415748692,
+          "population_weight": 5.038342360124811e+16,
+          "direct_W_m2": 2218.7766235327986,
+          "secondary_two_face_sum_W_m2": 98.53315128583321,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 100000.00000000001,
+              "junction_K": 332.4323014178425,
+              "PV_K": 377.9157453636698,
+              "endpoint_K": 347.4481243219718
+            },
+            {
+              "aged": true,
+              "load_W": 86607.43342643301,
+              "junction_K": 341.14372817114753,
+              "PV_K": 394.85985949902914,
+              "endpoint_K": 349.99999999999966
+            }
+          ],
+          "legacy_aperture_W": [
+            538701.2013606719,
+            105184.84468527496
+          ]
+        },
+        {
+          "radius_AU": 0.9320103356023471,
+          "population_weight": 5.213341510383309e+16,
+          "direct_W_m2": 2144.2977076669727,
+          "secondary_two_face_sum_W_m2": 119.31886655824778,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 99999.99999999999,
+              "junction_K": 333.80419479735116,
+              "PV_K": 375.4889542418893,
+              "endpoint_K": 349.5963769527906
+            },
+            {
+              "aged": true,
+              "load_W": 84874.61115497908,
+              "junction_K": 340.9382044152985,
+              "PV_K": 392.52593367641106,
+              "endpoint_K": 350.00000000000017
+            }
+          ],
+          "legacy_aperture_W": [
+            524758.7896485718,
+            89754.52459328475
+          ]
+        }
+      ],
+      "mean_wired_W": [
+        93880.4433425528,
+        79344.89866328494
+      ],
+      "minimum_wired_W": [
+        84413.11643828783,
+        70761.86524792128
+      ],
+      "own_legacy_aperture_weighted_mean_W": [
+        459706.92095896206,
+        26880.84635042624
+      ],
+      "own_legacy_aperture_min_W": [
+        225710.90106644097,
+        0.0
+      ]
+    },
+    "wired_Si": {
+      "albedo": 0.14,
+      "photons": 640000,
+      "layers": [
+        {
+          "radius_AU": 0.8270294550991659,
+          "population_weight": 4.105033192225021e+16,
+          "direct_W_m2": 2908.2773368585167,
+          "secondary_two_face_sum_W_m2": 195.24507171294655,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 88499.94098978865,
+              "junction_K": 332.9899844716587,
+              "PV_K": 404.57541791818124,
+              "endpoint_K": 350.0000000000001
+            },
+            {
+              "aged": true,
+              "load_W": 74906.94653768385,
+              "junction_K": 339.629859611724,
+              "PV_K": 404.6275607245069,
+              "endpoint_K": 349.9999999999997
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.8412696620197809,
+          "population_weight": 4.247615269637585e+16,
+          "direct_W_m2": 2771.2255589956794,
+          "secondary_two_face_sum_W_m2": 181.65045584880215,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 89923.02504827907,
+              "junction_K": 333.04638531844495,
+              "PV_K": 404.3141901470396,
+              "endpoint_K": 350.0000000000002
+            },
+            {
+              "aged": true,
+              "load_W": 76373.0742032186,
+              "junction_K": 339.7729162169505,
+              "PV_K": 404.4922435004765,
+              "endpoint_K": 350.00000000000034
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.8557550639475285,
+          "population_weight": 4.395149718406705e+16,
+          "direct_W_m2": 2674.11965530509,
+          "secondary_two_face_sum_W_m2": 172.8311431164104,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 91414.29795397371,
+              "junction_K": 333.1715039543055,
+              "PV_K": 400.280443695686,
+              "endpoint_K": 349.9999999999999
+            },
+            {
+              "aged": true,
+              "load_W": 77337.87400958035,
+              "junction_K": 339.87187665629904,
+              "PV_K": 404.4030869565238,
+              "endpoint_K": 349.9999999999996
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.8704898827727126,
+          "population_weight": 4.547808551610976e+16,
+          "direct_W_m2": 2506.75954597114,
+          "secondary_two_face_sum_W_m2": 142.04093964579388,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 95666.42169186703,
+              "junction_K": 333.5206915347567,
+              "PV_K": 392.27155498663217,
+              "endpoint_K": 350.0000000000001
+            },
+            {
+              "aged": true,
+              "load_W": 80582.76708812805,
+              "junction_K": 340.232722252829,
+              "PV_K": 404.10251694660303,
+              "endpoint_K": 349.99999999999966
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.8854784130802564,
+          "population_weight": 4.705769756940867e+16,
+          "direct_W_m2": 2347.622030105801,
+          "secondary_two_face_sum_W_m2": 171.59121497795513,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 93487.03274557616,
+              "junction_K": 333.4626883669029,
+              "PV_K": 387.17143140268064,
+              "endpoint_K": 349.99999999999994
+            },
+            {
+              "aged": true,
+              "load_W": 77740.8771318285,
+              "junction_K": 339.9143439273517,
+              "PV_K": 404.36588190187035,
+              "endpoint_K": 349.99999999999966
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.900725023401395,
+          "population_weight": 4.86921750421865e+16,
+          "direct_W_m2": 2394.112861029534,
+          "secondary_two_face_sum_W_m2": 154.77589558220694,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 94993.03020354682,
+              "junction_K": 333.5345692370313,
+              "PV_K": 388.2737711616972,
+              "endpoint_K": 350.0000000000002
+            },
+            {
+              "aged": true,
+              "load_W": 79397.04713766761,
+              "junction_K": 340.09586403198153,
+              "PV_K": 404.2125275826874,
+              "endpoint_K": 349.99999999999983
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.91623415748692,
+          "population_weight": 5.038342360124811e+16,
+          "direct_W_m2": 2162.980742684194,
+          "secondary_two_face_sum_W_m2": 115.1532009003111,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 100000.00000000001,
+              "junction_K": 333.5470448015553,
+              "PV_K": 376.14934722976324,
+              "endpoint_K": 349.19942781678714
+            },
+            {
+              "aged": true,
+              "load_W": 85189.4089457341,
+              "junction_K": 340.9715422976617,
+              "PV_K": 393.17540907465803,
+              "endpoint_K": 349.9999999999997
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.9320103356023471,
+          "population_weight": 5.213341510383309e+16,
+          "direct_W_m2": 2111.0261006459223,
+          "secondary_two_face_sum_W_m2": 149.14858319780973,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 97311.38797254776,
+              "junction_K": 333.852520294505,
+              "PV_K": 375.5783454173563,
+              "endpoint_K": 350.0
+            },
+            {
+              "aged": true,
+              "load_W": 81861.80308928921,
+              "junction_K": 340.5512151111622,
+              "PV_K": 392.6454596149877,
+              "endpoint_K": 349.99999999999994
+            }
+          ]
+        }
+      ],
+      "mean_wired_W": [
+        94167.91798610802,
+        79378.33409359411
+      ],
+      "minimum_wired_W": [
+        88499.94098978865,
+        74906.94653768385
+      ]
+    },
+    "wired_aged": {
+      "albedo": 0.17,
+      "photons": 640000,
+      "layers": [
+        {
+          "radius_AU": 0.8270294550991659,
+          "population_weight": 4.105033192225021e+16,
+          "direct_W_m2": 2909.734389632494,
+          "secondary_two_face_sum_W_m2": 198.15917726090092,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 88215.02479977855,
+              "junction_K": 332.98014503231377,
+              "PV_K": 404.5980875954907,
+              "endpoint_K": 350.00000000000034
+            },
+            {
+              "aged": true,
+              "load_W": 74618.02106031241,
+              "junction_K": 339.60271103570955,
+              "PV_K": 404.6542065415849,
+              "endpoint_K": 350.00000000000017
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.8412696620197809,
+          "population_weight": 4.247615269637585e+16,
+          "direct_W_m2": 2781.082560475847,
+          "secondary_two_face_sum_W_m2": 183.05859891739752,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 89758.03268673552,
+              "junction_K": 333.03740484811584,
+              "PV_K": 404.4752946396621,
+              "endpoint_K": 349.99999999999966
+            },
+            {
+              "aged": true,
+              "load_W": 76224.90225937316,
+              "junction_K": 339.7580568422829,
+              "PV_K": 404.50593048625535,
+              "endpoint_K": 350.0000000000003
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.8557550639475285,
+          "population_weight": 4.395149718406705e+16,
+          "direct_W_m2": 2678.202280733037,
+          "secondary_two_face_sum_W_m2": 172.8311431164104,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 91390.20461429397,
+              "junction_K": 333.16807341466097,
+              "PV_K": 400.43566952270237,
+              "endpoint_K": 349.9999999999999
+            },
+            {
+              "aged": true,
+              "load_W": 77334.49861482582,
+              "junction_K": 339.87152377526564,
+              "PV_K": 404.40339898737096,
+              "endpoint_K": 350.00000000000006
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.8704898827727126,
+          "population_weight": 4.547808551610976e+16,
+          "direct_W_m2": 2505.444352085531,
+          "secondary_two_face_sum_W_m2": 138.0953579889663,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 96096.0345527797,
+              "junction_K": 333.5517973991664,
+              "PV_K": 392.02657048778207,
+              "endpoint_K": 350.0
+            },
+            {
+              "aged": true,
+              "load_W": 80984.6360661968,
+              "junction_K": 340.28041081232254,
+              "PV_K": 404.0652163170122,
+              "endpoint_K": 350.0000000000003
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.8854784130802564,
+          "population_weight": 4.705769756940867e+16,
+          "direct_W_m2": 2338.724707847685,
+          "secondary_two_face_sum_W_m2": 170.32016894108142,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 93674.33763900763,
+              "junction_K": 333.47894058878194,
+              "PV_K": 386.7325525844083,
+              "endpoint_K": 349.99999999999994
+            },
+            {
+              "aged": true,
+              "load_W": 77905.31827097564,
+              "junction_K": 339.9348648814213,
+              "PV_K": 404.1522305970594,
+              "endpoint_K": 350.0000000000001
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.900725023401395,
+          "population_weight": 4.86921750421865e+16,
+          "direct_W_m2": 2395.3412411532026,
+          "secondary_two_face_sum_W_m2": 154.77589558220694,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 94985.64819934749,
+              "junction_K": 333.53341845250725,
+              "PV_K": 388.3249767723171,
+              "endpoint_K": 349.9999999999998
+            },
+            {
+              "aged": true,
+              "load_W": 79396.02861085207,
+              "junction_K": 340.09574895187023,
+              "PV_K": 404.21262153744175,
+              "endpoint_K": 350.00000000000034
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.91623415748692,
+          "population_weight": 5.038342360124811e+16,
+          "direct_W_m2": 2174.8522066945357,
+          "secondary_two_face_sum_W_m2": 106.84317609307216,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 99999.99999999999,
+              "junction_K": 332.92691348387757,
+              "PV_K": 376.31280123162304,
+              "endpoint_K": 348.2102261042502
+            },
+            {
+              "aged": true,
+              "load_W": 86018.02376022379,
+              "junction_K": 341.0837744257917,
+              "PV_K": 393.2644600237014,
+              "endpoint_K": 349.9999999999998
+            }
+          ]
+        },
+        {
+          "radius_AU": 0.9320103356023471,
+          "population_weight": 5.213341510383309e+16,
+          "direct_W_m2": 2105.289616676776,
+          "secondary_two_face_sum_W_m2": 152.59047357929765,
+          "load_tests_on_wired": [
+            {
+              "aged": false,
+              "load_W": 96975.97183436823,
+              "junction_K": 333.8300364847063,
+              "PV_K": 375.5046468225677,
+              "endpoint_K": 350.0
+            },
+            {
+              "aged": true,
+              "load_W": 81530.91006971365,
+              "junction_K": 340.51220648941205,
+              "PV_K": 392.5687598226113,
+              "endpoint_K": 350.0
+            }
+          ]
+        }
+      ],
+      "mean_wired_W": [
+        94142.98198825032,
+        79464.96701122174
+      ],
+      "minimum_wired_W": [
+        88215.02479977855,
+        74618.02106031241
+      ]
+    }
+  }
+}

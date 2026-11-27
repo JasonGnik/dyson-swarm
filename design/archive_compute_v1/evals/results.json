@@ -1,0 +1,1350 @@
+{
+  "summary": {
+    "PASS": 259,
+    "FAIL": 0,
+    "WARN": 2,
+    "KNOWN_LIMIT": 7
+  },
+  "checks": [
+    {
+      "check": "Load 01_mission.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Load 02_collector.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Load 03_thermal.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Load 04_power_beaming.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Load 05_mercury_materials.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Load 06_manufacturing.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Load 07_logistics.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Load 08_swarm_ops.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Load 09_integration.json",
+      "status": "PASS",
+      "message": "JSON parsed"
+    },
+    {
+      "check": "Selected / Phase 1 launch window",
+      "status": "KNOWN_LIMIT",
+      "message": "4.68062 <= 4 a; rtol=1e-06, atol=1e-09. 4.68 years at the assumed surge cadence versus a four-year accumulation window. See DESIGN.md §09."
+    },
+    {
+      "check": "Selected / Phase 1 average power closure",
+      "status": "PASS",
+      "message": "1.03587933e+12 <= 1.08520696e+12 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Selected / Mercury bootstrap power and transport closure",
+      "status": "PASS",
+      "message": "1.893456e+13 <= 1.893456e+13 J; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Selected / Mercury bootstrap seed generator retirement",
+      "status": "PASS",
+      "message": "All bootstrap cases stop crediting the landed generator at year 20"
+    },
+    {
+      "check": "Selected / Phase 2 coverage under separation",
+      "status": "KNOWN_LIMIT",
+      "message": "0.01 <= 7.10714468e-05 ; rtol=1e-06, atol=1e-09. 1% net interception exceeds even the 0.00711% unique-lane aperture upper bound. See DESIGN.md §08."
+    },
+    {
+      "check": "Selected / Phase 2 replacement launcher power",
+      "status": "KNOWN_LIMIT",
+      "message": "7.38970381e+19 <= 1.10973252e+09 W; rtol=1e-06, atol=1e-09. At the 1% inventory, replacement launch alone requires about 7.39e19 W. The selected single-ring orbital link ceiling is 1.11e9 W. See DESIGN.md §07."
+    },
+    {
+      "check": "Selected / Phase 3 reflector feedstock",
+      "status": "KNOWN_LIMIT",
+      "message": "1.96220582e+25 <= 8.31768723e+22 kg; rtol=1e-06, atol=1e-09. The 400 K clear-view radiator case and 98% replacement recovery require 1.96e25 kg of modeled mantle feed against 8.32e22 kg. See DESIGN.md §05."
+    },
+    {
+      "check": "Selected / audit",
+      "status": "PASS",
+      "message": "Completed the checks in this group"
+    },
+    {
+      "check": "Physics / local delivery",
+      "status": "PASS",
+      "message": "1e+12 <= 1e+12 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / intercepted and electrical power phase2",
+      "status": "PASS",
+      "message": "1.24964131e+23 <= 1.24964131e+23 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / intercepted and electrical power phase3",
+      "status": "PASS",
+      "message": "1.2371449e+25 <= 1.2371449e+25 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / later phase power",
+      "status": "PASS",
+      "message": "Recomputed Poisson capture ceiling and aged electrical conversion"
+    },
+    {
+      "check": "Physics / collector phase1 hybrid_bol",
+      "status": "PASS",
+      "message": "211239.287 <= 211239.287 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / collector phase1 hybrid_eol_scenario",
+      "status": "PASS",
+      "message": "176177.611 <= 176177.611 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / collector phase2 hybrid_bol",
+      "status": "PASS",
+      "message": "441492.564 <= 441492.564 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / collector phase2 hybrid_eol_scenario",
+      "status": "PASS",
+      "message": "367230.984 <= 367230.984 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / collector phase3 hybrid_bol",
+      "status": "PASS",
+      "message": "441492.564 <= 441492.564 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / collector phase3 hybrid_eol_scenario",
+      "status": "PASS",
+      "message": "367230.984 <= 367230.984 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / collector electrical power",
+      "status": "PASS",
+      "message": "211239.287 <= 219949.279 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / statite reflector limit",
+      "status": "PASS",
+      "message": "1.53129803 ~= 1.53129803 g / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / orbit phases.phase1.orbit",
+      "status": "PASS",
+      "message": "365.740025 ~= 365.740025 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / orbit phases.phase2.orbit",
+      "status": "PASS",
+      "message": "149.182034 ~= 149.182034 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / orbit phases.phase3.orbit",
+      "status": "PASS",
+      "message": "149.182034 ~= 149.182034 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / swarm orbit",
+      "status": "PASS",
+      "message": "149.182034 ~= 149.182034 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / ring pair clearance and capacity",
+      "status": "PASS",
+      "message": "Enforces center clearance under the paired position-error allowance"
+    },
+    {
+      "check": "Physics / thermal flux 0.39_AU",
+      "status": "PASS",
+      "message": "8949.15493 ~= 8949.15493 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 0.39_AU absorbing_film",
+      "status": "PASS",
+      "message": "537.639254 ~= 537.639254 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 0.39_AU mirror_high_emittance_back",
+      "status": "PASS",
+      "message": "345.117966 ~= 345.117966 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 0.39_AU mirror_low_emittance_back",
+      "status": "PASS",
+      "message": "630.293129 ~= 630.293129 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / PV equilibrium 0.39_AU",
+      "status": "PASS",
+      "message": "524.156202 ~= 524.156202 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / thermal flux 0.55_AU",
+      "status": "PASS",
+      "message": "4499.72385 ~= 4499.72385 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 0.55_AU absorbing_film",
+      "status": "PASS",
+      "message": "452.732767 ~= 452.732767 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 0.55_AU mirror_high_emittance_back",
+      "status": "PASS",
+      "message": "290.615335 ~= 290.615335 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 0.55_AU mirror_low_emittance_back",
+      "status": "PASS",
+      "message": "530.754312 ~= 530.754312 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / PV equilibrium 0.55_AU",
+      "status": "PASS",
+      "message": "435.725045 ~= 435.725045 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / thermal flux 1_AU",
+      "status": "PASS",
+      "message": "1361.16647 ~= 1361.16647 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 1_AU absorbing_film",
+      "status": "PASS",
+      "message": "335.755606 ~= 335.755606 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 1_AU mirror_high_emittance_back",
+      "status": "PASS",
+      "message": "215.5261 ~= 215.5261 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / film 1_AU mirror_low_emittance_back",
+      "status": "PASS",
+      "message": "393.617933 ~= 393.617933 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / PV equilibrium 1_AU",
+      "status": "PASS",
+      "message": "317.255741 ~= 317.255741 K; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 300_K one_face",
+      "status": "PASS",
+      "message": "2.41913851e+09 ~= 2.41913851e+09 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 300_K two_faces",
+      "status": "PASS",
+      "message": "2.41913851e+09 ~= 2.41913851e+09 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 350_K one_face",
+      "status": "PASS",
+      "message": "1.30579072e+09 ~= 1.30579072e+09 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 350_K two_faces",
+      "status": "PASS",
+      "message": "1.30579072e+09 ~= 1.30579072e+09 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 400_K one_face",
+      "status": "PASS",
+      "message": "765430544 ~= 765430544 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 400_K two_faces",
+      "status": "PASS",
+      "message": "765430544 ~= 765430544 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 500_K one_face",
+      "status": "PASS",
+      "message": "313520351 ~= 313520351 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 500_K two_faces",
+      "status": "PASS",
+      "message": "313520351 ~= 313520351 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 600_K one_face",
+      "status": "PASS",
+      "message": "151196157 ~= 151196157 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / radiator 600_K two_faces",
+      "status": "PASS",
+      "message": "151196157 ~= 151196157 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / compute_radiator",
+      "status": "PASS",
+      "message": "1.70343731e+09 ~= 1.70343731e+09 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / converter_radiator_at_500_K",
+      "status": "PASS",
+      "message": "484834097 ~= 484834097 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / cluster cooling transport and installed radiator",
+      "status": "PASS",
+      "message": "2.13948465e+09 ~= 2.13948465e+09 m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / thermal",
+      "status": "PASS",
+      "message": "Checked gray-body thermal balance at 3 sites"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.geo_zenith.2.45_GHz.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.geo_zenith.2.45_GHz.per_site",
+      "status": "PASS",
+      "message": "10681692.6 ~= 10684583.6 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.geo_zenith.5.8_GHz.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.geo_zenith.5.8_GHz.per_site",
+      "status": "PASS",
+      "message": "4512094.28 ~= 4513315.5 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.geo_zenith.1064_nm.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.geo_zenith.1064_nm.per_site",
+      "status": "PASS",
+      "message": "92.8810431 ~= 92.9061818 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / optical pupil exitance and peak ground_networks.geo_zenith.1064_nm.per_site",
+      "status": "PASS",
+      "message": "1000 ~= 1000 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.swarm_near.2.45_GHz.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.swarm_near.2.45_GHz.per_site",
+      "status": "PASS",
+      "message": "2.72384358e+10 ~= 2.7245808e+10 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.swarm_near.5.8_GHz.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.swarm_near.5.8_GHz.per_site",
+      "status": "PASS",
+      "message": "1.1505891e+10 ~= 1.15090051e+10 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.swarm_near.1064_nm.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.swarm_near.1064_nm.per_site",
+      "status": "PASS",
+      "message": "236847.701 ~= 236911.805 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / optical pupil exitance and peak ground_networks.swarm_near.1064_nm.per_site",
+      "status": "PASS",
+      "message": "1000 ~= 1000 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.swarm_far_geometric.2.45_GHz.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.swarm_far_geometric.2.45_GHz.per_site",
+      "status": "PASS",
+      "message": "6.20679111e+10 ~= 6.208471e+10 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.swarm_far_geometric.5.8_GHz.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.swarm_far_geometric.5.8_GHz.per_site",
+      "status": "PASS",
+      "message": "2.62183418e+10 ~= 2.62254379e+10 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.swarm_far_geometric.1064_nm.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.swarm_far_geometric.1064_nm.per_site",
+      "status": "PASS",
+      "message": "539702.138 ~= 539848.211 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / optical pupil exitance and peak ground_networks.swarm_far_geometric.1064_nm.per_site",
+      "status": "PASS",
+      "message": "1000 ~= 1000 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.l1_to_earth.2.45_GHz.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.l1_to_earth.2.45_GHz.per_site",
+      "status": "PASS",
+      "message": "447732042 ~= 447853223 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.l1_to_earth.5.8_GHz.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.l1_to_earth.5.8_GHz.per_site",
+      "status": "PASS",
+      "message": "189128190 ~= 189179379 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy ground_networks.l1_to_earth.1064_nm.per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction ground_networks.l1_to_earth.1064_nm.per_site",
+      "status": "PASS",
+      "message": "3893.18629 ~= 3894.24 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / optical pupil exitance and peak ground_networks.l1_to_earth.1064_nm.per_site",
+      "status": "PASS",
+      "message": "1000 ~= 1000 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy two_hop_ground.sun_earth_L1.upstream_vacuum_optical_per_site.near",
+      "status": "PASS",
+      "message": "9.52430379e+09 <= 9.52430379e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction two_hop_ground.sun_earth_L1.upstream_vacuum_optical_per_site.near",
+      "status": "PASS",
+      "message": "232954.515 ~= 233017.565 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / optical pupil exitance and peak two_hop_ground.sun_earth_L1.upstream_vacuum_optical_per_site.near",
+      "status": "PASS",
+      "message": "10000 ~= 10000 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy two_hop_ground.sun_earth_L1.upstream_vacuum_optical_per_site.far_geometric",
+      "status": "PASS",
+      "message": "9.52430379e+09 <= 9.52430379e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction two_hop_ground.sun_earth_L1.upstream_vacuum_optical_per_site.far_geometric",
+      "status": "PASS",
+      "message": "535808.952 ~= 535953.971 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / optical pupil exitance and peak two_hop_ground.sun_earth_L1.upstream_vacuum_optical_per_site.far_geometric",
+      "status": "PASS",
+      "message": "10000 ~= 10000 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy two_hop_ground.sun_earth_L1.downstream_microwave_per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction two_hop_ground.sun_earth_L1.downstream_microwave_per_site",
+      "status": "PASS",
+      "message": "447732042 ~= 447853223 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy two_hop_ground.GEO.upstream_vacuum_optical_per_site.near",
+      "status": "PASS",
+      "message": "9.52430379e+09 <= 9.52430379e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction two_hop_ground.GEO.upstream_vacuum_optical_per_site.near",
+      "status": "PASS",
+      "message": "236847.701 ~= 236911.805 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / optical pupil exitance and peak two_hop_ground.GEO.upstream_vacuum_optical_per_site.near",
+      "status": "PASS",
+      "message": "10000 ~= 10000 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy two_hop_ground.GEO.upstream_vacuum_optical_per_site.far_geometric",
+      "status": "PASS",
+      "message": "9.52430379e+09 <= 9.52430379e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction two_hop_ground.GEO.upstream_vacuum_optical_per_site.far_geometric",
+      "status": "PASS",
+      "message": "539702.138 ~= 539848.211 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / optical pupil exitance and peak two_hop_ground.GEO.upstream_vacuum_optical_per_site.far_geometric",
+      "status": "PASS",
+      "message": "10000 ~= 10000 W / m ** 2; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam energy two_hop_ground.GEO.downstream_microwave_per_site",
+      "status": "PASS",
+      "message": "5e+09 <= 5e+09 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / diffraction two_hop_ground.GEO.downstream_microwave_per_site",
+      "status": "PASS",
+      "message": "10681692.6 ~= 10684583.6 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture geo_zenith/2.45_GHz",
+      "status": "PASS",
+      "message": "10681692.6 ~= 10684583.6 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture geo_zenith/5.8_GHz",
+      "status": "PASS",
+      "message": "4512094.28 ~= 4513315.5 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture geo_zenith/1064_nm",
+      "status": "PASS",
+      "message": "92.8810431 ~= 92.9061818 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture swarm_near/2.45_GHz",
+      "status": "PASS",
+      "message": "2.72384358e+10 ~= 2.7245808e+10 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture swarm_near/5.8_GHz",
+      "status": "PASS",
+      "message": "1.1505891e+10 ~= 1.15090051e+10 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture swarm_near/1064_nm",
+      "status": "PASS",
+      "message": "236847.701 ~= 236911.805 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture swarm_far_geometric/2.45_GHz",
+      "status": "PASS",
+      "message": "6.20679111e+10 ~= 6.208471e+10 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture swarm_far_geometric/5.8_GHz",
+      "status": "PASS",
+      "message": "2.62183418e+10 ~= 2.62254379e+10 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture swarm_far_geometric/1064_nm",
+      "status": "PASS",
+      "message": "539702.138 ~= 539848.211 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture l1_to_earth/2.45_GHz",
+      "status": "PASS",
+      "message": "447732042 ~= 447853223 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture l1_to_earth/5.8_GHz",
+      "status": "PASS",
+      "message": "189128190 ~= 189179379 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / fixed aperture l1_to_earth/1064_nm",
+      "status": "PASS",
+      "message": "3893.18629 ~= 3894.24 m ** 2; rtol=0.0005, atol=1e-09"
+    },
+    {
+      "check": "Physics / beam links",
+      "status": "PASS",
+      "message": "Evaluated beam links and fixed-aperture spots across 4 ground geometries"
+    },
+    {
+      "check": "Physics / Mercury escape speed",
+      "status": "PASS",
+      "message": "4.24985141 ~= 4.24985141 km / s; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / Mercury escape kinetic energy",
+      "status": "PASS",
+      "message": "9.03061852 ~= 9.03061852 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / bare Mercury launcher escape",
+      "status": "PASS",
+      "message": "4.24985141 ~= 4.24985141 km / s; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / launcher bare_escape",
+      "status": "PASS",
+      "message": "11.2882731 ~= 11.2882731 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / launcher coorbital_matching_A_M",
+      "status": "PASS",
+      "message": "11.2882731 ~= 11.2882731 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / launcher baseline_circular",
+      "status": "PASS",
+      "message": "21.259927 ~= 21.259927 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / launcher one_AU_circular",
+      "status": "PASS",
+      "message": "69.0263138 ~= 69.0263138 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / launcher eccentric_mercury_coplanar_apsidal_examples.phase2.perihelion",
+      "status": "PASS",
+      "message": "13.4470391 ~= 13.4470391 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / launcher eccentric_mercury_coplanar_apsidal_examples.phase2.aphelion",
+      "status": "PASS",
+      "message": "37.6206548 ~= 37.6206548 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / launcher eccentric_mercury_coplanar_apsidal_examples.phase3.perihelion",
+      "status": "PASS",
+      "message": "13.4470391 ~= 13.4470391 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / launcher eccentric_mercury_coplanar_apsidal_examples.phase3.aphelion",
+      "status": "PASS",
+      "message": "37.6206548 ~= 37.6206548 MJ / kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / vis-viva baseline_circular",
+      "status": "PASS",
+      "message": "58.5734701 ~= 58.5734701 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / vis-viva one_AU_circular",
+      "status": "PASS",
+      "message": "105.483409 ~= 105.483409 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / vis-viva coorbital_matching_A_M",
+      "status": "PASS",
+      "message": "0 ~= 0 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / vis-viva phase2 perihelion",
+      "status": "PASS",
+      "message": "51.2722909 ~= 51.2722909 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / vis-viva phase2 aphelion",
+      "status": "PASS",
+      "message": "66.1916619 ~= 66.1916619 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / vis-viva phase3 perihelion",
+      "status": "PASS",
+      "message": "51.2722909 ~= 51.2722909 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / vis-viva phase3 aphelion",
+      "status": "PASS",
+      "message": "66.1916619 ~= 66.1916619 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / Earth–Mercury Hohmann transfer",
+      "status": "PASS",
+      "message": "105.483409 ~= 105.483409 d; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / swarm count x unit mass phase1",
+      "status": "PASS",
+      "message": "4.70084852e+09 ~= 4.70084852e+09 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / swarm count x unit mass phase2",
+      "status": "PASS",
+      "message": "2.47950301e+20 ~= 2.47950301e+20 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / swarm count x unit mass phase3",
+      "status": "PASS",
+      "message": "1.1361345e+23 ~= 1.1361345e+23 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / recovered materials reference_pilot",
+      "status": "PASS",
+      "message": "Crust and mantle feed supply each elemental demand at the stated grade and recovery"
+    },
+    {
+      "check": "Mass / recovered materials phase2",
+      "status": "PASS",
+      "message": "Crust and mantle feed supply each elemental demand at the stated grade and recovery"
+    },
+    {
+      "check": "Mass / recovered materials phase3",
+      "status": "PASS",
+      "message": "Crust and mantle feed supply each elemental demand at the stated grade and recovery"
+    },
+    {
+      "check": "Mass / 05 vs 07 pilot payload",
+      "status": "PASS",
+      "message": "725000 ~= 725000 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / 07 pilot gross flow x delivery window",
+      "status": "PASS",
+      "message": "906250 ~= 906250 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / 01 vs 09 Earth collectors",
+      "status": "PASS",
+      "message": "4.70084852e+09 ~= 4.70084852e+09 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / 01 vs 05 active collectors phase2",
+      "status": "PASS",
+      "message": "2.47950301e+20 ~= 2.47950301e+20 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / 05 vs 06 active collectors phase2",
+      "status": "PASS",
+      "message": "2.47950301e+20 ~= 2.47950301e+20 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / 05/06/07 vs 09 gross launched mass phase2",
+      "status": "PASS",
+      "message": "4.34393777e+20 ~= 4.34393777e+20 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / 01 vs 05 active collectors phase3",
+      "status": "PASS",
+      "message": "1.1361345e+23 ~= 1.1361345e+23 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / 05 vs 06 active collectors phase3",
+      "status": "PASS",
+      "message": "1.1361345e+23 ~= 1.1361345e+23 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / 05/06/07 vs 09 gross launched mass phase3",
+      "status": "PASS",
+      "message": "1.99043823e+23 ~= 1.99043823e+23 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / closure",
+      "status": "PASS",
+      "message": "Compared net collectors and gross launch payload on matching campaign boundaries"
+    },
+    {
+      "check": "Mass / factory output vs timeline phase2 conditional_unlimited_factory_imports",
+      "status": "PASS",
+      "message": "2.47950301e+20 ~= 2.47950301e+20 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / factory output vs timeline phase2 landed_factory_import_cap_case",
+      "status": "PASS",
+      "message": "2.47950301e+20 ~= 2.47950301e+20 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / factory output vs timeline phase3 conditional_unlimited_factory_imports",
+      "status": "PASS",
+      "message": "1.1361345e+23 ~= 1.1361345e+23 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / factory output vs timeline phase3 landed_factory_import_cap_case",
+      "status": "PASS",
+      "message": "1.1361345e+23 ~= 1.1361345e+23 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Mass / factory rate",
+      "status": "PASS",
+      "message": "Recomputed factory growth and production inside the collector service window"
+    },
+    {
+      "check": "Physics / Mercury surface solar ceiling phase2",
+      "status": "PASS",
+      "message": "2.33730629e+16 ~= 2.33730629e+16 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / Mercury surface-only peak power phase2",
+      "status": "KNOWN_LIMIT",
+      "message": "1.69666772e+21 <= 2.33730629e+16 W; rtol=1e-06, atol=1e-09. Legacy surface-sunlight-only case demands 1.70e21 W against 2.34e16 W. The orbital-power redesign is assessed separately. See DESIGN.md §06 Manufacturing and replication."
+    },
+    {
+      "check": "Mass / Mercury mantle inventory phase2",
+      "status": "PASS",
+      "message": "6.14331137e+21 <= 8.31768723e+22 kg; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / Mercury surface solar ceiling phase3",
+      "status": "PASS",
+      "message": "2.33730629e+16 ~= 2.33730629e+16 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / Mercury surface-only peak power phase3",
+      "status": "KNOWN_LIMIT",
+      "message": "1.48316786e+24 <= 2.33730629e+16 W; rtol=1e-06, atol=1e-09. Legacy surface-sunlight-only case demands 1.48e24 W against 2.34e16 W. See DESIGN.md §06 Manufacturing and replication."
+    },
+    {
+      "check": "Mass / Mercury mantle inventory phase3",
+      "status": "KNOWN_LIMIT",
+      "message": "7.62553885e+24 <= 8.31768723e+22 kg; rtol=1e-06, atol=1e-09. Legacy thick-collector campaign needs 7.63e24 kg against 8.32e22 kg. The thin-reflector option is a resource sensitivity. See DESIGN.md §05 Mercury materials."
+    },
+    {
+      "check": "Physics / Mercury orbital bootstrap heat-limited draw",
+      "status": "PASS",
+      "message": "2064461.93 <= 4.88592653e+17 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / Mercury orbital bootstrap seed delivery",
+      "status": "PASS",
+      "message": "283735.391 ~= 283735.391 W; rtol=1e-06, atol=1e-09"
+    },
+    {
+      "check": "Physics / Mercury campaign constraints",
+      "status": "PASS",
+      "message": "Checked conditional Mercury campaigns against the surface-only supply and modeled mantle inventory"
+    },
+    {
+      "check": "Units / 01_mission.json",
+      "status": "PASS",
+      "message": "Parsed 74 unit-bearing quantities"
+    },
+    {
+      "check": "Units / 02_collector.json",
+      "status": "PASS",
+      "message": "Parsed 344 unit-bearing quantities"
+    },
+    {
+      "check": "Units / 03_thermal.json",
+      "status": "PASS",
+      "message": "Parsed 180 unit-bearing quantities"
+    },
+    {
+      "check": "Units / 04_power_beaming.json",
+      "status": "PASS",
+      "message": "Parsed 480 unit-bearing quantities"
+    },
+    {
+      "check": "Units / 05_mercury_materials.json",
+      "status": "PASS",
+      "message": "Parsed 159 unit-bearing quantities"
+    },
+    {
+      "check": "Units / 06_manufacturing.json",
+      "status": "PASS",
+      "message": "Parsed 60 unit-bearing quantities"
+    },
+    {
+      "check": "Units / 07_logistics.json",
+      "status": "PASS",
+      "message": "Parsed 234 unit-bearing quantities"
+    },
+    {
+      "check": "Units / 08_swarm_ops.json",
+      "status": "PASS",
+      "message": "Parsed 419 unit-bearing quantities"
+    },
+    {
+      "check": "Units / 09_integration.json",
+      "status": "PASS",
+      "message": "Parsed 374 unit-bearing quantities"
+    },
+    {
+      "check": "Units / audit",
+      "status": "PASS",
+      "message": "Completed the checks in this group"
+    },
+    {
+      "check": "Interfaces / mission orbit_radius_AU",
+      "status": "PASS",
+      "message": "0.55 ~= 0.55 au; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / collector orbit_radius_AU",
+      "status": "PASS",
+      "message": "0.55 ~= 0.55 au; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / thermal orbit_radius_AU",
+      "status": "PASS",
+      "message": "0.55 ~= 0.55 au; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / swarm orbit_radius_AU",
+      "status": "PASS",
+      "message": "0.55 ~= 0.55 au; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / mission phase1.orbit_radius_AU",
+      "status": "PASS",
+      "message": "1 ~= 1 au; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / collector phase1.orbit_radius_AU",
+      "status": "PASS",
+      "message": "1 ~= 1 au; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / beam comparisons.hot_orbit_AU",
+      "status": "PASS",
+      "message": "0.39 ~= 0.39 au; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / mission collector_side_m",
+      "status": "PASS",
+      "message": "50 ~= 50 m; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / collector collector_side_m",
+      "status": "PASS",
+      "message": "50 ~= 50 m; rtol=1e-09, atol=1e-09; 50 ~= 50 m; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / swarm collector_side_m",
+      "status": "PASS",
+      "message": "50 ~= 50 m; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / mission collector_areal_density_kg_m2",
+      "status": "PASS",
+      "message": "0.29 ~= 0.29 kg / m ** 2; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / collector collector_areal_density_kg_m2",
+      "status": "PASS",
+      "message": "0.29 ~= 0.29 kg / m ** 2; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / swarm collector_areal_density_kg_m2",
+      "status": "PASS",
+      "message": "0.29 ~= 0.29 kg / m ** 2; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / collector collector_conversion_eff",
+      "status": "PASS",
+      "message": "0.2 ~= 0.2 ; rtol=1e-09, atol=1e-09; 0.2 ~= 0.2 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / thermal collector_conversion_eff",
+      "status": "PASS",
+      "message": "0.2 ~= 0.2 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / factory seed_mass_kg",
+      "status": "PASS",
+      "message": "100000 ~= 100000 kg; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / logistics seed_mass_kg",
+      "status": "PASS",
+      "message": "100000 ~= 100000 kg; rtol=1e-09, atol=1e-09; 100000 ~= 100000 kg; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / integration seed_mass_kg",
+      "status": "PASS",
+      "message": "100000 ~= 100000 kg; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / mission phase1_delivered_W",
+      "status": "PASS",
+      "message": "1e+12 ~= 1e+12 W; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / beam phase1_delivered_W",
+      "status": "PASS",
+      "message": "1e+12 ~= 1e+12 W; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / integration phase1_delivered_W",
+      "status": "PASS",
+      "message": "1e+12 ~= 1e+12 W; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / mission phase2_fraction_Lsun",
+      "status": "PASS",
+      "message": "0.01 ~= 0.01 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / thermal phase2_fraction_Lsun",
+      "status": "PASS",
+      "message": "0.01 ~= 0.01 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / integration phase2_fraction_Lsun",
+      "status": "PASS",
+      "message": "0.01 ~= 0.01 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / mission phase3_fraction_Lsun",
+      "status": "PASS",
+      "message": "1 ~= 1 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / integration phase3_fraction_Lsun",
+      "status": "PASS",
+      "message": "1 ~= 1 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / mission mercury.near_full_fraction",
+      "status": "PASS",
+      "message": "0.99 ~= 0.99 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / thermal mercury.near_full_fraction",
+      "status": "PASS",
+      "message": "0.99 ~= 0.99 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / integration mercury.near_full_fraction",
+      "status": "PASS",
+      "message": "0.99 ~= 0.99 ; rtol=1e-09, atol=1e-09"
+    },
+    {
+      "check": "Interfaces / literals 01_mission.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals 02_collector.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals 03_thermal.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals 04_power_beaming.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals 05_mercury_materials.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals 06_manufacturing.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals 07_logistics.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals 08_swarm_ops.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals 09_integration.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals common.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals mercury_bootstrap.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / literals run_all.py",
+      "status": "PASS",
+      "message": "No baseline-valued numeric assignments in matching names"
+    },
+    {
+      "check": "Interfaces / audit",
+      "status": "PASS",
+      "message": "Completed the checks in this group"
+    },
+    {
+      "check": "Literature / world_energy",
+      "status": "PASS",
+      "message": "21.14 TW vs [19, 22]. IEA global energy demand, average primary-energy-equivalent power; broad screening band."
+    },
+    {
+      "check": "Literature / solar_luminosity",
+      "status": "PASS",
+      "message": "3.828e+26 W vs [3.82799e+26, 3.82801e+26]. IAU 2015 nominal conversion constant 3.828e26 W, with rounding allowance."
+    },
+    {
+      "check": "Literature / mercury_escape",
+      "status": "PASS",
+      "message": "4.2498514 km/s vs [4.24, 4.26]. NASA Mercury surface escape speed, about 4.25 km/s."
+    },
+    {
+      "check": "Literature / mercury_Al",
+      "status": "PASS",
+      "message": "0.078878207 dimensionless vs [0.04, 0.12]. Broad bulk-regolith screen centered on MESSENGER XRS/GRS averages and regional variability; not ore-grade bounds."
+    },
+    {
+      "check": "Literature / mercury_Si",
+      "status": "PASS",
+      "message": "0.29432167 dimensionless vs [0.23, 0.36]. Broad bulk-regolith screen around MESSENGER Si abundance; not an extraction yield."
+    },
+    {
+      "check": "Literature / mercury_Fe",
+      "status": "PASS",
+      "message": "0.015599048 dimensionless vs [0.005, 0.04]. Broad low-Fe bulk-regolith screen based on MESSENGER measurements."
+    },
+    {
+      "check": "Literature / thin_film_pv",
+      "status": "PASS",
+      "message": "0.2 dimensionless vs [0.15, 0.25]. Ambient terrestrial CIGS/CdTe comparator with screening margin; excludes hot near-Sun aperture efficiencies."
+    },
+    {
+      "check": "Literature / mass_driver",
+      "status": "PASS",
+      "message": "0.8 dimensionless vs [0.5, 0.9]. Evaluator sensitivity band for electric-to-payload kinetic efficiency informed by concept work. Full-scale Mercury efficiency is unverified."
+    },
+    {
+      "check": "Literature / microwave_dc_to_dc",
+      "status": "PASS",
+      "message": "0.52497275 dimensionless vs [0.45, 0.72]. Concept and test comparator around 54% DC-to-DC, with margin for different links; excludes PV."
+    },
+    {
+      "check": "Literature / starship_leo",
+      "status": "PASS",
+      "message": "100 metric_ton vs [100, 250]. Advertised LEO performance across vehicle and recoverability assumptions, not demonstrated Mercury payload."
+    },
+    {
+      "check": "Literature / replication_doubling",
+      "status": "PASS",
+      "message": "1.3862944 year vs [0.5, 5]. Evaluator order-of-magnitude screen for concept growth. Armstrong and Sandberg's power feedback and deployment delay do not measure factory mass doubling."
+    },
+    {
+      "check": "Literature / metzger_bootstrap",
+      "status": "PASS",
+      "message": "20 year vs [15, 25]. Staged lunar industrial bootstrap over about two decades; no empirical factory doubling time is inferred."
+    },
+    {
+      "check": "Source / https://arxiv.org/abs/1605.09788",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Source / https://arxiv.org/abs/1612.03238",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Source / https://arxiv.org/abs/1712.02187",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Source / https://doi.org/10.1002/PIP.2573",
+      "status": "WARN",
+      "message": "curl HTTP 403; curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "check": "Source / https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Source / https://ntrs.nasa.gov/api/citations/19900012479/downloads/19900012479.pdf",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Source / https://ntrs.nasa.gov/citations/19790024059",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Source / https://pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Source / https://www.iea.org/files/1027b259-ce5a-4f0d-8d03-3ba0338eaa18/WorldEnergyOutlook2026.pdf",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Source / https://www.spacex.com/vehicles/starship/",
+      "status": "PASS",
+      "message": "curl GET HTTP 200"
+    },
+    {
+      "check": "Literature / audit",
+      "status": "PASS",
+      "message": "Completed the checks in this group"
+    },
+    {
+      "check": "Reproducibility / make availability",
+      "status": "WARN",
+      "message": "make is unavailable; exercising calcs/run_all.py directly"
+    },
+    {
+      "check": "Reproducibility / clean build",
+      "status": "PASS",
+      "message": "Clean /workspace/dyson-swarm/design/.venv-dyson/bin/python rebuilt 9 matching JSON outputs and all CAD artifact types"
+    },
+    {
+      "check": "CAD / collector.step",
+      "status": "PASS",
+      "message": "181988 bytes"
+    },
+    {
+      "check": "CAD / collector.stl",
+      "status": "PASS",
+      "message": "5448 triangles, watertight=True, winding_consistent=True"
+    },
+    {
+      "check": "CAD / collector_render.png",
+      "status": "PASS",
+      "message": "199909 bytes"
+    },
+    {
+      "check": "CAD / audit",
+      "status": "PASS",
+      "message": "Completed the checks in this group"
+    },
+    {
+      "check": "Rubric / 01_mission.md",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 01",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / 02_collector.md",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 02",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / 03_thermal.md",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 03",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / 04_power_beaming.md",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 04",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / 05_mercury_materials.md",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 05",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / 06_manufacturing.md",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 06",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / 07_logistics.md",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 07",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / 08_swarm_ops.md",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 08",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / DESIGN.md 09",
+      "status": "PASS",
+      "message": "9/9 evidence signals present"
+    },
+    {
+      "check": "Rubric / audit",
+      "status": "PASS",
+      "message": "Completed the checks in this group"
+    }
+  ]
+}

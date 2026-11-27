@@ -1,0 +1,295 @@
+{
+  "checks": {
+    "10 kW at receiving meter": {
+      "actual": 10.000000000000002,
+      "expected": 10.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "cable Ohmic heating": {
+      "actual": 0.16591256778281702,
+      "expected": 0.16591256778281702,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "3 kV DC radial feeder installed mass kg": {
+      "actual": 2210.1246885782957,
+      "expected": 2210.1246885782957,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "3 kV DC radial feeder emitting area meets endpoint heat kW": {
+      "actual": 0.857607468102063,
+      "expected": 0.857607468102063,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "3 kV DC radial feeder full power allocation kW": {
+      "actual": 11.02352003588488,
+      "expected": 11.02352003588488,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "optical 1 km scenario installed mass kg": {
+      "actual": 4721.457359171042,
+      "expected": 4721.457359171042,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "optical 1 km scenario emitting area meets endpoint heat kW": {
+      "actual": 41.66113440484509,
+      "expected": 41.66113440484509,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "optical 1 km scenario full power allocation kW": {
+      "actual": 56.86946773817842,
+      "expected": 56.86946773817842,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "10 GHz 1 km scenario installed mass kg": {
+      "actual": 4111.980185328388,
+      "expected": 4111.980185328388,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "10 GHz 1 km scenario emitting area meets endpoint heat kW": {
+      "actual": 26.184538094381345,
+      "expected": 26.184538094381345,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "10 GHz 1 km scenario full power allocation kW": {
+      "actual": 43.47670553761013,
+      "expected": 43.47670553761013,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four_nominal annual critical load": {
+      "actual": 876.0000000001306,
+      "expected": 876.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four_nominal delivered shifts": {
+      "actual": 24000.0,
+      "expected": 24000,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four_nominal cyclic store": {
+      "actual": 44.52596206441957,
+      "expected": 44.525962064418536,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four_nominal source, use, losses": {
+      "actual": -1.543958205729723e-08,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four_stressed annual critical load": {
+      "actual": 876.0000000001306,
+      "expected": 876.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four_stressed delivered shifts": {
+      "actual": 0.0,
+      "expected": 0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four_stressed cyclic store": {
+      "actual": 94.93131253093222,
+      "expected": 94.93131253093237,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four_stressed source, use, losses": {
+      "actual": -3.776222001761198e-09,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_stressed annual critical load": {
+      "actual": 876.0000000001306,
+      "expected": 876.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_stressed delivered shifts": {
+      "actual": 24000.0,
+      "expected": 24000,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_stressed cyclic store": {
+      "actual": 94.36130271440277,
+      "expected": 94.36130271440283,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_stressed source, use, losses": {
+      "actual": 5.73345459997654e-09,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_nominal annual critical load": {
+      "actual": 876.0000000001306,
+      "expected": 876.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_nominal delivered shifts": {
+      "actual": 24000.0,
+      "expected": 24000,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_nominal cyclic store": {
+      "actual": 43.89367566694035,
+      "expected": 43.893675666939316,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_nominal source, use, losses": {
+      "actual": 1.0913936421275139e-08,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_thermal_fault_old_store annual critical load": {
+      "actual": 1489.2000000000828,
+      "expected": 1489.2,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_thermal_fault_old_store delivered shifts": {
+      "actual": 24000.0,
+      "expected": 24000,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_thermal_fault_old_store cyclic store": {
+      "actual": 139.54761531536664,
+      "expected": 139.54761531536704,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_thermal_fault_old_store source, use, losses": {
+      "actual": 7.494236342608929e-09,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_thermal_fault_revised_store annual critical load": {
+      "actual": 1489.2000000000914,
+      "expected": 1489.2,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_thermal_fault_revised_store delivered shifts": {
+      "actual": 24000.0,
+      "expected": 24000,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_thermal_fault_revised_store cyclic store": {
+      "actual": 161.02129952589175,
+      "expected": 161.02129952589445,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_thermal_fault_revised_store source, use, losses": {
+      "actual": 7.450580596923828e-09,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_nominal_revised_store annual critical load": {
+      "actual": 876.0000000001306,
+      "expected": 876.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_nominal_revised_store delivered shifts": {
+      "actual": 24000.0,
+      "expected": 24000,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_nominal_revised_store cyclic store": {
+      "actual": 43.893675666940254,
+      "expected": 43.893675666939316,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six_nominal_revised_store source, use, losses": {
+      "actual": 1.0913936421275139e-08,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "six tower combined fault contract": {
+      "actual": 3000,
+      "expected": 3000,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "four tower compound stress rejected": {
+      "actual": 0,
+      "expected": 0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "specific pack storage screen": {
+      "actual": 168.0,
+      "expected": 168,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "complete six-tower mass": {
+      "actual": 3191.124688578296,
+      "expected": 3191.124688578296,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "combined thermal fault older pack fails": {
+      "actual": 1,
+      "expected": 1,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "combined thermal fault final service delivered": {
+      "actual": 0.0,
+      "expected": 0,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "combined thermal fault final shifts delivered": {
+      "actual": 3000,
+      "expected": 3000,
+      "absolute_tolerance": 1e-07,
+      "passed": true
+    },
+    "Mercury freight energy from R3 gross tonnes": {
+      "actual": 222.01257443335632,
+      "expected": 222.013,
+      "absolute_tolerance": 0.001,
+      "passed": true
+    }
+  },
+  "passed": 47,
+  "input_sha256": {
+    "out/service.json": "942bd4835c4b609ed56727e89a8f2ce7ad646ff66b2be516f44bea1438302d3c",
+    "model.py": "c3cdbe0722db7f605e3e07ac599a7108d60c451a177dc710ec455a6cecec8ddc",
+    "../moon/calcs/polar_field.py": "c93ca18672e6d504dcef9eb34538a9e76f71a5b6e71f93fd33d3d5dd92deed39",
+    "../moon/calcs/parts.tsv": "145d16243a963cc2eb53182535631aaeb2bc4abb4134d739dca6f2a65c84c7c2",
+    "../moon/calcs/site/ridge.npz": "6c236c1b2ac3c629f8990968af9ddbb4a61615f220d50ce1850d02e70f6da7ac"
+  },
+  "qualification": "No installed service. One synthetic fault year on inherited 2035 terrain; heaters, deployment, mass and twenty-year life unverified."
+}

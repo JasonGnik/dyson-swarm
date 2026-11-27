@@ -1,0 +1,108 @@
+{
+  "basis": "Angel 2006 Fig. 4 and Case S earth_sunshade ledger",
+  "single_flyer_mass_kg": 0.0011875220230569419,
+  "single_optical_area_m2": 0.2827433388230814,
+  "count": 175164207073956,
+  "projected_mirror_area_m2": 0.005654866776461628,
+  "mass_items_kg": {
+    "optical film (Angel approximate)": 0.0004,
+    "remaining allowance, web, edge and three instrument tabs": 0.0007875220230569419
+  },
+  "mass_status": "Residual is a budget, not a weighed component bill.",
+  "ear_carrier_area_fraction": 0.03333333333333334,
+  "film_thickness_m": 1.4e-06,
+  "web_added_height_m": 3.6e-06,
+  "earth_shade_ledger": {
+    "source": "https://doi.org/10.1073/pnas.0608163103",
+    "status": "Equatorial bolometric balance. The shade attenuates the photospheric disk. Extended cap IR bypasses the shade. Area extrapolation, spectral and climate equivalence UNVERIFIED.",
+    "earth_gain_uniform": 1.178616610557643,
+    "earth_gain_local_design": 1.19445480767543,
+    "blocking_fraction": 0.1896760062780808,
+    "penumbra_and_transmission_factor": 2.0476660262042765,
+    "earth_cap_ir_over_bare": {
+      "inner": 0.02274332488977745,
+      "outer": 0.009361285034321277
+    },
+    "unshaded_bolometric_ratio": 1.2265594175995287,
+    "net_flux_ratio": 1.0,
+    "max_residual_fraction": 0.001,
+    "allowed_blocking_fraction": [
+      0.18883880423948218,
+      0.19051320831667962
+    ],
+    "area": {
+      "value": 49526512750387.77,
+      "unit": "meter ** 2"
+    },
+    "mass": {
+      "value": 208011353551.62866,
+      "unit": "kilogram"
+    },
+    "areal_density": {
+      "value": 4.2,
+      "unit": "gram / meter ** 2"
+    },
+    "flyer_area": {
+      "value": 0.2827433388230814,
+      "unit": "meter ** 2"
+    },
+    "flyer_mass": {
+      "value": 0.0011875220230569419,
+      "unit": "kilogram"
+    },
+    "idealized_flyer_count": 175164207073956,
+    "earth_distance": {
+      "value": 1850000000.0,
+      "unit": "meter"
+    }
+  },
+  "render_relief_factor": 40,
+  "render_web_width_factor": 16,
+  "geometry": "STEP/STL/GLB true dimensions. Repeated honeycomb and registration marks mesh-only. MEMS banks are packaging envelopes. No optical microstructure resolve.",
+  "status": "UNVERIFIED concept CAD - v4",
+  "units": {
+    "STEP": "mm",
+    "STL": "mm",
+    "GLB": "m"
+  },
+  "step_solids": 94,
+  "modeled_parts": {
+    "01 Screen / Refracting film envelope": 1,
+    "02 Web and edge / Web land": 864,
+    "02 Web and edge / Bonded edge land": 1,
+    "02 Web and edge / Embedded inter-ear trace": 2,
+    "03 Tab 1 substrate / Fixed substrate": 1,
+    "03 Tab 1 substrate / Laminated root overlap": 2,
+    "03 Tab 1 substrate / Address bus": 2,
+    "03 Tab 1 substrate / Bus fan-in": 2,
+    "04 Tab 1 mirror banks / Electrostatic mirror bank envelope": 16,
+    "04 Tab 1 mirror banks / Representative radial torsion rows": 48,
+    "05 Tab 1 instruments / Photovoltaic strip": 2,
+    "05 Tab 1 instruments / Collector finger": 10,
+    "05 Tab 1 instruments / Readout island": 1,
+    "05 Tab 1 instruments / Tracker field stop": 2,
+    "05 Tab 1 instruments / Tracker window": 2,
+    "03 Tab 2 substrate / Fixed substrate": 1,
+    "03 Tab 2 substrate / Laminated root overlap": 2,
+    "03 Tab 2 substrate / Address bus": 2,
+    "03 Tab 2 substrate / Bus fan-in": 2,
+    "04 Tab 2 mirror banks / Electrostatic mirror bank envelope": 16,
+    "04 Tab 2 mirror banks / Representative radial torsion rows": 48,
+    "05 Tab 2 instruments / Photovoltaic strip": 2,
+    "05 Tab 2 instruments / Collector finger": 10,
+    "05 Tab 2 instruments / Readout island": 1,
+    "05 Tab 2 instruments / Tracker field stop": 2,
+    "05 Tab 2 instruments / Tracker window": 2,
+    "03 Tab 3 substrate / Fixed substrate": 1,
+    "03 Tab 3 substrate / Laminated root overlap": 2,
+    "03 Tab 3 substrate / Address bus": 2,
+    "03 Tab 3 substrate / Bus fan-in": 2,
+    "04 Tab 3 mirror banks / Electrostatic mirror bank envelope": 16,
+    "04 Tab 3 mirror banks / Representative radial torsion rows": 48,
+    "05 Tab 3 instruments / Photovoltaic strip": 2,
+    "05 Tab 3 instruments / Collector finger": 10,
+    "05 Tab 3 instruments / Readout island": 1,
+    "05 Tab 3 instruments / Tracker field stop": 2,
+    "05 Tab 3 instruments / Tracker window": 2
+  }
+}

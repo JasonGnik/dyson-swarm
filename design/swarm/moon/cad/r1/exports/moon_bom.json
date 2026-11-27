@@ -1,0 +1,3284 @@
+{
+  "source_sha256": {
+    "params.yaml": "77ec5e1a93a1865261dc85f17fc440a20f543a581a558657ef61841bed261bf6",
+    "notes/cad_spec.md": "c6763d64a5fb611f7ef236c41dddb553e60999f9af3b9724f0df04098a555d75",
+    "notes/design.md": "678db3bf8da1276db021452e3ed9ec4b689a30ea5c9ef9a3776c93c8a6a56450",
+    "out/balances.json": "0e0022234c010b05622338fbaf38c93a93446cc69f18949bff97e9685be35d6c",
+    "out/field.json": "5c7820a36ffec5761afdbac569233f5f6bbd62fdac1279aa79b1c65f9c6a8c31",
+    "out/moon.json": "5b936d85c8b57915f32d18053de3d9ca697957f5a7dfbe3fc2e68a408b918f66",
+    "out/parts.json": "6c8c107b7fc019e9889292f352a4d27a282ae1d43ef7889715f3942b975a2a10",
+    "out/trades.json": "61615a1ee81299dd890942d5f5c13f3f0ab133cf7cef358ad7bed130b856e1dd"
+  },
+  "step_reopened_solids": 4022,
+  "representative_solids_valid": true,
+  "max_instance_bounds_error_mm": 4.618777893483639e-08,
+  "step_extents_m": [
+    380.71525874950004,
+    203.66692926208,
+    7.582
+  ],
+  "glb_instances": 1176,
+  "glb_meshes": 181,
+  "glb_bounds_m_Y_up": [
+    [
+      -190.83293597669174,
+      -0.05000000074506363,
+      -63.166929249679434
+    ],
+    [
+      189.90332268122705,
+      7.532000064849857,
+      140.5
+    ]
+  ],
+  "equipment_placements": 201,
+  "unit_types": 32,
+  "render_mesh_objects": "asset/layer/finish batches",
+  "mass_basis": "69 designer allocations. Geometry depicts representative equipment and omits stored and internal inventory. Render detail is included within parent allocation.",
+  "inventory_only_rows": [
+    "Backup mobile electronics and battery sled",
+    "Casting dies",
+    "Control and power line-replaceable units",
+    "Drives and tools drawer",
+    "Feeder reel",
+    "Fiber and sensor reel",
+    "Fixture ballast blanks",
+    "Grading blade, cable trencher and pallet dolly",
+    "Hose, flow meter and isolator kits",
+    "Kiln plinth blocks",
+    "Local cable harness and sectional isolators",
+    "Local mesh node",
+    "Replaceable hopper tiles",
+    "Replacement glass dies and tool sets",
+    "Replacement hot cartridges and seals",
+    "Spare pump, heater and coating replacements",
+    "Start-up feed and chemicals locker",
+    "Survey, pad grading and compactor heads"
+  ],
+  "owner_inventory": {
+    "parts": [
+      {
+        "assembly": "PV field",
+        "part": "Laminated cell wing",
+        "count": 80,
+        "dimensions_m": "5 x 3 x 0.013 folded ribs excluded",
+        "material_or_contents": "Si cells, coverglass, polyimide, Al traces",
+        "kg_each": 26.0,
+        "local_copy": "import",
+        "kg_total": 2080.0
+      },
+      {
+        "assembly": "PV field",
+        "part": "Pantograph and battens",
+        "count": 80,
+        "dimensions_m": "5 x 3 deployed; 0.07 deep",
+        "material_or_contents": "6061 aluminium and CFRP",
+        "kg_each": 35.0,
+        "local_copy": "import",
+        "kg_total": 2800.0
+      },
+      {
+        "assembly": "PV field",
+        "part": "Azimuth head and elevation yoke",
+        "count": 80,
+        "dimensions_m": "0.45 x 0.40 x 0.36",
+        "material_or_contents": "Ti shaft, steel bearing, motor, encoder",
+        "kg_each": 18.0,
+        "local_copy": "import",
+        "kg_total": 1440.0
+      },
+      {
+        "assembly": "PV field",
+        "part": "Telescopic lattice mast",
+        "count": 80,
+        "dimensions_m": "6 high x 0.40 basal width",
+        "material_or_contents": "Al tube, steel pinned collars",
+        "kg_each": 48.0,
+        "local_copy": "import",
+        "kg_total": 3840.0
+      },
+      {
+        "assembly": "PV field",
+        "part": "Anchor shoe blocks",
+        "count": 320,
+        "dimensions_m": "0.30 x 0.25 x 0.040 each",
+        "material_or_contents": "glass ceramic, drilled inserts carried by mast",
+        "kg_each": 7.5,
+        "local_copy": "glass",
+        "kg_total": 2400.0
+      },
+      {
+        "assembly": "Storage",
+        "part": "Cell strings with pack monitoring",
+        "count": 12,
+        "dimensions_m": "1.60 x 0.88 x 0.82",
+        "material_or_contents": "Li-ion 140 kWh allocation, Cu and Al bus",
+        "kg_each": 900.0,
+        "local_copy": "import",
+        "kg_total": 10800.0
+      },
+      {
+        "assembly": "Storage",
+        "part": "Heated pack enclosure",
+        "count": 12,
+        "dimensions_m": "1.8 x 1.0 x 1.0",
+        "material_or_contents": "Al double skin, insulation, disconnect",
+        "kg_each": 150.0,
+        "local_copy": "import",
+        "kg_total": 1800.0
+      },
+      {
+        "assembly": "Distribution",
+        "part": "Feeder reel",
+        "count": 8,
+        "dimensions_m": "0.9 diameter x 0.55; 250 m deployed",
+        "material_or_contents": "paired insulated Al conductor and abrasion jacket",
+        "kg_each": 170.0,
+        "local_copy": "import",
+        "kg_total": 1360.0
+      },
+      {
+        "assembly": "Distribution",
+        "part": "Converter and protection rack",
+        "count": 4,
+        "dimensions_m": "1.4 x 0.8 x 1.7",
+        "material_or_contents": "SiC, Al coldplate, Cu/Al bars",
+        "kg_each": 370.0,
+        "local_copy": "import",
+        "kg_total": 1480.0
+      },
+      {
+        "assembly": "Distribution",
+        "part": "Fiber and sensor reel",
+        "count": 4,
+        "dimensions_m": "0.65 diameter x 0.4; 400 m deployed",
+        "material_or_contents": "silica fiber, polymer, copper",
+        "kg_each": 68.0,
+        "local_copy": "import",
+        "kg_total": 272.0
+      },
+      {
+        "assembly": "Diggers",
+        "part": "Drums with teeth",
+        "count": 4,
+        "dimensions_m": "0.66 diameter x 0.64 each",
+        "material_or_contents": "Ti shell, hardfaced steel teeth",
+        "kg_each": 42.0,
+        "local_copy": "import",
+        "kg_total": 168.0
+      },
+      {
+        "assembly": "Diggers",
+        "part": "Arms and sealed drum drives",
+        "count": 4,
+        "dimensions_m": "0.85 x 0.2 x 0.24",
+        "material_or_contents": "Al box, steel gears and motors",
+        "kg_each": 37.0,
+        "local_copy": "import",
+        "kg_total": 148.0
+      },
+      {
+        "assembly": "Diggers",
+        "part": "Chassis with power and avionics",
+        "count": 2,
+        "dimensions_m": "2.2 x 1.55 x 0.52",
+        "material_or_contents": "Al, harness, Li-ion, cameras and controller",
+        "kg_each": 270.0,
+        "local_copy": "import",
+        "kg_total": 540.0
+      },
+      {
+        "assembly": "Diggers",
+        "part": "Wheel and drive",
+        "count": 8,
+        "dimensions_m": "0.55 diameter x 0.22",
+        "material_or_contents": "Ti mesh, steel hub and motor",
+        "kg_each": 23.0,
+        "local_copy": "import",
+        "kg_total": 184.0
+      },
+      {
+        "assembly": "Haulers",
+        "part": "Tipping body and lid",
+        "count": 2,
+        "dimensions_m": "1.5 x 1.15 x 0.55",
+        "material_or_contents": "Al alloy and replaceable liners",
+        "kg_each": 135.0,
+        "local_copy": "import",
+        "kg_total": 270.0
+      },
+      {
+        "assembly": "Haulers",
+        "part": "Chassis, pack and actuators",
+        "count": 2,
+        "dimensions_m": "2.7 x 1.8 x 0.65",
+        "material_or_contents": "Al frame, steel gearing and Li-ion cells",
+        "kg_each": 375.0,
+        "local_copy": "import",
+        "kg_total": 750.0
+      },
+      {
+        "assembly": "Haulers",
+        "part": "Wheel and motor",
+        "count": 8,
+        "dimensions_m": "0.68 diameter x 0.26",
+        "material_or_contents": "Ti mesh, Al rim, motor",
+        "kg_each": 35.0,
+        "local_copy": "import",
+        "kg_total": 280.0
+      },
+      {
+        "assembly": "Service rovers",
+        "part": "Mobile crane and manipulator",
+        "count": 2,
+        "dimensions_m": "3.2 x 2.1 x 1.7; 4 m reach",
+        "material_or_contents": "Al truss, steel winch, camera arm, drive pack",
+        "kg_each": 1500.0,
+        "local_copy": "import",
+        "kg_total": 3000.0
+      },
+      {
+        "assembly": "Service rovers",
+        "part": "Removable base counterweight",
+        "count": 8,
+        "dimensions_m": "0.46 x 0.40 x 0.22",
+        "material_or_contents": "glass ceramic with through-bolt sleeve",
+        "kg_each": 100.0,
+        "local_copy": "glass",
+        "kg_total": 800.0
+      },
+      {
+        "assembly": "Prep",
+        "part": "Enclosed receiving hopper and screen",
+        "count": 1,
+        "dimensions_m": "3 x 2 x 2.8",
+        "material_or_contents": "steel mesh, vibrators, Al bin and gate",
+        "kg_each": 1450.0,
+        "local_copy": "import",
+        "kg_total": 1450.0
+      },
+      {
+        "assembly": "Prep",
+        "part": "Screw feeder and airless transfer sleeve",
+        "count": 3,
+        "dimensions_m": "2.2 long x 0.35 diameter",
+        "material_or_contents": "stainless screw and Al housing",
+        "kg_each": 180.0,
+        "local_copy": "import",
+        "kg_total": 540.0
+      },
+      {
+        "assembly": "Prep",
+        "part": "Replaceable hopper tiles",
+        "count": 160,
+        "dimensions_m": "0.40 x 0.25 x 0.020",
+        "material_or_contents": "glass ceramic",
+        "kg_each": 5.0,
+        "local_copy": "glass",
+        "kg_total": 800.0
+      },
+      {
+        "assembly": "Glass shop",
+        "part": "Melt and press furnace",
+        "count": 1,
+        "dimensions_m": "3.6 x 2.3 x 2.5",
+        "material_or_contents": "Al frame, refractory crucible, Mo heater, press",
+        "kg_each": 2350.0,
+        "local_copy": "import",
+        "kg_total": 2350.0
+      },
+      {
+        "assembly": "Glass shop",
+        "part": "Annealing tunnel and conveyor",
+        "count": 1,
+        "dimensions_m": "4.2 x 1.4 x 1.7",
+        "material_or_contents": "steel frame, ceramic rollers, radiant heater",
+        "kg_each": 1280.0,
+        "local_copy": "import",
+        "kg_total": 1280.0
+      },
+      {
+        "assembly": "Glass shop",
+        "part": "Casting dies",
+        "count": 12,
+        "dimensions_m": "0.65 x 0.55 x 0.15",
+        "material_or_contents": "steel backing and ceramic insert",
+        "kg_each": 55.0,
+        "local_copy": "import",
+        "kg_total": 660.0
+      },
+      {
+        "assembly": "Glass shop",
+        "part": "Kiln plinth blocks",
+        "count": 100,
+        "dimensions_m": "0.40 x 0.25 x 0.08",
+        "material_or_contents": "glass ceramic, outside insulated jacket",
+        "kg_each": 20.0,
+        "local_copy": "glass",
+        "kg_total": 2000.0
+      },
+      {
+        "assembly": "MRE cells",
+        "part": "Split vessel and flange",
+        "count": 2,
+        "dimensions_m": "1.25 outside diameter x 1.55 high",
+        "material_or_contents": "nickel alloy jacket, steel cradle",
+        "kg_each": 620.0,
+        "local_copy": "import",
+        "kg_total": 1240.0
+      },
+      {
+        "assembly": "MRE cells",
+        "part": "Hot cartridge with electrode shoe",
+        "count": 2,
+        "dimensions_m": "0.72 outside diameter x 0.85; bath 0.36 bore x 0.28 deep",
+        "material_or_contents": "MgO/zirconia liner, Mo cathode, Ir-faced anode target",
+        "kg_each": 160.0,
+        "local_copy": "import",
+        "kg_total": 320.0
+      },
+      {
+        "assembly": "MRE cells",
+        "part": "Thermal shield and heater pack",
+        "count": 2,
+        "dimensions_m": "1.05 diameter x 1.1",
+        "material_or_contents": "zirconia insulation, Mo elements",
+        "kg_each": 180.0,
+        "local_copy": "import",
+        "kg_total": 360.0
+      },
+      {
+        "assembly": "MRE cells",
+        "part": "Tap, drive and oxygen hood",
+        "count": 2,
+        "dimensions_m": "1.35 x 0.75 x 0.85",
+        "material_or_contents": "Mo, oxide ceramic, cooled alloy hood",
+        "kg_each": 170.0,
+        "local_copy": "import",
+        "kg_total": 340.0
+      },
+      {
+        "assembly": "MRE cells",
+        "part": "Isolated rectifier and leads",
+        "count": 2,
+        "dimensions_m": "1.6 x 0.9 x 1.5",
+        "material_or_contents": "Cu bus, SiC supply, Al coldplate",
+        "kg_each": 680.0,
+        "local_copy": "import",
+        "kg_total": 1360.0
+      },
+      {
+        "assembly": "Gas shop",
+        "part": "Filter, cooler, analyzer, oil-free compressor",
+        "count": 2,
+        "dimensions_m": "1.6 x 0.85 x 1.4",
+        "material_or_contents": "stainless wetted parts, ceramic traps and valves",
+        "kg_each": 370.0,
+        "local_copy": "import",
+        "kg_total": 740.0
+      },
+      {
+        "assembly": "Gas shop",
+        "part": "Oxygen buffer sphere",
+        "count": 2,
+        "dimensions_m": "1.65 outside diameter; 1.60 internal",
+        "material_or_contents": "oxygen-clean Al alloy, valve, mounts",
+        "kg_each": 150.0,
+        "local_copy": "import",
+        "kg_total": 300.0
+      },
+      {
+        "assembly": "Assay and fab",
+        "part": "Dirty/clean transfer lock",
+        "count": 2,
+        "dimensions_m": "1.5 x 1.1 x 1.3",
+        "material_or_contents": "316L steel, metal gates and seals",
+        "kg_each": 380.0,
+        "local_copy": "import",
+        "kg_total": 760.0
+      },
+      {
+        "assembly": "Assay and fab",
+        "part": "Directional freeze and zone trial station",
+        "count": 1,
+        "dimensions_m": "2.4 x 1.2 x 1.8",
+        "material_or_contents": "quartz liners, RF heater, Al frame",
+        "kg_each": 950.0,
+        "local_copy": "import",
+        "kg_total": 950.0
+      },
+      {
+        "assembly": "Assay and fab",
+        "part": "Deposition and activation cluster",
+        "count": 1,
+        "dimensions_m": "3.8 x 2.1 x 2.4",
+        "material_or_contents": "steel chamber, Si source, contact heads, handling",
+        "kg_each": 1840.0,
+        "local_copy": "import",
+        "kg_total": 1840.0
+      },
+      {
+        "assembly": "Assay and fab",
+        "part": "Metrology and electrical test racks",
+        "count": 2,
+        "dimensions_m": "1.2 x 0.85 x 1.8",
+        "material_or_contents": "optics, residual gas analysis, mass spec and IV tester",
+        "kg_each": 465.0,
+        "local_copy": "import",
+        "kg_total": 930.0
+      },
+      {
+        "assembly": "Assay and fab",
+        "part": "Sealed clean canopy and pump set",
+        "count": 1,
+        "dimensions_m": "6 x 4 x 3",
+        "material_or_contents": "Al honeycomb, foil barriers, dry and high vacuum pumps",
+        "kg_each": 1240.0,
+        "local_copy": "import",
+        "kg_total": 1240.0
+      },
+      {
+        "assembly": "Assay and fab",
+        "part": "Clean-fluid recovery skid",
+        "count": 1,
+        "dimensions_m": "1.2 x 0.8 x 1.4",
+        "material_or_contents": "stainless pots, filters, water inventory",
+        "kg_each": 275.0,
+        "local_copy": "import",
+        "kg_total": 275.0
+      },
+      {
+        "assembly": "Machine shop",
+        "part": "Diamond saw, mill and fixture bed",
+        "count": 1,
+        "dimensions_m": "3.4 x 2 x 2.1",
+        "material_or_contents": "steel, Al, diamond tooling and servos",
+        "kg_each": 2400.0,
+        "local_copy": "import",
+        "kg_total": 2400.0
+      },
+      {
+        "assembly": "Machine shop",
+        "part": "Bench, robot and tool changer",
+        "count": 2,
+        "dimensions_m": "2.2 x 1.6 x 1.8",
+        "material_or_contents": "Al frame, steel arm, motors and tools",
+        "kg_each": 740.0,
+        "local_copy": "import",
+        "kg_total": 1480.0
+      },
+      {
+        "assembly": "Machine shop",
+        "part": "Fixture ballast blanks",
+        "count": 80,
+        "dimensions_m": "0.23 x 0.20 x 0.06",
+        "material_or_contents": "encapsulated cast mixed alloy trimmed to mass",
+        "kg_each": 10.0,
+        "local_copy": "alloy",
+        "kg_total": 800.0
+      },
+      {
+        "assembly": "Thermal",
+        "part": "Warm radiator tile and header",
+        "count": 18,
+        "dimensions_m": "2.5 x 4 x 0.08 one active face",
+        "material_or_contents": "Al faces and tube, high-emittance coating",
+        "kg_each": 90.0,
+        "local_copy": "import",
+        "kg_total": 1620.0
+      },
+      {
+        "assembly": "Thermal",
+        "part": "Cold radiator tile and header",
+        "count": 26,
+        "dimensions_m": "2.5 x 4 x 0.08 one active face",
+        "material_or_contents": "Al faces and tube, high-emittance coating",
+        "kg_each": 90.0,
+        "local_copy": "import",
+        "kg_total": 2340.0
+      },
+      {
+        "assembly": "Thermal",
+        "part": "Shade and strut set",
+        "count": 44,
+        "dimensions_m": "4.4 x 2.8 x 0.4",
+        "material_or_contents": "Al foil, glass fiber, Al",
+        "kg_each": 35.0,
+        "local_copy": "import",
+        "kg_total": 1540.0
+      },
+      {
+        "assembly": "Thermal",
+        "part": "Pump and heat exchanger rack",
+        "count": 4,
+        "dimensions_m": "1.6 x 0.8 x 1.3",
+        "material_or_contents": "metal bellows, water/glycol cold or thermal oil warm",
+        "kg_each": 320.0,
+        "local_copy": "import",
+        "kg_total": 1280.0
+      },
+      {
+        "assembly": "Thermal",
+        "part": "Hose, flow meter and isolator kits",
+        "count": 8,
+        "dimensions_m": "70 m deployed x 0.07 jacket",
+        "material_or_contents": "steel braid, multilayer insulation and coolant",
+        "kg_each": 85.0,
+        "local_copy": "import",
+        "kg_total": 680.0
+      },
+      {
+        "assembly": "Thermal",
+        "part": "Radiator foot tiles",
+        "count": 176,
+        "dimensions_m": "0.3 x 0.25 x 0.04",
+        "material_or_contents": "glass ceramic",
+        "kg_each": 7.5,
+        "local_copy": "glass",
+        "kg_total": 1320.0
+      },
+      {
+        "assembly": "Civils",
+        "part": "Service gallery shell modules",
+        "count": 3,
+        "dimensions_m": "6 x 3 x 3 deployed",
+        "material_or_contents": "Al truss, foil panels, foldout floor",
+        "kg_each": 900.0,
+        "local_copy": "import",
+        "kg_total": 2700.0
+      },
+      {
+        "assembly": "Civils",
+        "part": "Service apron pavers",
+        "count": 400,
+        "dimensions_m": "0.4 x 0.25 x 0.05",
+        "material_or_contents": "sintered glass ceramic",
+        "kg_each": 12.5,
+        "local_copy": "glass",
+        "kg_total": 5000.0
+      },
+      {
+        "assembly": "Civils",
+        "part": "Survey, pad grading and compactor heads",
+        "count": 3,
+        "dimensions_m": "1.6 x 1.15 x 0.8",
+        "material_or_contents": "steel, Al, sensors, actuators",
+        "kg_each": 425.0,
+        "local_copy": "import",
+        "kg_total": 1275.0
+      },
+      {
+        "assembly": "Communications",
+        "part": "Terminal and mast",
+        "count": 2,
+        "dimensions_m": "1.2 dish diameter; 4 mast height",
+        "material_or_contents": "Al dish, S/X band radio, clock, fiber gateway",
+        "kg_each": 215.0,
+        "local_copy": "import",
+        "kg_total": 430.0
+      },
+      {
+        "assembly": "Communications",
+        "part": "Local mesh node",
+        "count": 8,
+        "dimensions_m": "0.4 x 0.32 x 0.45",
+        "material_or_contents": "Al enclosure, antenna, battery",
+        "kg_each": 30.0,
+        "local_copy": "import",
+        "kg_total": 240.0
+      },
+      {
+        "assembly": "Freight handling",
+        "part": "Lidded export stillage",
+        "count": 12,
+        "dimensions_m": "1.4 x 1.1 x 1.1",
+        "material_or_contents": "Al honeycomb, glass cloth, padded nests",
+        "kg_each": 85.0,
+        "local_copy": "import",
+        "kg_total": 1020.0
+      },
+      {
+        "assembly": "Freight handling",
+        "part": "Scale and pallet handling cart",
+        "count": 1,
+        "dimensions_m": "2.7 x 1.8 x 1.2",
+        "material_or_contents": "Al frame, load cells, electric traverse",
+        "kg_each": 730.0,
+        "local_copy": "import",
+        "kg_total": 730.0
+      },
+      {
+        "assembly": "Maintenance",
+        "part": "Replacement hot cartridges and seals",
+        "count": 12,
+        "dimensions_m": "0.76 diameter x 0.9 crated",
+        "material_or_contents": "refractory, electrode faces, seals",
+        "kg_each": 170.0,
+        "local_copy": "import",
+        "kg_total": 2040.0
+      },
+      {
+        "assembly": "Maintenance",
+        "part": "Drives and tools drawer",
+        "count": 12,
+        "dimensions_m": "1.2 x 0.8 x 0.7 packed",
+        "material_or_contents": "steel bearings, cutters, motors, lubricants",
+        "kg_each": 125.0,
+        "local_copy": "import",
+        "kg_total": 1500.0
+      },
+      {
+        "assembly": "Maintenance",
+        "part": "Control and power line-replaceable units",
+        "count": 10,
+        "dimensions_m": "0.8 x 0.6 x 0.55 packed",
+        "material_or_contents": "Si electronics, sensors and Cu",
+        "kg_each": 85.0,
+        "local_copy": "import",
+        "kg_total": 850.0
+      },
+      {
+        "assembly": "Maintenance",
+        "part": "Start-up feed and chemicals locker",
+        "count": 4,
+        "dimensions_m": "1.0 x 0.8 x 1.2 packed",
+        "material_or_contents": "Si targets, contacts, seals, gases, wash water",
+        "kg_each": 260.0,
+        "local_copy": "import",
+        "kg_total": 1040.0
+      },
+      {
+        "assembly": "Civils",
+        "part": "Offload gantry and winch bridge",
+        "count": 1,
+        "dimensions_m": "6 x 5 x 5; 3 t payload at lunar gravity target",
+        "material_or_contents": "Al trusses, steel cable, brake and drive",
+        "kg_each": 2600.0,
+        "local_copy": "import",
+        "kg_total": 2600.0
+      },
+      {
+        "assembly": "Civils",
+        "part": "Crane ground pads",
+        "count": 16,
+        "dimensions_m": "0.50 x 0.40 x 0.10",
+        "material_or_contents": "glass ceramic",
+        "kg_each": 50.0,
+        "local_copy": "glass",
+        "kg_total": 800.0
+      },
+      {
+        "assembly": "Civils",
+        "part": "Sheltered spare stores",
+        "count": 2,
+        "dimensions_m": "4 x 2.5 x 2.4",
+        "material_or_contents": "Al truss, foil skins, insulated lockers",
+        "kg_each": 750.0,
+        "local_copy": "import",
+        "kg_total": 1500.0
+      },
+      {
+        "assembly": "Freight handling",
+        "part": "Stock bays with replaceable liner",
+        "count": 6,
+        "dimensions_m": "2.5 x 2 x 1.8; 5 t contents per bay",
+        "material_or_contents": "Al braced rib cage, lid, basalt cloth liner",
+        "kg_each": 360.0,
+        "local_copy": "import",
+        "kg_total": 2160.0
+      },
+      {
+        "assembly": "Assay and fab",
+        "part": "Coupon electrorefining and separation bench",
+        "count": 1,
+        "dimensions_m": "2.5 x 1.6 x 2.0",
+        "material_or_contents": "steel glovebox, salt retort, vacuum condenser and filters",
+        "kg_each": 1300.0,
+        "local_copy": "import",
+        "kg_total": 1300.0
+      },
+      {
+        "assembly": "Maintenance",
+        "part": "Spare pump, heater and coating replacements",
+        "count": 8,
+        "dimensions_m": "1.2 x 0.8 x 0.8 packed",
+        "material_or_contents": "alloys, pumps, seals, radiator repair foil",
+        "kg_each": 175.0,
+        "local_copy": "import",
+        "kg_total": 1400.0
+      },
+      {
+        "assembly": "Civils",
+        "part": "Grading blade, cable trencher and pallet dolly",
+        "count": 2,
+        "dimensions_m": "2.4 x 1.7 x 1 folded",
+        "material_or_contents": "steel, Al, motor and hardfacing",
+        "kg_each": 720.0,
+        "local_copy": "import",
+        "kg_total": 1440.0
+      },
+      {
+        "assembly": "Distribution",
+        "part": "Local cable harness and sectional isolators",
+        "count": 8,
+        "dimensions_m": "100 m deployed x 0.06 jacket",
+        "material_or_contents": "Al, copper terminations, insulation, metal boxes",
+        "kg_each": 156.0,
+        "local_copy": "import",
+        "kg_total": 1248.0
+      },
+      {
+        "assembly": "Maintenance",
+        "part": "Replacement glass dies and tool sets",
+        "count": 8,
+        "dimensions_m": "1.0 x 0.8 x 0.7 packed",
+        "material_or_contents": "steel, diamond cutters, ceramic wear inserts",
+        "kg_each": 210.0,
+        "local_copy": "import",
+        "kg_total": 1680.0
+      },
+      {
+        "assembly": "Maintenance",
+        "part": "Backup mobile electronics and battery sled",
+        "count": 2,
+        "dimensions_m": "1.6 x 0.9 x 0.6",
+        "material_or_contents": "Al case, lithium-ion, controllers",
+        "kg_each": 720.0,
+        "local_copy": "import",
+        "kg_total": 1440.0
+      }
+    ],
+    "assembly_kg": {
+      "PV field": 12560.0,
+      "Storage": 12600.0,
+      "Distribution": 4360.0,
+      "Diggers": 1040.0,
+      "Haulers": 1300.0,
+      "Service rovers": 3800.0,
+      "Prep": 2790.0,
+      "Glass shop": 6290.0,
+      "MRE cells": 3620.0,
+      "Gas shop": 1040.0,
+      "Assay and fab": 7295.0,
+      "Machine shop": 4680.0,
+      "Thermal": 8780.0,
+      "Civils": 15315.0,
+      "Communications": 670.0,
+      "Freight handling": 3910.0,
+      "Maintenance": 9950.0
+    },
+    "copy_material_kg": {
+      "import": 86080.0,
+      "glass": 13120.0,
+      "alloy": 800.0
+    },
+    "seed_total_kg": 100000.0
+  },
+  "geometry_by_equipment": {
+    "Sheltered spares": {
+      "instances": 2,
+      "main_solids_per_unit": 27,
+      "details_per_unit": 27,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Foil end panel",
+          "finish": "ice",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Foil side panel",
+          "finish": "ice",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Store frame rib",
+          "finish": "alloy",
+          "step": true,
+          "count": 8
+        },
+        {
+          "name": "Roof panel",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Workshop access leaf",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Access latch",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        }
+      ],
+      "owner_schedule_rows": [
+        "Sheltered spare stores"
+      ]
+    },
+    "Tool-change bench": {
+      "instances": 2,
+      "main_solids_per_unit": 16,
+      "details_per_unit": 16,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Fixture cabinet",
+          "finish": "ice",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Fixture bed",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Tool arm pedestal",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Shoulder link",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Elbow link",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Tool wrist",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Bench, robot and tool changer"
+      ]
+    },
+    "Separation bench": {
+      "instances": 1,
+      "main_solids_per_unit": 17,
+      "details_per_unit": 17,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Wet-services cabinet",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Bench top",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Glovebox",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Glove port",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Retort",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Condenser head",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Coupon electrorefining and separation bench"
+      ]
+    },
+    "Work apron": {
+      "instances": 1,
+      "main_solids_per_unit": 400,
+      "details_per_unit": 400,
+      "components": [
+        {
+          "name": "Service apron paver",
+          "finish": "basalt",
+          "step": true,
+          "count": 400
+        }
+      ],
+      "owner_schedule_rows": [
+        "Service apron pavers"
+      ]
+    },
+    "Glass press": {
+      "instances": 1,
+      "main_solids_per_unit": 22,
+      "details_per_unit": 22,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Press post",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Crosshead",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Ram",
+          "finish": "copper",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Moving platen",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Insulated melt can",
+          "finish": "ceramic",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Restraint hoop",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        }
+      ],
+      "owner_schedule_rows": [
+        "Melt and press furnace"
+      ]
+    },
+    "Regolith hauler": {
+      "instances": 2,
+      "main_solids_per_unit": 11,
+      "details_per_unit": 11,
+      "components": [
+        {
+          "name": "Traction chassis",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Tip body",
+          "finish": "ice",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Dust cover",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Hauler wheel",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Motor hub",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        }
+      ],
+      "owner_schedule_rows": [
+        "Tipping body and lid",
+        "Chassis, pack and actuators",
+        "Wheel and motor"
+      ]
+    },
+    "MRE cell": {
+      "instances": 2,
+      "main_solids_per_unit": 58,
+      "details_per_unit": 108,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Cradle leg",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Saddle bracket",
+          "finish": "copper",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Nickel alloy cooled jacket",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Rolled jacket hoop",
+          "finish": "iron",
+          "step": true,
+          "count": 8
+        },
+        {
+          "name": "Upper joint flange",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Cartridge access plate",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Flange stud",
+          "finish": "iron",
+          "step": false,
+          "count": 20
+        },
+        {
+          "name": "Split oxide insulation",
+          "finish": "ceramic",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Heater band",
+          "finish": "copper",
+          "step": false,
+          "count": 18
+        },
+        {
+          "name": "Refractory sleeve",
+          "finish": "oxide",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Ceramic collar",
+          "finish": "ceramic",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Operating bath section",
+          "finish": "bath",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Molybdenum cathode shoe",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Baffled oxygen hood",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Gas pickup flange",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Anode stalk",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Ir-faced anode tip",
+          "finish": "copper",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Captive fastener",
+          "finish": "iron",
+          "step": false,
+          "count": 12
+        },
+        {
+          "name": "Product tap",
+          "finish": "ceramic",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Product tap elbow",
+          "finish": "ceramic",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Removable catch pot",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Jacket header",
+          "finish": "teal",
+          "step": true,
+          "count": 6
+        },
+        {
+          "name": "Jacket header elbow",
+          "finish": "teal",
+          "step": true,
+          "count": 4
+        }
+      ],
+      "owner_schedule_rows": [
+        "Split vessel and flange",
+        "Hot cartridge with electrode shoe",
+        "Thermal shield and heater pack",
+        "Tap, drive and oxygen hood"
+      ]
+    },
+    "Anneal tunnel": {
+      "instances": 1,
+      "main_solids_per_unit": 32,
+      "details_per_unit": 37,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Roller frame",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Ceramic conveyor roller",
+          "finish": "ceramic",
+          "step": true,
+          "count": 6
+        },
+        {
+          "name": "Ceramic conveyor roller",
+          "finish": "ceramic",
+          "step": false,
+          "count": 5
+        },
+        {
+          "name": "Radiant sidewall",
+          "finish": "oxide",
+          "step": true,
+          "count": 8
+        },
+        {
+          "name": "Insulated roof segment",
+          "finish": "ceramic",
+          "step": true,
+          "count": 4
+        }
+      ],
+      "owner_schedule_rows": [
+        "Annealing tunnel and conveyor"
+      ]
+    },
+    "Diamond tooling": {
+      "instances": 1,
+      "main_solids_per_unit": 15,
+      "details_per_unit": 22,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Fixture bed",
+          "finish": "ice",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "T-slot",
+          "finish": "iron",
+          "step": false,
+          "count": 7
+        },
+        {
+          "name": "Tool bridge upright",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Tool bridge",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Spindle head",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Diamond saw, mill and fixture bed"
+      ]
+    },
+    "Mobile manipulator": {
+      "instances": 2,
+      "main_solids_per_unit": 16,
+      "details_per_unit": 16,
+      "components": [
+        {
+          "name": "Rover frame and power",
+          "finish": "ice",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Rover wheel",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Hub",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Manipulator pedestal",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Folded arm",
+          "finish": "orange",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Folded forearm",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Elbow actuator",
+          "finish": "dark",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Tool wrist",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Mobile crane and manipulator",
+        "Removable base counterweight"
+      ]
+    },
+    "Gas conditioning": {
+      "instances": 2,
+      "main_solids_per_unit": 29,
+      "details_per_unit": 29,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Service canister",
+          "finish": "alloy",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Removable cover",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Isolation valve",
+          "finish": "teal",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Isolated loop",
+          "finish": "copper",
+          "step": true,
+          "count": 6
+        },
+        {
+          "name": "Isolated loop elbow",
+          "finish": "copper",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Common header",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Filter, cooler, analyzer, oil-free compressor"
+      ]
+    },
+    "Thermal pump": {
+      "instances": 4,
+      "main_solids_per_unit": 23,
+      "details_per_unit": 23,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Service canister",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Removable cover",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Isolation valve",
+          "finish": "teal",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Isolated loop",
+          "finish": "copper",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Isolated loop elbow",
+          "finish": "copper",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Common header",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Pump and heat exchanger rack"
+      ]
+    },
+    "Fluid recovery": {
+      "instances": 1,
+      "main_solids_per_unit": 23,
+      "details_per_unit": 23,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Service canister",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Removable cover",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Isolation valve",
+          "finish": "teal",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Isolated loop",
+          "finish": "copper",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Isolated loop elbow",
+          "finish": "copper",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Common header",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Clean-fluid recovery skid"
+      ]
+    },
+    "Rectifier": {
+      "instances": 2,
+      "main_solids_per_unit": 16,
+      "details_per_unit": 42,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Equipment carcass",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Service door",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Recessed pull",
+          "finish": "dark",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Louver",
+          "finish": "iron",
+          "step": false,
+          "count": 12
+        },
+        {
+          "name": "Status panel",
+          "finish": "dark",
+          "step": false,
+          "count": 2
+        },
+        {
+          "name": "Indicator",
+          "finish": "teal",
+          "step": false,
+          "count": 6
+        },
+        {
+          "name": "Thermal top plate",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Coldplate rib",
+          "finish": "iron",
+          "step": false,
+          "count": 6
+        }
+      ],
+      "owner_schedule_rows": [
+        "Isolated rectifier and leads"
+      ]
+    },
+    "Deposition skid": {
+      "instances": 1,
+      "main_solids_per_unit": 62,
+      "details_per_unit": 82,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Chamber pedestal",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Pedestal brace",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Stainless vacuum chamber",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Vacuum flange",
+          "finish": "iron",
+          "step": true,
+          "count": 10
+        },
+        {
+          "name": "Chamber support leg",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Anti-racking brace",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Chamber saddle",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Gate flange bolt",
+          "finish": "alloy",
+          "step": false,
+          "count": 20
+        },
+        {
+          "name": "Heated translation platen",
+          "finish": "copper",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Trial coupon on carrier",
+          "finish": "cell",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Deposition source head",
+          "finish": "ceramic",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Mask flange",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Vacuum feedthrough",
+          "finish": "copper",
+          "step": true,
+          "count": 6
+        },
+        {
+          "name": "Vacuum feedthrough elbow",
+          "finish": "copper",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "End gate",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Transfer-lock collar",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Pump foreline",
+          "finish": "teal",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Pump foreline elbow",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Deposition and activation cluster"
+      ]
+    },
+    "Clean canopy": {
+      "instances": 1,
+      "main_solids_per_unit": 42,
+      "details_per_unit": 42,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Canopy post",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Top rail",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Portal lintel",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Rear barrier panel",
+          "finish": "white",
+          "step": true,
+          "count": 6
+        },
+        {
+          "name": "Honeycomb roof",
+          "finish": "white",
+          "step": true,
+          "count": 6
+        },
+        {
+          "name": "Sealed face panel",
+          "finish": "ice",
+          "step": true,
+          "count": 6
+        },
+        {
+          "name": "End barrier panel",
+          "finish": "white",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transfer header",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        }
+      ],
+      "owner_schedule_rows": [
+        "Sealed clean canopy and pump set"
+      ]
+    },
+    "Zone trial": {
+      "instances": 1,
+      "main_solids_per_unit": 22,
+      "details_per_unit": 22,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Stage support",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Precision slide",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Vacuum end cap",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Quartz trial tube",
+          "finish": "ice",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Zone heater band",
+          "finish": "copper",
+          "step": true,
+          "count": 6
+        }
+      ],
+      "owner_schedule_rows": [
+        "Directional freeze and zone trial station"
+      ]
+    },
+    "Tracker": {
+      "instances": 80,
+      "main_solids_per_unit": 12,
+      "details_per_unit": 50,
+      "components": [
+        {
+          "name": "Ceramic anchor shoe",
+          "finish": "ceramic",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Mast longeron",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Mast lacing",
+          "finish": "iron",
+          "step": false,
+          "count": 18
+        },
+        {
+          "name": "Bearing head",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Cell laminate",
+          "finish": "cell",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Cell column seam",
+          "finish": "ice",
+          "step": false,
+          "count": 13
+        },
+        {
+          "name": "Row trace",
+          "finish": "ice",
+          "step": false,
+          "count": 7
+        },
+        {
+          "name": "Blanket batten",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        }
+      ],
+      "owner_schedule_rows": [
+        "Laminated cell wing",
+        "Pantograph and battens",
+        "Azimuth head and elevation yoke",
+        "Telescopic lattice mast",
+        "Anchor shoe blocks"
+      ]
+    },
+    "Radiator tile": {
+      "instances": 44,
+      "main_solids_per_unit": 12,
+      "details_per_unit": 24,
+      "components": [
+        {
+          "name": "Coated radiator face",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Foot tile",
+          "finish": "ceramic",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Radiator strut",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Recessed tube track",
+          "finish": "ice",
+          "step": false,
+          "count": 12
+        },
+        {
+          "name": "Supply / return header",
+          "finish": "copper",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Supply / return header",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Low sun baffle",
+          "finish": "foil",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Warm radiator tile and header",
+        "Cold radiator tile and header",
+        "Shade and strut set",
+        "Radiator foot tiles"
+      ]
+    },
+    "Opposed drum excavator": {
+      "instances": 2,
+      "main_solids_per_unit": 138,
+      "details_per_unit": 644,
+      "components": [
+        {
+          "name": "Suspension rail",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Drive knuckle",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Avionics chassis",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Shoulder deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Dust-shielded battery lid",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Thermal fin",
+          "finish": "alloy",
+          "step": false,
+          "count": 16
+        },
+        {
+          "name": "Captive cover latch",
+          "finish": "orange",
+          "step": false,
+          "count": 4
+        },
+        {
+          "name": "Lid stud",
+          "finish": "iron",
+          "step": false,
+          "count": 8
+        },
+        {
+          "name": "Titanium wheel hoop",
+          "finish": "iron",
+          "step": true,
+          "count": 8
+        },
+        {
+          "name": "Crossed wheel mesh",
+          "finish": "alloy",
+          "step": false,
+          "count": 288
+        },
+        {
+          "name": "Sealed wheel drive",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Compliant wheel spoke",
+          "finish": "alloy",
+          "step": false,
+          "count": 48
+        },
+        {
+          "name": "Wheel grouser",
+          "finish": "ice",
+          "step": false,
+          "count": 48
+        },
+        {
+          "name": "Dust-sealed hub cap",
+          "finish": "orange",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Sealed arm fork",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Lift actuator",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Arm pivot",
+          "finish": "orange",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Inner drum core",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Drum end web",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Sealed gearbox cap",
+          "finish": "foil",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Segmented scoop shell",
+          "finish": "alloy",
+          "step": true,
+          "count": 42
+        },
+        {
+          "name": "Bucket back web",
+          "finish": "iron",
+          "step": true,
+          "count": 42
+        },
+        {
+          "name": "Scooping lip",
+          "finish": "alloy",
+          "step": false,
+          "count": 42
+        },
+        {
+          "name": "Replaceable serration",
+          "finish": "ceramic",
+          "step": false,
+          "count": 42
+        },
+        {
+          "name": "Navigation mast",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Stereo camera enclosure",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Camera bezel",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Camera lens",
+          "finish": "cell",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Protected cable loom",
+          "finish": "copper",
+          "step": false,
+          "count": 6
+        },
+        {
+          "name": "Protected cable loom elbow",
+          "finish": "copper",
+          "step": false,
+          "count": 4
+        }
+      ],
+      "owner_schedule_rows": [
+        "Drums with teeth",
+        "Arms and sealed drum drives",
+        "Chassis with power and avionics",
+        "Wheel and drive"
+      ]
+    },
+    "Return stillage": {
+      "instances": 12,
+      "main_solids_per_unit": 36,
+      "details_per_unit": 50,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Stillage corner extrusion",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Stacking corner",
+          "finish": "dark",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Honeycomb side panel",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Panel stiffener",
+          "finish": "alloy",
+          "step": false,
+          "count": 10
+        },
+        {
+          "name": "Edge extrusion",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Stillage end wall",
+          "finish": "ice",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Recessed grapple",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Padded nest floor",
+          "finish": "cloth",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Glass cloth bolster",
+          "finish": "cloth",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Over-centre latch",
+          "finish": "orange",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Captive hinge",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Hinged honeycomb lid",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Wear runner",
+          "finish": "alloy",
+          "step": false,
+          "count": 2
+        },
+        {
+          "name": "Dust gasket",
+          "finish": "seal",
+          "step": false,
+          "count": 2
+        }
+      ],
+      "owner_schedule_rows": [
+        "Lidded export stillage"
+      ]
+    },
+    "Scale cart": {
+      "instances": 1,
+      "main_solids_per_unit": 36,
+      "details_per_unit": 36,
+      "components": [
+        {
+          "name": "Traverse wheel",
+          "finish": "seal",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Wheel hub",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Axle yoke",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Compression load cell",
+          "finish": "copper",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Load-cell mounting plate",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Load button",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Drive frame",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Cell support rail",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Transverse cell support",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Weighbridge deck",
+          "finish": "ice",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Deck edge",
+          "finish": "orange",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "End buffer",
+          "finish": "dark",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Scale readout housing",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Scale readout",
+          "finish": "dark",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Scale and pallet handling cart"
+      ]
+    },
+    "Stock bay": {
+      "instances": 6,
+      "main_solids_per_unit": 28,
+      "details_per_unit": 30,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Corner post",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Longitudinal rim",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Basalt cloth liner",
+          "finish": "cloth",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Side brace",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "End liner",
+          "finish": "cloth",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "End rim",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Split access cover",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Lid handle",
+          "finish": "iron",
+          "step": false,
+          "count": 2
+        }
+      ],
+      "owner_schedule_rows": [
+        "Stock bays with replaceable liner"
+      ]
+    },
+    "Service gantry": {
+      "instances": 1,
+      "main_solids_per_unit": 51,
+      "details_per_unit": 51,
+      "components": [
+        {
+          "name": "Crane foot",
+          "finish": "ceramic",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "A-frame stanchion",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Outrigger chord",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Frame cross-member",
+          "finish": "alloy",
+          "step": true,
+          "count": 8
+        },
+        {
+          "name": "Bridge chord",
+          "finish": "orange",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Bridge lattice",
+          "finish": "alloy",
+          "step": true,
+          "count": 24
+        },
+        {
+          "name": "Trolley hoist",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Hoist line",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Grapple eye",
+          "finish": "orange",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Offload gantry and winch bridge",
+        "Crane ground pads"
+      ]
+    },
+    "Oxygen receiver": {
+      "instances": 2,
+      "main_solids_per_unit": 7,
+      "details_per_unit": 7,
+      "components": [
+        {
+          "name": "Oxygen-clean receiver",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Skirt support",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Equatorial belt",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Isolation head",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Vent branch",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Vent branch elbow",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Oxygen buffer sphere"
+      ]
+    },
+    "Service gallery": {
+      "instances": 3,
+      "main_solids_per_unit": 36,
+      "details_per_unit": 36,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Service shielding",
+          "finish": "ice",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Foldout portal",
+          "finish": "alloy",
+          "step": true,
+          "count": 14
+        },
+        {
+          "name": "Equipment access panel",
+          "finish": "dark",
+          "step": true,
+          "count": 6
+        },
+        {
+          "name": "Roof cassette",
+          "finish": "white",
+          "step": true,
+          "count": 4
+        }
+      ],
+      "owner_schedule_rows": [
+        "Service gallery shell modules"
+      ]
+    },
+    "Regolith prep": {
+      "instances": 1,
+      "main_solids_per_unit": 26,
+      "details_per_unit": 37,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Bin support",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Bin rim frame",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Hopper saddle",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Cone stiffening hoop",
+          "finish": "copper",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Feed hopper cone",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Screen inlet ring",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Screen bar",
+          "finish": "alloy",
+          "step": false,
+          "count": 11
+        },
+        {
+          "name": "Screw enclosure",
+          "finish": "teal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Enclosed receiving hopper and screen",
+        "Screw feeder and airless transfer sleeve"
+      ]
+    },
+    "Relay terminal": {
+      "instances": 2,
+      "main_solids_per_unit": 4,
+      "details_per_unit": 4,
+      "components": [
+        {
+          "name": "Terminal mast",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Reflector dish",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Feed leg",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        }
+      ],
+      "owner_schedule_rows": [
+        "Terminal and mast"
+      ]
+    },
+    "Energy rack": {
+      "instances": 12,
+      "main_solids_per_unit": 16,
+      "details_per_unit": 42,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Equipment carcass",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Service door",
+          "finish": "ice",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Recessed pull",
+          "finish": "dark",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Louver",
+          "finish": "iron",
+          "step": false,
+          "count": 12
+        },
+        {
+          "name": "Status panel",
+          "finish": "dark",
+          "step": false,
+          "count": 2
+        },
+        {
+          "name": "Indicator",
+          "finish": "teal",
+          "step": false,
+          "count": 6
+        },
+        {
+          "name": "Thermal top plate",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Coldplate rib",
+          "finish": "iron",
+          "step": false,
+          "count": 6
+        }
+      ],
+      "owner_schedule_rows": [
+        "Cell strings with pack monitoring",
+        "Heated pack enclosure"
+      ]
+    },
+    "Converter": {
+      "instances": 4,
+      "main_solids_per_unit": 16,
+      "details_per_unit": 42,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Equipment carcass",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Service door",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Recessed pull",
+          "finish": "dark",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Louver",
+          "finish": "iron",
+          "step": false,
+          "count": 12
+        },
+        {
+          "name": "Status panel",
+          "finish": "dark",
+          "step": false,
+          "count": 2
+        },
+        {
+          "name": "Indicator",
+          "finish": "teal",
+          "step": false,
+          "count": 6
+        },
+        {
+          "name": "Thermal top plate",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Coldplate rib",
+          "finish": "iron",
+          "step": false,
+          "count": 6
+        }
+      ],
+      "owner_schedule_rows": [
+        "Converter and protection rack"
+      ]
+    },
+    "Metrology rack": {
+      "instances": 2,
+      "main_solids_per_unit": 16,
+      "details_per_unit": 42,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Equipment carcass",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Service door",
+          "finish": "white",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Recessed pull",
+          "finish": "dark",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Louver",
+          "finish": "iron",
+          "step": false,
+          "count": 12
+        },
+        {
+          "name": "Status panel",
+          "finish": "dark",
+          "step": false,
+          "count": 2
+        },
+        {
+          "name": "Indicator",
+          "finish": "teal",
+          "step": false,
+          "count": 6
+        },
+        {
+          "name": "Thermal top plate",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Coldplate rib",
+          "finish": "iron",
+          "step": false,
+          "count": 6
+        }
+      ],
+      "owner_schedule_rows": [
+        "Metrology and electrical test racks"
+      ]
+    },
+    "Transfer lock": {
+      "instances": 2,
+      "main_solids_per_unit": 27,
+      "details_per_unit": 27,
+      "components": [
+        {
+          "name": "Longitudinal skid runner",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Bearing shoe",
+          "finish": "alloy",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Transverse floor tie",
+          "finish": "iron",
+          "step": true,
+          "count": 3
+        },
+        {
+          "name": "Skid deck",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Pass-through chamber side",
+          "finish": "ice",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Chamber ceiling",
+          "finish": "white",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Transfer bed",
+          "finish": "iron",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Tray guide",
+          "finish": "alloy",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Gate guide and seal",
+          "finish": "iron",
+          "step": true,
+          "count": 4
+        },
+        {
+          "name": "Gate crosshead",
+          "finish": "iron",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Gate actuator",
+          "finish": "teal",
+          "step": true,
+          "count": 2
+        },
+        {
+          "name": "Isolated inner gate",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Raised outer gate",
+          "finish": "alloy",
+          "step": true,
+          "count": 1
+        },
+        {
+          "name": "Seal lip",
+          "finish": "seal",
+          "step": true,
+          "count": 1
+        }
+      ],
+      "owner_schedule_rows": [
+        "Dirty/clean transfer lock"
+      ]
+    }
+  }
+}

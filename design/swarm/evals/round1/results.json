@@ -1,0 +1,3629 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-11-27T05:21:43.675417+00:00",
+  "inputs_sha256": {
+    "archive_v2/calcs/out/01_mirrors.json": "3a0c9de9ee2823cf76eab68ea8993bf67bce369c8a2f57926212d9171e2c0c69",
+    "archive_v2/calcs/out/02_engine.json": "abb368957c0d470e90edb10f2825cfbcc257aad629f5539759ccba3fe5f29134",
+    "archive_v2/calcs/out/03_cases.json": "7300771c6a85210a468d3913b23ef66bb0bce5784f92e217ac375c454ae8c647",
+    "archive_v2/calcs/out/04_planets.json": "662dbe0205d2dfb637f454d71691864523bfe67fa52da86ea7b2d168d6665f45",
+    "archive_v2/calcs/out/05_logistics.json": "d1a48fdabec61f9db538cf680a7ff57511d0d2c5a1aa951a541d659db697b025",
+    "archive_v2/calcs/out/06_energy.json": "7f4d2ad4090824e566f2068d8a6f1182197319c774e580ca8e8e7b632f3caad4",
+    "archive_v2/calcs/out/07_build.json": "4589c2320825c0e93bbf8662fe0f8b7cd00b82377b0b64ce45fe70863c9dc3cb",
+    "archive_v2/params.yaml": "3e7e5a6339b0332a6b394dffe6aa61bbf351688d19313973adba29b80f95c8ff",
+    "calcs/out/01_mirrors.json": "9f873cd1c788ea4ebd9446a53eec6a36004139553773ddd955747409e96ade27",
+    "calcs/out/02_engine.json": "6f354d1573a77c271de3de9cbc3600c7d3f811c2c2809f3e644572b4dfacebaa",
+    "calcs/out/03_cases.json": "23cd3be6e4b9c111f23c24cce0269e8ad6eaf39954ccda1af5de78ca0ff39ac4",
+    "calcs/out/04_planets.json": "556d66967fa158806df0c841430258ccb2686883f677e30e2c801aabd41100cc",
+    "calcs/out/05_logistics.json": "8868dc13dcb2b8a4996ceef479564a7173987a997acc239fdb530dbefc9b401e",
+    "calcs/out/06_energy.json": "bc2e72b719fdbc83b6b97bc1bf9323098b61829d174e4e0a16b6bbf53157d04e",
+    "calcs/out/07_build.json": "9a369a86adcc9df1e7d4c811063958cfb690a6c459baa88b10ec3710ff1e11dd",
+    "engine/alfven/out/results.json": "8f5590982181bfdbeba30fc0d04ece625dc9c995e7e40ef39da57f711bcdcb38",
+    "engine/atmos/out/pilot.json": "3084cd578d10528a315d37fb93203e8dc891ad2cb8f381236f13cc1d708a7552",
+    "engine/atmos/out/validation.json": "250397f0388e6f5d2ea3c3dd81e7ae8d6d7257ef8f83887a7870c631c7e861e4",
+    "engine/lift_em/out/engine_interface.json": "a738c02e8af237caddd7fb04c98f25e251e687daea214c52714ea77b87e927ba",
+    "engine/lift_em/out/results.json": "4c700a468b3d0df9a0d8ad1769eaafd4d7a80725b4135582873285c171efd5f3",
+    "engine/lift_laser/out/summary.json": "11b5e9c9a10df99621d96924f037ee3f510a6ecf9b3f5fcbffb2aee632b9a12f",
+    "engine/lift_laser/out/sweep.json": "b5a8d16512c8dfd7f97bc338bd5148bb9d464c3592c17f4a3090fee48710c492",
+    "engine/station/out/station_mass_budget.json": "0fab05aaca6233ed395062a70fa341899000798fd8e096a59ea7109ff7bd2998",
+    "engine/tug/out/ledger.json": "1b6d48e836066294e2c9ba7a1362891d6802217156883182c90bf63e4eae087c",
+    "params.yaml": "a54c954983ce719937dbefe6566028544330ad484c7c72587e50f16220a906fc",
+    "sim/hotspot_lift.py": "8185e0f97a425561f54ae7d43f7532b3dc43abdcf6c986ab631f931166a4b089",
+    "sim/light_delivery.py": "8fef76343e4449e020d5c95623a8740ef015d028f743cc3dd2f5f90e8a891ee3",
+    "sim/mirror_dynamics.py": "903dfb5d8eddf9c54018a1db39fbf0f2a07cf8524bf8ecfd13cea1127694ddcd",
+    "sim/mission_profile.py": "4fc435d0ef53a9bdedf382248af05cf9a606a7ecdf4d01fdc67ae9dee7205d36",
+    "sim/nbody.py": "27bf3d26596c3e6e4a57df4033ba0f5505496dac671e3ae8448db95840c2ebb1",
+    "sim/notes_traffic_lanes.md": "050b9f9e6944d4a1aa6eedc56409306b6b4e51e5f30718e4e28f65a95453e304",
+    "sim/out/statite_cap_v3.json": "e8a76fa22fe1d546b6ab0807905a82db436ea41aa061d3dd8b74b0da58a39fd5",
+    "sim/out/traffic_lanes.json": "35f88eeeb1cb6b960cacb56846e8706dfe707f0d9f377a129f8910fe9c97ecfc",
+    "sim/planets8.py": "1c1e44fedd958f500b1def813a48c4f3c145e9c6c0cd70766c6550d20352531b",
+    "sim/run_sim.py": "34580f01706a3262788fd42bad41ea19a9460f90be70854da78d552f81293136",
+    "sim/simcommon.py": "afb064573c47511f5def2a5dfb21c875be5fc18b509c9e2836c1780afe9d3c5e",
+    "sim/station_dynamics.py": "cbd3f873cc36808913d52c2d1ea4699a731268b40c20cc06c7775721d268512a",
+    "sim/station_fault.py": "d73920d0085c9a368308d576473b5d49630ba9dd776c6a4ae8cd647a736e5ae1",
+    "sim/statite_cap.py": "d1a918c935b4795c644b0f9011a6e13ac81899dba2ecfeb2dbc1d57ea100ecb0",
+    "sim/traffic_lanes.py": "925ec58fb090fe02742b783252383093d0b1ae23d629de3ef0674094303c0063",
+    "sim/v3_checks.py": "1a8bb51c36188bbd1482ad65520a2034fa01f2765b23dfd025831389058b4281",
+    "swarm/architecture/calcs/engine.py": "7c22e5d28a0c8ac5db01be1f0b134068e05a0dcff2bdebd64a534d48d751eff3",
+    "swarm/architecture/calcs/inputs.py": "32eeb9453115f48eb8bf9d62175e5a5ff17b002ebda9930cd9987795be5d4b51",
+    "swarm/architecture/calcs/photon_transport.py": "32e9f240371a9671969654ddbfa2fb63cb1208c8373e591ad5cff060be7095c5",
+    "swarm/architecture/calcs/power.py": "cabbfd101c786f8162788f2c9315ae2c27ec1a8450e93a201a7779ca3358608a",
+    "swarm/architecture/calcs/report.py": "d2cb17a58359c18b458ce09f82294787b4769f6e9a38b44afeb4d242cbcdb294",
+    "swarm/architecture/calcs/service.py": "3361d58035b5e1a38f7357cccfd4f7b3912a38d9ff2c83c32254211e759266a5",
+    "swarm/architecture/calcs/synthesis.py": "c32488dcb1e852c99d2e6ac48aaee35ec578cfdf27cd9c8d1771aa6ecef21924",
+    "swarm/architecture/calcs/traffic.py": "4f687f989e495fd37275a7d218c0f4234fe02dfad1179064762437ca2c7f91ee",
+    "swarm/architecture/notes/cad_spec.md": "6c06117f9b21bd603f0f4a7402471a739ec3660d1ba20015f5f7ae0205609c11",
+    "swarm/architecture/notes/design.md": "e0280cebcca4ec92e026ac2376d2bd48f824fae259bc0adf015bd9b39fd50c89",
+    "swarm/architecture/notes/iterations.md": "c9a307113e4f4a90912516af2bff6d1ce1b8b15cb6ea161cdb932fb32296fd8c",
+    "swarm/architecture/out/architecture.json": "94ca20affa8ca63e85b878f72b9a03d97f2dec0bffa73dc9fb707967b5f31a17",
+    "swarm/architecture/out/checks.json": "f51c30b39a416e8271736859959bd3cc6954a6080d22ac9d8ec13f325973c929",
+    "swarm/architecture/out/engine_interface.json": "f80ccf370b161d98b3148fb1d91a9a04f28726d17d37e684dc353b7302b58d2a",
+    "swarm/architecture/out/photon_transport.json": "646d78677000d958d62c8ec5784bd14f3892cc98622439e1e79b10bb48a3ab11",
+    "swarm/architecture/out/service_host.json": "7f124c5d75ea50863353974c1171817eb1b28c3d5984a3fb4333014bb27e5a63",
+    "swarm/architecture/out/traffic.json": "d84feaeb246eadde5e164bfee21b571cd84d35a179ac2b1ca4c7b25b4ed693b4",
+    "swarm/architecture/params.yaml": "eb2229ee1476ce42192f796171e4fcba3ee560ecb0bdc3a836e5e6a7263d3fd0",
+    "swarm/beaming/calcs/conversion.py": "fc2c666dc872fe34847e91bf83bfb2af482751dd66d3af0dc837246f032d469d",
+    "swarm/beaming/calcs/diagram.py": "b74fe6515d1c6a32f55bfb5f94f49263e7266b6914e0977f4a6e8c67cfaf7cbf",
+    "swarm/beaming/calcs/interface.py": "4a9be619e31a68514f703753355890a59e9d40cf08792dadcd20c206202bfbf1",
+    "swarm/beaming/calcs/network.py": "8508a1402935bc7f950d45a97c915974066661ec39d9ac011b47f8fa07772df5",
+    "swarm/beaming/calcs/physics.py": "1b6fb8023b7c10ab7caf0f1bc240fcd2c56ab74232fd87524a02a636ec9dfe80",
+    "swarm/beaming/calcs/review.py": "dc7ee23c17f1481f9fa9fe51ec79e0ea01fcf54dd7e9adb8a14cc08ab77a08d8",
+    "swarm/beaming/calcs/tables.py": "9da3d873055744fcd79f36afac45f2c400b997871f8b062865d0119ee5646f6c",
+    "swarm/beaming/notes/cad_spec.md": "a8f6058f94afaa92c5e849e1d6d1e7a5e4db0a8bc9d17222a8e087af24622a26",
+    "swarm/beaming/notes/design.md": "267fde88a4d27b52804877d28f0c69396dea3ff1567662b416b0fcea9a8f7511",
+    "swarm/beaming/notes/iterations.md": "56145295700980df79855c1089c8fc6bf800b7c19668b55e47c00be682375117",
+    "swarm/beaming/out/beaming.json": "e86b535aef76ff16855c5793618f2f8b2c8829f749ecc868106f2c8592c93d08",
+    "swarm/beaming/out/transmitter_spec.json": "db512e8176641fbb9a2b28d574eae2c6cc5ed05c9f098b87507d6dfc157fe2b1",
+    "swarm/beaming/params.yaml": "c492ef6ee2abb3fd437a7a6b3ca4707c8e8cfb338b887a1e0b9ce8cd8fd0eff4",
+    "swarm/calcs/swarm_common.py": "2c693ede4e2639a4f2df1fc288022410f8dff737c0dc3d9e9ac80955ece5da3f",
+    "swarm/collector/calcs/element.py": "7dca422facc5cf7544a85165e1b3bff80ac029044c44929a9c99c988dacc3927",
+    "swarm/collector/calcs/inventory.py": "e33f206c6a0e2817e434c0a3f8d00befb82894b3ed88708983d0a7f63c9b3d42",
+    "swarm/collector/calcs/package_details.py": "c0054ae7141673bafa24528009b15bbf876153f51550a769cec48778d1c24da7",
+    "swarm/collector/calcs/reconcile.py": "235771c41fb641772662eae68b700a4364bdf65d9128345d47912d6a4a116563",
+    "swarm/collector/calcs/trades.py": "17cdc75586f2c9cd57fdd42a57c08441e6d33695cc08d06f5fbcfffce7213600",
+    "swarm/collector/calcs/verification.py": "0bc25f4108377e8b7aaae40efe645fe51fca3d51e09b52deb5ee6ea26f260ada",
+    "swarm/collector/notes/cad_spec.md": "1119a06ceb330c2d6c4faea056869e1054e08bcbdbc5d68e2312239320af2e67",
+    "swarm/collector/notes/design.md": "7af4f093997a5096bba55e74092bbfc6d20916eb36abcfe81a28da9a6485b56b",
+    "swarm/collector/notes/iterations.md": "f5a2a92f54aa87ac10879d1f0af4cf4130a49a05d895866c96929b912fd3b2bd",
+    "swarm/collector/out/assembly_details.json": "750709e1476fd927cfc303b072f0d0c000e52011005c5d74d2450fe7fba4901e",
+    "swarm/collector/out/conversion_trade.json": "017ac72100dc50867c7c5ff0b489021a19cb9fa53f0a4a837eb6b2004f2a101c",
+    "swarm/collector/out/element.json": "98718d49fea409486f62f6c46424bed259671707a0f5863b0f5ecccf40344be0",
+    "swarm/collector/out/orbit_trade.json": "48447ad5ad13c6522829025fa318b3b0a1996d95d9210e1f52a7935431ee6117",
+    "swarm/collector/out/peer_reconciliation.json": "a11f120bbd8da7c5d7e3997c88c55acd0e82d4697425761819c2b92cfd953dd1",
+    "swarm/collector/out/selection.json": "a64c88671e674fc1f606e5159b427ad1182249b84ef8355e85a46e5ef82476cd",
+    "swarm/collector/out/verification.json": "208649d2ecf3195231f9e845b33b459d4abafebcaf607ae98ab0fe162dee9d65",
+    "swarm/collector/params.yaml": "90fa37bf5ac37913779c68a5a166258c0b71573a77a99d78dd0bdf1298fc643b",
+    "swarm/logistics/calcs/model.py": "02b726ae87aad59e00f08161fda8a5a485f6aea29f0cb60169874c5b8e324700",
+    "swarm/logistics/calcs/parts.csv": "291da0d6e3d9047297cf717e271ead33a91756a030413b64351c2b0cab75f9bc",
+    "swarm/logistics/calcs/render_tables.py": "43d0734c7be5d8e3a6e059104c81ca047f7150badc44f293acf1cd98a4728cce",
+    "swarm/logistics/calcs/verification.py": "0ba2d837dbce71bddd6d480a0faade92340cc86019cf21729de49a05bbbb20a9",
+    "swarm/logistics/notes/cad_spec.md": "972e199ba5cd4090527617ea6643f98413c62fe4b2acafceba4529fb94468969",
+    "swarm/logistics/notes/design.md": "f0e8c6fa6b5421771c29c452ca2a66dfb6403aead8fe6695e46ae8ea160c736c",
+    "swarm/logistics/notes/iterations.md": "969f8b6005adeec3c86bf6000cc052ec25179c80af13a542e357f7bd6428de20",
+    "swarm/logistics/notes/sources.md": "dd6265925edf046ea505c10a72098b57fe5ed40ee926fd5134ac682e153a9cfd",
+    "swarm/logistics/out/logistics.json": "b48bb3bdcc6ebb5583f63f57ad8e0e26ef3fc6ba23359d2d3a700a3e25be4eb3",
+    "swarm/logistics/out/seed_manifest.json": "b56f9b6b0524e6bb3d75a08b40ea78267cbca343c5f18aa7aa01132cba498a6e",
+    "swarm/logistics/out/vehicle_bom.json": "f1881ec518b70d84169c696091fd9eb0338830f83b35920907ca33d90bf02fcf",
+    "swarm/logistics/params.yaml": "9709ab28d7274ab13db083bdb3299977a4e2e8f848209a8bd62ea011a26d34e1",
+    "swarm/mercury/calcs/first_pass.py": "7ef50d7ec59195922a1de21f02242b46870189716debd63e13bbec9244bfddb7",
+    "swarm/mercury/calcs/model.py": "660424838be5cb5382e252f9922bf965f91ee333aab6ac6d627a691b4fd58c73",
+    "swarm/mercury/calcs/parts.csv": "19b7957d479aca3d08477e030be0c536e8fc8c77badca3a4f4f2b5f8bf31f0b6",
+    "swarm/mercury/calcs/report.py": "9fcc9cdc56369f5c7ee4b24c5b656b855a130ad53c6624cce55c9ad7e1a0d930",
+    "swarm/mercury/calcs/site_checks.py": "a15fb7d88422222ce82c7dd3aa07b910e028b03073a2c7f10d967a08590c9c1a",
+    "swarm/mercury/notes/cad_spec.md": "e4d04d085599374f0b367d5b6d723518178476f5d89e55877b05c50d77fe3641",
+    "swarm/mercury/notes/design.md": "b5adcaa08a82a04fbf1b090b34b0de2a1462bc4301f9703f88158f377d79edf7",
+    "swarm/mercury/notes/iterations.md": "7bc41f6d6f9143ba9d8251968108eadf136afb8b9175121a47095525b4f6780a",
+    "swarm/mercury/out/first_pass.json": "d11e38652be3ec5704651e621cd907457ec1d6994ac18f686d06e0eeb2b54aea",
+    "swarm/mercury/out/mercury.json": "95355d4600505d59a7245ac4bf7631838e7bbe17f58d7391935dec23bef1fa82",
+    "swarm/mercury/out/parts.json": "e62babb3b55417647611827fd81b61b13f07a4123695ffdd169442146a609cb9",
+    "swarm/mercury/params.yaml": "47e9b591132819d5456842f19052f2d7c7dcdd4695da428ecf795d759fe0b39d",
+    "swarm/moon/calcs/dispatch.py": "ad804b1ecf4752216efee9f78f4c80399abc5ee1927b104a712fa87c2006c9b7",
+    "swarm/moon/calcs/draw.py": "3f3e9e7868dc2a6390d6879e238a1f2e8f65a6bfa69912c29275ef5c1985e353",
+    "swarm/moon/calcs/field.py": "05671fe466f39f8b71c8972b038aa21449bb45baffb8fa78b7e28f370887af15",
+    "swarm/moon/calcs/model.py": "e844b621311eaf653d97c38cd400e7ff7f636b0c2ca47642dab6e49847dac5ab",
+    "swarm/moon/calcs/parts.tsv": "475828f08428ab9d6a1623048b5c2ec4ce9e0f6df419e0564da6980a9767fbad",
+    "swarm/moon/notes/cad_spec.md": "c6763d64a5fb611f7ef236c41dddb553e60999f9af3b9724f0df04098a555d75",
+    "swarm/moon/notes/design.md": "678db3bf8da1276db021452e3ed9ec4b689a30ea5c9ef9a3776c93c8a6a56450",
+    "swarm/moon/notes/iterations.md": "194d69b51f9a68b69af2c0eaa7147a2d7177b7614c187573293e1a410ac34388",
+    "swarm/moon/notes/sources.md": "d464ce3544c9d3ddd0223004e4c6ca504679ec6d3147cf5cbc4a43e69d5fd889",
+    "swarm/moon/out/balances.json": "0e0022234c010b05622338fbaf38c93a93446cc69f18949bff97e9685be35d6c",
+    "swarm/moon/out/field.json": "5c7820a36ffec5761afdbac569233f5f6bbd62fdac1279aa79b1c65f9c6a8c31",
+    "swarm/moon/out/moon.json": "5b936d85c8b57915f32d18053de3d9ca697957f5a7dfbe3fc2e68a408b918f66",
+    "swarm/moon/out/parts.json": "6c8c107b7fc019e9889292f352a4d27a282ae1d43ef7889715f3942b975a2a10",
+    "swarm/moon/out/trades.json": "61615a1ee81299dd890942d5f5c13f3f0ab133cf7cef358ad7bed130b856e1dd",
+    "swarm/moon/params.yaml": "77ec5e1a93a1865261dc85f17fc440a20f543a581a558657ef61841bed261bf6",
+    "v3/out/lift_compare.json": "64b46f7c217cf7537e6593d6d20200227342735592b4bf958decb612aea0e950",
+    "v3_STATUS.md": "dd1bd420103f20e742497e422117f595b34f7d046e6612ebedc1e93b49c32ca0"
+  },
+  "counts": {
+    "bom": {
+      "PASS": 0,
+      "FAIL": 0,
+      "WARN": 3,
+      "KNOWN_LIMIT": 0
+    },
+    "collector": {
+      "PASS": 24,
+      "FAIL": 0,
+      "WARN": 4,
+      "KNOWN_LIMIT": 1
+    },
+    "beaming": {
+      "PASS": 25,
+      "FAIL": 3,
+      "WARN": 4,
+      "KNOWN_LIMIT": 1
+    },
+    "moon": {
+      "PASS": 18,
+      "FAIL": 0,
+      "WARN": 3,
+      "KNOWN_LIMIT": 2
+    },
+    "mercury": {
+      "PASS": 15,
+      "FAIL": 1,
+      "WARN": 2,
+      "KNOWN_LIMIT": 1
+    },
+    "logistics": {
+      "PASS": 15,
+      "FAIL": 0,
+      "WARN": 4,
+      "KNOWN_LIMIT": 3
+    },
+    "architecture": {
+      "PASS": 20,
+      "FAIL": 1,
+      "WARN": 4,
+      "KNOWN_LIMIT": 6
+    },
+    "cross-subsystem": {
+      "PASS": 4,
+      "FAIL": 0,
+      "WARN": 1,
+      "KNOWN_LIMIT": 1
+    }
+  },
+  "totals": {
+    "PASS": 121,
+    "FAIL": 5,
+    "WARN": 25,
+    "KNOWN_LIMIT": 15
+  },
+  "execution_errors": [],
+  "checks": [
+    {
+      "subsystem": "collector",
+      "check": "Parts, assemblies, materials and wet mass",
+      "status": "PASS",
+      "detail": "Count \u00d7 unit mass. Purchased packages enter once.",
+      "metrics": {
+        "comparisons": 121,
+        "mismatches": 0,
+        "worst": "wet material",
+        "published": 69774.1732272181,
+        "independent": 69774.17322721811,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Aperture and specific power",
+      "status": "PASS",
+      "detail": "Sun-normal aperture and wet flight mass.",
+      "metrics": {
+        "comparisons": 3,
+        "mismatches": 0,
+        "worst": "incident W",
+        "published": 15404781.183890628,
+        "independent": 15404781.183890626,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "end_of_life_balance energy",
+      "status": "PASS",
+      "detail": "Reflected light leaves the incident boundary. The absorbed ledger includes thermal IR, beam and exhaust.",
+      "metrics": {
+        "comparisons": 4,
+        "mismatches": 0,
+        "worst": "absorbed W",
+        "published": 8426415.307588171,
+        "independent": 8426415.307588173,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "end_of_life_balance conversion bounds",
+      "status": "PASS",
+      "detail": "All energy sinks nonnegative and each conversion has available input.",
+      "metrics": {
+        "solar_W": 15404781.183890626,
+        "electric_W": 1599947.8020273752,
+        "beam_W": 498792.4494857208
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "end_of_life_balance independent equilibria",
+      "status": "PASS",
+      "detail": "Two-face Stefan\u2013Boltzmann balance includes rear exchange, conduction, blocked area and unavailable panels.",
+      "metrics": {
+        "comparisons": 3,
+        "mismatches": 0,
+        "worst": "loaded PV K",
+        "published": 333.1861808102903,
+        "independent": 333.18618081029024,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "end_of_life_balance thermal limits",
+      "status": "PASS",
+      "detail": "Compare component temperatures with allocated limits.",
+      "metrics": {
+        "loaded_K": 333.18618081029024,
+        "open_K": 352.9311941405978,
+        "radiator_K": 281.9920938512113,
+        "limits_K": [
+          413,
+          455,
+          310
+        ]
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "beginning_of_life_balance energy",
+      "status": "PASS",
+      "detail": "Reflected light leaves the incident boundary. The absorbed ledger includes thermal IR, beam and exhaust.",
+      "metrics": {
+        "comparisons": 4,
+        "mismatches": 0,
+        "worst": "absorbed W",
+        "published": 8426415.307588171,
+        "independent": 8426415.30758818,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "beginning_of_life_balance conversion bounds",
+      "status": "PASS",
+      "detail": "All energy sinks nonnegative and each conversion has available input.",
+      "metrics": {
+        "solar_W": 15404781.183890626,
+        "electric_W": 2129762.9260413484,
+        "beam_W": 673431.4423656359
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "beginning_of_life_balance independent equilibria",
+      "status": "PASS",
+      "detail": "Two-face Stefan\u2013Boltzmann balance includes rear exchange, conduction, blocked area and unavailable panels.",
+      "metrics": {
+        "comparisons": 3,
+        "mismatches": 0,
+        "worst": "loaded PV K",
+        "published": 325.86312847638965,
+        "independent": 325.8631284763895,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "beginning_of_life_balance thermal limits",
+      "status": "PASS",
+      "detail": "Compare component temperatures with allocated limits.",
+      "metrics": {
+        "loaded_K": 325.8631284763895,
+        "open_K": 352.9311941405978,
+        "radiator_K": 289.8612171316122,
+        "limits_K": [
+          413,
+          455,
+          310
+        ]
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Radiation pressure and orbit",
+      "status": "PASS",
+      "detail": "Opaque sun-normal deck with specular reflection. Static support requires beta = 1.",
+      "metrics": {
+        "comparisons": 2,
+        "mismatches": 0,
+        "worst": "beta",
+        "published": 0.0001594412326689057,
+        "independent": 0.0001594412326689057,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Electronics cold-plate screening",
+      "status": "PASS",
+      "detail": "Conduction from electronics to radiating panel. Contact drop 2 K and package resistance 0.0009 K/W are collector assumptions.",
+      "metrics": {
+        "plate_K": 291.0685470040123,
+        "plate_limit_K": 320,
+        "baseline_junction_K": 307.74246602967787
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Electronics junction qualification",
+      "status": "KNOWN_LIMIT",
+      "detail": "A component-specific junction limit and measured package resistance are required for qualification.",
+      "metrics": {
+        "baseline_junction_K": 307.74246602967787
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "collector/out/verification.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Century station-keeping screen",
+      "status": "PASS",
+      "detail": "IAS15 with Mercury, Venus, Earth\u2013Moon barycentre, Jupiter, radiation pressure and PR drag. Free drift is a distance. On a separate circular reference, integrate the vector cancellation acceleration each year. Fixed wet mass, continuous sunlight, no feedback transients or propellant depletion. The 100-year trajectory spans multiple hardware lives.",
+      "metrics": {
+        "years": 100,
+        "samples": 18001,
+        "inclination_deg": 8,
+        "beta": 0.00015944123266890573,
+        "radius_AU": 0.94,
+        "max_free_radial_m": 236071394.48986033,
+        "max_free_slot_separation_m": 53547912181.91704,
+        "final_free_radial_m": 114948612.14336352,
+        "mean_ideal_dv_m_s_yr": 4.948370493819635,
+        "peak_ideal_dv_m_s_yr": 29.92053272428967,
+        "worst_year_ending": 14,
+        "quadrature_change_m_s_yr": 0.0007661467612956052,
+        "annual_dv_m_s": [
+          3.583704134366312,
+          2.1684111198060743,
+          22.011043112822325,
+          8.821492200484442,
+          3.217722221900285,
+          1.7630462535644222,
+          2.787663836141174,
+          2.051869254079861,
+          2.6578350312028745,
+          2.2642120324972046,
+          3.1758082874353946,
+          2.2832305623250675,
+          8.387467636588376,
+          29.92053272428967,
+          3.7698832807766505,
+          1.798361862658313,
+          3.1046644953319973,
+          2.124842942559933,
+          2.49888723167958,
+          2.408959018634557,
+          2.184863133047113,
+          2.8686957036500393,
+          3.0719289703651294,
+          15.834232920796161,
+          2.8992768787952756,
+          3.6129413244472963,
+          1.8729869546438873,
+          3.1241119331551785,
+          1.9078821710110039,
+          2.739918701975788,
+          1.9463470632639865,
+          2.852479106717654,
+          2.340589379337417,
+          26.65013538825923,
+          5.999822555883187,
+          2.8166961357358495,
+          3.5687045266712105,
+          2.059469825476645,
+          3.191645078126823,
+          1.8741328841293075,
+          2.6263168698878774,
+          1.8120044372509148,
+          2.9550323329744117,
+          11.608064885721994,
+          19.862645532991078,
+          2.450372693154854,
+          3.334714735693559,
+          2.3271113016062266,
+          3.6233066868525254,
+          2.023841431792115,
+          3.3113212212355405,
+          2.0751139375342005,
+          2.716783534064988,
+          4.321748630815289,
+          19.640279800796293,
+          3.1972566857863947,
+          2.2238392170479044,
+          3.1049409036828814,
+          2.4610507652213114,
+          3.524992363821851,
+          2.2236818987480085,
+          3.28552017187441,
+          1.7784188585948542,
+          3.4240697555248962,
+          18.368802102888196,
+          4.24456207130412,
+          1.7933251282505491,
+          2.5727891643976517,
+          2.452545392750819,
+          2.8390084455245974,
+          3.444480549263979,
+          2.6584997886964987,
+          3.6703270106698573,
+          1.9593702679868206,
+          19.1352489467536,
+          10.26848118377405,
+          3.0854151117056485,
+          1.7559797859715238,
+          2.6571304201943073,
+          2.143246984202441,
+          2.886659375200629,
+          2.368401128705912,
+          3.532383325576445,
+          2.3220551199691517,
+          7.523377687405167,
+          28.66647711531415,
+          3.284659811883773,
+          2.029553613921823,
+          2.3891824812407316,
+          2.3337882606004867,
+          2.062063895726605,
+          2.781676825279698,
+          2.2473713955505605,
+          3.5503254235185,
+          3.1080421449289113,
+          15.338718439172077,
+          3.02361999363183,
+          3.492369372306401,
+          1.8242284274250942,
+          2.893956662963701
+        ],
+        "budget_m_s_yr": 400,
+        "element_lifetime_yr": 5
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/params.yaml",
+        "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+        "https://ssd.jpl.nasa.gov/astro_par.html",
+        "https://reboundx.readthedocs.io/en/latest/effects.html#radiation-forces"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "Mode and distance sweep",
+      "status": "PASS",
+      "detail": "Integrated Airy disk with core, offset and broadening allowances. Goubau parameter \u03c4 = \u221a(At Ar)/(\u03bbL) for circular apertures.",
+      "metrics": {
+        "comparisons": 109,
+        "mismatches": 0,
+        "worst": "IR_selected 0.3 guarded",
+        "published": 254529.6158665482,
+        "independent": 254529.61586654757,
+        "examples": []
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "compute optical_space operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 299.5948778106625,
+        "assumed_cap_W_m2": 300,
+        "hot_K": 270.0,
+        "limit_K": 320
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "compute link budget",
+      "status": "PASS",
+      "detail": "Transmit, capture, conversion, standby and each relay are applied in sequence.",
+      "metrics": {
+        "comparisons": 10,
+        "mismatches": 0,
+        "worst": "optical receiver diameter m",
+        "published": 16.96864105776988,
+        "independent": 16.96864105776984,
+        "examples": []
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "station_demo optical_space operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 5.752649663025183,
+        "assumed_cap_W_m2": 300,
+        "hot_K": 204.5489752737209,
+        "limit_K": 320
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "station_demo rf_space operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 298.82572107331146,
+        "assumed_cap_W_m2": 300,
+        "hot_K": 270.0,
+        "limit_K": 320
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "station_demo link budget",
+      "status": "PASS",
+      "detail": "Transmit, capture, conversion, standby and each relay are applied in sequence.",
+      "metrics": {
+        "comparisons": 17,
+        "mismatches": 0,
+        "worst": "efficiency",
+        "published": 3.4420436971660766e-05,
+        "independent": 3.4420436971665055e-05,
+        "examples": []
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "mercury optical_space operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 5.757871713724377,
+        "assumed_cap_W_m2": 300,
+        "hot_K": 204.5683523509967,
+        "limit_K": 320
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "mercury rf_mercury operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 45.36928414595066,
+        "assumed_cap_W_m2": 270,
+        "hot_K": 268.8219965649796,
+        "limit_K": 340
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "mercury link budget",
+      "status": "PASS",
+      "detail": "Transmit, capture, conversion, standby and each relay are applied in sequence.",
+      "metrics": {
+        "comparisons": 17,
+        "mismatches": 0,
+        "worst": "efficiency",
+        "published": 4.1126876219359086e-05,
+        "independent": 4.112687621936042e-05,
+        "examples": []
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "moon optical_space operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 5.745483008474823,
+        "assumed_cap_W_m2": 300,
+        "hot_K": 204.52237293561592,
+        "limit_K": 320
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "moon rf_moon operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 12.931293771535067,
+        "assumed_cap_W_m2": 300,
+        "hot_K": 212.67219576336782,
+        "limit_K": 330
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "moon link budget",
+      "status": "PASS",
+      "detail": "Transmit, capture, conversion, standby and each relay are applied in sequence.",
+      "metrics": {
+        "comparisons": 17,
+        "mismatches": 0,
+        "worst": "efficiency",
+        "published": 3.903993535734984e-06,
+        "independent": 3.9039935357346335e-06,
+        "examples": []
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "earth optical_space operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 5.763214257958343,
+        "assumed_cap_W_m2": 300,
+        "hot_K": 204.5881704603738,
+        "limit_K": 320
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "earth rf_earth operating envelope",
+      "status": "PASS",
+      "detail": "Calculated peak and hot skin compared with the receiver's design limits.",
+      "metrics": {
+        "peak_W_m2": 0.3958126725888047,
+        "assumed_cap_W_m2": 1.7,
+        "hot_K": 306.26420569345817,
+        "limit_K": 325
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "earth link budget",
+      "status": "PASS",
+      "detail": "Transmit, capture, conversion, standby and each relay are applied in sequence.",
+      "metrics": {
+        "comparisons": 17,
+        "mismatches": 0,
+        "worst": "efficiency",
+        "published": 9.530997886121394e-06,
+        "independent": 9.530997886124034e-06,
+        "examples": []
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "beaming/out/transmitter_spec.json",
+        "https://ntrs.nasa.gov/api/citations/20090012238/downloads/20090012238.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "Earth public exposure reference",
+      "status": "PASS",
+      "detail": "2.45 GHz public MPE, assuming continuous exposure to modeled peak. Single-link face screen.",
+      "metrics": {
+        "receiver_peak_W_m2": 0.3958126725888085,
+        "US_public_MPE_W_m2": 10.0,
+        "project_peak_W_m2": 2
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-1/subpart-I/section-1.1310"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "Earth service qualification",
+      "status": "KNOWN_LIMIT",
+      "detail": "Exposure outside the receiving site, coincident beams, transient faults, aircraft and aggregate background lack a validated spatial/time exposure map.",
+      "metrics": {
+        "firm_Earth_W": 0
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/params.yaml",
+        "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-1/subpart-I/section-1.1310"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "Coronal research aperture",
+      "status": "PASS",
+      "detail": "200 MHz conditional solar research case on the finite source-to-shell distance.",
+      "metrics": {
+        "comparisons": 37,
+        "mismatches": 0,
+        "worst": "0.688 AU 20000000.0 m guarded_tx_m",
+        "published": 40811.578946587215,
+        "independent": 40811.57894658711,
+        "examples": []
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "../params.yaml",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Oxide reduction electricity",
+      "status": "PASS",
+      "detail": "1900 K standard-state pure-oxide decomposition benchmark on reduced metal only. Actual melt activities, fugacities and product alloy require assay.",
+      "metrics": {
+        "kg_feed_per_h": 12,
+        "grid_kWh_per_kg_feed": 2.552798927721699,
+        "reference_kWh_per_kg_feed": 0.45614236117220314
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "https://janaf.nist.gov/tables/O-039.html",
+        "https://janaf.nist.gov/tables/Al-101.html",
+        "https://janaf.nist.gov/tables/O-045.html",
+        "https://janaf.nist.gov/tables/Fe-020.html"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "warm rejection area",
+      "status": "PASS",
+      "detail": "One emitting face with blocked sky included.",
+      "metrics": {
+        "required_m2": 133.40185884688432,
+        "installed_m2": 180
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "cold rejection area",
+      "status": "PASS",
+      "detail": "One emitting face with blocked sky included.",
+      "metrics": {
+        "required_m2": 178.00110751026966,
+        "installed_m2": 260
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Seed, heat and bulk freight energy",
+      "status": "PASS",
+      "detail": "Fresh sums on matching seed and cargo boundaries.",
+      "metrics": {
+        "comparisons": 5,
+        "mismatches": 0,
+        "worst": "warm capacity kW",
+        "published": 137.65794236734104,
+        "independent": 137.657942367341,
+        "examples": []
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Phase 0 export rate",
+      "status": "PASS",
+      "detail": "Compare dispatched mass with available stock and off-base service.",
+      "metrics": {
+        "dispatch_kg_yr": 0.0,
+        "capacity_kg_yr": 120000,
+        "plant_kg": 100000,
+        "mined_kg_yr": 0.0
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Phase 1 export rate",
+      "status": "PASS",
+      "detail": "Compare dispatched mass with available stock and off-base service.",
+      "metrics": {
+        "dispatch_kg_yr": 0.0,
+        "capacity_kg_yr": 120000,
+        "plant_kg": 100000,
+        "mined_kg_yr": 63486.46588235294
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Phase 3 export rate",
+      "status": "PASS",
+      "detail": "Compare dispatched mass with available stock and off-base service.",
+      "metrics": {
+        "dispatch_kg_yr": 0.0,
+        "capacity_kg_yr": 120000,
+        "plant_kg": 100000,
+        "mined_kg_yr": 126972.93176470588
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Phase 8 export rate",
+      "status": "PASS",
+      "detail": "Compare dispatched mass with available stock and off-base service.",
+      "metrics": {
+        "dispatch_kg_yr": 90551.50157219179,
+        "capacity_kg_yr": 120000,
+        "plant_kg": 300000,
+        "mined_kg_yr": 380918.79529411765
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Phase 15 export rate",
+      "status": "PASS",
+      "detail": "Compare dispatched mass with available stock and off-base service.",
+      "metrics": {
+        "dispatch_kg_yr": 120000.0,
+        "capacity_kg_yr": 120000,
+        "plant_kg": 800000,
+        "mined_kg_yr": 1015783.454117647
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Plant production per installed block",
+      "status": "PASS",
+      "detail": "Compare annual mined mass with per-hour feed, active hours and signed phase utilization.",
+      "metrics": {
+        "comparisons": 5,
+        "mismatches": 0,
+        "worst": "[0, 1]",
+        "published": 0.0,
+        "independent": 0.0,
+        "examples": []
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Lunar replication",
+      "status": "KNOWN_LIMIT",
+      "detail": "Expansion installs imported equipment by phase. A closed replication doubling time is unavailable.",
+      "metrics": {
+        "blocks": [
+          1,
+          1,
+          1,
+          3,
+          8
+        ],
+        "local_new_factory_mass_fraction": 0.1392
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Lunar driver length, coil duty and launch cadence",
+      "status": "KNOWN_LIMIT",
+      "detail": "Off-base freight allowance omits payload acceleration, barrel length, shot timing and coil power trace. Annual energy constrains average grid power only.",
+      "metrics": {
+        "qualified_kg_yr": 0,
+        "mean_grid_kW": 21.023827491999974
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/out/balances.json",
+        "moon/params.yaml",
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Si recovery energy",
+      "status": "PASS",
+      "detail": "Allocated extraction and purification energy versus 1900 K standard-state oxide to pure metal benchmark.",
+      "metrics": {
+        "allocated_MJ_kg": 180,
+        "reference_MJ_kg": 20.301869325262594
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "https://janaf.nist.gov/tables/O-039.html",
+        "https://janaf.nist.gov/tables/Al-101.html",
+        "https://janaf.nist.gov/tables/O-045.html",
+        "https://janaf.nist.gov/tables/Fe-020.html"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Al recovery energy",
+      "status": "PASS",
+      "detail": "Allocated extraction and purification energy versus 1900 K standard-state oxide to pure metal benchmark.",
+      "metrics": {
+        "allocated_MJ_kg": 95,
+        "reference_MJ_kg": 19.761804165740124
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "https://janaf.nist.gov/tables/O-039.html",
+        "https://janaf.nist.gov/tables/Al-101.html",
+        "https://janaf.nist.gov/tables/O-045.html",
+        "https://janaf.nist.gov/tables/Fe-020.html"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Ti recovery energy",
+      "status": "PASS",
+      "detail": "Allocated extraction and purification energy versus 1900 K standard-state oxide to pure metal benchmark.",
+      "metrics": {
+        "allocated_MJ_kg": 160,
+        "reference_MJ_kg": 12.60762111684459
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "https://janaf.nist.gov/tables/O-039.html",
+        "https://janaf.nist.gov/tables/Al-101.html",
+        "https://janaf.nist.gov/tables/O-045.html",
+        "https://janaf.nist.gov/tables/Fe-020.html"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Fe recovery energy",
+      "status": "PASS",
+      "detail": "Allocated extraction and purification energy versus 1900 K standard-state oxide to pure metal benchmark.",
+      "metrics": {
+        "allocated_MJ_kg": 25,
+        "reference_MJ_kg": 2.7546065001343
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "https://janaf.nist.gov/tables/O-039.html",
+        "https://janaf.nist.gov/tables/Al-101.html",
+        "https://janaf.nist.gov/tables/O-045.html",
+        "https://janaf.nist.gov/tables/Fe-020.html"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "plant_recipe_per_kg scarce materials",
+      "status": "PASS",
+      "detail": "Same common ore stream supplies all species. Whole imported units and bought marginal metals stay in the import ledger.",
+      "metrics": {
+        "limiting": "Al",
+        "ore_kg_per_product_kg": 11.564839487179485,
+        "import_kg_per_product_kg": 0.135858,
+        "gallium_import_kg_per_product_kg": 0
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "mercury/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "collector_and_transfer_recipe_per_kg_installed_before_losses scarce materials",
+      "status": "PASS",
+      "detail": "Same common ore stream supplies all species. Whole imported units and bought marginal metals stay in the import ledger.",
+      "metrics": {
+        "limiting": "Al",
+        "ore_kg_per_product_kg": 27.92688500399356,
+        "import_kg_per_product_kg": 2.576585195875371,
+        "gallium_import_kg_per_product_kg": 0.0015226281723185928
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "mercury/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Common feed requirement",
+      "status": "PASS",
+      "detail": "Maximum species-limited ore requirement.",
+      "metrics": {
+        "comparisons": 2,
+        "mismatches": 0,
+        "worst": "plant_recipe_per_kg",
+        "published": 11.564839487179485,
+        "independent": 11.564839487179485,
+        "examples": []
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "mercury/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Plant capacity, doubling and capture history",
+      "status": "PASS",
+      "detail": "Parts, radiating area, monthly commissioning versus annual factory stock and active orbital elements.",
+      "metrics": {
+        "comparisons": 1824,
+        "mismatches": 0,
+        "worst": "plant_recipe_per_kg ore kg",
+        "published": 11.564839487179485,
+        "independent": 11.564839487179485,
+        "examples": []
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "mercury/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Mercury mass fractions",
+      "status": "PASS",
+      "detail": "Ideal nonoverlap first fill. Ore includes acceptance losses.",
+      "metrics": {
+        "comparisons": 15,
+        "mismatches": 0,
+        "worst": "ore fraction",
+        "published": 15.279307719817036,
+        "independent": 15.279307719817032,
+        "examples": []
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "mercury/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Freight energy and cadence",
+      "status": "PASS",
+      "detail": "Gross moving mass uses \u00bdmv\u00b2/\u03b7. Port occupancy uses gross freight per kit.",
+      "metrics": {
+        "comparisons": 2,
+        "mismatches": 0,
+        "worst": "MWh",
+        "published": 614.4649746176801,
+        "independent": 614.4649746176801,
+        "examples": []
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "logistics/out/logistics.json",
+        "logistics/params.yaml"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Mercury driver length and coil power",
+      "status": "KNOWN_LIMIT",
+      "detail": "The customer port specifies aggregate energy and annual tonnage. Acceleration profile, accelerator length, peak coil power and shot cadence lack a port design.",
+      "metrics": {
+        "qualified_kg_yr": 0,
+        "average_kW_at_port_capacity": 24.218905186097142
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "logistics/out/logistics.json",
+        "logistics/params.yaml"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "surface Starship refills",
+      "status": "PASS",
+      "detail": "Round up individual tanker deliveries after offload and depot losses.",
+      "metrics": {
+        "required_prop_t": 957.6440506824194,
+        "tankers": 14,
+        "published": 14
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "logistics/params.yaml",
+        "logistics/out/vehicle_bom.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "staging_orbit Starship refills",
+      "status": "PASS",
+      "detail": "Round up individual tanker deliveries after offload and depot losses.",
+      "metrics": {
+        "required_prop_t": 417.89651276631116,
+        "tankers": 6,
+        "published": 6
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "logistics/params.yaml",
+        "logistics/out/vehicle_bom.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "crew Starship refills",
+      "status": "PASS",
+      "detail": "Round up individual tanker deliveries after offload and depot losses.",
+      "metrics": {
+        "required_prop_t": 1551.7295656612516,
+        "tankers": 22,
+        "published": 22
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "logistics/params.yaml",
+        "logistics/out/vehicle_bom.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "inclined transfer hardware",
+      "status": "KNOWN_LIMIT",
+      "detail": "Producer reports infeasible sizing for this alternative.",
+      "metrics": {
+        "dv_km_s": 61.85104975751428
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "logistics/params.yaml",
+        "logistics/out/vehicle_bom.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Leg propellant and velocity ledgers",
+      "status": "PASS",
+      "detail": "Tsiolkovsky with reconstructed final masses and each stage's exhaust velocity. Orbital trim O\u2082 uses the model's 0.60 km/s assumption.",
+      "metrics": {
+        "comparisons": 16,
+        "mismatches": 0,
+        "worst": "lunar ascent",
+        "published": 12.38977620208536,
+        "independent": 12.38977620208536,
+        "examples": []
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "logistics/params.yaml",
+        "logistics/out/vehicle_bom.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Hohmann transfer comparisons",
+      "status": "PASS",
+      "detail": "Vis-viva at each endpoint and half-period of the transfer ellipse.",
+      "metrics": {
+        "comparisons": 6,
+        "mismatches": 0,
+        "worst": "Mercury\u2013ring arrival km/s",
+        "published": 7.256504619485687,
+        "independent": 7.256504619485684,
+        "examples": []
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "logistics/params.yaml",
+        "https://science.nasa.gov/mission/messenger/"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Gravity-assist itinerary",
+      "status": "KNOWN_LIMIT",
+      "detail": "MESSENGER took about 6.6 years from launch to Mercury orbit. The booked duration exceeds the thrust duty calculation. A dated flyby sequence and arrival state would qualify this trajectory.",
+      "metrics": {
+        "booked_yr": 10,
+        "thrust_at_duty_yr": 3.7609234580200206
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "logistics/params.yaml",
+        "https://science.nasa.gov/mission/messenger/"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "optimistic phase chronology",
+      "status": "PASS",
+      "detail": "Half-open phases contiguous and positive.",
+      "metrics": {
+        "intervals": [
+          [
+            2026,
+            2030
+          ],
+          [
+            2030,
+            2035
+          ],
+          [
+            2035,
+            2043
+          ],
+          [
+            2043,
+            2056
+          ],
+          [
+            2056,
+            2075
+          ],
+          [
+            2075,
+            2085
+          ]
+        ]
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "mercury/out/mercury.json",
+        "moon/out/moon.json",
+        "collector/out/element.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "central phase chronology",
+      "status": "PASS",
+      "detail": "Half-open phases contiguous and positive.",
+      "metrics": {
+        "intervals": [
+          [
+            2026,
+            2033
+          ],
+          [
+            2033,
+            2040
+          ],
+          [
+            2040,
+            2052
+          ],
+          [
+            2052,
+            2070
+          ],
+          [
+            2070,
+            2100
+          ],
+          [
+            2100,
+            2110
+          ]
+        ]
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "mercury/out/mercury.json",
+        "moon/out/moon.json",
+        "collector/out/element.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "pessimistic phase chronology",
+      "status": "PASS",
+      "detail": "Half-open phases contiguous and positive.",
+      "metrics": {
+        "intervals": [
+          [
+            2026,
+            2040
+          ],
+          [
+            2040,
+            2055
+          ],
+          [
+            2055,
+            2075
+          ],
+          [
+            2075,
+            2105
+          ],
+          [
+            2105,
+            2160
+          ],
+          [
+            2160,
+            2175
+          ]
+        ]
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "mercury/out/mercury.json",
+        "moon/out/moon.json",
+        "collector/out/element.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Commissioned fleet chronology",
+      "status": "PASS",
+      "detail": "Arrival cohort still within its service life.",
+      "metrics": {
+        "comparisons": 84,
+        "mismatches": 0,
+        "worst": "2026",
+        "published": 0,
+        "independent": 0,
+        "examples": []
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "mercury/out/mercury.json",
+        "moon/out/moon.json",
+        "collector/out/element.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Industrial and port chronology",
+      "status": "PASS",
+      "detail": "Cumulative releases bounded by Mercury production, port handling and powered cruise precede each arrival.",
+      "metrics": {
+        "attempted": 1,
+        "dated_arrivals": {
+          "2115": 1
+        },
+        "seed_t": 100,
+        "last_funded_year": 2109
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "mercury/out/mercury.json",
+        "moon/out/moon.json",
+        "collector/out/element.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Surface seeds and growth imports",
+      "status": "PASS",
+      "detail": "Compare dated industrial campaign with producer mass requirements.",
+      "metrics": {
+        "comparisons": 2,
+        "mismatches": 0,
+        "worst": "lunar kg",
+        "published": 100000.0,
+        "independent": 100000,
+        "examples": []
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "mercury/out/mercury.json",
+        "moon/out/moon.json",
+        "collector/out/element.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "cap_compatible_layout ring geometry",
+      "status": "PASS",
+      "detail": "Integrated independent area/(4\u03c0r\u00b2) over rings, then Poisson coverage within the occupied sky.",
+      "metrics": {
+        "comparisons": 6,
+        "mismatches": 0,
+        "worst": "slots",
+        "published": 3.7122277863547923e+17,
+        "independent": 3.712227786354791e+17,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/params.yaml",
+        "architecture/out/traffic.json",
+        "architecture/out/photon_transport.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "standalone_expansion ring geometry",
+      "status": "PASS",
+      "detail": "Integrated independent area/(4\u03c0r\u00b2) over rings, then Poisson coverage within the occupied sky.",
+      "metrics": {
+        "comparisons": 10,
+        "mismatches": 0,
+        "worst": "rings",
+        "published": 52359254,
+        "independent": 52359254,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/params.yaml",
+        "architecture/out/traffic.json",
+        "architecture/out/photon_transport.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "two_band_current_geometry ring geometry",
+      "status": "PASS",
+      "detail": "Integrated independent area/(4\u03c0r\u00b2) over rings, then Poisson coverage within the occupied sky.",
+      "metrics": {
+        "comparisons": 7,
+        "mismatches": 0,
+        "worst": "rings",
+        "published": 52359254,
+        "independent": 52359254,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/params.yaml",
+        "architecture/out/traffic.json",
+        "architecture/out/photon_transport.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Mixed debris encounters",
+      "status": "PASS",
+      "detail": "Number density \u00d7 cross section \u00d7 relative speed. Intact circular lanes have disjoint radial envelopes at nominal pitch.",
+      "metrics": {
+        "comparisons": 1,
+        "mismatches": 0,
+        "worst": "hits per fragment-year",
+        "published": 0.9137687424069412,
+        "independent": 0.913768742406941,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/params.yaml",
+        "architecture/out/traffic.json",
+        "architecture/out/photon_transport.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Adjacent-ring conjunctions",
+      "status": "KNOWN_LIMIT",
+      "detail": "Computed synodic azimuth laps per pair and rate of passing slot longitudes. An inclined-plane passage requires node and radial coincidence for a close approach. Dense-fleet collision frequency requires error and debris lifetime distributions.",
+      "metrics": {
+        "pair_laps_per_year": 2.7601391781935083e-09,
+        "slot_longitudes_passed_per_year": 11.415342293716437,
+        "radial_separation_m": 200.0,
+        "mixed_fragment_hits_per_year": 0.913768742406941
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/params.yaml",
+        "architecture/out/traffic.json",
+        "architecture/out/photon_transport.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Signed Shkadov interaction",
+      "status": "PASS",
+      "detail": "Recover the paired northward recoil increment using the v3 calibrated cap baseline.",
+      "metrics": {
+        "comparisons": 6,
+        "mismatches": 0,
+        "worst": "diffuse delta N",
+        "published": 2977237267857868.0,
+        "independent": 2977237267857856.0,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/out/photon_transport.json",
+        "../sim/out/statite_cap_v3.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Earth shade and axial bounds",
+      "status": "PASS",
+      "detail": "Restore unit direct irradiance and bound photon redirection momentum.",
+      "metrics": {
+        "comparisons": 3,
+        "mismatches": 0,
+        "worst": "shade",
+        "published": 0.2601574220592533,
+        "independent": 0.2601574220592533,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/out/photon_transport.json",
+        "../sim/out/statite_cap_v3.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Radiative thrust change sign",
+      "status": "PASS",
+      "detail": "Least favorable sampled optical case minus three sampling standard errors and the published beam momentum bound. Coherent propulsion recoil remains a separate uncertainty.",
+      "metrics": {
+        "reference_delta_N": 4254443372120597.5,
+        "sensitivity_lower_N": 2033698876282145.5,
+        "coherent_exhaust_N": 6.582522310764316e+17
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/out/photon_transport.json",
+        "../sim/out/statite_cap_v3.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "1e-12 RF demand",
+      "status": "PASS",
+      "detail": "Lift work divided by central incident-RF conversion.",
+      "metrics": {
+        "comparisons": 1,
+        "mismatches": 0,
+        "worst": "required W",
+        "published": 3.848478376438842e+24,
+        "independent": 3.8484783802699786e+24,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/out/architecture.json",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "1e-12 RF service",
+      "status": "KNOWN_LIMIT",
+      "detail": "Conditional installed capacity compared with the modeled escaping-flow demand.",
+      "metrics": {
+        "required_W": 3.8484783802699786e+24,
+        "installed_conditional_W": 5.371786376848413e+17,
+        "shortfall_factor": 7164243.15914039
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/out/architecture.json",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "1e-11 RF demand",
+      "status": "PASS",
+      "detail": "Lift work divided by central incident-RF conversion.",
+      "metrics": {
+        "comparisons": 1,
+        "mismatches": 0,
+        "worst": "required W",
+        "published": 3.8484770064029474e+25,
+        "independent": 3.8484770102340827e+25,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/out/architecture.json",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "1e-11 RF service",
+      "status": "KNOWN_LIMIT",
+      "detail": "Conditional installed capacity compared with the modeled escaping-flow demand.",
+      "metrics": {
+        "required_W": 3.8484770102340827e+25,
+        "installed_conditional_W": 5.371786376848413e+17,
+        "shortfall_factor": 71642406.08711539
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/out/architecture.json",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "4.5e-11 RF demand",
+      "status": "PASS",
+      "detail": "Lift work divided by central incident-RF conversion.",
+      "metrics": {
+        "comparisons": 1,
+        "mismatches": 0,
+        "worst": "required W",
+        "published": 1.7318145996022058e+26,
+        "independent": 1.7318146013262166e+26,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/out/architecture.json",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "4.5e-11 RF service",
+      "status": "KNOWN_LIMIT",
+      "detail": "Conditional installed capacity compared with the modeled escaping-flow demand.",
+      "metrics": {
+        "required_W": 1.7318146013262166e+26,
+        "installed_conditional_W": 5.371786376848413e+17,
+        "shortfall_factor": 322390817.47369474
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/out/architecture.json",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Station hotel service",
+      "status": "KNOWN_LIMIT",
+      "detail": "Full dedicated receiver capacity against assumed hotel load.",
+      "metrics": {
+        "required_W": 1e+19,
+        "conditional_capacity_W": 1.3429465942121032e+18,
+        "firm_W": 0
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/out/architecture.json",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Passive cap control power",
+      "status": "PASS",
+      "detail": "Local control power is separate from propulsive input.",
+      "metrics": {
+        "comparisons": 1,
+        "mismatches": 0,
+        "worst": "DC W",
+        "published": 4.077053871109869e+16,
+        "independent": 4.077053871109869e+16,
+        "examples": []
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/out/architecture.json",
+        "../v3/out/lift_compare.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "cross-subsystem",
+      "check": "Element flight interfaces",
+      "status": "PASS",
+      "detail": "Compare wet flight mass, like-for-like energy boundaries and per-material inventory.",
+      "metrics": {
+        "comparisons": 46,
+        "mismatches": 0,
+        "worst": "area_m2",
+        "published": 10000,
+        "independent": 10000,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "mercury/out/mercury.json",
+        "architecture/out/architecture.json",
+        "logistics/out/logistics.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "cross-subsystem",
+      "check": "Architecture material handoff",
+      "status": "KNOWN_LIMIT",
+      "detail": "Architecture references the collector ledger and publishes scalar mass and power. An independent material inventory for installed collector and service-host hardware is unavailable in its element record.",
+      "metrics": {
+        "collector_material_classes": 33,
+        "architecture_material_classes": 0
+      },
+      "sources": [
+        "collector/out/element.json",
+        "mercury/out/mercury.json",
+        "architecture/out/architecture.json",
+        "logistics/out/logistics.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "cross-subsystem",
+      "check": "optimistic native growth curve",
+      "status": "PASS",
+      "detail": "Same seed epoch, commissioning, retirement and coplanar transfer. Inclined contingencies have a different cost basis.",
+      "metrics": {
+        "comparisons": 1806,
+        "mismatches": 0,
+        "worst": "14 capture_fraction",
+        "published": 4.02423750885335e-20,
+        "independent": 4.024237508853351e-20,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "mercury/out/mercury.json",
+        "architecture/out/architecture.json",
+        "logistics/out/logistics.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "cross-subsystem",
+      "check": "central native growth curve",
+      "status": "PASS",
+      "detail": "Same seed epoch, commissioning, retirement and coplanar transfer. Inclined contingencies have a different cost basis.",
+      "metrics": {
+        "comparisons": 1806,
+        "mismatches": 0,
+        "worst": "32 capture_fraction",
+        "published": 4.02423750885335e-20,
+        "independent": 4.024237508853351e-20,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "mercury/out/mercury.json",
+        "architecture/out/architecture.json",
+        "logistics/out/logistics.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "cross-subsystem",
+      "check": "pessimistic native growth curve",
+      "status": "PASS",
+      "detail": "Same seed epoch, commissioning, retirement and coplanar transfer. Inclined contingencies have a different cost basis.",
+      "metrics": {
+        "comparisons": 1806,
+        "mismatches": 0,
+        "worst": "95 capture_fraction",
+        "published": 4.02423750885335e-20,
+        "independent": 4.024237508853351e-20,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/element.json",
+        "mercury/out/mercury.json",
+        "architecture/out/architecture.json",
+        "logistics/out/logistics.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "compute single optical core peak",
+      "status": "FAIL",
+      "detail": "At least one head carries the mean per-head power. Its unshaped broadened Airy core alone must fit the tile limit, even with all other footprints disjoint.",
+      "metrics": {
+        "core_peak_W_m2": 434.03456680817993,
+        "assumed_limit_W_m2": 300
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": "Validate the physical illumination pattern and local heat rejection at the priced operating point, then update the service rating."
+    },
+    {
+      "subsystem": "beaming",
+      "check": "station_demo single optical core peak",
+      "status": "PASS",
+      "detail": "At least one head carries the mean per-head power. Its unshaped broadened Airy core alone must fit the tile limit, even with all other footprints disjoint.",
+      "metrics": {
+        "core_peak_W_m2": 4.164360140734973e-06,
+        "assumed_limit_W_m2": 300
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "station_demo RF core peak",
+      "status": "FAIL",
+      "detail": "Independent center irradiance of the published focused core. A larger receiver face reduces its face-average irradiance while the central spot retains its peak.",
+      "metrics": {
+        "core_peak_W_m2": 3229.057374390389,
+        "assumed_limit_W_m2": 300
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": "Re-evaluate the receiver rating using the spatial illumination and tile temperature under the actual profile."
+    },
+    {
+      "subsystem": "beaming",
+      "check": "mercury single optical core peak",
+      "status": "PASS",
+      "detail": "At least one head carries the mean per-head power. Its unshaped broadened Airy core alone must fit the tile limit, even with all other footprints disjoint.",
+      "metrics": {
+        "core_peak_W_m2": 2.470351624095911e-06,
+        "assumed_limit_W_m2": 300
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "mercury RF core peak",
+      "status": "PASS",
+      "detail": "Independent center irradiance of the published focused core. A larger receiver face reduces its face-average irradiance while the central spot retains its peak.",
+      "metrics": {
+        "core_peak_W_m2": 33.50360828768701,
+        "assumed_limit_W_m2": 270
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "moon single optical core peak",
+      "status": "PASS",
+      "detail": "At least one head carries the mean per-head power. Its unshaped broadened Airy core alone must fit the tile limit, even with all other footprints disjoint.",
+      "metrics": {
+        "core_peak_W_m2": 1.1552218759137108e-06,
+        "assumed_limit_W_m2": 300
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "moon RF core peak",
+      "status": "PASS",
+      "detail": "Independent center irradiance of the published focused core. A larger receiver face reduces its face-average irradiance while the central spot retains its peak.",
+      "metrics": {
+        "core_peak_W_m2": 9.549302117724325,
+        "assumed_limit_W_m2": 300
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "earth single optical core peak",
+      "status": "PASS",
+      "detail": "At least one head carries the mean per-head power. Its unshaped broadened Airy core alone must fit the tile limit, even with all other footprints disjoint.",
+      "metrics": {
+        "core_peak_W_m2": 1.1552220090738385e-06,
+        "assumed_limit_W_m2": 300
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "earth RF core peak",
+      "status": "PASS",
+      "detail": "Independent center irradiance of the published focused core. A larger receiver face reduces its face-average irradiance while the central spot retains its peak.",
+      "metrics": {
+        "core_peak_W_m2": 0.292059219532702,
+        "assumed_limit_W_m2": 1.7
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/out/transmitter_spec.json",
+        "beaming/params.yaml",
+        "beaming/calcs/physics.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "Lunar user peak demand",
+      "status": "FAIL",
+      "detail": "The power-service interface uses installed PV generation as the user load. The demand ledger separately includes processing, hotel and recharge.",
+      "metrics": {
+        "comparisons": 1,
+        "mismatches": 1,
+        "worst": "one-block peak W",
+        "published": 408349.93962257274,
+        "independent": 227549.79902111256,
+        "examples": [
+          [
+            "one-block peak W",
+            408349.93962257274,
+            227549.79902111256
+          ]
+        ]
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "moon/out/moon.json"
+      ],
+      "suggested_fix": "Use the lunar operating-demand and phase fields, and label any deliberate generation-replacement scenario."
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Lunar user peak demand",
+      "status": "FAIL",
+      "detail": "The power-service interface uses installed PV generation as the user load. The demand ledger separately includes processing, hotel and recharge.",
+      "metrics": {
+        "comparisons": 1,
+        "mismatches": 1,
+        "worst": "one-block peak W",
+        "published": 408349.93962257274,
+        "independent": 227549.79902111256,
+        "examples": [
+          [
+            "one-block peak W",
+            408349.93962257274,
+            227549.79902111256
+          ]
+        ]
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "moon/out/moon.json"
+      ],
+      "suggested_fix": "Use the lunar operating-demand and phase fields, and label any deliberate generation-replacement scenario."
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Lifetime exported-energy payback",
+      "status": "FAIL",
+      "detail": "Upper bound with 100% uptime at aperture nameplate, perfect user capture, and five commissioned years. The industrial energy return must include the positioning tug.",
+      "metrics": {
+        "build_and_transport_GWh": 42.14246608795625,
+        "max_lifetime_export_GWh": 30.681,
+        "maximum_return_ratio": 0.728030484404144,
+        "minimum_break_even_years": 6.867844282773745
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/params.yaml",
+        "collector/out/element.json",
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": "Publish payback at the user boundary alongside gross-cell payback. Reconcile transport energy and qualified service life."
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Exterior belt first-fill ore",
+      "status": "KNOWN_LIMIT",
+      "detail": "All collectors succeed on first attempt. Hosts, repairs, and further manufacturing capacity are excluded. Compare single-pass common ore feed with the site inventory.",
+      "metrics": {
+        "collector_count": 3.675105508491244e+17,
+        "first_fill_feed_kg": 7.16121986271352e+23,
+        "feed_over_Mercury_mass": 2.1693435105611822,
+        "site_inventory_kg": 2.1690167860762627e+17
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "collector/out/element.json",
+        "mercury/out/mercury.json",
+        "architecture/out/service_host.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Published collector import fraction",
+      "status": "WARN",
+      "detail": "The named collector fraction also counts imported tug hardware. It is valid as freight per installed collector mass.",
+      "metrics": {
+        "published": 1.161883948800206,
+        "collector_only": 0.5385849508612314,
+        "tug_hardware_per_collector_kg": 0.6232989979389745
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "mercury/out/mercury.json",
+        "collector/out/element.json"
+      ],
+      "suggested_fix": "Expose the two mass ratios separately and retain their sum for freight accounting."
+    },
+    {
+      "subsystem": "logistics",
+      "check": "First service-host freight",
+      "status": "KNOWN_LIMIT",
+      "detail": "The ring manifest budgets the collector. The architecture pilot also allocates one independent service host per source and assumes a separate supply boundary.",
+      "metrics": {
+        "booked_collector_kg": 69774.1732272181,
+        "host_kg": 31810.15494895122,
+        "pair_kg": 101584.32817616932
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "mercury/out/mercury.json",
+        "collector/out/element.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "bom",
+      "check": "Program bill of materials",
+      "status": "WARN",
+      "detail": "No published hierarchical bill. Program totals, material inventory and capture-scenario rollups cannot be verified.",
+      "metrics": {
+        "expected_reports": 1,
+        "published_reports": 0
+      },
+      "sources": [
+        "bom/out/bom.json",
+        "collector/out/element.json",
+        "moon/out/moon.json",
+        "mercury/out/mercury.json"
+      ],
+      "suggested_fix": "Publish the program BOM with scenario boundaries and subsystem subtotals."
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Unit coverage architecture.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 22620,
+        "parsed_numeric": 22620,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "architecture/out/architecture.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Unit coverage checks.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 1,
+        "parsed_numeric": 1,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "architecture/out/checks.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Unit coverage engine_interface.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 396,
+        "parsed_numeric": 396,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "architecture/out/engine_interface.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Unit coverage photon_transport.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 346,
+        "parsed_numeric": 346,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "architecture/out/photon_transport.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Unit coverage service_host.json",
+      "status": "WARN",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "untyped_drawing_strings": 52,
+        "numeric_leaves": 178,
+        "parsed_numeric": 178,
+        "unresolved_values": 52,
+        "unresolved_paths": {
+          "/parts/[]/dimensions [drawing text]": 52
+        },
+        "errors_sample": []
+      },
+      "sources": [
+        "architecture/out/service_host.json"
+      ],
+      "suggested_fix": "Publish field units or a typed column schema and correct any incompatible declarations."
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Unit coverage traffic.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 62,
+        "parsed_numeric": 62,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "architecture/out/traffic.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "Literature claim URL scan",
+      "status": "WARN",
+      "detail": "Numeric lines with literature attribution cues require a URL on that line for automatic traceability. Nearby references, modeled comparisons and ambiguous claims need review. This lexical screen cannot establish completeness or authenticate a paper.",
+      "metrics": {
+        "candidate_lines": 11,
+        "unique_URLs": 9,
+        "without_inline_URL": 8,
+        "review_locations": [
+          "architecture/notes/design.md:40",
+          "architecture/notes/design.md:56",
+          "architecture/notes/design.md:60",
+          "architecture/notes/iterations.md:7",
+          "architecture/notes/iterations.md:19",
+          "architecture/calcs/engine.py:83",
+          "architecture/calcs/report.py:77",
+          "architecture/calcs/traffic.py:1"
+        ]
+      },
+      "sources": [
+        "architecture/notes/cad_spec.md",
+        "architecture/notes/design.md",
+        "architecture/notes/iterations.md"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "replay architecture.json",
+      "status": "WARN",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 3,
+        "provenance_paths": 3,
+        "other_paths": [],
+        "examples": [
+          "/input_sha256/calcs/out/02_engine.json",
+          "/input_sha256/params.yaml",
+          "/input_sha256/v3_STATUS.md"
+        ],
+        "byte_identical": false
+      },
+      "sources": [
+        "architecture/out/architecture.json",
+        "architecture/calcs/photon_transport.py",
+        "architecture/calcs/traffic.py",
+        "architecture/calcs/synthesis.py",
+        "architecture/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "replay checks.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "architecture/out/checks.json",
+        "architecture/calcs/photon_transport.py",
+        "architecture/calcs/traffic.py",
+        "architecture/calcs/synthesis.py",
+        "architecture/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "replay engine_interface.json",
+      "status": "WARN",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 9,
+        "provenance_paths": 3,
+        "other_paths": [
+          "/targets/0/mechanisms/RF_central/central_column_shells_at_reference_flux",
+          "/targets/0/mechanisms/RF_high/central_column_shells_at_reference_flux",
+          "/targets/1/mechanisms/RF_central/central_column_shells_at_reference_flux",
+          "/targets/1/mechanisms/RF_high/central_column_shells_at_reference_flux",
+          "/targets/2/mechanisms/RF_central/central_column_shells_at_reference_flux",
+          "/targets/2/mechanisms/RF_high/central_column_shells_at_reference_flux"
+        ],
+        "examples": [
+          "/input_sha256/calcs/out/02_engine.json",
+          "/input_sha256/params.yaml",
+          "/input_sha256/v3_STATUS.md",
+          "/targets/0/mechanisms/RF_central/central_column_shells_at_reference_flux",
+          "/targets/0/mechanisms/RF_high/central_column_shells_at_reference_flux",
+          "/targets/1/mechanisms/RF_central/central_column_shells_at_reference_flux",
+          "/targets/1/mechanisms/RF_high/central_column_shells_at_reference_flux",
+          "/targets/2/mechanisms/RF_central/central_column_shells_at_reference_flux",
+          "/targets/2/mechanisms/RF_high/central_column_shells_at_reference_flux"
+        ],
+        "byte_identical": false
+      },
+      "sources": [
+        "architecture/out/engine_interface.json",
+        "architecture/calcs/photon_transport.py",
+        "architecture/calcs/traffic.py",
+        "architecture/calcs/synthesis.py",
+        "architecture/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "replay photon_transport.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "architecture/out/photon_transport.json",
+        "architecture/calcs/photon_transport.py",
+        "architecture/calcs/traffic.py",
+        "architecture/calcs/synthesis.py",
+        "architecture/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "replay service_host.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "architecture/out/service_host.json",
+        "architecture/calcs/photon_transport.py",
+        "architecture/calcs/traffic.py",
+        "architecture/calcs/synthesis.py",
+        "architecture/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "architecture",
+      "check": "replay traffic.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "architecture/out/traffic.json",
+        "architecture/calcs/photon_transport.py",
+        "architecture/calcs/traffic.py",
+        "architecture/calcs/synthesis.py",
+        "architecture/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "Unit coverage beaming.json",
+      "status": "WARN",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 1926,
+        "parsed_numeric": 2523,
+        "untyped_drawing_strings": 23,
+        "unresolved_values": 23,
+        "unresolved_paths": {
+          "/receivers_per_1MW_net/optical_space/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/receivers_per_1MW_net/rf_space/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/receivers_per_1MW_net/rf_mercury/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/receivers_per_1MW_net/rf_moon/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/receivers_per_1MW_net/rf_earth/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/links/[]/optical_receiver/tile_parts/[]/dimensions_m [drawing text]": 5,
+          "/links/[]/surface_or_station_receiver/tile_parts/[]/dimensions_m [drawing text]": 4,
+          "/links/[]/gateway/pack_parts/[]/dimensions_m [drawing text]": 4,
+          "/conditional_station_rectennas/1e+18/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/conditional_station_rectennas/1e+20/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/conditional_station_rectennas/1.4e+25/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/station_peer_comparison/beam_optical_face_for_same_bus/tile_parts/[]/dimensions_m [drawing text]": 1,
+          "/local_compute_block/receiver/tile_parts/[]/dimensions_m [drawing text]": 1
+        },
+        "errors_sample": []
+      },
+      "sources": [
+        "beaming/out/beaming.json"
+      ],
+      "suggested_fix": "Publish field units or a typed column schema and correct any incompatible declarations."
+    },
+    {
+      "subsystem": "beaming",
+      "check": "Unit coverage transmitter_spec.json",
+      "status": "WARN",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 37,
+        "parsed_numeric": 55,
+        "untyped_drawing_strings": 5,
+        "unresolved_values": 5,
+        "unresolved_paths": {
+          "/cad_parts/[]/dimensions_m [drawing text]": 5
+        },
+        "errors_sample": []
+      },
+      "sources": [
+        "beaming/out/transmitter_spec.json"
+      ],
+      "suggested_fix": "Publish field units or a typed column schema and correct any incompatible declarations."
+    },
+    {
+      "subsystem": "beaming",
+      "check": "Literature claim URL scan",
+      "status": "WARN",
+      "detail": "Numeric lines with literature attribution cues require a URL on that line for automatic traceability. Nearby references, modeled comparisons and ambiguous claims need review. This lexical screen cannot establish completeness or authenticate a paper.",
+      "metrics": {
+        "candidate_lines": 29,
+        "unique_URLs": 27,
+        "without_inline_URL": 13,
+        "review_locations": [
+          "beaming/notes/cad_spec.md:23",
+          "beaming/notes/design.md:23",
+          "beaming/notes/design.md:47",
+          "beaming/notes/design.md:75",
+          "beaming/notes/design.md:77",
+          "beaming/notes/design.md:83",
+          "beaming/notes/design.md:94",
+          "beaming/notes/design.md:98",
+          "beaming/notes/design.md:112",
+          "beaming/notes/design.md:192",
+          "beaming/notes/iterations.md:8",
+          "beaming/notes/iterations.md:12",
+          "beaming/calcs/tables.py:101"
+        ]
+      },
+      "sources": [
+        "beaming/notes/cad_spec.md",
+        "beaming/notes/design.md",
+        "beaming/notes/iterations.md"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "replay beaming.json",
+      "status": "WARN",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 10,
+        "provenance_paths": 10,
+        "other_paths": [],
+        "examples": [
+          "/provenance/architecture/out/architecture.json/revision",
+          "/provenance/architecture/out/architecture.json/sha256",
+          "/provenance/architecture/out/checks.json",
+          "/provenance/architecture/out/engine_interface.json/revision",
+          "/provenance/architecture/out/engine_interface.json/sha256",
+          "/provenance/architecture/out/photon_transport.json/sha256",
+          "/provenance/architecture/out/service_host.json/sha256",
+          "/provenance/architecture/out/traffic.json/sha256",
+          "/provenance/mercury/out/mercury.json/sha256",
+          "/provenance/moon/out/moon.json/sha256"
+        ],
+        "byte_identical": false
+      },
+      "sources": [
+        "beaming/out/beaming.json",
+        "beaming/calcs/interface.py",
+        "beaming/calcs/network.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "beaming",
+      "check": "replay transmitter_spec.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "beaming/out/transmitter_spec.json",
+        "beaming/calcs/interface.py",
+        "beaming/calcs/network.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "bom",
+      "check": "Literature claim URL scan",
+      "status": "WARN",
+      "detail": "Numeric lines with literature attribution cues require a URL on that line for automatic traceability. Nearby references, modeled comparisons and ambiguous claims need review. This lexical screen cannot establish completeness or authenticate a paper.",
+      "metrics": {
+        "candidate_lines": 0,
+        "unique_URLs": 0,
+        "without_inline_URL": 0,
+        "review_locations": []
+      },
+      "sources": [],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "bom",
+      "check": "producer replay",
+      "status": "WARN",
+      "detail": "No published JSON.",
+      "metrics": {},
+      "sources": [
+        "bom/calcs/bom.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Unit coverage assembly_details.json",
+      "status": "WARN",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 245,
+        "parsed_numeric": 323,
+        "untyped_drawing_strings": 35,
+        "unresolved_values": 35,
+        "unresolved_paths": {
+          "/parts/[]/dimensions_mm [drawing text]": 35
+        },
+        "errors_sample": []
+      },
+      "sources": [
+        "collector/out/assembly_details.json"
+      ],
+      "suggested_fix": "Publish field units or a typed column schema and correct any incompatible declarations."
+    },
+    {
+      "subsystem": "collector",
+      "check": "Unit coverage conversion_trade.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 158,
+        "parsed_numeric": 158,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "collector/out/conversion_trade.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Unit coverage element.json",
+      "status": "WARN",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 662,
+        "parsed_numeric": 662,
+        "untyped_drawing_strings": 76,
+        "unresolved_values": 76,
+        "unresolved_paths": {
+          "/parts/[]/dims [drawing text]": 76
+        },
+        "errors_sample": []
+      },
+      "sources": [
+        "collector/out/element.json"
+      ],
+      "suggested_fix": "Publish field units or a typed column schema and correct any incompatible declarations."
+    },
+    {
+      "subsystem": "collector",
+      "check": "Unit coverage orbit_trade.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 6618,
+        "parsed_numeric": 6618,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "collector/out/orbit_trade.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Unit coverage peer_reconciliation.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 55,
+        "parsed_numeric": 55,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "collector/out/peer_reconciliation.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Unit coverage selection.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 399,
+        "parsed_numeric": 399,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "collector/out/selection.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Unit coverage verification.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 164,
+        "parsed_numeric": 164,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "collector/out/verification.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "Literature claim URL scan",
+      "status": "WARN",
+      "detail": "Numeric lines with literature attribution cues require a URL on that line for automatic traceability. Nearby references, modeled comparisons and ambiguous claims need review. This lexical screen cannot establish completeness or authenticate a paper.",
+      "metrics": {
+        "candidate_lines": 19,
+        "unique_URLs": 29,
+        "without_inline_URL": 3,
+        "review_locations": [
+          "collector/notes/cad_spec.md:15",
+          "collector/notes/iterations.md:7",
+          "collector/calcs/element.py:106"
+        ]
+      },
+      "sources": [
+        "collector/notes/cad_spec.md",
+        "collector/notes/design.md",
+        "collector/notes/iterations.md"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "replay assembly_details.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "collector/out/assembly_details.json",
+        "collector/calcs/trades.py",
+        "collector/calcs/reconcile.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "replay conversion_trade.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "collector/out/conversion_trade.json",
+        "collector/calcs/trades.py",
+        "collector/calcs/reconcile.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "replay element.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "collector/out/element.json",
+        "collector/calcs/trades.py",
+        "collector/calcs/reconcile.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "replay orbit_trade.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "collector/out/orbit_trade.json",
+        "collector/calcs/trades.py",
+        "collector/calcs/reconcile.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "replay peer_reconciliation.json",
+      "status": "WARN",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 2,
+        "provenance_paths": 2,
+        "other_paths": [],
+        "examples": [
+          "/input_sha256/ARCH",
+          "/input_sha256/ARCH_traffic"
+        ],
+        "byte_identical": false
+      },
+      "sources": [
+        "collector/out/peer_reconciliation.json",
+        "collector/calcs/trades.py",
+        "collector/calcs/reconcile.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "replay selection.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "collector/out/selection.json",
+        "collector/calcs/trades.py",
+        "collector/calcs/reconcile.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "collector",
+      "check": "replay verification.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "collector/out/verification.json",
+        "collector/calcs/trades.py",
+        "collector/calcs/reconcile.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Unit coverage logistics.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 1813,
+        "parsed_numeric": 1813,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "logistics/out/logistics.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Unit coverage seed_manifest.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 2418,
+        "parsed_numeric": 2418,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "logistics/out/seed_manifest.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Unit coverage vehicle_bom.json",
+      "status": "WARN",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 118,
+        "parsed_numeric": 166,
+        "untyped_drawing_strings": 21,
+        "unresolved_values": 21,
+        "unresolved_paths": {
+          "/parts/[]/envelope_m [drawing text]": 21
+        },
+        "errors_sample": []
+      },
+      "sources": [
+        "logistics/out/vehicle_bom.json"
+      ],
+      "suggested_fix": "Publish field units or a typed column schema and correct any incompatible declarations."
+    },
+    {
+      "subsystem": "logistics",
+      "check": "Literature claim URL scan",
+      "status": "WARN",
+      "detail": "Numeric lines with literature attribution cues require a URL on that line for automatic traceability. Nearby references, modeled comparisons and ambiguous claims need review. This lexical screen cannot establish completeness or authenticate a paper.",
+      "metrics": {
+        "candidate_lines": 29,
+        "unique_URLs": 34,
+        "without_inline_URL": 10,
+        "review_locations": [
+          "logistics/notes/cad_spec.md:99",
+          "logistics/notes/design.md:5",
+          "logistics/notes/design.md:35",
+          "logistics/notes/design.md:36",
+          "logistics/notes/design.md:37",
+          "logistics/notes/design.md:59",
+          "logistics/notes/design.md:69",
+          "logistics/notes/design.md:88",
+          "logistics/calcs/model.py:109",
+          "logistics/calcs/model.py:126"
+        ]
+      },
+      "sources": [
+        "logistics/notes/cad_spec.md",
+        "logistics/notes/design.md",
+        "logistics/notes/iterations.md",
+        "logistics/notes/sources.md"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "replay logistics.json",
+      "status": "WARN",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 2,
+        "provenance_paths": 2,
+        "other_paths": [],
+        "examples": [
+          "/upstream/architecture/revision",
+          "/upstream/architecture/sha256"
+        ],
+        "byte_identical": false
+      },
+      "sources": [
+        "logistics/out/logistics.json",
+        "logistics/calcs/model.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "replay seed_manifest.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "logistics/out/seed_manifest.json",
+        "logistics/calcs/model.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "logistics",
+      "check": "replay vehicle_bom.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "logistics/out/vehicle_bom.json",
+        "logistics/calcs/model.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Unit coverage first_pass.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 182,
+        "parsed_numeric": 182,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "mercury/out/first_pass.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Unit coverage mercury.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 27681,
+        "parsed_numeric": 27681,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "mercury/out/mercury.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Unit coverage parts.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 516,
+        "parsed_numeric": 516,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "mercury/out/parts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "Literature claim URL scan",
+      "status": "WARN",
+      "detail": "Numeric lines with literature attribution cues require a URL on that line for automatic traceability. Nearby references, modeled comparisons and ambiguous claims need review. This lexical screen cannot establish completeness or authenticate a paper.",
+      "metrics": {
+        "candidate_lines": 26,
+        "unique_URLs": 23,
+        "without_inline_URL": 19,
+        "review_locations": [
+          "mercury/notes/cad_spec.md:88",
+          "mercury/notes/design.md:11",
+          "mercury/notes/design.md:29",
+          "mercury/notes/design.md:52",
+          "mercury/notes/design.md:81",
+          "mercury/notes/design.md:93",
+          "mercury/notes/design.md:140",
+          "mercury/notes/design.md:141",
+          "mercury/notes/design.md:151",
+          "mercury/notes/design.md:179",
+          "mercury/notes/iterations.md:7",
+          "mercury/notes/iterations.md:11",
+          "mercury/notes/iterations.md:13",
+          "mercury/notes/iterations.md:29",
+          "mercury/calcs/report.py:45",
+          "mercury/calcs/report.py:76",
+          "mercury/calcs/report.py:87",
+          "mercury/calcs/report.py:92",
+          "mercury/calcs/report.py:116"
+        ]
+      },
+      "sources": [
+        "mercury/notes/cad_spec.md",
+        "mercury/notes/design.md",
+        "mercury/notes/iterations.md"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "replay first_pass.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "mercury/out/first_pass.json",
+        "mercury/calcs/first_pass.py",
+        "mercury/calcs/model.py",
+        "mercury/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "replay mercury.json",
+      "status": "WARN",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 1,
+        "provenance_paths": 1,
+        "other_paths": [],
+        "examples": [
+          "/peer_input_sha256/logistics/out/logistics.json"
+        ],
+        "byte_identical": false
+      },
+      "sources": [
+        "mercury/out/mercury.json",
+        "mercury/calcs/first_pass.py",
+        "mercury/calcs/model.py",
+        "mercury/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "mercury",
+      "check": "replay parts.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "mercury/out/parts.json",
+        "mercury/calcs/first_pass.py",
+        "mercury/calcs/model.py",
+        "mercury/calcs/report.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Unit coverage balances.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 125,
+        "parsed_numeric": 125,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "moon/out/balances.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Unit coverage field.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 1258,
+        "parsed_numeric": 1258,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "moon/out/field.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Unit coverage moon.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 229,
+        "parsed_numeric": 229,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "moon/out/moon.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Unit coverage parts.json",
+      "status": "WARN",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 228,
+        "parsed_numeric": 345,
+        "untyped_drawing_strings": 30,
+        "unresolved_values": 30,
+        "unresolved_paths": {
+          "/parts/[]/dimensions_m [drawing text]": 30
+        },
+        "errors_sample": []
+      },
+      "sources": [
+        "moon/out/parts.json"
+      ],
+      "suggested_fix": "Publish field units or a typed column schema and correct any incompatible declarations."
+    },
+    {
+      "subsystem": "moon",
+      "check": "Unit coverage trades.json",
+      "status": "PASS",
+      "detail": "Parsed named dimensions and homogeneous numeric arrays with Pint. Unresolved fields and mixed drawing strings are listed by path in JSON. Embedded narrative is outside scalar coverage.",
+      "metrics": {
+        "numeric_leaves": 31,
+        "parsed_numeric": 31,
+        "unresolved_values": 0,
+        "unresolved_paths": {},
+        "errors_sample": []
+      },
+      "sources": [
+        "moon/out/trades.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "Literature claim URL scan",
+      "status": "WARN",
+      "detail": "Numeric lines with literature attribution cues require a URL on that line for automatic traceability. Nearby references, modeled comparisons and ambiguous claims need review. This lexical screen cannot establish completeness or authenticate a paper.",
+      "metrics": {
+        "candidate_lines": 36,
+        "unique_URLs": 28,
+        "without_inline_URL": 7,
+        "review_locations": [
+          "moon/notes/design.md:25",
+          "moon/notes/design.md:26",
+          "moon/notes/design.md:62",
+          "moon/notes/design.md:104",
+          "moon/notes/design.md:125",
+          "moon/notes/iterations.md:7",
+          "moon/notes/iterations.md:21"
+        ]
+      },
+      "sources": [
+        "moon/notes/cad_spec.md",
+        "moon/notes/design.md",
+        "moon/notes/iterations.md",
+        "moon/notes/sources.md"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "replay balances.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "moon/out/balances.json",
+        "moon/calcs/model.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "replay field.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "moon/out/field.json",
+        "moon/calcs/model.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "replay moon.json",
+      "status": "WARN",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 6,
+        "provenance_paths": 6,
+        "other_paths": [],
+        "examples": [
+          "/peer_inputs/collector/out/assembly_details.json",
+          "/peer_inputs/collector/out/peer_reconciliation.json",
+          "/peer_inputs/logistics/out/logistics.json/root_keys",
+          "/peer_inputs/logistics/out/logistics.json/sha256",
+          "/peer_inputs/mercury/out/mercury.json/root_keys",
+          "/peer_inputs/mercury/out/mercury.json/sha256"
+        ],
+        "byte_identical": false
+      },
+      "sources": [
+        "moon/out/moon.json",
+        "moon/calcs/model.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "replay parts.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "moon/out/parts.json",
+        "moon/calcs/model.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "moon",
+      "check": "replay trades.json",
+      "status": "PASS",
+      "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+      "metrics": {
+        "different_paths": 0,
+        "provenance_paths": 0,
+        "other_paths": [],
+        "examples": [],
+        "byte_identical": true
+      },
+      "sources": [
+        "moon/out/trades.json",
+        "moon/calcs/model.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "cross-subsystem",
+      "check": "Snapshot stability",
+      "status": "WARN",
+      "detail": "Compare frozen and final source inventory.",
+      "metrics": {
+        "hashed_files": 131,
+        "changed_during_run": [
+          "calcs/out/01_mirrors.json",
+          "calcs/out/03_cases.json",
+          "engine/alfven/out/results.json"
+        ]
+      },
+      "sources": [],
+      "suggested_fix": null
+    }
+  ]
+}

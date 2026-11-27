@@ -1,0 +1,5 @@
+- **Inventory:** At 0.39 AU, 1% nominal aperture takes 4.28×10¹⁴ collectors in 2.33 million rings. Sphere-area aperture takes 4.28×10¹⁶ collectors in 233 million rings. [Calculation](/workspace/dyson-swarm/design/calcs/08_swarm_ops.py)
+- **Crossings:** At 60° mutual inclination, optimal phasing of two filled rings gives only 0.866 km clearance against a 5 km keep-out. A randomized 1% swarm yields 6.79 keep-out entries per collector per day.
+- **Shading:** The seeded model intercepts 0.995% and 63.44% of sunlight at 1% and 100% nominal aperture, respectively. [Verified plot](/workspace/dyson-swarm/design/calcs/out/08_shading_or_collisions.png)
+- **Control:** Absorbing SRP is 0.00299 m/s² with β = 0.0766. The proposed 0.29 AU initial band clears Mercury’s perihelion by 2.40 million km at its outer edge. [Design note](/workspace/dyson-swarm/design/notes/08_swarm_ops.md)
+- **Communications:** The 1% inventory implies 4.18×10¹¹ relays and 7.30 Pbit/s of raw telemetry. Earth light time is 5.07–11.56 minutes one way. [Verified JSON](/workspace/dyson-swarm/design/calcs/out/08_swarm_ops.json)

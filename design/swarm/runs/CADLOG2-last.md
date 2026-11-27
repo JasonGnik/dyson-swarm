@@ -1,0 +1,17 @@
+The Round 2 logistics CAD is complete. The Mercury workshop now departs from a 400 km Earth orbit and flies via Venus. The Moon receives separate freight, and a separate launch supplies the 0.65 AU compute mission. All 13 revised plates were visually inspected. The eight superseded R1 plates carry an `_r1` suffix.
+
+| Drawings | Render paths |
+|---|---|
+| Mercury transporter | [Hero](/workspace/dyson-swarm/design/swarm/renders/logistics_seed_transporter_hero.png) · [Seven-stage exploded view](/workspace/dyson-swarm/design/swarm/renders/logistics_seed_transporter_exploded.png) · [Tank-module cutaway](/workspace/dyson-swarm/design/swarm/renders/logistics_seed_transporter_cutaway.png) · [Landed workshop](/workspace/dyson-swarm/design/swarm/renders/logistics_landed_workshop.png) |
+| Fleet and route | [Fleet lineup with human scale](/workspace/dyson-swarm/design/swarm/renders/logistics_fleet_lineup.png) · [Transfer trajectory](/workspace/dyson-swarm/design/swarm/renders/logistics_trajectory_map.png) · [Build sequence](/workspace/dyson-swarm/design/swarm/renders/logistics_build_sequence.png) |
+| Power delivery | [Inner-lane generators and compute hosts](/workspace/dyson-swarm/design/swarm/renders/logistics_power_service_hero.png) · [Electric propulsion detail](/workspace/dyson-swarm/design/swarm/renders/logistics_propulsion_detail.png) · [Near-Earth feeder](/workspace/dyson-swarm/design/swarm/renders/logistics_local_feeder.png) · [100 m feeder](/workspace/dyson-swarm/design/swarm/renders/logistics_standoff_feeder.png) |
+| Options and limits | [Mercury export port](/workspace/dyson-swarm/design/swarm/renders/logistics_export_port_option.png) · [Radiator failure comparison](/workspace/dyson-swarm/design/swarm/renders/logistics_clearance_detail.png) |
+
+The [CAD README](/workspace/dyson-swarm/design/swarm/logistics/cad/README.md) indexes all ten STEP/GLB pairs and gives regeneration commands and scale caveats. The [CAD BOM](/workspace/dyson-swarm/design/swarm/logistics/cad/exports/cad_bom.json) and [verification report](/workspace/dyson-swarm/design/swarm/logistics/cad/exports/verification.json) record the inventory, mass checks and measured geometry.
+
+- **Departure stack** — 3,835.63 t wet, 40.28 m wide and 56.50 m tall, with 297 tandem tank modules and 585 chemical engines across seven stages.
+- **Landed payload** — 10.0 t of workshop equipment plus 11.7 t of support facilities. The modeled touchdown mass is 35.64 t with reserve.
+- **Cargo clearance** — CAD moves the lander tank centers from the nominal 4 m radius to 4.701 m to clear the 5.2 × 4.6 m cargo well. The gear sweep and structural loads still need validation.
+- **Trajectory** — Modeled departure is 21 December 2056, Venus flyby is 27 March 2057 and Mercury capture is 16 May 2057. Both repropagated endpoints agree with the released model within 0.6 m. The 300 km Venus flyby still needs a dispersion analysis.
+- **Power service** — The two inner-lane hosts conditionally average 190 kW and yield 7.04 GWh net over ten years. Plume clearance and radiator shading remain open.
+- **Verification** — All ten STEP assemblies reopened with 6,292 valid solids in total. Flight qualification remains open for the approximately 69 MN first-burn load, stage separation and polar landing.

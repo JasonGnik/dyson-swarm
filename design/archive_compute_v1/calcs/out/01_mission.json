@@ -1,0 +1,349 @@
+{
+  "reference": {
+    "earth_intercepted_sunlight": {
+      "value": 173.57066358998452,
+      "unit": "petawatt"
+    },
+    "world_energy_demand_iea_2025": {
+      "value": 21.14,
+      "unit": "terawatt"
+    },
+    "phase1_load_fraction_of_world_demand": {
+      "value": 0.04730368968779564,
+      "unit": "dimensionless"
+    },
+    "collector_area": {
+      "value": 0.0025,
+      "unit": "kilometer ** 2"
+    },
+    "collector_areal_density": {
+      "value": 0.29,
+      "unit": "kilogram / meter ** 2"
+    },
+    "aged_aperture_to_bus_efficiencies": {
+      "phase1": 0.05177253931762452,
+      "phase2": 0.03264475738283023,
+      "phase3": 0.03264475738283023
+    }
+  },
+  "statite": {
+    "ideal_reflector_limit": {
+      "value": 1.5312980297718546,
+      "unit": "gram / meter ** 2"
+    },
+    "baseline_beta_perfect_reflector": {
+      "value": 0.005280338033696051,
+      "unit": "dimensionless"
+    }
+  },
+  "phases": {
+    "phase1": {
+      "incident_target": {
+        "value": 22064265888949.04,
+        "unit": "watt"
+      },
+      "electrical_at_target": {
+        "value": 1030946573608.2474,
+        "unit": "watt"
+      },
+      "fraction_of_solar_luminosity": {
+        "value": 5.76391480902535e-14,
+        "unit": "dimensionless"
+      },
+      "incident_in_earth_sunlight_units": {
+        "value": 0.00012711978759884286,
+        "unit": "dimensionless"
+      },
+      "electrical_in_earth_sunlight_units": {
+        "value": 6.58131420150917e-06,
+        "unit": "dimensionless"
+      },
+      "ideal_projected_area": {
+        "value": 16209.821832722057,
+        "unit": "kilometer ** 2"
+      },
+      "installed_projected_area": {
+        "value": 16209.8225,
+        "unit": "kilometer ** 2"
+      },
+      "collector_count": 6483929,
+      "installed_collector_mass": {
+        "value": 4700848524.999999,
+        "unit": "kilogram"
+      },
+      "installed_collector_mass_fraction_of_mercury": {
+        "value": 1.4240248780709458e-14,
+        "unit": "dimensionless"
+      },
+      "orbit": {
+        "radius_in_au": {
+          "value": 1.0,
+          "unit": "dimensionless"
+        },
+        "flux": {
+          "value": 1361.1664654085753,
+          "unit": "watt / meter ** 2"
+        },
+        "black_two_face_collector_with_electricity_exported": {
+          "value": 313.03282020365185,
+          "unit": "kelvin"
+        },
+        "black_two_face_total_local_dissipation": {
+          "value": 330.9919085970983,
+          "unit": "kelvin"
+        },
+        "keplerian_period": {
+          "value": 365.2568983592717,
+          "unit": "day"
+        },
+        "absorber_period_with_radial_photon_pressure": {
+          "value": 365.7400251955243,
+          "unit": "day"
+        },
+        "mercury_distance_in_au": {
+          "minimum_radially_allowed": {
+            "value": 0.5333146512,
+            "unit": "dimensionless"
+          },
+          "maximum_radially_allowed": {
+            "value": 1.4666853488000002,
+            "unit": "dimensionless"
+          }
+        },
+        "earth_distance_in_au": {
+          "minimum_radially_allowed": {
+            "value": 0.0,
+            "unit": "dimensionless"
+          },
+          "maximum_radially_allowed": {
+            "value": 2.0167,
+            "unit": "dimensionless"
+          }
+        }
+      },
+      "delivered_power": {
+        "value": 1000000000000.0,
+        "unit": "watt"
+      },
+      "architecture": "Earth-built clusters in Earth-trailing heliocentric orbits with co-located compute",
+      "delivery_path": "Earth launch to LEO, kick stage to Earth escape and heliocentric drift insertion, short wired DC buses to compute"
+    },
+    "phase2": {
+      "incident_target": {
+        "value": 3.828e+24,
+        "unit": "watt"
+      },
+      "electrical_at_target": {
+        "value": 1.2496413126147413e+23,
+        "unit": "watt"
+      },
+      "fraction_of_solar_luminosity": {
+        "value": 0.01,
+        "unit": "dimensionless"
+      },
+      "incident_in_earth_sunlight_units": {
+        "value": 22054418.188102648,
+        "unit": "dimensionless"
+      },
+      "electrical_in_earth_sunlight_units": {
+        "value": 719961.1309700892,
+        "unit": "dimensionless"
+      },
+      "ideal_projected_area": {
+        "value": 855001038009391.5,
+        "unit": "kilometer ** 2"
+      },
+      "installed_projected_area": {
+        "value": 855001038009391.5,
+        "unit": "kilometer ** 2"
+      },
+      "collector_count": 342000415203756608,
+      "installed_collector_mass": {
+        "value": 2.4795030102272354e+20,
+        "unit": "kilogram"
+      },
+      "installed_collector_mass_fraction_of_mercury": {
+        "value": 0.0007511141771613205,
+        "unit": "dimensionless"
+      },
+      "orbit": {
+        "radius_in_au": {
+          "value": 0.55,
+          "unit": "dimensionless"
+        },
+        "flux": {
+          "value": 4499.723852590331,
+          "unit": "watt / meter ** 2"
+        },
+        "black_two_face_collector_with_electricity_exported": {
+          "value": 422.0933686555657,
+          "unit": "kelvin"
+        },
+        "black_two_face_total_local_dissipation": {
+          "value": 446.3093985052193,
+          "unit": "kelvin"
+        },
+        "keplerian_period": {
+          "value": 148.98497113573066,
+          "unit": "day"
+        },
+        "absorber_period_with_radial_photon_pressure": {
+          "value": 149.18203418389572,
+          "unit": "day"
+        },
+        "mercury_distance_in_au": {
+          "minimum_radially_allowed": {
+            "value": 0.08331465119999996,
+            "unit": "dimensionless"
+          },
+          "maximum_radially_allowed": {
+            "value": 1.0166853488,
+            "unit": "dimensionless"
+          }
+        },
+        "earth_distance_in_au": {
+          "minimum_radially_allowed": {
+            "value": 0.43329999999999996,
+            "unit": "dimensionless"
+          },
+          "maximum_radially_allowed": {
+            "value": 1.5667,
+            "unit": "dimensionless"
+          }
+        }
+      },
+      "nominal_aperture_fraction": 0.010050335853501442,
+      "coverage_model": "Independent opaque rays, Poisson sizing proxy"
+    },
+    "phase3": {
+      "incident_target": {
+        "value": 3.78972e+26,
+        "unit": "watt"
+      },
+      "electrical_at_target": {
+        "value": 1.2371448994885938e+25,
+        "unit": "watt"
+      },
+      "fraction_of_solar_luminosity": {
+        "value": 0.9900000000000001,
+        "unit": "dimensionless"
+      },
+      "incident_in_earth_sunlight_units": {
+        "value": 2183387400.622162,
+        "unit": "dimensionless"
+      },
+      "electrical_in_earth_sunlight_units": {
+        "value": 71276151.96603882,
+        "unit": "dimensionless"
+      },
+      "ideal_projected_area": {
+        "value": 3.917705185800291e+17,
+        "unit": "kilometer ** 2"
+      },
+      "installed_projected_area": {
+        "value": 3.917705185800291e+17,
+        "unit": "kilometer ** 2"
+      },
+      "collector_count": 156708207432011644928,
+      "installed_collector_mass": {
+        "value": 1.1361345038820844e+23,
+        "unit": "kilogram"
+      },
+      "installed_collector_mass_fraction_of_mercury": {
+        "value": 0.34416846017451286,
+        "unit": "dimensionless"
+      },
+      "orbit": {
+        "radius_in_au": {
+          "value": 0.55,
+          "unit": "dimensionless"
+        },
+        "flux": {
+          "value": 4499.723852590331,
+          "unit": "watt / meter ** 2"
+        },
+        "black_two_face_collector_with_electricity_exported": {
+          "value": 422.0933686555657,
+          "unit": "kelvin"
+        },
+        "black_two_face_total_local_dissipation": {
+          "value": 446.3093985052193,
+          "unit": "kelvin"
+        },
+        "keplerian_period": {
+          "value": 148.98497113573066,
+          "unit": "day"
+        },
+        "absorber_period_with_radial_photon_pressure": {
+          "value": 149.18203418389572,
+          "unit": "day"
+        },
+        "mercury_distance_in_au": {
+          "minimum_radially_allowed": {
+            "value": 0.08331465119999996,
+            "unit": "dimensionless"
+          },
+          "maximum_radially_allowed": {
+            "value": 1.0166853488,
+            "unit": "dimensionless"
+          }
+        },
+        "earth_distance_in_au": {
+          "minimum_radially_allowed": {
+            "value": 0.43329999999999996,
+            "unit": "dimensionless"
+          },
+          "maximum_radially_allowed": {
+            "value": 1.5667,
+            "unit": "dimensionless"
+          }
+        }
+      },
+      "nominal_aperture_fraction": 4.60517018598809,
+      "coverage_model": "Independent opaque rays, Poisson sizing proxy"
+    }
+  },
+  "phase3_full_capture": {
+    "target_fraction": 1.0,
+    "geometric_mass_floor": {
+      "incident_target": {
+        "value": 3.828e+26,
+        "unit": "watt"
+      },
+      "electrical_at_target": {
+        "value": 1.2496413126147412e+25,
+        "unit": "watt"
+      },
+      "fraction_of_solar_luminosity": {
+        "value": 1.0,
+        "unit": "dimensionless"
+      },
+      "incident_in_earth_sunlight_units": {
+        "value": 2205441818.8102646,
+        "unit": "dimensionless"
+      },
+      "electrical_in_earth_sunlight_units": {
+        "value": 71996113.09700891,
+        "unit": "dimensionless"
+      },
+      "ideal_projected_area": {
+        "value": 8.507188719584106e+16,
+        "unit": "kilometer ** 2"
+      },
+      "installed_projected_area": {
+        "value": 8.507188719584106e+16,
+        "unit": "kilometer ** 2"
+      },
+      "collector_count": 34028754878336421888,
+      "installed_collector_mass": {
+        "value": 2.4670847286793904e+22,
+        "unit": "kilogram"
+      },
+      "installed_collector_mass_fraction_of_mercury": {
+        "value": 0.07473523154946504,
+        "unit": "dimensionless"
+      }
+    },
+    "finite_random_overlap_solution": null
+  }
+}

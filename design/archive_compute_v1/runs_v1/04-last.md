@@ -1,0 +1,5 @@
+- **Phase 1:** Deliver **1 TW** to compute at **0.39 AU**, using **1.031 TW** of collector DC and **576 km²** of projected collector area.
+- **Direct microwave:** At **0.61–1.39 AU**, each 5 GW site needs a **2,189–4,988 km** transmitter at 2.45 GHz or **900–2,051 km** at 5.8 GHz.
+- **Direct laser:** The clear-sky model delivers **14.2%** of input DC and requires **7.03 TW** of collector DC for 1 TW on Earth.
+- **Earth relays:** Optical-to-microwave relays require **9.38 TW** of swarm DC. Near-Earth collectors feeding GEO microwave require **1.90 TW**.
+- **Data return:** The modeled clear-path rate is **23–118 Mbit/s per terminal**, with **8.8 MW** of spacecraft bus power for the illustrative 1 Tbit/s fleet. Ran the [script](/workspace/dyson-swarm/design/calcs/04_power_beaming.py) and verified the [JSON](/workspace/dyson-swarm/design/calcs/out/04_power_beaming.json). Assumptions and open problems are in the [design note](/workspace/dyson-swarm/design/notes/04_power_beaming.md).

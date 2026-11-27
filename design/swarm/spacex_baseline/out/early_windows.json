@@ -1,0 +1,2434 @@
+[
+ {
+  "route": "EMe",
+  "departure": "2036-05-09",
+  "arrival": "2036-09-22",
+  "departure_burn": {
+   "command_kms": 8.693653067579113,
+   "duration_s": 482.98072597661746,
+   "ignition_or_cutoff_radius_km": 7843.646992994232,
+   "closure_m": 0.00010083561600299466,
+   "angle_rad": 2.078402040825959
+  },
+  "capture": {
+   "command_kms": 6.271350335275424,
+   "duration_s": 522.6125279396186,
+   "ignition_or_cutoff_radius_km": 3721.5634175313066,
+   "closure_m": 6.364795999217009e-05,
+   "angle_rad": 1.2799304213286682
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2464973.625087094,
+   "date": "2036-10-07",
+   "wait_days": 14.644835330943355,
+   "crossrange_km": 1.5680430070958806,
+   "solar_elevation_deg": 5.020484697169631,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 207
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.1571167784251415,
+    "stage_dry_t": 14.66,
+    "prop_t": 117.40539695695222,
+    "wet_stack_t": 235.22979445511857,
+    "tank_pairs": 12,
+    "engines": 29,
+    "component_t": {
+     "tank_pair": 6.36,
+     "valves_and_feeds": 1.44,
+     "pod_truss": 2.16,
+     "engine": 4.0600000000000005,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.4696215878278089
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 235.22979445511857,
+    "command_kms": 2.1571167784251415,
+    "stage_dry_t": 32.15,
+    "prop_t": 266.42895336477335,
+    "wet_stack_t": 533.8087478198919,
+    "tank_pairs": 27,
+    "engines": 65,
+    "component_t": {
+     "tank_pair": 14.31,
+     "valves_and_feeds": 3.2399999999999998,
+     "pod_truss": 4.859999999999999,
+     "engine": 9.100000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.0657158134590934
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 533.8087478198919,
+    "command_kms": 2.1571167784251415,
+    "stage_dry_t": 71.71,
+    "prop_t": 603.3654358705921,
+    "wet_stack_t": 1208.884183690484,
+    "tank_pairs": 61,
+    "engines": 146,
+    "component_t": {
+     "tank_pair": 32.33,
+     "valves_and_feeds": 7.319999999999999,
+     "pod_truss": 10.98,
+     "engine": 20.44,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.4134617434823684
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1208.884183690484,
+    "command_kms": 2.951217689193038,
+    "stage_dry_t": 173.1,
+    "prop_t": 1346.3197906504772,
+    "wet_stack_t": 2728.303974340961,
+    "tank_pairs": 113,
+    "engines": 110,
+    "component_t": {
+     "tank_pair": 81.36,
+     "valves_and_feeds": 13.559999999999999,
+     "pod_truss": 20.34,
+     "engine": 57.2,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 5.385279162601909
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2728.303974340961,
+    "command_kms": 2.951217689193038,
+    "stage_dry_t": 386.62,
+    "prop_t": 3034.5381969770165,
+    "wet_stack_t": 6149.462171317977,
+    "tank_pairs": 253,
+    "engines": 246,
+    "component_t": {
+     "tank_pair": 182.16,
+     "valves_and_feeds": 30.36,
+     "pod_truss": 45.54,
+     "engine": 127.92,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 12.138152787908066
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 6149.462171317977,
+    "command_kms": 2.951217689193038,
+    "stage_dry_t": 870.64,
+    "prop_t": 6838.936796219182,
+    "wet_stack_t": 13859.038967537159,
+    "tank_pairs": 570,
+    "engines": 555,
+    "component_t": {
+     "tank_pair": 410.4,
+     "valves_and_feeds": 68.39999999999999,
+     "pod_truss": 102.6,
+     "engine": 288.6,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 27.355747184876726
+   }
+  ],
+  "initial_LEO_t": 13859.038967537159,
+  "year": 2036,
+  "max_leg_residual_km": 0.006533214765655046
+ },
+ {
+  "route": "EVMe",
+  "departure": "2036-08-30",
+  "arrival": "2037-07-05",
+  "departure_burn": {
+   "command_kms": 5.291861573055171,
+   "duration_s": 293.9923096141762,
+   "ignition_or_cutoff_radius_km": 7002.033595380797,
+   "closure_m": 0.000233964560607707,
+   "angle_rad": 2.2884527365615046
+  },
+  "capture": {
+   "command_kms": 7.927133132082034,
+   "duration_s": 660.5944276735028,
+   "ignition_or_cutoff_radius_km": 4669.455152283554,
+   "closure_m": 0.00012629295124468444,
+   "angle_rad": 1.2895915945431073
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2465285.5004725466,
+   "date": "2037-08-15",
+   "wait_days": 40.0041592525437,
+   "crossrange_km": 2.028312796049139,
+   "solar_elevation_deg": 3.9170436122448824,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 568
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.709044377360678,
+    "stage_dry_t": 20.62,
+    "prop_t": 171.32017766945387,
+    "wet_stack_t": 295.1045751676202,
+    "tank_pairs": 18,
+    "engines": 36,
+    "component_t": {
+     "tank_pair": 9.540000000000001,
+     "valves_and_feeds": 2.16,
+     "pod_truss": 3.2399999999999998,
+     "engine": 5.040000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.6852807106778155
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 295.1045751676202,
+    "command_kms": 2.709044377360678,
+    "stage_dry_t": 55.45,
+    "prop_t": 485.17481455161794,
+    "wet_stack_t": 835.7293897192382,
+    "tank_pairs": 49,
+    "engines": 101,
+    "component_t": {
+     "tank_pair": 25.970000000000002,
+     "valves_and_feeds": 5.88,
+     "pod_truss": 8.82,
+     "engine": 14.14,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.9406992582064717
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 835.7293897192382,
+    "command_kms": 2.709044377360678,
+    "stage_dry_t": 154.11,
+    "prop_t": 1369.9582785741288,
+    "wet_stack_t": 2359.7976682933668,
+    "tank_pairs": 137,
+    "engines": 284,
+    "component_t": {
+     "tank_pair": 72.61,
+     "valves_and_feeds": 16.439999999999998,
+     "pod_truss": 24.66,
+     "engine": 39.760000000000005,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 5.4798331142965155
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2359.7976682933668,
+    "command_kms": 1.8172871910183905,
+    "stage_dry_t": 194.98000000000002,
+    "prop_t": 1327.6965856724562,
+    "wet_stack_t": 3882.4742539658228,
+    "tank_pairs": 111,
+    "engines": 156,
+    "component_t": {
+     "tank_pair": 79.92,
+     "valves_and_feeds": 13.32,
+     "pod_truss": 19.98,
+     "engine": 81.12,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 5.310786342689825
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 3882.4742539658228,
+    "command_kms": 1.8172871910183905,
+    "stage_dry_t": 319.4,
+    "prop_t": 2183.6789046861213,
+    "wet_stack_t": 6385.553158651944,
+    "tank_pairs": 182,
+    "engines": 256,
+    "component_t": {
+     "tank_pair": 131.04,
+     "valves_and_feeds": 21.84,
+     "pod_truss": 32.76,
+     "engine": 133.12,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 8.734715618744486
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 6385.553158651944,
+    "command_kms": 1.8172871910183905,
+    "stage_dry_t": 525.5600000000001,
+    "prop_t": 3591.6477029751845,
+    "wet_stack_t": 10502.760861627128,
+    "tank_pairs": 300,
+    "engines": 421,
+    "component_t": {
+     "tank_pair": 216.0,
+     "valves_and_feeds": 36.0,
+     "pod_truss": 54.0,
+     "engine": 218.92000000000002,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 14.366590811900739
+   }
+  ],
+  "initial_LEO_t": 10502.760861627128,
+  "year": 2036,
+  "max_leg_residual_km": 0.008754803924418958
+ },
+ {
+  "route": "EMe",
+  "departure": "2038-05-11",
+  "arrival": "2038-08-23",
+  "departure_burn": {
+   "command_kms": 6.827472556709898,
+   "duration_s": 379.3040309283277,
+   "ignition_or_cutoff_radius_km": 7279.666477676986,
+   "closure_m": 0.00013163995379692481,
+   "angle_rad": 2.154019670733921
+  },
+  "capture": {
+   "command_kms": 6.113168892833745,
+   "duration_s": 509.4307410694787,
+   "ignition_or_cutoff_radius_km": 3649.107134341782,
+   "closure_m": 9.133824905032564e-06,
+   "angle_rad": 1.278326418570857
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2465674.0006568404,
+   "date": "2038-09-07",
+   "wait_days": 15.279248749347612,
+   "crossrange_km": 2.289289576533609,
+   "solar_elevation_deg": 5.033880364221628,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 216
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.1043896309445818,
+    "stage_dry_t": 14.520000000000001,
+    "prop_t": 113.32035529298123,
+    "wet_stack_t": 231.0047527911476,
+    "tank_pairs": 12,
+    "engines": 28,
+    "component_t": {
+     "tank_pair": 6.36,
+     "valves_and_feeds": 1.44,
+     "pod_truss": 2.16,
+     "engine": 3.9200000000000004,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.45328142117192494
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 231.0047527911476,
+    "command_kms": 2.1043896309445818,
+    "stage_dry_t": 30.900000000000002,
+    "prop_t": 252.1926463503855,
+    "wet_stack_t": 514.0973991415331,
+    "tank_pairs": 26,
+    "engines": 62,
+    "component_t": {
+     "tank_pair": 13.780000000000001,
+     "valves_and_feeds": 3.12,
+     "pod_truss": 4.68,
+     "engine": 8.680000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.008770585401542
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 514.0973991415331,
+    "command_kms": 2.1043896309445818,
+    "stage_dry_t": 66.3,
+    "prop_t": 558.8747606314213,
+    "wet_stack_t": 1139.2721597729542,
+    "tank_pairs": 56,
+    "engines": 137,
+    "component_t": {
+     "tank_pair": 29.68,
+     "valves_and_feeds": 6.72,
+     "pod_truss": 10.08,
+     "engine": 19.180000000000003,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.235499042525685
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1139.2721597729542,
+    "command_kms": 2.3291575189032994,
+    "stage_dry_t": 122.38,
+    "prop_t": 895.9215680277603,
+    "wet_stack_t": 2157.5737278007146,
+    "tank_pairs": 75,
+    "engines": 87,
+    "component_t": {
+     "tank_pair": 54.0,
+     "valves_and_feeds": 9.0,
+     "pod_truss": 13.5,
+     "engine": 45.24,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.583686272111041
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2157.5737278007146,
+    "command_kms": 2.3291575189032994,
+    "stage_dry_t": 230.76,
+    "prop_t": 1695.9981257986922,
+    "wet_stack_t": 4084.3318535994067,
+    "tank_pairs": 142,
+    "engines": 164,
+    "component_t": {
+     "tank_pair": 102.24,
+     "valves_and_feeds": 17.04,
+     "pod_truss": 25.56,
+     "engine": 85.28,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 6.783992503194769
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4084.3318535994067,
+    "command_kms": 2.3291575189032994,
+    "stage_dry_t": 435.2,
+    "prop_t": 3209.3997015444183,
+    "wet_stack_t": 7728.931555143825,
+    "tank_pairs": 268,
+    "engines": 310,
+    "component_t": {
+     "tank_pair": 192.95999999999998,
+     "valves_and_feeds": 32.16,
+     "pod_truss": 48.239999999999995,
+     "engine": 161.20000000000002,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 12.837598806177674
+   }
+  ],
+  "initial_LEO_t": 7728.931555143825,
+  "year": 2038,
+  "max_leg_residual_km": 0.00642174535077028
+ },
+ {
+  "route": "EVMe",
+  "departure": "2038-01-01",
+  "arrival": "2038-10-01",
+  "departure_burn": {
+   "command_kms": 4.2789755826340725,
+   "duration_s": 237.72086570189293,
+   "ignition_or_cutoff_radius_km": 6892.253294540944,
+   "closure_m": 0.0007487257767981178,
+   "angle_rad": 2.470772482098601
+  },
+  "capture": {
+   "command_kms": 7.698945507721736,
+   "duration_s": 641.5787923101446,
+   "ignition_or_cutoff_radius_km": 4518.6895156381825,
+   "closure_m": 2.7748720203401388e-05,
+   "angle_rad": 1.2887897683943772
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2465820.7421068638,
+   "date": "2039-02-01",
+   "wait_days": 122.4878396763548,
+   "crossrange_km": 1.8321026076743354,
+   "solar_elevation_deg": 4.716085409710455,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 1742
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.632981835907245,
+    "stage_dry_t": 19.65,
+    "prop_t": 162.9007356175513,
+    "wet_stack_t": 285.71513311571766,
+    "tank_pairs": 17,
+    "engines": 35,
+    "component_t": {
+     "tank_pair": 9.01,
+     "valves_and_feeds": 2.04,
+     "pod_truss": 3.06,
+     "engine": 4.9,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.6516029424702052
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 285.71513311571766,
+    "command_kms": 2.632981835907245,
+    "stage_dry_t": 51.29,
+    "prop_t": 447.0028368804305,
+    "wet_stack_t": 784.0079699961482,
+    "tank_pairs": 45,
+    "engines": 95,
+    "component_t": {
+     "tank_pair": 23.85,
+     "valves_and_feeds": 5.3999999999999995,
+     "pod_truss": 8.1,
+     "engine": 13.3,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.788011347521722
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 784.0079699961482,
+    "command_kms": 2.632981835907245,
+    "stage_dry_t": 138.85,
+    "prop_t": 1224.076698215591,
+    "wet_stack_t": 2146.9346682117393,
+    "tank_pairs": 123,
+    "engines": 258,
+    "component_t": {
+     "tank_pair": 65.19,
+     "valves_and_feeds": 14.76,
+     "pod_truss": 22.14,
+     "engine": 36.120000000000005,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 4.896306792862364
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2146.9346682117393,
+    "command_kms": 1.479658527544691,
+    "stage_dry_t": 147.8,
+    "prop_t": 931.4585620884337,
+    "wet_stack_t": 3226.193230300173,
+    "tank_pairs": 78,
+    "engines": 130,
+    "component_t": {
+     "tank_pair": 56.16,
+     "valves_and_feeds": 9.36,
+     "pod_truss": 14.04,
+     "engine": 67.60000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.725834248353735
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 3226.193230300173,
+    "command_kms": 1.479658527544691,
+    "stage_dry_t": 220.86,
+    "prop_t": 1399.1976021523305,
+    "wet_stack_t": 4846.250832452504,
+    "tank_pairs": 117,
+    "engines": 194,
+    "component_t": {
+     "tank_pair": 84.24,
+     "valves_and_feeds": 14.04,
+     "pod_truss": 21.06,
+     "engine": 100.88000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 5.596790408609322
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4846.250832452504,
+    "command_kms": 1.479658527544691,
+    "stage_dry_t": 332.0,
+    "prop_t": 2101.9101429657694,
+    "wet_stack_t": 7280.160975418274,
+    "tank_pairs": 176,
+    "engines": 292,
+    "component_t": {
+     "tank_pair": 126.72,
+     "valves_and_feeds": 21.119999999999997,
+     "pod_truss": 31.68,
+     "engine": 151.84,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 8.407640571863078
+   }
+  ],
+  "initial_LEO_t": 7280.160975418274,
+  "year": 2038,
+  "max_leg_residual_km": 0.0005160433033066334
+ },
+ {
+  "route": "EMe",
+  "departure": "2040-04-25",
+  "arrival": "2040-07-18",
+  "departure_burn": {
+   "command_kms": 6.992143894974731,
+   "duration_s": 388.4524386097073,
+   "ignition_or_cutoff_radius_km": 7318.741412921499,
+   "closure_m": 0.00017779075287100484,
+   "angle_rad": 2.144668193913863
+  },
+  "capture": {
+   "command_kms": 7.300638181697474,
+   "duration_s": 608.3865151414561,
+   "ignition_or_cutoff_radius_km": 4270.696453541864,
+   "closure_m": 6.316417443598673e-06,
+   "angle_rad": 1.2870802224415023
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2466371.408019118,
+   "date": "2040-08-04",
+   "wait_days": 17.31229507930307,
+   "crossrange_km": 2.2884595412240123,
+   "solar_elevation_deg": 5.028189814840287,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 245
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.5002127272324914,
+    "stage_dry_t": 17.71,
+    "prop_t": 148.57420258275528,
+    "wet_stack_t": 269.44860008092166,
+    "tank_pairs": 15,
+    "engines": 33,
+    "component_t": {
+     "tank_pair": 7.95,
+     "valves_and_feeds": 1.7999999999999998,
+     "pod_truss": 2.6999999999999997,
+     "engine": 4.62,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.5942968103310211
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 269.44860008092166,
+    "command_kms": 2.5002127272324914,
+    "stage_dry_t": 44.910000000000004,
+    "prop_t": 386.39761023638374,
+    "wet_stack_t": 700.7562103173054,
+    "tank_pairs": 39,
+    "engines": 85,
+    "component_t": {
+     "tank_pair": 20.67,
+     "valves_and_feeds": 4.68,
+     "pod_truss": 7.02,
+     "engine": 11.9,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.545590440945535
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 700.7562103173054,
+    "command_kms": 2.5002127272324914,
+    "stage_dry_t": 115.13000000000001,
+    "prop_t": 1002.8562342823565,
+    "wet_stack_t": 1818.742444599662,
+    "tank_pairs": 101,
+    "engines": 219,
+    "component_t": {
+     "tank_pair": 53.53,
+     "valves_and_feeds": 12.12,
+     "pod_truss": 18.18,
+     "engine": 30.660000000000004,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 4.011424937129426
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1818.742444599662,
+    "command_kms": 2.384047964991577,
+    "stage_dry_t": 199.92,
+    "prop_t": 1477.4877448897212,
+    "wet_stack_t": 3496.150189489383,
+    "tank_pairs": 124,
+    "engines": 140,
+    "component_t": {
+     "tank_pair": 89.28,
+     "valves_and_feeds": 14.879999999999999,
+     "pod_truss": 22.32,
+     "engine": 72.8,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 5.909950979558885
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 3496.150189489383,
+    "command_kms": 2.384047964991577,
+    "stage_dry_t": 382.26,
+    "prop_t": 2838.663561585409,
+    "wet_stack_t": 6717.073751074791,
+    "tank_pairs": 237,
+    "engines": 269,
+    "component_t": {
+     "tank_pair": 170.64,
+     "valves_and_feeds": 28.439999999999998,
+     "pod_truss": 42.66,
+     "engine": 139.88,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 11.354654246341635
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 6717.073751074791,
+    "command_kms": 2.384047964991577,
+    "stage_dry_t": 733.58,
+    "prop_t": 5453.239415078519,
+    "wet_stack_t": 12903.89316615331,
+    "tank_pairs": 455,
+    "engines": 517,
+    "component_t": {
+     "tank_pair": 327.59999999999997,
+     "valves_and_feeds": 54.6,
+     "pod_truss": 81.89999999999999,
+     "engine": 268.84000000000003,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 21.81295766031408
+   }
+  ],
+  "initial_LEO_t": 12903.89316615331,
+  "year": 2040,
+  "max_leg_residual_km": 0.004451628716266983
+ },
+ {
+  "route": "EVMe",
+  "departure": "2040-06-13",
+  "arrival": "2041-02-20",
+  "departure_burn": {
+   "command_kms": 7.615669171795185,
+   "duration_s": 423.0927317663992,
+   "ignition_or_cutoff_radius_km": 7484.793556760486,
+   "closure_m": 0.0006876699065607234,
+   "angle_rad": 2.1147935874175916
+  },
+  "capture": {
+   "command_kms": 8.700277487597527,
+   "duration_s": 725.0231239664605,
+   "ignition_or_cutoff_radius_km": 5226.09611167902,
+   "closure_m": 2.3375283821572018e-05,
+   "angle_rad": 1.2916035182096328
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2466581.113096803,
+   "date": "2041-03-02",
+   "wait_days": 9.7233729367268,
+   "crossrange_km": 2.2103961408358597,
+   "solar_elevation_deg": 2.1781012296112703,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 137
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.9667591625325085,
+    "stage_dry_t": 23.67,
+    "prop_t": 201.69104425637627,
+    "wet_stack_t": 328.5254417545426,
+    "tank_pairs": 21,
+    "engines": 40,
+    "component_t": {
+     "tank_pair": 11.13,
+     "valves_and_feeds": 2.52,
+     "pod_truss": 3.78,
+     "engine": 5.6000000000000005,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.8067641770255051
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 328.5254417545426,
+    "command_kms": 2.9667591625325085,
+    "stage_dry_t": 71.26,
+    "prop_t": 635.7356112890124,
+    "wet_stack_t": 1035.521053043555,
+    "tank_pairs": 64,
+    "engines": 125,
+    "component_t": {
+     "tank_pair": 33.92,
+     "valves_and_feeds": 7.68,
+     "pod_truss": 11.52,
+     "engine": 17.5,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.5429424451560494
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 1035.521053043555,
+    "command_kms": 2.9667591625325085,
+    "stage_dry_t": 221.38,
+    "prop_t": 1998.7139996384535,
+    "wet_stack_t": 3255.6150526820084,
+    "tank_pairs": 200,
+    "engines": 391,
+    "component_t": {
+     "tank_pair": 106.0,
+     "valves_and_feeds": 24.0,
+     "pod_truss": 36.0,
+     "engine": 54.74,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 7.994855998553814
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 3255.6150526820084,
+    "command_kms": 2.5918897239317285,
+    "stage_dry_t": 392.94,
+    "prop_t": 2980.9139716835098,
+    "wet_stack_t": 6629.469024365519,
+    "tank_pairs": 249,
+    "engines": 266,
+    "component_t": {
+     "tank_pair": 179.28,
+     "valves_and_feeds": 29.88,
+     "pod_truss": 44.82,
+     "engine": 138.32,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 11.92365588673404
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 6629.469024365519,
+    "command_kms": 2.5918897239317285,
+    "stage_dry_t": 797.56,
+    "prop_t": 6067.973284535138,
+    "wet_stack_t": 13495.002308900657,
+    "tank_pairs": 506,
+    "engines": 540,
+    "component_t": {
+     "tank_pair": 364.32,
+     "valves_and_feeds": 60.72,
+     "pod_truss": 91.08,
+     "engine": 280.8,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 24.271893138140552
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 13495.002308900657,
+    "command_kms": 2.5918897239317285,
+    "stage_dry_t": 1622.72,
+    "prop_t": 12351.363484979347,
+    "wet_stack_t": 27469.085793880004,
+    "tank_pairs": 1030,
+    "engines": 1099,
+    "component_t": {
+     "tank_pair": 741.6,
+     "valves_and_feeds": 123.6,
+     "pod_truss": 185.4,
+     "engine": 571.48,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 49.405453939917386
+   }
+  ],
+  "initial_LEO_t": 27469.085793880004,
+  "year": 2040,
+  "max_leg_residual_km": 0.004148150391248988
+ },
+ {
+  "route": "EMe",
+  "departure": "2042-05-11",
+  "arrival": "2042-10-01",
+  "departure_burn": {
+   "command_kms": 9.221364092064512,
+   "duration_s": 512.2980051146951,
+   "ignition_or_cutoff_radius_km": 8054.353716065988,
+   "closure_m": 0.000106365182633128,
+   "angle_rad": 2.0655426680785984
+  },
+  "capture": {
+   "command_kms": 6.403785645079194,
+   "duration_s": 533.6488037565995,
+   "ignition_or_cutoff_radius_km": 3784.6871912752868,
+   "closure_m": 0.00014545416747605843,
+   "angle_rad": 1.2811470659151512
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2467232.369565518,
+   "date": "2042-12-13",
+   "wait_days": 73.0265850114121,
+   "crossrange_km": 2.38000569152159,
+   "solar_elevation_deg": 4.901884269115213,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 1038
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.2012618816930645,
+    "stage_dry_t": 15.49,
+    "prop_t": 121.61565290926266,
+    "wet_stack_t": 240.27005040742904,
+    "tank_pairs": 13,
+    "engines": 29,
+    "component_t": {
+     "tank_pair": 6.890000000000001,
+     "valves_and_feeds": 1.56,
+     "pod_truss": 2.34,
+     "engine": 4.0600000000000005,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.4864626116370507
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 240.27005040742904,
+    "command_kms": 2.2012618816930645,
+    "stage_dry_t": 34.09,
+    "prop_t": 281.2072486654642,
+    "wet_stack_t": 555.5672990728933,
+    "tank_pairs": 29,
+    "engines": 67,
+    "component_t": {
+     "tank_pair": 15.370000000000001,
+     "valves_and_feeds": 3.48,
+     "pod_truss": 5.22,
+     "engine": 9.38,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.1248289946618568
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 555.5672990728933,
+    "command_kms": 2.2012618816930645,
+    "stage_dry_t": 76.15,
+    "prop_t": 647.4830549960284,
+    "wet_stack_t": 1279.2003540689216,
+    "tank_pairs": 65,
+    "engines": 154,
+    "component_t": {
+     "tank_pair": 34.45,
+     "valves_and_feeds": 7.8,
+     "pod_truss": 11.7,
+     "engine": 21.560000000000002,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.5899322199841137
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1279.2003540689216,
+    "command_kms": 3.127121364021504,
+    "stage_dry_t": 196.68,
+    "prop_t": 1558.626678769374,
+    "wet_stack_t": 3034.5070328382953,
+    "tank_pairs": 130,
+    "engines": 122,
+    "component_t": {
+     "tank_pair": 93.6,
+     "valves_and_feeds": 15.6,
+     "pod_truss": 23.4,
+     "engine": 63.440000000000005,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 6.2345067150774955
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 3034.5070328382953,
+    "command_kms": 3.127121364021504,
+    "stage_dry_t": 464.56,
+    "prop_t": 3695.2448165249293,
+    "wet_stack_t": 7194.311849363225,
+    "tank_pairs": 308,
+    "engines": 288,
+    "component_t": {
+     "tank_pair": 221.76,
+     "valves_and_feeds": 36.96,
+     "pod_truss": 55.44,
+     "engine": 149.76,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 14.780979266099717
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 7194.311849363225,
+    "command_kms": 3.127121364021504,
+    "stage_dry_t": 1100.4,
+    "prop_t": 8759.761010084045,
+    "wet_stack_t": 17054.47285944727,
+    "tank_pairs": 730,
+    "engines": 683,
+    "component_t": {
+     "tank_pair": 525.6,
+     "valves_and_feeds": 87.6,
+     "pod_truss": 131.4,
+     "engine": 355.16,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 35.03904404033618
+   }
+  ],
+  "initial_LEO_t": 17054.47285944727,
+  "year": 2042,
+  "max_leg_residual_km": 0.005491586877078509
+ },
+ {
+  "route": "EVMe",
+  "departure": "2042-12-11",
+  "arrival": "2043-10-31",
+  "departure_burn": {
+   "command_kms": 4.692173474219665,
+   "duration_s": 260.6763041233147,
+   "ignition_or_cutoff_radius_km": 6930.995103987546,
+   "closure_m": 5.2492880830496816e-05,
+   "angle_rad": 2.3809530488791237
+  },
+  "capture": {
+   "command_kms": 9.508403349519572,
+   "duration_s": 792.3669457932976,
+   "ignition_or_cutoff_radius_km": 5880.835035763328,
+   "closure_m": 1.4558330080443115e-05,
+   "angle_rad": 1.2929166722191536
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2467584.8664289033,
+   "date": "2043-12-01",
+   "wait_days": 30.451969887439002,
+   "crossrange_km": 1.0497780644709938,
+   "solar_elevation_deg": 4.912936473987509,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 432
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 3.236134449839857,
+    "stage_dry_t": 26.860000000000003,
+    "prop_t": 237.29303343866485,
+    "wet_stack_t": 367.3174309368312,
+    "tank_pairs": 24,
+    "engines": 45,
+    "component_t": {
+     "tank_pair": 12.72,
+     "valves_and_feeds": 2.88,
+     "pod_truss": 4.32,
+     "engine": 6.300000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.9491721337546594
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 367.3174309368312,
+    "command_kms": 3.236134449839857,
+    "stage_dry_t": 92.2,
+    "prop_t": 838.6140386190258,
+    "wet_stack_t": 1298.131469555857,
+    "tank_pairs": 84,
+    "engines": 156,
+    "component_t": {
+     "tank_pair": 44.52,
+     "valves_and_feeds": 10.08,
+     "pod_truss": 15.12,
+     "engine": 21.840000000000003,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.3544561544761033
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 1298.131469555857,
+    "command_kms": 3.236134449839857,
+    "stage_dry_t": 323.32,
+    "prop_t": 2959.1303262137108,
+    "wet_stack_t": 4580.581795769567,
+    "tank_pairs": 296,
+    "engines": 550,
+    "component_t": {
+     "tank_pair": 156.88,
+     "valves_and_feeds": 35.519999999999996,
+     "pod_truss": 53.28,
+     "engine": 77.00000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 11.836521304854843
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4580.581795769567,
+    "command_kms": 1.6173911580732216,
+    "stage_dry_t": 338.06,
+    "prop_t": 2219.5574651127336,
+    "wet_stack_t": 7138.199260882301,
+    "tank_pairs": 185,
+    "engines": 286,
+    "component_t": {
+     "tank_pair": 133.2,
+     "valves_and_feeds": 22.2,
+     "pod_truss": 33.3,
+     "engine": 148.72,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 8.878229860450935
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 7138.199260882301,
+    "command_kms": 1.6173911580732216,
+    "stage_dry_t": 526.8199999999999,
+    "prop_t": 3458.8716615543585,
+    "wet_stack_t": 11123.89092243666,
+    "tank_pairs": 289,
+    "engines": 445,
+    "component_t": {
+     "tank_pair": 208.07999999999998,
+     "valves_and_feeds": 34.68,
+     "pod_truss": 52.019999999999996,
+     "engine": 231.4,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 13.835486646217435
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 11123.89092243666,
+    "command_kms": 1.6173911580732216,
+    "stage_dry_t": 820.52,
+    "prop_t": 5389.964858199319,
+    "wet_stack_t": 17334.37578063598,
+    "tank_pairs": 450,
+    "engines": 694,
+    "component_t": {
+     "tank_pair": 324.0,
+     "valves_and_feeds": 54.0,
+     "pod_truss": 81.0,
+     "engine": 360.88,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 21.559859432797275
+   }
+  ],
+  "initial_LEO_t": 17334.37578063598,
+  "year": 2042,
+  "max_leg_residual_km": 0.0014035513024557877
+ },
+ {
+  "route": "EMe",
+  "departure": "2044-05-09",
+  "arrival": "2044-08-31",
+  "departure_burn": {
+   "command_kms": 7.258166057768227,
+   "duration_s": 403.2314476537904,
+   "ignition_or_cutoff_radius_km": 7386.0280459929745,
+   "closure_m": 0.0005383096633402499,
+   "angle_rad": 2.130931380580586
+  },
+  "capture": {
+   "command_kms": 6.106244069334744,
+   "duration_s": 508.853672444562,
+   "ignition_or_cutoff_radius_km": 3646.0083043585264,
+   "closure_m": 9.094447593415256e-06,
+   "angle_rad": 1.2782521685831774
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2467933.098257952,
+   "date": "2044-11-13",
+   "wait_days": 74.01258491092568,
+   "crossrange_km": 1.0516211437020215,
+   "solar_elevation_deg": 4.774197153902819,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 1052
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.102081356444915,
+    "stage_dry_t": 14.520000000000001,
+    "prop_t": 113.14916241597984,
+    "wet_stack_t": 230.8335599141462,
+    "tank_pairs": 12,
+    "engines": 28,
+    "component_t": {
+     "tank_pair": 6.36,
+     "valves_and_feeds": 1.44,
+     "pod_truss": 2.16,
+     "engine": 3.9200000000000004,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.4525966496639194
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 230.8335599141462,
+    "command_kms": 2.102081356444915,
+    "stage_dry_t": 30.900000000000002,
+    "prop_t": 251.64706375711148,
+    "wet_stack_t": 513.3806236712577,
+    "tank_pairs": 26,
+    "engines": 62,
+    "component_t": {
+     "tank_pair": 13.780000000000001,
+     "valves_and_feeds": 3.12,
+     "pod_truss": 4.68,
+     "engine": 8.680000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.006588255028446
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 513.3806236712577,
+    "command_kms": 2.102081356444915,
+    "stage_dry_t": 66.3,
+    "prop_t": 557.3413165343144,
+    "wet_stack_t": 1137.021940205572,
+    "tank_pairs": 56,
+    "engines": 137,
+    "component_t": {
+     "tank_pair": 29.68,
+     "valves_and_feeds": 6.72,
+     "pod_truss": 10.08,
+     "engine": 19.180000000000003,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.2293652661372576
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1137.021940205572,
+    "command_kms": 2.4727220192560755,
+    "stage_dry_t": 131.08,
+    "prop_t": 973.5452561053307,
+    "wet_stack_t": 2241.6471963109025,
+    "tank_pairs": 82,
+    "engines": 90,
+    "component_t": {
+     "tank_pair": 59.04,
+     "valves_and_feeds": 9.84,
+     "pod_truss": 14.76,
+     "engine": 46.800000000000004,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.894181024421323
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2241.6471963109025,
+    "command_kms": 2.4727220192560755,
+    "stage_dry_t": 255.88,
+    "prop_t": 1917.3977082381587,
+    "wet_stack_t": 4414.9249045490615,
+    "tank_pairs": 160,
+    "engines": 177,
+    "component_t": {
+     "tank_pair": 115.19999999999999,
+     "valves_and_feeds": 19.2,
+     "pod_truss": 28.799999999999997,
+     "engine": 92.04,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 7.669590832952635
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4414.9249045490615,
+    "command_kms": 2.4727220192560755,
+    "stage_dry_t": 502.9,
+    "prop_t": 3775.5049135909776,
+    "wet_stack_t": 8693.329818140039,
+    "tank_pairs": 315,
+    "engines": 348,
+    "component_t": {
+     "tank_pair": 226.79999999999998,
+     "valves_and_feeds": 37.8,
+     "pod_truss": 56.699999999999996,
+     "engine": 180.96,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 15.102019654363911
+   }
+  ],
+  "initial_LEO_t": 8693.329818140039,
+  "year": 2044,
+  "max_leg_residual_km": 0.005741905354788655
+ },
+ {
+  "route": "EVMe",
+  "departure": "2044-08-20",
+  "arrival": "2045-06-12",
+  "departure_burn": {
+   "command_kms": 5.184734291076661,
+   "duration_s": 288.0407939487034,
+   "ignition_or_cutoff_radius_km": 6987.963640384003,
+   "closure_m": 0.00015256534781591196,
+   "angle_rad": 2.30257169328148
+  },
+  "capture": {
+   "command_kms": 6.954999738256564,
+   "duration_s": 579.5833115213803,
+   "ignition_or_cutoff_radius_km": 4071.395167081105,
+   "closure_m": 0.00020634376220991747,
+   "angle_rad": 1.2851964905081399
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2468156.3648896855,
+   "date": "2045-06-24",
+   "wait_days": 11.970947885773274,
+   "crossrange_km": 1.1910303153216866,
+   "solar_elevation_deg": 3.9345027558265238,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 169
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.384999912752188,
+    "stage_dry_t": 16.6,
+    "prop_t": 137.50289789357527,
+    "wet_stack_t": 257.26729539174164,
+    "tank_pairs": 14,
+    "engines": 31,
+    "component_t": {
+     "tank_pair": 7.42,
+     "valves_and_feeds": 1.68,
+     "pod_truss": 2.52,
+     "engine": 4.340000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.5500115915743011
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 257.26729539174164,
+    "command_kms": 2.384999912752188,
+    "stage_dry_t": 40.47,
+    "prop_t": 341.83565218525575,
+    "wet_stack_t": 639.5729475769974,
+    "tank_pairs": 35,
+    "engines": 77,
+    "component_t": {
+     "tank_pair": 18.55,
+     "valves_and_feeds": 4.2,
+     "pod_truss": 6.3,
+     "engine": 10.780000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.367342608741023
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 639.5729475769974,
+    "command_kms": 2.384999912752188,
+    "stage_dry_t": 97.93,
+    "prop_t": 846.7357129103688,
+    "wet_stack_t": 1584.2386604873664,
+    "tank_pairs": 85,
+    "engines": 191,
+    "component_t": {
+     "tank_pair": 45.050000000000004,
+     "valves_and_feeds": 10.2,
+     "pod_truss": 15.299999999999999,
+     "engine": 26.740000000000002,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.386942851641475
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1584.2386604873664,
+    "command_kms": 1.7815780970255537,
+    "stage_dry_t": 129.17999999999998,
+    "prop_t": 869.1010913255,
+    "wet_stack_t": 2582.519751812866,
+    "tank_pairs": 73,
+    "engines": 104,
+    "component_t": {
+     "tank_pair": 52.559999999999995,
+     "valves_and_feeds": 8.76,
+     "pod_truss": 13.139999999999999,
+     "engine": 54.08,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.476404365302
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2582.519751812866,
+    "command_kms": 1.7815780970255537,
+    "stage_dry_t": 208.88,
+    "prop_t": 1415.8877958853534,
+    "wet_stack_t": 4207.28754769822,
+    "tank_pairs": 118,
+    "engines": 169,
+    "component_t": {
+     "tank_pair": 84.96,
+     "valves_and_feeds": 14.16,
+     "pod_truss": 21.24,
+     "engine": 87.88000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 5.663551183541414
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4207.28754769822,
+    "command_kms": 1.7815780970255537,
+    "stage_dry_t": 340.5,
+    "prop_t": 2306.78421565503,
+    "wet_stack_t": 6854.5717633532495,
+    "tank_pairs": 193,
+    "engines": 275,
+    "component_t": {
+     "tank_pair": 138.96,
+     "valves_and_feeds": 23.16,
+     "pod_truss": 34.74,
+     "engine": 143.0,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 9.227136862620121
+   }
+  ],
+  "initial_LEO_t": 6854.5717633532495,
+  "year": 2044,
+  "max_leg_residual_km": 0.006048895529812998
+ },
+ {
+  "route": "EMe",
+  "departure": "2048-05-12",
+  "arrival": "2048-10-10",
+  "departure_burn": {
+   "command_kms": 9.71595081208106,
+   "duration_s": 539.7750451156145,
+   "ignition_or_cutoff_radius_km": 8273.496638737799,
+   "closure_m": 8.792982425642782e-05,
+   "angle_rad": 2.055644079169127
+  },
+  "capture": {
+   "command_kms": 6.563982273429934,
+   "duration_s": 546.9985227858278,
+   "ignition_or_cutoff_radius_km": 3864.034751072447,
+   "closure_m": 0.00011576770071460418,
+   "angle_rad": 1.2824808037754947
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2469373.8923137416,
+   "date": "2048-10-24",
+   "wait_days": 14.151876945395685,
+   "crossrange_km": 2.269599096540134,
+   "solar_elevation_deg": 4.999235087776919,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 200
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.254660757809978,
+    "stage_dry_t": 15.63,
+    "prop_t": 125.921621951133,
+    "wet_stack_t": 244.71601944929938,
+    "tank_pairs": 13,
+    "engines": 30,
+    "component_t": {
+     "tank_pair": 6.890000000000001,
+     "valves_and_feeds": 1.56,
+     "pod_truss": 2.34,
+     "engine": 4.2,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.5036864878045321
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 244.71601944929938,
+    "command_kms": 2.254660757809978,
+    "stage_dry_t": 35.34,
+    "prop_t": 296.85834474456726,
+    "wet_stack_t": 576.9143641938666,
+    "tank_pairs": 30,
+    "engines": 70,
+    "component_t": {
+     "tank_pair": 15.9,
+     "valves_and_feeds": 3.5999999999999996,
+     "pod_truss": 5.3999999999999995,
+     "engine": 9.8,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.1874333789782692
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 576.9143641938666,
+    "command_kms": 2.254660757809978,
+    "stage_dry_t": 81.56,
+    "prop_t": 697.9803904793793,
+    "wet_stack_t": 1356.454754673246,
+    "tank_pairs": 70,
+    "engines": 163,
+    "component_t": {
+     "tank_pair": 37.1,
+     "valves_and_feeds": 8.4,
+     "pod_truss": 12.6,
+     "engine": 22.820000000000004,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.7919215619175173
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1356.454754673246,
+    "command_kms": 3.29198360402702,
+    "stage_dry_t": 224.35999999999999,
+    "prop_t": 1795.655299542111,
+    "wet_stack_t": 3376.470054215357,
+    "tank_pairs": 150,
+    "engines": 136,
+    "component_t": {
+     "tank_pair": 108.0,
+     "valves_and_feeds": 18.0,
+     "pod_truss": 27.0,
+     "engine": 70.72,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 7.182621198168444
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 3376.470054215357,
+    "command_kms": 3.29198360402702,
+    "stage_dry_t": 555.82,
+    "prop_t": 4466.707724174839,
+    "wet_stack_t": 8398.997778390196,
+    "tank_pairs": 373,
+    "engines": 336,
+    "component_t": {
+     "tank_pair": 268.56,
+     "valves_and_feeds": 44.76,
+     "pod_truss": 67.14,
+     "engine": 174.72,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 17.86683089669936
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 8398.997778390196,
+    "command_kms": 3.29198360402702,
+    "stage_dry_t": 1379.88,
+    "prop_t": 11107.87564098267,
+    "wet_stack_t": 20886.753419372864,
+    "tank_pairs": 926,
+    "engines": 836,
+    "component_t": {
+     "tank_pair": 666.72,
+     "valves_and_feeds": 111.11999999999999,
+     "pod_truss": 166.68,
+     "engine": 434.72,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 44.43150256393068
+   }
+  ],
+  "initial_LEO_t": 20886.753419372864,
+  "year": 2048,
+  "max_leg_residual_km": 0.004295685978326948
+ },
+ {
+  "route": "EVMe",
+  "departure": "2048-12-30",
+  "arrival": "2049-11-02",
+  "departure_burn": {
+   "command_kms": 4.044307903534073,
+   "duration_s": 224.68377241855964,
+   "ignition_or_cutoff_radius_km": 6873.584665161273,
+   "closure_m": 0.0007499876971055261,
+   "angle_rad": 2.536993472828383
+  },
+  "capture": {
+   "command_kms": 7.499351363270805,
+   "duration_s": 624.9459469392337,
+   "ignition_or_cutoff_radius_km": 4391.988471933806,
+   "closure_m": 1.6663339987049652e-05,
+   "angle_rad": 1.2879873119104186
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2469869.1091830875,
+   "date": "2050-03-03",
+   "wait_days": 121.08394398205972,
+   "crossrange_km": 2.2380921521949064,
+   "solar_elevation_deg": 4.815143142908309,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 1722
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.566450454423602,
+    "stage_dry_t": 18.68,
+    "prop_t": 155.61340846506226,
+    "wet_stack_t": 277.4578059632286,
+    "tank_pairs": 16,
+    "engines": 34,
+    "component_t": {
+     "tank_pair": 8.48,
+     "valves_and_feeds": 1.92,
+     "pod_truss": 2.88,
+     "engine": 4.760000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.6224536338602491
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 277.4578059632286,
+    "command_kms": 2.566450454423602,
+    "stage_dry_t": 47.96,
+    "prop_t": 415.60691341530367,
+    "wet_stack_t": 741.0247193785323,
+    "tank_pairs": 42,
+    "engines": 89,
+    "component_t": {
+     "tank_pair": 22.26,
+     "valves_and_feeds": 5.04,
+     "pod_truss": 7.56,
+     "engine": 12.46,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.6624276536612146
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 741.0247193785323,
+    "command_kms": 2.566450454423602,
+    "stage_dry_t": 125.95,
+    "prop_t": 1107.2555973495998,
+    "wet_stack_t": 1974.230316728132,
+    "tank_pairs": 111,
+    "engines": 237,
+    "component_t": {
+     "tank_pair": 58.830000000000005,
+     "valves_and_feeds": 13.32,
+     "pod_truss": 19.98,
+     "engine": 33.18,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 4.4290223893983995
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1974.230316728132,
+    "command_kms": 1.401435967844691,
+    "stage_dry_t": 129.82,
+    "prop_t": 801.2154850574217,
+    "wet_stack_t": 2905.265801785554,
+    "tank_pairs": 67,
+    "engines": 117,
+    "component_t": {
+     "tank_pair": 48.239999999999995,
+     "valves_and_feeds": 8.04,
+     "pod_truss": 12.059999999999999,
+     "engine": 60.84,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.2048619402296867
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2905.265801785554,
+    "command_kms": 1.401435967844691,
+    "stage_dry_t": 190.54,
+    "prop_t": 1178.872732938397,
+    "wet_stack_t": 4274.678534723951,
+    "tank_pairs": 99,
+    "engines": 171,
+    "component_t": {
+     "tank_pair": 71.28,
+     "valves_and_feeds": 11.879999999999999,
+     "pod_truss": 17.82,
+     "engine": 88.92,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 4.715490931753588
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4274.678534723951,
+    "command_kms": 1.401435967844691,
+    "stage_dry_t": 279.58,
+    "prop_t": 1734.246767753149,
+    "wet_stack_t": 6288.5053024771005,
+    "tank_pairs": 145,
+    "engines": 252,
+    "component_t": {
+     "tank_pair": 104.39999999999999,
+     "valves_and_feeds": 17.4,
+     "pod_truss": 26.099999999999998,
+     "engine": 131.04,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 6.936987071012596
+   }
+  ],
+  "initial_LEO_t": 6288.5053024771005,
+  "year": 2048,
+  "max_leg_residual_km": 0.000388928768739854
+ },
+ {
+  "route": "EMe",
+  "departure": "2050-05-09",
+  "arrival": "2050-09-09",
+  "departure_burn": {
+   "command_kms": 7.83640611588026,
+   "duration_s": 435.35589532668115,
+   "ignition_or_cutoff_radius_km": 7550.6890684037135,
+   "closure_m": 0.0005367417602219249,
+   "angle_rad": 2.105981367232358
+  },
+  "capture": {
+   "command_kms": 6.142696779863397,
+   "duration_s": 511.89139832194974,
+   "ignition_or_cutoff_radius_km": 3662.389605750413,
+   "closure_m": 1.036054073415019e-05,
+   "angle_rad": 1.278639111513214
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2470074.583333443,
+   "date": "2050-09-25",
+   "wait_days": 15.137756076266221,
+   "crossrange_km": 1.109536076954685,
+   "solar_elevation_deg": 5.029847513350695,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 214
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.114232259954466,
+    "stage_dry_t": 14.520000000000001,
+    "prop_t": 114.05176983785802,
+    "wet_stack_t": 231.73616733602438,
+    "tank_pairs": 12,
+    "engines": 28,
+    "component_t": {
+     "tank_pair": 6.36,
+     "valves_and_feeds": 1.44,
+     "pod_truss": 2.16,
+     "engine": 3.9200000000000004,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.45620707935143207
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 231.73616733602438,
+    "command_kms": 2.114232259954466,
+    "stage_dry_t": 31.040000000000003,
+    "prop_t": 254.6649138969308,
+    "wet_stack_t": 517.4410812329552,
+    "tank_pairs": 26,
+    "engines": 63,
+    "component_t": {
+     "tank_pair": 13.780000000000001,
+     "valves_and_feeds": 3.12,
+     "pod_truss": 4.68,
+     "engine": 8.82,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.0186596555877232
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 517.4410812329552,
+    "command_kms": 2.114232259954466,
+    "stage_dry_t": 67.41,
+    "prop_t": 566.7981680174953,
+    "wet_stack_t": 1151.6492492504503,
+    "tank_pairs": 57,
+    "engines": 139,
+    "component_t": {
+     "tank_pair": 30.21,
+     "valves_and_feeds": 6.84,
+     "pod_truss": 10.26,
+     "engine": 19.46,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.267192672069981
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1151.6492492504503,
+    "command_kms": 2.6654687052934203,
+    "stage_dry_t": 144.4,
+    "prop_t": 1099.227526101158,
+    "wet_stack_t": 2395.276775351608,
+    "tank_pairs": 92,
+    "engines": 96,
+    "component_t": {
+     "tank_pair": 66.24,
+     "valves_and_feeds": 11.04,
+     "pod_truss": 16.56,
+     "engine": 49.92,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 4.396910104404632
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2395.276775351608,
+    "command_kms": 2.6654687052934203,
+    "stage_dry_t": 299.46,
+    "prop_t": 2285.5063885702343,
+    "wet_stack_t": 4980.243163921843,
+    "tank_pairs": 191,
+    "engines": 200,
+    "component_t": {
+     "tank_pair": 137.51999999999998,
+     "valves_and_feeds": 22.919999999999998,
+     "pod_truss": 34.379999999999995,
+     "engine": 104.0,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 9.142025554280938
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4980.243163921843,
+    "command_kms": 2.6654687052934203,
+    "stage_dry_t": 619.84,
+    "prop_t": 4749.638615815443,
+    "wet_stack_t": 10349.721779737287,
+    "tank_pairs": 396,
+    "engines": 414,
+    "component_t": {
+     "tank_pair": 285.12,
+     "valves_and_feeds": 47.519999999999996,
+     "pod_truss": 71.28,
+     "engine": 215.28,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 18.998554463261772
+   }
+  ],
+  "initial_LEO_t": 10349.721779737287,
+  "year": 2050,
+  "max_leg_residual_km": 0.005213543932279353
+ },
+ {
+  "route": "EVMe",
+  "departure": "2050-08-02",
+  "arrival": "2051-01-10",
+  "departure_burn": {
+   "command_kms": 3.6937856764751147,
+   "duration_s": 205.2103153597286,
+   "ignition_or_cutoff_radius_km": 6849.79258926445,
+   "closure_m": 0.0003022684532361176,
+   "angle_rad": 2.6706711806238177
+  },
+  "capture": {
+   "command_kms": 9.466381314807862,
+   "duration_s": 788.8651095673218,
+   "ignition_or_cutoff_radius_km": 5845.008587839119,
+   "closure_m": 1.2026486763083823e-05,
+   "angle_rad": 1.2928624414978134
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2470222.6923067407,
+   "date": "2051-02-20",
+   "wait_days": 40.775561058471396,
+   "crossrange_km": 1.3449808848691378,
+   "solar_elevation_deg": 4.87732724638876,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 579
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 3.2221271049359537,
+    "stage_dry_t": 26.720000000000002,
+    "prop_t": 235.384936084435,
+    "wet_stack_t": 365.26933358260135,
+    "tank_pairs": 24,
+    "engines": 44,
+    "component_t": {
+     "tank_pair": 12.72,
+     "valves_and_feeds": 2.88,
+     "pod_truss": 4.32,
+     "engine": 6.16,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.94153974433774
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 365.26933358260135,
+    "command_kms": 3.2221271049359537,
+    "stage_dry_t": 91.23,
+    "prop_t": 827.2977241892718,
+    "wet_stack_t": 1283.7970577718731,
+    "tank_pairs": 83,
+    "engines": 155,
+    "component_t": {
+     "tank_pair": 43.99,
+     "valves_and_feeds": 9.959999999999999,
+     "pod_truss": 14.94,
+     "engine": 21.700000000000003,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.3091908967570873
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 1283.7970577718731,
+    "command_kms": 3.2221271049359537,
+    "stage_dry_t": 317.91,
+    "prop_t": 2902.7174986506234,
+    "wet_stack_t": 4504.424556422497,
+    "tank_pairs": 291,
+    "engines": 541,
+    "component_t": {
+     "tank_pair": 154.23000000000002,
+     "valves_and_feeds": 34.92,
+     "pod_truss": 52.379999999999995,
+     "engine": 75.74000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 11.610869994602494
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4504.424556422497,
+    "command_kms": 1.284595225491705,
+    "stage_dry_t": 275.04,
+    "prop_t": 1644.713438606534,
+    "wet_stack_t": 6424.177995029031,
+    "tank_pairs": 138,
+    "engines": 257,
+    "component_t": {
+     "tank_pair": 99.36,
+     "valves_and_feeds": 16.56,
+     "pod_truss": 24.84,
+     "engine": 133.64000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 6.578853754426136
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 6424.177995029031,
+    "command_kms": 1.284595225491705,
+    "stage_dry_t": 391.40000000000003,
+    "prop_t": 2345.382539814426,
+    "wet_stack_t": 9160.960534843456,
+    "tank_pairs": 196,
+    "engines": 367,
+    "component_t": {
+     "tank_pair": 141.12,
+     "valves_and_feeds": 23.52,
+     "pod_truss": 35.28,
+     "engine": 190.84,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 9.381530159257704
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 9160.960534843456,
+    "command_kms": 1.284595225491705,
+    "stage_dry_t": 557.1800000000001,
+    "prop_t": 3344.2148481770237,
+    "wet_stack_t": 13062.35538302048,
+    "tank_pairs": 279,
+    "engines": 523,
+    "component_t": {
+     "tank_pair": 200.88,
+     "valves_and_feeds": 33.48,
+     "pod_truss": 50.22,
+     "engine": 271.96000000000004,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 13.376859392708095
+   }
+  ],
+  "initial_LEO_t": 13062.35538302048,
+  "year": 2050,
+  "max_leg_residual_km": 0.00015073144981860527
+ },
+ {
+  "route": "EMe",
+  "departure": "2052-05-09",
+  "arrival": "2052-08-08",
+  "departure_burn": {
+   "command_kms": 6.76245199692312,
+   "duration_s": 375.69177760684,
+   "ignition_or_cutoff_radius_km": 7264.7694580896505,
+   "closure_m": 0.0001319661679175354,
+   "angle_rad": 2.1579074242981537
+  },
+  "capture": {
+   "command_kms": 6.293320200887077,
+   "duration_s": 524.443350073923,
+   "ignition_or_cutoff_radius_km": 3731.880018324298,
+   "closure_m": 7.82852633877947e-05,
+   "angle_rad": 1.2801398695422683
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2470773.668935558,
+   "date": "2052-08-24",
+   "wait_days": 15.20760136234466,
+   "crossrange_km": 2.2655803586074112,
+   "solar_elevation_deg": 5.034089393394171,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 215
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.164440066962359,
+    "stage_dry_t": 14.66,
+    "prop_t": 117.95939856033954,
+    "wet_stack_t": 235.7837960585059,
+    "tank_pairs": 12,
+    "engines": 29,
+    "component_t": {
+     "tank_pair": 6.36,
+     "valves_and_feeds": 1.44,
+     "pod_truss": 2.16,
+     "engine": 4.0600000000000005,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.4718375942413582
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 235.7837960585059,
+    "command_kms": 2.164440066962359,
+    "stage_dry_t": 32.15,
+    "prop_t": 268.2407897527495,
+    "wet_stack_t": 536.1745858112554,
+    "tank_pairs": 27,
+    "engines": 65,
+    "component_t": {
+     "tank_pair": 14.31,
+     "valves_and_feeds": 3.2399999999999998,
+     "pod_truss": 4.859999999999999,
+     "engine": 9.100000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 1.072963159010998
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 536.1745858112554,
+    "command_kms": 2.164440066962359,
+    "stage_dry_t": 71.71,
+    "prop_t": 608.5810889676964,
+    "wet_stack_t": 1216.4656747789518,
+    "tank_pairs": 61,
+    "engines": 146,
+    "component_t": {
+     "tank_pair": 32.33,
+     "valves_and_feeds": 7.319999999999999,
+     "pod_truss": 10.98,
+     "engine": 20.44,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.4343243558707854
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1216.4656747789518,
+    "command_kms": 2.3074839989743734,
+    "stage_dry_t": 129.06,
+    "prop_t": 944.0041596350875,
+    "wet_stack_t": 2289.529834414039,
+    "tank_pairs": 79,
+    "engines": 92,
+    "component_t": {
+     "tank_pair": 56.879999999999995,
+     "valves_and_feeds": 9.48,
+     "pod_truss": 14.219999999999999,
+     "engine": 47.84,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.77601663854035
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2289.529834414039,
+    "command_kms": 2.3074839989743734,
+    "stage_dry_t": 241.56,
+    "prop_t": 1775.7813001148945,
+    "wet_stack_t": 4306.871134528934,
+    "tank_pairs": 148,
+    "engines": 173,
+    "component_t": {
+     "tank_pair": 106.56,
+     "valves_and_feeds": 17.759999999999998,
+     "pod_truss": 26.64,
+     "engine": 89.96000000000001,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 7.103125200459578
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 4306.871134528934,
+    "command_kms": 2.3074839989743734,
+    "stage_dry_t": 454.21999999999997,
+    "prop_t": 3340.322611187203,
+    "wet_stack_t": 8101.413745716138,
+    "tank_pairs": 279,
+    "engines": 325,
+    "component_t": {
+     "tank_pair": 200.88,
+     "valves_and_feeds": 33.48,
+     "pod_truss": 50.22,
+     "engine": 169.0,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 13.361290444748812
+   }
+  ],
+  "initial_LEO_t": 8101.413745716138,
+  "year": 2052,
+  "max_leg_residual_km": 0.005627896519414646
+ },
+ {
+  "route": "EVMe",
+  "departure": "2052-08-10",
+  "arrival": "2053-05-20",
+  "departure_burn": {
+   "command_kms": 5.033167224838786,
+   "duration_s": 279.6204013799326,
+   "ignition_or_cutoff_radius_km": 6969.1080850898825,
+   "closure_m": 7.103148006655055e-05,
+   "angle_rad": 2.3241514576186826
+  },
+  "capture": {
+   "command_kms": 5.96667034912362,
+   "duration_s": 497.222529093635,
+   "ignition_or_cutoff_radius_km": 3584.857605297988,
+   "closure_m": 2.750794115196402e-06,
+   "angle_rad": 1.2766779785524838
+  },
+  "site": {
+   "site_deg": [
+    85,
+    0
+   ],
+   "JD_TDB": 2471084.801649869,
+   "date": "2053-07-01",
+   "wait_days": 42.11120539249335,
+   "crossrange_km": 2.3530290569460806,
+   "solar_elevation_deg": 2.5946921290107894,
+   "assumed_divert_kms": 0.08,
+   "polar_inclination_deg": 90,
+   "orbit_count": 598
+  },
+  "stages_from_payload": [
+   {
+    "kind": "storable",
+    "downstream_t": 103.16439749816637,
+    "command_kms": 2.0555567830412067,
+    "stage_dry_t": 13.69,
+    "prop_t": 108.95193160066246,
+    "wet_stack_t": 225.80632909882883,
+    "tank_pairs": 11,
+    "engines": 28,
+    "component_t": {
+     "tank_pair": 5.83,
+     "valves_and_feeds": 1.3199999999999998,
+     "pod_truss": 1.98,
+     "engine": 3.9200000000000004,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.43580772640264986
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 225.80632909882883,
+    "command_kms": 2.0555567830412067,
+    "stage_dry_t": 28.96,
+    "prop_t": 237.53734781408647,
+    "wet_stack_t": 492.3036769129153,
+    "tank_pairs": 24,
+    "engines": 60,
+    "component_t": {
+     "tank_pair": 12.72,
+     "valves_and_feeds": 2.88,
+     "pod_truss": 4.32,
+     "engine": 8.4,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 0.9501493912563459
+   },
+   {
+    "kind": "storable",
+    "downstream_t": 492.3036769129153,
+    "command_kms": 2.0555567830412067,
+    "stage_dry_t": 61.86000000000001,
+    "prop_t": 516.6874701787323,
+    "wet_stack_t": 1070.8511470916476,
+    "tank_pairs": 52,
+    "engines": 129,
+    "component_t": {
+     "tank_pair": 27.560000000000002,
+     "valves_and_feeds": 6.24,
+     "pod_truss": 9.36,
+     "engine": 18.060000000000002,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.066749880714929
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1070.8511470916476,
+    "command_kms": 1.7310557416129289,
+    "stage_dry_t": 85.48,
+    "prop_t": 566.3472937246897,
+    "wet_stack_t": 1722.6784408163373,
+    "tank_pairs": 48,
+    "engines": 69,
+    "component_t": {
+     "tank_pair": 34.56,
+     "valves_and_feeds": 5.76,
+     "pod_truss": 8.64,
+     "engine": 35.88,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 2.265389174898759
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 1722.6784408163373,
+    "command_kms": 1.7310557416129289,
+    "stage_dry_t": 135.88,
+    "prop_t": 910.2838281515964,
+    "wet_stack_t": 2768.8422689679337,
+    "tank_pairs": 76,
+    "engines": 111,
+    "component_t": {
+     "tank_pair": 54.72,
+     "valves_and_feeds": 9.12,
+     "pod_truss": 13.68,
+     "engine": 57.72,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 3.6411353126063855
+   },
+   {
+    "kind": "hydrolox",
+    "downstream_t": 2768.8422689679337,
+    "command_kms": 1.7310557416129289,
+    "stage_dry_t": 217.64000000000001,
+    "prop_t": 1462.7177993439502,
+    "wet_stack_t": 4449.200068311884,
+    "tank_pairs": 122,
+    "engines": 178,
+    "component_t": {
+     "tank_pair": 87.84,
+     "valves_and_feeds": 14.639999999999999,
+     "pod_truss": 21.96,
+     "engine": 92.56,
+     "avionics_power_and_thermal": 0.42,
+     "separation_ring": 0.22
+    },
+    "trapped_t": 5.850871197375801
+   }
+  ],
+  "initial_LEO_t": 4449.200068311884,
+  "year": 2052,
+  "max_leg_residual_km": 0.00630016208685797
+ }
+]

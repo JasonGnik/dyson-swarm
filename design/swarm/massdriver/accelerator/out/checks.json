@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "inputs_matched": 5,
+  "four_visit_ages": [
+    0,
+    8,
+    10,
+    16
+  ],
+  "tested_radiator_cases": 8,
+  "tested_fleet_cases": 8,
+  "itemized_capital_rows": 29,
+  "common_destination_stages": 33,
+  "common_destination_gross_t": 180.04326334696978,
+  "source_files": {
+    "params.yaml": "7cb2e1a00a185bef9a9b2b10110a0e0f3566af5ac35004fb7a968826d8db16fb",
+    "calcs/check.py": "3bd8868ae1c51d5794af338f751361d06149377fed9aa30cba9532846a5d0e34",
+    "calcs/cooling.py": "3af665d96d56b99a8d033392e72cfa06359f6602b3125d50edbd5acab06353f2",
+    "calcs/fixtures.py": "9b6e6925e593965ab325ccbdad73a21481aa8a629bf9a530ab94bbeb3262043d",
+    "calcs/pooling.py": "f9afd963db633cc57f9a7d42f16e9d06d41351d4891e105b292b321c2e3f2738",
+    "calcs/procurement.py": "82d32ec4c2ff5375693b160727a4ead48c9accb0d88ad9787e0e215b5f5f045d",
+    "calcs/review.py": "2a5881784507508620be32dde03b59112fc961f11a5d29402689265900d7e6cf"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "heliocentric_distance_AU": 0.4,
+  "dimensions_km": {
+    "collector_outer_diameter": 24,
+    "collector_inner_diameter": 20,
+    "collector_length": 3,
+    "separator_diameter": 12,
+    "separator_length": 7,
+    "core_diameter": 16,
+    "core_length": 12,
+    "nozzle_inlet_diameter": 8,
+    "nozzle_exit_diameter": 18,
+    "nozzle_wall": 0.75,
+    "nozzle_length": 13,
+    "return_diameter": 5,
+    "return_bore": 3,
+    "return_length": 10,
+    "radiator_length": 12,
+    "radiator_width": 9,
+    "radiator_thickness": 0.3,
+    "assembly_clearance": 0.5
+  },
+  "axial_span_km": 44.0,
+  "directions": {
+    "sun": "-X",
+    "hydrogen_return": "-X",
+    "helium_fed_exhaust": "+X"
+  },
+  "radiator": {
+    "waste_heat_source": "calcs/out/02_engine.json \u2192 realistic.waste_heat",
+    "waste_heat_W": 8.412603837579248e+26,
+    "temperature_K": 1500,
+    "emissivity": 0.9,
+    "emitting_faces": 2,
+    "required_footprint_m2": 1.628100313231512e+21,
+    "required_emitting_surface_m2": 3.256200626463024e+21,
+    "representative_footprint_m2": 216000000.0
+  },
+  "assumptions": "UNVERIFIED concept dimensions, magnetic collection, lift efficiency, fusion ignition, and fusion-to-jet efficiency. Component gaps and radiator tiles are schematic. No radiator field layout is implied.",
+  "concept_source": "https://doi.org/10.1016/j.actaastro.2019.08.027",
+  "cad_length_unit": "mm",
+  "parts": [
+    "Magnetic intake ring",
+    "H/He separator",
+    "Fusion core",
+    "Primary helium-fed exhaust nozzle",
+    "Hydrogen return accelerator",
+    "Port representative radiator panel",
+    "Starboard representative radiator panel"
+  ],
+  "step_solids": 7,
+  "stl_shells": 7,
+  "stl_watertight": true
+}

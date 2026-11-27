@@ -1,0 +1,49 @@
+# Architecture choices are engineering assumptions. SI unless unit in key.
+coexisting_band_AU: [0.82, 0.94]
+latitude_limit_deg: 12
+pitch_over_side: 2.0
+body_depth_over_side: 0.25
+sigma_m: 1
+bridge_m: 2
+tracking_period_s: 60
+srp_residual: 0.01
+control_panel_W: 1.0
+station_hotel_W: 1.0e+19
+reserve_drive_efficiency: 0.8
+receiver_radiator_K: 310
+receiver_radiator_emissivity: 0.9
+allowances_W: {Earth: 1.0e+6, Moon: 1.0e+6}
+mc_seed: 19234
+mc_rays: 2400000
+standalone_expansion_bands_AU: [[0.23,0.30],[0.48,0.68],[0.80,0.94],[1.08,1.30],[1.78,2.05]]
+r2:
+  study_radii_AU: [0.55, 0.65, 0.82, 0.88, 0.94, 1.0]
+  local_customer_W: 100000
+  rack_nominal_K: 320
+  rack_radiator_emissivity: 0.85
+  envelope_radius_m: 60
+  trial_lane_pitch_m: 2000
+  study_lifetime_yr: [5, 10, 20]
+  epochs_years_since_J2000: [0, 7, 19]
+  active_plane_inclination_deg: 8
+  cap_exclusion_cone_deg: 5
+  # R1 normalized all-in cost as a stress comparator until peer r2 material/freight costs arrive
+  fallback_input_kWh_per_kg: 604
+  fallback_import_kg_per_kg: 3.2
+  fallback_generator_m2: 625
+  fallback_generator_kg: 937.5
+  fallback_generator_net_efficiency: 0.16
+r3:
+  # Sensitivities are engineering assumptions, not operating commitments.
+  basal_planning_W: 2.1e23
+  eta_c: [0.5, 1.32e-6]
+  link_capture_trial: 0.85
+  optical_wavelength_m: 1.064e-6
+  entrance_pupil_m: 5
+  near_sun_stress_W_m2: [4.e+6, 1.e+8]
+  nominal_phase_colatitude_deg: 160
+  earth_orbit_reference_lane_AU: 0.65
+  outer_bands_AU: [[0.87, 0.94], [1.08, 1.32]]
+  dense_ring_radial_pitch_m: 16
+  dense_ring_along_pitch_m: 36
+  inclination_limit_deg: 12

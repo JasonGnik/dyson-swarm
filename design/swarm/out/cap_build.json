@@ -1,0 +1,50 @@
+{
+  "scope": "Case S v3 whole supported stock, including reserve. All processes are assumptions.",
+  "stock_kg": 8.301079513791067e+19,
+  "initial_ore_kg": 8.301079513791066e+20,
+  "generator_peak_W": 173780.85488867026,
+  "commissioned_factory_power_W": 0,
+  "power_boundary": "Peak-equivalent generator floors. Operating mass requires a measured time-average factory delivery per generator.",
+  "initial_build_W_by_years": {
+    "100": 2.6643862142618486e+18,
+    "1000": 2.6643862142618486e+17
+  },
+  "scenarios": {
+    "50": {
+      "finished_turnover_kg_s": 52609067316.84961,
+      "virgin_finished_makeup_kg_s": 52609067.31684965,
+      "ore_including_first_stock_Mercury": 0.5054427258404791,
+      "no_recovery_ore_Mercury": 502.93060005383865,
+      "power_by_assumed_reprocessing_MJ_per_kg": {
+        "20": {
+          "sustain_W": 1.0564579374191788e+18,
+          "peak_equivalent_generators": 6079253886142.869,
+          "minimum_generator_mass_kg": 5842868109213267.0
+        },
+        "101.29": {
+          "sustain_W": 5.328772428523697e+18,
+          "peak_equivalent_generators": 30663748500589.92,
+          "minimum_generator_mass_kg": 2.9471418956760844e+16
+        }
+      }
+    },
+    "5": {
+      "finished_turnover_kg_s": 526090673168.4961,
+      "virgin_finished_makeup_kg_s": 526090673.1684966,
+      "ore_including_first_stock_Mercury": 5.031795494561189,
+      "no_recovery_ore_Mercury": 5029.283368774544,
+      "power_by_assumed_reprocessing_MJ_per_kg": {
+        "20": {
+          "sustain_W": 1.0564579374191788e+19,
+          "peak_equivalent_generators": 60792538861428.7,
+          "minimum_generator_mass_kg": 5.842868109213268e+16
+        },
+        "101.29": {
+          "sustain_W": 5.328772428523696e+19,
+          "peak_equivalent_generators": 306637485005899.1,
+          "minimum_generator_mass_kg": 2.947141895676084e+17
+        }
+      }
+    }
+  }
+}

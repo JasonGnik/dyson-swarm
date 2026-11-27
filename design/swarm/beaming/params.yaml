@@ -1,0 +1,228 @@
+# All engineering allowances and load allocations are ASSUMPTIONS, unqualified.
+terminal:
+  dc_input_W: 40000
+  wavelength_m: 1.064e-6
+  diameter_m: 5
+  dc_to_launched: 0.35
+  envelope_m: [5.4, 5.4, 2.2]
+  max_centroid_offset_over_receiver_radius: 0.10
+  # For mechanical/COL sizing. Packaged items specify external dimensions, installed wet mass.
+  # name, material, dimension [m], count, installed unit kg
+  parts:
+    - [primary reflector assembly, coated SiC sandwich, "disc D5.0 x 0.08", 1, 80]
+    - [backplane sectors, CFRP and Al honeycomb, "60 degree sector R2.6 x 0.18", 6, 7]
+    - [terminal support yoke, Al alloy box sections, "5.4 x 0.35 x 0.25 hollow", 2, 8]
+    - [sealed conversion head, rare-earth glass silica and Al enclosure, "0.8 x 0.6 x 0.45", 1, 82]
+    - [DC isolation and instrumentation box, SiC electronics Al and Cu, "0.5 x 0.4 x 0.25", 1, 12]
+    - [liquid cold plate, Al with working fluid, "0.8 x 0.6 x 0.06", 1, 12]
+    - [quick disconnect line set, steel and coolant, "2.2 long x 0.035 OD", 2, 2.5]
+    - [instrument enclosure and passive cover, Al and silica, "0.45 x 0.3 x 0.2", 1, 6]
+    - [light baffle sectors, blackened Al foil and ribs, "60 degree sector R2.65 x 0.45", 6, 2]
+    - [power and data loom, Cu polyimide, "2.2 x 0.05 x 0.03", 2, 2]
+    - [mounting feet, Ti alloy, "0.16 x 0.14 x 0.10", 4, 1.5]
+link:
+  distances_AU: [0.01, 0.05, 0.1, 0.3, 0.6, 1.0, 1.5]
+  capture: 0.85
+  usable_core: 0.95
+  spot_broadening: 1.30
+  bus_eff: 0.96
+  # identifier, wavelength [m] or negative GHz, launched/DC, receiver DC/intercepted
+  modes:
+    - [S, -2.45, 0.70, 0.72]
+    - [C, -5.8, 0.55, 0.65]
+    - [Ka, -35, 0.42, 0.50]
+    - [W, -94, 0.30, 0.40]
+    - [IR_comparison, 1.0e-6, 0.35, 0.35]
+    - [green, 5.0e-7, 0.22, 0.30]
+    - [IR_selected, 1.064e-6, 0.35, 0.35]
+network:
+  placeholder_collector_radius_AU: 0.55
+  placeholder_collector_terminal_input_W: 40000
+  loads_W: {compute: 1.0e+6, station_demo: 1.0e+6, mercury: 1.0e+6, moon: 1.0e+6, earth: 1.0e+6}
+  service_availability_trial: 0.8
+  local_RF_hop_m: 1000
+  earth_RF_hop_m: 35786000
+  earth_atmospheric_transmission_trial: 0.95
+  trial_surface_earth_peak_W_m2: 2
+  trial_surface_earth_mean_W_m2: 1
+  mercury_AU: 0.387098
+  compute_separation_AU: 0.0001
+  solar_clearance_AU: 0.02
+receivers:
+  # All design inputs, including parasitics per installed area, are assumptions.
+  peak_over_face_mean: 20
+  tile_side_m: 1
+  bus_efficiency: 0.96
+  kinds:
+    # conversion efficiency at module terminals, peak qualification target, standby W/m2,
+    # parasitic external heat W/m2, effective sink K, emissivity*sky view, max skin K, mount
+    optical_space: [0.35, 300, 0.05, 5, 120, 0.72, 320, space]
+    rf_space: [0.72, 300, 0.05, 5, 120, 0.72, 320, space]
+    rf_mercury: [0.72, 270, 0.05, 30, 250, 0.68, 340, mercury]
+    rf_moon: [0.72, 300, 0.05, 10, 200, 0.68, 330, moon]
+    rf_earth: [0.30, 1.70, 0.002, 5, 305, 0.65, 325, earth]
+  # Per square metre. Dimensions [m] are envelope sizes unless foil thickness stated.
+  common_parts:
+    - [isolated DC board, Si and Al enclosure, "0.12 x 0.08 x 0.025", 1, 0.13]
+    - [bypass and disconnect, ceramic and Cu, "0.06 x 0.03 x 0.02", 2, 0.025]
+    - [DC loom and plug, Cu polyimide, "1.0 x 0.012 x 0.008", 2, 0.055]
+    - [edge frame, thin wall Al, "1 x 0.025 x 0.018", 4, 0.065]
+    - [temperature coupon, Pt alumina, "0.025 x 0.015 x 0.005", 2, 0.004]
+    - [rear radiator skin, coated Al, "1 x 1 x 0.0004", 1, 1.08]
+  optical_parts:
+    - [PV submodule, InGaAs on thinned carrier silica cover and contacts, "0.25 x 0.25 x 0.0015", 16, 0.14]
+    - [spreader bond pad, graphite and adhesive, "0.25 x 0.25 x 0.0005", 16, 0.05]
+  rf_parts:
+    - [patterned receive and rectifier card, Cu on polyimide with Schottky dice, "0.25 x 0.25 x 0.0006", 16, 0.04]
+    - [card spacer and rear screen, honeycomb and Al mesh, "0.5 x 0.5 x 0.025", 4, 0.08]
+  mounts:
+    space:
+      - [passive emissivity louver cassette, Al blades and bimetal hinges, "1 x 1 x 0.025", 1, 0.65]
+      - [deployable hinge and strut, Ti and CFRP, "1 x 0.025 OD hollow", 2, 0.12]
+    mercury:
+      - [pedestal, alumina and Ti, "0.8 x 0.04 OD", 2, 0.70]
+      - [ground IR skirt, Al coated glass fabric, "1 x 1 x 0.001", 1, 0.45]
+      - [anchoring shoe, sintered regolith, "0.20 x 0.20 x 0.08", 2, 5.2]
+    moon:
+      - [anchored leg, Al with alloy foot, "0.8 x 0.04 OD", 2, 0.45]
+      - [anchor block, sintered regolith, "0.20 x 0.20 x 0.08", 2, 5.2]
+    earth:
+      - [rack and ground bond, galvanized steel, "1 x 0.05 x 0.04 channel", 2, 1.15]
+      - [ballast foot, concrete, "0.25 x 0.25 x 0.10", 2, 14.5]
+      - [weather cover, dielectric composite, "1 x 1 x 0.001", 1, 1.50]
+gateway:
+  pack_dc_in_W: 250000
+  dc_to_rf: 0.65
+  pack_parts:
+    - [sealed RF service enclosure, electronics Al and Cu, "1.2 x 0.9 x 0.7", 1, 160]
+    - [isolation and controls, SiC and Al, "0.6 x 0.4 x 0.25", 2, 12]
+    - [cold plate, Al water, "1.2 x 0.9 x 0.06", 1, 26]
+    - [pump and accumulator, steel and water, "0.6 x 0.4 x 0.35", 2, 12]
+    - [bus truss, Al hollow, "2.0 x 1.8 x 0.4 envelope", 1, 35]
+    - [services and avionics, electronics harness Ti fittings, "0.8 x 0.6 x 0.3", 1, 35]
+  radiator_panel: [coated Al fluid panel, "2 x 2 x 0.03", 4, 24]
+  aperture_panel: [metal mesh and CFRP frame, "1 x 1 x 0.08", 1, 3.5]
+  radiator_K: 320
+  max_utilization: 0.85
+  effective_emissivity_each_side: 0.72
+  protected_sink_K: 120
+  # Fixed projected aperture diameters and last hop ranges for cost screen.
+  hop:
+    station_demo: [8, 1000, rf_space]
+    mercury: [100, 200000, rf_mercury]
+    moon: [100, 200000, rf_moon]
+    earth: [1000, 35786000, rf_earth]
+low_flux:
+  # Reduced single-diode sensitivity at 300 K. Responsivity and illuminated area from
+  # Kalyuzhnyy sample C. Voc, ideality, shunt, wiring/coverage factor are assumptions.
+  responsivity_A_W: 0.655
+  ref_flux_W_m2: 32000
+  assumed_Voc_at_ref_V: 0.78
+  ideality: 1.2
+  shunt_ohm_m2: 100
+  module_factor: 0.90
+  # RF whole-face efficiency sensitivity, log-linear between knots, zero at zero flux.
+  rf_flux_W_m2: [0.001, 0.01, 1, 15, 300]
+  rf_eff: [0.03, 0.15, 0.5, 0.72, 0.72]
+  fixed_front_emissivity_view_space: 0.10
+  regulated_back_emit_view_min: 0.012
+  passive_opening_setpoint_K: 270
+alternatives:
+  comparison_export_W: 1000000
+  direct_local_pv_to_user: 0.20
+  local_cable:
+    one_way_m: 100
+    line_to_line_V: 1000
+    conductor_area_mm2: 450
+    hot_Al_resistivity_ohm_m: 4.2e-8
+    Al_density_kg_m3: 2700
+    conductor_jacket_kg_m: 0.18
+    terminal_contact_ohm_total: 0.0002
+    enclosure_kg_each: 20
+    converter_eff: 0.98
+compute_block:
+  net_load_W: 1000
+  environment_absorbed_W_m2: 45
+  regulated_K: 300
+  heat_capacity_J_m2_K: 2800
+  warm_sun_gap_s: 1800
+  absolute_rejection_case_hot_W_m2: 300
+  bus_V: 48
+  aluminum_hot_resistivity_ohm_m: 4.2e-8
+  aluminum_density_kg_m3: 2700
+  branch_mm2: 4
+  main_mm2: 35
+  main_one_way_m: 2
+round2:
+  # Engineering assumptions, including duty and costs. Plane is source-side regulated DC.
+  feeder:
+    reference_source_W: 322000
+    voltage_V: 1000
+    conductor_mm2: 120
+    one_way_m: 100
+    resistivity_hot_ohm_m: 4.2e-8
+    joint_resistance_loop_ohm: 0.0006
+    receiver_converter_eff: 0.98
+    continuous_current_A: 350
+    # part, material, dimensions m, count, unit kg, imported fraction, installed life yr
+    parts:
+      - [phase conductors, Al strand, "100 long x 120 mm² metal per pole", 2, 32.4, 0, 20]
+      - [double insulation and braid, polyimide glass Al, "100 long x 0.017 OD", 2, 5.5, 0.30, 20]
+      - [space truss chord, aluminum tube, "2 long x 0.04 OD x 0.001 wall", 150, 0.662, 0, 20]
+      - [space truss diagonal, aluminum tube, "2.236 long x 0.025 OD x 0.0008 wall", 150, 0.3672, 0, 20]
+      - [triangular transverse tie, aluminum tube, "1 long x 0.025 OD x 0.0008 wall", 153, 0.1642, 0, 20]
+      - [node sleeve and captive pins, Al and Ti, "0.09 x 0.08 x 0.07", 153, 0.095, 0.10, 20]
+      - [cable standoff, alumina Al, "0.12 x 0.05 x 0.04", 102, 0.055, 0.10, 20]
+      - [expansion loop clamp, steel spring and Al, "0.2 x 0.1 x 0.04", 20, 0.09, 0.20, 10]
+      - [protected bus disconnect, Cu Al ceramic, "0.35 x 0.25 x 0.18", 2, 4.8, 0.45, 10]
+      - [isolated converter cassette, SiC magnetics Cu Al, "0.40 x 0.28 x 0.11", 8, 6.5, 0.70, 10]
+      - [cold plate and adapter, Al stainless coolant, "1.2 x 0.7 x 0.03", 2, 6.1, 0.10, 10]
+      - [shielded endpoint instrumentation, Si Cu Al, "0.18 x 0.12 x 0.08", 2, 1.1, 0.75, 8]
+      - [connector and lug set, Cu Al ceramic, "0.12 x 0.09 x 0.07", 8, 0.32, 0.20, 10]
+    # boundary: truss to existing host, no separate boom propulsion. Converter heat to load radiator.
+  regional:
+    # Fixed broad illumination comparison. Identical physical emitting area and load for all cases.
+    launched_W: 1000
+    wavelength_m: 0.051688355
+    dc_launch_eff: 0.40
+    emitting_diameter_m: 2
+    receiver_side_m: 100
+    accepted_aggregate_W_m2: 2
+    ranges_km: [1, 10, 100]
+    # Effective physical span m, illumination/phase-independent core fraction, phase scatter rad rms, incremental source kg.
+    configurations: {connected: [2, 0.88, 0.08, 0], docked: [2.4, 0.80, 0.20, 82], free_flying: [6, 0.70, 0.70, 480]}
+  economics:
+    duty: 0.8
+    assumed_factory_and_transport_kWh_kg: [100, 300, 604]
+    assumed_generator_import_fraction: 0.40
+    spare_fraction: 0.05
+    sleep_W_m2: 0.0005
+    site_USD_per_m2: {land_and_easements: 8, foundations_and_installation: 30, receiving_hardware: 100, wiring_and_grid: 22}
+    site_fixed_USD: 1500000
+  bay:
+    # Per 10 m x 10 m bay, in addition to tile inventory. Part, material, dimensions, count, kg each, import fraction, life yr
+    parts:
+      - [longitudinal rib, Al box 1 mm wall, "10 x 0.10 x 0.05", 11, 7.992, 0.05, 20]
+      - [cross rib, Al box 1 mm wall, "10 x 0.10 x 0.05", 11, 7.992, 0.05, 20]
+      - [rear diagonal tie, Al rod, "14.14 long x 0.012 OD", 2, 4.32, 0.08, 20]
+      - [bay node, Al and Ti, "0.12 x 0.10 x 0.06", 121, 0.10, 0.20, 20]
+      - [row string pair with jacket, Al polyimide, "10 long x twin 4 mm²", 10, 0.32, 0.25, 10]
+      - [bay trunk pair, Al polyimide, "10 long x twin 35 mm²", 1, 2.25, 0.25, 10]
+      - [isolation and metering, Cu Si ceramic, "0.22 x 0.15 x 0.07", 1, 1.6, 0.75, 8]
+      - [mechanical host foot, Ti Al, "0.2 x 0.18 x 0.1", 4, 0.8, 0.25, 20]
+    independent_options:
+      - [spacecraft bus and attitude allowance, Al Ti electronics, "1.0 x 0.8 x 0.6", 1, 68, 0.65, 10]
+      - [hotel PV wing, III-V and Al, "2 x 1 x 0.03", 2, 6, 0.60, 10]
+      - [battery and switchgear, Li ion Cu Al, "0.6 x 0.4 x 0.22", 1, 16, 0.80, 8]
+      - [retirement propulsion wet allowance, xenon Ti electronics, "0.5 x 0.35 x 0.35", 1, 18, 0.75, 10]
+  regional_source:
+    # Cost envelope for a fixed broad 1 kW test. Flight efficiencies and package masses assumed.
+    parts:
+      - [stationary RF source enclosure, GaN AlN Cu and Al, "0.60 x 0.45 x 0.22", 1, 18, 0.85, 8]
+      - [fixed passive aperture and backing, Al honeycomb and Cu mesh, "2 OD x 0.12", 1, 12, 0.20, 20]
+      - [feed and thermal enclosure, Cu ceramic Al, "0.5 x 0.35 x 0.25", 1, 7, 0.65, 10]
+      - [fixed bracket and struts, Al, "2 x 0.9 x 0.6", 1, 9, 0.15, 20]
+      - [converter and protected disconnect, SiC ferrite Cu, "0.4 x 0.3 x 0.15", 1, 7, 0.80, 10]
+      - [heat pipes and cold plate, Al ammonia, "0.6 x 0.4 x 0.04", 2, 3, 0.45, 10]
+      - [radiator, coated Al composite, "2 x 1 x 0.026", 2, 8, 0.25, 15]
+      - [power meter and harness, Si Cu polyimide, "2 long x 0.025 OD", 1, 2, 0.70, 8]

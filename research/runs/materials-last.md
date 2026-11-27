@@ -1,0 +1,3 @@
+Wrote [materials_notes.md](/workspace/dyson-swarm/research/codex-runs/materials_notes.md). It compares all nine sources, distinguishes local escape from heliocentric transfer, and explains what the inventories imply for a 10²⁰ kg swarm.
+
+The SpaceX lunar cargo figure and Blue Origin’s design-review announcement are marked **UNVERIFIED** because their pages could not be retrieved with `curl`. Only the requested file was edited.

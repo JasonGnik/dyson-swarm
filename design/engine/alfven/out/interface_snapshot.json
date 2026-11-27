@@ -1,0 +1,44 @@
+{
+  "source": "swarm/architecture/out/engine_interface.json",
+  "revision": "3 rear-field relay architecture",
+  "installed_relay_field_capacity": {
+    "coronal_RF_W": 5.371786376848413e+17,
+    "optical_incident_W": 5.628926397076682e+18,
+    "sun_to_incident_RF": 5.9436170149645395e-08
+  },
+  "revision3_firm_W": 0,
+  "superseding_source_sha256": "a70e57f45a71c85da7ba8b08ba0ba95f76dce1f4e704706614a0b9717d6e5fa5",
+  "superseding_revision": "r2",
+  "superseding_topology_id": "wired-local-load/no-stellar-transmitter",
+  "superseding_port_id": "ARCH-r2-wired-local-v1",
+  "superseding_ports": {
+    "optical": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "incident at distant station"
+    },
+    "RF": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "incident at corona"
+    },
+    "station_bus": {
+      "firm_W": 0.0,
+      "instantaneous_ceiling_W": 0.0,
+      "duty_weighted_ceiling_W": 0.0,
+      "boundary": "DC at active station bus"
+    }
+  },
+  "legacy_relay": {
+    "duty_weighted": {
+      "optical_incident_W": 5.628926397076682e+18,
+      "station_DC_W": 1.3429465942121032e+18,
+      "coronal_RF_W": 5.371786376848413e+17
+    },
+    "instant_RF_upper_before_receiver_and_path_W": 5.197118900896709e+18,
+    "firm_W": 0.0,
+    "status": "R1 counterfactual, field cannot be sustained"
+  }
+}

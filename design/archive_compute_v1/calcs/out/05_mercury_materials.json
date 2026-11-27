@@ -1,0 +1,694 @@
+{
+  "surface": {
+    "sunlight_intercepted_by_planet_at_aphelion": {
+      "value": 1.1686531459550043e+17,
+      "unit": "watt"
+    },
+    "surface_solar_electric_ceiling_at_aphelion": {
+      "value": 2.337306291910009e+16,
+      "unit": "watt"
+    },
+    "elemental_mass_fractions": {
+      "Si": {
+        "value": 0.2943216666168515,
+        "unit": "dimensionless"
+      },
+      "Mg": {
+        "value": 0.12832424664494727,
+        "unit": "dimensionless"
+      },
+      "Al": {
+        "value": 0.0788782066533162,
+        "unit": "dimensionless"
+      },
+      "S": {
+        "value": 0.022368446662880712,
+        "unit": "dimensionless"
+      },
+      "Ca": {
+        "value": 0.048563074991780496,
+        "unit": "dimensionless"
+      },
+      "Ti": {
+        "value": 0.003531859999402218,
+        "unit": "dimensionless"
+      },
+      "Cr": {
+        "value": 0.001765929999701109,
+        "unit": "dimensionless"
+      },
+      "Mn": {
+        "value": 0.001177286666467406,
+        "unit": "dimensionless"
+      },
+      "Fe": {
+        "value": 0.015599048330693128,
+        "unit": "dimensionless"
+      },
+      "Na": {
+        "value": 0.035318599994022176,
+        "unit": "dimensionless"
+      },
+      "Cl": {
+        "value": 0.0016776334997160537,
+        "unit": "dimensionless"
+      },
+      "O": {
+        "value": 0.35318599994022176,
+        "unit": "dimensionless"
+      },
+      "C": {
+        "value": 0.014,
+        "unit": "dimensionless"
+      },
+      "K": {
+        "value": 0.001288,
+        "unit": "dimensionless"
+      }
+    },
+    "contained_per_tonne": {
+      "Si": {
+        "value": 294.3216666168515,
+        "unit": "kilogram"
+      },
+      "Mg": {
+        "value": 128.32424664494727,
+        "unit": "kilogram"
+      },
+      "Al": {
+        "value": 78.8782066533162,
+        "unit": "kilogram"
+      },
+      "S": {
+        "value": 22.36844666288071,
+        "unit": "kilogram"
+      },
+      "Ca": {
+        "value": 48.563074991780496,
+        "unit": "kilogram"
+      },
+      "Ti": {
+        "value": 3.531859999402218,
+        "unit": "kilogram"
+      },
+      "Cr": {
+        "value": 1.765929999701109,
+        "unit": "kilogram"
+      },
+      "Mn": {
+        "value": 1.177286666467406,
+        "unit": "kilogram"
+      },
+      "Fe": {
+        "value": 15.599048330693128,
+        "unit": "kilogram"
+      },
+      "Na": {
+        "value": 35.31859999402218,
+        "unit": "kilogram"
+      },
+      "Cl": {
+        "value": 1.6776334997160536,
+        "unit": "kilogram"
+      },
+      "O": {
+        "value": 353.18599994022173,
+        "unit": "kilogram"
+      },
+      "C": {
+        "value": 14.0,
+        "unit": "kilogram"
+      },
+      "K": {
+        "value": 1.288,
+        "unit": "kilogram"
+      }
+    },
+    "recoverable_metal_per_tonne": {
+      "Al": {
+        "value": 55.21474465732133,
+        "unit": "kilogram"
+      },
+      "Si": {
+        "value": 235.4573332934812,
+        "unit": "kilogram"
+      },
+      "Fe": {
+        "value": 10.91933383148519,
+        "unit": "kilogram"
+      }
+    },
+    "mantle_model_elemental_mass_fractions": {
+      "Al": {
+        "value": 0.021448838908994614,
+        "unit": "dimensionless"
+      },
+      "Si": {
+        "value": 0.22716956793102877,
+        "unit": "dimensionless"
+      },
+      "Fe": {
+        "value": 0.01017878110906965,
+        "unit": "dimensionless"
+      }
+    },
+    "core_mass_fraction": {
+      "value": 0.7306987396109894,
+      "unit": "dimensionless"
+    },
+    "outer_shell_mass": {
+      "value": 8.88990390670163e+22,
+      "unit": "kilogram"
+    },
+    "crust_inventory": {
+      "value": 5.722166769298603e+21,
+      "unit": "kilogram"
+    },
+    "mantle_inventory_upper_bound": {
+      "value": 8.317687229771769e+22,
+      "unit": "kilogram"
+    },
+    "uniform_sphere_binding_energy": {
+      "value": 1.7886584875189574e+30,
+      "unit": "joule"
+    },
+    "two_layer_binding_energy": {
+      "value": 1.9075985481571785e+30,
+      "unit": "joule"
+    },
+    "escape_speed": {
+      "value": 4.249851413560321,
+      "unit": "kilometer / second"
+    },
+    "escape_energy_per_kg": {
+      "value": 9.030618518670327,
+      "unit": "megajoule / kilogram"
+    },
+    "dayside_surface_temperature_nominal": {
+      "value": 700.0,
+      "unit": "kelvin"
+    },
+    "nightside_surface_temperature_nominal": {
+      "value": 100.0,
+      "unit": "kelvin"
+    },
+    "polar_radar_bright_temperature_peaks": {
+      "annual_average": {
+        "value": 100.0,
+        "unit": "kelvin"
+      },
+      "annual_maximum": {
+        "value": 170.0,
+        "unit": "kelvin"
+      }
+    },
+    "sun_normal_flux": {
+      "perihelion": {
+        "value": 14.394312105300862,
+        "unit": "kilowatt / meter ** 2"
+      },
+      "at_semimajor_axis": {
+        "value": 9.083838116556679,
+        "unit": "kilowatt / meter ** 2"
+      },
+      "aphelion": {
+        "value": 6.249753773309077,
+        "unit": "kilowatt / meter ** 2"
+      }
+    }
+  },
+  "comparison": {
+    "earth_orbit_flux": {
+      "value": 1.3611664654085753,
+      "unit": "kilowatt / meter ** 2"
+    },
+    "moon_escape_speed": {
+      "value": 2.38,
+      "unit": "kilometer / second"
+    },
+    "moon_escape_energy_per_kg": {
+      "value": 2.8322,
+      "unit": "megajoule / kilogram"
+    },
+    "bennu_escape_speed": {
+      "value": 0.2,
+      "unit": "meter / second"
+    },
+    "bennu_escape_energy_per_kg": {
+      "value": 0.020000000000000004,
+      "unit": "joule / kilogram"
+    }
+  },
+  "assumptions": {
+    "collector_mass_recipe": {
+      "Al": {
+        "value": 0.72,
+        "unit": "dimensionless"
+      },
+      "Si": {
+        "value": 0.1,
+        "unit": "dimensionless"
+      },
+      "Fe": {
+        "value": 0.03,
+        "unit": "dimensionless"
+      },
+      "specialty": {
+        "value": 0.15,
+        "unit": "dimensionless"
+      }
+    },
+    "overall_elemental_recovery": {
+      "Al": {
+        "value": 0.7,
+        "unit": "dimensionless"
+      },
+      "Si": {
+        "value": 0.8,
+        "unit": "dimensionless"
+      },
+      "Fe": {
+        "value": 0.7,
+        "unit": "dimensionless"
+      }
+    },
+    "crust_feed_per_finished_collector_by_element": {
+      "Al": {
+        "value": 13.039995103998544,
+        "unit": "dimensionless"
+      },
+      "Si": {
+        "value": 0.4247053960955081,
+        "unit": "dimensionless"
+      },
+      "Fe": {
+        "value": 2.747420352100322,
+        "unit": "dimensionless"
+      }
+    },
+    "limiting_element": "Al",
+    "surface_pv_efficiency": {
+      "value": 0.2,
+      "unit": "dimensionless"
+    },
+    "effective_illumination": {
+      "value": 0.4,
+      "unit": "dimensionless"
+    },
+    "oxygen_yield_per_ore": {
+      "value": 0.2,
+      "unit": "dimensionless"
+    },
+    "phase2_and_3_target_basis": "net intercepted sunlight via mission coverage proxy",
+    "phase3_crust_access_sensitivity_fraction": {
+      "value": 0.5,
+      "unit": "dimensionless"
+    }
+  },
+  "specific_energy": {
+    "excavation_per_ore": {
+      "value": 0.01,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "beneficiation_per_ore": {
+      "value": 0.05,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "MRE_per_oxygen_low_nominal_high": [
+      {
+        "value": 10.0,
+        "unit": "kilowatt_hour / kilogram"
+      },
+      {
+        "value": 20.0,
+        "unit": "kilowatt_hour / kilogram"
+      },
+      {
+        "value": 30.0,
+        "unit": "kilowatt_hour / kilogram"
+      }
+    ],
+    "MRE_nominal_per_ore": {
+      "value": 4.0,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "MRE_electrolysis_only_Faraday_check": {
+      "value": 19.145111672654146,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "MRE_Faraday_check_cell_voltage": {
+      "value": 4.0,
+      "unit": "volt"
+    },
+    "MRE_Faraday_check_current_efficiency": {
+      "value": 0.7,
+      "unit": "dimensionless"
+    },
+    "MIT_small_MRE_plant_per_oxygen": {
+      "value": 122.724,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "carbothermal_thermal_only_per_oxygen_upper_threshold": {
+      "value": 50.0,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "fluorinated_plasma_lab_per_oxygen": {
+      "value": 4000.0,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "fluorine_flowsheet_electricity_per_ore": {
+      "value": 8.055555555555555,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "fluorine_flowsheet_cooling_duty_per_ore": {
+      "value": 4.722222222222222,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "fluorine_flowsheet_electricity_per_oxygen": {
+      "value": 25.17361111111111,
+      "unit": "kilowatt_hour / kilogram"
+    },
+    "incremental_refining_per_finished_element": {
+      "Al": {
+        "value": 5.0,
+        "unit": "kilowatt_hour / kilogram"
+      },
+      "Si": {
+        "value": 25.0,
+        "unit": "kilowatt_hour / kilogram"
+      },
+      "Fe": {
+        "value": 3.0,
+        "unit": "kilowatt_hour / kilogram"
+      }
+    },
+    "terrestrial_primary_reduction_benchmarks": {
+      "Al_US_DOE_smelting": {
+        "value": 15.58,
+        "unit": "kilowatt_hour / kilogram"
+      },
+      "Si_metallurgical_grade_range": [
+        {
+          "value": 10.5,
+          "unit": "kilowatt_hour / kilogram"
+        },
+        {
+          "value": 13.0,
+          "unit": "kilowatt_hour / kilogram"
+        }
+      ]
+    },
+    "thin_film_fabrication_per_area": {
+      "value": 0.1,
+      "unit": "kilowatt_hour / meter ** 2"
+    },
+    "thin_film_fabrication_per_collector_mass": {
+      "value": 0.3448275862068966,
+      "unit": "kilowatt_hour / kilogram"
+    }
+  },
+  "phases": {
+    "phase2": {
+      "area": {
+        "value": 855001038009391.5,
+        "unit": "kilometer ** 2"
+      },
+      "collector_mass": {
+        "value": 2.4795030102272354e+20,
+        "unit": "kilogram"
+      },
+      "finished_mercury_products": {
+        "Al": {
+          "value": 1.7852421673636096e+20,
+          "unit": "kilogram"
+        },
+        "Si": {
+          "value": 2.4795030102272356e+19,
+          "unit": "kilogram"
+        },
+        "Fe": {
+          "value": 7.438509030681705e+18,
+          "unit": "kilogram"
+        }
+      },
+      "specialty_material_requiring_local_equivalent": {
+        "value": 3.719254515340853e+19,
+        "unit": "kilogram"
+      },
+      "crust_equivalent_feed": {
+        "value": 3.2332707113712804e+21,
+        "unit": "kilogram"
+      },
+      "crust_equivalent_fraction_of_inventory": {
+        "value": 56.504307576614025,
+        "unit": "percent"
+      },
+      "crust_first_feed": {
+        "value": 2.8610833846493014e+21,
+        "unit": "kilogram"
+      },
+      "supplemental_mantle_feed": {
+        "value": 1.368720656417931e+21,
+        "unit": "kilogram"
+      },
+      "combined_feed": {
+        "value": 4.229804041067232e+21,
+        "unit": "kilogram"
+      },
+      "mantle_fraction_of_upper_inventory": {
+        "value": 1.6455543693910784,
+        "unit": "percent"
+      },
+      "mantle_only_equivalent_feed": {
+        "value": 1.1890368351394035e+22,
+        "unit": "kilogram"
+      },
+      "oxygen_coproduct": {
+        "value": 8.459608082134465e+20,
+        "unit": "kilogram"
+      },
+      "energy_by_process": {
+        "excavation": {
+          "value": 152272945478.42038,
+          "unit": "petajoule"
+        },
+        "beneficiation": {
+          "value": 761364727392.1019,
+          "unit": "petajoule"
+        },
+        "bulk_reduction": {
+          "value": 60909178191368.16,
+          "unit": "petajoule"
+        },
+        "refining": {
+          "value": 5525324507990.372,
+          "unit": "petajoule"
+        },
+        "aperture_fabrication": {
+          "value": 307800373683.381,
+          "unit": "petajoule"
+        },
+        "specialty_fabrication_allowance": {
+          "value": 3719254515340.8535,
+          "unit": "petajoule"
+        }
+      },
+      "plant_energy": {
+        "value": 71375195261253.3,
+        "unit": "petajoule"
+      },
+      "plant_specific_energy": {
+        "value": 287.8608937631904,
+        "unit": "megajoule / kilogram"
+      }
+    },
+    "phase3": {
+      "area": {
+        "value": 3.917705185800291e+17,
+        "unit": "kilometer ** 2"
+      },
+      "collector_mass": {
+        "value": 1.1361345038820844e+23,
+        "unit": "kilogram"
+      },
+      "finished_mercury_products": {
+        "Al": {
+          "value": 8.180168427951006e+22,
+          "unit": "kilogram"
+        },
+        "Si": {
+          "value": 1.1361345038820844e+22,
+          "unit": "kilogram"
+        },
+        "Fe": {
+          "value": 3.408403511646253e+21,
+          "unit": "kilogram"
+        }
+      },
+      "specialty_material_requiring_local_equivalent": {
+        "value": 1.7042017558231266e+22,
+        "unit": "kilogram"
+      },
+      "crust_equivalent_feed": {
+        "value": 1.4815188368106196e+24,
+        "unit": "kilogram"
+      },
+      "crust_equivalent_fraction_of_inventory": {
+        "value": 25890.87135243032,
+        "unit": "percent"
+      },
+      "crust_first_feed": {
+        "value": 2.8610833846493014e+21,
+        "unit": "kilogram"
+      },
+      "supplemental_mantle_feed": {
+        "value": 5.43777089002945e+24,
+        "unit": "kilogram"
+      },
+      "combined_feed": {
+        "value": 5.440631973414099e+24,
+        "unit": "kilogram"
+      },
+      "mantle_fraction_of_upper_inventory": {
+        "value": 6537.59962332541,
+        "unit": "percent"
+      },
+      "mantle_only_equivalent_feed": {
+        "value": 5.448292537724427e+24,
+        "unit": "kilogram"
+      },
+      "oxygen_coproduct": {
+        "value": 1.0881263946828197e+24,
+        "unit": "kilogram"
+      },
+      "energy_by_process": {
+        "excavation": {
+          "value": 195862751042907.56,
+          "unit": "petajoule"
+        },
+        "beneficiation": {
+          "value": 979313755214537.9,
+          "unit": "petajoule"
+        },
+        "bulk_reduction": {
+          "value": 7.834510041716302e+16,
+          "unit": "petajoule"
+        },
+        "refining": {
+          "value": 2531762128450837.0,
+          "unit": "petajoule"
+        },
+        "aperture_fabrication": {
+          "value": 141037386688810.5,
+          "unit": "petajoule"
+        },
+        "specialty_fabrication_allowance": {
+          "value": 1704201755823126.8,
+          "unit": "petajoule"
+        }
+      },
+      "plant_energy": {
+        "value": 8.389727819438326e+16,
+        "unit": "petajoule"
+      },
+      "plant_specific_energy": {
+        "value": 738.444945626708,
+        "unit": "megajoule / kilogram"
+      }
+    }
+  },
+  "reference_pilot": {
+    "area": {
+      "value": 2.5,
+      "unit": "kilometer ** 2"
+    },
+    "collector_mass": {
+      "value": 725000.0,
+      "unit": "kilogram"
+    },
+    "finished_mercury_products": {
+      "Al": {
+        "value": 522000.0,
+        "unit": "kilogram"
+      },
+      "Si": {
+        "value": 72500.0,
+        "unit": "kilogram"
+      },
+      "Fe": {
+        "value": 21750.0,
+        "unit": "kilogram"
+      }
+    },
+    "specialty_material_requiring_local_equivalent": {
+      "value": 108750.0,
+      "unit": "kilogram"
+    },
+    "crust_equivalent_feed": {
+      "value": 9453996.450398944,
+      "unit": "kilogram"
+    },
+    "crust_equivalent_fraction_of_inventory": {
+      "value": 1.6521707303469195e-13,
+      "unit": "percent"
+    },
+    "crust_first_feed": {
+      "value": 9453996.450398944,
+      "unit": "kilogram"
+    },
+    "supplemental_mantle_feed": {
+      "value": 3.8768439474867205e-09,
+      "unit": "kilogram"
+    },
+    "combined_feed": {
+      "value": 9453996.450398948,
+      "unit": "kilogram"
+    },
+    "mantle_fraction_of_upper_inventory": {
+      "value": 4.660963847751099e-30,
+      "unit": "percent"
+    },
+    "mantle_only_equivalent_feed": {
+      "value": 34767116.7133233,
+      "unit": "kilogram"
+    },
+    "oxygen_coproduct": {
+      "value": 1890799.2900797897,
+      "unit": "kilogram"
+    },
+    "energy_by_process": {
+      "excavation": {
+        "value": 0.00034034387221436215,
+        "unit": "petajoule"
+      },
+      "beneficiation": {
+        "value": 0.0017017193610718109,
+        "unit": "petajoule"
+      },
+      "bulk_reduction": {
+        "value": 0.13613754888574486,
+        "unit": "petajoule"
+      },
+      "refining": {
+        "value": 0.0161559,
+        "unit": "petajoule"
+      },
+      "aperture_fabrication": {
+        "value": 0.0009000000000000001,
+        "unit": "petajoule"
+      },
+      "specialty_fabrication_allowance": {
+        "value": 0.010875000000000001,
+        "unit": "petajoule"
+      }
+    },
+    "plant_energy": {
+      "value": 0.16611051211903105,
+      "unit": "petajoule"
+    },
+    "plant_specific_energy": {
+      "value": 229.11794775038766,
+      "unit": "megajoule / kilogram"
+    }
+  }
+}

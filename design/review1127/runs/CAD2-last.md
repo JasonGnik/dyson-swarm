@@ -1,0 +1,9 @@
+The CAD2 review confirms **8,827.377 t** of assigned lunar surface hardware across ten industrial campuses and one retained pilot. [Review report](/workspace/dyson-swarm/design/review1127/CAD2.md)
+
+- Delivered four Moon plates and eight assemblies in STEP, STL and GLB. All eight reopened and passed geometry checks. [Model and plate index](/workspace/dyson-swarm/design/cad/v4/moon/README.md)
+- Reoriented the electrolysis racks, increasing side clearance from **0.54 m to 2.15 m**. Revised battery aisles measure **1.29 m and 1.34 m**.
+- Accounting for submerged electrodes and leads reduced the melt charge from **32.84 to 32.02 kg per cell**, lowering the estimated charge-heating energy by **175 kWh per campus cold start**. [Process cutaway](/workspace/dyson-swarm/design/cad/v4/moon/renders/process.png)
+- Widened PV rows from **13 to 90 m**. At 2.1° solar elevation directly across the rows, modeled shading fell from **42.06% to zero**. Some lower-angle cases worsened, so annual yield remains open.
+- Rebuilt the cap-sector and Earth illumination plates. The flux balance requires **18.9676% direct-disk blocking**. The overview uses CAD1’s reviewed antenna, shade and station renders. [Final overview](/workspace/dyson-swarm/design/cad/v4/renders/overview_sheet.png)
+- The Starship-class offload study uses a **320 m² hardstand**. Vehicle footing loads, lift rating and plume clearance still require vehicle-specific data. [Landing plate](/workspace/dyson-swarm/design/cad/v4/moon/renders/landing.png)
+- **The coil-gun segment remains open.** Both design handoffs leave its hardware, alignment and mass unallocated. The delivered transport CAD covers the weighing, packing and surface custody interface. [Freight plate](/workspace/dyson-swarm/design/cad/v4/moon/renders/freight.png)

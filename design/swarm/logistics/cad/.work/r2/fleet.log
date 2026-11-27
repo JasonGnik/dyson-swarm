@@ -1,0 +1,304 @@
+01:49:51 | INFO: Data are loaded, start creating Blender stuff
+01:49:51 | INFO: Blender create Mesh node cargo__alloy
+01:49:51 | INFO: Blender create Mesh node cargo__grid
+01:49:51 | INFO: Blender create Mesh node cargo__dark
+01:49:51 | INFO: Blender create Mesh node cargo__gold
+01:49:51 | INFO: Blender create Mesh node cargo__glass
+01:49:51 | INFO: Blender create Mesh node tanker__alloy
+01:49:51 | INFO: Blender create Mesh node tanker__grid
+01:49:51 | INFO: Blender create Mesh node tanker__dark
+01:49:51 | INFO: Blender create Mesh node tanker__rubber
+01:49:51 | INFO: Blender create Mesh node tanker__silver
+01:49:51 | INFO: Blender create Mesh node hls__white
+01:49:51 | INFO: Blender create Mesh node hls__grid
+01:49:51 | INFO: Blender create Mesh node hls__dark
+01:49:51 | INFO: Blender create Mesh node hls__alloy
+01:49:51 | INFO: Blender create Mesh node hls__gold
+01:49:51 | INFO: Blender create Mesh node hls__glass
+01:49:51 | INFO: Blender create Mesh node human__white
+01:49:51 | INFO: Blender create Mesh node human__amber
+01:49:51 | INFO: Blender create Mesh node depot__alloy
+01:49:51 | INFO: Blender create Mesh node depot__grid
+01:49:51 | INFO: Blender create Mesh node depot__dark
+01:49:51 | INFO: Blender create Mesh node depot__copper
+01:49:51 | INFO: Blender create Mesh node falcon__white
+01:49:51 | INFO: Blender create Mesh node falcon__dark
+01:49:51 | INFO: Blender create Mesh node falcon__alloy
+01:49:51 | INFO: Blender create Mesh node heavy__white
+01:49:51 | INFO: Blender create Mesh node heavy__dark
+01:49:51 | INFO: Blender create Mesh node heavy__alloy
+01:49:51 | INFO: Blender create Mesh node orion__thermal
+01:49:51 | INFO: glTF import finished in 0.04s
+01:49:51 | INFO: Data are loaded, start creating Blender stuff
+01:49:51 | INFO: Blender create Mesh node s1__oxid
+01:49:51 | INFO: Blender create Mesh node s1__silver
+01:49:51 | INFO: Blender create Mesh node s1__alloy
+01:49:51 | INFO: Blender create Mesh node s1__foil
+01:49:51 | INFO: Blender create Mesh node s1__carbon
+01:49:51 | INFO: Blender create Mesh node s1__blue
+01:49:51 | INFO: Blender create Mesh node s1__copper
+01:49:51 | INFO: Blender create Mesh node s1__dark
+01:49:51 | INFO: Blender create Mesh node s1__cell
+01:49:51 | INFO: Blender create Mesh node s2__oxid
+01:49:51 | INFO: Blender create Mesh node s2__silver
+01:49:51 | INFO: Blender create Mesh node s2__alloy
+01:49:51 | INFO: Blender create Mesh node s2__foil
+01:49:51 | INFO: Blender create Mesh node s2__carbon
+01:49:51 | INFO: Blender create Mesh node s2__blue
+01:49:51 | INFO: Blender create Mesh node s2__copper
+01:49:51 | INFO: Blender create Mesh node s2__dark
+01:49:51 | INFO: Blender create Mesh node s2__cell
+01:49:51 | INFO: Blender create Mesh node s3__oxid
+01:49:51 | INFO: Blender create Mesh node s3__silver
+01:49:51 | INFO: Blender create Mesh node s3__alloy
+01:49:51 | INFO: Blender create Mesh node s3__foil
+01:49:51 | INFO: Blender create Mesh node s3__carbon
+01:49:51 | INFO: Blender create Mesh node s3__blue
+01:49:51 | INFO: Blender create Mesh node s3__copper
+01:49:51 | INFO: Blender create Mesh node s3__dark
+01:49:51 | INFO: Blender create Mesh node s3__cell
+01:49:51 | INFO: Blender create Mesh node s4__copper
+01:49:51 | INFO: Blender create Mesh node s4__silver
+01:49:51 | INFO: Blender create Mesh node s4__alloy
+01:49:51 | INFO: Blender create Mesh node s4__fuel
+01:49:51 | INFO: Blender create Mesh node s4__carbon
+01:49:51 | INFO: Blender create Mesh node s4__blue
+01:49:51 | INFO: Blender create Mesh node s4__foil
+01:49:51 | INFO: Blender create Mesh node s4__dark
+01:49:52 | INFO: Blender create Mesh node s4__cell
+01:49:52 | INFO: Blender create Mesh node s5__copper
+01:49:52 | INFO: Blender create Mesh node s5__silver
+01:49:52 | INFO: Blender create Mesh node s5__alloy
+01:49:52 | INFO: Blender create Mesh node s5__fuel
+01:49:52 | INFO: Blender create Mesh node s5__carbon
+01:49:52 | INFO: Blender create Mesh node s5__blue
+01:49:52 | INFO: Blender create Mesh node s5__foil
+01:49:52 | INFO: Blender create Mesh node s5__dark
+01:49:52 | INFO: Blender create Mesh node s5__cell
+01:49:52 | INFO: Blender create Mesh node s6__copper
+01:49:52 | INFO: Blender create Mesh node s6__silver
+01:49:52 | INFO: Blender create Mesh node s6__alloy
+01:49:52 | INFO: Blender create Mesh node s6__fuel
+01:49:52 | INFO: Blender create Mesh node s6__carbon
+01:49:52 | INFO: Blender create Mesh node s6__blue
+01:49:52 | INFO: Blender create Mesh node s6__foil
+01:49:52 | INFO: Blender create Mesh node s6__dark
+01:49:52 | INFO: Blender create Mesh node s6__cell
+01:49:52 | INFO: Blender create Mesh node landtank__copper
+01:49:52 | INFO: Blender create Mesh node landtank__silver
+01:49:52 | INFO: Blender create Mesh node landtank__alloy
+01:49:52 | INFO: Blender create Mesh node landtank__fuel
+01:49:52 | INFO: Blender create Mesh node landtank__carbon
+01:49:52 | INFO: Blender create Mesh node landtank__blue
+01:49:52 | INFO: Blender create Mesh node landtank__foil
+01:49:52 | INFO: Blender create Mesh node landengine__dark
+01:49:52 | INFO: Blender create Mesh node landengine__alloy
+01:49:52 | INFO: Blender create Mesh node landengine__copper
+01:49:52 | INFO: Blender create Mesh node platform__alloy
+01:49:52 | INFO: Blender create Mesh node platform__dark
+01:49:52 | INFO: Blender create Mesh node platform__carbon
+01:49:52 | INFO: Blender create Mesh node gear__silver
+01:49:52 | INFO: Blender create Mesh node gear__carbon
+01:49:52 | INFO: Blender create Mesh node gear__alloy
+01:49:52 | INFO: Blender create Mesh node gear__gold
+01:49:52 | INFO: Blender create Mesh node cargo__blue
+01:49:52 | INFO: Blender create Mesh node cargo__dark
+01:49:52 | INFO: Blender create Mesh node cargo__glass
+01:49:52 | INFO: Blender create Mesh node cargo__gold
+01:49:52 | INFO: Blender create Mesh node cargo__white
+01:49:52 | INFO: Blender create Mesh node cargo__foil
+01:49:52 | INFO: Blender create Mesh node cargo__silver
+01:49:52 | INFO: Blender create Mesh node platform__gold
+01:49:52 | INFO: Blender create Mesh node cabinet__alloy
+01:49:52 | INFO: Blender create Mesh node cabinet__carbon
+01:49:52 | INFO: Blender create Mesh node cabinet__foil
+01:49:52 | INFO: Blender create Mesh node cabinet__silver
+01:49:52 | INFO: Blender create Mesh node cabinet__white
+01:49:52 | INFO: Blender create Mesh node drawers__blue
+01:49:52 | INFO: Blender create Mesh node drawers__copper
+01:49:52 | INFO: Blender create Mesh node cranes__alloy
+01:49:52 | INFO: Blender create Mesh node cranes__amber
+01:49:52 | INFO: Blender create Mesh node cranes__gold
+01:49:52 | INFO: Blender create Mesh node cranes__dark
+01:49:52 | INFO: Blender create Mesh node cranes__carbon
+01:49:52 | INFO: Blender create Mesh node arrays__cell
+01:49:52 | INFO: glTF import finished in 0.87s
+01:49:53 | INFO: Data are loaded, start creating Blender stuff
+01:49:53 | INFO: Blender create Mesh node pack__foil
+01:49:53 | INFO: Blender create Mesh node pack__alloy
+01:49:53 | INFO: Blender create Mesh node pack__carbon
+01:49:53 | INFO: Blender create Mesh node pack__blue
+01:49:53 | INFO: glTF import finished in 0.01s
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Fra:1 Mem:237.59M (Peak 237.59M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__alloy
+Fra:1 Mem:237.60M (Peak 237.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__dark
+Fra:1 Mem:238.68M (Peak 238.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__gold
+Fra:1 Mem:238.69M (Peak 238.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__glass
+Fra:1 Mem:238.76M (Peak 238.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pack__blue
+Fra:1 Mem:238.76M (Peak 238.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pack__carbon
+Fra:1 Mem:238.92M (Peak 238.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pack__alloy
+Fra:1 Mem:238.98M (Peak 238.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tanker__alloy
+Fra:1 Mem:239.05M (Peak 239.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tanker__grid
+Fra:1 Mem:239.31M (Peak 239.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pack__foil
+Fra:1 Mem:239.60M (Peak 239.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | arrays__cell
+Fra:1 Mem:239.60M (Peak 239.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cranes__carbon
+Fra:1 Mem:239.68M (Peak 239.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cranes__dark
+Fra:1 Mem:239.63M (Peak 239.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cranes__gold
+Fra:1 Mem:239.66M (Peak 239.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cranes__amber
+Fra:1 Mem:239.66M (Peak 239.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tanker__dark
+Fra:1 Mem:239.68M (Peak 239.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cranes__alloy
+Fra:1 Mem:239.77M (Peak 239.77M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | drawers__copper
+Fra:1 Mem:240.00M (Peak 240.00M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tanker__silver
+Fra:1 Mem:240.02M (Peak 240.02M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | drawers__blue
+Fra:1 Mem:240.03M (Peak 240.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hls__white
+Fra:1 Mem:240.25M (Peak 240.25M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cabinet__white
+Fra:1 Mem:240.27M (Peak 240.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cabinet__silver
+Fra:1 Mem:240.27M (Peak 240.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cabinet__foil
+Fra:1 Mem:240.27M (Peak 240.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cabinet__carbon
+Fra:1 Mem:240.29M (Peak 240.29M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cabinet__alloy
+Fra:1 Mem:240.30M (Peak 240.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | platform__gold
+Fra:1 Mem:240.39M (Peak 240.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__silver
+Fra:1 Mem:240.40M (Peak 240.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__foil
+Fra:1 Mem:240.40M (Peak 240.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__white
+Fra:1 Mem:240.43M (Peak 240.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__gold.001
+Fra:1 Mem:240.46M (Peak 240.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hls__grid
+Fra:1 Mem:240.56M (Peak 240.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__glass.001
+Fra:1 Mem:240.60M (Peak 240.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__dark.001
+Fra:1 Mem:240.63M (Peak 240.63M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cargo__blue
+Fra:1 Mem:240.65M (Peak 240.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | gear__gold
+Fra:1 Mem:240.96M (Peak 240.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | gear__alloy
+Fra:1 Mem:240.99M (Peak 240.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | gear__carbon
+Fra:1 Mem:241.02M (Peak 241.02M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | gear__silver
+Fra:1 Mem:241.06M (Peak 241.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | platform__carbon
+Fra:1 Mem:241.07M (Peak 241.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | platform__dark
+Fra:1 Mem:241.51M (Peak 241.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hls__dark
+Fra:1 Mem:241.51M (Peak 241.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hls__alloy
+Fra:1 Mem:241.71M (Peak 241.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hls__gold
+Fra:1 Mem:241.69M (Peak 241.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | platform__alloy
+Fra:1 Mem:241.69M (Peak 241.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | hls__glass
+Fra:1 Mem:241.93M (Peak 241.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landengine__copper
+Fra:1 Mem:242.39M (Peak 242.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | human__white
+Fra:1 Mem:242.58M (Peak 242.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | human__amber
+Fra:1 Mem:242.58M (Peak 242.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | depot__alloy
+Fra:1 Mem:242.74M (Peak 242.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | depot__grid
+Fra:1 Mem:242.85M (Peak 242.85M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | depot__dark
+Fra:1 Mem:243.22M (Peak 243.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | depot__copper
+Fra:1 Mem:243.52M (Peak 243.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | falcon__white
+Fra:1 Mem:244.33M (Peak 244.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | falcon__dark
+Fra:1 Mem:244.44M (Peak 244.44M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | falcon__alloy
+Fra:1 Mem:244.54M (Peak 244.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heavy__white
+Fra:1 Mem:244.91M (Peak 244.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heavy__dark
+Fra:1 Mem:244.89M (Peak 244.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landengine__alloy
+Fra:1 Mem:244.91M (Peak 244.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heavy__alloy
+Fra:1 Mem:244.95M (Peak 244.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | orion__thermal
+Fra:1 Mem:245.12M (Peak 245.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landengine__dark
+Fra:1 Mem:245.39M (Peak 245.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__oxid
+Fra:1 Mem:247.05M (Peak 247.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__silver
+Fra:1 Mem:248.86M (Peak 248.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__alloy
+Fra:1 Mem:257.85M (Peak 257.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landtank__foil
+Fra:1 Mem:257.86M (Peak 257.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landtank__blue
+Fra:1 Mem:257.99M (Peak 257.99M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landtank__carbon
+Fra:1 Mem:261.63M (Peak 261.63M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landtank__fuel
+Fra:1 Mem:263.38M (Peak 263.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landtank__alloy
+Fra:1 Mem:264.26M (Peak 264.26M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landtank__silver
+Fra:1 Mem:265.04M (Peak 265.04M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | landtank__copper
+Fra:1 Mem:265.64M (Peak 265.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__cell
+Fra:1 Mem:265.64M (Peak 265.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__dark
+Fra:1 Mem:269.95M (Peak 269.95M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__foil
+Fra:1 Mem:274.27M (Peak 274.83M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__carbon
+Fra:1 Mem:278.02M (Peak 278.38M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__blue
+Fra:1 Mem:279.56M (Peak 279.87M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__foil
+Fra:1 Mem:279.60M (Peak 279.87M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__blue
+Fra:1 Mem:279.59M (Peak 279.87M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__copper
+Fra:1 Mem:279.61M (Peak 279.87M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__carbon
+Fra:1 Mem:293.06M (Peak 293.06M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__fuel
+Fra:1 Mem:294.14M (Peak 294.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__alloy
+Fra:1 Mem:300.09M (Peak 300.09M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__silver
+Fra:1 Mem:301.16M (Peak 301.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__dark
+Fra:1 Mem:301.09M (Peak 301.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s6__copper
+Fra:1 Mem:314.50M (Peak 314.50M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__cell
+Fra:1 Mem:314.50M (Peak 314.50M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__dark
+Fra:1 Mem:320.62M (Peak 320.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s1__cell
+Fra:1 Mem:320.62M (Peak 320.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__oxid
+Fra:1 Mem:331.43M (Peak 332.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__silver
+Fra:1 Mem:334.01M (Peak 334.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__alloy
+Fra:1 Mem:339.39M (Peak 340.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__foil
+Fra:1 Mem:339.42M (Peak 340.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__blue
+Fra:1 Mem:339.44M (Peak 340.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__carbon
+Fra:1 Mem:345.09M (Peak 345.09M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__foil
+Fra:1 Mem:350.64M (Peak 350.64M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__fuel
+Fra:1 Mem:353.70M (Peak 353.70M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__carbon
+Fra:1 Mem:356.79M (Peak 358.28M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__blue
+Fra:1 Mem:359.15M (Peak 359.15M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__alloy
+Fra:1 Mem:359.53M (Peak 359.53M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__copper
+Fra:1 Mem:365.80M (Peak 366.24M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__dark
+Fra:1 Mem:376.63M (Peak 376.63M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__silver
+Fra:1 Mem:378.93M (Peak 378.93M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s5__copper
+Fra:1 Mem:386.96M (Peak 386.96M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s2__cell
+Fra:1 Mem:386.96M (Peak 386.96M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__oxid
+Fra:1 Mem:394.00M (Peak 394.00M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__silver
+Fra:1 Mem:393.77M (Peak 394.00M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__cell
+Fra:1 Mem:393.47M (Peak 394.00M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__alloy
+Fra:1 Mem:393.47M (Peak 394.00M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__dark
+Fra:1 Mem:406.22M (Peak 406.22M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__foil
+Fra:1 Mem:411.71M (Peak 411.71M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__carbon
+Fra:1 Mem:415.25M (Peak 415.25M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__blue
+Fra:1 Mem:416.21M (Peak 416.21M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__copper
+Fra:1 Mem:419.05M (Peak 419.05M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__dark
+Fra:1 Mem:431.95M (Peak 432.40M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s3__cell
+Fra:1 Mem:431.96M (Peak 432.40M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__copper
+Fra:1 Mem:442.49M (Peak 442.49M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__silver
+Fra:1 Mem:445.95M (Peak 446.04M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__alloy
+Fra:1 Mem:453.42M (Peak 453.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__fuel
+Fra:1 Mem:462.99M (Peak 462.99M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__carbon
+Fra:1 Mem:462.80M (Peak 464.43M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__foil
+Fra:1 Mem:462.86M (Peak 464.43M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | s4__blue
+Fra:1 Mem:473.63M (Peak 474.65M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:468.39M (Peak 474.65M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:468.39M (Peak 474.65M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:468.39M (Peak 474.65M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:468.39M (Peak 474.65M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:468.49M (Peak 474.65M) | Time:00:00.11 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:468.49M (Peak 474.65M) | Time:00:00.11 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:468.49M (Peak 474.65M) | Time:00:00.11 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:468.49M (Peak 474.65M) | Time:00:00.11 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:468.49M (Peak 474.65M) | Time:00:00.11 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:468.49M (Peak 474.65M) | Time:00:00.11 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:468.52M (Peak 474.65M) | Time:00:00.11 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:468.52M (Peak 474.65M) | Time:00:00.11 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:468.52M (Peak 474.65M) | Time:00:00.11 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:468.52M (Peak 474.65M) | Time:00:00.11 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:517.11M (Peak 517.11M) | Time:00:00.16 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:535.77M (Peak 535.77M) | Time:00:00.17 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:535.75M (Peak 535.77M) | Time:00:00.17 | Mem:18.69M, Peak:18.69M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:535.75M (Peak 535.77M) | Time:00:00.17 | Mem:18.69M, Peak:18.69M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:535.75M (Peak 535.77M) | Time:00:00.17 | Mem:115.87M, Peak:115.87M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:535.75M (Peak 535.77M) | Time:00:00.39 | Mem:218.69M, Peak:315.87M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:535.75M (Peak 535.77M) | Time:00:00.39 | Mem:218.69M, Peak:315.87M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:218.69M, Peak:315.87M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.10M, Peak:329.10M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.10M, Peak:329.10M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.10M, Peak:329.10M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.10M, Peak:329.10M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.10M, Peak:329.10M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.18M, Peak:329.18M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.19M, Peak:329.19M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.19M, Peak:329.19M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.19M, Peak:329.19M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.11M, Peak:329.19M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.19M, Peak:329.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:646.17M (Peak 646.17M) | Time:00:00.41 | Mem:329.19M, Peak:329.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:646.18M (Peak 646.18M) | Time:00:00.41 | Mem:329.19M, Peak:329.19M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:646.18M (Peak 646.18M) | Time:00:00.41 | Mem:329.19M, Peak:329.19M | Scene, ViewLayer | Sample 0/64
+Fra:1 Mem:796.49M (Peak 796.49M) | Time:00:00.99 | Remaining:00:36.28 | Mem:479.48M, Peak:479.48M | Scene, ViewLayer | Sample 1/64
+Fra:1 Mem:796.49M (Peak 796.49M) | Time:00:08.38 | Remaining:00:23.89 | Mem:479.48M, Peak:479.48M | Scene, ViewLayer | Sample 16/64
+Fra:1 Mem:796.49M (Peak 796.49M) | Time:00:14.31 | Remaining:00:13.89 | Mem:479.48M, Peak:479.48M | Scene, ViewLayer | Sample 32/64
+Fra:1 Mem:796.49M (Peak 796.49M) | Time:00:19.16 | Remaining:00:06.25 | Mem:479.48M, Peak:479.48M | Scene, ViewLayer | Sample 48/64
+Fra:1 Mem:859.77M (Peak 954.69M) | Time:00:28.30 | Mem:479.48M, Peak:479.48M | Scene, ViewLayer | Sample 64/64
+Fra:1 Mem:859.77M (Peak 954.69M) | Time:00:28.30 | Mem:479.48M, Peak:479.48M | Scene, ViewLayer | Finished
+Saved: '/workspace/dyson-swarm/design/swarm/logistics/cad/.work/r2/fleet.png'
+Time: 00:28.56 (Saving: 00:00.25)
+
+Extensions: writing cache failed ([Errno 30] Read-only file system: '/home/box/.config/blender').
+
+Blender quit

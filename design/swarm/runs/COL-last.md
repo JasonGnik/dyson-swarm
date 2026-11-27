@@ -1,0 +1,10 @@
+The collector design is published. All 18 automated checks passed, and the final mass and power figures agree with BEAM, ARCH and MERC. The CAD handoff includes 76 installed parts and assemblies, 61 nested component details and eight specified views. [Technical design](/workspace/dyson-swarm/design/swarm/collector/notes/design.md) · [Element interface](/workspace/dyson-swarm/design/swarm/collector/out/element.json) · [CAD specification](/workspace/dyson-swarm/design/swarm/collector/notes/cad_spec.md) · [Iteration history](/workspace/dyson-swarm/design/swarm/collector/notes/iterations.md) · [Verification](/workspace/dyson-swarm/design/swarm/collector/out/verification.json)
+
+- **Selected orbit:** 0.94 AU for operation alongside the statite cap. An isolated 0.67 AU alternative produces 676 kW before receiver losses.
+- **Collector:** A 100 × 100 m deck carries 5,500 m² of photovoltaic blanket, 4,000 m² of radiator and 500 m² of attitude-control strips.
+- **Mass:** 69.77 tonnes wet, including 6.86 tonnes of xenon. The logistics budget rises to 82.36 tonnes with dry-mass growth.
+- **Clear end-of-life power:** 15.40 MW of sunlight produces 1.600 MW gross DC, 1.425 MW at the transmitters and **499 kW emitted**. Receiver capture and conversion are additional losses.
+- **Populated-belt power:** The latest ARCH calculation gives **477 kW emitted** in the outer sampled layer and 147 kW in the inner layer. Neighboring spacecraft materially increase radiator heating.
+- **Industrial demand:** About 1,143 tonnes of common Mercury ore per element under the assumed recoveries. Titanium sets that floor. Another 26.46 tonnes of finished material requires separate sourcing or process qualification.
+- **Outage endurance:** The battery supplies 302 kWh usable, enough for 33 hours of bright-case sunlight-pressure compensation plus housekeeping, or 5.48 hours at full propulsion demand.
+- **Open qualification problems:** Five years of commissioned service remains an assumption. Radiator puncture tolerance, zero-gravity drain and restart, transmitter performance, and survival through the estimated 7.23-year transfer remain unverified.

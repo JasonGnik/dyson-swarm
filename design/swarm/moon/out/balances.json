@@ -1,0 +1,1605 @@
+{
+  "revision": "r2",
+  "hardware": {
+    "mre": {
+      "selected_A_per_cell": 25,
+      "voltage_by_S_m": {
+        "10": 5.449999999999999,
+        "15": 4.616666666666666,
+        "30": 3.783333333333333,
+        "60": 3.3666666666666663
+      },
+      "current_density_A_cm2": 0.3125,
+      "rectifier_kW_at_15_S_m": 0.2564814814814814,
+      "oxygen_evolved_kg_h": 0.0067156271321246455,
+      "oxygen_captured_kg_h": 0.005909751876269688,
+      "R1_two_cells_each_A_after_short_gap": {
+        "10": 184.06250000000003,
+        "15": 276.09375,
+        "30": 475.0,
+        "60": 475.0
+      },
+      "R1_long_gap_required_S_m": 1713.6337164840945,
+      "16_small_cells_total_A_at_25_A": 400
+    },
+    "gas_vessel": {
+      "bore_m": 1.6,
+      "shell_OD_m": 1.61,
+      "envelope_m": 1.65,
+      "wall_kg": 109.25343983793297,
+      "fittings_kg": 40.74656016206703,
+      "operating_pressure_abs_MPa": 1.0,
+      "heel_abs_MPa": 0.2,
+      "proof_abs_MPa": 1.5,
+      "service_membrane_MPa": 80.0,
+      "proof_membrane_MPa": 120.00000000000001,
+      "gas_full_kg": 27.51224083742323,
+      "usable_kg": 22.00979266993858
+    },
+    "restart": {
+      "mre": {
+        "enthalpy_kWh": 15.793333333333333,
+        "electric_kWh": 24.297435897435896,
+        "heater_kW": 4.0,
+        "minimum_h": 6.074358974358974
+      },
+      "glass": {
+        "enthalpy_kWh": 19.471527777777776,
+        "electric_kWh": 27.816468253968253,
+        "heater_kW": 8.0,
+        "minimum_h": 3.4770585317460316
+      }
+    },
+    "thermal": {
+      "cold": {
+        "face_endpoints_K": [
+          314,
+          306
+        ],
+        "absorbed_W_m2": 19.557513230889626,
+        "net_W_m2": 169.10661721628134,
+        "capacity_kW": 16.910661721628134,
+        "failed_tile_capacity_kW": 15.219595549465321
+      },
+      "warm": {
+        "face_endpoints_K": [
+          388,
+          368
+        ],
+        "absorbed_W_m2": 19.557513230889626,
+        "net_W_m2": 565.6146787903048,
+        "capacity_kW": 22.624587151612193,
+        "failed_tile_capacity_kW": 16.968440363709142
+      }
+    },
+    "cap_open_wing_K": 391.96313488922124
+  },
+  "nominal": {
+    "generated_kWh": 561142.9487615112,
+    "loads_kWh": {
+      "critical_from_sun": 12497.467508958971,
+      "pack_charge_input": 719.5212665632962,
+      "lit_increment": 7436.699999998942,
+      "accepted_assay_bus": 24000.0,
+      "furnace_ramp": 260.5695207570207,
+      "first_article": 95.0,
+      "production": 7220.0
+    },
+    "curtailed_kWh": 508913.69046521303,
+    "essential_unserved_kWh": 0.0,
+    "first_loss_h": null,
+    "loss_events": 0,
+    "lockout_h": 0,
+    "supervised_recoveries": 0,
+    "minimum_pack_kWh": 732.3676144559953,
+    "end_pack_kWh": 856.8000000000001,
+    "critical_from_battery_kWh": 642.5324910410245,
+    "productive_h": 760.0,
+    "customer_h": 3000.0,
+    "starts": 5,
+    "completed_starts": 5,
+    "interrupted_starts": 0,
+    "rejected_first_article_h": 10,
+    "cold_peak_kW": 12.4,
+    "warm_peak_kW": 12.0,
+    "months": [
+      {
+        "customer_h": 649,
+        "starts": 5,
+        "reject_h": 10,
+        "productive_h": 587
+      },
+      {
+        "customer_h": 672,
+        "productive_h": 173
+      },
+      {
+        "customer_h": 744
+      },
+      {
+        "customer_h": 720
+      },
+      {
+        "customer_h": 215
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "faults": {
+    "retired_eight_rack_design": {
+      "generated_kWh": 311251.0815592994,
+      "loads_kWh": {
+        "critical_from_sun": 14130.555703835895,
+        "pack_charge_input": 1833.6442286252338,
+        "lit_increment": 4623.599999999882,
+        "accepted_assay_bus": 24000.0,
+        "furnace_ramp": 208.45561660561657,
+        "first_article": 76.0,
+        "production": 7220.0,
+        "hot_standby": 14.4
+      },
+      "curtailed_kWh": 259144.42601023184,
+      "essential_unserved_kWh": 0.0,
+      "first_loss_h": null,
+      "loss_events": 0,
+      "lockout_h": 0,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 7.031578947364899,
+      "end_pack_kWh": 666.4000000000001,
+      "critical_from_battery_kWh": 1637.4442961622967,
+      "productive_h": 760.0,
+      "customer_h": 3000.0,
+      "starts": 4,
+      "completed_starts": 4,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 8,
+      "cold_peak_kW": 12.4,
+      "warm_peak_kW": 12.0,
+      "months": [
+        {
+          "customer_h": 512,
+          "starts": 2,
+          "reject_h": 4,
+          "productive_h": 493
+        },
+        {
+          "customer_h": 487,
+          "starts": 2,
+          "reject_h": 4,
+          "productive_h": 267
+        },
+        {
+          "customer_h": 729
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 552
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "compound_Nminus1": {
+      "generated_kWh": 311251.0815592994,
+      "loads_kWh": {
+        "critical_from_sun": 14130.555703835895,
+        "pack_charge_input": 1833.6442286252386,
+        "lit_increment": 4623.599999999882,
+        "accepted_assay_bus": 24000.0,
+        "furnace_ramp": 208.45561660561657,
+        "first_article": 76.0,
+        "production": 7220.0,
+        "hot_standby": 14.4
+      },
+      "curtailed_kWh": 259144.42601023184,
+      "essential_unserved_kWh": 0.0,
+      "first_loss_h": null,
+      "loss_events": 0,
+      "lockout_h": 0,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 102.23157894736204,
+      "end_pack_kWh": 761.6,
+      "critical_from_battery_kWh": 1637.4442961622967,
+      "productive_h": 760.0,
+      "customer_h": 3000.0,
+      "starts": 4,
+      "completed_starts": 4,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 8,
+      "cold_peak_kW": 12.4,
+      "warm_peak_kW": 12.0,
+      "months": [
+        {
+          "customer_h": 512,
+          "starts": 2,
+          "reject_h": 4,
+          "productive_h": 493
+        },
+        {
+          "customer_h": 487,
+          "starts": 2,
+          "reject_h": 4,
+          "productive_h": 267
+        },
+        {
+          "customer_h": 729
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 552
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "retired_seven_rack_design": {
+      "generated_kWh": 311251.0815592994,
+      "loads_kWh": {
+        "critical_from_sun": 14130.555703835895,
+        "pack_charge_input": 1739.8480360160383,
+        "lit_increment": 309.0000000000003,
+        "accepted_assay_bus": 4096.0,
+        "furnace_ramp": 104.22780830280828,
+        "first_article": 38.0,
+        "production": 4683.5,
+        "hot_standby": 7.2
+      },
+      "curtailed_kWh": 286142.7500111443,
+      "essential_unserved_kWh": 83.76000000000076,
+      "first_loss_h": 836,
+      "loss_events": 1,
+      "lockout_h": 7924,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 0.0,
+      "end_pack_kWh": 571.2,
+      "critical_from_battery_kWh": 1553.6842961622979,
+      "productive_h": 493.0,
+      "customer_h": 512.0,
+      "starts": 2,
+      "completed_starts": 2,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 4,
+      "cold_peak_kW": 12.4,
+      "warm_peak_kW": 12.0,
+      "months": [
+        {
+          "customer_h": 512,
+          "starts": 2,
+          "reject_h": 4,
+          "productive_h": 493
+        },
+        {
+          "lockout_h": 580
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        }
+      ]
+    },
+    "hot_standby_option": {
+      "generated_kWh": 561142.9487615112,
+      "loads_kWh": {
+        "critical_from_sun": 12497.467508958971,
+        "pack_charge_input": 719.5212665632962,
+        "lit_increment": 7436.699999998942,
+        "accepted_assay_bus": 24000.0,
+        "furnace_ramp": 260.5695207570207,
+        "first_article": 95.0,
+        "production": 7220.0,
+        "hot_standby": 18.0
+      },
+      "curtailed_kWh": 508895.69046521303,
+      "essential_unserved_kWh": 0.0,
+      "first_loss_h": null,
+      "loss_events": 0,
+      "lockout_h": 0,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 732.3676144559953,
+      "end_pack_kWh": 856.8000000000001,
+      "critical_from_battery_kWh": 642.5324910410245,
+      "productive_h": 760.0,
+      "customer_h": 3000.0,
+      "starts": 5,
+      "completed_starts": 5,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 10,
+      "cold_peak_kW": 12.4,
+      "warm_peak_kW": 12.0,
+      "months": [
+        {
+          "customer_h": 649,
+          "starts": 5,
+          "reject_h": 10,
+          "productive_h": 587
+        },
+        {
+          "customer_h": 672,
+          "productive_h": 173
+        },
+        {
+          "customer_h": 744
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 215
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "compact": {
+      "generated_kWh": 513499.2732105015,
+      "loads_kWh": {
+        "critical_from_sun": 12410.752970066049,
+        "pack_charge_input": 816.6260133638802,
+        "lit_increment": 7397.099999998958,
+        "accepted_assay_bus": 24000.0,
+        "furnace_ramp": 260.5695207570207,
+        "first_article": 95.0,
+        "production": 7220.0,
+        "hot_standby": 14.4
+      },
+      "curtailed_kWh": 461284.8247063118,
+      "essential_unserved_kWh": 0.0,
+      "first_loss_h": null,
+      "loss_events": 0,
+      "lockout_h": 0,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 718.113760619286,
+      "end_pack_kWh": 856.8000000000001,
+      "critical_from_battery_kWh": 729.2470299339461,
+      "productive_h": 760.0,
+      "customer_h": 3000.0,
+      "starts": 5,
+      "completed_starts": 5,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 10,
+      "cold_peak_kW": 12.4,
+      "warm_peak_kW": 12.0,
+      "months": [
+        {
+          "customer_h": 635,
+          "starts": 5,
+          "reject_h": 10,
+          "productive_h": 580
+        },
+        {
+          "customer_h": 672,
+          "productive_h": 180
+        },
+        {
+          "customer_h": 744
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 229
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "high_horizon": {
+      "generated_kWh": 533023.531241458,
+      "loads_kWh": {
+        "critical_from_sun": 12171.807912190901,
+        "pack_charge_input": 1084.201666079607,
+        "lit_increment": 7218.89999999903,
+        "accepted_assay_bus": 24000.0,
+        "furnace_ramp": 260.5695207570207,
+        "first_article": 95.0,
+        "production": 7220.0,
+        "hot_standby": 10.8
+      },
+      "curtailed_kWh": 480962.25214241527,
+      "essential_unserved_kWh": 0.0,
+      "first_loss_h": null,
+      "loss_events": 0,
+      "lockout_h": 0,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 703.8398383337976,
+      "end_pack_kWh": 856.8000000000001,
+      "critical_from_battery_kWh": 968.1920878090912,
+      "productive_h": 760.0,
+      "customer_h": 3000.0,
+      "starts": 5,
+      "completed_starts": 5,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 10,
+      "cold_peak_kW": 12.4,
+      "warm_peak_kW": 12.0,
+      "months": [
+        {
+          "customer_h": 595,
+          "starts": 5,
+          "reject_h": 10,
+          "productive_h": 544
+        },
+        {
+          "customer_h": 662,
+          "productive_h": 216
+        },
+        {
+          "customer_h": 744
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 279
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "blackstart_required": {
+      "generated_kWh": 311251.0815592994,
+      "loads_kWh": {
+        "critical_from_sun": 14130.555703835895,
+        "pack_charge_input": 1537.294844526656,
+        "lit_increment": 309.0000000000003,
+        "accepted_assay_bus": 4096.0,
+        "furnace_ramp": 104.22780830280828,
+        "first_article": 38.0,
+        "production": 4683.5,
+        "hot_standby": 7.2
+      },
+      "curtailed_kWh": 286345.30320263375,
+      "essential_unserved_kWh": 264.64000000000016,
+      "first_loss_h": 735,
+      "loss_events": 1,
+      "lockout_h": 8025,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 0.0,
+      "end_pack_kWh": 380.8,
+      "critical_from_battery_kWh": 1372.804296162305,
+      "productive_h": 493.0,
+      "customer_h": 512.0,
+      "starts": 2,
+      "completed_starts": 2,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 4,
+      "cold_peak_kW": 12.4,
+      "warm_peak_kW": 12.0,
+      "months": [
+        {
+          "customer_h": 512,
+          "starts": 2,
+          "reject_h": 4,
+          "productive_h": 493,
+          "lockout_h": 9
+        },
+        {
+          "lockout_h": 672
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        }
+      ]
+    },
+    "supervised_restart": {
+      "generated_kWh": 311251.0815592994,
+      "loads_kWh": {
+        "critical_from_sun": 14130.555703835895,
+        "pack_charge_input": 1537.294844526656,
+        "lit_increment": 4604.3999999998705,
+        "accepted_assay_bus": 24000.0,
+        "furnace_ramp": 208.45561660561657,
+        "first_article": 76.0,
+        "production": 7220.0,
+        "hot_standby": 14.4,
+        "restart_supervision": 48
+      },
+      "curtailed_kWh": 259411.97539433045,
+      "essential_unserved_kWh": 264.64000000000016,
+      "first_loss_h": 735,
+      "loss_events": 1,
+      "lockout_h": 210,
+      "supervised_recoveries": 1,
+      "minimum_pack_kWh": 0.0,
+      "end_pack_kWh": 380.8,
+      "critical_from_battery_kWh": 1372.804296162305,
+      "productive_h": 760.0,
+      "customer_h": 3000.0,
+      "starts": 4,
+      "completed_starts": 4,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 8,
+      "cold_peak_kW": 12.4,
+      "warm_peak_kW": 12.0,
+      "months": [
+        {
+          "customer_h": 512,
+          "starts": 2,
+          "reject_h": 4,
+          "productive_h": 493,
+          "lockout_h": 9
+        },
+        {
+          "lockout_h": 201,
+          "customer_h": 461,
+          "starts": 2,
+          "reject_h": 4,
+          "productive_h": 267
+        },
+        {
+          "customer_h": 729
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 578
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "prospector_4_installed_Nminus1": {
+      "generated_kWh": 138222.0574500949,
+      "loads_kWh": {
+        "critical_from_sun": 8001.87027310982,
+        "pack_charge_input": 951.5002540781387,
+        "lit_increment": 709.319999999998,
+        "accepted_assay_bus": 3304.0
+      },
+      "curtailed_kWh": 125255.36692289657,
+      "essential_unserved_kWh": 83.64000000000001,
+      "first_loss_h": 801,
+      "loss_events": 1,
+      "lockout_h": 7959,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 0.0,
+      "end_pack_kWh": 285.6,
+      "critical_from_battery_kWh": 849.6897268917605,
+      "productive_h": 0.0,
+      "customer_h": 413.0,
+      "starts": 0,
+      "completed_starts": 0,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 0,
+      "cold_peak_kW": 10.4,
+      "warm_peak_kW": 0.0,
+      "months": [
+        {
+          "customer_h": 413
+        },
+        {
+          "lockout_h": 615
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        }
+      ]
+    },
+    "prospector_5_installed_Nminus1": {
+      "generated_kWh": 138222.0574500949,
+      "loads_kWh": {
+        "critical_from_sun": 8986.940815462345,
+        "pack_charge_input": 1136.5858729422384,
+        "lit_increment": 644.5560000000052,
+        "accepted_assay_bus": 3304.0
+      },
+      "curtailed_kWh": 124149.97476167449,
+      "essential_unserved_kWh": 37.04800000000116,
+      "first_loss_h": 850,
+      "loss_events": 1,
+      "lockout_h": 7910,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 0.0,
+      "end_pack_kWh": 380.8,
+      "critical_from_battery_kWh": 1014.971184537416,
+      "productive_h": 0.0,
+      "customer_h": 413.0,
+      "starts": 0,
+      "completed_starts": 0,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 0,
+      "cold_peak_kW": 10.4,
+      "warm_peak_kW": 0.0,
+      "months": [
+        {
+          "customer_h": 413
+        },
+        {
+          "lockout_h": 566
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        }
+      ]
+    },
+    "prospector_6_installed_Nminus1": {
+      "generated_kWh": 138222.0574500949,
+      "loads_kWh": {
+        "critical_from_sun": 9971.644777634372,
+        "pack_charge_input": 1311.3944259422433,
+        "lit_increment": 8571.671999999357,
+        "accepted_assay_bus": 24000.0
+      },
+      "curtailed_kWh": 94367.34624651859,
+      "essential_unserved_kWh": 0.0,
+      "first_loss_h": null,
+      "loss_events": 0,
+      "lockout_h": 0,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 10.046315789476758,
+      "end_pack_kWh": 476.0,
+      "critical_from_battery_kWh": 1171.075222366422,
+      "productive_h": 0.0,
+      "customer_h": 3000.0,
+      "starts": 0,
+      "completed_starts": 0,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 0,
+      "cold_peak_kW": 10.496286518481652,
+      "warm_peak_kW": 0.0,
+      "months": [
+        {
+          "customer_h": 413
+        },
+        {
+          "customer_h": 465
+        },
+        {
+          "customer_h": 687
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 715
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "prospector_7_installed_Nminus1": {
+      "generated_kWh": 138222.0574500949,
+      "loads_kWh": {
+        "critical_from_sun": 10955.785643204954,
+        "pack_charge_input": 1445.3464241815313,
+        "lit_increment": 7598.166000001259,
+        "accepted_assay_bus": 24000.0
+      },
+      "curtailed_kWh": 94222.75938270689,
+      "essential_unserved_kWh": 0.0,
+      "first_loss_h": null,
+      "loss_events": 0,
+      "lockout_h": 0,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 59.090526315789674,
+      "end_pack_kWh": 571.2,
+      "critical_from_battery_kWh": 1290.694356794121,
+      "productive_h": 0.0,
+      "customer_h": 3000.0,
+      "starts": 0,
+      "completed_starts": 0,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 0,
+      "cold_peak_kW": 10.552409738557195,
+      "warm_peak_kW": 0.0,
+      "months": [
+        {
+          "customer_h": 413
+        },
+        {
+          "customer_h": 461
+        },
+        {
+          "customer_h": 687
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 719
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "reference_100t_85pct_scheduled_rate": {
+      "generated_kWh": 1997220.260159358,
+      "loads_kWh": {
+        "critical_from_sun": 41657.06265723432,
+        "pack_charge_input": 2399.705870958229,
+        "lit_increment": 82410.0,
+        "accepted_assay_bus": 24000.0,
+        "furnace_ramp": 2854.514652014655,
+        "first_article": 1250.01,
+        "production": 79167.30000000035,
+        "hot_standby": 97.19999999999996
+      },
+      "curtailed_kWh": 1763384.4669791528,
+      "essential_unserved_kWh": 0.0,
+      "first_loss_h": null,
+      "loss_events": 0,
+      "lockout_h": 0,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 708.2367419848647,
+      "end_pack_kWh": 1142.4,
+      "critical_from_battery_kWh": 2142.9373427656847,
+      "productive_h": 760.0,
+      "customer_h": 3000.0,
+      "starts": 6,
+      "completed_starts": 6,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 12,
+      "cold_peak_kW": 40.450500000000005,
+      "warm_peak_kW": 86.717,
+      "months": [
+        {
+          "customer_h": 646,
+          "starts": 6,
+          "reject_h": 12,
+          "productive_h": 514
+        },
+        {
+          "customer_h": 672,
+          "productive_h": 246
+        },
+        {
+          "customer_h": 744
+        },
+        {
+          "customer_h": 720
+        },
+        {
+          "customer_h": 218
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "100t_combined_original_battery": {
+      "generated_kWh": 1167767.2439681506,
+      "loads_kWh": {
+        "critical_from_sun": 48269.87155762544,
+        "pack_charge_input": 3580.0318503634476,
+        "lit_increment": 5823.0,
+        "accepted_assay_bus": 5184.0
+      },
+      "curtailed_kWh": 1104910.3405601638,
+      "essential_unserved_kWh": 1093.1599999999967,
+      "first_loss_h": 825,
+      "loss_events": 1,
+      "lockout_h": 7935,
+      "supervised_recoveries": 0,
+      "minimum_pack_kWh": 0.0,
+      "end_pack_kWh": 1047.2,
+      "critical_from_battery_kWh": 3196.968442374558,
+      "productive_h": 0.0,
+      "customer_h": 648.0,
+      "starts": 0,
+      "completed_starts": 0,
+      "interrupted_starts": 0,
+      "rejected_first_article_h": 0,
+      "cold_peak_kW": 23.65426196154962,
+      "warm_peak_kW": 0.0,
+      "months": [
+        {
+          "customer_h": 648
+        },
+        {
+          "lockout_h": 591
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        },
+        {
+          "lockout_h": 720
+        },
+        {
+          "lockout_h": 744
+        }
+      ]
+    }
+  },
+  "review_checks": {
+    "cap_extra_normal_to_radiator_absorbed_increment_W_m2": 133.69764153140324,
+    "cap_offaxis_failed_cold_tile_capacity_kW": 3.1868078116390297,
+    "legacy_ramp": {
+      "mre": {
+        "electric_kWh": 268.03418803418805,
+        "heater_kW": 26.4
+      },
+      "glass": {
+        "electric_kWh": 207.71825396825398,
+        "heater_kW": 30
+      }
+    },
+    "legacy_100t_heating_lower_scope_kWh": 475.752442002442,
+    "legacy_100t_heating_lower_scope_h": 10.152810152810154,
+    "legacy_warmup_scope": "bath, liners and glass vessel only; peripherals excluded",
+    "coefficients_are_unqualified": true,
+    "legacy_battery_reproduction": {
+      "5": {
+        "schedule_basis": "constructed common-mode shadow year; 36 events; independent elevation/azimuth and horizon",
+        "elapsed_h": 8766,
+        "dark_h": 2104,
+        "process_h_delivered": 3997.296,
+        "target_h": 3997.296,
+        "survival_unmet_kWh": 64.04776006922921,
+        "minimum_usable_internal_kWh": 0.0,
+        "end_usable_internal_kWh": 1047.2,
+        "sunlit_bus_kWh": 1034261.8817327232,
+        "restart_kWh": 17700.000000000007,
+        "curtailed_kWh": 415175.2672030054,
+        "lit_hotel_kWh": 99810.0,
+        "charge_input_kWh": 11708.793101826239,
+        "internal_discharge_kWh": 11006.265515716284,
+        "sunlit_bus_balance_residual_kWh": -5.471520125865936e-09
+      },
+      "6": {
+        "schedule_basis": "constructed common-mode shadow year; 36 events; independent elevation/azimuth and horizon",
+        "elapsed_h": 8766,
+        "dark_h": 2104,
+        "process_h_delivered": 3997.296,
+        "target_h": 3997.296,
+        "survival_unmet_kWh": 410.7637600692217,
+        "minimum_usable_internal_kWh": 0.0,
+        "end_usable_internal_kWh": 1047.2,
+        "sunlit_bus_kWh": 1034261.8817327232,
+        "restart_kWh": 17700.000000000007,
+        "curtailed_kWh": 413195.4239779214,
+        "lit_hotel_kWh": 99822.0,
+        "charge_input_kWh": 13676.636326910058,
+        "internal_discharge_kWh": 12856.038147296136,
+        "sunlit_bus_balance_residual_kWh": -5.3551048040390015e-09
+      }
+    },
+    "cartridge_purchases_by_lifetime_h": {
+      "500": [
+        {
+          "operating_year": 1,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 4
+        },
+        {
+          "operating_year": 2,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 3,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 4,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 5,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 6,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 7,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 8,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 9,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 10,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 11,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 12,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 13,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 14,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 15,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 16,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 17,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 18,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 19,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 20,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 21,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 22,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 23,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 24,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 25,
+          "replacement_cartridges_due": 4,
+          "landed_replacements": 4,
+          "remaining_seed_spares": 0
+        }
+      ],
+      "1000": [
+        {
+          "operating_year": 1,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 4
+        },
+        {
+          "operating_year": 2,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 2
+        },
+        {
+          "operating_year": 3,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 4,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 5,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 6,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 7,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 8,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 9,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 10,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 11,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 12,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 13,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 14,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 15,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 16,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 17,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 18,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 19,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 20,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 21,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 22,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 23,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 24,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 25,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        }
+      ],
+      "2000": [
+        {
+          "operating_year": 1,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 4
+        },
+        {
+          "operating_year": 2,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 4
+        },
+        {
+          "operating_year": 3,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 2
+        },
+        {
+          "operating_year": 4,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 2
+        },
+        {
+          "operating_year": 5,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 2
+        },
+        {
+          "operating_year": 6,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 7,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 8,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 9,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 10,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 11,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 12,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 13,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 14,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 15,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 16,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 17,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 18,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 19,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 20,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 21,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 22,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 23,
+          "replacement_cartridges_due": 2,
+          "landed_replacements": 2,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 24,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        },
+        {
+          "operating_year": 25,
+          "replacement_cartridges_due": 0,
+          "landed_replacements": 0,
+          "remaining_seed_spares": 0
+        }
+      ]
+    },
+    "pilot_vs_prospector": {
+      "years": 20,
+      "cumulative_avoided_landed_kg_minus_pilot_premium": [
+        -13153.664850000001,
+        -11778.99455,
+        -10404.324249999998,
+        -9029.653949999996,
+        -7704.983649999995,
+        -6464.313349999993,
+        -5139.6430499999915,
+        -3979.97274999999,
+        -5421.302449999988,
+        -4096.63214999999,
+        -4536.961849999992,
+        -3212.2915499999945,
+        -1963.6212499999965,
+        -588.9509499999986,
+        570.7193499999994,
+        1499.3896499999973,
+        8.059949999995297,
+        1332.7302499999932,
+        2707.400549999991,
+        4032.070849999989
+      ],
+      "first_positive_year": 15,
+      "sustained_positive_from_year_through_20": 15,
+      "extra_pilot_landed_kg": 22877.92915000001,
+      "received_parts_kg_if_all_gates_pass": 26910.0,
+      "net_imported_kg_after_displacement": -4032.070849999989,
+      "required_receipts_kg_per_full_operating_year": 1173.2271358974365,
+      "qualification_or_buyers_booked": false,
+      "LOG_pilot_launches": 12,
+      "LOG_inputs_GWh_per_launch": 20.4143115942029,
+      "LOG_pilot_landed_t": 28.0,
+      "LOG_allocated_MJ_per_landed_kg": 31496.36645962733
+    }
+  },
+  "annual_products": {
+    "raw_feed_kg_yr": 2329.0955263067817,
+    "mre_feed_kg_h": 0.07107947709190174,
+    "glass_stock_kg_yr": 1552.375,
+    "alloy_stock_kg_yr": 4.6597322737748295,
+    "coupons_attempted": 18,
+    "coupons_conditionally_accepted": 7,
+    "good_area_m2": 1.75,
+    "imported_film_kg": 0.5697,
+    "outputs_kg_yr": {
+      "glass_and_alloy_accepted": 1380.0,
+      "glass_and_alloy_surplus": 57.03473227377494,
+      "machining_and_receiver_rejects": 119.99999999999991,
+      "coupon_mass_good": 2.3332750000000004,
+      "fab_rejects_and_source_loss": 3.8614249999999997,
+      "measured_O2_at_instrument": 4.491411425964963,
+      "uncaptured_O2": 0.6124651944497677,
+      "MRE_slag": 43.26494043422764,
+      "alloy_sample_and_trim": 0.9918532614281181,
+      "glass_cull": 342.0000000000001,
+      "quarantined_first_batches": 25.710794770919016,
+      "screen_rejects": 349.3643289460172
+    },
+    "local_buyer": {
+      "Replaceable hopper tiles": {
+        "planned_customer": "screen workshop",
+        "annual_order_units": 48,
+        "candidate_material": "glass",
+        "accepted_units_if_tests_pass": 48,
+        "unit_kg": 5.0,
+        "conditional_received_kg": 240.0,
+        "confirmed_received_kg": 0
+      },
+      "Kiln plinth blocks": {
+        "planned_customer": "kiln maintenance bay",
+        "annual_order_units": 10,
+        "candidate_material": "glass",
+        "accepted_units_if_tests_pass": 10,
+        "unit_kg": 20.0,
+        "conditional_received_kg": 200.0,
+        "confirmed_received_kg": 0
+      },
+      "Fixture ballast blanks": {
+        "planned_customer": "metrology fixture rack",
+        "annual_order_units": 4,
+        "candidate_material": "glass",
+        "accepted_units_if_tests_pass": 4,
+        "unit_kg": 10.0,
+        "conditional_received_kg": 40.0,
+        "confirmed_received_kg": 0
+      },
+      "Service apron pavers": {
+        "planned_customer": "surface robot service apron",
+        "annual_order_units": 72,
+        "candidate_material": "glass",
+        "accepted_units_if_tests_pass": 72,
+        "unit_kg": 12.5,
+        "conditional_received_kg": 900.0,
+        "confirmed_received_kg": 0
+      }
+    },
+    "free_material_after_orders_kg": {
+      "glass": 52.375000000000114,
+      "alloy": 4.6597322737748295
+    },
+    "conditional_displaced_landed_kg_yr": 1380.0,
+    "qualified_oxygen_kg_yr": 0,
+    "qualified_6N_silicon_kg_yr": 0,
+    "qualified_water_kg_yr": 0,
+    "qualified_export_kg_yr": 0
+  }
+}

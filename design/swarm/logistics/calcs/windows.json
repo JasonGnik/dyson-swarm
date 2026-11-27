@@ -1,0 +1,1694 @@
+[
+  {
+    "year": 2045,
+    "route": "EMe",
+    "departure": "2045-05-10",
+    "arrival": "2045-08-16",
+    "depart_JD": 2468111.3506728006,
+    "arrival_JD": 2468208.7604516675,
+    "time_days": 97.40977886689771,
+    "departure_vinf_kms": 9.391301316942906,
+    "arrival_vinf_kms": 7.9782090514907935,
+    "arrival_vinf_vector": [
+      -4.454696952812597,
+      5.970460270267502,
+      2.8567637089981908
+    ],
+    "departure_LEO_kms": 6.677525120079567,
+    "ideal_capture_kms": 6.093668264457479,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2468111.3506728006,
+        "end_JD_TDB": 2468208.7604516675,
+        "initial_position_km": [
+          -97210023.182902,
+          -106106380.9589725,
+          -45989058.46532642
+        ],
+        "initial_velocity_kms": [
+          15.325220046522158,
+          -11.430168592640657,
+          -7.450881005774739
+        ],
+        "terminal_position_residual_km": 0.005575743247097389
+      }
+    ]
+  },
+  {
+    "year": 2045,
+    "route": "EVMe",
+    "departure": "2045-12-01",
+    "arrival": "2046-09-07",
+    "depart_JD": 2468316.2113377675,
+    "arrival_JD": 2468596.0304036415,
+    "time_days": 279.81906587380917,
+    "departure_vinf_kms": 4.038453969645216,
+    "arrival_vinf_kms": 8.83890905486339,
+    "arrival_vinf_vector": [
+      3.4206356003830436,
+      -8.133857096597744,
+      -0.5156879886759889
+    ],
+    "departure_LEO_kms": 3.903937934351264,
+    "ideal_capture_kms": 6.870379038601115,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2468316.2113377675,
+        "end_JD_TDB": 2468485.5928759067,
+        "initial_position_km": [
+          52225113.530129805,
+          126581273.67177132,
+          54863840.93387949
+        ],
+        "initial_velocity_kms": [
+          -24.806426273573024,
+          7.83346915409367,
+          5.029297542404041
+        ],
+        "terminal_position_residual_km": 0.0005296548011986392
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2468485.5928759067,
+        "end_JD_TDB": 2468596.030403641,
+        "initial_position_km": [
+          86664905.86338198,
+          -57943596.919480376,
+          -31558377.770284917
+        ],
+        "initial_velocity_kms": [
+          22.09696712458273,
+          19.155473345857175,
+          7.394841172603127
+        ],
+        "terminal_position_residual_km": 0.0009664341246684693
+      }
+    ],
+    "venus_epoch": "2046-05-20",
+    "venus_pericenter_altitude_km": 1572.7208615911304,
+    "flyby_speed_mismatch_kms": 1.658101211887697e-09
+  },
+  {
+    "year": 2054,
+    "route": "EMe",
+    "departure": "2054-04-11",
+    "arrival": "2054-07-02",
+    "depart_JD": 2471368.813870133,
+    "arrival_JD": 2471451.3947624126,
+    "time_days": 82.5808922798459,
+    "departure_vinf_kms": 9.757494061774239,
+    "arrival_vinf_kms": 10.381248572748186,
+    "arrival_vinf_vector": [
+      2.7855566607003848,
+      6.273503880295223,
+      7.788077110759417
+    ],
+    "departure_LEO_kms": 6.919870688350148,
+    "ideal_capture_kms": 8.29316880291276,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2471368.813870133,
+        "end_JD_TDB": 2471451.3947624126,
+        "initial_position_km": [
+          -140038536.09547338,
+          -49055377.48322501,
+          -21258741.84289709
+        ],
+        "initial_velocity_kms": [
+          10.945392473811932,
+          -15.930468978976378,
+          -10.639672557076372
+        ],
+        "terminal_position_residual_km": 0.00438428684534957
+      }
+    ]
+  },
+  {
+    "year": 2054,
+    "route": "EVMe",
+    "departure": "2054-06-15",
+    "arrival": "2055-04-16",
+    "depart_JD": 2471434.2073666095,
+    "arrival_JD": 2471738.617644958,
+    "time_days": 304.4102783488992,
+    "departure_vinf_kms": 10.009618138241299,
+    "arrival_vinf_kms": 8.123469926793405,
+    "arrival_vinf_vector": [
+      -7.868367085476649,
+      -1.7035571661184994,
+      1.085106465500449
+    ],
+    "departure_LEO_kms": 7.089694506321091,
+    "ideal_capture_kms": 6.223689493574669,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2471434.2073666095,
+        "end_JD_TDB": 2471564.783076125,
+        "initial_position_km": [
+          -15662018.655742168,
+          -138675774.58742535,
+          -60103129.54469887
+        ],
+        "initial_velocity_kms": [
+          19.308343550651998,
+          -1.054848127910607,
+          -1.5425653647396904
+        ],
+        "terminal_position_residual_km": 0.0020953335917887174
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2471564.783076125,
+        "end_JD_TDB": 2471738.6176449587,
+        "initial_position_km": [
+          -86194315.35613607,
+          -61435705.459683575,
+          -22198789.212637965
+        ],
+        "initial_velocity_kms": [
+          1.9924883896791812,
+          -30.040869077347185,
+          -16.199862647126707
+        ],
+        "terminal_position_residual_km": 0.0018123136759204694
+      }
+    ],
+    "venus_epoch": "2054-10-24",
+    "venus_pericenter_altitude_km": 4398.387674609355,
+    "flyby_speed_mismatch_kms": 7.935696544336679e-11
+  },
+  {
+    "year": 2055,
+    "route": "EMe",
+    "departure": "2055-05-12",
+    "arrival": "2055-10-04",
+    "depart_JD": 2471764.748397027,
+    "arrival_JD": 2471910.044483857,
+    "time_days": 145.29608682990497,
+    "departure_vinf_kms": 12.969496294534842,
+    "arrival_vinf_kms": 8.295696129370771,
+    "arrival_vinf_vector": [
+      -7.526195756127542,
+      1.8146072364483565,
+      2.9802939936748256
+    ],
+    "departure_LEO_kms": 9.237695360759764,
+    "ideal_capture_kms": 6.378436993858717,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2471764.748397027,
+        "end_JD_TDB": 2471910.044483857,
+        "initial_position_km": [
+          -95576175.83290942,
+          -107370525.79812266,
+          -46534257.87997522
+        ],
+        "initial_velocity_kms": [
+          9.946211814715717,
+          -17.11615770414599,
+          -10.471866323174055
+        ],
+        "terminal_position_residual_km": 0.005224743560533979
+      }
+    ]
+  },
+  {
+    "year": 2055,
+    "route": "EVMe",
+    "departure": "2055-09-24",
+    "arrival": "2056-07-17",
+    "depart_JD": 2471900.2246070188,
+    "arrival_JD": 2472196.865155738,
+    "time_days": 296.6405487190607,
+    "departure_vinf_kms": 5.770433381174118,
+    "arrival_vinf_kms": 9.352425824299617,
+    "arrival_vinf_vector": [
+      0.7596167392343602,
+      -9.307434771734115,
+      -0.5123564954365776
+    ],
+    "departure_LEO_kms": 4.616044368235391,
+    "ideal_capture_kms": 7.340224556710069,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2471900.2246070188,
+        "end_JD_TDB": 2472057.113782392,
+        "initial_position_km": [
+          150074577.12158805,
+          2128290.752423505,
+          920003.4713856425
+        ],
+        "initial_velocity_kms": [
+          -0.9838278686502153,
+          21.695936133007365,
+          10.178076108533675
+        ],
+        "terminal_position_residual_km": 0.0019831635001490294
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2472057.113782392,
+        "end_JD_TDB": 2472196.865155738,
+        "initial_position_km": [
+          28834655.964405097,
+          -95029744.54328078,
+          -44593506.40091497
+        ],
+        "initial_velocity_kms": [
+          31.53136523060174,
+          -1.9175902646242982,
+          -3.565912387930757
+        ],
+        "terminal_position_residual_km": 0.004796866686919568
+      }
+    ],
+    "venus_epoch": "2056-02-28",
+    "venus_pericenter_altitude_km": 3837.615128207389,
+    "flyby_speed_mismatch_kms": 5.144800141465566e-09
+  },
+  {
+    "year": 2056,
+    "route": "EMe",
+    "departure": "2056-05-09",
+    "arrival": "2056-09-18",
+    "depart_JD": 2472127.5509793763,
+    "arrival_JD": 2472259.8343562577,
+    "time_days": 132.28337688143338,
+    "departure_vinf_kms": 11.79176143361176,
+    "arrival_vinf_kms": 8.051905034103305,
+    "arrival_vinf_vector": [
+      -6.848993554712344,
+      3.2978061837797163,
+      2.6549833031398116
+    ],
+    "departure_LEO_kms": 8.352028864056509,
+    "ideal_capture_kms": 6.159574351272203,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2472127.5509793763,
+        "end_JD_TDB": 2472259.8343562577,
+        "initial_position_km": [
+          -100289968.60467787,
+          -103597208.1757645,
+          -44897636.047831826
+        ],
+        "initial_velocity_kms": [
+          10.310668077717697,
+          -16.361558812588964,
+          -9.861730233144495
+        ],
+        "terminal_position_residual_km": 0.005692654253456982
+      }
+    ]
+  },
+  {
+    "year": 2056,
+    "route": "EVMe",
+    "departure": "2056-12-21",
+    "arrival": "2057-05-16",
+    "depart_JD": 2472354.219854421,
+    "arrival_JD": 2472499.705676521,
+    "time_days": 145.4858221001049,
+    "departure_vinf_kms": 4.296703226139296,
+    "arrival_vinf_kms": 8.127447699124312,
+    "arrival_vinf_vector": [
+      6.131822192174933,
+      4.557596650359859,
+      2.7720886490479817
+    ],
+    "departure_LEO_kms": 3.99656997153474,
+    "ideal_capture_kms": 6.227256460209999,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2472354.219854421,
+        "end_JD_TDB": 2472449.535262823,
+        "initial_position_km": [
+          558575.2682939714,
+          135023440.9155562,
+          58519574.59163478
+        ],
+        "initial_velocity_kms": [
+          -26.249443970134017,
+          -0.026030682188287912,
+          1.5370459524371234
+        ],
+        "terminal_position_residual_km": 5.8247863982232376e-05
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2472449.535262823,
+        "end_JD_TDB": 2472499.705676521,
+        "initial_position_km": [
+          -104291976.0053021,
+          -26997137.52685353,
+          -5555525.7191437725
+        ],
+        "initial_velocity_kms": [
+          12.600537958695943,
+          -23.82457572923517,
+          -14.151103405560844
+        ],
+        "terminal_position_residual_km": 0.0003734369753717615
+      }
+    ],
+    "venus_epoch": "2057-03-27",
+    "venus_pericenter_altitude_km": 300.199998952502,
+    "flyby_speed_mismatch_kms": 8.283109309559222e-09
+  },
+  {
+    "year": 2057,
+    "route": "EMe",
+    "departure": "2057-05-09",
+    "arrival": "2057-09-03",
+    "depart_JD": 2472492.9548204523,
+    "arrival_JD": 2472609.7117569833,
+    "time_days": 116.75693653120877,
+    "departure_vinf_kms": 10.408557915661643,
+    "arrival_vinf_kms": 7.933783827962529,
+    "arrival_vinf_vector": [
+      -6.061553670452177,
+      4.597477606209129,
+      2.2507093525093538
+    ],
+    "departure_LEO_kms": 7.363129879805427,
+    "ideal_capture_kms": 6.053998024047834,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2472492.9548204523,
+        "end_JD_TDB": 2472609.7117569833,
+        "initial_position_km": [
+          -100005163.40366039,
+          -103829007.04212083,
+          -44997972.556147665
+        ],
+        "initial_velocity_kms": [
+          12.101796888343328,
+          -14.666438372168763,
+          -8.824802381996074
+        ],
+        "terminal_position_residual_km": 0.006682932242319594
+      }
+    ]
+  },
+  {
+    "year": 2057,
+    "route": "EVMe",
+    "departure": "2057-05-27",
+    "arrival": "2058-02-22",
+    "depart_JD": 2472510.6842367165,
+    "arrival_JD": 2472782.2323651738,
+    "time_days": 271.5481284571666,
+    "departure_vinf_kms": 6.62155050209314,
+    "arrival_vinf_kms": 9.81814480918792,
+    "arrival_vinf_vector": [
+      0.9607652200148742,
+      9.762630938125653,
+      -0.40488869105633185
+    ],
+    "departure_LEO_kms": 5.038073588519538,
+    "ideal_capture_kms": 7.769839181910422,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2472510.6842367165,
+        "end_JD_TDB": 2472661.8757686256,
+        "initial_position_km": [
+          -62590174.90991747,
+          -126652777.37537791,
+          -54889672.51018872
+        ],
+        "initial_velocity_kms": [
+          21.261682786138177,
+          -7.547539914076256,
+          -4.828632671149669
+        ],
+        "terminal_position_residual_km": 0.003415898394782578
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2472661.8757686256,
+        "end_JD_TDB": 2472782.2323651738,
+        "initial_position_km": [
+          -106992880.93730325,
+          6918091.51962702,
+          9879738.082181301
+        ],
+        "initial_velocity_kms": [
+          -15.096985257136936,
+          -25.1685235215062,
+          -10.280296574213297
+        ],
+        "terminal_position_residual_km": 0.005083344541479915
+      }
+    ],
+    "venus_epoch": "2057-10-25",
+    "venus_pericenter_altitude_km": 3253.9723089441823,
+    "flyby_speed_mismatch_kms": 5.862172969273161e-10
+  },
+  {
+    "year": 2058,
+    "route": "EMe",
+    "departure": "2058-05-11",
+    "arrival": "2058-08-18",
+    "depart_JD": 2472859.8270677407,
+    "arrival_JD": 2472959.4631431736,
+    "time_days": 99.63607543298987,
+    "departure_vinf_kms": 9.405293100500035,
+    "arrival_vinf_kms": 7.954775435723874,
+    "arrival_vinf_vector": [
+      -4.775091761453787,
+      5.796117686545038,
+      2.623351037549476
+    ],
+    "departure_LEO_kms": 6.686688385831518,
+    "ideal_capture_kms": 6.072737234615257,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2472859.8270677407,
+        "end_JD_TDB": 2472959.4631431736,
+        "initial_position_km": [
+          -96920502.90711294,
+          -106318237.53202,
+          -46076275.866962716
+        ],
+        "initial_velocity_kms": [
+          14.97665966469018,
+          -11.80625878916701,
+          -7.558033070074217
+        ],
+        "terminal_position_residual_km": 0.005574657402362272
+      }
+    ]
+  },
+  {
+    "year": 2058,
+    "route": "EVMe",
+    "departure": "2058-07-10",
+    "arrival": "2058-12-18",
+    "depart_JD": 2472919.563100884,
+    "arrival_JD": 2473081.02720642,
+    "time_days": 161.4641055357712,
+    "departure_vinf_kms": 4.96890620863295,
+    "arrival_vinf_kms": 8.693586426359142,
+    "arrival_vinf_vector": [
+      2.990318454001672,
+      -7.0287633585012514,
+      -4.151255972163504
+    ],
+    "departure_LEO_kms": 4.26054849312489,
+    "ideal_capture_kms": 6.738229493700789,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2472919.563100884,
+        "end_JD_TDB": 2473019.69328501,
+        "initial_position_km": [
+          45196751.5476289,
+          -133236698.28543916,
+          -57744394.48690096
+        ],
+        "initial_velocity_kms": [
+          24.274060541712704,
+          5.583667713095347,
+          1.175951130439695
+        ],
+        "terminal_position_residual_km": 0.0004373838891761444
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2473019.69328501,
+        "end_JD_TDB": 2473081.02720642,
+        "initial_position_km": [
+          96871512.26363213,
+          46349912.78709705,
+          14735351.877432054
+        ],
+        "initial_velocity_kms": [
+          -21.15171768831414,
+          19.439916963391653,
+          12.626489484888682
+        ],
+        "terminal_position_residual_km": 9.097316904325482e-05
+      }
+    ],
+    "venus_epoch": "2058-10-18",
+    "venus_pericenter_altitude_km": 1229.2703040186398,
+    "flyby_speed_mismatch_kms": 1.2426859541392332e-10
+  },
+  {
+    "year": 2059,
+    "route": "EMe",
+    "departure": "2059-05-05",
+    "arrival": "2059-08-01",
+    "depart_JD": 2473219.081838066,
+    "arrival_JD": 2473307.4694746975,
+    "time_days": 88.38763663139596,
+    "departure_vinf_kms": 9.631580661892055,
+    "arrival_vinf_kms": 8.423276650769637,
+    "arrival_vinf_vector": [
+      -2.3440927609871522,
+      6.514373762086564,
+      4.797890489697188
+    ],
+    "departure_LEO_kms": 6.835955332425252,
+    "ideal_capture_kms": 6.493464750286815,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2473219.081838066,
+        "end_JD_TDB": 2473307.4694746975,
+        "initial_position_km": [
+          -107996849.58753245,
+          -96643430.80494025,
+          -41882360.01844311
+        ],
+        "initial_velocity_kms": [
+          15.76865061038881,
+          -11.208026064921375,
+          -7.909131921786242
+        ],
+        "terminal_position_residual_km": 0.004671937296545506
+      }
+    ]
+  },
+  {
+    "year": 2059,
+    "route": "EVMe",
+    "departure": "2059-02-25",
+    "arrival": "2060-01-08",
+    "depart_JD": 2473150.460470062,
+    "arrival_JD": 2473466.6914131343,
+    "time_days": 316.23094307197766,
+    "departure_vinf_kms": 9.179162416167713,
+    "arrival_vinf_kms": 12.33635221689685,
+    "arrival_vinf_vector": [
+      9.646870232023268,
+      7.406065007558347,
+      -2.067288525982523
+    ],
+    "departure_LEO_kms": 6.53955878894889,
+    "ideal_capture_kms": 10.136063588181395,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2473150.460470062,
+        "end_JD_TDB": 2473276.6914131343,
+        "initial_position_km": [
+          -135821430.54364336,
+          54120905.645534225,
+          23456918.345264275
+        ],
+        "initial_velocity_kms": [
+          -4.416283159459805,
+          -20.899309175056917,
+          -9.109403073012087
+        ],
+        "terminal_position_residual_km": 0.006895312493769705
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2473276.6914131343,
+        "end_JD_TDB": 2473466.6914131343,
+        "initial_position_km": [
+          21731950.57215683,
+          96764846.12687291,
+          42178149.93741465
+        ],
+        "initial_velocity_kms": [
+          -27.96985651108726,
+          17.642557044385814,
+          13.369600053565817
+        ],
+        "terminal_position_residual_km": 0.008358883011872771
+      }
+    ],
+    "venus_epoch": "2059-07-02",
+    "venus_pericenter_altitude_km": 300.19999936817203,
+    "flyby_speed_mismatch_kms": 4.4945736021873017e-10
+  },
+  {
+    "year": 2060,
+    "route": "EMe",
+    "departure": "2060-04-20",
+    "arrival": "2060-07-13",
+    "depart_JD": 2473570.0723581975,
+    "arrival_JD": 2473653.9359553563,
+    "time_days": 83.86359715871696,
+    "departure_vinf_kms": 9.79891455203684,
+    "arrival_vinf_kms": 9.577263314000696,
+    "arrival_vinf_vector": [
+      0.8332957991873164,
+      6.574310989856976,
+      6.914334798475277
+    ],
+    "departure_LEO_kms": 6.947607287633057,
+    "ideal_capture_kms": 7.547243070901217,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2473570.0723581975,
+        "end_JD_TDB": 2473653.9359553563,
+        "initial_position_km": [
+          -129629209.16516693,
+          -69793596.64606524,
+          -30245742.7771221
+        ],
+        "initial_velocity_kms": [
+          13.382324707716721,
+          -13.970410194324437,
+          -9.639671986858815
+        ],
+        "terminal_position_residual_km": 0.0033000817193845422
+      }
+    ]
+  },
+  {
+    "year": 2060,
+    "route": "EVMe",
+    "departure": "2060-06-14",
+    "arrival": "2061-04-19",
+    "depart_JD": 2473624.924998124,
+    "arrival_JD": 2473934.1446230495,
+    "time_days": 309.2196249254314,
+    "departure_vinf_kms": 8.65919941615144,
+    "arrival_vinf_kms": 6.494776345005614,
+    "arrival_vinf_vector": [
+      -5.891483077929365,
+      0.9841646867909137,
+      2.5502875883692333
+    ],
+    "departure_LEO_kms": 6.209312640326731,
+    "ideal_capture_kms": 4.797395890413451,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2473624.924998124,
+        "end_JD_TDB": 2473811.0120540746,
+        "initial_position_km": [
+          -17743868.97863787,
+          -138452001.9793259,
+          -60002811.87024817
+        ],
+        "initial_velocity_kms": [
+          21.95151160299468,
+          -7.183853161303435,
+          -4.41279910613374
+        ],
+        "terminal_position_residual_km": 0.0034866568870713746
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2473811.0120540746,
+        "end_JD_TDB": 2473934.1446230495,
+        "initial_position_km": [
+          -87570086.89571008,
+          -59727991.67783914,
+          -21344897.775295015
+        ],
+        "initial_velocity_kms": [
+          5.10499555673109,
+          -26.534557591972153,
+          -14.980495265904862
+        ],
+        "terminal_position_residual_km": 0.004847183939506595
+      }
+    ],
+    "venus_epoch": "2060-12-17",
+    "venus_pericenter_altitude_km": 300.19999902643303,
+    "flyby_speed_mismatch_kms": 2.98137869947368e-09
+  },
+  {
+    "year": 2061,
+    "route": "EMe",
+    "departure": "2061-05-13",
+    "arrival": "2061-10-12",
+    "depart_JD": 2473958.132297718,
+    "arrival_JD": 2474110.388202143,
+    "time_days": 152.2559044248228,
+    "departure_vinf_kms": 13.563624328251697,
+    "arrival_vinf_kms": 8.4706810987837,
+    "arrival_vinf_vector": [
+      -7.8600515845290815,
+      0.966626746606229,
+      3.00627013067335
+    ],
+    "departure_LEO_kms": 9.697658483095479,
+    "ideal_capture_kms": 6.536287831351039,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2473958.132297718,
+        "end_JD_TDB": 2474110.388202143,
+        "initial_position_km": [
+          -91951836.33412279,
+          -110081544.5147895,
+          -47706508.53785612
+        ],
+        "initial_velocity_kms": [
+          10.053440944241718,
+          -17.405634642875068,
+          -10.69841669201242
+        ],
+        "terminal_position_residual_km": 0.003930230069429913
+      }
+    ]
+  },
+  {
+    "year": 2061,
+    "route": "EVMe",
+    "departure": "2061-12-31",
+    "arrival": "2062-11-11",
+    "depart_JD": 2474189.5,
+    "arrival_JD": 2474504.909116209,
+    "time_days": 315.4091162091659,
+    "departure_vinf_kms": 4.961740100645287,
+    "arrival_vinf_kms": 10.638968701291853,
+    "arrival_vinf_vector": [
+      10.207658748954294,
+      -2.5497691221554373,
+      -1.5779845739636311
+    ],
+    "departure_LEO_kms": 4.257565327847766,
+    "ideal_capture_kms": 8.533953039897392,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2474189.5,
+        "end_JD_TDB": 2474361.912908777,
+        "initial_position_km": [
+          -22883747.661910813,
+          133334546.21041127,
+          57785484.305143215
+        ],
+        "initial_velocity_kms": [
+          -25.391064185736226,
+          -3.4149351914710433,
+          -0.04256652063917554
+        ],
+        "terminal_position_residual_km": 0.0007273226097979799
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2474361.912908777,
+        "end_JD_TDB": 2474504.9091162095,
+        "initial_position_km": [
+          103632788.57281967,
+          31257789.99199368,
+          7515449.675313175
+        ],
+        "initial_velocity_kms": [
+          -0.5863787102845279,
+          29.198965856743637,
+          15.492561604257952
+        ],
+        "terminal_position_residual_km": 0.0004868763756740222
+      }
+    ],
+    "venus_epoch": "2062-06-21",
+    "venus_pericenter_altitude_km": 6270.385705274945,
+    "flyby_speed_mismatch_kms": 2.1799149152457176e-09
+  },
+  {
+    "year": 2062,
+    "route": "EMe",
+    "departure": "2062-05-10",
+    "arrival": "2062-09-27",
+    "depart_JD": 2474320.2710432094,
+    "arrival_JD": 2474460.2849103305,
+    "time_days": 140.01386712137946,
+    "departure_vinf_kms": 12.519383102164944,
+    "arrival_vinf_kms": 8.179682052080489,
+    "arrival_vinf_vector": [
+      -7.244221527008037,
+      2.4725741512467465,
+      2.8835446948759884
+    ],
+    "departure_LEO_kms": 8.894911465612727,
+    "ideal_capture_kms": 6.274127861571074,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2474320.2710432094,
+        "end_JD_TDB": 2474460.2849103305,
+        "initial_position_km": [
+          -98045004.25856452,
+          -105435478.58160032,
+          -45693294.94291061
+        ],
+        "initial_velocity_kms": [
+          9.966159689497168,
+          -16.866772071184684,
+          -10.25569446015647
+        ],
+        "terminal_position_residual_km": 0.006016735906009936
+      }
+    ]
+  },
+  {
+    "year": 2062,
+    "route": "EVMe",
+    "departure": "2062-06-03",
+    "arrival": "2063-03-23",
+    "depart_JD": 2474344.3528008424,
+    "arrival_JD": 2474636.6817840235,
+    "time_days": 292.32898318112643,
+    "departure_vinf_kms": 9.563485059363494,
+    "arrival_vinf_kms": 7.6727394676301515,
+    "arrival_vinf_vector": [
+      -7.128977212076293,
+      2.448605403863656,
+      1.4328106727673582
+    ],
+    "departure_LEO_kms": 6.790826748385001,
+    "ideal_capture_kms": 5.821827255982887,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2474344.3528008424,
+        "end_JD_TDB": 2474476.5764996912,
+        "initial_position_km": [
+          -45146449.94585206,
+          -132921909.42174785,
+          -57606011.75980154
+        ],
+        "initial_velocity_kms": [
+          19.267850919714906,
+          -4.27851298224921,
+          -3.2094771574909995
+        ],
+        "terminal_position_residual_km": 0.004543457606335608
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2474476.5764996912,
+        "end_JD_TDB": 2474636.6817840235,
+        "initial_position_km": [
+          -99895061.97707085,
+          -39341600.57470817,
+          -11390335.05488381
+        ],
+        "initial_velocity_kms": [
+          -6.040435320018954,
+          -29.400003366367695,
+          -15.0174976880257
+        ],
+        "terminal_position_residual_km": 0.004613199977164604
+      }
+    ],
+    "venus_epoch": "2062-10-14",
+    "venus_pericenter_altitude_km": 11506.147415917712,
+    "flyby_speed_mismatch_kms": 5.621956233881065e-10
+  },
+  {
+    "year": 2064,
+    "route": "EMe",
+    "departure": "2064-05-10",
+    "arrival": "2064-08-27",
+    "depart_JD": 2475050.5674475553,
+    "arrival_JD": 2475160.002918387,
+    "time_days": 109.43547083178008,
+    "departure_vinf_kms": 9.851772640109786,
+    "arrival_vinf_kms": 7.9252622649444024,
+    "arrival_vinf_vector": [
+      -5.615842988194487,
+      5.133352187587342,
+      2.2182842059327648
+    ],
+    "departure_LEO_kms": 6.983096704572171,
+    "ideal_capture_kms": 6.046393698989892,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2475050.5674475553,
+        "end_JD_TDB": 2475160.002918387,
+        "initial_position_km": [
+          -98464633.628422,
+          -105100437.16063736,
+          -45547042.40203143
+        ],
+        "initial_velocity_kms": [
+          13.298413726120758,
+          -13.532011410175533,
+          -8.253192061551841
+        ],
+        "terminal_position_residual_km": 0.006049733564389652
+      }
+    ]
+  },
+  {
+    "year": 2064,
+    "route": "EVMe",
+    "departure": "2064-09-19",
+    "arrival": "2065-04-12",
+    "depart_JD": 2475182.515819758,
+    "arrival_JD": 2475388.0459756004,
+    "time_days": 205.53015584221953,
+    "departure_vinf_kms": 7.523514034757629,
+    "arrival_vinf_kms": 11.092500286177163,
+    "arrival_vinf_vector": [
+      10.585310616423257,
+      -2.6531045565446814,
+      1.9889187928921008
+    ],
+    "departure_LEO_kms": 5.5305639505036694,
+    "ideal_capture_kms": 8.959419356412843,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2475182.515819758,
+        "end_JD_TDB": 2475338.0459756004,
+        "initial_position_km": [
+          149920851.21019956,
+          -9667822.809054963,
+          -4191987.329850902
+        ],
+        "initial_velocity_kms": [
+          7.477189253063695,
+          22.527275601650842,
+          12.479893083021862
+        ],
+        "terminal_position_residual_km": 0.00044597352930000515
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2475338.0459756004,
+        "end_JD_TDB": 2475388.0459756004,
+        "initial_position_km": [
+          -84168866.27994406,
+          58814862.61730577,
+          31794745.37999259
+        ],
+        "initial_velocity_kms": [
+          -13.000437582530996,
+          -27.214242815903557,
+          -14.034950132245683
+        ],
+        "terminal_position_residual_km": 0.00017024922440967569
+      }
+    ],
+    "venus_epoch": "2065-02-21",
+    "venus_pericenter_altitude_km": 4704.459537169424,
+    "flyby_speed_mismatch_kms": 8.576718002473172e-09
+  },
+  {
+    "year": 2066,
+    "route": "EMe",
+    "departure": "2066-04-30",
+    "arrival": "2066-07-25",
+    "depart_JD": 2475770.8979019383,
+    "arrival_JD": 2475856.532688369,
+    "time_days": 85.63478643080396,
+    "departure_vinf_kms": 9.782241674891583,
+    "arrival_vinf_kms": 8.835429356253291,
+    "arrival_vinf_vector": [
+      -1.0094147920771661,
+      6.665441194324458,
+      5.71119841818517
+    ],
+    "departure_LEO_kms": 6.936434758228966,
+    "ideal_capture_kms": 6.867210362753246,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2475770.8979019383,
+        "end_JD_TDB": 2475856.532688369,
+        "initial_position_km": [
+          -116338927.96714056,
+          -87850248.63659777,
+          -38070107.21909065
+        ],
+        "initial_velocity_kms": [
+          15.298327441576545,
+          -11.974361362364712,
+          -8.488908454209515
+        ],
+        "terminal_position_residual_km": 0.004350440637419732
+      }
+    ]
+  },
+  {
+    "year": 2066,
+    "route": "EVMe",
+    "departure": "2066-10-30",
+    "arrival": "2067-08-21",
+    "depart_JD": 2475953.6942932815,
+    "arrival_JD": 2476248.7272060052,
+    "time_days": 295.0329127235982,
+    "departure_vinf_kms": 4.927814298956532,
+    "arrival_vinf_kms": 9.587695129739584,
+    "arrival_vinf_vector": [
+      3.6478406990975643,
+      -8.836692697362672,
+      -0.7280235622675661
+    ],
+    "departure_LEO_kms": 4.243490796287938,
+    "ideal_capture_kms": 7.556866111548581,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2475953.6942932815,
+        "end_JD_TDB": 2476116.2827390856,
+        "initial_position_km": [
+          119985962.6268779,
+          80412859.60734633,
+          34846293.9837287
+        ],
+        "initial_velocity_kms": [
+          -15.362139106147986,
+          17.85857716690428,
+          9.024719953731209
+        ],
+        "terminal_position_residual_km": 0.000828636835570994
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2476116.2827390856,
+        "end_JD_TDB": 2476248.7272060052,
+        "initial_position_km": [
+          67552243.7047366,
+          -76249361.33556338,
+          -38592181.999839656
+        ],
+        "initial_velocity_kms": [
+          29.24108657452988,
+          11.197389742246177,
+          3.2649708035087475
+        ],
+        "terminal_position_residual_km": 0.0015864483756267388
+      }
+    ],
+    "venus_epoch": "2067-04-10",
+    "venus_pericenter_altitude_km": 4807.004636681796,
+    "flyby_speed_mismatch_kms": 1.6967049987215432e-10
+  },
+  {
+    "year": 2068,
+    "route": "EMe",
+    "departure": "2068-05-12",
+    "arrival": "2068-10-06",
+    "depart_JD": 2476513.545239211,
+    "arrival_JD": 2476660.6731499503,
+    "time_days": 147.1279107394595,
+    "departure_vinf_kms": 13.141647636370495,
+    "arrival_vinf_kms": 8.341136049817774,
+    "arrival_vinf_vector": [
+      -7.614535844564621,
+      1.5883762681042217,
+      3.0117196589877864
+    ],
+    "departure_LEO_kms": 9.370117757869773,
+    "ideal_capture_kms": 6.419368311288483,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2476513.545239211,
+        "end_JD_TDB": 2476660.6731499503,
+        "initial_position_km": [
+          -94664337.79427776,
+          -108073570.73687437,
+          -46833835.8821205
+        ],
+        "initial_velocity_kms": [
+          9.959445306387124,
+          -17.195225958964883,
+          -10.540599840619004
+        ],
+        "terminal_position_residual_km": 0.004858498503886901
+      }
+    ]
+  },
+  {
+    "year": 2068,
+    "route": "EVMe",
+    "departure": "2068-06-15",
+    "arrival": "2069-03-24",
+    "depart_JD": 2476548.3192411964,
+    "arrival_JD": 2476830.3057067012,
+    "time_days": 281.98646550475854,
+    "departure_vinf_kms": 6.438931754229898,
+    "arrival_vinf_kms": 6.342864370867671,
+    "arrival_vinf_vector": [
+      -4.009193838649743,
+      4.806789544455363,
+      1.0261907554982592
+    ],
+    "departure_LEO_kms": 4.943872261933016,
+    "ideal_capture_kms": 4.668564447646563,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2476548.3192411964,
+        "end_JD_TDB": 2476723.746283019,
+        "initial_position_km": [
+          -14352074.607032932,
+          -138804629.38336593,
+          -60153512.128202125
+        ],
+        "initial_velocity_kms": [
+          23.184891417122692,
+          -4.044386265091715,
+          -3.144972821522421
+        ],
+        "terminal_position_residual_km": 0.0017802714107514079
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2476723.746283019,
+        "end_JD_TDB": 2476830.3057067012,
+        "initial_position_km": [
+          -99701695.17192312,
+          -39758705.35191025,
+          -11591587.925183058
+        ],
+        "initial_velocity_kms": [
+          0.2879223202281249,
+          -26.734165076731397,
+          -13.523307958803224
+        ],
+        "terminal_position_residual_km": 0.005234495554825052
+      }
+    ],
+    "venus_epoch": "2068-12-08",
+    "venus_pericenter_altitude_km": 300.19999427400035,
+    "flyby_speed_mismatch_kms": 1.7893739823193755e-09
+  },
+  {
+    "year": 2070,
+    "route": "EMe",
+    "departure": "2070-05-09",
+    "arrival": "2070-09-05",
+    "depart_JD": 2477240.9994764742,
+    "arrival_JD": 2477360.4211283494,
+    "time_days": 119.42165187504624,
+    "departure_vinf_kms": 10.633279600529635,
+    "arrival_vinf_kms": 7.938314833756884,
+    "arrival_vinf_vector": [
+      -6.148650294151643,
+      4.434792631119382,
+      2.354475797081534
+    ],
+    "departure_LEO_kms": 7.519601802635735,
+    "ideal_capture_kms": 6.058042001886102,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2477240.9994764742,
+        "end_JD_TDB": 2477360.4211283494,
+        "initial_position_km": [
+          -100542609.68682948,
+          -103374192.8002197,
+          -44796809.48953118
+        ],
+        "initial_velocity_kms": [
+          11.697643093427669,
+          -15.026754729566765,
+          -9.035275779959024
+        ],
+        "terminal_position_residual_km": 0.00554587184578158
+      }
+    ]
+  },
+  {
+    "year": 2070,
+    "route": "EVMe",
+    "departure": "2070-01-01",
+    "arrival": "2070-10-17",
+    "depart_JD": 2477112.5,
+    "arrival_JD": 2477402.3145390884,
+    "time_days": 289.8145390883214,
+    "departure_vinf_kms": 4.898134844928636,
+    "arrival_vinf_kms": 10.198165321560552,
+    "arrival_vinf_vector": [
+      8.359373132730546,
+      -5.688569424791162,
+      -1.328019071020469
+    ],
+    "departure_LEO_kms": 4.23124358155977,
+    "ideal_capture_kms": 8.122584800834781,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2477112.5,
+        "end_JD_TDB": 2477267.9229789986,
+        "initial_position_km": [
+          -25327393.38783783,
+          132961836.18934776,
+          57621770.143336974
+        ],
+        "initial_velocity_kms": [
+          -25.321803737804046,
+          -6.437971184280965,
+          -1.0415951932315837
+        ],
+        "terminal_position_residual_km": 0.0006490149903810533
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2477267.9229789986,
+        "end_JD_TDB": 2477402.314539088,
+        "initial_position_km": [
+          107742837.61473745,
+          -9669282.234787798,
+          -11164910.968035975
+        ],
+        "initial_velocity_kms": [
+          11.703334420990073,
+          27.09849898923759,
+          12.958861217291297
+        ],
+        "terminal_position_residual_km": 0.00027272282435864594
+      }
+    ],
+    "venus_epoch": "2070-06-05",
+    "venus_pericenter_altitude_km": 5424.152153140753,
+    "flyby_speed_mismatch_kms": 1.6605223862597995e-09
+  },
+  {
+    "year": 2072,
+    "route": "EMe",
+    "departure": "2072-05-06",
+    "arrival": "2072-08-04",
+    "depart_JD": 2477969.1523722326,
+    "arrival_JD": 2478058.641611587,
+    "time_days": 89.48923935432278,
+    "departure_vinf_kms": 9.568611799999214,
+    "arrival_vinf_kms": 8.298217301444199,
+    "arrival_vinf_vector": [
+      -2.7261527902986025,
+      6.481064356817079,
+      4.40730145879882
+    ],
+    "departure_LEO_kms": 6.794218103189044,
+    "ideal_capture_kms": 6.380706905129722,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2477969.1523722326,
+        "end_JD_TDB": 2478058.641611587,
+        "initial_position_km": [
+          -104905900.40748332,
+          -99547286.37557308,
+          -43138293.234203376
+        ],
+        "initial_velocity_kms": [
+          15.928851046593705,
+          -10.961029042017284,
+          -7.688023195638223
+        ],
+        "terminal_position_residual_km": 0.00469744172169708
+      }
+    ]
+  },
+  {
+    "year": 2072,
+    "route": "EVMe",
+    "departure": "2072-06-30",
+    "arrival": "2073-03-12",
+    "depart_JD": 2478024.0725877006,
+    "arrival_JD": 2478278.8383196443,
+    "time_days": 254.76573194372116,
+    "departure_vinf_kms": 8.648512692226168,
+    "arrival_vinf_kms": 11.494926387692955,
+    "arrival_vinf_vector": [
+      8.835500347240743,
+      -7.188366649312627,
+      1.547466053727339
+    ],
+    "departure_LEO_kms": 6.202647093555113,
+    "ideal_capture_kms": 9.338639484923828,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2478024.0725877006,
+        "end_JD_TDB": 2478224.0725877006,
+        "initial_position_km": [
+          22821115.82446101,
+          -137958920.8298067,
+          -59786342.1851801
+        ],
+        "initial_velocity_kms": [
+          27.365430011916803,
+          -4.135673429072049,
+          -0.7458345019409363
+        ],
+        "terminal_position_residual_km": 0.001456978301590623
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2478224.0725877006,
+        "end_JD_TDB": 2478278.8383196443,
+        "initial_position_km": [
+          9830921.993069986,
+          98038986.46337552,
+          43508101.67636697
+        ],
+        "initial_velocity_kms": [
+          -32.39856383529761,
+          -6.142376675480499,
+          -2.4518220943118716
+        ],
+        "terminal_position_residual_km": 7.695045567335465e-05
+      }
+    ],
+    "venus_epoch": "2073-01-16",
+    "venus_pericenter_altitude_km": 1656.6172721480034,
+    "flyby_speed_mismatch_kms": 5.722711193811847e-10
+  },
+  {
+    "year": 2074,
+    "route": "EMe",
+    "departure": "2074-04-06",
+    "arrival": "2074-06-27",
+    "depart_JD": 2478668.877063276,
+    "arrival_JD": 2478751.2259015087,
+    "time_days": 82.34883823307533,
+    "departure_vinf_kms": 9.67093671267237,
+    "arrival_vinf_kms": 10.787511721011002,
+    "arrival_vinf_vector": [
+      3.7232903171156337,
+      6.01606522779408,
+      8.143370157394891
+    ],
+    "departure_LEO_kms": 6.862119133130383,
+    "ideal_capture_kms": 8.673067923350349,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2478668.877063276,
+        "end_JD_TDB": 2478751.2259015087,
+        "initial_position_km": [
+          -143939899.9537611,
+          -37651930.73918932,
+          -16314021.13273139
+        ],
+        "initial_velocity_kms": [
+          9.413709955650075,
+          -16.871312890184292,
+          -11.090685220202174
+        ],
+        "terminal_position_residual_km": 0.0045091850106544935
+      }
+    ]
+  },
+  {
+    "year": 2074,
+    "route": "EVMe",
+    "departure": "2074-10-17",
+    "arrival": "2075-07-28",
+    "depart_JD": 2478863.1883260347,
+    "arrival_JD": 2479146.5960839726,
+    "time_days": 283.4077579380587,
+    "departure_vinf_kms": 4.676476437666122,
+    "arrival_vinf_kms": 8.619403343112293,
+    "arrival_vinf_vector": [
+      0.6135938255028415,
+      -8.59752520964993,
+      -0.01329954864208105
+    ],
+    "departure_LEO_kms": 4.1417334574612,
+    "ideal_capture_kms": 6.670919125660237,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2478863.1883260347,
+        "end_JD_TDB": 2479028.2846395923,
+        "initial_position_km": [
+          136589790.98485878,
+          54875791.589339845,
+          23777665.389313504
+        ],
+        "initial_velocity_kms": [
+          -10.537514279743556,
+          20.747835954502815,
+          9.99112393665782
+        ],
+        "terminal_position_residual_km": 0.0007591675226604296
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2479028.2846395923,
+        "end_JD_TDB": 2479146.5960839726,
+        "initial_position_km": [
+          44214847.634297065,
+          -89673209.75256862,
+          -43160755.52923117
+        ],
+        "initial_velocity_kms": [
+          29.867323125960542,
+          4.9696237179208715,
+          -0.33966040580262025
+        ],
+        "terminal_position_residual_km": 0.0043474795659976286
+      }
+    ],
+    "venus_epoch": "2075-03-31",
+    "venus_pericenter_altitude_km": 1297.0611890486043,
+    "flyby_speed_mismatch_kms": 2.095655204925606e-09
+  },
+  {
+    "year": 2076,
+    "route": "EMe",
+    "departure": "2076-05-08",
+    "arrival": "2076-09-14",
+    "depart_JD": 2479432.4121437958,
+    "arrival_JD": 2479560.75174263,
+    "time_days": 128.33959883398407,
+    "departure_vinf_kms": 11.438612820070356,
+    "arrival_vinf_kms": 8.00277618021022,
+    "arrival_vinf_vector": [
+      -6.623460539253422,
+      3.673307963964355,
+      2.584764143470135
+    ],
+    "departure_LEO_kms": 8.09391097513943,
+    "ideal_capture_kms": 6.115625071752403,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2479432.4121437958,
+        "end_JD_TDB": 2479560.75174263,
+        "initial_position_km": [
+          -100788205.38469559,
+          -103176317.16238734,
+          -44709466.41715225
+        ],
+        "initial_velocity_kms": [
+          10.637018904516328,
+          -16.01485331335005,
+          -9.638626880880818
+        ],
+        "terminal_position_residual_km": 0.005875687466636191
+      }
+    ]
+  },
+  {
+    "year": 2076,
+    "route": "EVMe",
+    "departure": "2076-08-22",
+    "arrival": "2077-06-27",
+    "depart_JD": 2479537.8740204554,
+    "arrival_JD": 2479846.7302741297,
+    "time_days": 308.8562536740395,
+    "departure_vinf_kms": 7.269282548947637,
+    "arrival_vinf_kms": 9.624109721936469,
+    "arrival_vinf_vector": [
+      -1.2675775037623378,
+      -9.515733714283563,
+      -0.6837741518036857
+    ],
+    "departure_LEO_kms": 5.387322864814241,
+    "ideal_capture_kms": 7.590469686209934,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2479537.8740204554,
+        "end_JD_TDB": 2479686.298960651,
+        "initial_position_km": [
+          129840116.53280126,
+          -71283818.49601646,
+          -30892613.06412541
+        ],
+        "initial_velocity_kms": [
+          11.255450919695363,
+          17.416011443430914,
+          7.895823065117514
+        ],
+        "terminal_position_residual_km": 0.007325703834556848
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2479686.298960651,
+        "end_JD_TDB": 2479846.7302741297,
+        "initial_position_km": [
+          -2797805.6274634814,
+          -99191054.27879137,
+          -44473185.98697703
+        ],
+        "initial_velocity_kms": [
+          29.124314996623596,
+          -12.99063259795759,
+          -8.923250208680276
+        ],
+        "terminal_position_residual_km": 0.009043771517645889
+      }
+    ],
+    "venus_epoch": "2077-01-17",
+    "venus_pericenter_altitude_km": 5063.513778235473,
+    "flyby_speed_mismatch_kms": 6.2761067454175645e-09
+  },
+  {
+    "year": 2078,
+    "route": "EMe",
+    "departure": "2078-05-10",
+    "arrival": "2078-08-14",
+    "depart_JD": 2480164.496093668,
+    "arrival_JD": 2480260.154022401,
+    "time_days": 95.65792873301632,
+    "departure_vinf_kms": 9.401418741878372,
+    "arrival_vinf_kms": 8.015625668928173,
+    "arrival_vinf_vector": [
+      -4.1984531130384255,
+      6.099935308788908,
+      3.068230035474617
+    ],
+    "departure_LEO_kms": 6.684150275573826,
+    "ideal_capture_kms": 6.1271146655835835,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "mercury",
+        "start_JD_TDB": 2480164.496093668,
+        "end_JD_TDB": 2480260.154022401,
+        "initial_position_km": [
+          -97802061.92414129,
+          -105631254.25328879,
+          -45772685.492497586
+        ],
+        "initial_velocity_kms": [
+          15.562107588060533,
+          -11.186973490274251,
+          -7.399155424732984
+        ],
+        "terminal_position_residual_km": 0.005581777327037796
+      }
+    ]
+  },
+  {
+    "year": 2078,
+    "route": "EVMe",
+    "departure": "2078-01-01",
+    "arrival": "2078-09-22",
+    "depart_JD": 2480034.5,
+    "arrival_JD": 2480299.247463667,
+    "time_days": 264.74746366691335,
+    "departure_vinf_kms": 5.984330026006732,
+    "arrival_vinf_kms": 9.592552520818915,
+    "arrival_vinf_vector": [
+      5.444534773079887,
+      -7.841847778319096,
+      -0.9378317498704689
+    ],
+    "departure_LEO_kms": 4.717957253361371,
+    "ideal_capture_kms": 7.561347443084475,
+    "legs": [
+      {
+        "origin": "earth",
+        "destination": "venus",
+        "start_JD_TDB": 2480034.5,
+        "end_JD_TDB": 2480173.6301801587,
+        "initial_position_km": [
+          -25208101.89339932,
+          132977691.03791687,
+          57624838.29193206
+        ],
+        "initial_velocity_kms": [
+          -25.341096799140473,
+          -8.719853017903766,
+          -1.608872975470641
+        ],
+        "terminal_position_residual_km": 0.0005089960531726492
+      },
+      {
+        "origin": "venus",
+        "destination": "mercury",
+        "start_JD_TDB": 2480173.6301801587,
+        "end_JD_TDB": 2480299.247463667,
+        "initial_position_km": [
+          92728481.37942725,
+          -49650977.212301075,
+          -28212895.420044772
+        ],
+        "initial_velocity_kms": [
+          22.109700690417927,
+          20.470417301733036,
+          8.46188526735255
+        ],
+        "terminal_position_residual_km": 0.0003745356941700534
+      }
+    ],
+    "venus_epoch": "2078-05-20",
+    "venus_pericenter_altitude_km": 2701.215610928891,
+    "flyby_speed_mismatch_kms": 4.654765461964416e-11
+  }
+]

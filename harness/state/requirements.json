@@ -1,0 +1,10 @@
+[
+  {"id": "SAT-1", "title": "Swarm satellite: every subsystem designed (PV wings, structure, compute, cable, radiators, ADCS, comms, propulsion, joints, deployment) with mass/power/thermal budgets closing", "depends_on": [], "passes": false},
+  {"id": "SAT-2", "title": "Swarm satellite: professional parametric CAD assembly, drawings, exploded view, renders; CAD mass matches budget", "depends_on": ["SAT-1"], "passes": false},
+  {"id": "SAT-3", "title": "Swarm satellite: materials per component plus brief how-we-make-it notes (no factory design)", "depends_on": ["SAT-1"], "passes": false},
+  {"id": "CON-1", "title": "Constellation and traffic: orbit families, spacing, collision avoidance, end-of-life, growth path; safe at 10% capture", "depends_on": ["SAT-1"], "passes": false},
+  {"id": "CON-2", "title": "Earth illumination limit respected at every swarm fill level", "depends_on": ["CON-1"], "passes": false},
+  {"id": "CAP-1", "title": "Thruster cap panel/tile v5 optics detail design and CAD (vanes, hinges, control, film, ballast)", "depends_on": [], "passes": false},
+  {"id": "CAP-2", "title": "Cap deployment and ballast sequence", "depends_on": ["CAP-1"], "passes": false},
+  {"id": "CAP-3", "title": "Film life vs 50-yr requirement and >=99.8% recycling shown by evidence and mass balance", "depends_on": ["CAP-1"], "passes": false}
+]

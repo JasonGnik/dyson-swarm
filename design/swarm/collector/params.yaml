@@ -1,0 +1,140 @@
+# Unqualified design assumptions throughout except literature anchors in notes/design.md.
+
+# SWX late-life trade. Reference hardware and the released flight BOM use the earlier bus.
+candidate_leaf_bus:
+  status: UNVERIFIED
+  voltage_V: 96
+  conductor_mm2: 210
+  cooled_endpoints: 9
+  full_burn_late_life_kW: 96.42
+  minimum_reference_cell_efficiency_for_100kW: 0.1801
+# Lengths in m, mass kg, electrical power W, equilibria K, dimensions in field names.
+geometry:
+  side_m: 100
+  candidate_bays_m: [[10,10],[20,10],[20,20],[25,20],[25,25],[50,25]]
+  candidate_radial_step_AU: 0.01
+  lanes_AU: [[0.23,0.30],[0.48,0.68]]
+  minimum_open_circuit_margin_K: 8
+  radiator_design_utilization: 0.90
+  cell_pitch_m: 0.1
+  cell_side_m: 0.096
+pv:
+  efficiency_298K: 0.302
+  relative_slope_per_K: -0.0023
+  end_life_retention: 0.765 # 0.85 cell retention × 0.90 usable active output at five years
+  package_transmission: 0.965
+  alpha: 0.90
+  eps_front: 0.80
+  eps_back: 0.85
+  sky_front: 0.98
+  sky_back: 0.92
+  equivalent_exchange_to_terminal: 0.035
+  terminal_skin_K: 315
+  normal_limit_K: 413
+  survival_limit_K: 455
+  blanket_heat_capacity_J_m2_K: 280
+  through_resistance_m2K_W: 0.00045
+radiator:
+  end_life_available_fraction: 0.90
+  mean_limit_K: 310
+  eps: 0.86
+  alpha: 0.105
+  sky_front: 0.98
+  sky_back_clear: 0.90
+  cold_sink_K: 3
+  coolant_cp_J_kgK: 4700
+  coolant_density_kg_m3: 600
+  coolant_rise_K: 3
+  pump_head_Pa: 110000
+  pump_efficiency: 0.45
+  branch_pitch_m: 0.05
+  fluid_viscosity_Pas: 0.00015
+  channel_ID_m: 0.004
+  fin_k_W_mK: 175
+  fin_t_m: 0.0008
+power:
+  bus_V: 300
+  conversion_eff: 0.965
+  Al_resistivity_hot_ohm_m: 4.2e-8
+  conductor_mm2: 42
+  local_one_way_m: 6
+  local_protection_A: 160
+  hotel_fixed_W: 6500
+  ep_reserved_W: 52000
+  safe_W: 3200
+  battery_modules: 112
+  ray_pressure_trim_Cr: 0.5
+mission:
+  lifetime_yr: 5
+  dv_slot_m_s_yr: 400
+  dv_disposal_m_s: 150
+  dv_commission_m_s: 75
+  exhaust_m_s: 36000
+  vector_eff: 0.75
+  ep_eff: 0.62
+  thrust_head_N: 0.235
+  source_AU: 0.387098
+  tug_exhaust_m_s: 30000
+  mass_growth_fraction: 0.20
+  propellant_residual_fraction: 0.05
+  dust_exponent: 1.8
+  dust_threshold_g: 0.000001
+  dust_fatal_patch_m2: 0.01
+
+# Frozen ARCH shell exposure screen so downstream recomputation cannot form an input cycle.
+arch_layer_screen:
+  source_sha256: f475ff1c281af669b924eb7d7dbaa4193630b1f4673e527d97e2cc5d486b23d9
+  rows_radius_solar_W_m2_extra_absorbed_W_m2:
+    - [0.8081041808400331, 2988.384282565923, 247.10777656553648]
+    - [0.8245596657347097, 2866.3256516714237, 222.7782842793473]
+    - [0.8413502348790897, 2749.24714683154, 201.25748166350928]
+    - [0.8584827116184051, 2605.491760833653, 182.92188991319247]
+    - [0.8759640582421693, 2441.819923330763, 170.41409915377454]
+    - [0.8938013788135091, 2370.967772748245, 159.17262257637339]
+    - [0.9120019220561114, 2214.5020065667068, 124.74162084888219]
+    - [0.9305730842999572, 2094.248696651166, 115.91398842224127]
+
+# R2 assumptions unless cited in notes/design.md; no installed flight assets.
+round2:
+  reference_side_m: 25
+  physical_area_m2: 625
+  customer_rail_W: 100000
+  customer_area_m2: 156
+  rack_availability: 0.94
+  useful_point_of_load_efficiency: 0.955
+  mppt_efficiency: 0.976
+  hot_aluminum_ohm_m: 4.2e-8
+  loaded_limit_K: 413
+  open_limit_K: 447
+  junction_limit_K: 360
+  transit_years_stress: 7.23
+  service_years: 20
+  planning_mass_growth_fraction: 0.18
+  radiation_loss_per_year_at_1AU: 0.009
+  storage_loss_per_year: 0.003
+  dust_group_fatal_probability: 0.08
+  compute_tile_fatal_probability: 0.0008
+  two_face_view: [0.94, 0.90]
+  assayed_mercury_silicon_yield: null
+  blackout_EP_W: 550
+  battery_usable_Wh_per_kg_at_EOL: 64
+  legacy_composite_reference_kWh_per_kg: 604
+  imported_precision_extra_kWh_per_kg: 700
+  nominal_available_service_visits_per_year: null
+
+# R3 industrial only: engineering allocations; no qualified Mercury production.
+round3_industrial:
+  pair_vane_area_m2: 18
+  vane_pairs: 4
+  Mg_fill_kg: 60
+  Mg_Isp_s: 1800
+  effective_impulse_vector_fraction: 0.65
+  usable_propellant_fraction: 0.90
+  wall_to_jet_efficiency: 0.18
+  commissioning_m_s: 35
+  retirement_m_s: 100
+  station_impulse_margin: 1.25
+  normal_nonpropulsive_hotel_W: 220
+  control_hotel_W: 18
+  hot_standby_W: 300
+  local_reference_minimum: 0.95

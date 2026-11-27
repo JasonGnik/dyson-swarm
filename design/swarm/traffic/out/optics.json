@@ -1,0 +1,4705 @@
+{
+  "model": "finite photosphere, local return, gray cap; circular radius observers; ratios to bare local Sun",
+  "redesigned": "assumed new flush absorber with .02 SW reflectance, no exposed rack or vanes",
+  "calibration": [
+    {
+      "scale": 1.0,
+      "capture": 0.10169375
+    },
+    {
+      "scale": 0.9910280296821073,
+      "capture": 0.10065625
+    },
+    {
+      "case": "gap",
+      "scale": 1.6,
+      "capture": 0.09213125
+    },
+    {
+      "case": "gap",
+      "scale": 1.7822369312141584,
+      "capture": 0.10063125
+    }
+  ],
+  "cases": [
+    {
+      "case": "bare",
+      "occupancy_scale": 0,
+      "bands_AU": [],
+      "geometry_pairs": 0,
+      "packets": 200000,
+      "independent_batches": 8,
+      "first_seed": 510,
+      "thermal_inward_share": 0.5,
+      "inclination_limit_deg": 12.0,
+      "gap_deg": 0.0,
+      "cap_tilt_deg": 0.0,
+      "photospheric_first_PV": {
+        "mean": 0.0,
+        "batch_se": 0.0
+      },
+      "any_first": {
+        "mean": 0.0,
+        "batch_se": 0.0
+      },
+      "escape_fraction": 1.0,
+      "net_radial_all_observers": 1.0,
+      "observer_by_radius_and_sine_latitude": {
+        "0.3871": {
+          "0.0": {
+            "disk": {
+              "mean": 0.983285685855148,
+              "batch_se": 0.019235645745935403
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.983285685855148,
+              "batch_se": 0.019235645745935403
+            },
+            "absorbed_proxy": {
+              "mean": 0.983285685855148,
+              "batch_se": 0.019235645745935403
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.019590067563590177,
+              "batch_se": 0.018946691419864464
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.9845356020667781,
+              "batch_se": 0.021973779596060422
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9845356020667781,
+              "batch_se": 0.021973779596060422
+            },
+            "absorbed_proxy": {
+              "mean": 0.9845356020667781,
+              "batch_se": 0.021973779596060422
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.019251678249441916,
+              "batch_se": 0.022724076699462584
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.0277872385704614,
+              "batch_se": 0.013392454952101094
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.0277872385704614,
+              "batch_se": 0.013392454952101094
+            },
+            "absorbed_proxy": {
+              "mean": 1.0277872385704614,
+              "batch_se": 0.013392454952101094
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.02590084164363617,
+              "batch_se": 0.012448715998272748
+            }
+          }
+        },
+        "0.7233": {
+          "0.0": {
+            "disk": {
+              "mean": 0.9847602176447392,
+              "batch_se": 0.018643161922559506
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9847602176447392,
+              "batch_se": 0.018643161922559506
+            },
+            "absorbed_proxy": {
+              "mean": 0.9847602176447392,
+              "batch_se": 0.018643161922559506
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.01792341482163481,
+              "batch_se": 0.018494258714742185
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.9765101243413026,
+              "batch_se": 0.024141886991367604
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9765101243413026,
+              "batch_se": 0.024141886991367604
+            },
+            "absorbed_proxy": {
+              "mean": 0.9765101243413026,
+              "batch_se": 0.024141886991367604
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.028263572012131852,
+              "batch_se": 0.02438012817380542
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.0250106208379788,
+              "batch_se": 0.01663917282491927
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.0250106208379788,
+              "batch_se": 0.01663917282491927
+            },
+            "absorbed_proxy": {
+              "mean": 1.0250106208379788,
+              "batch_se": 0.01663917282491927
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.02267317611532567,
+              "batch_se": 0.015214900245745044
+            }
+          }
+        },
+        "1.0": {
+          "0.0": {
+            "disk": {
+              "mean": 0.9890053857391452,
+              "batch_se": 0.019924934690246494
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9890053857391452,
+              "batch_se": 0.019924934690246494
+            },
+            "absorbed_proxy": {
+              "mean": 0.9890053857391452,
+              "batch_se": 0.019924934690246494
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.013938768312967354,
+              "batch_se": 0.020042339028208754
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.9770052841360751,
+              "batch_se": 0.0236915649835243
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9770052841360751,
+              "batch_se": 0.0236915649835243
+            },
+            "absorbed_proxy": {
+              "mean": 0.9770052841360751,
+              "batch_se": 0.0236915649835243
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.02758946137575842,
+              "batch_se": 0.023941594793590544
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.0250055413610002,
+              "batch_se": 0.016142294278601577
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.0250055413610002,
+              "batch_se": 0.016142294278601577
+            },
+            "absorbed_proxy": {
+              "mean": 1.0250055413610002,
+              "batch_se": 0.016142294278601577
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.022731452322720683,
+              "batch_se": 0.015108335418936225
+            }
+          }
+        },
+        "1.5237": {
+          "0.0": {
+            "disk": {
+              "mean": 0.9880023153320349,
+              "batch_se": 0.019599590716421936
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9880023153320349,
+              "batch_se": 0.019599590716421936
+            },
+            "absorbed_proxy": {
+              "mean": 0.9880023153320349,
+              "batch_se": 0.019599590716421936
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.01489941774478724,
+              "batch_se": 0.019880874380628785
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.977752285829812,
+              "batch_se": 0.023547673928565847
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.977752285829812,
+              "batch_se": 0.023547673928565847
+            },
+            "absorbed_proxy": {
+              "mean": 0.977752285829812,
+              "batch_se": 0.023547673928565847
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.026709974589453414,
+              "batch_se": 0.023533343176614915
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.0270023957081356,
+              "batch_se": 0.016186443892336224
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.0270023957081356,
+              "batch_se": 0.016186443892336224
+            },
+            "absorbed_proxy": {
+              "mean": 1.0270023957081356,
+              "batch_se": 0.016186443892336224
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.024630449805746066,
+              "batch_se": 0.015073013127500185
+            }
+          }
+        },
+        "5.2029": {
+          "0.0": {
+            "disk": {
+              "mean": 1.0005002013555853,
+              "batch_se": 0.021536516713328298
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.0005002013555853,
+              "batch_se": 0.021536516713328298
+            },
+            "absorbed_proxy": {
+              "mean": 1.0005002013555853,
+              "batch_se": 0.021536516713328298
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.0027546323223749496,
+              "batch_se": 0.021636513069723383
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.970000195115085,
+              "batch_se": 0.02071231781929478
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.970000195115085,
+              "batch_se": 0.02071231781929478
+            },
+            "absorbed_proxy": {
+              "mean": 0.970000195115085,
+              "batch_se": 0.02071231781929478
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.03410165670487422,
+              "batch_se": 0.021276421257767637
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.029500205969121,
+              "batch_se": 0.01719115489934293
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.029500205969121,
+              "batch_se": 0.01719115489934293
+            },
+            "absorbed_proxy": {
+              "mean": 1.029500205969121,
+              "batch_se": 0.01719115489934293
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.026809559084009067,
+              "batch_se": 0.015795176751579813
+            }
+          }
+        },
+        "9.54": {
+          "0.0": {
+            "disk": {
+              "mean": 1.0012500599881689,
+              "batch_se": 0.02196405431847754
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.0012500599881689,
+              "batch_se": 0.02196405431847754
+            },
+            "absorbed_proxy": {
+              "mean": 1.0012500599881689,
+              "batch_se": 0.02196405431847754
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.0021273493208479634,
+              "batch_se": 0.022027116815511064
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.9702500581092669,
+              "batch_se": 0.01966664215934873
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9702500581092669,
+              "batch_se": 0.01966664215934873
+            },
+            "absorbed_proxy": {
+              "mean": 0.9702500581092669,
+              "batch_se": 0.01966664215934873
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.033522719771366546,
+              "batch_se": 0.02019948032544502
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.0270000610777186,
+              "batch_se": 0.01772810603290982
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.0270000610777186,
+              "batch_se": 0.01772810603290982
+            },
+            "absorbed_proxy": {
+              "mean": 1.0270000610777186,
+              "batch_se": 0.01772810603290982
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.02431841521833531,
+              "batch_se": 0.016326118996779593
+            }
+          }
+        },
+        "19.19": {
+          "0.0": {
+            "disk": {
+              "mean": 0.9997500147936871,
+              "batch_se": 0.02203062015037053
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9997500147936871,
+              "batch_se": 0.02203062015037053
+            },
+            "absorbed_proxy": {
+              "mean": 0.9997500147936871,
+              "batch_se": 0.02203062015037053
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.003663252023820356,
+              "batch_se": 0.022172998591135862
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.9717500143928912,
+              "batch_se": 0.01977530042947529
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9717500143928912,
+              "batch_se": 0.01977530042947529
+            },
+            "absorbed_proxy": {
+              "mean": 0.9717500143928912,
+              "batch_se": 0.01977530042947529
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.03194242946282826,
+              "batch_se": 0.02019639703940523
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.0277500151070575,
+              "batch_se": 0.017778146898041528
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.0277500151070575,
+              "batch_se": 0.017778146898041528
+            },
+            "absorbed_proxy": {
+              "mean": 1.0277500151070575,
+              "batch_se": 0.017778146898041528
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.025029786481060703,
+              "batch_se": 0.016285081959428037
+            }
+          }
+        },
+        "30.07": {
+          "0.0": {
+            "disk": {
+              "mean": 0.9995000060252137,
+              "batch_se": 0.021986197061453674
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.9995000060252137,
+              "batch_se": 0.021986197061453674
+            },
+            "absorbed_proxy": {
+              "mean": 0.9995000060252137,
+              "batch_se": 0.021986197061453674
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.003913058835661887,
+              "batch_se": 0.022209306650739235
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.971500005859447,
+              "batch_se": 0.01902535908735726
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 0.971500005859447,
+              "batch_se": 0.01902535908735726
+            },
+            "absorbed_proxy": {
+              "mean": 0.971500005859447,
+              "batch_se": 0.01902535908735726
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.032007183463253,
+              "batch_se": 0.019521480630634393
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.025750006140809,
+              "batch_se": 0.01809276698795381
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "incident": {
+              "mean": 1.025750006140809,
+              "batch_se": 0.01809276698795381
+            },
+            "absorbed_proxy": {
+              "mean": 1.025750006140809,
+              "batch_se": 0.01809276698795381
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.023050403789138217,
+              "batch_se": 0.01663801060819339
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "cap_only",
+      "occupancy_scale": 0,
+      "bands_AU": [],
+      "geometry_pairs": 0,
+      "packets": 600000,
+      "independent_batches": 10,
+      "first_seed": 570,
+      "thermal_inward_share": 0.5,
+      "inclination_limit_deg": 12.0,
+      "gap_deg": 0.0,
+      "cap_tilt_deg": 0.0,
+      "photospheric_first_PV": {
+        "mean": 0.0,
+        "batch_se": 0.0
+      },
+      "any_first": {
+        "mean": 0.0,
+        "batch_se": 0.0
+      },
+      "escape_fraction": 1.0,
+      "net_radial_all_observers": 1.0,
+      "observer_by_radius_and_sine_latitude": {
+        "0.3871": {
+          "0.0": {
+            "disk": {
+              "mean": 1.2020436548629505,
+              "batch_se": 0.013207223161270393
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.03466196546614366,
+              "batch_se": 0.004431489256733899
+            },
+            "incident": {
+              "mean": 1.236705620329094,
+              "batch_se": 0.014794486746492964
+            },
+            "absorbed_proxy": {
+              "mean": 1.2515607483860127,
+              "batch_se": 0.015809759296186117
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20830228421995992,
+              "batch_se": 0.011172266847067196
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.193709891231851,
+              "batch_se": 0.006940404306317935
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02752409279139561,
+              "batch_se": 0.002048368337925019
+            },
+            "incident": {
+              "mean": 1.221233984023247,
+              "batch_se": 0.006871648892527359
+            },
+            "absorbed_proxy": {
+              "mean": 1.2330300237909877,
+              "batch_se": 0.007027192126490942
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19499226158060096,
+              "batch_se": 0.004912668385584161
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2142107225901326,
+              "batch_se": 0.007712369301249365
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.036344304845271895,
+              "batch_se": 0.0035559194507881276
+            },
+            "incident": {
+              "mean": 1.2505550274354043,
+              "batch_se": 0.007457339471193223
+            },
+            "absorbed_proxy": {
+              "mean": 1.2661311580833778,
+              "batch_se": 0.007854645432185168
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2189714547955101,
+              "batch_se": 0.005390273306028089
+            }
+          }
+        },
+        "0.7233": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1996791269378768,
+              "batch_se": 0.011380344778808426
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.039972378887924605,
+              "batch_se": 0.00087622626343253
+            },
+            "incident": {
+              "mean": 1.2396515058258013,
+              "batch_se": 0.011179514937534359
+            },
+            "absorbed_proxy": {
+              "mean": 1.2567825253491973,
+              "batch_se": 0.011113500502620017
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21342965174771705,
+              "batch_se": 0.007256846027880603
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1899289753434852,
+              "batch_se": 0.00812187483888074
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.03786587876926707,
+              "batch_se": 0.0026814100794843292
+            },
+            "incident": {
+              "mean": 1.2277948541127524,
+              "batch_se": 0.008993060031515367
+            },
+            "absorbed_proxy": {
+              "mean": 1.2440230878710095,
+              "batch_se": 0.00957430227936307
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2046980989634482,
+              "batch_se": 0.0069103602731494865
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2125125931582255,
+              "batch_se": 0.008554581442585972
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.04387945456432135,
+              "batch_se": 0.0024406251361819525
+            },
+            "incident": {
+              "mean": 1.256392047722547,
+              "batch_se": 0.00894383879277977
+            },
+            "absorbed_proxy": {
+              "mean": 1.2751975282501131,
+              "batch_se": 0.009303673906134381
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2266186623598895,
+              "batch_se": 0.006191192945953934
+            }
+          }
+        },
+        "1.0": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1964231487089716,
+              "batch_se": 0.011029658987894314
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.03411815959865512,
+              "batch_se": 0.0017363502775525354
+            },
+            "incident": {
+              "mean": 1.2305413083076269,
+              "batch_se": 0.011425694849884361
+            },
+            "absorbed_proxy": {
+              "mean": 1.2451633767070507,
+              "batch_se": 0.011670634384243723
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20427421943861268,
+              "batch_se": 0.0080048495509705
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1885897641541403,
+              "batch_se": 0.009475528880168844
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0330946820721007,
+              "batch_se": 0.0023181646650090324
+            },
+            "incident": {
+              "mean": 1.2216844462262408,
+              "batch_se": 0.010020769977862751
+            },
+            "absorbed_proxy": {
+              "mean": 1.2358678813999984,
+              "batch_se": 0.010404891108622395
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.1979547630396467,
+              "batch_se": 0.007373968244122501
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2106732361022874,
+              "batch_se": 0.008067864850758158
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02730509015626556,
+              "batch_se": 0.0012648502005789231
+            },
+            "incident": {
+              "mean": 1.237978326258553,
+              "batch_se": 0.00819790045373272
+            },
+            "absorbed_proxy": {
+              "mean": 1.2496805077540956,
+              "batch_se": 0.008312132885368067
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2059177631568156,
+              "batch_se": 0.005469082172995269
+            }
+          }
+        },
+        "1.5237": {
+          "0.0": {
+            "disk": {
+              "mean": 1.197169456490737,
+              "batch_se": 0.011095294777078792
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.025192799150833816,
+              "batch_se": 0.0011699231142050842
+            },
+            "incident": {
+              "mean": 1.2223622556415707,
+              "batch_se": 0.011162575232585167
+            },
+            "absorbed_proxy": {
+              "mean": 1.2331591695633566,
+              "batch_se": 0.01122866295893038
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19413590611248904,
+              "batch_se": 0.007620538966884766
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1888361025220882,
+              "batch_se": 0.009408613100560724
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.029299682819723245,
+              "batch_se": 0.001037502579387566
+            },
+            "incident": {
+              "mean": 1.2181357853418113,
+              "batch_se": 0.009888028098530854
+            },
+            "absorbed_proxy": {
+              "mean": 1.23069279226455,
+              "batch_se": 0.010119134547453291
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.1935512061779699,
+              "batch_se": 0.007067509599912664
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2109194983135276,
+              "batch_se": 0.007226997299186915
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02577927132150189,
+              "batch_se": 0.0008584150983270289
+            },
+            "incident": {
+              "mean": 1.2366987696350296,
+              "batch_se": 0.007358426651774585
+            },
+            "absorbed_proxy": {
+              "mean": 1.2477470287728158,
+              "batch_se": 0.007444403459451773
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20433546383780293,
+              "batch_se": 0.004938645843271825
+            }
+          }
+        },
+        "5.2029": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1987502392323544,
+              "batch_se": 0.010957446565726234
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.023370976179248167,
+              "batch_se": 0.001258342661889509
+            },
+            "incident": {
+              "mean": 1.2221212154116028,
+              "batch_se": 0.011384541295988152
+            },
+            "absorbed_proxy": {
+              "mean": 1.2321373480598519,
+              "batch_se": 0.011604598915938692
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.1930195630049731,
+              "batch_se": 0.007774620280229187
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1878335706397982,
+              "batch_se": 0.0102531255776488
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.028043012283680994,
+              "batch_se": 0.0014661639210525235
+            },
+            "incident": {
+              "mean": 1.2158765829234792,
+              "batch_se": 0.010526669661159317
+            },
+            "absorbed_proxy": {
+              "mean": 1.2278950167593425,
+              "batch_se": 0.010703408787393108
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19128834757868862,
+              "batch_se": 0.007531667312095456
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2102502426129145,
+              "batch_se": 0.006135118494703484
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02470693355149303,
+              "batch_se": 0.0011892085214666585
+            },
+            "incident": {
+              "mean": 1.2349571761644076,
+              "batch_se": 0.006626513747911682
+            },
+            "absorbed_proxy": {
+              "mean": 1.2455458619721904,
+              "batch_se": 0.006889419810572511
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2026837926149354,
+              "batch_se": 0.004658761656392961
+            }
+          }
+        },
+        "9.54": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1988334044293303,
+              "batch_se": 0.010862639059558712
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.023870232266959068,
+              "batch_se": 0.0007783131203893965
+            },
+            "incident": {
+              "mean": 1.2227036366962896,
+              "batch_se": 0.011025592113861485
+            },
+            "absorbed_proxy": {
+              "mean": 1.232933736239272,
+              "batch_se": 0.011111398236362516
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19370294325120951,
+              "batch_se": 0.00740497976315882
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1865834037733376,
+              "batch_se": 0.010525139533351933
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.027038041149121762,
+              "batch_se": 0.0008901663947385474
+            },
+            "incident": {
+              "mean": 1.2136214449224592,
+              "batch_se": 0.010380719728928747
+            },
+            "absorbed_proxy": {
+              "mean": 1.2252091768435114,
+              "batch_se": 0.0103416889894021
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.18922733082034077,
+              "batch_se": 0.0071964098957149674
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.209250072138382,
+              "batch_se": 0.006273659353104813
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02562201219173759,
+              "batch_se": 0.0010345748859234252
+            },
+            "incident": {
+              "mean": 1.2348720843301195,
+              "batch_se": 0.006725154344829909
+            },
+            "absorbed_proxy": {
+              "mean": 1.245852946698007,
+              "batch_se": 0.006956885574456001
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2030976956634188,
+              "batch_se": 0.004691057228973572
+            }
+          }
+        },
+        "19.19": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1993333509029385,
+              "batch_se": 0.0109126725990594
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02442559933193604,
+              "batch_se": 0.0009628653306252649
+            },
+            "incident": {
+              "mean": 1.2237589502348747,
+              "batch_se": 0.01120398834809215
+            },
+            "absorbed_proxy": {
+              "mean": 1.2342270642342759,
+              "batch_se": 0.011351573876583428
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19468284521411133,
+              "batch_se": 0.007605556297029306
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1866666840698215,
+              "batch_se": 0.010608056722849625
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02584220317108541,
+              "batch_se": 0.001643880305213408
+            },
+            "incident": {
+              "mean": 1.2125088872409067,
+              "batch_se": 0.010699254857663687
+            },
+            "absorbed_proxy": {
+              "mean": 1.223584117171372,
+              "batch_se": 0.010814866820812613
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.18782037302426274,
+              "batch_se": 0.007635526281934524
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2087500178201627,
+              "batch_se": 0.006607667281490023
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.025425911614607388,
+              "batch_se": 0.0009237564489098179
+            },
+            "incident": {
+              "mean": 1.2341759294347703,
+              "batch_se": 0.007026419623073123
+            },
+            "absorbed_proxy": {
+              "mean": 1.2450727486981734,
+              "batch_se": 0.007234629399295285
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2025142335176847,
+              "batch_se": 0.004878231930817169
+            }
+          }
+        },
+        "30.07": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1994166738223546,
+              "batch_se": 0.01103659044384436
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.026087284282578678,
+              "batch_se": 0.0015320257301425617
+            },
+            "incident": {
+              "mean": 1.2255039581049334,
+              "batch_se": 0.011417468493001213
+            },
+            "absorbed_proxy": {
+              "mean": 1.236684222797467,
+              "batch_se": 0.011638764626229309
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19670164265442572,
+              "batch_se": 0.007863368163347949
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.186666673755983,
+              "batch_se": 0.010540925595185302
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0262537072385061,
+              "batch_se": 0.0015629219642136175
+            },
+            "incident": {
+              "mean": 1.2129203809944888,
+              "batch_se": 0.010840638427524859
+            },
+            "absorbed_proxy": {
+              "mean": 1.2241719698109916,
+              "batch_se": 0.01103455546172998
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.18830019785873392,
+              "batch_se": 0.007850077313946635
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2086666739230107,
+              "batch_se": 0.006373411247937119
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.026337221809518873,
+              "batch_se": 0.0005984922418269976
+            },
+            "incident": {
+              "mean": 1.2350038957325296,
+              "batch_se": 0.006648222511293383
+            },
+            "absorbed_proxy": {
+              "mean": 1.2462912765080376,
+              "batch_se": 0.006778775969276834
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20355817781862823,
+              "batch_se": 0.004534000959341479
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "published_geometry",
+      "occupancy_scale": 0.7333412882805456,
+      "bands_AU": [
+        [
+          0.87,
+          0.94
+        ],
+        [
+          1.08,
+          1.32
+        ]
+      ],
+      "geometry_pairs": 6.290052988795755e+19,
+      "packets": 1200000,
+      "independent_batches": 12,
+      "first_seed": 610,
+      "thermal_inward_share": 0.5,
+      "inclination_limit_deg": 12.0,
+      "gap_deg": 0.0,
+      "cap_tilt_deg": 0.0,
+      "photospheric_first_PV": {
+        "mean": 0.1001325,
+        "batch_se": 0.00035465331983886353
+      },
+      "any_first": {
+        "mean": 0.11119083333333335,
+        "batch_se": 0.0003670737237761213
+      },
+      "escape_fraction": 1.0,
+      "net_radial_all_observers": 1.0,
+      "observer_by_radius_and_sine_latitude": {
+        "0.3871": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1978349381181694,
+              "batch_se": 0.005199401790118715
+            },
+            "other_SW": {
+              "mean": 0.05562762713889204,
+              "batch_se": 0.0015760657150366265
+            },
+            "IR": {
+              "mean": 0.06472944666918502,
+              "batch_se": 0.0033542812625301007
+            },
+            "incident": {
+              "mean": 1.3181920119262465,
+              "batch_se": 0.006868335637143798
+            },
+            "absorbed_proxy": {
+              "mean": 1.345933203355897,
+              "batch_se": 0.007760164859229304
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2885960565769613,
+              "batch_se": 0.005507314099447167
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1799178776001644,
+              "batch_se": 0.0049561491644886605
+            },
+            "other_SW": {
+              "mean": 0.054808355305252944,
+              "batch_se": 0.0014135087749583748
+            },
+            "IR": {
+              "mean": 0.06249639005856946,
+              "batch_se": 0.002692796926844782
+            },
+            "incident": {
+              "mean": 1.297222622963987,
+              "batch_se": 0.005431706085677586
+            },
+            "absorbed_proxy": {
+              "mean": 1.3240067901319452,
+              "batch_se": 0.005710068663780536
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2744937257011585,
+              "batch_se": 0.004117612784604401
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.238753065317221,
+              "batch_se": 0.005660191536888261
+            },
+            "other_SW": {
+              "mean": 0.056544315038968694,
+              "batch_se": 0.0013653921684657184
+            },
+            "IR": {
+              "mean": 0.06721037325985776,
+              "batch_se": 0.0039125384538837285
+            },
+            "incident": {
+              "mean": 1.3625077536160477,
+              "batch_se": 0.009192525995975077
+            },
+            "absorbed_proxy": {
+              "mean": 1.3913121992988435,
+              "batch_se": 0.0105854056628209
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3155975516406119,
+              "batch_se": 0.00734823192056543
+            }
+          }
+        },
+        "0.7233": {
+          "0.0": {
+            "disk": {
+              "mean": 1.194512334626124,
+              "batch_se": 0.005389785360612861
+            },
+            "other_SW": {
+              "mean": 0.056194248945386584,
+              "batch_se": 0.0015893935275557317
+            },
+            "IR": {
+              "mean": 0.21164323153368655,
+              "batch_se": 0.00574339719256066
+            },
+            "incident": {
+              "mean": 1.4623498151051972,
+              "batch_se": 0.008338479155879099
+            },
+            "absorbed_proxy": {
+              "mean": 1.5530540571910627,
+              "batch_se": 0.010172679435807385
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.46282563313050457,
+              "batch_se": 0.007305433971797924
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.179970629234133,
+              "batch_se": 0.0050198934806598
+            },
+            "other_SW": {
+              "mean": 0.055988442564694436,
+              "batch_se": 0.001136950126540357
+            },
+            "IR": {
+              "mean": 0.18920528537595957,
+              "batch_se": 0.005963643964464411
+            },
+            "incident": {
+              "mean": 1.425164357174787,
+              "batch_se": 0.008792142388830953
+            },
+            "absorbed_proxy": {
+              "mean": 1.5062523366216265,
+              "batch_se": 0.010929998354668381
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.4288871376749545,
+              "batch_se": 0.00838591220966076
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2387628068381586,
+              "batch_se": 0.005647349561577687
+            },
+            "other_SW": {
+              "mean": 0.05828745654770872,
+              "batch_se": 0.0011260386735835483
+            },
+            "IR": {
+              "mean": 0.1944917544962261,
+              "batch_se": 0.008738907848390801
+            },
+            "incident": {
+              "mean": 1.4915420178820933,
+              "batch_se": 0.011969156503301987
+            },
+            "absorbed_proxy": {
+              "mean": 1.574895626951905,
+              "batch_se": 0.015368672161600351
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.46381609830341725,
+              "batch_se": 0.011361037923115772
+            }
+          }
+        },
+        "1.0": {
+          "0.0": {
+            "disk": {
+              "mean": 1.0194221771917495,
+              "batch_se": 0.004507522326086721
+            },
+            "other_SW": {
+              "mean": 0.048997106687613166,
+              "batch_se": 0.0018010592146170202
+            },
+            "IR": {
+              "mean": 0.3943626303162535,
+              "batch_se": 0.010931520400057184
+            },
+            "incident": {
+              "mean": 1.462781914195616,
+              "batch_se": 0.014136632070253433
+            },
+            "absorbed_proxy": {
+              "mean": 1.6317944700454392,
+              "batch_se": 0.018613779531583868
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.6193524760966925,
+              "batch_se": 0.016753994030127953
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.0139638635972166,
+              "batch_se": 0.004873213945843775
+            },
+            "other_SW": {
+              "mean": 0.05189058809318481,
+              "batch_se": 0.0015314338648242188
+            },
+            "IR": {
+              "mean": 0.33738542443369185,
+              "batch_se": 0.005077763788247904
+            },
+            "incident": {
+              "mean": 1.4032398761240934,
+              "batch_se": 0.005487912586691574
+            },
+            "absorbed_proxy": {
+              "mean": 1.5478336294528183,
+              "batch_se": 0.006695204939632624
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.5403399884644302,
+              "batch_se": 0.006471665286407248
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.0541306993950388,
+              "batch_se": 0.004641370847065397
+            },
+            "other_SW": {
+              "mean": 0.050796694773223135,
+              "batch_se": 0.0011509804181935907
+            },
+            "IR": {
+              "mean": 0.3549121502243618,
+              "batch_se": 0.011964715637268938
+            },
+            "incident": {
+              "mean": 1.4598395443926238,
+              "batch_se": 0.013362220715638529
+            },
+            "absorbed_proxy": {
+              "mean": 1.611944751631636,
+              "batch_se": 0.018218086938266036
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.5803574078804522,
+              "batch_se": 0.01659886703424226
+            }
+          }
+        },
+        "1.5237": {
+          "0.0": {
+            "disk": {
+              "mean": 0.6759182428423522,
+              "batch_se": 0.0036070483239801577
+            },
+            "other_SW": {
+              "mean": 0.00928179964337492,
+              "batch_se": 0.0006195488509489677
+            },
+            "IR": {
+              "mean": 0.23198510819264936,
+              "batch_se": 0.003299625084083913
+            },
+            "incident": {
+              "mean": 0.9171851506783765,
+              "batch_se": 0.004738858534283389
+            },
+            "absorbed_proxy": {
+              "mean": 1.0166073399037978,
+              "batch_se": 0.005721221420695127
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.024329520524647583,
+              "batch_se": 0.008363656759645805
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6711265774771386,
+              "batch_se": 0.004751059244357929
+            },
+            "other_SW": {
+              "mean": 0.009419855183581025,
+              "batch_se": 0.0006752668069987936
+            },
+            "IR": {
+              "mean": 0.2115651282681027,
+              "batch_se": 0.003788125583642006
+            },
+            "incident": {
+              "mean": 0.8921115609288223,
+              "batch_se": 0.005290556257529324
+            },
+            "absorbed_proxy": {
+              "mean": 0.9827823301865806,
+              "batch_se": 0.006119036083843697
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.026070436164961543,
+              "batch_se": 0.009271611822358226
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.6950432865948244,
+              "batch_se": 0.004083165178336986
+            },
+            "other_SW": {
+              "mean": 0.008499537967771285,
+              "batch_se": 0.0009458432406825936
+            },
+            "IR": {
+              "mean": 0.21337237073834395,
+              "batch_se": 0.0027133184733178026
+            },
+            "incident": {
+              "mean": 0.9169151953009397,
+              "batch_se": 0.005663233439315513
+            },
+            "absorbed_proxy": {
+              "mean": 1.0083604970459443,
+              "batch_se": 0.006514302613639943
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.011545437295934552,
+              "batch_se": 0.009277680061217595
+            }
+          }
+        },
+        "5.2029": {
+          "0.0": {
+            "disk": {
+              "mean": 0.6777918022128168,
+              "batch_se": 0.0033661975616593558
+            },
+            "other_SW": {
+              "mean": 0.004600785597037784,
+              "batch_se": 0.00022638565094127347
+            },
+            "IR": {
+              "mean": 0.12626036093822557,
+              "batch_se": 0.0020658489818227155
+            },
+            "incident": {
+              "mean": 0.8086529487480801,
+              "batch_se": 0.004712619301313516
+            },
+            "absorbed_proxy": {
+              "mean": 0.8627645320073197,
+              "batch_se": 0.005443401744949669
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.20291947233546656,
+              "batch_se": 0.008975991743653502
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6700834683363226,
+              "batch_se": 0.004825294791514903
+            },
+            "other_SW": {
+              "mean": 0.006327448783078004,
+              "batch_se": 0.0006277652061431689
+            },
+            "IR": {
+              "mean": 0.13245929456118338,
+              "batch_se": 0.0019252313861212273
+            },
+            "incident": {
+              "mean": 0.8088702116805839,
+              "batch_se": 0.004640550161533142
+            },
+            "absorbed_proxy": {
+              "mean": 0.8656384807782339,
+              "batch_se": 0.004740768159341992
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.20107926033163814,
+              "batch_se": 0.00833674612672746
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.6944584722959752,
+              "batch_se": 0.003998323286054351
+            },
+            "other_SW": {
+              "mean": 0.004980285500319425,
+              "batch_se": 0.0004433573794722827
+            },
+            "IR": {
+              "mean": 0.12854649789507766,
+              "batch_se": 0.002567254905513746
+            },
+            "incident": {
+              "mean": 0.8279852556913722,
+              "batch_se": 0.004176019424157165
+            },
+            "absorbed_proxy": {
+              "mean": 0.8830766119321197,
+              "batch_se": 0.00464743619561172
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.1686918211597511,
+              "batch_se": 0.00726233115180913
+            }
+          }
+        },
+        "9.54": {
+          "0.0": {
+            "disk": {
+              "mean": 0.6776667069587446,
+              "batch_se": 0.0035399953753055256
+            },
+            "other_SW": {
+              "mean": 0.00443451186225441,
+              "batch_se": 0.00045391433766030285
+            },
+            "IR": {
+              "mean": 0.12261125493817933,
+              "batch_se": 0.002617817860799267
+            },
+            "incident": {
+              "mean": 0.8047124737591783,
+              "batch_se": 0.005163408705843358
+            },
+            "absorbed_proxy": {
+              "mean": 0.8572601544469695,
+              "batch_se": 0.006101021273625733
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.21114088762207558,
+              "batch_se": 0.010019148546728664
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6696250401077243,
+              "batch_se": 0.004980311951107706
+            },
+            "other_SW": {
+              "mean": 0.005644123985185303,
+              "batch_se": 0.000654314951092894
+            },
+            "IR": {
+              "mean": 0.12862420811241285,
+              "batch_se": 0.001791401906947266
+            },
+            "incident": {
+              "mean": 0.8038933722053224,
+              "batch_se": 0.0053506362773436626
+            },
+            "absorbed_proxy": {
+              "mean": 0.8590180328249278,
+              "batch_se": 0.005557019886684497
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.2112628101366962,
+              "batch_se": 0.009744454188214464
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.6947917080376095,
+              "batch_se": 0.0039309661490277365
+            },
+            "other_SW": {
+              "mean": 0.005228810139987144,
+              "batch_se": 0.0004157501059846045
+            },
+            "IR": {
+              "mean": 0.12261304788485917,
+              "batch_se": 0.0027179244598141005
+            },
+            "incident": {
+              "mean": 0.8226335660624559,
+              "batch_se": 0.0037731120451930432
+            },
+            "absorbed_proxy": {
+              "mean": 0.8751820151559669,
+              "batch_se": 0.004270280740927051
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.17991610269147965,
+              "batch_se": 0.006729017106599516
+            }
+          }
+        },
+        "19.19": {
+          "0.0": {
+            "disk": {
+              "mean": 0.67775000995549,
+              "batch_se": 0.0035757496095254722
+            },
+            "other_SW": {
+              "mean": 0.004546025310662098,
+              "batch_se": 0.0005135704380649817
+            },
+            "IR": {
+              "mean": 0.12090129909496565,
+              "batch_se": 0.002000592687041292
+            },
+            "incident": {
+              "mean": 0.8031973343611178,
+              "batch_se": 0.004527117375800874
+            },
+            "absorbed_proxy": {
+              "mean": 0.8550121768303888,
+              "batch_se": 0.005139058983492113
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.21436815261477304,
+              "batch_se": 0.008585613076837527
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.669416676571153,
+              "batch_se": 0.004982482022598279
+            },
+            "other_SW": {
+              "mean": 0.005254296392853487,
+              "batch_se": 0.0006297323184024617
+            },
+            "IR": {
+              "mean": 0.12932142664041651,
+              "batch_se": 0.0016317747840539532
+            },
+            "incident": {
+              "mean": 0.8039923996044229,
+              "batch_se": 0.005841090631816826
+            },
+            "absorbed_proxy": {
+              "mean": 0.8594158681646015,
+              "batch_se": 0.006251063122319636
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.21085210651345856,
+              "batch_se": 0.010895849189731735
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.6947500102231371,
+              "batch_se": 0.003894197352108795
+            },
+            "other_SW": {
+              "mean": 0.005046507665404531,
+              "batch_se": 0.00038678175671775036
+            },
+            "IR": {
+              "mean": 0.11890037879778116,
+              "batch_se": 0.0031835722070672956
+            },
+            "incident": {
+              "mean": 0.818696896686323,
+              "batch_se": 0.004737556349868898
+            },
+            "absorbed_proxy": {
+              "mean": 0.869654201885372,
+              "batch_se": 0.0056148142354858635
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.1879919959810912,
+              "batch_se": 0.008801881657162797
+            }
+          }
+        },
+        "30.07": {
+          "0.0": {
+            "disk": {
+              "mean": 0.6778750040557497,
+              "batch_se": 0.0035914065393636515
+            },
+            "other_SW": {
+              "mean": 0.004626858727508524,
+              "batch_se": 0.0004853478059076101
+            },
+            "IR": {
+              "mean": 0.11981916530222551,
+              "batch_se": 0.0018949378285444721
+            },
+            "incident": {
+              "mean": 0.8023210280854838,
+              "batch_se": 0.004487448543010425
+            },
+            "absorbed_proxy": {
+              "mean": 0.8536720989292946,
+              "batch_se": 0.005051680655431342
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.2162983709783575,
+              "batch_se": 0.00846425131178024
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6694583373666259,
+              "batch_se": 0.0050390364131675195
+            },
+            "other_SW": {
+              "mean": 0.005585206104004186,
+              "batch_se": 0.0007332684139175208
+            },
+            "IR": {
+              "mean": 0.1286538737474615,
+              "batch_se": 0.0018903811927016099
+            },
+            "incident": {
+              "mean": 0.8036974172180917,
+              "batch_se": 0.005942633121421293
+            },
+            "absorbed_proxy": {
+              "mean": 0.8588347916812894,
+              "batch_se": 0.006380025620597134
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.21172242878248881,
+              "batch_se": 0.01114605127260783
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.6947083374968464,
+              "batch_se": 0.003854581278676892
+            },
+            "other_SW": {
+              "mean": 0.005001973223779803,
+              "batch_se": 0.00039413852813359164
+            },
+            "IR": {
+              "mean": 0.11831929025502075,
+              "batch_se": 0.003486175583868277
+            },
+            "incident": {
+              "mean": 0.8180296009756468,
+              "batch_se": 0.005339315412989108
+            },
+            "absorbed_proxy": {
+              "mean": 0.8687378682277985,
+              "batch_se": 0.006432891873718613
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.1893822941539686,
+              "batch_se": 0.009985678309100713
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "exterior_low_leak",
+      "occupancy_scale": 0.9954777519897137,
+      "bands_AU": [
+        [
+          1.08,
+          1.32
+        ]
+      ],
+      "geometry_pairs": 6.998939753986641e+19,
+      "packets": 1200000,
+      "independent_batches": 12,
+      "first_seed": 710,
+      "thermal_inward_share": 0.02,
+      "inclination_limit_deg": 12.0,
+      "gap_deg": 0.0,
+      "cap_tilt_deg": 0.0,
+      "photospheric_first_PV": {
+        "mean": 0.10068833333333332,
+        "batch_se": 0.0002834416014175428
+      },
+      "any_first": {
+        "mean": 0.10306,
+        "batch_se": 0.00028087795257446664
+      },
+      "escape_fraction": 1.0,
+      "net_radial_all_observers": 1.0,
+      "observer_by_radius_and_sine_latitude": {
+        "0.3871": {
+          "0.0": {
+            "disk": {
+              "mean": 1.2027102830224314,
+              "batch_se": 0.004678154918895811
+            },
+            "other_SW": {
+              "mean": 0.008375266906097793,
+              "batch_se": 0.000590745898742228
+            },
+            "IR": {
+              "mean": 0.03354275127614708,
+              "batch_se": 0.0019668870207053216
+            },
+            "incident": {
+              "mean": 1.2446283012046764,
+              "batch_se": 0.004805965766598838
+            },
+            "absorbed_proxy": {
+              "mean": 1.259003766037311,
+              "batch_se": 0.004973274112874934
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21523543237052847,
+              "batch_se": 0.003464144909511432
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1698342762193048,
+              "batch_se": 0.00756982070528218
+            },
+            "other_SW": {
+              "mean": 0.007166935476991079,
+              "batch_se": 0.00047807361575028813
+            },
+            "IR": {
+              "mean": 0.029524866611162562,
+              "batch_se": 0.003047069729281298
+            },
+            "incident": {
+              "mean": 1.2065260783074583,
+              "batch_se": 0.009512776199733028
+            },
+            "absorbed_proxy": {
+              "mean": 1.2191795925693854,
+              "batch_se": 0.010483334259318668
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.18685582232835718,
+              "batch_se": 0.0078037537434026555
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2178355801304295,
+              "batch_se": 0.008478738748169366
+            },
+            "other_SW": {
+              "mean": 0.009083664227698495,
+              "batch_se": 0.0006118833109360607
+            },
+            "IR": {
+              "mean": 0.03448961672109758,
+              "batch_se": 0.001965118736095398
+            },
+            "incident": {
+              "mean": 1.2614088610792258,
+              "batch_se": 0.009188834423775265
+            },
+            "absorbed_proxy": {
+              "mean": 1.2761901253882673,
+              "batch_se": 0.009585783840941636
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.22632547567308614,
+              "batch_se": 0.006483886009650949
+            }
+          }
+        },
+        "0.7233": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1981791154435801,
+              "batch_se": 0.004165791356772763
+            },
+            "other_SW": {
+              "mean": 0.0086250799174879,
+              "batch_se": 0.0006939335602944315
+            },
+            "IR": {
+              "mean": 0.047616164529615396,
+              "batch_se": 0.0020428757390231877
+            },
+            "incident": {
+              "mean": 1.2544203598906833,
+              "batch_se": 0.003500717380932613
+            },
+            "absorbed_proxy": {
+              "mean": 1.274827287546233,
+              "batch_se": 0.0035020477183568227
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.22931791109369626,
+              "batch_se": 0.00237703456559701
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1675121672859896,
+              "batch_se": 0.0067726274933092604
+            },
+            "other_SW": {
+              "mean": 0.007500079246555204,
+              "batch_se": 0.0005773573727402568
+            },
+            "IR": {
+              "mean": 0.04761264936637071,
+              "batch_se": 0.0014806517346206396
+            },
+            "incident": {
+              "mean": 1.2226248958989157,
+              "batch_se": 0.006451852891678458
+            },
+            "absorbed_proxy": {
+              "mean": 1.2430303170559318,
+              "batch_se": 0.006284612404281292
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2079051605159228,
+              "batch_se": 0.004294034907353341
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2163875612735426,
+              "batch_se": 0.008229302955362982
+            },
+            "other_SW": {
+              "mean": 0.008708424402487714,
+              "batch_se": 0.0005017392873295558
+            },
+            "IR": {
+              "mean": 0.04714667692798513,
+              "batch_se": 0.0009874440001006479
+            },
+            "incident": {
+              "mean": 1.2722426626040153,
+              "batch_se": 0.00819042543920072
+            },
+            "absorbed_proxy": {
+              "mean": 1.2924483812874377,
+              "batch_se": 0.00816735035669357
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.24004263309509913,
+              "batch_se": 0.005233424640681915
+            }
+          }
+        },
+        "1.0": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1967981681564885,
+              "batch_se": 0.004465147652886214
+            },
+            "other_SW": {
+              "mean": 0.008541707953644583,
+              "batch_se": 0.000667025003452134
+            },
+            "IR": {
+              "mean": 0.04339391777180563,
+              "batch_se": 0.0010852964548548102
+            },
+            "incident": {
+              "mean": 1.2487337938819387,
+              "batch_se": 0.005106535198820653
+            },
+            "absorbed_proxy": {
+              "mean": 1.2673311872127124,
+              "batch_se": 0.005370725922671043
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.22322947032946017,
+              "batch_se": 0.003712741840554339
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1667980261870825,
+              "batch_se": 0.006177175733521739
+            },
+            "other_SW": {
+              "mean": 0.0075833755560274635,
+              "batch_se": 0.0005635195147105581
+            },
+            "IR": {
+              "mean": 0.04501300091017812,
+              "batch_se": 0.0022834012130619427
+            },
+            "incident": {
+              "mean": 1.2193944026532884,
+              "batch_se": 0.0075112120666737175
+            },
+            "absorbed_proxy": {
+              "mean": 1.2386856887576505,
+              "batch_se": 0.008119565572108398
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20424821960099734,
+              "batch_se": 0.006020129470518946
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2162565721162926,
+              "batch_se": 0.007855140439626346
+            },
+            "other_SW": {
+              "mean": 0.00850004654170087,
+              "batch_se": 0.0004962009727886369
+            },
+            "IR": {
+              "mean": 0.03978325870341335,
+              "batch_se": 0.0027960790714310776
+            },
+            "incident": {
+              "mean": 1.2645398773614065,
+              "batch_se": 0.008564697288248154
+            },
+            "absorbed_proxy": {
+              "mean": 1.281589845377155,
+              "batch_se": 0.009086741141704699
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.23114538237252816,
+              "batch_se": 0.006293358706669036
+            }
+          }
+        },
+        "1.5237": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7092516634012477,
+              "batch_se": 0.005176991189455618
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.4634031504492546,
+              "batch_se": 0.004961708488948885
+            },
+            "incident": {
+              "mean": 1.1726548138505022,
+              "batch_se": 0.0063950901265050295
+            },
+            "absorbed_proxy": {
+              "mean": 1.3712561640430396,
+              "batch_se": 0.007874698544820414
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.5233384095517253,
+              "batch_se": 0.009660924829293665
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6945432995385371,
+              "batch_se": 0.004291677919076924
+            },
+            "other_SW": {
+              "mean": 4.166668831047593e-05,
+              "batch_se": 4.166668831047593e-05
+            },
+            "IR": {
+              "mean": 0.3936527660056206,
+              "batch_se": 0.004329951972900567
+            },
+            "incident": {
+              "mean": 1.0882377322324683,
+              "batch_se": 0.006408889821770145
+            },
+            "absorbed_proxy": {
+              "mean": 1.2569460605205915,
+              "batch_se": 0.007893467083060341
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3696185903769824,
+              "batch_se": 0.01011040231231314
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.7182516753057375,
+              "batch_se": 0.005962807513162966
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.3969555820927577,
+              "batch_se": 0.005890301629058634
+            },
+            "incident": {
+              "mean": 1.1152072573984955,
+              "batch_se": 0.008753975436261234
+            },
+            "absorbed_proxy": {
+              "mean": 1.2853310782953915,
+              "batch_se": 0.01074610425083947
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.39669092576438675,
+              "batch_se": 0.013378804122418876
+            }
+          }
+        },
+        "5.2029": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7112501431330163,
+              "batch_se": 0.005861890107516443
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.17141115686399164,
+              "batch_se": 0.0024698910462956944
+            },
+            "incident": {
+              "mean": 0.8826612999970078,
+              "batch_se": 0.005979208941610676
+            },
+            "absorbed_proxy": {
+              "mean": 0.95612322436729,
+              "batch_se": 0.006330973028437201
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.06241312809422191,
+              "batch_se": 0.009275407324905045
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6952501402017816,
+              "batch_se": 0.004055720891749786
+            },
+            "other_SW": {
+              "mean": 4.166666852293761e-05,
+              "batch_se": 4.166666852293761e-05
+            },
+            "IR": {
+              "mean": 0.17120480631017998,
+              "batch_se": 0.003000163296361019
+            },
+            "incident": {
+              "mean": 0.8664966131804847,
+              "batch_se": 0.005688548876740793
+            },
+            "absorbed_proxy": {
+              "mean": 0.9398701015991331,
+              "batch_se": 0.00668877141730748
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.08700293636277534,
+              "batch_se": 0.009996385644570277
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.7183751436151731,
+              "batch_se": 0.006227726571475895
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.1754879499336235,
+              "batch_se": 0.003482638325629046
+            },
+            "incident": {
+              "mean": 0.8938630935487965,
+              "batch_se": 0.007574917222177998
+            },
+            "absorbed_proxy": {
+              "mean": 0.969072214948921,
+              "batch_se": 0.008530788073487682
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.04403140731046829,
+              "batch_se": 0.012299078389364075
+            }
+          }
+        },
+        "9.54": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7110000425348907,
+              "batch_se": 0.006189556564337021
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.16045085696084263,
+              "batch_se": 0.002396849128827133
+            },
+            "incident": {
+              "mean": 0.8714508994957333,
+              "batch_se": 0.006083521427234743
+            },
+            "absorbed_proxy": {
+              "mean": 0.9402155524789517,
+              "batch_se": 0.00632208642187765
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.08488840426034656,
+              "batch_se": 0.009599178933428591
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6951667083706446,
+              "batch_se": 0.0040072538153835754
+            },
+            "other_SW": {
+              "mean": 4.1666667218789296e-05,
+              "batch_se": 4.166666721878929e-05
+            },
+            "IR": {
+              "mean": 0.15613062670967973,
+              "batch_se": 0.003537897829242334
+            },
+            "incident": {
+              "mean": 0.8513390017475432,
+              "batch_se": 0.004517018050160463
+            },
+            "absorbed_proxy": {
+              "mean": 0.918252127480263,
+              "batch_se": 0.005475916992013117
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.11786328848775346,
+              "batch_se": 0.0082332390896558
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.7193333761013144,
+              "batch_se": 0.006192717615097538
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.1597067552586442,
+              "batch_se": 0.002423742808682938
+            },
+            "incident": {
+              "mean": 0.8790401313599586,
+              "batch_se": 0.007235952660197135
+            },
+            "absorbed_proxy": {
+              "mean": 0.9474858836136631,
+              "batch_se": 0.007871443944054377
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.0740221078277541,
+              "batch_se": 0.011649503876757266
+            }
+          }
+        },
+        "19.19": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7107500105094422,
+              "batch_se": 0.006392615383669084
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.15180446392507854,
+              "batch_se": 0.0027633338536744204
+            },
+            "incident": {
+              "mean": 0.8625544744345207,
+              "batch_se": 0.006752594622364805
+            },
+            "absorbed_proxy": {
+              "mean": 0.9276135304024115,
+              "batch_se": 0.007231918548438545
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.10279352639592798,
+              "batch_se": 0.011043421874002436
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6950000103004258,
+              "batch_se": 0.004075982946682732
+            },
+            "other_SW": {
+              "mean": 4.166666680311944e-05,
+              "batch_se": 4.1666666803119445e-05
+            },
+            "IR": {
+              "mean": 0.15159888891284753,
+              "batch_se": 0.0026480287268886822
+            },
+            "incident": {
+              "mean": 0.8466405658800765,
+              "batch_se": 0.004349661236661104
+            },
+            "absorbed_proxy": {
+              "mean": 0.911611518271297,
+              "batch_se": 0.004925136777083571
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.12751858575343852,
+              "batch_se": 0.007507273115905674
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.720250010589477,
+              "batch_se": 0.006363514692769641
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.15018022817351953,
+              "batch_se": 0.0022781135021345436
+            },
+            "incident": {
+              "mean": 0.8704302387629967,
+              "batch_se": 0.007315503465092083
+            },
+            "absorbed_proxy": {
+              "mean": 0.934793193694505,
+              "batch_se": 0.007891450677603556
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.09161215937009641,
+              "batch_se": 0.011895181988138258
+            }
+          }
+        },
+        "30.07": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7109583376136587,
+              "batch_se": 0.006520497535421184
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.15066368660133259,
+              "batch_se": 0.0031972034591073875
+            },
+            "incident": {
+              "mean": 0.8616220242149911,
+              "batch_se": 0.007034570991983254
+            },
+            "absorbed_proxy": {
+              "mean": 0.9261921756155624,
+              "batch_se": 0.00766355259622122
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.10479951008855919,
+              "batch_se": 0.01164707999373492
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.6947083375267216,
+              "batch_se": 0.004122397435121015
+            },
+            "other_SW": {
+              "mean": 4.166666672223986e-05,
+              "batch_se": 4.1666666722239874e-05
+            },
+            "IR": {
+              "mean": 0.14920619374915503,
+              "batch_se": 0.0025048082767683785
+            },
+            "incident": {
+              "mean": 0.843956197942599,
+              "batch_se": 0.0041107167736364105
+            },
+            "absorbed_proxy": {
+              "mean": 0.9079017095493797,
+              "batch_se": 0.004555920910407388
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.1328982868699089,
+              "batch_se": 0.007019792844664121
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.7202500043112168,
+              "batch_se": 0.006313615671310191
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.1500811870498775,
+              "batch_se": 0.002297070818559081
+            },
+            "incident": {
+              "mean": 0.8703311913610943,
+              "batch_se": 0.00667383806376712
+            },
+            "absorbed_proxy": {
+              "mean": 0.9346517000967561,
+              "batch_se": 0.007055186897416019
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.09166765827246577,
+              "batch_se": 0.010724565186517751
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "exterior_emissivity_fault",
+      "occupancy_scale": 0.9954777519897137,
+      "bands_AU": [
+        [
+          1.08,
+          1.32
+        ]
+      ],
+      "geometry_pairs": 6.998939753986641e+19,
+      "packets": 480000,
+      "independent_batches": 8,
+      "first_seed": 810,
+      "thermal_inward_share": 0.5,
+      "inclination_limit_deg": 12.0,
+      "gap_deg": 0.0,
+      "cap_tilt_deg": 0.0,
+      "photospheric_first_PV": {
+        "mean": 0.10113333333333333,
+        "batch_se": 0.000538055729691608
+      },
+      "any_first": {
+        "mean": 0.10353124999999999,
+        "batch_se": 0.0005292855837510285
+      },
+      "escape_fraction": 1.0,
+      "net_radial_all_observers": 1.0,
+      "observer_by_radius_and_sine_latitude": {
+        "0.3871": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1941059553679363,
+              "batch_se": 0.009461721413406687
+            },
+            "other_SW": {
+              "mean": 0.007916953264402731,
+              "batch_se": 0.0004980321499305022
+            },
+            "IR": {
+              "mean": 0.06874581727616735,
+              "batch_se": 0.002843934523232543
+            },
+            "incident": {
+              "mean": 1.2707687259085065,
+              "batch_se": 0.010076496667450521
+            },
+            "absorbed_proxy": {
+              "mean": 1.300231219026864,
+              "batch_se": 0.010628712007088509
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.25108074824975585,
+              "batch_se": 0.006993823724769675
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1692092389392246,
+              "batch_se": 0.007256614713918403
+            },
+            "other_SW": {
+              "mean": 0.008750258055806814,
+              "batch_se": 0.0010084310288554425
+            },
+            "IR": {
+              "mean": 0.052693048434283324,
+              "batch_se": 0.003729509304661464
+            },
+            "incident": {
+              "mean": 1.2306525454293147,
+              "batch_se": 0.005013258695628042
+            },
+            "absorbed_proxy": {
+              "mean": 1.253235280472579,
+              "batch_se": 0.004641498555922025
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21652511879874958,
+              "batch_se": 0.0032466897175526467
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2184815533134374,
+              "batch_se": 0.013027508269659068
+            },
+            "other_SW": {
+              "mean": 0.008958652304985368,
+              "batch_se": 0.0008733326328746169
+            },
+            "IR": {
+              "mean": 0.07455947502505592,
+              "batch_se": 0.005757707169604098
+            },
+            "incident": {
+              "mean": 1.3019996806434788,
+              "batch_se": 0.011080033977491485
+            },
+            "absorbed_proxy": {
+              "mean": 1.3339537413685028,
+              "batch_se": 0.01103366938399279
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2737894938383757,
+              "batch_se": 0.007147080694848256
+            }
+          }
+        },
+        "0.7233": {
+          "0.0": {
+            "disk": {
+              "mean": 1.2045958907903265,
+              "batch_se": 0.009518473566639919
+            },
+            "other_SW": {
+              "mean": 0.008020916266035133,
+              "batch_se": 0.0006086724672306058
+            },
+            "IR": {
+              "mean": 0.15335873115881243,
+              "batch_se": 0.005433000018628812
+            },
+            "incident": {
+              "mean": 1.365975538215174,
+              "batch_se": 0.008314456687366582
+            },
+            "absorbed_proxy": {
+              "mean": 1.431700708711808,
+              "batch_se": 0.008851346384204956
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3582638600485548,
+              "batch_se": 0.005802966827628734
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1653246253126546,
+              "batch_se": 0.00845302450238566
+            },
+            "other_SW": {
+              "mean": 0.00875007318419569,
+              "batch_se": 0.0009579530859493492
+            },
+            "IR": {
+              "mean": 0.1553378828076063,
+              "batch_se": 0.009911832524552704
+            },
+            "incident": {
+              "mean": 1.3294125813044566,
+              "batch_se": 0.012921260594490499
+            },
+            "absorbed_proxy": {
+              "mean": 1.3959859596505735,
+              "batch_se": 0.01642943052199525
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.33957177225558344,
+              "batch_se": 0.013058850588776958
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2197001100018992,
+              "batch_se": 0.013752795407396509
+            },
+            "other_SW": {
+              "mean": 0.00916676022321171,
+              "batch_se": 0.0009317038884269585
+            },
+            "IR": {
+              "mean": 0.15877469978321726,
+              "batch_se": 0.0074280314819327046
+            },
+            "incident": {
+              "mean": 1.3876415700083282,
+              "batch_se": 0.01672356995943219
+            },
+            "absorbed_proxy": {
+              "mean": 1.4556878699154212,
+              "batch_se": 0.018620786962794702
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3729481752581967,
+              "batch_se": 0.012222788425363283
+            }
+          }
+        },
+        "1.0": {
+          "0.0": {
+            "disk": {
+              "mean": 1.2046940829094788,
+              "batch_se": 0.010266741819366291
+            },
+            "other_SW": {
+              "mean": 0.008020876342310482,
+              "batch_se": 0.0006086693091254881
+            },
+            "IR": {
+              "mean": 0.37735922739728367,
+              "batch_se": 0.011817882685143808
+            },
+            "incident": {
+              "mean": 1.5900741866490726,
+              "batch_se": 0.012351611929883448
+            },
+            "absorbed_proxy": {
+              "mean": 1.7517995698193372,
+              "batch_se": 0.01613583233732036
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.6241680734672808,
+              "batch_se": 0.013133560293804107
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.168131355160335,
+              "batch_se": 0.008519908554811448
+            },
+            "other_SW": {
+              "mean": 0.008645870679528026,
+              "batch_se": 0.0009571397424741004
+            },
+            "IR": {
+              "mean": 0.35631683961155736,
+              "batch_se": 0.017520978815312973
+            },
+            "incident": {
+              "mean": 1.5330940654514205,
+              "batch_se": 0.015669810948259463
+            },
+            "absorbed_proxy": {
+              "mean": 1.6858012824278021,
+              "batch_se": 0.02257541823450594
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.5874610967995125,
+              "batch_se": 0.020564573680975327
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2142774006124424,
+              "batch_se": 0.013123830274105165
+            },
+            "other_SW": {
+              "mean": 0.008750046188332767,
+              "batch_se": 0.0009708088098485725
+            },
+            "IR": {
+              "mean": 0.35474941285726447,
+              "batch_se": 0.012619064855864533
+            },
+            "incident": {
+              "mean": 1.5777768596580397,
+              "batch_se": 0.024589491786048214
+            },
+            "absorbed_proxy": {
+              "mean": 1.729812322311153,
+              "batch_se": 0.029695930706756475
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.5998183688457562,
+              "batch_se": 0.01839223900999838
+            }
+          }
+        },
+        "1.5237": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7092724970053204,
+              "batch_se": 0.009358716734596671
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.2767948850165304,
+              "batch_se": 0.005460177810111465
+            },
+            "incident": {
+              "mean": 0.9860673820218508,
+              "batch_se": 0.010314867397425855
+            },
+            "absorbed_proxy": {
+              "mean": 1.1046937613146497,
+              "batch_se": 0.011520047613730015
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.1466393732862198,
+              "batch_se": 0.015309582201133829
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.7011474801334574,
+              "batch_se": 0.005565586051161427
+            },
+            "other_SW": {
+              "mean": 0.00010416700425799674,
+              "batch_se": 0.00010416700425799674
+            },
+            "IR": {
+              "mean": 0.2602098376544041,
+              "batch_se": 0.00791256261416492
+            },
+            "incident": {
+              "mean": 0.9614614847921197,
+              "batch_se": 0.009846917394817689
+            },
+            "absorbed_proxy": {
+              "mean": 1.072979986644007,
+              "batch_se": 0.012782071183283724
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.10367030409987384,
+              "batch_se": 0.01790817471697265
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.7264600352213573,
+              "batch_se": 0.006171644276473652
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.245073074483601,
+              "batch_se": 0.004593489810476313
+            },
+            "incident": {
+              "mean": 0.9715331097049583,
+              "batch_se": 0.010078744726364091
+            },
+            "absorbed_proxy": {
+              "mean": 1.0765644273407873,
+              "batch_se": 0.011904216430796803
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.10452159042418467,
+              "batch_se": 0.015871580147419267
+            }
+          }
+        },
+        "5.2029": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7090626422583711,
+              "batch_se": 0.009144234810612146
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.13808070548493095,
+              "batch_se": 0.0029022228882941226
+            },
+            "incident": {
+              "mean": 0.8471433477433021,
+              "batch_se": 0.008565378372943173
+            },
+            "absorbed_proxy": {
+              "mean": 0.9063207929511297,
+              "batch_se": 0.008609829174292134
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.13327142119409088,
+              "batch_se": 0.013836795928765515
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.7023959747657216,
+              "batch_se": 0.005931232060647756
+            },
+            "other_SW": {
+              "mean": 0.00010416669561991743,
+              "batch_se": 0.00010416669561991743
+            },
+            "IR": {
+              "mean": 0.1466012329303826,
+              "batch_se": 0.0017630569015406573
+            },
+            "incident": {
+              "mean": 0.849101374391724,
+              "batch_se": 0.006200799052750638
+            },
+            "absorbed_proxy": {
+              "mean": 0.911930474219031,
+              "batch_se": 0.006444844928982848
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.12594134924307543,
+              "batch_se": 0.010061909536416112
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.7278126464359239,
+              "batch_se": 0.005976014305868812
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.13291710338329688,
+              "batch_se": 0.003682971399178327
+            },
+            "incident": {
+              "mean": 0.8607297498192208,
+              "batch_se": 0.006015521711029613
+            },
+            "absorbed_proxy": {
+              "mean": 0.9176942226977767,
+              "batch_se": 0.006685372038039231
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.11349243960591648,
+              "batch_se": 0.009862875106089929
+            }
+          }
+        },
+        "9.54": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7095833756298331,
+              "batch_se": 0.009225998948915199
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.13001883536829123,
+              "batch_se": 0.004368870144360791
+            },
+            "incident": {
+              "mean": 0.8396022109981244,
+              "batch_se": 0.007531145351998068
+            },
+            "absorbed_proxy": {
+              "mean": 0.8953245690131062,
+              "batch_se": 0.007498817761705325
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.1484140693053166,
+              "batch_se": 0.01198754433660423
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.702395875343119,
+              "batch_se": 0.005791597355729249
+            },
+            "other_SW": {
+              "mean": 0.00010416667527841664,
+              "batch_se": 0.00010416667527841664
+            },
+            "IR": {
+              "mean": 0.14527363255098208,
+              "batch_se": 0.004021961828881234
+            },
+            "incident": {
+              "mean": 0.8477736745693796,
+              "batch_se": 0.007633850536050051
+            },
+            "absorbed_proxy": {
+              "mean": 0.9100338028055147,
+              "batch_se": 0.008862852330335418
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.1286947765185224,
+              "batch_se": 0.013232963771436906
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.7275000435017807,
+              "batch_se": 0.005567942797260612
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.13451073457127288,
+              "batch_se": 0.004300299626434972
+            },
+            "incident": {
+              "mean": 0.8620107780730536,
+              "batch_se": 0.005403198200149106
+            },
+            "absorbed_proxy": {
+              "mean": 0.9196582357464563,
+              "batch_se": 0.006304119376840325
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.11069600937070014,
+              "batch_se": 0.008920844494114375
+            }
+          }
+        },
+        "19.19": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7096875104452969,
+              "batch_se": 0.009157107551635695
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.12945702926203922,
+              "batch_se": 0.0038984635015050055
+            },
+            "incident": {
+              "mean": 0.839144539707336,
+              "batch_se": 0.008732586044464839
+            },
+            "absorbed_proxy": {
+              "mean": 0.8946261236767815,
+              "batch_se": 0.009072384279126617
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.14961397042272748,
+              "batch_se": 0.014511118967078527
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.7020833437082215,
+              "batch_se": 0.005319643947235898
+            },
+            "other_SW": {
+              "mean": 0.00010416666879499275,
+              "batch_se": 0.00010416666879499274
+            },
+            "IR": {
+              "mean": 0.14196172168331897,
+              "batch_se": 0.0027432762365947193
+            },
+            "incident": {
+              "mean": 0.8441492320603354,
+              "batch_se": 0.007246686455175571
+            },
+            "absorbed_proxy": {
+              "mean": 0.904989969924615,
+              "batch_se": 0.008201645962193183
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.13593939580327136,
+              "batch_se": 0.012466667298999114
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.7277083440864123,
+              "batch_se": 0.00532372186804813
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.13164719323635027,
+              "batch_se": 0.003238717034155431
+            },
+            "incident": {
+              "mean": 0.8593555373227625,
+              "batch_se": 0.005682500993804242
+            },
+            "absorbed_proxy": {
+              "mean": 0.915775762995484,
+              "batch_se": 0.006356506491176176
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.116096703114107,
+              "batch_se": 0.009235131903698504
+            }
+          }
+        },
+        "30.07": {
+          "0.0": {
+            "disk": {
+              "mean": 0.7102083375901376,
+              "batch_se": 0.009284617276040854
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.1272202764500486,
+              "batch_se": 0.00431710436905562
+            },
+            "incident": {
+              "mean": 0.8374286140401863,
+              "batch_se": 0.01016015998387534
+            },
+            "absorbed_proxy": {
+              "mean": 0.8919515896616357,
+              "batch_se": 0.01104245498218156
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.15352796846355143,
+              "batch_se": 0.01739046340624663
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 0.7026041708962667,
+              "batch_se": 0.005306661146632692
+            },
+            "other_SW": {
+              "mean": 0.00010416666753347135,
+              "batch_se": 0.00010416666753347135
+            },
+            "IR": {
+              "mean": 0.14191008279445186,
+              "batch_se": 0.0024596383089578082
+            },
+            "incident": {
+              "mean": 0.8446184203582521,
+              "batch_se": 0.0064734220400448
+            },
+            "absorbed_proxy": {
+              "mean": 0.90543702727016,
+              "batch_se": 0.0071590423650293574
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.13510923519519497,
+              "batch_se": 0.010934793961428452
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 0.72791667104781,
+              "batch_se": 0.005307975455785605
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.13170150340067696,
+              "batch_se": 0.002616898752195567
+            },
+            "incident": {
+              "mean": 0.8596181744484869,
+              "batch_se": 0.0061261161239978745
+            },
+            "absorbed_proxy": {
+              "mean": 0.9160616759059199,
+              "batch_se": 0.0067624850728766304
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": -0.11575438609608624,
+              "batch_se": 0.009931220028802729
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "exterior_stowed_ecliptic",
+      "occupancy_scale": 1.7899710216935212,
+      "bands_AU": [
+        [
+          1.08,
+          1.32
+        ]
+      ],
+      "geometry_pairs": 1.2584810978622777e+20,
+      "packets": 1200000,
+      "independent_batches": 12,
+      "first_seed": 910,
+      "thermal_inward_share": 0.02,
+      "inclination_limit_deg": 30.0,
+      "gap_deg": 8.0,
+      "cap_tilt_deg": 7.25,
+      "photospheric_first_PV": {
+        "mean": 0.101565,
+        "batch_se": 0.0002826725806985664
+      },
+      "any_first": {
+        "mean": 0.12213833333333335,
+        "batch_se": 0.00026076470682059763
+      },
+      "escape_fraction": 1.0,
+      "net_radial_all_observers": 1.0,
+      "observer_by_radius_and_sine_latitude": {
+        "0.3871": {
+          "0.0": {
+            "disk": {
+              "mean": 1.2094604392198123,
+              "batch_se": 0.006972759784142866
+            },
+            "other_SW": {
+              "mean": 0.0005416848069498174,
+              "batch_se": 0.000217240505163961
+            },
+            "IR": {
+              "mean": 0.03705118380994062,
+              "batch_se": 0.004004760834451212
+            },
+            "incident": {
+              "mean": 1.2470533078367028,
+              "batch_se": 0.00863714643981241
+            },
+            "absorbed_proxy": {
+              "mean": 1.2629323866123918,
+              "batch_se": 0.009763583325304833
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21706192215386952,
+              "batch_se": 0.007073094197847809
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1737510403724778,
+              "batch_se": 0.007045125761473383
+            },
+            "other_SW": {
+              "mean": 0.018836355845790267,
+              "batch_se": 0.0009199148835048329
+            },
+            "IR": {
+              "mean": 0.02986153135345192,
+              "batch_se": 0.0036214960490534537
+            },
+            "incident": {
+              "mean": 1.22244892757172,
+              "batch_se": 0.005643596247552556
+            },
+            "absorbed_proxy": {
+              "mean": 1.2352467267231995,
+              "batch_se": 0.005615222992951162
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20029139184023026,
+              "batch_se": 0.004073748664371493
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.233461264017183,
+              "batch_se": 0.007120379979486344
+            },
+            "other_SW": {
+              "mean": 0.02416903258279704,
+              "batch_se": 0.0007027155771948423
+            },
+            "IR": {
+              "mean": 0.03671135195512836,
+              "batch_se": 0.0017882508025686664
+            },
+            "incident": {
+              "mean": 1.2943416485551082,
+              "batch_se": 0.006470170379485109
+            },
+            "absorbed_proxy": {
+              "mean": 1.3100750851073062,
+              "batch_se": 0.006516583059544649
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2511661764652507,
+              "batch_se": 0.004046453590382029
+            }
+          }
+        },
+        "0.7233": {
+          "0.0": {
+            "disk": {
+              "mean": 1.210012527710865,
+              "batch_se": 0.0064373957706825025
+            },
+            "other_SW": {
+              "mean": 0.0005000043903251103,
+              "batch_se": 0.00021320246928994863
+            },
+            "IR": {
+              "mean": 0.05153629769603541,
+              "batch_se": 0.001624981997130452
+            },
+            "incident": {
+              "mean": 1.2620488297972259,
+              "batch_se": 0.006836159178755714
+            },
+            "absorbed_proxy": {
+              "mean": 1.2841358145240982,
+              "batch_se": 0.007093164224831981
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.23456820138265685,
+              "batch_se": 0.004698178092860684
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1718455235761305,
+              "batch_se": 0.00723224107004135
+            },
+            "other_SW": {
+              "mean": 0.014917326766742166,
+              "batch_se": 0.0006652629986109093
+            },
+            "IR": {
+              "mean": 0.04754549489380241,
+              "batch_se": 0.0017500502061096406
+            },
+            "incident": {
+              "mean": 1.234308345236675,
+              "batch_se": 0.007788216031061945
+            },
+            "absorbed_proxy": {
+              "mean": 1.2546849859054474,
+              "batch_se": 0.008159117731763607
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21698933611428953,
+              "batch_se": 0.005614981483211007
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2087625119066316,
+              "batch_se": 0.007279021447400147
+            },
+            "other_SW": {
+              "mean": 0.001250012274240364,
+              "batch_se": 0.00019943307480638678
+            },
+            "IR": {
+              "mean": 0.04757142204998258,
+              "batch_se": 0.002145369143722864
+            },
+            "incident": {
+              "mean": 1.2575839462308545,
+              "batch_se": 0.00790441028154095
+            },
+            "absorbed_proxy": {
+              "mean": 1.27797169853799,
+              "batch_se": 0.008329327777963415
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.22962723285311493,
+              "batch_se": 0.005662483916917512
+            }
+          }
+        },
+        "1.0": {
+          "0.0": {
+            "disk": {
+              "mean": 1.2085065488370057,
+              "batch_se": 0.006651809645986565
+            },
+            "other_SW": {
+              "mean": 0.0005000022968343554,
+              "batch_se": 0.00021320163341783874
+            },
+            "IR": {
+              "mean": 0.03940731651757448,
+              "batch_se": 0.0015204234480311399
+            },
+            "incident": {
+              "mean": 1.2484138676514145,
+              "batch_se": 0.007124717542795432
+            },
+            "absorbed_proxy": {
+              "mean": 1.265302717587518,
+              "batch_se": 0.007395039172363084
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21924904870646725,
+              "batch_se": 0.004981567282684762
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1722147162556007,
+              "batch_se": 0.007211257449315254
+            },
+            "other_SW": {
+              "mean": 0.013625311916353099,
+              "batch_se": 0.0006096712272226759
+            },
+            "IR": {
+              "mean": 0.0420484558036894,
+              "batch_se": 0.002087986982176773
+            },
+            "incident": {
+              "mean": 1.227888483975643,
+              "batch_se": 0.006225459742604076
+            },
+            "absorbed_proxy": {
+              "mean": 1.2459092507486529,
+              "batch_se": 0.006031081743706518
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.2095561376026098,
+              "batch_se": 0.003962736225148459
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.210423228682843,
+              "batch_se": 0.006672245843634302
+            },
+            "other_SW": {
+              "mean": 0.00112500560446424,
+              "batch_se": 0.00016428301665669058
+            },
+            "IR": {
+              "mean": 0.037904585100616395,
+              "batch_se": 0.0017442153125123562
+            },
+            "incident": {
+              "mean": 1.2494528193879233,
+              "batch_se": 0.007851643668061285
+            },
+            "absorbed_proxy": {
+              "mean": 1.2656976415739016,
+              "batch_se": 0.00842039545061792
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21917062434742862,
+              "batch_se": 0.005789101484750889
+            }
+          }
+        },
+        "1.5237": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1861694355535863,
+              "batch_se": 0.007318351154832694
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.23247930300432829,
+              "batch_se": 0.004534817983439712
+            },
+            "incident": {
+              "mean": 1.4186487385579145,
+              "batch_se": 0.0067919867592224166
+            },
+            "absorbed_proxy": {
+              "mean": 1.5182827255597695,
+              "batch_se": 0.0074524199299113554
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.4368604769535129,
+              "batch_se": 0.005039326868002198
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.0973775696810049,
+              "batch_se": 0.006974297186476671
+            },
+            "other_SW": {
+              "mean": 0.009583434745398826,
+              "batch_se": 0.0005216339866766462
+            },
+            "IR": {
+              "mean": 0.307302672016279,
+              "batch_se": 0.003148724482818835
+            },
+            "incident": {
+              "mean": 1.4142636764426826,
+              "batch_se": 0.007392652828766865
+            },
+            "absorbed_proxy": {
+              "mean": 1.545964821592517,
+              "batch_se": 0.008038344002560253
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.497310917322998,
+              "batch_se": 0.004893248943118089
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.1371276561407957,
+              "batch_se": 0.005891432416171799
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.2164289924567514,
+              "batch_se": 0.003210860782696996
+            },
+            "incident": {
+              "mean": 1.3535566485975472,
+              "batch_se": 0.007369111413663832
+            },
+            "absorbed_proxy": {
+              "mean": 1.446311931079012,
+              "batch_se": 0.008307442601967759
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3922501189889285,
+              "batch_se": 0.005755241934716412
+            }
+          }
+        },
+        "5.2029": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1861252374172628,
+              "batch_se": 0.0076517799458409395
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.185950256178168,
+              "batch_se": 0.0030642655029883867
+            },
+            "incident": {
+              "mean": 1.3720754935954307,
+              "batch_se": 0.0074482685657941815
+            },
+            "absorbed_proxy": {
+              "mean": 1.4517684605289312,
+              "batch_se": 0.007740058209224412
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.38066522056447555,
+              "batch_se": 0.004646888088626153
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1010002209592018,
+              "batch_se": 0.007516649467133465
+            },
+            "other_SW": {
+              "mean": 0.009041674888925202,
+              "batch_se": 0.0004979444986381994
+            },
+            "IR": {
+              "mean": 0.18550878069295795,
+              "batch_se": 0.0027520951384883267
+            },
+            "incident": {
+              "mean": 1.295550676541085,
+              "batch_se": 0.008177282399867225
+            },
+            "absorbed_proxy": {
+              "mean": 1.3750544396952096,
+              "batch_se": 0.008763933328317246
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3402941411334431,
+              "batch_se": 0.005808435682330382
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.1356668942739183,
+              "batch_se": 0.005730479683511143
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.1754908142041313,
+              "batch_se": 0.0033625072323962353
+            },
+            "incident": {
+              "mean": 1.3111577084780495,
+              "batch_se": 0.006201109436178596
+            },
+            "absorbed_proxy": {
+              "mean": 1.386368057422677,
+              "batch_se": 0.00691250032724526
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3400561939054309,
+              "batch_se": 0.005064737778825694
+            }
+          }
+        },
+        "9.54": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1851250705741123,
+              "batch_se": 0.007564902656249791
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.17591578840110736,
+              "batch_se": 0.0028606079869394315
+            },
+            "incident": {
+              "mean": 1.3610408589752196,
+              "batch_se": 0.007532754283864166
+            },
+            "absorbed_proxy": {
+              "mean": 1.4364333397185514,
+              "batch_se": 0.007845025256595162
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.368027308849884,
+              "batch_se": 0.004722673555891007
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1008750657201054,
+              "batch_se": 0.0077298434420209885
+            },
+            "other_SW": {
+              "mean": 0.00887500239599564,
+              "batch_se": 0.00048510010647115245
+            },
+            "IR": {
+              "mean": 0.17468676958334137,
+              "batch_se": 0.002513368152334962
+            },
+            "incident": {
+              "mean": 1.2844368376994424,
+              "batch_se": 0.008441229182869969
+            },
+            "absorbed_proxy": {
+              "mean": 1.3593025960923029,
+              "batch_se": 0.00899167591782948
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3259877956613042,
+              "batch_se": 0.00600946402144598
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.135375067698577,
+              "batch_se": 0.005674613185135944
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.16813503088712803,
+              "batch_se": 0.0027813781644811853
+            },
+            "incident": {
+              "mean": 1.3035100985857053,
+              "batch_se": 0.006314905013568706
+            },
+            "absorbed_proxy": {
+              "mean": 1.375567968965903,
+              "batch_se": 0.006921303665574924
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3305996010990151,
+              "batch_se": 0.004893388204883441
+            }
+          }
+        },
+        "19.19": {
+          "0.0": {
+            "disk": {
+              "mean": 1.185083350779035,
+              "batch_se": 0.007574587128664183
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.17066944841907938,
+              "batch_se": 0.003451926179046347
+            },
+            "incident": {
+              "mean": 1.3557527991981144,
+              "batch_se": 0.00697971957044525
+            },
+            "absorbed_proxy": {
+              "mean": 1.428896848520577,
+              "batch_se": 0.0072319670547200815
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3617422099935374,
+              "batch_se": 0.0045469830387102565
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1008750162430503,
+              "batch_se": 0.007798874582151506
+            },
+            "other_SW": {
+              "mean": 0.008791667247918942,
+              "batch_se": 0.00048639966299318405
+            },
+            "IR": {
+              "mean": 0.1680375436599211,
+              "batch_se": 0.002493684044610483
+            },
+            "incident": {
+              "mean": 1.2777042271508903,
+              "batch_se": 0.00878308014755603
+            },
+            "absorbed_proxy": {
+              "mean": 1.3497203172908565,
+              "batch_se": 0.009424883419950916
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.31723650106749796,
+              "batch_se": 0.006364086963590524
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.135208350057028,
+              "batch_se": 0.005650307903286638
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.16358704575755506,
+              "batch_se": 0.0030890318989208335
+            },
+            "incident": {
+              "mean": 1.2987953958145833,
+              "batch_se": 0.006888127809621163
+            },
+            "absorbed_proxy": {
+              "mean": 1.368904129710678,
+              "batch_se": 0.007742091824661543
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.324743347910913,
+              "batch_se": 0.005564514917236383
+            }
+          }
+        },
+        "30.07": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1851250071041506,
+              "batch_se": 0.007629221425581417
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.17155197624007246,
+              "batch_se": 0.003104551110415529
+            },
+            "incident": {
+              "mean": 1.3566769833442234,
+              "batch_se": 0.006934648737825608
+            },
+            "absorbed_proxy": {
+              "mean": 1.4301992588756829,
+              "batch_se": 0.0070466324788913326
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.36282010674142806,
+              "batch_se": 0.004244603517596585
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1009166732813869,
+              "batch_se": 0.0076818443711195936
+            },
+            "other_SW": {
+              "mean": 0.008791666903393629,
+              "batch_se": 0.00048639964093624515
+            },
+            "IR": {
+              "mean": 0.16471442787943322,
+              "batch_se": 0.0023434849302643385
+            },
+            "incident": {
+              "mean": 1.2744227680642137,
+              "batch_se": 0.008359075148982095
+            },
+            "absorbed_proxy": {
+              "mean": 1.345014665726828,
+              "batch_se": 0.008872932480969362
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.3129912744911202,
+              "batch_se": 0.00595566891580017
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.1350416734771127,
+              "batch_se": 0.005760845644403782
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.16067654617765584,
+              "batch_se": 0.0029009278403989603
+            },
+            "incident": {
+              "mean": 1.2957182196547687,
+              "batch_se": 0.006528365169399906
+            },
+            "absorbed_proxy": {
+              "mean": 1.3645795965880498,
+              "batch_se": 0.007198208254520427
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.32100298252235676,
+              "batch_se": 0.005098824450468643
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "tilted_cap_only",
+      "occupancy_scale": 0,
+      "bands_AU": [],
+      "geometry_pairs": 0,
+      "packets": 480000,
+      "independent_batches": 8,
+      "first_seed": 1010,
+      "thermal_inward_share": 0.5,
+      "inclination_limit_deg": 12.0,
+      "gap_deg": 0.0,
+      "cap_tilt_deg": 7.25,
+      "photospheric_first_PV": {
+        "mean": 0.0,
+        "batch_se": 0.0
+      },
+      "any_first": {
+        "mean": 0.0,
+        "batch_se": 0.0
+      },
+      "escape_fraction": 1.0,
+      "net_radial_all_observers": 1.0,
+      "observer_by_radius_and_sine_latitude": {
+        "0.3871": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1953555159682687,
+              "batch_se": 0.00857691875892856
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.0265767466319618,
+              "batch_se": 0.0014013830174402987
+            },
+            "incident": {
+              "mean": 1.2219322626002302,
+              "batch_se": 0.009085064454778
+            },
+            "absorbed_proxy": {
+              "mean": 1.233322296871071,
+              "batch_se": 0.009358799981756333
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19487246663866648,
+              "batch_se": 0.006533038800808389
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1558749625446925,
+              "batch_se": 0.012993820509550565
+            },
+            "other_SW": {
+              "mean": 0.01958651925572958,
+              "batch_se": 0.0007218287043163116
+            },
+            "IR": {
+              "mean": 0.02320907711770735,
+              "batch_se": 0.0036795721382113207
+            },
+            "incident": {
+              "mean": 1.1986705589181295,
+              "batch_se": 0.014984809771954712
+            },
+            "absorbed_proxy": {
+              "mean": 1.2086173062542898,
+              "batch_se": 0.015912559923883247
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.17961901798634222,
+              "batch_se": 0.011918934698665382
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2178564826404918,
+              "batch_se": 0.0072906083342052395
+            },
+            "other_SW": {
+              "mean": 0.021251777936326426,
+              "batch_se": 0.0009448893113944727
+            },
+            "IR": {
+              "mean": 0.03869952256659465,
+              "batch_se": 0.0027969273581415605
+            },
+            "incident": {
+              "mean": 1.277807783143413,
+              "batch_se": 0.009432007298033755
+            },
+            "absorbed_proxy": {
+              "mean": 1.2943932928148105,
+              "batch_se": 0.010241851715635847
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.24146153093064904,
+              "batch_se": 0.006975105161948351
+            }
+          }
+        },
+        "0.7233": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1963665214540855,
+              "batch_se": 0.00766837150266352
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.04180018319218096,
+              "batch_se": 0.002753545204314921
+            },
+            "incident": {
+              "mean": 1.2381667046462663,
+              "batch_se": 0.008445134558606928
+            },
+            "absorbed_proxy": {
+              "mean": 1.2560810688714867,
+              "batch_se": 0.009018121013524972
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21380304173786788,
+              "batch_se": 0.006369879671761158
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.150011835925027,
+              "batch_se": 0.011971103828953632
+            },
+            "other_SW": {
+              "mean": 0.015417412785050925,
+              "batch_se": 0.0009047298447771343
+            },
+            "IR": {
+              "mean": 0.041682247163076086,
+              "batch_se": 0.003116027125667016
+            },
+            "incident": {
+              "mean": 1.207111495873154,
+              "batch_se": 0.01388322473105172
+            },
+            "absorbed_proxy": {
+              "mean": 1.224975316085901,
+              "batch_se": 0.014705473472103459
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.194881656593321,
+              "batch_se": 0.01089256759113847
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.202304109084642,
+              "batch_se": 0.007526105572787268
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.04197121787158142,
+              "batch_se": 0.0019760332792277454
+            },
+            "incident": {
+              "mean": 1.2442753269562234,
+              "batch_se": 0.008929141817332729
+            },
+            "absorbed_proxy": {
+              "mean": 1.2622629917583297,
+              "batch_se": 0.009592433040570617
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.21785271243911963,
+              "batch_se": 0.006654481061115787
+            }
+          }
+        },
+        "1.0": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1955272827471364,
+              "batch_se": 0.006996934975534749
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.03074195105428646,
+              "batch_se": 0.0017547368791352206
+            },
+            "incident": {
+              "mean": 1.2262692338014227,
+              "batch_se": 0.006820968484678798
+            },
+            "absorbed_proxy": {
+              "mean": 1.2394443556818313,
+              "batch_se": 0.006882492933774795
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20010906870016815,
+              "batch_se": 0.004714442828676721
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.148964516781401,
+              "batch_se": 0.01220468253457462
+            },
+            "other_SW": {
+              "mean": 0.014687865161949198,
+              "batch_se": 0.0010557383978122513
+            },
+            "IR": {
+              "mean": 0.0335688011950704,
+              "batch_se": 0.0014264662931010137
+            },
+            "incident": {
+              "mean": 1.1972211831384207,
+              "batch_se": 0.012282812986880038
+            },
+            "absorbed_proxy": {
+              "mean": 1.2116078122220222,
+              "batch_se": 0.012278120426338286
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.1835344361709043,
+              "batch_se": 0.00878114011377789
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2029231746558167,
+              "batch_se": 0.009033184224260032
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.03027044989835272,
+              "batch_se": 0.0022110277972316418
+            },
+            "incident": {
+              "mean": 1.2331936245541693,
+              "batch_se": 0.007770621913301042
+            },
+            "absorbed_proxy": {
+              "mean": 1.2461666745106061,
+              "batch_se": 0.007367706840305168
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.204415387024811,
+              "batch_se": 0.004741764276943489
+            }
+          }
+        },
+        "1.5237": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1957319445296224,
+              "batch_se": 0.007487497485599088
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02597055094347494,
+              "batch_se": 0.0015318711115308618
+            },
+            "incident": {
+              "mean": 1.2217024954730973,
+              "batch_se": 0.007835704727505503
+            },
+            "absorbed_proxy": {
+              "mean": 1.2328327315917296,
+              "batch_se": 0.0080698009520783
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19448697117486233,
+              "batch_se": 0.0056041451771113695
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1497943313645431,
+              "batch_se": 0.012336016636220517
+            },
+            "other_SW": {
+              "mean": 0.012916805074249119,
+              "batch_se": 0.0011246819649171388
+            },
+            "IR": {
+              "mean": 0.03118969262199924,
+              "batch_se": 0.0012688006999414506
+            },
+            "incident": {
+              "mean": 1.1939008290607915,
+              "batch_se": 0.01279139995430517
+            },
+            "absorbed_proxy": {
+              "mean": 1.2072678401845054,
+              "batch_se": 0.012849059330866795
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.17957681740714415,
+              "batch_se": 0.009332848480096466
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.2000027981609314,
+              "batch_se": 0.008958705212308838
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.031380201769203545,
+              "batch_se": 0.0014460550798158596
+            },
+            "incident": {
+              "mean": 1.231382999930135,
+              "batch_se": 0.008937115642160248
+            },
+            "absorbed_proxy": {
+              "mean": 1.244831657831222,
+              "batch_se": 0.008999261192133732
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20372236076712802,
+              "batch_se": 0.0060663191123683895
+            }
+          }
+        },
+        "5.2029": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1998960726125845,
+              "batch_se": 0.008973117133638816
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02490996780500481,
+              "batch_se": 0.0020805349866569547
+            },
+            "incident": {
+              "mean": 1.2248060404175893,
+              "batch_se": 0.010503997867277032
+            },
+            "absorbed_proxy": {
+              "mean": 1.2354817409054486,
+              "batch_se": 0.011214407010854733
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.1958447631935954,
+              "batch_se": 0.00799998728126209
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1502085619160676,
+              "batch_se": 0.012343015545317347
+            },
+            "other_SW": {
+              "mean": 0.010729175862109286,
+              "batch_se": 0.0013678351352967792
+            },
+            "IR": {
+              "mean": 0.028780130511402914,
+              "batch_se": 0.0017765499357170385
+            },
+            "incident": {
+              "mean": 1.1897178682895797,
+              "batch_se": 0.01218756689412158
+            },
+            "absorbed_proxy": {
+              "mean": 1.2020522099373239,
+              "batch_se": 0.011981018836275545
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.17504983910906352,
+              "batch_se": 0.008696943868332967
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.1927085718372752,
+              "batch_se": 0.010610987488215427
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.025120508036488094,
+              "batch_se": 0.0017092954014532784
+            },
+            "incident": {
+              "mean": 1.2178290798737632,
+              "batch_se": 0.011617386428617291
+            },
+            "absorbed_proxy": {
+              "mean": 1.228595011889401,
+              "batch_se": 0.012097101422371493
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19114209068545268,
+              "batch_se": 0.008482050839118353
+            }
+          }
+        },
+        "9.54": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1989584044693746,
+              "batch_se": 0.00931129195248282
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.028374661042926123,
+              "batch_se": 0.0009462119743412523
+            },
+            "incident": {
+              "mean": 1.2273330655123007,
+              "batch_se": 0.009063745743026866
+            },
+            "absorbed_proxy": {
+              "mean": 1.2394936345306977,
+              "batch_se": 0.008986112052627422
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19942813248436922,
+              "batch_se": 0.006043865627744039
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.150520901294469,
+              "batch_se": 0.012684099206293927
+            },
+            "other_SW": {
+              "mean": 0.010625002721510655,
+              "batch_se": 0.001305798608811771
+            },
+            "IR": {
+              "mean": 0.02451347223093194,
+              "batch_se": 0.001683538097303105
+            },
+            "incident": {
+              "mean": 1.1856593762469116,
+              "batch_se": 0.012796554398864908
+            },
+            "absorbed_proxy": {
+              "mean": 1.1961651500601682,
+              "batch_se": 0.0127214898849572
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.16980799899352322,
+              "batch_se": 0.009212113295256398
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.1911459042036887,
+              "batch_se": 0.011430364312801271
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.028061331833029543,
+              "batch_se": 0.00241198915122099
+            },
+            "incident": {
+              "mean": 1.2192072360367183,
+              "batch_se": 0.013027172494054795
+            },
+            "absorbed_proxy": {
+              "mean": 1.2312335211080165,
+              "batch_se": 0.01378428458794223
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19348740077612292,
+              "batch_se": 0.009776464888105274
+            }
+          }
+        },
+        "19.19": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1980208508933476,
+              "batch_se": 0.009375248137911843
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.029281114960678284,
+              "batch_se": 0.00202000124665691
+            },
+            "incident": {
+              "mean": 1.2273019658540258,
+              "batch_se": 0.008940317028327923
+            },
+            "absorbed_proxy": {
+              "mean": 1.239851015122888,
+              "batch_se": 0.008888952235252899
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19990039074539653,
+              "batch_se": 0.006027013780156234
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1514583501434963,
+              "batch_se": 0.012577882623497186
+            },
+            "other_SW": {
+              "mean": 0.010625000672599706,
+              "batch_se": 0.0013057983551901685
+            },
+            "IR": {
+              "mean": 0.02823877823191461,
+              "batch_se": 0.0027756693954970376
+            },
+            "incident": {
+              "mean": 1.1903221290480106,
+              "batch_se": 0.012346134897963747
+            },
+            "absorbed_proxy": {
+              "mean": 1.2024244625759741,
+              "batch_se": 0.012233105123806277
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.17516623108737997,
+              "batch_se": 0.008862441204392736
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.1902083508196486,
+              "batch_se": 0.01166002167134826
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.026050769000099762,
+              "batch_se": 0.0024844107984568226
+            },
+            "incident": {
+              "mean": 1.2162591198197488,
+              "batch_se": 0.013252584472097706
+            },
+            "absorbed_proxy": {
+              "mean": 1.2274237351055057,
+              "batch_se": 0.01401475924703702
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.1904112525392874,
+              "batch_se": 0.010023537311853018
+            }
+          }
+        },
+        "30.07": {
+          "0.0": {
+            "disk": {
+              "mean": 1.1980208404842814,
+              "batch_se": 0.009688780049431982
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.03000416628046386,
+              "batch_se": 0.002260583389837905
+            },
+            "incident": {
+              "mean": 1.2280250067647454,
+              "batch_se": 0.00931025597567773
+            },
+            "absorbed_proxy": {
+              "mean": 1.2408839351706584,
+              "batch_se": 0.009312758557304351
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.20074029545005767,
+              "batch_se": 0.006348915659559052
+            }
+          },
+          "-0.125": {
+            "disk": {
+              "mean": 1.1509375068455574,
+              "batch_se": 0.012362776150645679
+            },
+            "other_SW": {
+              "mean": 0.010729166942289408,
+              "batch_se": 0.0013123110559522717
+            },
+            "IR": {
+              "mean": 0.027295416523811372,
+              "batch_se": 0.002610736303122387
+            },
+            "incident": {
+              "mean": 1.1889620903116582,
+              "batch_se": 0.011788995116617882
+            },
+            "absorbed_proxy": {
+              "mean": 1.20066012596472,
+              "batch_se": 0.011501148276632008
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.17376375308037154,
+              "batch_se": 0.008252268425915511
+            }
+          },
+          "0.125": {
+            "disk": {
+              "mean": 1.1898958404537958,
+              "batch_se": 0.0117095698905882
+            },
+            "other_SW": {
+              "mean": 0.0,
+              "batch_se": 0.0
+            },
+            "IR": {
+              "mean": 0.02594128075660059,
+              "batch_se": 0.0016921842635276238
+            },
+            "incident": {
+              "mean": 1.2158371212103964,
+              "batch_se": 0.011878361223057115
+            },
+            "absorbed_proxy": {
+              "mean": 1.2269548129632253,
+              "batch_se": 0.01202310075302986
+            },
+            "disk_shade_fraction_to_proxy_one": {
+              "mean": 0.19017653791671343,
+              "batch_se": 0.008347872429190994
+            }
+          }
+        }
+      }
+    }
+  ]
+}

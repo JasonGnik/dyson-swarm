@@ -1,0 +1,2573 @@
+{
+  "source_sha256": {
+    "swarm/moon/out/industrial.json": "12288211de64dd040bba47883fd7b479de07645ede0ee85e7e52a5876dcf238c",
+    "swarm/moon/out/parts.json": "7c752468e2aec7d64804b64329fe456e8649a0e2929366c6de67ae2eddaec01c",
+    "swarm/moon/notes/cad_spec.md": "deb26b5ea5cd1d7a408d6c13778f4f0bb82ad6785dc61dccfa94e79592353566",
+    "swarm/moon/params.yaml": "10b0689e3256839074cc1baccdd12c94283b276a5497bcc00b56acf7e61f9284",
+    "swarm/moon/out/field.json": "660daf064947df65670e6cf5952dbc22d6635766f006794062727b7ee3f4d5d4",
+    "swarm/massdriver/notes/cad_spec.md": "54af01a5ecec6de8b274a30cdf4e6fe4b78c5b14651266bc4d2290460cb36902",
+    "swarm/moon/cad/layout.py": "77e9917655b3d6cb5f66201b817082cdb8f285d2c8a1aa9b3c6c8f24605aa48d",
+    "swarm/moon/cad/reference.py": "e40cc66a3ccabb0af100249c8d3e8b3a8322f460f4bfc09ec11227c5253e0ec4",
+    "swarm/moon/cad/detail.py": "fca9ad869feb99deac83f1e9816eb3cdf14b337ff834aff5c0ef2d5e65c61ed5",
+    "swarm/moon/cad/geometry.py": "b6d9860fffa0e76bfd420875cb61a5c55d722dae54b31c1417b2cf1e44a5d9e9",
+    "swarm/moon/cad/source.py": "4d4c1508f45e244db9cef492df1ff69f92f000a3aadd7ae19552cdaa4e9a70fd",
+    "swarm/moon/cad/step_instances.py": "59bb70a2ed41e2de3a0d99710f71cd94111e627c80aa03f2b5f115a2a9972eda",
+    "swarm/moon/cad/reopen.py": "dc6c120e4446e14b4780955bb6ac57b1af7549fb42fbc2da09e0d80326aac5c0"
+  },
+  "units": {
+    "STEP": "mm Z-up",
+    "STL": "mm Z-up, assembly shells",
+    "GLB": "m Y-up"
+  },
+  "boundary": "Ten industrial campuses plus the single separately located pilot. Detail assemblies are subsets and service poses.",
+  "carbon_train": "One retort and its shared gas-skid inspection pose. The transfer spool is an unsized gas-skid subcomponent. Four retorts are allocated per skid.",
+  "visiting_vehicle": "External interface proxy, unbudgeted. Native work circle is civil context.",
+  "transport": "No assigned launcher or alignment. Freight yard includes only the 30 stillages and two benches; plate hauler is redeployed.",
+  "results": {
+    "cap": {
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "mass_kg": 7.886025538101512e+19,
+      "segments": 4.077053871109868e+16,
+      "force_component_sum_N": 3.865261437611793e+17,
+      "tip_excursion_m": 2.1788935686914543,
+      "direct": 1.19445480767543,
+      "IR": 0.03210460992409873,
+      "blocking": 0.1896760062780808,
+      "net": 1.0
+    },
+    "accounting": {
+      "pilot_kg": 26377.0,
+      "campus_kg": 880100.0,
+      "district_plus_pilot_kg": 8827377.0,
+      "gross_feed_kg_h": 400,
+      "makeup_kg_h": 3.4838079694591038,
+      "material_residual_kg_h": 0.0,
+      "total_process_kW": 1226.7132175338882,
+      "process_heat_residual_kW": -1.1368683772161603e-13,
+      "bus_residual_kWh": 3.2782554626464844e-07,
+      "end_internal_kWh": 7425.600000000135,
+      "warm_cold_7_of_8_kW": [
+        1484.7385371342566,
+        325.5302385602841
+      ],
+      "peak_warm_cold_kW": [
+        1200.0,
+        268.2067904846417
+      ],
+      "campus_pv_kW": 4083.499396225727,
+      "usable_O2_kg": 396.17626805889444
+    },
+    "process": {
+      "cartridge_envelope_xyz_m": [
+        0.56,
+        0.55,
+        0.641
+      ],
+      "gross_liquid_kg": 32.84145,
+      "net_liquid_kg": 32.0191542,
+      "old_start_kg": 7392,
+      "net_start_kg": 7172.290540800001,
+      "old_charge_start_kWh": 5888.235294117647,
+      "net_charge_start_kWh": 5713.221631764706,
+      "nominal_A": 213.55775227408967,
+      "nominal_V": 5.2279493575902904,
+      "amps_per_cm2": 0.4271155045481793
+    },
+    "layout": {
+      "old_cell_side_gap_m": 0.54,
+      "cell_group_xy_side_clear_m": [
+        2.1500000000000057,
+        3.210000000000008
+      ],
+      "battery_xy_clear_m": [
+        1.2924999999999973,
+        1.3400000000000005
+      ],
+      "sector_shadow_fraction_old_new": {
+        "0": [
+          0.4205519399910856,
+          0.0
+        ],
+        "5": [
+          0.32465432311402975,
+          0.0
+        ],
+        "15": [
+          0.12671677712931423,
+          0.0
+        ],
+        "22": [
+          0.08301768204901469,
+          0.0
+        ],
+        "35": [
+          0.31578730060187143,
+          0.0
+        ]
+      },
+      "campus_shadow_fraction_old_new": {
+        "0.5": {
+          "0": [
+            0.5756761759820412,
+            0.17782385092937647
+          ],
+          "5": [
+            0.42503118942137097,
+            0.27652329540652865
+          ],
+          "15": [
+            0.20480952349595144,
+            0.24489147078709422
+          ],
+          "22": [
+            0.1551698727354127,
+            0.22867447082430797
+          ],
+          "35": [
+            0.3777657775701124,
+            0.13739807251027436
+          ]
+        },
+        "1.0": {
+          "0": [
+            0.5013410303613473,
+            0.055629091004953723
+          ],
+          "5": [
+            0.3755807560590371,
+            0.18456862618431846
+          ],
+          "15": [
+            0.15504210828889106,
+            0.14709738664052277
+          ],
+          "22": [
+            0.10575308898897491,
+            0.12429882683347725
+          ],
+          "35": [
+            0.3562203855893484,
+            0.07121944956738976
+          ]
+        },
+        "2.1": {
+          "0": [
+            0.42055193999108625,
+            0.0
+          ],
+          "5": [
+            0.32465432311402836,
+            0.039652373552457966
+          ],
+          "15": [
+            0.12671677712931662,
+            0.020478680021828708
+          ],
+          "22": [
+            0.08301768204901164,
+            0.005614893285104961
+          ],
+          "35": [
+            0.31578730060186844,
+            0.007008664854817974
+          ]
+        }
+      },
+      "minimum_mast_center_spacing_m": 10.199999999999932,
+      "swept_radius_upper_m": 3.46547594742265,
+      "apron_m2": 320.0,
+      "apron_kg": 48000.0,
+      "grade_work_t": 839.7477163045517
+    }
+  },
+  "exports": {
+    "campus": {
+      "placements": {
+        "Digger": 5,
+        "Hauler": 5,
+        "Sorter": 3,
+        "Silo": 6,
+        "Cartridge": 224,
+        "Rectifier": 28,
+        "Metal tap": 4,
+        "Retort": 8,
+        "Gas recycle": 2,
+        "FFC pot": 2,
+        "Salt wash": 1,
+        "Leach filter": 2,
+        "Roaster": 2,
+        "Al pot": 2,
+        "Si feed": 1,
+        "Si columns": 1,
+        "Si bell": 2,
+        "Melter": 2,
+        "Deposition chamber": 4,
+        "Fab line": 1,
+        "Clean hall": 1,
+        "Machine cell": 3,
+        "Proof lab": 1,
+        "Gas plant": 2,
+        "Oxygen sphere": 8,
+        "Tracker wing": 800,
+        "Tracker mast": 800,
+        "Feeder station": 40,
+        "Battery": 78,
+        "Dark bus": 4,
+        "Warm radiator": 300,
+        "Cold radiator": 220,
+        "Loop pump": 8,
+        "Thermal branch": 40,
+        "Service rover": 5,
+        "Gantry": 3,
+        "Apron tile": 1280,
+        "Pad beacon": 4,
+        "Service hall": 4,
+        "Footing": 240,
+        "Bay paver": 1200,
+        "Packing bench": 2,
+        "Stillage": 30,
+        "Comms": 5,
+        "Reagent locker": 12,
+        "Tools locker": 20,
+        "Trunk end": 6,
+        "Converter": 4
+      },
+      "step_solids": 68095,
+      "stl_triangles": 10808858,
+      "glb_meshes": 281,
+      "glb_instances": 20593,
+      "bounds_m_Y_up": [
+        [
+          -1028.45,
+          -0.24999999999999512,
+          -555.413
+        ],
+        [
+          1028.45,
+          7.500000000000034,
+          555.413
+        ]
+      ]
+    },
+    "district": {
+      "placements": {
+        "Twenty-wing solar sector": 400,
+        "Ore reception": 10,
+        "Direct electrolysis west": 10,
+        "Direct electrolysis east": 10,
+        "Carbothermal and FFC": 10,
+        "Al refining": 10,
+        "Silicon": 10,
+        "Glass and tooling": 10,
+        "Batteries": 10,
+        "Oxygen buffer": 10,
+        "Freight yard": 10,
+        "Warm radiator court": 10,
+        "Cold radiator court": 10,
+        "Offload hardstand": 10
+      },
+      "step_solids": 16530,
+      "stl_triangles": 198360,
+      "glb_meshes": 16,
+      "glb_instances": 1330,
+      "bounds_m_Y_up": [
+        [
+          -1028.4499999999998,
+          -0.20000000000000603,
+          -2155.2
+        ],
+        [
+          9828.45,
+          7.5000000000001315,
+          555.365
+        ]
+      ]
+    },
+    "pilot": {
+      "placements": {
+        "P tracker": 20,
+        "P battery": 9,
+        "P digger": 1,
+        "P hauler": 1,
+        "P rover": 1,
+        "P ramp": 1,
+        "P gantry": 1,
+        "P relay": 1,
+        "P node": 3,
+        "P oxygen": 1,
+        "P warm": 4,
+        "P cold": 10,
+        "P stillage": 2,
+        "P scale": 1,
+        "P test furnace": 1,
+        "P screen": 1,
+        "P kiln": 1,
+        "P anneal": 1,
+        "P canopy": 1,
+        "P coupon bench": 1,
+        "P drawer": 1,
+        "P repair": 1,
+        "P feeder reel": 4,
+        "P fiber reel": 2,
+        "P liner": 12,
+        "P die": 2,
+        "P plinth": 8,
+        "P ballast": 4,
+        "P paver": 24,
+        "P shoe": 4,
+        "P converter": 2,
+        "P assay kit": 1,
+        "P starter": 1,
+        "P PSU": 2,
+        "P spare cartridge": 4,
+        "P locker": 4,
+        "P gas skid": 1,
+        "P loop": 2,
+        "P feed screw": 1,
+        "P tube branch": 4
+      },
+      "step_solids": 1705,
+      "stl_triangles": 402146,
+      "glb_meshes": 176,
+      "glb_instances": 560,
+      "bounds_m_Y_up": [
+        [
+          -67.54411580613935,
+          -2.575073242187523,
+          -24.827119910788813
+        ],
+        [
+          41.13154937594066,
+          8.785662109375002,
+          376.9019724819836
+        ]
+      ]
+    },
+    "cartridge": {
+      "placements": {
+        "Cartridge": 1
+      },
+      "step_solids": 85,
+      "stl_triangles": 8768,
+      "glb_meshes": 19,
+      "glb_instances": 19,
+      "bounds_m_Y_up": [
+        [
+          -0.28,
+          -1.683889348827611e-17,
+          -0.275
+        ],
+        [
+          0.28,
+          0.641,
+          0.2750000000000001
+        ]
+      ]
+    },
+    "carbon_train": {
+      "placements": {
+        "Retort": 1,
+        "Gas recycle": 1,
+        "Gas transfer spool": 1
+      },
+      "step_solids": 161,
+      "stl_triangles": 48158,
+      "glb_meshes": 26,
+      "glb_instances": 26,
+      "bounds_m_Y_up": [
+        [
+          -0.9,
+          -5.5109105961630896e-17,
+          -0.9
+        ],
+        [
+          5.35,
+          2.0874,
+          0.9000000000000001
+        ]
+      ]
+    },
+    "pv_sector": {
+      "placements": {
+        "Tracker wing": 20,
+        "Tracker mast": 20,
+        "Feeder station": 1
+      },
+      "step_solids": 676,
+      "stl_triangles": 120744,
+      "glb_meshes": 13,
+      "glb_instances": 165,
+      "bounds_m_Y_up": [
+        [
+          -58.44999999999993,
+          -2.7807442544839378e-15,
+          -45.413
+        ],
+        [
+          58.44999999999993,
+          7.500000000000003,
+          45.413
+        ]
+      ]
+    },
+    "landing": {
+      "placements": {
+        "Apron tile": 1280,
+        "Pad beacon": 4,
+        "Visiting vehicle interface": 1,
+        "Gantry": 1,
+        "Service rover": 1,
+        "Native work circle": 1
+      },
+      "step_solids": 1424,
+      "stl_triangles": 85836,
+      "glb_meshes": 22,
+      "glb_instances": 1319,
+      "bounds_m_Y_up": [
+        [
+          -30.0,
+          -0.16000000000000184,
+          -29.95600241553372
+        ],
+        [
+          30.0,
+          12.84,
+          29.95600241553372
+        ]
+      ]
+    },
+    "freight_yard": {
+      "placements": {
+        "Packing bench": 2,
+        "Stillage": 30
+      },
+      "step_solids": 1170,
+      "stl_triangles": 43768,
+      "glb_meshes": 18,
+      "glb_instances": 316,
+      "bounds_m_Y_up": [
+        [
+          -10.433999999999997,
+          -4.714890176717308e-16,
+          -2.617
+        ],
+        [
+          10.433999999999997,
+          2.0999999999999996,
+          7.6999999999999975
+        ]
+      ]
+    }
+  },
+  "campus_articles": {
+    "Digger": {
+      "system": "Mine",
+      "article": "Opposed-drum excavator",
+      "per_campus": 5,
+      "size_m": "3.2 x 2.1 x 1.6",
+      "materials": "Al chassis and Ti drums; steel teeth; sealed motors",
+      "kg_each": 1700.0,
+      "conditional_local_kg_each": 320.0,
+      "mass_kg_per_campus": 8500.0,
+      "local_allocation_kg_each": {
+        "Al": 160.0,
+        "Fe": 80.0,
+        "glass_ceramic": 80.0
+      },
+      "district_count": 50,
+      "subcomponent_counts_per_article": {
+        "Suspension rail": 2,
+        "Drive knuckle": 4,
+        "Avionics chassis": 1,
+        "Shoulder deck": 1,
+        "Dust-shielded battery lid": 2,
+        "Thermal fin": 16,
+        "Captive cover latch": 4,
+        "Lid stud": 8,
+        "Titanium wheel hoop": 8,
+        "Crossed wheel mesh": 288,
+        "Sealed wheel drive": 4,
+        "Compliant wheel spoke": 48,
+        "Wheel grouser": 48,
+        "Dust-sealed hub cap": 4,
+        "Sealed arm fork": 4,
+        "Lift actuator": 4,
+        "Arm pivot": 4,
+        "Inner drum core": 2,
+        "Drum end web": 4,
+        "Sealed gearbox cap": 4,
+        "Segmented scoop shell": 42,
+        "Bucket back web": 42,
+        "Scooping lip": 42,
+        "Replaceable serration": 42,
+        "Navigation mast": 1,
+        "Stereo camera enclosure": 1,
+        "Camera bezel": 2,
+        "Camera lens": 2,
+        "Protected cable loom": 6,
+        "Protected cable loom elbow": 4
+      }
+    },
+    "Hauler": {
+      "system": "Mine",
+      "article": "Covered transfer truck",
+      "per_campus": 5,
+      "size_m": "4.2 x 2.4 x 2.0",
+      "materials": "Al bin and bogies; battery, wheels and contamination lid",
+      "kg_each": 2400.0,
+      "conditional_local_kg_each": 540.0,
+      "mass_kg_per_campus": 12000.0,
+      "local_allocation_kg_each": {
+        "Al": 270.0,
+        "Fe": 135.0,
+        "glass_ceramic": 135.0
+      },
+      "district_count": 50,
+      "subcomponent_counts_per_article": {
+        "Traction chassis": 1,
+        "Tip body": 1,
+        "Dust cover": 1,
+        "Hauler wheel": 4,
+        "Motor hub": 4,
+        "Wear rail": 2,
+        "Tipping body rim": 2,
+        "Bin stiffener": 10,
+        "Hydraulic tipping ram": 2,
+        "Tipping pivot": 2,
+        "Traction inverter": 2,
+        "Inverter fin": 12,
+        "Cover rib": 4,
+        "Navigation head": 1,
+        "Navigation lens": 2,
+        "Geared wheel drive": 4,
+        "Chevron traction lug": 80
+      }
+    },
+    "Sorter": {
+      "system": "Mine",
+      "article": "Screen and magnetic/electrostatic sorter",
+      "per_campus": 3,
+      "size_m": "4 x 2 x 2.2",
+      "materials": "steel rolls; ceramic sieves; electrode rack",
+      "kg_each": 2600.0,
+      "conditional_local_kg_each": 420.0,
+      "mass_kg_per_campus": 7800.0,
+      "local_allocation_kg_each": {
+        "Al": 210.0,
+        "Fe": 105.0,
+        "glass_ceramic": 105.0
+      },
+      "district_count": 30,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Bin support": 4,
+        "Bin rim frame": 2,
+        "Hopper saddle": 4,
+        "Cone stiffening hoop": 3,
+        "Feed hopper cone": 1,
+        "Screen inlet ring": 1,
+        "Screen bar": 11,
+        "Screw enclosure": 1
+      }
+    },
+    "Silo": {
+      "system": "Mine",
+      "article": "Feed silo and weigh screw",
+      "per_campus": 6,
+      "size_m": "2.3 dia x 4.2 high",
+      "materials": "Al cone, ceramic liner, weigh cells",
+      "kg_each": 1250.0,
+      "conditional_local_kg_each": 420.0,
+      "mass_kg_per_campus": 7500.0,
+      "local_allocation_kg_each": {
+        "Al": 210.0,
+        "Fe": 105.0,
+        "glass_ceramic": 105.0
+      },
+      "district_count": 60,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Weighed ore silo": 1,
+        "Discharge cone": 1,
+        "Sealed head": 1
+      }
+    },
+    "Cartridge": {
+      "system": "MRE",
+      "article": "Twin-row cell cartridge",
+      "per_campus": 224,
+      "size_m": "0.56 x 0.55 x 0.65",
+      "materials": "MgO cup and depleted regolith shell; Mo cathode; Ir-faced anode and hood",
+      "kg_each": 190.0,
+      "conditional_local_kg_each": 38.0,
+      "mass_kg_per_campus": 42560.0,
+      "local_allocation_kg_each": {
+        "Al": 1.9000000000000001,
+        "Fe": 5.7,
+        "glass_ceramic": 30.4
+      },
+      "district_count": 2240,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Jacket support post": 4,
+        "hot face port jamb": 2,
+        "hot face tap cheek": 2,
+        "hot face end": 2,
+        "hot face rear": 1,
+        "heater insulation port jamb": 2,
+        "heater insulation tap cheek": 2,
+        "heater insulation end": 2,
+        "heater insulation rear": 1,
+        "cold jacket port jamb": 2,
+        "cold jacket tap cheek": 2,
+        "cold jacket end": 2,
+        "cold jacket rear": 1,
+        "Refractory hearth": 1,
+        "Removable liner carrier": 1,
+        "Cold support tray": 1,
+        "Protected heater strip": 5,
+        "Cold-side manifold": 4,
+        "Cold-side manifold elbow": 2,
+        "Wetted electrode": 2,
+        "Isolated lead": 2,
+        "Dry terminal lug": 2,
+        "Removable hood": 10,
+        "Ceramic feedthrough": 8,
+        "Oxygen pickup collar": 1,
+        "Oxygen outlet": 1,
+        "Captive hood bolt": 4,
+        "Frozen-plug passage": 1,
+        "Tap heater collar": 1,
+        "Sealed assay cassette": 1,
+        "Withdrawal receiver": 1,
+        "Tray brace": 2
+      }
+    },
+    "Rectifier": {
+      "system": "MRE",
+      "article": "Isolated eight-cell DC rack",
+      "per_campus": 28,
+      "size_m": "1.5 x 0.8 x 1.8",
+      "materials": "Cu bus, SiC rectifiers, insulation monitor",
+      "kg_each": 340.0,
+      "conditional_local_kg_each": 30.0,
+      "mass_kg_per_campus": 9520.0,
+      "local_allocation_kg_each": {
+        "Al": 1.5,
+        "Fe": 4.5,
+        "glass_ceramic": 23.999999999999996
+      },
+      "district_count": 280,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6
+      }
+    },
+    "Metal tap": {
+      "system": "MRE",
+      "article": "Tap furnace, skimmer and sample lock",
+      "per_campus": 4,
+      "size_m": "3.8 x 1.8 x 2.1",
+      "materials": "hot ceramic trough, refractory mold, steel transfer frame",
+      "kg_each": 3100.0,
+      "conditional_local_kg_each": 600.0,
+      "mass_kg_per_campus": 12400.0,
+      "local_allocation_kg_each": {
+        "Al": 30.0,
+        "Fe": 90.0,
+        "glass_ceramic": 479.99999999999994
+      },
+      "district_count": 40,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Weighing and transfer table": 1,
+        "Handling roller": 9,
+        "Inspection optics": 1,
+        "Lot status readout": 1
+      }
+    },
+    "Retort": {
+      "system": "Carbon",
+      "article": "Sealed refractory retort bank",
+      "per_campus": 8,
+      "size_m": "1.8 x 1.4 x 2.1",
+      "materials": "SiC hearth, insulation, Mo heater and jacket",
+      "kg_each": 1500.0,
+      "conditional_local_kg_each": 260.0,
+      "mass_kg_per_campus": 12000.0,
+      "local_allocation_kg_each": {
+        "Al": 39.0,
+        "Fe": 52.0,
+        "glass_ceramic": 168.99999999999997
+      },
+      "district_count": 80,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Insulated hearth floor": 1,
+        "Charge cup": 2,
+        "Hearth insulation": 2,
+        "Cold hearth jacket": 2,
+        "Radiant heater band": 8,
+        "Thermal shield": 2,
+        "Vacuum jacket": 2,
+        "Hood flange": 2,
+        "Cradle leg": 2,
+        "Lid lift guide": 2,
+        "Lift actuator": 2,
+        "Partial charge shown": 1,
+        "Removable thermal hood": 1,
+        "Feed neck": 1,
+        "Isolation valve housing": 2,
+        "Gate actuator": 2,
+        "Charge lock": 1,
+        "Sealed feed funnel": 1,
+        "Charging port cover": 1,
+        "Gas takeoff envelope": 3,
+        "Gas takeoff envelope elbow": 2,
+        "Gas sampling flange": 1,
+        "Captive hood bolt": 12,
+        "Closed discharge drawer": 1,
+        "Assay lock door": 1,
+        "Discharge envelope": 2,
+        "Discharge envelope elbow": 1
+      }
+    },
+    "Gas recycle": {
+      "system": "Carbon",
+      "article": "Methanator, condenser and electrolyzer skid",
+      "per_campus": 2,
+      "size_m": "3.2 x 1.8 x 2.1",
+      "materials": "Ni catalyst, steel, membranes, water and hydrogen loop",
+      "kg_each": 2800.0,
+      "conditional_local_kg_each": 230.0,
+      "mass_kg_per_campus": 5600.0,
+      "local_allocation_kg_each": {
+        "Al": 34.5,
+        "Fe": 46.0,
+        "glass_ceramic": 149.49999999999997
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Particle separator": 1,
+        "Access flange": 4,
+        "Vessel foot": 8,
+        "Catalytic methanator": 1,
+        "Condenser": 1,
+        "Water receiver": 1,
+        "Gas process crossover": 9,
+        "Gas process crossover elbow": 6,
+        "Condenser cooling band": 7,
+        "Water electrolysis stack plate": 9,
+        "Metered condensate": 2,
+        "Metered condensate elbow": 1,
+        "Return gas inlet": 3,
+        "Return gas inlet elbow": 2,
+        "Process isolation and metering": 1
+      }
+    },
+    "FFC pot": {
+      "system": "FFC",
+      "article": "Salt pot and cathode basket",
+      "per_campus": 2,
+      "size_m": "1.5 x 1.2 x 1.6",
+      "materials": "steel jacket, ceramic liner, graphite anode, CaCl2 bath",
+      "kg_each": 1200.0,
+      "conditional_local_kg_each": 120.0,
+      "mass_kg_per_campus": 2400.0,
+      "local_allocation_kg_each": {
+        "Al": 12.0,
+        "Fe": 24.0,
+        "glass_ceramic": 84.0
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Lined hot vessel": 6,
+        "Bolted hot flange": 2,
+        "Hearth": 1,
+        "Process charge": 1,
+        "Vessel support": 2,
+        "Porous titanium basket": 14,
+        "Basket rim": 2,
+        "Graphite anode": 1,
+        "Overhead lift guide": 2,
+        "Hood lift cylinder": 2,
+        "Sealed removable thermal hood": 1,
+        "Closed discharge": 3,
+        "Closed discharge elbow": 2
+      }
+    },
+    "Salt wash": {
+      "system": "FFC",
+      "article": "Wash distiller and vacuum sinter furnace",
+      "per_campus": 1,
+      "size_m": "3.8 x 1.8 x 2.3",
+      "materials": "Ti-lined wash pot, steel vacuum shell and ceramic fixtures",
+      "kg_each": 3800.0,
+      "conditional_local_kg_each": 400.0,
+      "mass_kg_per_campus": 3800.0,
+      "local_allocation_kg_each": {
+        "Al": 40.0,
+        "Fe": 80.0,
+        "glass_ceramic": 280.0
+      },
+      "district_count": 10,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Process vessel and flange": 6,
+        "Contained return": 4,
+        "Contained return elbow": 2,
+        "Tank shoe": 4
+      }
+    },
+    "Leach filter": {
+      "system": "Alumina",
+      "article": "Leach and filter module",
+      "per_campus": 2,
+      "size_m": "3 x 2 x 2.8",
+      "materials": "glass-lined tanks, graphite exchanger, filter press",
+      "kg_each": 3000.0,
+      "conditional_local_kg_each": 300.0,
+      "mass_kg_per_campus": 6000.0,
+      "local_allocation_kg_each": {
+        "Al": 45.0,
+        "Fe": 45.0,
+        "glass_ceramic": 210.0
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Process vessel and flange": 6,
+        "Contained return": 4,
+        "Contained return elbow": 2,
+        "Tank shoe": 4
+      }
+    },
+    "Roaster": {
+      "system": "Alumina",
+      "article": "Crystallizer, roaster and acid recovery",
+      "per_campus": 2,
+      "size_m": "3.5 x 2 x 3.4",
+      "materials": "ceramic calciner, corrosion-resistant absorber, alloy frame",
+      "kg_each": 4700.0,
+      "conditional_local_kg_each": 550.0,
+      "mass_kg_per_campus": 9400.0,
+      "local_allocation_kg_each": {
+        "Al": 82.5,
+        "Fe": 82.5,
+        "glass_ceramic": 385.0
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Process vessel and flange": 6,
+        "Contained return": 4,
+        "Contained return elbow": 2,
+        "Tank shoe": 4
+      }
+    },
+    "Al pot": {
+      "system": "Alumina",
+      "article": "Al salt pot, rectifier and tap",
+      "per_campus": 2,
+      "size_m": "2.8 x 1.8 x 1.8",
+      "materials": "graphite cathode and anode, fluoride salts, Al ladle",
+      "kg_each": 4200.0,
+      "conditional_local_kg_each": 470.0,
+      "mass_kg_per_campus": 8400.0,
+      "local_allocation_kg_each": {
+        "Al": 70.5,
+        "Fe": 70.5,
+        "glass_ceramic": 329.0
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Lined hot vessel": 6,
+        "Bolted hot flange": 2,
+        "Hearth": 1,
+        "Process charge": 1,
+        "Vessel support": 2,
+        "Carbon block": 2,
+        "Overhead lift guide": 2,
+        "Hood lift cylinder": 2,
+        "Anode stem": 2,
+        "Graphite anode shoe": 2,
+        "Insulated feed bar": 2,
+        "Sealed removable thermal hood": 1,
+        "Closed discharge": 3,
+        "Closed discharge elbow": 2
+      }
+    },
+    "Si feed": {
+      "system": "Silicon",
+      "article": "Feed refining and silicon-rich tap furnace",
+      "per_campus": 1,
+      "size_m": "3 x 2 x 2.3",
+      "materials": "cooled hearth, lined ladles and cast molds",
+      "kg_each": 3400.0,
+      "conditional_local_kg_each": 650.0,
+      "mass_kg_per_campus": 3400.0,
+      "local_allocation_kg_each": {
+        "Al": 130.0,
+        "Fe": 97.5,
+        "glass_ceramic": 422.5
+      },
+      "district_count": 10,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Process vessel and flange": 6,
+        "Contained return": 4,
+        "Contained return elbow": 2,
+        "Tank shoe": 4
+      }
+    },
+    "Si columns": {
+      "system": "Silicon",
+      "article": "Chlorosilane synthesis and separation skid",
+      "per_campus": 1,
+      "size_m": "4 x 2.4 x 6.5 incl two 0.35 dia columns",
+      "materials": "Ni alloy vacuum vessels, packing, guard beds and scrubber",
+      "kg_each": 5300.0,
+      "conditional_local_kg_each": 250.0,
+      "mass_kg_per_campus": 5300.0,
+      "local_allocation_kg_each": {
+        "Al": 50.0,
+        "Fe": 37.5,
+        "glass_ceramic": 162.5
+      },
+      "district_count": 10,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Packed separation column": 2,
+        "Column ring": 16,
+        "Condenser return": 4,
+        "Condenser return elbow": 2
+      }
+    },
+    "Si bell": {
+      "system": "Silicon",
+      "article": "Siemens bell and clean rod handling",
+      "per_campus": 2,
+      "size_m": "1.4 dia x 2.3",
+      "materials": "quartz liner, polished alloy, cooled conductors and shields",
+      "kg_each": 1900.0,
+      "conditional_local_kg_each": 110.0,
+      "mass_kg_per_campus": 3800.0,
+      "local_allocation_kg_each": {
+        "Al": 22.0,
+        "Fe": 16.5,
+        "glass_ceramic": 71.5
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Cooled bell": 2,
+        "Cooling band": 8,
+        "Base flange stud": 12,
+        "Base seal flange": 1,
+        "Released silicon rod": 6,
+        "Cooled feedthrough": 6,
+        "Silicon bridge": 3
+      }
+    },
+    "Melter": {
+      "system": "Glass",
+      "article": "Glass melter, roller and anneal lehr",
+      "per_campus": 2,
+      "size_m": "8 x 2 x 2.5",
+      "materials": "Mo heaters, refractory, SiC rolls and shields",
+      "kg_each": 7200.0,
+      "conditional_local_kg_each": 1900.0,
+      "mass_kg_per_campus": 14400.0,
+      "local_allocation_kg_each": {
+        "Al": 190.0,
+        "Fe": 190.0,
+        "glass_ceramic": 1520.0
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Roller frame": 4,
+        "Ceramic conveyor roller": 11,
+        "Radiant sidewall": 8,
+        "Insulated roof segment": 4
+      }
+    },
+    "Deposition chamber": {
+      "system": "Fab",
+      "article": "Absorber deposition chamber",
+      "per_campus": 4,
+      "size_m": "1.8 x 1.7 x 1.6 for 1 x 1 carrier",
+      "materials": "alloy chamber, source, mask, dry vacuum pumps",
+      "kg_each": 1400.0,
+      "conditional_local_kg_each": 110.0,
+      "mass_kg_per_campus": 5600.0,
+      "local_allocation_kg_each": {
+        "Al": 49.5,
+        "Fe": 11.0,
+        "glass_ceramic": 49.50000000000001
+      },
+      "district_count": 40,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Temperature-controlled platen": 1,
+        "Coupon carrier": 1,
+        "Source and mask head": 3,
+        "Chamber transfer gate": 2,
+        "Vacuum chamber wall": 2
+      }
+    },
+    "Fab line": {
+      "system": "Fab",
+      "article": "Lock, preheat, contact, activation and test train",
+      "per_campus": 1,
+      "size_m": "13 x 3 x 3",
+      "materials": "steel chambers, ceramic platens, optical and electrical gauges",
+      "kg_each": 8400.0,
+      "conditional_local_kg_each": 800.0,
+      "mass_kg_per_campus": 8400.0,
+      "local_allocation_kg_each": {
+        "Al": 360.0,
+        "Fe": 80.0,
+        "glass_ceramic": 360.00000000000006
+      },
+      "district_count": 10,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Weighing and transfer table": 1,
+        "Handling roller": 9,
+        "Inspection optics": 1,
+        "Lot status readout": 1
+      }
+    },
+    "Clean hall": {
+      "system": "Fab",
+      "article": "Deposition clean enclosure and utility rack",
+      "per_campus": 1,
+      "size_m": "15 x 6 x 4",
+      "materials": "Al truss, clean skins, isolated gases and optical dust monitors",
+      "kg_each": 5400.0,
+      "conditional_local_kg_each": 1400.0,
+      "mass_kg_per_campus": 5400.0,
+      "local_allocation_kg_each": {
+        "Al": 630.0,
+        "Fe": 140.0,
+        "glass_ceramic": 630.0000000000001
+      },
+      "district_count": 10,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Removable roof cassette": 5,
+        "Dust partition": 5
+      }
+    },
+    "Machine cell": {
+      "system": "Machine",
+      "article": "Closed machining and casting cell",
+      "per_campus": 3,
+      "size_m": "5 x 3 x 2.8",
+      "materials": "Al/Fe castings, purchased spindle, diamond tools and servo drives",
+      "kg_each": 4800.0,
+      "conditional_local_kg_each": 1500.0,
+      "mass_kg_per_campus": 14400.0,
+      "local_allocation_kg_each": {
+        "Al": 300.0,
+        "Fe": 675.0,
+        "glass_ceramic": 525.0
+      },
+      "district_count": 30,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Weighing and transfer table": 1,
+        "Handling roller": 9,
+        "Inspection optics": 1,
+        "Lot status readout": 1
+      }
+    },
+    "Proof lab": {
+      "system": "Machine",
+      "article": "Analysis and proof laboratory",
+      "per_campus": 1,
+      "size_m": "8 x 4 x 3",
+      "materials": "optical/IV, ICP-MS and GDMS rack, tensile rig, standards",
+      "kg_each": 7800.0,
+      "conditional_local_kg_each": 890.0,
+      "mass_kg_per_campus": 7800.0,
+      "local_allocation_kg_each": {
+        "Al": 178.0,
+        "Fe": 400.5,
+        "glass_ceramic": 311.50000000000006
+      },
+      "district_count": 10,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Weighing and transfer table": 1,
+        "Handling roller": 9,
+        "Inspection optics": 1,
+        "Lot status readout": 1
+      }
+    },
+    "Gas plant": {
+      "system": "Gas",
+      "article": "Oxygen compressor, purifier and header",
+      "per_campus": 2,
+      "size_m": "3.5 x 1.8 x 2.1",
+      "materials": "oil-free compressor, oxygen-clean steel, sensors",
+      "kg_each": 2200.0,
+      "conditional_local_kg_each": 200.0,
+      "mass_kg_per_campus": 4400.0,
+      "local_allocation_kg_each": {
+        "Al": 140.0,
+        "Fe": 40.0,
+        "glass_ceramic": 20.000000000000007
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Process vessel and flange": 6,
+        "Contained return": 4,
+        "Contained return elbow": 2,
+        "Tank shoe": 4
+      }
+    },
+    "Oxygen sphere": {
+      "system": "Gas",
+      "article": "Industrial oxygen sphere and cradle",
+      "per_campus": 8,
+      "size_m": "1.6 ID; 1.63 shell OD; 2.0 installed",
+      "materials": "Al sphere, valves, regulator and feet",
+      "kg_each": 540.0,
+      "conditional_local_kg_each": 70.0,
+      "mass_kg_per_campus": 4320.0,
+      "local_allocation_kg_each": {
+        "Al": 49.0,
+        "Fe": 14.0,
+        "glass_ceramic": 7.000000000000003
+      },
+      "district_count": 80,
+      "subcomponent_counts_per_article": {
+        "Oxygen-clean pressure shell": 2,
+        "Cradle skirt": 1,
+        "Isolation body": 2
+      }
+    },
+    "Tracker wing": {
+      "system": "Power",
+      "article": "Wing and tracker",
+      "per_campus": 800,
+      "size_m": "5 x 3 x 0.13; center 6 above grade",
+      "materials": "imported Si laminate, battens, encoders and azimuth yoke",
+      "kg_each": 79.0,
+      "conditional_local_kg_each": 18.0,
+      "mass_kg_per_campus": 63200.0,
+      "local_allocation_kg_each": {
+        "Al": 13.5,
+        "Fe": 0.54,
+        "glass_ceramic": 3.96
+      },
+      "district_count": 8000,
+      "subcomponent_counts_per_article": {
+        "Active laminate": 1,
+        "Column interconnect": 9,
+        "Row interconnect": 5,
+        "Back batten": 2,
+        "Edge closeout": 2,
+        "Torque brace": 2,
+        "Azimuth drive case": 1,
+        "Elevation shaft": 1,
+        "Trunnion clevis": 2
+      }
+    },
+    "Tracker mast": {
+      "system": "Power",
+      "article": "Truss mast and four shoes",
+      "per_campus": 800,
+      "size_m": "6 x 0.40 mast; 4 shoes 0.30 x 0.25 x 0.04",
+      "materials": "Al pinned lattice and cast ceramic feet",
+      "kg_each": 78.0,
+      "conditional_local_kg_each": 55.0,
+      "mass_kg_per_campus": 62400.0,
+      "local_allocation_kg_each": {
+        "Al": 41.25,
+        "Fe": 1.65,
+        "glass_ceramic": 12.1
+      },
+      "district_count": 8000,
+      "subcomponent_counts_per_article": {
+        "Ceramic anchor shoe": 4,
+        "Mast longeron": 4,
+        "Mast lacing": 18
+      }
+    },
+    "Feeder station": {
+      "system": "Power",
+      "article": "Feeder, protection and MPPT station",
+      "per_campus": 40,
+      "size_m": "2.4 x 1.2 x 2; four reels 250 long",
+      "materials": "Al pairs, SiC converter, fiber, disconnects",
+      "kg_each": 1200.0,
+      "conditional_local_kg_each": 410.0,
+      "mass_kg_per_campus": 48000.0,
+      "local_allocation_kg_each": {
+        "Al": 307.5,
+        "Fe": 12.299999999999999,
+        "glass_ceramic": 90.2
+      },
+      "district_count": 400,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6
+      }
+    },
+    "Battery": {
+      "system": "Storage",
+      "article": "140 kWh pack with heated box",
+      "per_campus": 78,
+      "size_m": "1.8 x 1 x 1",
+      "materials": "900 kg cells/BMS, 150 kg thermal enclosure",
+      "kg_each": 1050.0,
+      "conditional_local_kg_each": 70.0,
+      "mass_kg_per_campus": 81900.0,
+      "local_allocation_kg_each": {
+        "Al": 52.5,
+        "Fe": 7.0,
+        "glass_ceramic": 10.5
+      },
+      "district_count": 780,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6
+      }
+    },
+    "Dark bus": {
+      "system": "Storage",
+      "article": "Dark bus sectionalizer and auxiliary supply",
+      "per_campus": 4,
+      "size_m": "2 x 1.2 x 2",
+      "materials": "SiC switchgear, isolated black-start pack and charger",
+      "kg_each": 2250.0,
+      "conditional_local_kg_each": 130.0,
+      "mass_kg_per_campus": 9000.0,
+      "local_allocation_kg_each": {
+        "Al": 97.5,
+        "Fe": 13.0,
+        "glass_ceramic": 19.5
+      },
+      "district_count": 40,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6
+      }
+    },
+    "Warm radiator": {
+      "system": "Thermal",
+      "article": "Warm radiator cassette",
+      "per_campus": 300,
+      "size_m": "2.5 x 4 x 0.08 one side",
+      "materials": "Al face, tubes, shade lip, ceramic feet and connectors",
+      "kg_each": 125.0,
+      "conditional_local_kg_each": 75.0,
+      "mass_kg_per_campus": 37500.0,
+      "local_allocation_kg_each": {
+        "Al": 55.5,
+        "Fe": 6.0,
+        "glass_ceramic": 13.5
+      },
+      "district_count": 3000,
+      "subcomponent_counts_per_article": {
+        "Coated face skin": 2,
+        "Cassette back skin": 1,
+        "Foot tile": 4,
+        "Radiator strut": 4,
+        "Recessed tube track": 12,
+        "Bonded coolant tube": 12,
+        "Supply / return header": 2,
+        "End light baffle": 2,
+        "Side light baffle": 2,
+        "Branch isolator": 2
+      }
+    },
+    "Cold radiator": {
+      "system": "Thermal",
+      "article": "Cold radiator cassette",
+      "per_campus": 220,
+      "size_m": "2.5 x 4 x 0.08 one side",
+      "materials": "Al face, tubes, shade lip, ceramic feet and connectors",
+      "kg_each": 125.0,
+      "conditional_local_kg_each": 75.0,
+      "mass_kg_per_campus": 27500.0,
+      "local_allocation_kg_each": {
+        "Al": 55.5,
+        "Fe": 6.0,
+        "glass_ceramic": 13.5
+      },
+      "district_count": 2200,
+      "subcomponent_counts_per_article": {
+        "Coated face skin": 2,
+        "Cassette back skin": 1,
+        "Foot tile": 4,
+        "Radiator strut": 4,
+        "Recessed tube track": 12,
+        "Bonded coolant tube": 12,
+        "Supply / return header": 2,
+        "End light baffle": 2,
+        "Side light baffle": 2,
+        "Branch isolator": 2
+      }
+    },
+    "Loop pump": {
+      "system": "Thermal",
+      "article": "Pumped loop and drain tank",
+      "per_campus": 8,
+      "size_m": "2 x 1.5 x 2",
+      "materials": "duty and standby pumps, double-wall exchanger and valves",
+      "kg_each": 2300.0,
+      "conditional_local_kg_each": 420.0,
+      "mass_kg_per_campus": 18400.0,
+      "local_allocation_kg_each": {
+        "Al": 310.8,
+        "Fe": 33.6,
+        "glass_ceramic": 75.6
+      },
+      "district_count": 80,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Sealed pump motor": 2,
+        "Pump volute": 2,
+        "Motor fin": 14,
+        "Pump discharge": 4,
+        "Pump discharge elbow": 2,
+        "Drainback receiver": 1,
+        "Plate exchanger": 8
+      }
+    },
+    "Thermal branch": {
+      "system": "Thermal",
+      "article": "Insulated branch and valve set",
+      "per_campus": 40,
+      "size_m": "paired 40 long x 0.09 OD each",
+      "materials": "Al tube, flexible steel joints, insulation and isolation pair",
+      "kg_each": 430.0,
+      "conditional_local_kg_each": 210.0,
+      "mass_kg_per_campus": 17200.0,
+      "local_allocation_kg_each": {
+        "Al": 155.4,
+        "Fe": 16.8,
+        "glass_ceramic": 37.8
+      },
+      "district_count": 400,
+      "subcomponent_counts_per_article": {
+        "Insulated header": 2,
+        "Branch flange": 4
+      }
+    },
+    "Service rover": {
+      "system": "Mobility",
+      "article": "Service rover and manipulators",
+      "per_campus": 5,
+      "size_m": "3.8 x 2.4 x 2.4; arms 2.4 long",
+      "materials": "Al chassis, six drive hubs, tools, battery and cameras",
+      "kg_each": 3000.0,
+      "conditional_local_kg_each": 530.0,
+      "mass_kg_per_campus": 15000.0,
+      "local_allocation_kg_each": {
+        "Al": 328.6,
+        "Fe": 132.5,
+        "glass_ceramic": 68.9
+      },
+      "district_count": 50,
+      "subcomponent_counts_per_article": {
+        "Rover frame and power": 1,
+        "Rover wheel": 4,
+        "Hub": 4,
+        "Manipulator pedestal": 1,
+        "Folded arm": 2,
+        "Folded forearm": 2,
+        "Elbow actuator": 1,
+        "Tool wrist": 1
+      }
+    },
+    "Gantry": {
+      "system": "Mobility",
+      "article": "Gantry and lifting rig",
+      "per_campus": 3,
+      "size_m": "9 span x 6 high x 8 long",
+      "materials": "Al box-truss, purchased hoist/brake, casting shoes",
+      "kg_each": 6000.0,
+      "conditional_local_kg_each": 2800.0,
+      "mass_kg_per_campus": 18000.0,
+      "local_allocation_kg_each": {
+        "Al": 1736.0,
+        "Fe": 700.0,
+        "glass_ceramic": 364.0
+      },
+      "district_count": 30,
+      "subcomponent_counts_per_article": {
+        "Crane foot": 4,
+        "A-frame stanchion": 4,
+        "Outrigger chord": 4,
+        "Frame cross-member": 8,
+        "Bridge chord": 4,
+        "Bridge lattice": 24,
+        "Trolley hoist": 1,
+        "Hoist line": 1,
+        "Grapple eye": 1
+      }
+    },
+    "Apron tile": {
+      "system": "Landing",
+      "article": "Apron tile",
+      "per_campus": 1280,
+      "size_m": "0.5 x 0.5 x 0.060",
+      "materials": "pressed regolith glass ceramic; replaceable",
+      "kg_each": 37.5,
+      "conditional_local_kg_each": 37.5,
+      "mass_kg_per_campus": 48000.0,
+      "local_allocation_kg_each": {
+        "Al": 0.0,
+        "Fe": 0.0,
+        "glass_ceramic": 37.5
+      },
+      "district_count": 12800,
+      "subcomponent_counts_per_article": {
+        "Chamfered wearing tile": 1
+      }
+    },
+    "Pad beacon": {
+      "system": "Landing",
+      "article": "Edge restraint and pad approach instrument",
+      "per_campus": 4,
+      "size_m": "4 x 1 x 1.5",
+      "materials": "ceramic curb; beacon, dust camera and cables",
+      "kg_each": 500.0,
+      "conditional_local_kg_each": 300.0,
+      "mass_kg_per_campus": 2000.0,
+      "local_allocation_kg_each": {
+        "Al": 0.0,
+        "Fe": 0.0,
+        "glass_ceramic": 300.0
+      },
+      "district_count": 40,
+      "subcomponent_counts_per_article": {
+        "Edge restraint": 1,
+        "Sealed instrument cabinet": 1,
+        "Beacon stalk": 1,
+        "Optical beacon": 1,
+        "Dust camera housing": 1,
+        "Camera bezel": 1,
+        "Curb dowel": 2
+      }
+    },
+    "Service hall": {
+      "system": "Structures",
+      "article": "Service hall and dust partitions",
+      "per_campus": 4,
+      "size_m": "18 x 12 x 5 clear",
+      "materials": "Al frame, ceramic base, multilayer shutters; unpressurized",
+      "kg_each": 6800.0,
+      "conditional_local_kg_each": 3900.0,
+      "mass_kg_per_campus": 27200.0,
+      "local_allocation_kg_each": {
+        "Al": 351.0,
+        "Fe": 78.0,
+        "glass_ceramic": 3471.0
+      },
+      "district_count": 40,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Portal upright": 4,
+        "Top stringer": 2,
+        "End crossmember": 2,
+        "Removable roof cassette": 5,
+        "Dust partition": 5
+      }
+    },
+    "Footing": {
+      "system": "Structures",
+      "article": "Equipment foundation block",
+      "per_campus": 240,
+      "size_m": "0.8 x 0.5 x 0.25",
+      "materials": "glass ceramic with replaceable clamp",
+      "kg_each": 250.0,
+      "conditional_local_kg_each": 245.0,
+      "mass_kg_per_campus": 60000.0,
+      "local_allocation_kg_each": {
+        "Al": 22.05,
+        "Fe": 4.9,
+        "glass_ceramic": 218.05
+      },
+      "district_count": 2400,
+      "subcomponent_counts_per_article": {
+        "Ceramic civil casting": 1
+      }
+    },
+    "Bay paver": {
+      "system": "Structures",
+      "article": "Road, bund and bay tile",
+      "per_campus": 1200,
+      "size_m": "0.6 x 0.4 x 0.065",
+      "materials": "glass ceramic paver and sand bed",
+      "kg_each": 40.0,
+      "conditional_local_kg_each": 39.0,
+      "mass_kg_per_campus": 48000.0,
+      "local_allocation_kg_each": {
+        "Al": 3.51,
+        "Fe": 0.78,
+        "glass_ceramic": 34.71
+      },
+      "district_count": 12000,
+      "subcomponent_counts_per_article": {
+        "Ceramic civil casting": 1
+      }
+    },
+    "Packing bench": {
+      "system": "Freight",
+      "article": "Cargo pack and inspection bench",
+      "per_campus": 2,
+      "size_m": "4.5 x 1.8 x 2.1",
+      "materials": "Al frame, two load cells, clamp and serialized labeler",
+      "kg_each": 2300.0,
+      "conditional_local_kg_each": 670.0,
+      "mass_kg_per_campus": 4600.0,
+      "local_allocation_kg_each": {
+        "Al": 402.0,
+        "Fe": 100.5,
+        "glass_ceramic": 167.5
+      },
+      "district_count": 20,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Frame leg": 4,
+        "Frame cross rail": 2,
+        "Protected load cell": 2,
+        "Load introduction pad": 2,
+        "Floating weigh table": 1,
+        "Transfer roller": 11,
+        "Retractable lot stop": 2,
+        "Inspection arch": 2,
+        "Reader bridge": 1,
+        "Lot and assay reader": 1,
+        "Reader optics": 2,
+        "Operator mass terminal": 1,
+        "Scale and lot display": 1,
+        "Protected reader loom": 2,
+        "Protected reader loom elbow": 1
+      }
+    },
+    "Stillage": {
+      "system": "Freight",
+      "article": "Ordinary surface storage stillage",
+      "per_campus": 30,
+      "size_m": "1.5 x 1.2 x 1.2",
+      "materials": "Al frame, ceramic liner, seals, lid and ordinary handling lugs",
+      "kg_each": 150.0,
+      "conditional_local_kg_each": 74.0,
+      "mass_kg_per_campus": 4500.0,
+      "local_allocation_kg_each": {
+        "Al": 44.4,
+        "Fe": 11.1,
+        "glass_ceramic": 18.5
+      },
+      "district_count": 300,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Stillage corner extrusion": 4,
+        "Stacking corner": 4,
+        "Honeycomb side panel": 2,
+        "Panel stiffener": 10,
+        "Edge extrusion": 4,
+        "Stillage end wall": 2,
+        "Recessed grapple": 2,
+        "Padded nest floor": 1,
+        "Glass cloth bolster": 2,
+        "Over-centre latch": 2,
+        "Captive hinge": 2,
+        "Hinged honeycomb lid": 1,
+        "Wear runner": 2,
+        "Dust gasket": 2
+      }
+    },
+    "Comms": {
+      "system": "Control",
+      "article": "Communications and local safety sector",
+      "per_campus": 5,
+      "size_m": "2.2 x 1.3 x 2.2; antenna 6 high",
+      "materials": "radio, fiber, redundant PLC and night watchdog",
+      "kg_each": 1200.0,
+      "conditional_local_kg_each": 120.0,
+      "mass_kg_per_campus": 6000.0,
+      "local_allocation_kg_each": {
+        "Al": 78.0,
+        "Fe": 12.0,
+        "glass_ceramic": 29.999999999999996
+      },
+      "district_count": 50,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6,
+        "Mesh antenna": 1
+      }
+    },
+    "Reagent locker": {
+      "system": "Stores",
+      "article": "Commissioning reagents and process fluids locker",
+      "per_campus": 12,
+      "size_m": "1.6 x 1.2 x 1.4",
+      "materials": "salts, acids in separate containment, carbon, water, oil and gases",
+      "kg_each": 1200.0,
+      "conditional_local_kg_each": 80.0,
+      "mass_kg_per_campus": 14400.0,
+      "local_allocation_kg_each": {
+        "Al": 16.0,
+        "Fe": 12.0,
+        "glass_ceramic": 52.0
+      },
+      "district_count": 120,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6
+      }
+    },
+    "Tools locker": {
+      "system": "Stores",
+      "article": "Replaceable tools, seals and drive spares locker",
+      "per_campus": 20,
+      "size_m": "1.8 x 1.4 x 1.5",
+      "materials": "cartridges, bearings, instruments, PV and power spares",
+      "kg_each": 1500.0,
+      "conditional_local_kg_each": 110.0,
+      "mass_kg_per_campus": 30000.0,
+      "local_allocation_kg_each": {
+        "Al": 22.0,
+        "Fe": 16.5,
+        "glass_ceramic": 71.5
+      },
+      "district_count": 200,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6
+      }
+    },
+    "Trunk end": {
+      "system": "Power",
+      "article": "10 kV trunk pair, protection and standoffs",
+      "per_campus": 6,
+      "size_m": "1000 route per set, 95 mm2 Al per pole; 1.1 x 0.8 end box",
+      "materials": "Al conductor pair, ceramic supports, insulation, disconnects and harness",
+      "kg_each": 1100.0,
+      "conditional_local_kg_each": 590.0,
+      "mass_kg_per_campus": 6600.0,
+      "local_allocation_kg_each": {
+        "Al": 442.5,
+        "Fe": 17.7,
+        "glass_ceramic": 129.8
+      },
+      "district_count": 60,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6
+      }
+    },
+    "Converter": {
+      "system": "Power",
+      "article": "Campus trunk converter",
+      "per_campus": 4,
+      "size_m": "2.4 x 1.3 x 2.0; 1.2 MW allocation",
+      "materials": "SiC bridge, Al/Cu busbars, cold plate and enclosure",
+      "kg_each": 1400.0,
+      "conditional_local_kg_each": 250.0,
+      "mass_kg_per_campus": 5600.0,
+      "local_allocation_kg_each": {
+        "Al": 187.5,
+        "Fe": 7.5,
+        "glass_ceramic": 55.0
+      },
+      "district_count": 40,
+      "subcomponent_counts_per_article": {
+        "Longitudinal skid runner": 2,
+        "Bearing shoe": 4,
+        "Transverse floor tie": 3,
+        "Skid deck": 1,
+        "Equipment carcass": 1,
+        "Service door": 2,
+        "Recessed pull": 2,
+        "Louver": 12,
+        "Status panel": 2,
+        "Indicator": 6,
+        "Thermal top plate": 1,
+        "Coldplate rib": 6
+      }
+    }
+  },
+  "pilot_articles": [
+    {
+      "assembly": "PV field",
+      "part": "Laminated cell wing",
+      "count": 20,
+      "dimensions_m": "5 x 3 x 0.013 folded ribs excluded",
+      "material_or_contents": "Si cells, coverglass, polyimide, Al traces",
+      "kg_each": 26.0,
+      "local_copy": "import",
+      "kg_total": 520.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Pantograph and battens",
+      "count": 20,
+      "dimensions_m": "5 x 3 deployed; 0.07 deep",
+      "material_or_contents": "6061 aluminium and CFRP",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 700.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Azimuth head and elevation yoke",
+      "count": 20,
+      "dimensions_m": "0.45 x 0.40 x 0.36",
+      "material_or_contents": "Ti shaft, steel bearing, motor, encoder",
+      "kg_each": 18.0,
+      "local_copy": "import",
+      "kg_total": 360.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Telescopic lattice mast",
+      "count": 20,
+      "dimensions_m": "6 high x 0.40 basal width",
+      "material_or_contents": "Al tube, steel pinned collars",
+      "kg_each": 48.0,
+      "local_copy": "import",
+      "kg_total": 960.0
+    },
+    {
+      "assembly": "PV field",
+      "part": "Anchor shoe blocks",
+      "count": 80,
+      "dimensions_m": "0.30 x 0.25 x 0.040 each",
+      "material_or_contents": "glass ceramic, drilled inserts carried by mast",
+      "kg_each": 7.5,
+      "local_copy": "glass",
+      "kg_total": 600.0
+    },
+    {
+      "assembly": "Storage",
+      "part": "Cell strings with pack monitoring",
+      "count": 9,
+      "dimensions_m": "1.60 x 0.88 x 0.82",
+      "material_or_contents": "Li-ion 140 kWh allocation, Cu and Al bus",
+      "kg_each": 900.0,
+      "local_copy": "import",
+      "kg_total": 8100.0
+    },
+    {
+      "assembly": "Storage",
+      "part": "Heated pack enclosure",
+      "count": 9,
+      "dimensions_m": "1.8 x 1.0 x 1.0",
+      "material_or_contents": "Al double skin, insulation, disconnect",
+      "kg_each": 150.0,
+      "local_copy": "import",
+      "kg_total": 1350.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Feeder reel",
+      "count": 4,
+      "dimensions_m": "0.9 diameter x 0.55; 250 m deployed",
+      "material_or_contents": "paired insulated Al conductor and abrasion jacket",
+      "kg_each": 170.0,
+      "local_copy": "import",
+      "kg_total": 680.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Converter and protection rack",
+      "count": 2,
+      "dimensions_m": "1.4 x 0.8 x 1.7",
+      "material_or_contents": "SiC, Al coldplate, Cu/Al bars",
+      "kg_each": 370.0,
+      "local_copy": "import",
+      "kg_total": 740.0
+    },
+    {
+      "assembly": "Distribution",
+      "part": "Fiber and sensor reel",
+      "count": 2,
+      "dimensions_m": "0.65 diameter x 0.4; 400 m deployed",
+      "material_or_contents": "silica fiber, polymer, copper",
+      "kg_each": 68.0,
+      "local_copy": "import",
+      "kg_total": 136.0
+    },
+    {
+      "assembly": "Diggers",
+      "part": "Drums with teeth",
+      "count": 2,
+      "dimensions_m": "0.66 diameter x 0.64 each",
+      "material_or_contents": "Ti shell, hardfaced steel teeth",
+      "kg_each": 42.0,
+      "local_copy": "import",
+      "kg_total": 84.0
+    },
+    {
+      "assembly": "Diggers",
+      "part": "Arms and sealed drum drives",
+      "count": 2,
+      "dimensions_m": "0.85 x 0.2 x 0.24",
+      "material_or_contents": "Al box, steel gears and motors",
+      "kg_each": 37.0,
+      "local_copy": "import",
+      "kg_total": 74.0
+    },
+    {
+      "assembly": "Diggers",
+      "part": "Chassis with power and avionics",
+      "count": 1,
+      "dimensions_m": "2.2 x 1.55 x 0.52",
+      "material_or_contents": "Al, harness, Li-ion, cameras and controller",
+      "kg_each": 270.0,
+      "local_copy": "import",
+      "kg_total": 270.0
+    },
+    {
+      "assembly": "Diggers",
+      "part": "Wheel and drive",
+      "count": 4,
+      "dimensions_m": "0.55 diameter x 0.22",
+      "material_or_contents": "Ti mesh, steel hub and motor",
+      "kg_each": 23.0,
+      "local_copy": "import",
+      "kg_total": 92.0
+    },
+    {
+      "assembly": "Haulers",
+      "part": "Tipping body and lid",
+      "count": 1,
+      "dimensions_m": "1.5 x 1.15 x 0.55",
+      "material_or_contents": "Al alloy and replaceable liners",
+      "kg_each": 135.0,
+      "local_copy": "import",
+      "kg_total": 135.0
+    },
+    {
+      "assembly": "Haulers",
+      "part": "Chassis, pack and actuators",
+      "count": 1,
+      "dimensions_m": "2.7 x 1.8 x 0.65",
+      "material_or_contents": "Al frame, steel gearing and Li-ion cells",
+      "kg_each": 375.0,
+      "local_copy": "import",
+      "kg_total": 375.0
+    },
+    {
+      "assembly": "Haulers",
+      "part": "Wheel and motor",
+      "count": 4,
+      "dimensions_m": "0.68 diameter x 0.26",
+      "material_or_contents": "Ti mesh, Al rim, motor",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 140.0
+    },
+    {
+      "assembly": "Prep",
+      "part": "Screw feeder and airless transfer sleeve",
+      "count": 1,
+      "dimensions_m": "2.2 long x 0.35 diameter",
+      "material_or_contents": "stainless screw and Al housing",
+      "kg_each": 180.0,
+      "local_copy": "import",
+      "kg_total": 180.0
+    },
+    {
+      "assembly": "Prep",
+      "part": "Replaceable hopper tiles",
+      "count": 12,
+      "dimensions_m": "0.40 x 0.25 x 0.020",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 5.0,
+      "local_copy": "glass",
+      "kg_total": 60.0
+    },
+    {
+      "assembly": "Glass shop",
+      "part": "Casting dies",
+      "count": 2,
+      "dimensions_m": "0.65 x 0.55 x 0.15",
+      "material_or_contents": "steel backing and ceramic insert",
+      "kg_each": 55.0,
+      "local_copy": "import",
+      "kg_total": 110.0
+    },
+    {
+      "assembly": "Glass shop",
+      "part": "Kiln plinth blocks",
+      "count": 8,
+      "dimensions_m": "0.40 x 0.25 x 0.08",
+      "material_or_contents": "glass ceramic, outside insulated jacket",
+      "kg_each": 20.0,
+      "local_copy": "glass",
+      "kg_total": 160.0
+    },
+    {
+      "assembly": "Gas shop",
+      "part": "Oxygen buffer sphere",
+      "count": 1,
+      "dimensions_m": "1.65 max equipment envelope; 1.600 bore, 1.610 pressure shell OD",
+      "material_or_contents": "oxygen-clean Al alloy, valve, mounts",
+      "kg_each": 150.0,
+      "local_copy": "import",
+      "kg_total": 150.0
+    },
+    {
+      "assembly": "Machine shop",
+      "part": "Fixture ballast blanks",
+      "count": 4,
+      "dimensions_m": "0.23 x 0.20 x 0.06",
+      "material_or_contents": "encapsulated cast mixed alloy trimmed to mass",
+      "kg_each": 10.0,
+      "local_copy": "alloy",
+      "kg_total": 40.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Warm radiator tile and header",
+      "count": 4,
+      "dimensions_m": "2.5 x 4 x 0.08 one active face",
+      "material_or_contents": "Al faces and tube, high-emittance coating",
+      "kg_each": 90.0,
+      "local_copy": "import",
+      "kg_total": 360.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Cold radiator tile and header",
+      "count": 10,
+      "dimensions_m": "2.5 x 4 x 0.08 one active face",
+      "material_or_contents": "Al faces and tube, high-emittance coating",
+      "kg_each": 90.0,
+      "local_copy": "import",
+      "kg_total": 900.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Shade and strut set",
+      "count": 14,
+      "dimensions_m": "4.4 x 2.8 folded perimeter shade; 0.22 m lip all four edges",
+      "material_or_contents": "Al foil, glass fiber, Al",
+      "kg_each": 35.0,
+      "local_copy": "import",
+      "kg_total": 490.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Radiator foot tiles",
+      "count": 56,
+      "dimensions_m": "0.3 x 0.25 x 0.04",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 7.5,
+      "local_copy": "glass",
+      "kg_total": 420.0
+    },
+    {
+      "assembly": "Civils",
+      "part": "Service apron pavers",
+      "count": 24,
+      "dimensions_m": "0.4 x 0.25 x 0.05",
+      "material_or_contents": "sintered glass ceramic",
+      "kg_each": 12.5,
+      "local_copy": "glass",
+      "kg_total": 300.0
+    },
+    {
+      "assembly": "Communications",
+      "part": "Terminal and mast",
+      "count": 1,
+      "dimensions_m": "1.2 dish diameter; 4 mast height",
+      "material_or_contents": "Al dish, S/X band radio, clock, fiber gateway",
+      "kg_each": 215.0,
+      "local_copy": "import",
+      "kg_total": 215.0
+    },
+    {
+      "assembly": "Communications",
+      "part": "Local mesh node",
+      "count": 3,
+      "dimensions_m": "0.4 x 0.32 x 0.45",
+      "material_or_contents": "Al enclosure, antenna, battery",
+      "kg_each": 30.0,
+      "local_copy": "import",
+      "kg_total": 90.0
+    },
+    {
+      "assembly": "Freight handling",
+      "part": "Lidded export stillage",
+      "count": 2,
+      "dimensions_m": "1.4 x 1.1 x 1.1",
+      "material_or_contents": "Al honeycomb, glass cloth, padded nests",
+      "kg_each": 85.0,
+      "local_copy": "import",
+      "kg_total": 170.0
+    },
+    {
+      "assembly": "Civils",
+      "part": "Crane ground pads",
+      "count": 4,
+      "dimensions_m": "0.50 x 0.40 x 0.10",
+      "material_or_contents": "glass ceramic",
+      "kg_each": 50.0,
+      "local_copy": "glass",
+      "kg_total": 200.0
+    },
+    {
+      "assembly": "Survey",
+      "part": "Manipulator service crawler",
+      "count": 1,
+      "dimensions_m": "2.5 x 1.6 x 1.3; 2 m arm",
+      "material_or_contents": "Al truss, gear motors, stereo head, drawbar",
+      "kg_each": 750.0,
+      "local_copy": "import",
+      "kg_total": 750.0
+    },
+    {
+      "assembly": "Survey",
+      "part": "Core and grade package",
+      "count": 1,
+      "dimensions_m": "0.8 x 0.6 x 1.1",
+      "material_or_contents": "steel drill and sampler, XRF, contamination blanks",
+      "kg_each": 320.0,
+      "local_copy": "import",
+      "kg_total": 320.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Foldout ramp and winch",
+      "count": 1,
+      "dimensions_m": "5.0 x 1.9 x 0.18 ramp; 2.4 m packed",
+      "material_or_contents": "Al honeycomb, cable, powered capstan, lander sockets",
+      "kg_each": 625.0,
+      "local_copy": "import",
+      "kg_total": 625.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Knockdown A-frame",
+      "count": 1,
+      "dimensions_m": "3.4 x 2.8 x 3.4; four ground shoes",
+      "material_or_contents": "Al tubular legs, steel winch, load cell",
+      "kg_each": 380.0,
+      "local_copy": "import",
+      "kg_total": 380.0
+    },
+    {
+      "assembly": "Deployment",
+      "part": "Black-start station",
+      "count": 1,
+      "dimensions_m": "1.1 x 0.7 x 0.7",
+      "material_or_contents": "isolated 12 kWh Li-ion pack, auxiliary PV charge input, 48 V bus",
+      "kg_each": 120.0,
+      "local_copy": "import",
+      "kg_total": 120.0
+    },
+    {
+      "assembly": "Prep",
+      "part": "Sample crusher and screen",
+      "count": 1,
+      "dimensions_m": "1.4 x 1.1 x 1.4",
+      "material_or_contents": "steel jaws, ceramic screen, sealed Al hopper",
+      "kg_each": 370.0,
+      "local_copy": "import",
+      "kg_total": 370.0
+    },
+    {
+      "assembly": "Glass shop",
+      "part": "Batch glass kiln and press",
+      "count": 1,
+      "dimensions_m": "1.6 x 1.2 x 1.6; 0.30 m bore",
+      "material_or_contents": "refractory pot, Mo elements, steel die press, load cells",
+      "kg_each": 600.0,
+      "local_copy": "import",
+      "kg_total": 600.0
+    },
+    {
+      "assembly": "Glass shop",
+      "part": "Anneal and inspection bench",
+      "count": 1,
+      "dimensions_m": "1.7 x 0.8 x 1.2",
+      "material_or_contents": "steel frame, ceramic oven, polarimeter, gauges",
+      "kg_each": 280.0,
+      "local_copy": "import",
+      "kg_total": 280.0
+    },
+    {
+      "assembly": "MRE cells",
+      "part": "Twin test cartridge and furnace",
+      "count": 1,
+      "dimensions_m": "1.2 x 0.8 x 1.1; two 0.16 m bore pots",
+      "material_or_contents": "MgO liner, Mo plates, Ir faced anodes, ceramic spacers, Mo heater",
+      "kg_each": 325.0,
+      "local_copy": "import",
+      "kg_total": 325.0
+    },
+    {
+      "assembly": "MRE cells",
+      "part": "Isolated programmable supplies",
+      "count": 2,
+      "dimensions_m": "0.5 x 0.45 x 0.36; 0-10 V, 50 A",
+      "material_or_contents": "SiC, laminated Cu bus and floating measurement leads",
+      "kg_each": 38.0,
+      "local_copy": "import",
+      "kg_total": 76.0
+    },
+    {
+      "assembly": "Gas shop",
+      "part": "Gas cleanup and metering skid",
+      "count": 1,
+      "dimensions_m": "1.0 x 0.65 x 1.1",
+      "material_or_contents": "oxygen-clean steel trap, oil-free compressor, analyzer, valves",
+      "kg_each": 170.0,
+      "local_copy": "import",
+      "kg_total": 170.0
+    },
+    {
+      "assembly": "Machine shop",
+      "part": "Repair fixture and grinding bench",
+      "count": 1,
+      "dimensions_m": "1.7 x 1.0 x 1.4",
+      "material_or_contents": "diamond cutter, steel frame, clamp and gauge blocks",
+      "kg_each": 495.0,
+      "local_copy": "import",
+      "kg_total": 495.0
+    },
+    {
+      "assembly": "Assay and fab",
+      "part": "Sealed coupon deposition bench",
+      "count": 1,
+      "dimensions_m": "1.6 x 1.1 x 1.5; one 0.25 m2 carrier",
+      "material_or_contents": "steel lock, Si source, masks, dry pumps, thermal stage",
+      "kg_each": 540.0,
+      "local_copy": "import",
+      "kg_total": 540.0
+    },
+    {
+      "assembly": "Assay and fab",
+      "part": "Wired assay and inspection drawer",
+      "count": 1,
+      "dimensions_m": "1.4 x 0.8 x 1.5; 8 kW DC receptacle",
+      "material_or_contents": "XRF, optical microscopy, IV, mass spectrometer, computer, cold plate",
+      "kg_each": 410.0,
+      "local_copy": "import",
+      "kg_total": 410.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Loop pump and drainback package",
+      "count": 2,
+      "dimensions_m": "1.1 x 0.7 x 1.0; two pumps per package",
+      "material_or_contents": "metal pump, exchanger, drainback tank, glycol or silicone oil",
+      "kg_each": 165.0,
+      "local_copy": "import",
+      "kg_total": 330.0
+    },
+    {
+      "assembly": "Thermal",
+      "part": "Twin tube branch kit",
+      "count": 4,
+      "dimensions_m": "35 m supply/return x 0.04 jacket",
+      "material_or_contents": "Al pipe, flexible steel joints, insulation and coolant",
+      "kg_each": 65.0,
+      "local_copy": "import",
+      "kg_total": 260.0
+    },
+    {
+      "assembly": "Civils",
+      "part": "Portable service canopy",
+      "count": 1,
+      "dimensions_m": "4.2 x 3.2 x 2.6",
+      "material_or_contents": "Al truss, dust shutters and foil skins",
+      "kg_each": 320.0,
+      "local_copy": "import",
+      "kg_total": 320.0
+    },
+    {
+      "assembly": "Freight handling",
+      "part": "Receipt scale and rack",
+      "count": 1,
+      "dimensions_m": "1.5 x 1.1 x 0.8",
+      "material_or_contents": "Al rack, load cells, QR tag reader and clamp",
+      "kg_each": 105.0,
+      "local_copy": "import",
+      "kg_total": 105.0
+    },
+    {
+      "assembly": "Maintenance",
+      "part": "Hot cartridge and electrode pack",
+      "count": 4,
+      "dimensions_m": "0.32 x 0.24 x 0.30",
+      "material_or_contents": "MgO, Mo, Ir-facing, oxygen-compatible seals",
+      "kg_each": 25.0,
+      "local_copy": "import",
+      "kg_total": 100.0
+    },
+    {
+      "assembly": "Maintenance",
+      "part": "Spares, targets and fluids lockers",
+      "count": 4,
+      "dimensions_m": "0.85 x 0.65 x 0.75",
+      "material_or_contents": "drives, pump, contact parts, Si, seals, wash water and standards",
+      "kg_each": 160.0,
+      "local_copy": "import",
+      "kg_total": 640.0
+    }
+  ],
+  "pilot_geometry_rows": {
+    "P tracker": [
+      "Laminated cell wing",
+      "Pantograph and battens",
+      "Azimuth head and elevation yoke",
+      "Telescopic lattice mast",
+      "Anchor shoe blocks"
+    ],
+    "P battery": [
+      "Cell strings with pack monitoring",
+      "Heated pack enclosure"
+    ],
+    "P digger": [
+      "Drums with teeth",
+      "Arms and sealed drum drives",
+      "Chassis with power and avionics",
+      "Wheel and drive"
+    ],
+    "P hauler": [
+      "Tipping body and lid",
+      "Chassis, pack and actuators",
+      "Wheel and motor"
+    ],
+    "P stillage": [
+      "Lidded export stillage"
+    ],
+    "P relay": [
+      "Terminal and mast"
+    ],
+    "P rover": [
+      "Manipulator service crawler"
+    ],
+    "P gantry": [
+      "Knockdown A-frame"
+    ],
+    "P screen": [
+      "Sample crusher and screen"
+    ],
+    "P kiln": [
+      "Batch glass kiln and press"
+    ],
+    "P anneal": [
+      "Anneal and inspection bench"
+    ],
+    "P repair": [
+      "Repair fixture and grinding bench"
+    ],
+    "P oxygen": [
+      "Oxygen buffer sphere"
+    ],
+    "P warm": [
+      "Warm radiator tile and header",
+      "Shade and strut set",
+      "Radiator foot tiles"
+    ],
+    "P cold": [
+      "Cold radiator tile and header",
+      "Shade and strut set",
+      "Radiator foot tiles"
+    ],
+    "P feeder reel": [
+      "Feeder reel"
+    ],
+    "P fiber reel": [
+      "Fiber and sensor reel"
+    ],
+    "P liner": [
+      "Replaceable hopper tiles"
+    ],
+    "P die": [
+      "Casting dies"
+    ],
+    "P plinth": [
+      "Kiln plinth blocks"
+    ],
+    "P ballast": [
+      "Fixture ballast blanks"
+    ],
+    "P paver": [
+      "Service apron pavers"
+    ],
+    "P shoe": [
+      "Crane ground pads"
+    ],
+    "P converter": [
+      "Converter and protection rack"
+    ],
+    "P node": [
+      "Local mesh node"
+    ],
+    "P assay kit": [
+      "Core and grade package"
+    ],
+    "P starter": [
+      "Black-start station"
+    ],
+    "P PSU": [
+      "Isolated programmable supplies"
+    ],
+    "P drawer": [
+      "Wired assay and inspection drawer"
+    ],
+    "P spare cartridge": [
+      "Hot cartridge and electrode pack"
+    ],
+    "P locker": [
+      "Spares, targets and fluids lockers"
+    ],
+    "P test furnace": [
+      "Twin test cartridge and furnace"
+    ],
+    "P gas skid": [
+      "Gas cleanup and metering skid"
+    ],
+    "P coupon bench": [
+      "Sealed coupon deposition bench"
+    ],
+    "P loop": [
+      "Loop pump and drainback package"
+    ],
+    "P canopy": [
+      "Portable service canopy"
+    ],
+    "P scale": [
+      "Receipt scale and rack"
+    ],
+    "P feed screw": [
+      "Screw feeder and airless transfer sleeve"
+    ],
+    "P tube branch": [
+      "Twin tube branch kit"
+    ],
+    "P ramp": [
+      "Foldout ramp and winch"
+    ]
+  },
+  "surface_hardware_assigned_kg": 8827377.0
+}

@@ -1,0 +1,56 @@
+# Source and boundary definitions in notes/sources.md and notes/design.md.
+# All allocations, exact ramp knots and industrial service contracts are scenario ASSUMPTIONS.
+as_of: '2026-11-27'
+end_year: 3000
+# Interpolate geometrically in completed annual flights. H1/H2 run rates are not annual counts.
+fleet_knots: {2026: 4, 2027: 52, 2028: 250, 2029: 1500, 2030: 10000}
+moon_share: 0.025
+mercury_share: 0.04
+mercury_assembly_max_years: 3
+moon_receiver_dry_t: 120
+moon_delta_v_km_s: 6.30
+moon_isp_s: 365
+moon_storage_loss_per_day: 0.0005
+moon_line_efficiency: 0.98
+moon_tanker_fraction_of_LEO: 0.80
+depot_capacity_t: 1600
+moon_cargo_limit_t: 100
+import_lunar_glass: false
+moon_earned_local_fraction: 1.0 # fraction of peer accepted glass and stock yields, not mass closure
+moon_pilot_support_t_yr: 2  # reserve, until industrial handover incl. extension
+mercury_fluid_fraction_of_LEO: 0.875
+mercury_first_flight_budget: 100000 # nonbinding in baseline; tested against 200 flights
+mercury_pods_per_flight: 4
+mercury_regional_supplier_t_yr: 5000 # unbooked, input at surface; separate from Earth slots
+mercury_compute_packages_yr: 30000000 # unbooked service quota; MERC local-fab scale
+mercury_power_factor: 1.0
+mercury_transit_extra_yr: 0
+terminal_t_yr: 17761
+mercury_operating_years: 20 # finite batch, reserve lifecycle service per new pair
+cases:
+  AMBITIOUS:
+    cadence_time_stretch: 1
+    leo_t: 200
+    v4_year: 2030
+    earth_demo_ready: 2030 # independent payload readiness, assumption
+    lunar_access_year: 2029
+    mercury_assembly_ready: 2034
+    moon_slots_max_yr: 240
+    mercury_slots_max_yr: 360
+    full_load_USD_kg: 100
+    daughter_years: 5.2
+    district_doubling_years: 25
+    lunar_cargo_t: 100
+  CAUTIOUS:
+    cadence_time_stretch: 2
+    leo_t: 100
+    v4_year: 9999
+    earth_demo_ready: 2033
+    lunar_access_year: 2032
+    mercury_assembly_ready: 2040
+    moon_slots_max_yr: 110
+    mercury_slots_max_yr: 110
+    full_load_USD_kg: 1400
+    daughter_years: 13.3
+    district_doubling_years: 40
+    lunar_cargo_t: 72

@@ -1,0 +1,156 @@
+# Unless attributed in notes/element_research.md, inputs are sizing assumptions.
+element:
+  side_m: 100
+  bay_side_m: 10
+  active_fraction: 0.90
+  aging_factor: 0.85
+  reference_K: 301
+  pv_relative_temp_per_K: 0.0023
+  pv_absorptance: 0.90
+  pv_emissivity_front: 0.74
+  pv_emissivity_back: 0.85
+  pv_efficiency: 0.30
+  pv_limit_K: 450
+  pv_stack_kg_m2: 0.137
+  pv_carrier_kg_m2: 0.071
+  pv_encapsulation_kg_m2: 0.100
+  pv_collection_harness_kg_m2: 0.025
+  comparison_structure_kg_m2: 0.115
+  shadowed_radiator_emissivity_each_face: 0.88
+  radiator_view_factor: 0.85
+  radiator_kg_m2: 3.0
+  radiator_K: 310
+  radiator_module_side_m: 5
+  radiator_max_utilization: 0.85
+  pmad_efficiency: 0.96
+  hotel_fraction_of_raw_dc: 0.03
+  propellant_fraction_of_dry: 0.12
+  dry_mass_growth_fraction: 0.25
+  mercury_finished_dry_mass_fraction: 0.90
+  mercury_feed_yield: 0.60
+  mercury_surface_escape_m_s: 4250
+  mercury_circular_source_AU: 0.387098
+  tug_effective_exhaust_m_s: 30000
+  thruster_efficiency: 0.60
+  mission_life_years: 5
+  trim_area_fraction: 0.04
+  normal_reflectance_active: 0.10
+  drag_area_inactive_Cr: 0.10
+  storm_reserved_nameplate_fraction: 0.10
+  concentrator:
+    throughput: 0.90
+    mirror_absorptance: 0.06
+    mirror_emissivity_sum: 0.75
+    mirror_kg_m2: 0.065
+    concentration: 4
+    receiver_kg_m2: 2.0
+    efficiency_at_reference: 0.32
+    limit_K: 500
+  brayton:
+    concentration: 100
+    hot_limit_K: 1050
+    cold_K: 500
+    cavity_apparent_emissivity: 0.9
+    fraction_of_carnot: 0.48
+    converter_kg_per_kW_thermal: 0.8
+  solar_laser:
+    concentration: 500
+    reference_optical_efficiency_at_gain: 0.012
+    temperature_penalty_per_K: 0.003
+    gain_head_K: 330
+    gain_head_kg_per_kW_thermal: 0.3
+beaming:
+  link_distances_AU: [0.1, 0.3, 0.6, 1.0, 1.5]
+  capture_fraction: 0.85
+  gaussian_truncation_radius_over_waist: 1.5
+  pointing_offset_over_receiver_radius: 0.10
+  local_distance_AU: 0.001
+  optical_tx_diameter_m: 5
+  optical_terminal_dc_nameplate_W: 40000
+  baseline_wavelength_m: 1.0e-6
+  optical_M_squared: 1.3
+  optical_dc_to_launched_beam: 0.45
+  optical_receiver_dc_at_design_flux: 0.50
+  link_modes:
+    - {name: 2.45 GHz, frequency_Hz: 2.45e9, tx_eff: 0.70, rx_eff: 0.80, tx_m: 100}
+    - {name: 5.8 GHz, frequency_Hz: 5.8e9, tx_eff: 0.55, rx_eff: 0.75, tx_m: 100}
+    - {name: 35 GHz, frequency_Hz: 35.e9, tx_eff: 0.42, rx_eff: 0.65, tx_m: 100}
+    - {name: 94 GHz, frequency_Hz: 94.e9, tx_eff: 0.30, rx_eff: 0.55, tx_m: 100}
+    - {name: 1.0 um, wavelength_m: 1.0e-6, tx_eff: 0.45, rx_eff: 0.50, tx_m: 5}
+    - {name: 0.5 um, wavelength_m: 5.0e-7, tx_eff: 0.22, rx_eff: 0.45, tx_m: 5}
+  rf_lift:
+    frequency_Hz: 200.e6
+    target_radius_m: [1.e6, 1.e7, 1.e8]
+    relay_radius_AU: [0.02, 0.05, 0.10]
+    target_shell_solar_radii: 1.1
+    dc_to_RF: 0.50
+    incident_RF_to_lift: 0.1125
+orbit:
+  baseline_AU: 0.55
+  range_AU: [0.10, 1.50]
+  lanes_AU: [[0.23, 0.30], [0.48, 0.68]]
+  sunset_outage_s: 86400
+  total_stationkeeping_allocation_m_s_per_year: 400
+  baseline_pitch_factor: 1.6
+
+industry:
+  # Engineering assumptions unless a measured value is attributed in notes/industry_research.md.
+  solar_luminosity_W: 3.828e26
+  mercury_mass_kg: 3.3010e23
+  mercury_radius_km: 2439.7
+  mercury_orbit_AU: 0.387098
+  moon_mass_kg: 7.346e22
+  ceres_mass_kg: 9.38392e20
+  target_capture_fractions: [1.0e-6, 1.0e-3, 1.0e-2, 0.1, 1.0]
+  fallback_orbit_AU: 0.4
+  fallback_areal_density_g_m2: [5, 20, 50, 100]
+  fallback_specific_electric_W_kg: [100, 500, 1000, 2000, 5000]
+  fallback_nominal_density_g_m2: 20
+  fallback_nominal_specific_electric_W_kg: 2000
+  fallback_beam_over_electric: 0.5
+  fallback_composition: {Si: 0.45, Al: 0.35, Mg: 0.10, O: 0.10}
+  mercury_ore_mass_fractions: {Si: 0.25, Al: 0.05, Mg: 0.13, Fe: 0.02, S: 0.025, O: 0.40, Ca: 0.05}
+  recovery: 0.60
+  accessible_depth_km: 10
+  accessible_area_fraction: 0.25
+  crust_density_kg_m3: 2900
+  mining_MJ_per_kg_ore: 1
+  net_ore_heat_MJ_per_kg_ore: 1
+  reducing_MJ_kg: {Si: 65, Al: 60, Mg: 55, Fe: 12, O: 5, S: 10, Ca: 55}
+  purification_MJ_kg: {Si: 100, Al: 15, Mg: 10, Fe: 10}
+  forming_MJ_kg: 20
+  unknown_material_processing_MJ_kg: 200
+  factory_MJ_kg: 180
+  factory_ore_yield: 0.10
+  factory_import_mass_fraction: 0.01
+  import_limit_kg_yr: 1.0e8
+  seed_kg: 100000
+  seed_commission_year: 3
+  extra_deployment_yr: 0.25
+  placement_MJ_kg: 45
+  placement_exhaust_km_s: 30
+  placement_efficiency: 0.60
+  electrolytic_O2_propulsion_assumed: true
+  mercury_escape_km_s: 4.25
+  moon_escape_km_s: 2.38
+  mercury_launch_km_s: 4.5
+  driver_efficiency: 0.75
+  driver_accel_g: 50
+  package_payload_kg: 100
+  effective_launch_mass_multiplier: 1.15
+  cad_driver_cadence_s: 300
+  radiator_K: 400
+  radiator_emissivity: 0.9
+  radiator_sky_factor: 0.75
+  radiator_environment_K: 150
+  PV_design_flux_W_m2: 6200
+  PV_efficiency: 0.25
+  PV_duty: 0.65
+  PV_link_efficiency: 0.90
+  collector_lifetime_yr: 100
+  horizon_yr: 500
+  time_step_yr: 0.025
+  cases:
+    optimistic: {power_W_kg_factory: 40, heat_limit_W_kg_factory: 35, fabrication_kg_kg_yr: 3, mine_kg_kg_yr: 70, launch_kg_kg_yr: 5, industrial_mass_scale_kg: 3.0e16, replication_share: 0.65}
+    central: {power_W_kg_factory: 15, heat_limit_W_kg_factory: 12, fabrication_kg_kg_yr: 1, mine_kg_kg_yr: 25, launch_kg_kg_yr: 2, industrial_mass_scale_kg: 3.0e15, replication_share: 0.55}
+    pessimistic: {power_W_kg_factory: 4, heat_limit_W_kg_factory: 3, fabrication_kg_kg_yr: 0.35, mine_kg_kg_yr: 5, launch_kg_kg_yr: 0.5, industrial_mass_scale_kg: 3.0e14, replication_share: 0.40}

@@ -1,0 +1,10 @@
+- **Cold solar ceiling:** \(3.12\times10^{-10}\epsilon\) m/s², with exhaust at **618 km/s at infinity**. That is **485×** the photon-rocket limit at equal power.
+- **Scope:** The ceiling requires a minimum feedstock binding energy. Hot gas or an already escaping wind changes the energy budget. **Partly known.**
+- **Likely new:** Acceleration and luminosity imply a minimum escaping mass flux. At half the solar ceiling, even allowing for photon thrust, the engine would require at least **\(1.33\times10^{14}\) kg/s** of newly lifted gas.
+- At the full cold solar ceiling, the mass loss is **\(1.00\times10^{15}\) kg/s**, roughly **760,000×** the observed nominal solar wind.
+- In 196 MIST tracks, the highest sampled ceiling is **\(1.34\times10^{-5}\) m/s²**. A **0.1-solar-mass** star leads in modeled full-lifetime free-space displacement among complete tracks. **Likely new sweep.**
+- A nominal solar twin falls below the adopted Gaia DR3 acceleration threshold beyond **0.0019 pc**, and below the Hipparcos–Gaia benchmark beyond **0.19 pc**, even with favorable projection.
+- **Radial velocity is the most sensitive channel for quiet solar twins in this comparison.** The cold ceiling gives **9.84 cm/s per decade**. The project’s fusion stretch and ceiling give **5.0 and 100 cm/s per year**.
+- Huang et al. already searched Gaia DR3 for stellar-engine acceleration. The proposed contribution is the **joint acceleration and mass-loss exclusion test**. [Huang et al. 2026](https://arxiv.org/abs/2608.16060)
+- SciPy reproduced the analytic optimum. Seven MIST tracks were incomplete, and the original Bădescu–Cathcart 2000 text and Svoronos numerical derivation remain **unverified**.
+- [Technical writeup](/workspace/dyson-swarm/research/novel/A_speedlimit/RESULT.md) · [Code](/workspace/dyson-swarm/research/novel/A_speedlimit/speedlimit.py) · [Tables](/workspace/dyson-swarm/research/novel/A_speedlimit/out/tables.md) · [Prior-art log](/workspace/dyson-swarm/research/novel/A_speedlimit/prior_art.md)

@@ -1,0 +1,110 @@
+{
+  "inputs": {
+    "mine": {
+      "value": 5.0,
+      "unit": "megajoule / kilogram"
+    },
+    "refine": {
+      "value": 70.0,
+      "unit": "megajoule / kilogram"
+    },
+    "form": {
+      "value": 15.0,
+      "unit": "megajoule / kilogram"
+    },
+    "place": {
+      "value": 0.0,
+      "unit": "megajoule / kilogram"
+    },
+    "launch": {
+      "value": 11.2890625,
+      "unit": "megajoule / kilogram"
+    }
+  },
+  "total_build": {
+    "value": 101.2890625,
+    "unit": "megajoule / kilogram"
+  },
+  "reflected": {
+    "power_per_mass": {
+      "value": 1212288.8832545124,
+      "unit": "watt / kilogram"
+    },
+    "lifetime_energy": {
+      "value": 191284638.31096298,
+      "unit": "megajoule / kilogram"
+    },
+    "eroi": {
+      "value": 1888502.4067723302,
+      "unit": "dimensionless"
+    },
+    "payback": {
+      "value": 0.0009670360987896608,
+      "unit": "day"
+    }
+  },
+  "hotspot": {
+    "power_per_mass": {
+      "value": 1020141.0952586721,
+      "unit": "watt / kilogram"
+    },
+    "lifetime_energy": {
+      "value": 160966023.13867536,
+      "unit": "megajoule / kilogram"
+    },
+    "eroi": {
+      "value": 1589174.775298916,
+      "unit": "dimensionless"
+    },
+    "payback": {
+      "value": 0.001149181341401855,
+      "unit": "day"
+    }
+  },
+  "factory": {
+    "power_per_mass": {
+      "value": 2121.5055456953964,
+      "unit": "watt / kilogram"
+    },
+    "lifetime_energy": {
+      "value": 334748.1170441852,
+      "unit": "megajoule / kilogram"
+    },
+    "eroi": {
+      "value": 3304.8792118515776,
+      "unit": "dimensionless"
+    },
+    "payback": {
+      "value": 0.5525920564512349,
+      "unit": "day"
+    }
+  },
+  "min_factory_share_for_mirror_energy": {
+    "value": 3.025829193435919e-06,
+    "unit": "dimensionless"
+  },
+  "mercury_natural_disk_power": {
+    "value": 1.6986038774194992e+17,
+    "unit": "watt"
+  },
+  "R_factory_beam_over_disk_power": {
+    "value": 1348788.8674083038,
+    "unit": "dimensionless"
+  },
+  "R_replacement_electric_power": {
+    "value": 1.7330875450637277e+19,
+    "unit": "watt"
+  },
+  "R_replacement_beam_over_disk_power": {
+    "value": 408.1204730785416,
+    "unit": "dimensionless"
+  },
+  "seed_mirror_process_power": {
+    "value": 160482.8353550333,
+    "unit": "watt"
+  },
+  "separate_mirror_radiator_mass": {
+    "value": 0.0,
+    "unit": "kilogram"
+  }
+}

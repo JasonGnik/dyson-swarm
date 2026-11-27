@@ -1,0 +1,1252 @@
+{
+  "status": "Conditional civil terminal service; qualified receipts zero on both bodies",
+  "lunar": {
+    "gross_t": 500.0,
+    "expected_net_t": 450.0,
+    "gross_for_500_t_net": 555.5555555555555,
+    "calendar_h": 8760,
+    "work_h": 3000,
+    "payload_kinetic_MWh": 434.02777777777777,
+    "ancillary_MWh": 65.1041666666666,
+    "grid_MWh": 767.8952991452991,
+    "conversion_MWh": 268.7633547008547,
+    "calendar_kW": 87.6592807243492,
+    "work_kW": 255.96509971509968,
+    "depot_only_MWh": 31.02,
+    "assumed_grid_to_moving_eta": 0.65,
+    "radiator_cases": [
+      {
+        "partition": "conversion loss only",
+        "effective_sink_K": 250,
+        "effective_face_K": 350,
+        "loss_MWh": 268.7633547008547,
+        "work_kW": 89.5877849002849,
+        "net_W_m2": 490.94101721298813,
+        "effective_area_m2": 182.48176819460667
+      },
+      {
+        "partition": "conversion loss only",
+        "effective_sink_K": 300,
+        "effective_face_K": 350,
+        "loss_MWh": 268.7633547008547,
+        "work_kW": 89.5877849002849,
+        "net_W_m2": 305.45598199344136,
+        "effective_area_m2": 293.29196408472535
+      },
+      {
+        "partition": "conversion loss only",
+        "effective_sink_K": 350,
+        "effective_face_K": 350,
+        "loss_MWh": 268.7633547008547,
+        "work_kW": 89.5877849002849,
+        "net_W_m2": 0.0,
+        "effective_area_m2": null
+      },
+      {
+        "partition": "ancillary energy also thermalized locally",
+        "effective_sink_K": 250,
+        "effective_face_K": 350,
+        "loss_MWh": 333.8675213675213,
+        "work_kW": 111.28917378917376,
+        "net_W_m2": 490.94101721298813,
+        "effective_area_m2": 226.6854263287039
+      },
+      {
+        "partition": "ancillary energy also thermalized locally",
+        "effective_sink_K": 300,
+        "effective_face_K": 350,
+        "loss_MWh": 333.8675213675213,
+        "work_kW": 111.28917378917376,
+        "net_W_m2": 305.45598199344136,
+        "effective_area_m2": 364.3378435835096
+      },
+      {
+        "partition": "ancillary energy also thermalized locally",
+        "effective_sink_K": 350,
+        "effective_face_K": 350,
+        "loss_MWh": 333.8675213675213,
+        "work_kW": 111.28917378917376,
+        "net_W_m2": 0.0,
+        "effective_area_m2": null
+      }
+    ]
+  },
+  "mercury": {
+    "work_h": 2615.948559,
+    "calendar_h": 8766,
+    "park_MJ_kg": 4.858024293811085,
+    "heat_MJ_kg": 40.141975706188916,
+    "grid_MJ_kg": 45,
+    "accounting_efficiency": 0.10795609541802412,
+    "signed_panel_kW_by_sink": {
+      "270": 69.92041571650873,
+      "330": 40.43800343280303,
+      "350": 26.28251750500473,
+      "400": -21.267247896553855
+    },
+    "regional_demand": {
+      "years": 6001,
+      "founding_t": 17761.005954668508,
+      "peak_t_per_district": 29989.0717668199,
+      "first_year_at_computed_max": 2406,
+      "network_peak_t": 22401836.609814465,
+      "qualification": "Fixed original cohort demands, separate whole service stages. Additional manufacturing and energy availability unproven."
+    },
+    "dispatch_options": {
+      "parking_dedicated": {
+        "attempts_per_service_age": 18,
+        "transfers": 72,
+        "gross_t": 222.68110937717205,
+        "surface_GWh": 2.783513867214651,
+        "cruise_GWh": 18.626036059581125,
+        "selection": "Reference service to individual customers. Orbit insertion and matched delivery unqualified."
+      },
+      "parking_pooled": {
+        "transfers": 33,
+        "gross_t": 180.04326334696978,
+        "surface_GWh": 2.250540791837122,
+        "selection": "Conditional common-destination alternative. Distribution from shared berth unpriced."
+      },
+      "direct": {
+        "gross_t": null,
+        "surface_GWh": null,
+        "selection": "No completed custody or arrival-matching service in the manifest."
+      }
+    },
+    "first_site_designs": [
+      {
+        "groups_per_branch": 20,
+        "branches": 2,
+        "rows": [
+          {
+            "part": "shielded cooling panel",
+            "count": 800,
+            "kg": 320000.0,
+            "earth_baseline_kg": 31999.999999999993,
+            "earth_kg_range": [
+              63532.94752329983,
+              143499.6927897194
+            ],
+            "conditional_local_kg_range": [
+              176500.3072102806,
+              256467.05247670016
+            ]
+          },
+          {
+            "part": "pump and shade station",
+            "count": 160,
+            "kg": 160000.0,
+            "earth_baseline_kg": 48000.00000000001,
+            "earth_kg_range": [
+              48000.00000000001,
+              48000.00000000001
+            ],
+            "conditional_local_kg_range": [
+              112000.0,
+              112000.0
+            ]
+          },
+          {
+            "part": "bus isolation and power equipment",
+            "count": 8,
+            "kg": 8000.0,
+            "earth_baseline_kg": 2960.0,
+            "earth_kg_range": [
+              2960.0,
+              2960.0
+            ],
+            "conditional_local_kg_range": [
+              5040.0,
+              5040.0
+            ]
+          },
+          {
+            "part": "covered receiving and inspection bay",
+            "count": 4,
+            "kg": 24000.0,
+            "earth_baseline_kg": 1679.9999999999989,
+            "earth_kg_range": [
+              1679.9999999999989,
+              1679.9999999999989
+            ],
+            "conditional_local_kg_range": [
+              22320.0,
+              22320.0
+            ]
+          },
+          {
+            "part": "cargo handling and metrology cart",
+            "count": 8,
+            "kg": 16000.0,
+            "earth_baseline_kg": 3680.0,
+            "earth_kg_range": [
+              3680.0,
+              3680.0
+            ],
+            "conditional_local_kg_range": [
+              12320.0,
+              12320.0
+            ]
+          },
+          {
+            "part": "return-goods and critical spares store",
+            "count": 4,
+            "kg": 12000.0,
+            "earth_baseline_kg": 1319.9999999999998,
+            "earth_kg_range": [
+              1319.9999999999998,
+              1319.9999999999998
+            ],
+            "conditional_local_kg_range": [
+              10680.0,
+              10680.0
+            ]
+          },
+          {
+            "part": "utility trenches and powered connectors",
+            "count": 8,
+            "kg": 12000.0,
+            "earth_baseline_kg": 2040.0000000000007,
+            "earth_kg_range": [
+              2040.0000000000007,
+              2040.0000000000007
+            ],
+            "conditional_local_kg_range": [
+              9960.0,
+              9960.0
+            ]
+          }
+        ],
+        "utility_t": 552.0,
+        "mass_including_old_reserve_t": 8896.0,
+        "legacy_implicit_earth_reserve_t": 2724.96,
+        "utility_earth_pct_range": [
+          22.32118614552533,
+          36.80791536045641
+        ],
+        "funding": [
+          {
+            "utility_earth_t": 123.21294752329983,
+            "available_product_earth_t": 37.59901590946166,
+            "attempt_sets": 12,
+            "tender_t": 148.4540729181147,
+            "expected_pairs": 10.943999999999999
+          },
+          {
+            "utility_earth_t": 203.1796927897194,
+            "available_product_earth_t": 32.40117746714439,
+            "attempt_sets": 10,
+            "tender_t": 123.71172743176224,
+            "expected_pairs": 9.12
+          }
+        ]
+      },
+      {
+        "groups_per_branch": 2,
+        "branches": 2,
+        "rows": [
+          {
+            "part": "shielded cooling panel",
+            "count": 80,
+            "kg": 32000.0,
+            "earth_baseline_kg": 3199.9999999999995,
+            "earth_kg_range": [
+              6353.294752329984,
+              14349.969278971941
+            ],
+            "conditional_local_kg_range": [
+              17650.03072102806,
+              25646.705247670016
+            ]
+          },
+          {
+            "part": "pump and shade station",
+            "count": 16,
+            "kg": 16000.0,
+            "earth_baseline_kg": 4800.000000000001,
+            "earth_kg_range": [
+              4800.000000000001,
+              4800.000000000001
+            ],
+            "conditional_local_kg_range": [
+              11200.0,
+              11200.0
+            ]
+          },
+          {
+            "part": "bus isolation and power equipment",
+            "count": 8,
+            "kg": 8000.0,
+            "earth_baseline_kg": 2960.0,
+            "earth_kg_range": [
+              2960.0,
+              2960.0
+            ],
+            "conditional_local_kg_range": [
+              5040.0,
+              5040.0
+            ]
+          },
+          {
+            "part": "covered receiving and inspection bay",
+            "count": 4,
+            "kg": 24000.0,
+            "earth_baseline_kg": 1679.9999999999989,
+            "earth_kg_range": [
+              1679.9999999999989,
+              1679.9999999999989
+            ],
+            "conditional_local_kg_range": [
+              22320.0,
+              22320.0
+            ]
+          },
+          {
+            "part": "cargo handling and metrology cart",
+            "count": 8,
+            "kg": 16000.0,
+            "earth_baseline_kg": 3680.0,
+            "earth_kg_range": [
+              3680.0,
+              3680.0
+            ],
+            "conditional_local_kg_range": [
+              12320.0,
+              12320.0
+            ]
+          },
+          {
+            "part": "return-goods and critical spares store",
+            "count": 4,
+            "kg": 12000.0,
+            "earth_baseline_kg": 1319.9999999999998,
+            "earth_kg_range": [
+              1319.9999999999998,
+              1319.9999999999998
+            ],
+            "conditional_local_kg_range": [
+              10680.0,
+              10680.0
+            ]
+          },
+          {
+            "part": "utility trenches and powered connectors",
+            "count": 8,
+            "kg": 12000.0,
+            "earth_baseline_kg": 2040.0000000000007,
+            "earth_kg_range": [
+              2040.0000000000007,
+              2040.0000000000007
+            ],
+            "conditional_local_kg_range": [
+              9960.0,
+              9960.0
+            ]
+          }
+        ],
+        "utility_t": 120.0,
+        "mass_including_old_reserve_t": 8464.0,
+        "legacy_implicit_earth_reserve_t": 2724.96,
+        "utility_earth_pct_range": [
+          19.027745626941652,
+          25.69164106580995
+        ],
+        "funding": [
+          {
+            "utility_earth_t": 22.833294752329984,
+            "available_product_earth_t": 44.12369333957471,
+            "attempt_sets": 14,
+            "tender_t": 173.19641840446712,
+            "expected_pairs": 12.767999999999999
+          },
+          {
+            "utility_earth_t": 30.82996927897194,
+            "available_product_earth_t": 43.603909495342975,
+            "attempt_sets": 14,
+            "tender_t": 173.19641840446712,
+            "expected_pairs": 12.767999999999999
+          }
+        ]
+      },
+      {
+        "groups_per_branch": 3,
+        "branches": 2,
+        "rows": [
+          {
+            "part": "shielded cooling panel",
+            "count": 120,
+            "kg": 48000.0,
+            "earth_baseline_kg": 4799.999999999999,
+            "earth_kg_range": [
+              9529.942128494975,
+              21524.95391845791
+            ],
+            "conditional_local_kg_range": [
+              26475.04608154209,
+              38470.05787150502
+            ]
+          },
+          {
+            "part": "pump and shade station",
+            "count": 24,
+            "kg": 24000.0,
+            "earth_baseline_kg": 7200.000000000002,
+            "earth_kg_range": [
+              7200.000000000002,
+              7200.000000000002
+            ],
+            "conditional_local_kg_range": [
+              16800.0,
+              16800.0
+            ]
+          },
+          {
+            "part": "bus isolation and power equipment",
+            "count": 8,
+            "kg": 8000.0,
+            "earth_baseline_kg": 2960.0,
+            "earth_kg_range": [
+              2960.0,
+              2960.0
+            ],
+            "conditional_local_kg_range": [
+              5040.0,
+              5040.0
+            ]
+          },
+          {
+            "part": "covered receiving and inspection bay",
+            "count": 4,
+            "kg": 24000.0,
+            "earth_baseline_kg": 1679.9999999999989,
+            "earth_kg_range": [
+              1679.9999999999989,
+              1679.9999999999989
+            ],
+            "conditional_local_kg_range": [
+              22320.0,
+              22320.0
+            ]
+          },
+          {
+            "part": "cargo handling and metrology cart",
+            "count": 8,
+            "kg": 16000.0,
+            "earth_baseline_kg": 3680.0,
+            "earth_kg_range": [
+              3680.0,
+              3680.0
+            ],
+            "conditional_local_kg_range": [
+              12320.0,
+              12320.0
+            ]
+          },
+          {
+            "part": "return-goods and critical spares store",
+            "count": 4,
+            "kg": 12000.0,
+            "earth_baseline_kg": 1319.9999999999998,
+            "earth_kg_range": [
+              1319.9999999999998,
+              1319.9999999999998
+            ],
+            "conditional_local_kg_range": [
+              10680.0,
+              10680.0
+            ]
+          },
+          {
+            "part": "utility trenches and powered connectors",
+            "count": 8,
+            "kg": 12000.0,
+            "earth_baseline_kg": 2040.0000000000007,
+            "earth_kg_range": [
+              2040.0000000000007,
+              2040.0000000000007
+            ],
+            "conditional_local_kg_range": [
+              9960.0,
+              9960.0
+            ]
+          }
+        ],
+        "utility_t": 144.0,
+        "mass_including_old_reserve_t": 8488.0,
+        "legacy_implicit_earth_reserve_t": 2724.96,
+        "utility_earth_pct_range": [
+          19.729126478121508,
+          28.058995776706883
+        ],
+        "funding": [
+          {
+            "utility_earth_t": 28.409942128494976,
+            "available_product_earth_t": 43.76121126012398,
+            "attempt_sets": 14,
+            "tender_t": 173.19641840446712,
+            "expected_pairs": 12.767999999999999
+          },
+          {
+            "utility_earth_t": 40.40495391845791,
+            "available_product_earth_t": 42.98153549377639,
+            "attempt_sets": 14,
+            "tender_t": 173.19641840446712,
+            "expected_pairs": 12.767999999999999
+          }
+        ]
+      }
+    ],
+    "thermal_cases": [
+      {
+        "demand": "MD_low",
+        "t_yr": 136.08290017493846,
+        "sink_K": 270,
+        "grid_service_GWh": 1.7010362521867308,
+        "parked_GWh": 0.18363723195058884,
+        "incremental_pump_GWh": 0.006788742337784431,
+        "service_heat_GWh": 1.517399020236142,
+        "service_heat_work_MW": 0.5800569032657886,
+        "work_bus_MW": 0.6528511383180129,
+        "calendar_bus_MW": 0.1948237502309509,
+        "active_panel_count": 9,
+        "required_online_face_m2": 900,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": true,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 5211.099904242283,
+          "2": 326.60910150650784,
+          "3": 653.2182030130157
+        }
+      },
+      {
+        "demand": "MD_low",
+        "t_yr": 136.08290017493846,
+        "sink_K": 330,
+        "grid_service_GWh": 1.7010362521867308,
+        "parked_GWh": 0.18363723195058884,
+        "incremental_pump_GWh": 0.0022639641547886323,
+        "service_heat_GWh": 1.517399020236142,
+        "service_heat_work_MW": 0.5800569032657886,
+        "work_bus_MW": 0.6511214490366894,
+        "calendar_bus_MW": 0.1943075765847045,
+        "active_panel_count": 15,
+        "required_online_face_m2": 1500,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": true,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 3031.2737166921947,
+          "2": 189.45460729326217,
+          "3": 378.90921458652434
+        }
+      },
+      {
+        "demand": "MD_low",
+        "t_yr": 136.08290017493846,
+        "sink_K": 350,
+        "grid_service_GWh": 1.7010362521867308,
+        "parked_GWh": 0.18363723195058884,
+        "incremental_pump_GWh": 0.0009555424276445952,
+        "service_heat_GWh": 1.517399020236142,
+        "service_heat_work_MW": 0.5800569032657886,
+        "work_bus_MW": 0.6506212779906485,
+        "calendar_bus_MW": 0.1941583156073894,
+        "active_panel_count": 23,
+        "required_online_face_m2": 2300,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": false,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 1971.8619091415683,
+          "2": 123.24136932134802,
+          "3": 246.48273864269603
+        }
+      },
+      {
+        "demand": "MD_low",
+        "t_yr": 136.08290017493846,
+        "sink_K": 400,
+        "grid_service_GWh": 1.7010362521867308,
+        "parked_GWh": 0.18363723195058884,
+        "incremental_pump_GWh": null,
+        "service_heat_GWh": 1.517399020236142,
+        "service_heat_work_MW": 0.5800569032657886,
+        "work_bus_MW": null,
+        "calendar_bus_MW": null,
+        "active_panel_count": null,
+        "required_online_face_m2": null,
+        "full_blocks_with_spare": null,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 0,
+          "2": 0,
+          "3": 0
+        }
+      },
+      {
+        "demand": "MD_high",
+        "t_yr": 148.4540729181147,
+        "sink_K": 270,
+        "grid_service_GWh": 1.8556759114764336,
+        "parked_GWh": 0.20033152576427873,
+        "incremental_pump_GWh": 0.007405900732128469,
+        "service_heat_GWh": 1.6553443857121548,
+        "service_heat_work_MW": 0.632789349017224,
+        "work_bus_MW": 0.7122012418014686,
+        "calendar_bus_MW": 0.2125350002519464,
+        "active_panel_count": 10,
+        "required_online_face_m2": 1000,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": true,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 5211.099904242283,
+          "2": 326.60910150650784,
+          "3": 653.2182030130157
+        }
+      },
+      {
+        "demand": "MD_high",
+        "t_yr": 148.4540729181147,
+        "sink_K": 330,
+        "grid_service_GWh": 1.8556759114764336,
+        "parked_GWh": 0.20033152576427873,
+        "incremental_pump_GWh": 0.002469779077951235,
+        "service_heat_GWh": 1.6553443857121548,
+        "service_heat_work_MW": 0.632789349017224,
+        "work_bus_MW": 0.7103143080400248,
+        "calendar_bus_MW": 0.21197190172876854,
+        "active_panel_count": 16,
+        "required_online_face_m2": 1600,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": true,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 3031.2737166921947,
+          "2": 189.45460729326217,
+          "3": 378.90921458652434
+        }
+      },
+      {
+        "demand": "MD_high",
+        "t_yr": 148.4540729181147,
+        "sink_K": 350,
+        "grid_service_GWh": 1.8556759114764336,
+        "parked_GWh": 0.20033152576427873,
+        "incremental_pump_GWh": 0.001042409921066831,
+        "service_heat_GWh": 1.6553443857121548,
+        "service_heat_work_MW": 0.632789349017224,
+        "work_bus_MW": 0.7097686668988894,
+        "calendar_bus_MW": 0.2118090715716975,
+        "active_panel_count": 25,
+        "required_online_face_m2": 2500,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": false,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 1971.8619091415683,
+          "2": 123.24136932134802,
+          "3": 246.48273864269603
+        }
+      },
+      {
+        "demand": "MD_high",
+        "t_yr": 148.4540729181147,
+        "sink_K": 400,
+        "grid_service_GWh": 1.8556759114764336,
+        "parked_GWh": 0.20033152576427873,
+        "incremental_pump_GWh": null,
+        "service_heat_GWh": 1.6553443857121548,
+        "service_heat_work_MW": 0.632789349017224,
+        "work_bus_MW": null,
+        "calendar_bus_MW": null,
+        "active_panel_count": null,
+        "required_online_face_m2": null,
+        "full_blocks_with_spare": null,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 0,
+          "2": 0,
+          "3": 0
+        }
+      },
+      {
+        "demand": "fixed_18_sets",
+        "t_yr": 222.68110937717205,
+        "sink_K": 270,
+        "grid_service_GWh": 2.783513867214651,
+        "parked_GWh": 0.3004972886464181,
+        "incremental_pump_GWh": 0.011108851098192707,
+        "service_heat_GWh": 2.4830165785682325,
+        "service_heat_work_MW": 0.949184023525836,
+        "work_bus_MW": 1.068301862702203,
+        "calendar_bus_MW": 0.3188025003779197,
+        "active_panel_count": 14,
+        "required_online_face_m2": 1400,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": true,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 5211.099904242283,
+          "2": 326.60910150650784,
+          "3": 653.2182030130157
+        }
+      },
+      {
+        "demand": "fixed_18_sets",
+        "t_yr": 222.68110937717205,
+        "sink_K": 330,
+        "grid_service_GWh": 2.783513867214651,
+        "parked_GWh": 0.3004972886464181,
+        "incremental_pump_GWh": 0.0037046686169268533,
+        "service_heat_GWh": 2.4830165785682325,
+        "service_heat_work_MW": 0.949184023525836,
+        "work_bus_MW": 1.0654714620600372,
+        "calendar_bus_MW": 0.31795785259315285,
+        "active_panel_count": 24,
+        "required_online_face_m2": 2400,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": false,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 3031.2737166921947,
+          "2": 189.45460729326217,
+          "3": 378.90921458652434
+        }
+      },
+      {
+        "demand": "fixed_18_sets",
+        "t_yr": 222.68110937717205,
+        "sink_K": 350,
+        "grid_service_GWh": 2.783513867214651,
+        "parked_GWh": 0.3004972886464181,
+        "incremental_pump_GWh": 0.0015636148816002469,
+        "service_heat_GWh": 2.4830165785682325,
+        "service_heat_work_MW": 0.949184023525836,
+        "work_bus_MW": 1.0646530003483343,
+        "calendar_bus_MW": 0.3177136073575464,
+        "active_panel_count": 37,
+        "required_online_face_m2": 3700,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": false,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 1971.8619091415683,
+          "2": 123.24136932134802,
+          "3": 246.48273864269603
+        }
+      },
+      {
+        "demand": "fixed_18_sets",
+        "t_yr": 222.68110937717205,
+        "sink_K": 400,
+        "grid_service_GWh": 2.783513867214651,
+        "parked_GWh": 0.3004972886464181,
+        "incremental_pump_GWh": null,
+        "service_heat_GWh": 2.4830165785682325,
+        "service_heat_work_MW": 0.949184023525836,
+        "work_bus_MW": null,
+        "calendar_bus_MW": null,
+        "active_panel_count": null,
+        "required_online_face_m2": null,
+        "full_blocks_with_spare": null,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 0,
+          "2": 0,
+          "3": 0
+        }
+      },
+      {
+        "demand": "revised_site_funded",
+        "t_yr": 173.19641840446712,
+        "sink_K": 270,
+        "grid_service_GWh": 2.1649552300558392,
+        "parked_GWh": 0.23372011339165852,
+        "incremental_pump_GWh": 0.008640217520816547,
+        "service_heat_GWh": 1.9312351166641806,
+        "service_heat_work_MW": 0.7382542405200946,
+        "work_bus_MW": 0.83090144876838,
+        "calendar_bus_MW": 0.24795750029393748,
+        "active_panel_count": 11,
+        "required_online_face_m2": 1100,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": true,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 5211.099904242283,
+          "2": 326.60910150650784,
+          "3": 653.2182030130157
+        }
+      },
+      {
+        "demand": "revised_site_funded",
+        "t_yr": 173.19641840446712,
+        "sink_K": 330,
+        "grid_service_GWh": 2.1649552300558392,
+        "parked_GWh": 0.23372011339165852,
+        "incremental_pump_GWh": 0.0028814089242764408,
+        "service_heat_GWh": 1.9312351166641806,
+        "service_heat_work_MW": 0.7382542405200946,
+        "work_bus_MW": 0.8287000260466956,
+        "calendar_bus_MW": 0.2473005520168966,
+        "active_panel_count": 19,
+        "required_online_face_m2": 1900,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": true,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 3031.2737166921947,
+          "2": 189.45460729326217,
+          "3": 378.90921458652434
+        }
+      },
+      {
+        "demand": "revised_site_funded",
+        "t_yr": 173.19641840446712,
+        "sink_K": 350,
+        "grid_service_GWh": 2.1649552300558392,
+        "parked_GWh": 0.23372011339165852,
+        "incremental_pump_GWh": 0.0012161449079113027,
+        "service_heat_GWh": 1.9312351166641806,
+        "service_heat_work_MW": 0.7382542405200946,
+        "work_bus_MW": 0.828063444715371,
+        "calendar_bus_MW": 0.2471105835003138,
+        "active_panel_count": 29,
+        "required_online_face_m2": 2900,
+        "full_blocks_with_spare": 2,
+        "two_branch_serviceable": {
+          "20": true,
+          "2": false,
+          "3": true
+        },
+        "two_branch_capacity_t": {
+          "20": 1971.8619091415683,
+          "2": 123.24136932134802,
+          "3": 246.48273864269603
+        }
+      },
+      {
+        "demand": "revised_site_funded",
+        "t_yr": 173.19641840446712,
+        "sink_K": 400,
+        "grid_service_GWh": 2.1649552300558392,
+        "parked_GWh": 0.23372011339165852,
+        "incremental_pump_GWh": null,
+        "service_heat_GWh": 1.9312351166641806,
+        "service_heat_work_MW": 0.7382542405200946,
+        "work_bus_MW": null,
+        "calendar_bus_MW": null,
+        "active_panel_count": null,
+        "required_online_face_m2": null,
+        "full_blocks_with_spare": null,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 0,
+          "2": 0,
+          "3": 0
+        }
+      },
+      {
+        "demand": "regional_founding",
+        "t_yr": 17761.005954668508,
+        "sink_K": 270,
+        "grid_service_GWh": 222.01257443335635,
+        "parked_GWh": 23.967610669528597,
+        "incremental_pump_GWh": 0.8860400015806321,
+        "service_heat_GWh": 198.04496376382775,
+        "service_heat_work_MW": 75.7067500744489,
+        "work_bus_MW": 85.20756788892842,
+        "calendar_bus_MW": 25.427631124222795,
+        "active_panel_count": 1088,
+        "required_online_face_m2": 108800,
+        "full_blocks_with_spare": 5,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 5211.099904242283,
+          "2": 326.60910150650784,
+          "3": 653.2182030130157
+        }
+      },
+      {
+        "demand": "regional_founding",
+        "t_yr": 17761.005954668508,
+        "sink_K": 330,
+        "grid_service_GWh": 222.01257443335635,
+        "parked_GWh": 23.967610669528597,
+        "incremental_pump_GWh": 0.2954837145788743,
+        "service_heat_GWh": 198.04496376382775,
+        "service_heat_work_MW": 75.7067500744489,
+        "work_bus_MW": 84.98181563360598,
+        "calendar_bus_MW": 25.36026216608889,
+        "active_panel_count": 1875,
+        "required_online_face_m2": 187500,
+        "full_blocks_with_spare": 7,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 3031.2737166921947,
+          "2": 189.45460729326217,
+          "3": 378.90921458652434
+        }
+      },
+      {
+        "demand": "regional_founding",
+        "t_yr": 17761.005954668508,
+        "sink_K": 350,
+        "grid_service_GWh": 222.01257443335635,
+        "parked_GWh": 23.967610669528597,
+        "incremental_pump_GWh": 0.12471364679556979,
+        "service_heat_GWh": 198.04496376382775,
+        "service_heat_work_MW": 75.7067500744489,
+        "work_bus_MW": 84.91653527203474,
+        "calendar_bus_MW": 25.340781209234763,
+        "active_panel_count": 2883,
+        "required_online_face_m2": 288300,
+        "full_blocks_with_spare": 11,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 1971.8619091415683,
+          "2": 123.24136932134802,
+          "3": 246.48273864269603
+        }
+      },
+      {
+        "demand": "regional_founding",
+        "t_yr": 17761.005954668508,
+        "sink_K": 400,
+        "grid_service_GWh": 222.01257443335635,
+        "parked_GWh": 23.967610669528597,
+        "incremental_pump_GWh": null,
+        "service_heat_GWh": 198.04496376382775,
+        "service_heat_work_MW": 75.7067500744489,
+        "work_bus_MW": null,
+        "calendar_bus_MW": null,
+        "active_panel_count": null,
+        "required_online_face_m2": null,
+        "full_blocks_with_spare": null,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 0,
+          "2": 0,
+          "3": 0
+        }
+      },
+      {
+        "demand": "regional_original_peak",
+        "t_yr": 22205.470995302672,
+        "sink_K": 270,
+        "grid_service_GWh": 277.5683874412834,
+        "parked_GWh": 29.965199319638277,
+        "incremental_pump_GWh": 1.1077602026593023,
+        "service_heat_GWh": 247.60318812164513,
+        "service_heat_work_MW": 94.65139796796943,
+        "work_bus_MW": 106.52967417313145,
+        "calendar_bus_MW": 31.790571257579593,
+        "active_panel_count": 1360,
+        "required_online_face_m2": 136000,
+        "full_blocks_with_spare": 6,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 5211.099904242283,
+          "2": 326.60910150650784,
+          "3": 653.2182030130157
+        }
+      },
+      {
+        "demand": "regional_original_peak",
+        "t_yr": 22205.470995302672,
+        "sink_K": 330,
+        "grid_service_GWh": 277.5683874412834,
+        "parked_GWh": 29.965199319638277,
+        "incremental_pump_GWh": 0.36942474263068553,
+        "service_heat_GWh": 247.60318812164513,
+        "service_heat_work_MW": 94.65139796796943,
+        "work_bus_MW": 106.24743029739145,
+        "calendar_bus_MW": 31.706344077562637,
+        "active_panel_count": 2345,
+        "required_online_face_m2": 234500,
+        "full_blocks_with_spare": 9,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 3031.2737166921947,
+          "2": 189.45460729326217,
+          "3": 378.90921458652434
+        }
+      },
+      {
+        "demand": "regional_original_peak",
+        "t_yr": 22205.470995302672,
+        "sink_K": 350,
+        "grid_service_GWh": 277.5683874412834,
+        "parked_GWh": 29.965199319638277,
+        "incremental_pump_GWh": 0.15592164507492468,
+        "service_heat_GWh": 247.60318812164513,
+        "service_heat_work_MW": 94.65139796796943,
+        "work_bus_MW": 106.16581435856834,
+        "calendar_bus_MW": 31.681988259908547,
+        "active_panel_count": 3604,
+        "required_online_face_m2": 360400,
+        "full_blocks_with_spare": 13,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 1971.8619091415683,
+          "2": 123.24136932134802,
+          "3": 246.48273864269603
+        }
+      },
+      {
+        "demand": "regional_original_peak",
+        "t_yr": 22205.470995302672,
+        "sink_K": 400,
+        "grid_service_GWh": 277.5683874412834,
+        "parked_GWh": 29.965199319638277,
+        "incremental_pump_GWh": null,
+        "service_heat_GWh": 247.60318812164513,
+        "service_heat_work_MW": 94.65139796796943,
+        "work_bus_MW": null,
+        "calendar_bus_MW": null,
+        "active_panel_count": null,
+        "required_online_face_m2": null,
+        "full_blocks_with_spare": null,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 0,
+          "2": 0,
+          "3": 0
+        }
+      },
+      {
+        "demand": "regional_repriced_peak",
+        "t_yr": 29989.0717668199,
+        "sink_K": 270,
+        "grid_service_GWh": 374.8633970852487,
+        "parked_GWh": 40.46878866445977,
+        "incremental_pump_GWh": 1.4960592470659257,
+        "service_heat_GWh": 334.3946084207889,
+        "service_heat_work_MW": 127.8291988083352,
+        "work_bus_MW": 143.8711227854518,
+        "calendar_bus_MW": 42.93400140683491,
+        "active_panel_count": 1837,
+        "required_online_face_m2": 183700,
+        "full_blocks_with_spare": 7,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 5211.099904242283,
+          "2": 326.60910150650784,
+          "3": 653.2182030130157
+        }
+      },
+      {
+        "demand": "regional_repriced_peak",
+        "t_yr": 29989.0717668199,
+        "sink_K": 330,
+        "grid_service_GWh": 374.8633970852487,
+        "parked_GWh": 40.46878866445977,
+        "incremental_pump_GWh": 0.4989178172142432,
+        "service_heat_GWh": 334.3946084207889,
+        "service_heat_work_MW": 127.8291988083352,
+        "work_bus_MW": 143.48994501862563,
+        "calendar_bus_MW": 42.82025038814316,
+        "active_panel_count": 3166,
+        "required_online_face_m2": 316600,
+        "full_blocks_with_spare": 11,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 3031.2737166921947,
+          "2": 189.45460729326217,
+          "3": 378.90921458652434
+        }
+      },
+      {
+        "demand": "regional_repriced_peak",
+        "t_yr": 29989.0717668199,
+        "sink_K": 350,
+        "grid_service_GWh": 374.8633970852487,
+        "parked_GWh": 40.46878866445977,
+        "incremental_pump_GWh": 0.21057627668161966,
+        "service_heat_GWh": 334.3946084207889,
+        "service_heat_work_MW": 127.8291988083352,
+        "work_bus_MW": 143.37972054974585,
+        "calendar_bus_MW": 42.787357216738584,
+        "active_panel_count": 4867,
+        "required_online_face_m2": 486700,
+        "full_blocks_with_spare": 17,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 1971.8619091415683,
+          "2": 123.24136932134802,
+          "3": 246.48273864269603
+        }
+      },
+      {
+        "demand": "regional_repriced_peak",
+        "t_yr": 29989.0717668199,
+        "sink_K": 400,
+        "grid_service_GWh": 374.8633970852487,
+        "parked_GWh": 40.46878866445977,
+        "incremental_pump_GWh": null,
+        "service_heat_GWh": 334.3946084207889,
+        "service_heat_work_MW": 127.8291988083352,
+        "work_bus_MW": null,
+        "calendar_bus_MW": null,
+        "active_panel_count": null,
+        "required_online_face_m2": null,
+        "full_blocks_with_spare": null,
+        "two_branch_serviceable": {
+          "20": false,
+          "2": false,
+          "3": false
+        },
+        "two_branch_capacity_t": {
+          "20": 0,
+          "2": 0,
+          "3": 0
+        }
+      }
+    ],
+    "selected_groups_per_branch": 3,
+    "dated_capital": {
+      "original_reserve_t": 8344.0,
+      "fixture_t": 0.4426080942251714,
+      "fixture_earth_t": 0.06854286622517133,
+      "apron_tiles": 1152,
+      "tile_kg": 49.203199999999995,
+      "apron_t": 56.682086399999996,
+      "historic_unresolved_t": 8343.557391905775,
+      "unresolved_t": 8286.875305505775,
+      "unresolved_earth_share": null,
+      "apron_local_fraction_if_qualified": 1,
+      "credit_condition": "Charge exterior standing areas here only after confirming no overlap with other site civil works. Procurement model retains the existing total residual import reserve."
+    },
+    "annual_t_per_four_visit_set": 12.371172743176224
+  },
+  "historical_lunar_studies": [
+    {
+      "printed_pages": "124\u2013125",
+      "pdf_page": 137,
+      "driver_system_t": 3130,
+      "annual_t": 650000,
+      "modeled_efficiency": 0.964
+    },
+    {
+      "printed_pages": "212\u2013213",
+      "pdf_page": 225,
+      "driver_installation_t": 250,
+      "trim_stations_t": 60,
+      "solar_array_mirrors_t": 130,
+      "base_surface_t": 800,
+      "initial_annual_t": 30000
+    }
+  ],
+  "source_pdf": "https://ntrs.nasa.gov/api/citations/19790024054/downloads/19790024054.pdf",
+  "input_sha256": {
+    "moon/params.yaml": "10b0689e3256839074cc1baccdd12c94283b276a5497bcc00b56acf7e61f9284",
+    "moon/out/industrial.json": "12288211de64dd040bba47883fd7b479de07645ede0ee85e7e52a5876dcf238c",
+    "massdriver/params.yaml": "9e776b5135bdf75b9cb797c1875648133e9d2dbd1b8a7f4a668fcb56b735486d",
+    "massdriver/accelerator/params.yaml": "7cb2e1a00a185bef9a9b2b10110a0e0f3566af5ac35004fb7a968826d8db16fb",
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "massdriver/out/blk1_service.json": "4efd638c900c82bb4e6abe63d8fcf0f75d834444edbde61501a9db8fc15f758e",
+    "massdriver/out/blk1_terminal_parts.csv": "3a5496b112fe7a844741de6bd8078ec3722c8137800a61c6829c6aee1b0d7a29",
+    "massdriver/accelerator/out/procurement.json": "831d1b0acd0aa86cf9714d9030c2fafba69e68c5a7085b42971072735d45687f",
+    "massdriver/accelerator/out/integer_manifest.csv": "0d973f069e32a69306b081c14e77b75f0a8d9ad1bf46feee38dfeb356de422b1",
+    "mercury/out/reference_history.json": "41a395ddffab2d869f915bd5c7d91b0d0171e05be74a7d013e93158a292ce9df",
+    "massdriver/accelerator/out/radiator_design.csv": "f47d0e910de978d6f9f8d9d2d9dd683c83979bc92c5f8704957cd1118e5afe05",
+    "massdriver/accelerator/out/capital_reconciliation.csv": "386c9c00bed0ae2445c6f75fa637b307f3156215b38545dfe90366643801166c",
+    "massdriver/accelerator/system/notes/apron.json": "cf640deb09049d4484b2699a47144fa32b5f4672164f90f392855165f7eb42e0",
+    "massdriver/accelerator/out/common_destination_batches.csv": "8de51dd7624a995cd297600fc72fb558506595f690641433383591086ae79565"
+  }
+}

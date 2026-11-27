@@ -1,0 +1,53 @@
+assembly	part	count	dimensions_m	material_or_contents	kg_each	local_copy
+PV field	Laminated cell wing	20	5 x 3 x 0.013 folded ribs excluded	Si cells, coverglass, polyimide, Al traces	26	import
+PV field	Pantograph and battens	20	5 x 3 deployed; 0.07 deep	6061 aluminium and CFRP	35	import
+PV field	Azimuth head and elevation yoke	20	0.45 x 0.40 x 0.36	Ti shaft, steel bearing, motor, encoder	18	import
+PV field	Telescopic lattice mast	20	6 high x 0.40 basal width	Al tube, steel pinned collars	48	import
+PV field	Anchor shoe blocks	80	0.30 x 0.25 x 0.040 each	glass ceramic, drilled inserts carried by mast	7.5	glass
+Storage	Cell strings with pack monitoring	9	1.60 x 0.88 x 0.82	Li-ion 140 kWh allocation, Cu and Al bus	900	import
+Storage	Heated pack enclosure	9	1.8 x 1.0 x 1.0	Al double skin, insulation, disconnect	150	import
+Distribution	Feeder reel	4	0.9 diameter x 0.55; 250 m deployed	paired insulated Al conductor and abrasion jacket	170	import
+Distribution	Converter and protection rack	2	1.4 x 0.8 x 1.7	SiC, Al coldplate, Cu/Al bars	370	import
+Distribution	Fiber and sensor reel	2	0.65 diameter x 0.4; 400 m deployed	silica fiber, polymer, copper	68	import
+Diggers	Drums with teeth	2	0.66 diameter x 0.64 each	Ti shell, hardfaced steel teeth	42	import
+Diggers	Arms and sealed drum drives	2	0.85 x 0.2 x 0.24	Al box, steel gears and motors	37	import
+Diggers	Chassis with power and avionics	1	2.2 x 1.55 x 0.52	Al, harness, Li-ion, cameras and controller	270	import
+Diggers	Wheel and drive	4	0.55 diameter x 0.22	Ti mesh, steel hub and motor	23	import
+Haulers	Tipping body and lid	1	1.5 x 1.15 x 0.55	Al alloy and replaceable liners	135	import
+Haulers	Chassis, pack and actuators	1	2.7 x 1.8 x 0.65	Al frame, steel gearing and Li-ion cells	375	import
+Haulers	Wheel and motor	4	0.68 diameter x 0.26	Ti mesh, Al rim, motor	35	import
+Prep	Screw feeder and airless transfer sleeve	1	2.2 long x 0.35 diameter	stainless screw and Al housing	180	import
+Prep	Replaceable hopper tiles	12	0.40 x 0.25 x 0.020	glass ceramic	5	glass
+Glass shop	Casting dies	2	0.65 x 0.55 x 0.15	steel backing and ceramic insert	55	import
+Glass shop	Kiln plinth blocks	8	0.40 x 0.25 x 0.08	glass ceramic, outside insulated jacket	20	glass
+Gas shop	Oxygen buffer sphere	1	1.65 max equipment envelope; 1.600 bore, 1.610 pressure shell OD	oxygen-clean Al alloy, valve, mounts	150	import
+Machine shop	Fixture ballast blanks	4	0.23 x 0.20 x 0.06	encapsulated cast mixed alloy trimmed to mass	10	alloy
+Thermal	Warm radiator tile and header	4	2.5 x 4 x 0.08 one active face	Al faces and tube, high-emittance coating	90	import
+Thermal	Cold radiator tile and header	10	2.5 x 4 x 0.08 one active face	Al faces and tube, high-emittance coating	90	import
+Thermal	Shade and strut set	14	4.4 x 2.8 folded perimeter shade; 0.22 m lip all four edges	Al foil, glass fiber, Al	35	import
+Thermal	Radiator foot tiles	56	0.3 x 0.25 x 0.04	glass ceramic	7.5	glass
+Civils	Service apron pavers	24	0.4 x 0.25 x 0.05	sintered glass ceramic	12.5	glass
+Communications	Terminal and mast	1	1.2 dish diameter; 4 mast height	Al dish, S/X band radio, clock, fiber gateway	215	import
+Communications	Local mesh node	3	0.4 x 0.32 x 0.45	Al enclosure, antenna, battery	30	import
+Freight handling	Lidded export stillage	2	1.4 x 1.1 x 1.1	Al honeycomb, glass cloth, padded nests	85	import
+Civils	Crane ground pads	4	0.50 x 0.40 x 0.10	glass ceramic	50	glass
+Survey	Manipulator service crawler	1	2.5 x 1.6 x 1.3; 2 m arm	Al truss, gear motors, stereo head, drawbar	750	import
+Survey	Core and grade package	1	0.8 x 0.6 x 1.1	steel drill and sampler, XRF, contamination blanks	320	import
+Deployment	Foldout ramp and winch	1	5.0 x 1.9 x 0.18 ramp; 2.4 m packed	Al honeycomb, cable, powered capstan, lander sockets	625	import
+Deployment	Knockdown A-frame	1	3.4 x 2.8 x 3.4; four ground shoes	Al tubular legs, steel winch, load cell	380	import
+Deployment	Black-start station	1	1.1 x 0.7 x 0.7	isolated 12 kWh Li-ion pack, auxiliary PV charge input, 48 V bus	120	import
+Prep	Sample crusher and screen	1	1.4 x 1.1 x 1.4	steel jaws, ceramic screen, sealed Al hopper	370	import
+Glass shop	Batch glass kiln and press	1	1.6 x 1.2 x 1.6; 0.30 m bore	refractory pot, Mo elements, steel die press, load cells	600	import
+Glass shop	Anneal and inspection bench	1	1.7 x 0.8 x 1.2	steel frame, ceramic oven, polarimeter, gauges	280	import
+MRE cells	Twin test cartridge and furnace	1	1.2 x 0.8 x 1.1; two 0.16 m bore pots	MgO liner, Mo plates, Ir faced anodes, ceramic spacers, Mo heater	325	import
+MRE cells	Isolated programmable supplies	2	0.5 x 0.45 x 0.36; 0-10 V, 50 A	SiC, laminated Cu bus and floating measurement leads	38	import
+Gas shop	Gas cleanup and metering skid	1	1.0 x 0.65 x 1.1	oxygen-clean steel trap, oil-free compressor, analyzer, valves	170	import
+Machine shop	Repair fixture and grinding bench	1	1.7 x 1.0 x 1.4	diamond cutter, steel frame, clamp and gauge blocks	495	import
+Assay and fab	Sealed coupon deposition bench	1	1.6 x 1.1 x 1.5; one 0.25 m2 carrier	steel lock, Si source, masks, dry pumps, thermal stage	540	import
+Assay and fab	Wired assay and inspection drawer	1	1.4 x 0.8 x 1.5; 8 kW DC receptacle	XRF, optical microscopy, IV, mass spectrometer, computer, cold plate	410	import
+Thermal	Loop pump and drainback package	2	1.1 x 0.7 x 1.0; two pumps per package	metal pump, exchanger, drainback tank, glycol or silicone oil	165	import
+Thermal	Twin tube branch kit	4	35 m supply/return x 0.04 jacket	Al pipe, flexible steel joints, insulation and coolant	65	import
+Civils	Portable service canopy	1	4.2 x 3.2 x 2.6	Al truss, dust shutters and foil skins	320	import
+Freight handling	Receipt scale and rack	1	1.5 x 1.1 x 0.8	Al rack, load cells, QR tag reader and clamp	105	import
+Maintenance	Hot cartridge and electrode pack	4	0.32 x 0.24 x 0.30	MgO, Mo, Ir-facing, oxygen-compatible seals	25	import
+Maintenance	Spares, targets and fluids lockers	4	0.85 x 0.65 x 0.75	drives, pump, contact parts, Si, seals, wash water and standards	160	import

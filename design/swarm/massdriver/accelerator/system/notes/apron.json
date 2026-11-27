@@ -1,0 +1,11 @@
+{
+  "status": "MD2 ASSUMPTION for a removable exterior metrology-cart standing surface at each receiving bay. Geometry establishes tile stock only. Site survey, pavement qualification and procurement are open.",
+  "tile_pitch_m": 0.5,
+  "joint_m": 0.004,
+  "thickness_m": 0.08,
+  "tile_density_kg_m3": 2500,
+  "tiles_across": 24,
+  "tiles_deep": 12,
+  "aprons": 4,
+  "material": "Conditional local cast oxide ceramic, dry-laid on separately prepared grade. No procurement credit for rejects, spares, grading, bedding or transport."
+}

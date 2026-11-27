@@ -1,0 +1,257 @@
+{
+  "revision": "r2",
+  "input_sha256": {
+    "BOM": "6fe56aaa0679bd73d3f9a59c108f7d74bb7f13f32344e3d11118a053afaef31c",
+    "BEAM_network": "d8ebe3042b9799a6d8265484cfd76d2c16444875a64df0bf2b27f2e5bcb15286",
+    "BEAM": "88b41aa270ed597fe4ea2a3c4b0b563e0fd35b2f3021295a1ac0de069d629380",
+    "ARCH": "b83d0f5469e36c6873c7bff5c29423fa0dbb5840640b728f9cdedd0b42563dbf",
+    "traffic": "80ebed10faa84ecea8cf79cc3ac6379b7c6dc6fc53ec6a833506a3cab849c85b",
+    "dawn": "29f2fc916677e234ee82a4164b9121f4d680e642985a7c714c610b0c42d0e3ea",
+    "light": "b1abcfd5c205e712550033c3b2050beb481a28c892ae830172411a736f63d1c9",
+    "LOG": "d2fb3e6d80a174b7e347a68b589490d75f0fbaa6a49e4fd393e3ca705789f57c",
+    "MERC": "be80181e8b3a1cf635fcebd79b3025dacaa9644b003992c236b8e66066fadb8f",
+    "MOON": "88c2db394a76acc82e778dd552032642e4ee66b3bc8dbd4272a91f3d6a6ceff9"
+  },
+  "live_revision_at_read": {
+    "BOM": "r2",
+    "BEAM_network": "r2",
+    "BEAM": "r2",
+    "ARCH": "r2",
+    "traffic": "r2",
+    "dawn": "r2",
+    "light": "r2",
+    "LOG": "r2",
+    "MERC": "r2",
+    "MOON": "r3"
+  },
+  "required_fields": {
+    "BOM": "pilot_collector",
+    "BEAM_network": "firm_engine_W",
+    "BEAM": "baseline_beam_W",
+    "ARCH": "external_firm_service_W",
+    "traffic": "formation_faults",
+    "dawn": "age_history",
+    "light": "history",
+    "LOG": "mercury_to_ring",
+    "MERC": "revision",
+    "MOON": "revision"
+  },
+  "BEAM_port_V": 1000,
+  "BEAM_reference_100m_installed_kg": 355.80760000000004,
+  "historical_transfer_calendar_years": 7.23,
+  "qualification": "R1 calendar stress only; current LOG route and acceptance are read independently",
+  "LOG_route": {
+    "qualified_annual_throughput_t": 0,
+    "qualified_deliveries": 0,
+    "surface_chemical_exporter": {
+      "kind": "hydrolox",
+      "downstream_t": 5.313293570101254,
+      "command_kms": 4.774369615250551,
+      "stage_dry_t": 3.1999999999999997,
+      "prop_t": 17.114655781256292,
+      "wet_stack_t": 25.627949351357547,
+      "tank_pairs": 2,
+      "engines": 1,
+      "component_t": {
+        "tank_pair": 1.44,
+        "valves_and_feeds": 0.24,
+        "pod_truss": 0.36,
+        "engine": 0.52,
+        "avionics_power_and_thermal": 0.42,
+        "separation_ring": 0.22
+      },
+      "trapped_t": 0.06845862312502517,
+      "surface_water_processed_t": 23.40910365217426,
+      "power_to_produce_MWh": 210.68193286956833,
+      "own_return_prop_t": null,
+      "qualified_export_kg": 0
+    },
+    "electric_candidate": {
+      "useful_load_kW": 190.0,
+      "lifetime_useful_GWh": 16.6554,
+      "launch_input_GWh": 0,
+      "fabrication_GWh": 1.1807319044669453,
+      "transfer_input_GWh": 1.485175413886393,
+      "loss_recovery_GWh": 0.14031091149228114,
+      "expected_total_input_GWh": 2.8062182298456193,
+      "net_useful_less_input_GWh": 13.849181770154381,
+      "first_positive_years_from_dispatch": 4.184869909966509,
+      "required_payback_after_arrival_yr": 1.684869909966509,
+      "Earth_import_kg": 11185.881200213167,
+      "imported_kg_per_commissioned_average_kW": 58.87305894849035,
+      "service_life_yr": 10,
+      "origin": "mercury",
+      "year": 2068,
+      "stacks": 2,
+      "generator_installed_t": 1.8047019784923743,
+      "incremental_host_each_kg": 769.6,
+      "feeder_each_kg": 0.0,
+      "spares_each_kg": 170.32600000000002,
+      "package_each_kg": 309.45324,
+      "dispatch_each_kg": 5313.293570101254,
+      "transfer": {
+        "origin": "mercury",
+        "departure_C3_km2_s2": 0.81,
+        "boosted": false,
+        "parking_departure": "2068-04-30",
+        "escape_coast_days": 0.9723485820278298,
+        "departure_patch_JD": 2476502.472348582,
+        "arrival_JD": 2477415.597348582,
+        "arrival": "2070-10-31",
+        "years": 2.5,
+        "ring_AU": 0.65,
+        "lane_inclination_ecliptic_deg": 8,
+        "impulse_kms": 21.562731832358196,
+        "reserve_kms": 0.15,
+        "flight_gas_kg": 2258.5633408550666,
+        "peak_thruster_kW": 281.04879863283554,
+        "peak_at_1AU_equivalent_kW": 39.40699358525588,
+        "peak_thrust_N": 9.314175539625822,
+        "electric_MWh": 742.5877069431965,
+        "final_stack_kg": 3054.7302292461873,
+        "minimum_solar_distance_AU": 0.3199926405042394,
+        "closest_body_after_patch_km": {
+          "earth": 55528786.63627536,
+          "venus": 33866216.09824854,
+          "mercury": 1050065.3315755478
+        },
+        "propagated_position_error_km": 0.058447422344852076,
+        "velocity_error_ms": 1.4699329654326773e-05,
+        "arrival_position_km": [
+          -31225387.882349562,
+          78569439.25916445,
+          48032976.161604516
+        ],
+        "arrival_velocity_kms": [
+          -34.98677209431398,
+          -10.121688033993518,
+          -6.187835940235512
+        ],
+        "approach": "one co-manifested generator, feeder and customer; circular local velocity and phase matched",
+        "patch_escape_kms": 1.2743696152505506
+      },
+      "checks": {
+        "cluster_one_head_out": false,
+        "solar_power_1AU_equivalent": true,
+        "Xe_capacity": false,
+        "life_head": true,
+        "navigation_1km": true,
+        "heat_margin": false,
+        "finite_life": true,
+        "Cruise_PV_peak_flux": false,
+        "launch_mass_proxy": true
+      },
+      "cold_rejection_one_leaf_out_kW": 36.895929305711654,
+      "outermost_supply_kW": 80.08229097787712,
+      "gross_departure_kg_per_generator_kg": 5.888278101783778,
+      "transfer_GWh_per_installed_t": 0.8229477396190867,
+      "launch_input_GWh_per_installed_t": 0.0,
+      "loss_recovery_GWh_per_installed_t": 0.07774741379155307,
+      "delivered_by_model": false,
+      "accepted_flight_kg": 0,
+      "caveat": "Mercury departure input and port excluded here; compare complete surface chain separately"
+    },
+    "port": {
+      "owner": "LOG; no commissioned surface export hardware",
+      "qualified_kg_yr": 0,
+      "surface_assets": [
+        [
+          "pad shell / leveling supports",
+          5200
+        ],
+        [
+          "mobile clean crane",
+          2400
+        ],
+        [
+          "two transfer skids",
+          1800
+        ],
+        [
+          "filtered oxygen conditioner",
+          1600
+        ],
+        [
+          "two hydrogen coldheads and dewar",
+          2400
+        ],
+        [
+          "sunshade, PV and converter",
+          2200
+        ],
+        [
+          "navigation transponder",
+          400
+        ],
+        [
+          "inspection and repair goods",
+          800
+        ]
+      ],
+      "orbit_assets": [
+        [
+          "alignment and tug node",
+          1100
+        ],
+        [
+          "two capture arms and tools",
+          900
+        ],
+        [
+          "pressure test cart",
+          700
+        ],
+        [
+          "power, link and heat sink",
+          1300
+        ]
+      ],
+      "delivery": "two extra 10 t surface shipments; 4 t orbit kit carried down then exported by an independent chemical launch. Industrial production and certified oxygen at zero.",
+      "surface_t": 16.8,
+      "orbit_t": 4.0,
+      "orbit_terminal_first_launch": {
+        "kind": "hydrolox",
+        "downstream_t": 4.0,
+        "command_kms": 3.5,
+        "stage_dry_t": 2.18,
+        "prop_t": 7.67012781080866,
+        "wet_stack_t": 13.85012781080866,
+        "tank_pairs": 1,
+        "engines": 1,
+        "component_t": {
+          "tank_pair": 0.72,
+          "valves_and_feeds": 0.12,
+          "pod_truss": 0.18,
+          "engine": 0.52,
+          "avionics_power_and_thermal": 0.42,
+          "separation_ring": 0.22
+        },
+        "trapped_t": 0.03068051124323464
+      },
+      "extra_10t_surface_flights": 4,
+      "Earth_launches_if_repeated_first_window": 496,
+      "commissioning": "survey, deploy powered pad, qualify pumps, launch independent terminal, pressure and berth test with witness article; zero annual rate until all receipts"
+    }
+  },
+  "LOG_release": "calculated design, conditional campaigns; no qualified receipt",
+  "MERC_status": "calculated conditional; see physical input values and review dispositions",
+  "ARCH_firm_external": {
+    "engine": 0.0,
+    "Mercury": 0.0,
+    "Moon": 0.0,
+    "compute": 0.0,
+    "Earth": 0.0
+  },
+  "source_paths": {
+    "BOM": "bom/out/bom.json",
+    "BEAM_network": "beaming/out/beaming.json",
+    "BEAM": "beaming/out/transmitter_spec.json",
+    "ARCH": "architecture/out/architecture.json",
+    "traffic": "architecture/out/traffic.json",
+    "dawn": "architecture/out/dawn_dusk.json",
+    "light": "architecture/out/photon_transport.json",
+    "LOG": "logistics/out/logistics.json",
+    "MERC": "mercury/out/mercury.json",
+    "MOON": "collector/notes/peer_inputs/MOON.json"
+  }
+}

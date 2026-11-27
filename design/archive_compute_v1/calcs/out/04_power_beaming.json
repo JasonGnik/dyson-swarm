@@ -1,0 +1,2195 @@
+{
+  "phase1_useful": {
+    "value": 1.0,
+    "unit": "terawatt"
+  },
+  "comparison_orbit_radius": {
+    "value": 0.39,
+    "unit": "astronomical_unit"
+  },
+  "historical_reference": {
+    "transmitter": {
+      "value": 1.0,
+      "unit": "kilometer"
+    },
+    "rectenna_short_axis": {
+      "value": 10.0,
+      "unit": "kilometer"
+    },
+    "rectenna_long_axis": {
+      "value": 13.0,
+      "unit": "kilometer"
+    },
+    "delivered": {
+      "value": 5.0,
+      "unit": "gigawatt"
+    }
+  },
+  "model": {
+    "airy_null_diameter_factor": 2.439339782533009,
+    "capture": 0.8377848691733143,
+    "fixed_transmitter_diameters": {
+      "2.45_GHz": {
+        "value": 1.0,
+        "unit": "kilometer"
+      },
+      "5.8_GHz": {
+        "value": 1.0,
+        "unit": "kilometer"
+      },
+      "1064_nm": {
+        "value": 10.0,
+        "unit": "meter"
+      }
+    },
+    "optical_exitance": {
+      "value": 100.0,
+      "unit": "kilowatt / meter ** 2"
+    },
+    "mass_model": {
+      "2.45_GHz": {
+        "aperture_areal_density": {
+          "value": 5.0,
+          "unit": "kilogram / meter ** 2"
+        },
+        "emitter_specific_output": {
+          "value": 1.0,
+          "unit": "kilowatt / kilogram"
+        }
+      },
+      "5.8_GHz": {
+        "aperture_areal_density": {
+          "value": 5.0,
+          "unit": "kilogram / meter ** 2"
+        },
+        "emitter_specific_output": {
+          "value": 1.0,
+          "unit": "kilowatt / kilogram"
+        }
+      },
+      "1064_nm": {
+        "aperture_areal_density": {
+          "value": 20.0,
+          "unit": "kilogram / meter ** 2"
+        },
+        "emitter_specific_output": {
+          "value": 1.0,
+          "unit": "kilowatt / kilogram"
+        }
+      }
+    }
+  },
+  "safety_comparators": {
+    "fcc_public_rf": {
+      "value": 10.0,
+      "unit": "watt / meter ** 2"
+    },
+    "historical_SPS_peak": {
+      "value": 230.0,
+      "unit": "watt / meter ** 2"
+    },
+    "FAA_CW_1064_nm_accidental_exposure": {
+      "value": 127.5,
+      "unit": "watt / meter ** 2"
+    },
+    "FAA_example_exposure_duration": {
+      "value": 0.25,
+      "unit": "second"
+    },
+    "laser_controlled_site_scenario": {
+      "value": 1000.0,
+      "unit": "watt / meter ** 2"
+    },
+    "rf_minimum_projected_capture_area_at_public_cap": {
+      "2.45_GHz": {
+        "value": 121285.62765312311,
+        "unit": "kilometer ** 2"
+      },
+      "5.8_GHz": {
+        "value": 121285.62765312311,
+        "unit": "kilometer ** 2"
+      }
+    }
+  },
+  "fixed_aperture_spots": {
+    "geo_zenith": {
+      "2.45_GHz": {
+        "value": 10.681692580272832,
+        "unit": "kilometer"
+      },
+      "5.8_GHz": {
+        "value": 4.512094279598007,
+        "unit": "kilometer"
+      },
+      "1064_nm": {
+        "value": 0.009288104311902075,
+        "unit": "kilometer"
+      }
+    },
+    "swarm_near": {
+      "2.45_GHz": {
+        "value": 27238.43581130304,
+        "unit": "kilometer"
+      },
+      "5.8_GHz": {
+        "value": 11505.890989257321,
+        "unit": "kilometer"
+      },
+      "1064_nm": {
+        "value": 23.6847701061595,
+        "unit": "kilometer"
+      }
+    },
+    "swarm_far_geometric": {
+      "2.45_GHz": {
+        "value": 62067.91111100202,
+        "unit": "kilometer"
+      },
+      "5.8_GHz": {
+        "value": 26218.341762406028,
+        "unit": "kilometer"
+      },
+      "1064_nm": {
+        "value": 53.970213848461825,
+        "unit": "kilometer"
+      }
+    },
+    "l1_to_earth": {
+      "2.45_GHz": {
+        "value": 447.73204243025896,
+        "unit": "kilometer"
+      },
+      "5.8_GHz": {
+        "value": 189.12819033691977,
+        "unit": "kilometer"
+      },
+      "1064_nm": {
+        "value": 0.38931862929226824,
+        "unit": "kilometer"
+      }
+    }
+  },
+  "ground_networks": {
+    "geo_zenith": {
+      "2.45_GHz": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 35786.0,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 0.12236426857142857,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.8,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.95,
+          "receiver_conversion": 0.85,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.524972754721382,
+          "input_dc": {
+            "value": 9.524303794877207,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 7.6194430359017655,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 1.90486075897544,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 1.0642813826561566,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 12.442708721191286,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 121.5961293070055,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.8584700341076656,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.8584700341076656,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1,
+          "beam_per_pupil": {
+            "value": 7619443035.901765,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 13163.854238546222,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 2894077.561870373,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 7619443.035901765,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 10513520.597772138,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 230.00000000000009,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 218.50000000000006,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 49.87232255843505,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 3.823283018691837,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 1.9048607589754416,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 2102704119.5544276,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 24319.2258614011,
+          "unit": "kilometer ** 2"
+        }
+      },
+      "5.8_GHz": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 35786.0,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 0.051688354827586214,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.75,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.9,
+          "receiver_conversion": 0.85,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.4662586966275434,
+          "input_dc": {
+            "value": 10.723660569046928,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 8.042745426785196,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 2.6809151422617323,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 1.0642813826561557,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 12.783667979295961,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 128.35146982406135,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.3529577181530104,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.3529577181530104,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1,
+          "beam_per_pupil": {
+            "value": 8042745426.785194,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 82199.48088865993,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 489221.18119451246,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 8042745.426785194,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 8531966.607979707,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 230.00000000000009,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 207.00000000000009,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 47.24746347641216,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 3.6220575966554245,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 2.1447321138093858,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 1706393321.5959415,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 25670.29396481227,
+          "unit": "kilometer ** 2"
+        }
+      },
+      "1064_nm": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 35786.0,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 1.064e-06,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.5,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.7,
+          "receiver_conversion": 0.5,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.1422139815421701,
+          "input_dc": {
+            "value": 35.158287151375276,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 17.579143575687638,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 17.579143575687638,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 5.309278350515463,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 7.583420110281122,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 45.16688223108718,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 1.2247909487844211e-05,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.4731010543990574,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1492051781,
+          "beam_per_pupil": {
+            "value": 11.781858913707257,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 99999.99998120223,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": true,
+          "transmitter_aperture_mass": {
+            "value": 3515828.715798425,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 17579143.57568764,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 21094972.291486066,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 1428.5714285714287,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 1000.0,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 228.24861582807807,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 17.497862785774988,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 7.031657430275056,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 4218994458.297213,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 9033.376446217435,
+          "unit": "kilometer ** 2"
+        }
+      }
+    },
+    "swarm_near": {
+      "2.45_GHz": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 91254701.127,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 0.12236426857142857,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.8,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.95,
+          "receiver_conversion": 0.85,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.524972754721382,
+          "input_dc": {
+            "value": 9.524303794877207,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 7.6194430359017655,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 1.90486075897544,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 1.0642813826561566,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 12.442708721191286,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 121.5961293070055,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 2189.1082096065647,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 2189.1082096065647,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1,
+          "beam_per_pupil": {
+            "value": 7619443035.901765,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 0.0020244119201021952,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 18818904789686.094,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 7619443.035901765,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 18818912409129.13,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 230.00000000000006,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 218.50000000000006,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 49.87232255843505,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 3.823283018691836,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 1.9048607589754416,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 3763782481825826.0,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 24319.2258614011,
+          "unit": "kilometer ** 2"
+        }
+      },
+      "5.8_GHz": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 91254701.127,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 0.051688354827586214,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.75,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.9,
+          "receiver_conversion": 0.85,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.4662586966275434,
+          "input_dc": {
+            "value": 10.723660569046928,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 8.042745426785196,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 2.6809151422617323,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 1.0642813826561557,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 12.783667979295961,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 128.35146982406135,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 900.0461376102628,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 900.0461376102629,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1,
+          "beam_per_pupil": {
+            "value": 8042745426.785194,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 0.012641100844914332,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 3181188697668.2446,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 8042745.426785194,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 3181196740413.6714,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 230.0000000000001,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 207.0000000000001,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 47.24746347641216,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 3.6220575966554245,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 2.1447321138093858,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 636239348082734.2,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 25670.29396481227,
+          "unit": "kilometer ** 2"
+        }
+      },
+      "1064_nm": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 91254701.127,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 1.064e-06,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.5,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.7,
+          "receiver_conversion": 0.5,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.1422139815421701,
+          "input_dc": {
+            "value": 35.158287151375276,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 17.579143575687638,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 17.579143575687638,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 5.309278350515463,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 7.583420110281122,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 45.16688223108718,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.03123230648141092,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.4736613797579659,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 230,
+          "beam_per_pupil": {
+            "value": 76431059.02472886,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 99763.54670053374,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 3524161.711783566,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 17579143.57568764,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 21103305.287471205,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 1428.5714285714287,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 1000.0,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 228.24861582807807,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 17.497862785774988,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 7.031657430275056,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 4220661057.4942408,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 9033.376446217435,
+          "unit": "kilometer ** 2"
+        }
+      }
+    },
+    "swarm_far_geometric": {
+      "2.45_GHz": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 207941040.27300003,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 0.12236426857142857,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.8,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.95,
+          "receiver_conversion": 0.85,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.524972754721382,
+          "input_dc": {
+            "value": 9.524303794877207,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 7.6194430359017655,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 1.90486075897544,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 1.0642813826561566,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 12.442708721191286,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 121.5961293070055,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 4988.295756316599,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 4988.295756316599,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1,
+          "beam_per_pupil": {
+            "value": 7619443035.901765,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 0.0003898782027172644,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 97715683805838.53,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 7619443.035901765,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 97715691425281.56,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 230.00000000000006,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 218.50000000000006,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 49.87232255843505,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 3.823283018691836,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 1.9048607589754416,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 1.954313828505631e+16,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 24319.2258614011,
+          "unit": "kilometer ** 2"
+        }
+      },
+      "5.8_GHz": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 207941040.27300003,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 0.051688354827586214,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.75,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.9,
+          "receiver_conversion": 0.85,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.4662586966275434,
+          "input_dc": {
+            "value": 10.723660569046928,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 8.042745426785196,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 2.6809151422617323,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 1.0642813826561557,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 12.783667979295961,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 128.35146982406135,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 2050.924805374206,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 2050.924805374206,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1,
+          "beam_per_pupil": {
+            "value": 8042745426.785194,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 0.002434529074267699,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 16518072246075.832,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 8042745.426785194,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 16518080288821.26,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 230.00000000000006,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 207.00000000000006,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 47.24746347641216,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 3.6220575966554236,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 2.1447321138093858,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 3303616057764252.0,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 25670.29396481227,
+          "unit": "kilometer ** 2"
+        }
+      },
+      "1064_nm": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 207941040.27300003,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 1.064e-06,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.5,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.7,
+          "receiver_conversion": 0.5,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.1422139815421701,
+          "input_dc": {
+            "value": 35.158287151375276,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 17.579143575687638,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 17.579143575687638,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 5.309278350515463,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 7.583420110281122,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 45.16688223108718,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.07116869837567406,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.4774141423145582,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 45,
+          "beam_per_pupil": {
+            "value": 390647635.01528084,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 98201.30792944672,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 3580225.9555071243,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 17579143.57568764,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 21159369.531194765,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 1428.571428571428,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 999.9999999999995,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 228.24861582807807,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 17.49786278577498,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 7.031657430275056,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 4231873906.238953,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 9033.376446217435,
+          "unit": "kilometer ** 2"
+        }
+      }
+    },
+    "l1_to_earth": {
+      "2.45_GHz": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 1500000.0,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 0.12236426857142857,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.8,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.95,
+          "receiver_conversion": 0.85,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.524972754721382,
+          "input_dc": {
+            "value": 9.524303794877207,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 7.6194430359017655,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 1.90486075897544,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 1.0642813826561566,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 12.442708721191286,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 121.5961293070055,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 35.98348659144633,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 35.98348659144633,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1,
+          "beam_per_pupil": {
+            "value": 7619443035.901765,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 7.492501901740932,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 5084712113.40723,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 7619443.035901765,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 5092331556.443132,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 230.0,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 218.5,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 49.87232255843505,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 3.823283018691835,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 1.9048607589754416,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 1018466311288.6265,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 24319.2258614011,
+          "unit": "kilometer ** 2"
+        }
+      },
+      "5.8_GHz": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 1500000.0,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 0.051688354827586214,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.75,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.9,
+          "receiver_conversion": 0.85,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.4662586966275434,
+          "input_dc": {
+            "value": 10.723660569046928,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 8.042745426785196,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 2.6809151422617323,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 1.0642813826561557,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 12.783667979295961,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 128.35146982406135,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 14.79451677274676,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 14.79451677274676,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 1,
+          "beam_per_pupil": {
+            "value": 8042745426.785194,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 46.78567201671004,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 859530822.1620324,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 8042745.426785194,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 867573567.5888176,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 230.00000000000009,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 207.00000000000009,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 47.24746347641216,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 3.6220575966554245,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 2.1447321138093858,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 173514713517.76352,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 25670.29396481227,
+          "unit": "kilometer ** 2"
+        }
+      },
+      "1064_nm": {
+        "site_count": {
+          "value": 200.0,
+          "unit": "dimensionless"
+        },
+        "per_site": {
+          "distance": {
+            "value": 1500000.0,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 5.0,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 1.064e-06,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.5,
+          "capture": 0.8377848691733143,
+          "atmosphere": 0.7,
+          "receiver_conversion": 0.5,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.1422139815421701,
+          "input_dc": {
+            "value": 35.158287151375276,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 17.579143575687638,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 17.579143575687638,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 5.309278350515463,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 7.583420110281122,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 45.16688223108718,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.0005133813287812641,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.473101159090365,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 849235,
+          "beam_per_pupil": {
+            "value": 20699.975360986813,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 99999.95572373469,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 3515830.271815866,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 17579143.57568764,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 21094973.847503506,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 1428.5714285714284,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 999.9999999999999,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 228.24861582807807,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 17.497862785774988,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "total_input_dc": {
+          "value": 7.031657430275056,
+          "unit": "terawatt"
+        },
+        "total_transmitter_mass_before_support": {
+          "value": 4218994769.500701,
+          "unit": "kilogram"
+        },
+        "total_projected_receiver_area": {
+          "value": 9033.376446217435,
+          "unit": "kilometer ** 2"
+        }
+      }
+    }
+  },
+  "two_hop_ground": {
+    "sun_earth_L1": {
+      "upstream_vacuum_optical_per_site": {
+        "near": {
+          "distance": {
+            "value": 89754701.127,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 9.524303794877207,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 1.064e-06,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.5,
+          "capture": 0.8377848691733143,
+          "atmosphere": 1.0,
+          "receiver_conversion": 0.5,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.2031628307745287,
+          "input_dc": {
+            "value": 46.880149083211656,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 23.440074541605828,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 23.440074541605828,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 10.113435988374766,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 3.309761756907188,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 8.603662156726312,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.07038407350091476,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.5497171872495097,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 61,
+          "beam_per_pupil": {
+            "value": 384263517.0755054,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 98762.13636094812,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 4746773.4913993515,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 23440074.541605826,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 28186848.033005178,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 10000.0,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 10000.0,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 2282.4861582807803,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 174.9786278577499,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "far_geometric": {
+          "distance": {
+            "value": 206441040.27300003,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 9.524303794877207,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 1.064e-06,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.5,
+          "capture": 0.8377848691733143,
+          "atmosphere": 1.0,
+          "receiver_conversion": 0.5,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.2031628307745287,
+          "input_dc": {
+            "value": 46.880149083211656,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 23.440074541605828,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 23.440074541605828,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 10.113435988374766,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 3.309761756907188,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 8.603662156726312,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.16188746850842312,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.560794641130591,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 12,
+          "beam_per_pupil": {
+            "value": 1953339545.1338189,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 94898.94781090671,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 4940007.256626688,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 23440074.541605826,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 28380081.798232514,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 10000.000000000004,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 10000.000000000004,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 2282.4861582807803,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 174.97862785774996,
+            "unit": "watt / meter ** 2"
+          }
+        }
+      },
+      "downstream_microwave_per_site": {
+        "distance": {
+          "value": 1500000.0,
+          "unit": "kilometer"
+        },
+        "delivered": {
+          "value": 5.0,
+          "unit": "gigawatt"
+        },
+        "wavelength": {
+          "value": 0.12236426857142857,
+          "unit": "meter"
+        },
+        "dc_to_beam": 0.8,
+        "capture": 0.8377848691733143,
+        "atmosphere": 0.95,
+        "receiver_conversion": 0.85,
+        "receiver_dc_conditioning": 0.97,
+        "end_to_end": 0.524972754721382,
+        "input_dc": {
+          "value": 9.524303794877207,
+          "unit": "gigawatt"
+        },
+        "emitted_beam": {
+          "value": 7.6194430359017655,
+          "unit": "gigawatt"
+        },
+        "transmitter_waste_heat": {
+          "value": 1.90486075897544,
+          "unit": "gigawatt"
+        },
+        "receiver_waste_heat": {
+          "value": 1.0642813826561566,
+          "unit": "gigawatt"
+        },
+        "receiver_diameter": {
+          "value": 12.442708721191286,
+          "unit": "kilometer"
+        },
+        "receiver_projected_area": {
+          "value": 121.5961293070055,
+          "unit": "kilometer ** 2"
+        },
+        "transmitter_effective_diameter": {
+          "value": 35.98348659144633,
+          "unit": "kilometer"
+        },
+        "transmitter_physical_area_equivalent_diameter": {
+          "value": 35.98348659144633,
+          "unit": "kilometer"
+        },
+        "parallel_incoherent_pupils": 1,
+        "beam_per_pupil": {
+          "value": 7619443035.901765,
+          "unit": "watt"
+        },
+        "exitance_per_pupil": {
+          "value": 7.492501901740932,
+          "unit": "watt / meter ** 2"
+        },
+        "optical_channel_screen_exceeded": false,
+        "transmitter_aperture_mass": {
+          "value": 5084712113.40723,
+          "unit": "kilogram"
+        },
+        "emitter_mass": {
+          "value": 7619443.035901765,
+          "unit": "kilogram"
+        },
+        "transmitter_mass_before_support": {
+          "value": 5092331556.443132,
+          "unit": "kilogram"
+        },
+        "peak_before_atmosphere": {
+          "value": 230.0,
+          "unit": "watt / meter ** 2"
+        },
+        "peak_at_receiver": {
+          "value": 218.5,
+          "unit": "watt / meter ** 2"
+        },
+        "mean_at_receiver": {
+          "value": 49.87232255843505,
+          "unit": "watt / meter ** 2"
+        },
+        "first_sidelobe_peak_at_receiver": {
+          "value": 3.823283018691835,
+          "unit": "watt / meter ** 2"
+        }
+      },
+      "end_to_end": 0.10665495092869831,
+      "phase1_input_dc": {
+        "value": 9.37602981664233,
+        "unit": "terawatt"
+      }
+    },
+    "GEO": {
+      "upstream_vacuum_optical_per_site": {
+        "near": {
+          "distance": {
+            "value": 91254701.127,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 9.524303794877207,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 1.064e-06,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.5,
+          "capture": 0.8377848691733143,
+          "atmosphere": 1.0,
+          "receiver_conversion": 0.5,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.2031628307745287,
+          "input_dc": {
+            "value": 46.880149083211656,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 23.440074541605828,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 23.440074541605828,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 10.113435988374766,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 3.309761756907188,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 8.603662156726312,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.07156034737766676,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.5496654579759656,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 59,
+          "beam_per_pupil": {
+            "value": 397289399.0102683,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 98780.72633742804,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 4745880.175356511,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 23440074.541605826,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 28185954.716962337,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 10000.000000000002,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 10000.000000000002,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 2282.4861582807803,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 174.97862785774993,
+            "unit": "watt / meter ** 2"
+          }
+        },
+        "far_geometric": {
+          "distance": {
+            "value": 207941040.27300003,
+            "unit": "kilometer"
+          },
+          "delivered": {
+            "value": 9.524303794877207,
+            "unit": "gigawatt"
+          },
+          "wavelength": {
+            "value": 1.064e-06,
+            "unit": "meter"
+          },
+          "dc_to_beam": 0.5,
+          "capture": 0.8377848691733143,
+          "atmosphere": 1.0,
+          "receiver_conversion": 0.5,
+          "receiver_dc_conditioning": 0.97,
+          "end_to_end": 0.2031628307745287,
+          "input_dc": {
+            "value": 46.880149083211656,
+            "unit": "gigawatt"
+          },
+          "emitted_beam": {
+            "value": 23.440074541605828,
+            "unit": "gigawatt"
+          },
+          "transmitter_waste_heat": {
+            "value": 23.440074541605828,
+            "unit": "gigawatt"
+          },
+          "receiver_waste_heat": {
+            "value": 10.113435988374766,
+            "unit": "gigawatt"
+          },
+          "receiver_diameter": {
+            "value": 3.309761756907188,
+            "unit": "kilometer"
+          },
+          "receiver_projected_area": {
+            "value": 8.603662156726312,
+            "unit": "kilometer ** 2"
+          },
+          "transmitter_effective_diameter": {
+            "value": 0.16306374238517507,
+            "unit": "kilometer"
+          },
+          "transmitter_physical_area_equivalent_diameter": {
+            "value": 0.5648693733668917,
+            "unit": "kilometer"
+          },
+          "parallel_incoherent_pupils": 12,
+          "beam_per_pupil": {
+            "value": 1953339545.1338189,
+            "unit": "watt"
+          },
+          "exitance_per_pupil": {
+            "value": 93534.76303587036,
+            "unit": "watt / meter ** 2"
+          },
+          "optical_channel_screen_exceeded": false,
+          "transmitter_aperture_mass": {
+            "value": 5012056.219700181,
+            "unit": "kilogram"
+          },
+          "emitter_mass": {
+            "value": 23440074.541605826,
+            "unit": "kilogram"
+          },
+          "transmitter_mass_before_support": {
+            "value": 28452130.761306006,
+            "unit": "kilogram"
+          },
+          "peak_before_atmosphere": {
+            "value": 9999.999999999998,
+            "unit": "watt / meter ** 2"
+          },
+          "peak_at_receiver": {
+            "value": 9999.999999999998,
+            "unit": "watt / meter ** 2"
+          },
+          "mean_at_receiver": {
+            "value": 2282.4861582807803,
+            "unit": "watt / meter ** 2"
+          },
+          "first_sidelobe_peak_at_receiver": {
+            "value": 174.97862785774987,
+            "unit": "watt / meter ** 2"
+          }
+        }
+      },
+      "downstream_microwave_per_site": {
+        "distance": {
+          "value": 35786.0,
+          "unit": "kilometer"
+        },
+        "delivered": {
+          "value": 5.0,
+          "unit": "gigawatt"
+        },
+        "wavelength": {
+          "value": 0.12236426857142857,
+          "unit": "meter"
+        },
+        "dc_to_beam": 0.8,
+        "capture": 0.8377848691733143,
+        "atmosphere": 0.95,
+        "receiver_conversion": 0.85,
+        "receiver_dc_conditioning": 0.97,
+        "end_to_end": 0.524972754721382,
+        "input_dc": {
+          "value": 9.524303794877207,
+          "unit": "gigawatt"
+        },
+        "emitted_beam": {
+          "value": 7.6194430359017655,
+          "unit": "gigawatt"
+        },
+        "transmitter_waste_heat": {
+          "value": 1.90486075897544,
+          "unit": "gigawatt"
+        },
+        "receiver_waste_heat": {
+          "value": 1.0642813826561566,
+          "unit": "gigawatt"
+        },
+        "receiver_diameter": {
+          "value": 12.442708721191286,
+          "unit": "kilometer"
+        },
+        "receiver_projected_area": {
+          "value": 121.5961293070055,
+          "unit": "kilometer ** 2"
+        },
+        "transmitter_effective_diameter": {
+          "value": 0.8584700341076656,
+          "unit": "kilometer"
+        },
+        "transmitter_physical_area_equivalent_diameter": {
+          "value": 0.8584700341076656,
+          "unit": "kilometer"
+        },
+        "parallel_incoherent_pupils": 1,
+        "beam_per_pupil": {
+          "value": 7619443035.901765,
+          "unit": "watt"
+        },
+        "exitance_per_pupil": {
+          "value": 13163.854238546222,
+          "unit": "watt / meter ** 2"
+        },
+        "optical_channel_screen_exceeded": false,
+        "transmitter_aperture_mass": {
+          "value": 2894077.561870373,
+          "unit": "kilogram"
+        },
+        "emitter_mass": {
+          "value": 7619443.035901765,
+          "unit": "kilogram"
+        },
+        "transmitter_mass_before_support": {
+          "value": 10513520.597772138,
+          "unit": "kilogram"
+        },
+        "peak_before_atmosphere": {
+          "value": 230.00000000000009,
+          "unit": "watt / meter ** 2"
+        },
+        "peak_at_receiver": {
+          "value": 218.50000000000006,
+          "unit": "watt / meter ** 2"
+        },
+        "mean_at_receiver": {
+          "value": 49.87232255843505,
+          "unit": "watt / meter ** 2"
+        },
+        "first_sidelobe_peak_at_receiver": {
+          "value": 3.823283018691837,
+          "unit": "watt / meter ** 2"
+        }
+      },
+      "end_to_end": 0.10665495092869831,
+      "phase1_input_dc": {
+        "value": 9.37602981664233,
+        "unit": "terawatt"
+      }
+    }
+  },
+  "near_earth_collectors_geo_rf": {
+    "collector_dc": {
+      "value": 1.9048607589754416,
+      "unit": "terawatt"
+    },
+    "projected_collector_area": {
+      "value": 29950.585519738914,
+      "unit": "kilometer ** 2"
+    }
+  },
+  "local_wired_compute": {
+    "distribution_efficiency": 0.97,
+    "collector_dc_without_data": {
+      "value": 1.0309278350515463,
+      "unit": "terawatt"
+    },
+    "collector_dc_with_example_data": {
+      "value": 1.0309465736082475,
+      "unit": "terawatt"
+    },
+    "collector_projected_area_without_data": {
+      "value": 16209.527201871826,
+      "unit": "kilometer ** 2"
+    },
+    "data_terminal_bus": {
+      "value": 18.176399999999997,
+      "unit": "megawatt"
+    },
+    "data_terminal_flight_mass": {
+      "value": 4544100.0,
+      "unit": "kilogram"
+    },
+    "collector_projected_area_with_data": {
+      "value": 16209.821832722057,
+      "unit": "kilometer ** 2"
+    },
+    "cluster_heat_to_reject_with_example_data": {
+      "value": 1.0309465736082475,
+      "unit": "terawatt"
+    }
+  },
+  "optical_data": {
+    "tx_diameter": {
+      "value": 0.3,
+      "unit": "meter"
+    },
+    "rx_diameter": {
+      "value": 5.0,
+      "unit": "meter"
+    },
+    "optical_output": {
+      "value": 10.0,
+      "unit": "watt"
+    },
+    "bus_power": {
+      "value": 100.0,
+      "unit": "watt"
+    },
+    "post_geometry_detected_fraction": 0.15,
+    "detected_photons_per_bit": {
+      "value": 10.0,
+      "unit": "1 / bit"
+    },
+    "per_terminal_duty": 0.5,
+    "example_aggregate_demand": {
+      "value": 1.0,
+      "unit": "terabit / second"
+    },
+    "links": {
+      "near_reference": {
+        "one_way_light_time": {
+          "value": 0.08339102379953801,
+          "unit": "minute"
+        },
+        "received_detected_equivalent_power": {
+          "value": 817311.7938780164,
+          "unit": "picowatt"
+        },
+        "clear_path_rate": {
+          "value": 437776.71843235753,
+          "unit": "megabit / second"
+        },
+        "average_rate": {
+          "value": 218888.35921617877,
+          "unit": "megabit / second"
+        },
+        "active_bus_energy_per_bit": {
+          "value": 0.00022842694869222783,
+          "unit": "microjoule / bit"
+        },
+        "always_powered_bus_energy_per_bit": {
+          "value": 0.00045685389738445566,
+          "unit": "microjoule / bit"
+        },
+        "terminals_for_demand": {
+          "value": 5.0,
+          "unit": "dimensionless"
+        },
+        "flight_terminal_mass": {
+          "value": 125.0,
+          "unit": "kilogram"
+        },
+        "always_powered_fleet_bus": {
+          "value": 0.0005,
+          "unit": "megawatt"
+        }
+      },
+      "far_geometric": {
+        "one_way_light_time": {
+          "value": 16.633492794538547,
+          "unit": "minute"
+        },
+        "received_detected_equivalent_power": {
+          "value": 20.542791986291626,
+          "unit": "picowatt"
+        },
+        "clear_path_rate": {
+          "value": 11.003335728860783,
+          "unit": "megabit / second"
+        },
+        "average_rate": {
+          "value": 5.501667864430392,
+          "unit": "megabit / second"
+        },
+        "active_bus_energy_per_bit": {
+          "value": 9.088153125938781,
+          "unit": "microjoule / bit"
+        },
+        "always_powered_bus_energy_per_bit": {
+          "value": 18.176306251877563,
+          "unit": "microjoule / bit"
+        },
+        "terminals_for_demand": {
+          "value": 181764.0,
+          "unit": "dimensionless"
+        },
+        "flight_terminal_mass": {
+          "value": 4544100.0,
+          "unit": "kilogram"
+        },
+        "always_powered_fleet_bus": {
+          "value": 18.176399999999997,
+          "unit": "megawatt"
+        }
+      }
+    },
+    "NASA_DSOC_demonstrated": {
+      "rate": {
+        "value": 25.0,
+        "unit": "megabit / second"
+      },
+      "distance": {
+        "value": 224396806050.0,
+        "unit": "meter"
+      }
+    }
+  }
+}

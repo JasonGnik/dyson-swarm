@@ -1,0 +1,272 @@
+{
+  "exit_annulus_base_area_m2": 2.221222396913579e+16,
+  "max_annular_basal_W": 3.9982003144444425e+20,
+  "article": {
+    "radius_Rsun": 6.0,
+    "separation_m": 20000.0,
+    "contact_radius_m": 3000.0,
+    "current_rms_A": 100.0,
+    "frequency_Hz": 0.01,
+    "spine_section_m2": 0.01,
+    "spoke_section_m2": 0.0001,
+    "spokes_per_end": 24,
+    "heads_per_spoke": 4,
+    "contact_pair_drop_V": 40.0,
+    "converter_eff": 0.9,
+    "receiver_eff": 0.3,
+    "receiver_irradiance_W_m2": 11000.0,
+    "collector_utilization": 0.5,
+    "cold_radiator_K": 300.0,
+    "cold_leak_W_m2": 50.0,
+    "inclination_deg": 82.0,
+    "polar_inner_deg": 5.0,
+    "polar_outer_deg": 30.0
+  },
+  "hardware": {
+    "chord_Euler_N": 1172900.1755978558,
+    "symmetric_chord_load_N": 688654.1083826474,
+    "bias_processed_W": 272207.6849040386,
+    "bias_edge_V": 1511.7335986196772,
+    "bias_buffer_J": 6805192.122600964,
+    "off_window_J": 123384338.67273027,
+    "recharge_W": 6123.280746428173,
+    "mass_kg": {
+      "tungsten_spine": 3860000.0,
+      "tungsten_spokes": 277920.0,
+      "molybdenum_collectors": 287369.3476011375,
+      "shield_and_baffles": 5365098.373710313,
+      "receiver_and_coldplate": 64.35581887512234,
+      "radiator_pipes_and_pumps": 2500.5084378837687,
+      "cathodes_feed_and_isolators": 1152,
+      "switchgear_and_control": 1150.602470952029,
+      "bias_energy_buffer": 3402.5960613004822,
+      "off_window_battery": 342.7342740909174,
+      "truss_and_insulators": 17220000.0,
+      "xenon_one_year": 95.33937751143533
+    },
+    "total_kg": 27019095.857752062,
+    "bus_W": 53093.550571975924,
+    "optical_W": 176978.50190658643,
+    "both_wings_W": 2013.5426903514578,
+    "inward_W": 1506.829103270116,
+    "wire_heat_W": 18325.08906733136,
+    "wire_R_ohm": 1.832508906733136,
+    "spine_K": 1977.8017976303324,
+    "spoke_max_K": 1977.8038898078312,
+    "contact_heat_W": 3601.265264628425,
+    "aux_W": 26493.664991630103,
+    "converter_loss_W": 2659.988558034581,
+    "collector_thermal_J_A_m2": 0.002027550929010109,
+    "one_collector_m2": 139499.68330152304,
+    "collector_footprint_fill": 0.004933792034931405,
+    "receiver_m2": 16.088954718780585,
+    "cold_heat_W": 151435.08151443966,
+    "radiator_m2": 416.75140631396147,
+    "shield_m2": 335318.64835689456,
+    "shield_K": 1552.1233036525184,
+    "projected_area_m2": 1651200.2726917032,
+    "beta_upper": 9.358121152485007e-05,
+    "hover_loading_kg_m2": 0.001531298029979547,
+    "orbital_period_s": 147090.26552934275,
+    "geometric_duty": 0.16116584446496515,
+    "Xe_kg_s_on": 1.874542696528955e-05,
+    "tube_crossing_s": 0.14579624360879515,
+    "band_fraction": 0.0001493420412675305,
+    "band_fraction_1mHz_to_1Hz": 0.05434682199615888,
+    "one_period_track_m": 17833106.91444423,
+    "laser_force_N": 0.0005903367385799493,
+    "fail_periapsis_m": 4173418819.7175035,
+    "lorentz_peak_N": 7.992303932679252,
+    "worst_emf_V": 10078.223990797847,
+    "solar_force_upper_N": 19258.595078587525,
+    "tidal_accel_m_s2": 7.116336566579327e-05,
+    "eta_local_both": 0.03792443090845492,
+    "eta_local_inward": 0.02838064297898844
+  },
+  "geometry_projection": 0.9484966843901483,
+  "kg_per_both_wing_W_on": 13418.68537837455,
+  "kg_per_sunward_W_on": 17931.095038657866,
+  "status": "All nonzero hardware, transfer and thrust cases are UNVERIFIED design sensitivities.",
+  "single_pass_footprint_base_flux_W_m2": 1.5873598823426767e-06,
+  "bare_axis_break_even_bus_if_chain_ends_at_bus": [
+    0.01759124087591241,
+    0.007036496350364964
+  ],
+  "reflection_trial": 0.6165214100953478,
+  "cases": {
+    "no_useful_return": {
+      "eta_c_basal_bus": 0,
+      "eta_optical_basal": 0.0,
+      "escape_work_per_bus_W": 0.0,
+      "escape_work_per_optical_W": 0.0,
+      "unprojected_N_per_bus_W": 0.0,
+      "unprojected_N_per_optical_W": 0.0,
+      "axial_N_per_bus_W": 0.0,
+      "axial_N_per_optical_W": 0.0,
+      "N_per_sunlight_W": [
+        0.0,
+        0.0
+      ],
+      "double_cap_optical_W": null,
+      "double_cap_bus_W": null,
+      "outward_basal_W_per_unit_on": 0.0,
+      "kg_per_basal_W_on": null,
+      "kg_per_basal_W_orbit_mean": null
+    },
+    "ideal_handoff_and_lossless_return": {
+      "eta_c_basal_bus": 0.02838064297898844,
+      "eta_optical_basal": 0.008514192893696532,
+      "escape_work_per_bus_W": 0.023924882031287256,
+      "escape_work_per_optical_W": 0.007177464609386177,
+      "unprojected_N_per_bus_W": 3.8881480881214164e-08,
+      "unprojected_N_per_optical_W": 1.1664444264364249e-08,
+      "axial_N_per_bus_W": 3.687895570001058e-08,
+      "axial_N_per_optical_W": 1.1063686710003173e-08,
+      "N_per_sunlight_W": [
+        1.1063686710003174e-09,
+        2.7659216775007932e-09
+      ],
+      "double_cap_optical_W": 2.5488791159011327e+25,
+      "double_cap_bus_W": 7.646637347703398e+24,
+      "outward_basal_W_per_unit_on": 1506.829103270116,
+      "kg_per_basal_W_on": 17931.095038657866,
+      "kg_per_basal_W_orbit_mean": 111258.6546993572
+    },
+    "single_pass_step_no_cascade": {
+      "eta_c_basal_bus": 1.3175986178883381e-06,
+      "eta_optical_basal": 3.952795853665014e-07,
+      "escape_work_per_bus_W": 1.110735634879869e-06,
+      "escape_work_per_optical_W": 3.332206904639607e-07,
+      "unprojected_N_per_bus_W": 1.8051101065070232e-12,
+      "unprojected_N_per_optical_W": 5.41533031952107e-13,
+      "axial_N_per_bus_W": 1.712140950981059e-12,
+      "axial_N_per_optical_W": 5.136422852943177e-13,
+      "N_per_sunlight_W": [
+        5.136422852943177e-14,
+        1.2841057132357942e-13
+      ],
+      "double_cap_optical_W": 5.4902021907797886e+29,
+      "double_cap_bus_W": 1.6470606572339363e+29,
+      "outward_basal_W_per_unit_on": 0.06995598885242006,
+      "kg_per_basal_W_on": 386229918.28121895,
+      "kg_per_basal_W_orbit_mean": 2396475007.241246
+    },
+    "single_pass_step_100Mm_cascade": {
+      "eta_c_basal_bus": 2.2505878917346092e-07,
+      "eta_optical_basal": 6.751763675203827e-08,
+      "escape_work_per_bus_W": 1.8972455927322755e-07,
+      "escape_work_per_optical_W": 5.691736778196826e-08,
+      "unprojected_N_per_bus_W": 3.0833054116764146e-13,
+      "unprojected_N_per_optical_W": 9.249916235029243e-14,
+      "axial_N_per_bus_W": 2.924504959937281e-13,
+      "axial_N_per_optical_W": 8.773514879811841e-14,
+      "N_per_sunlight_W": [
+        8.773514879811842e-15,
+        2.1933787199529603e-14
+      ],
+      "double_cap_optical_W": 3.214219202487383e+30,
+      "double_cap_bus_W": 9.642657607462147e+29,
+      "outward_basal_W_per_unit_on": 0.011949170204648816,
+      "kg_per_basal_W_on": 2261169218.8667884,
+      "kg_per_basal_W_orbit_mean": 14030077069.82437
+    },
+    "single_pass_step_10Mm_cascade": {
+      "eta_c_basal_bus": 2.785554145873717e-14,
+      "eta_optical_basal": 8.35666243762115e-15,
+      "escape_work_per_bus_W": 2.3482221449715433e-14,
+      "escape_work_per_optical_W": 7.0446664349146295e-15,
+      "unprojected_N_per_bus_W": 3.8162091798469923e-20,
+      "unprojected_N_per_optical_W": 1.1448627539540976e-20,
+      "axial_N_per_bus_W": 3.6196617540241196e-20,
+      "axial_N_per_optical_W": 1.0858985262072358e-20,
+      "N_per_sunlight_W": [
+        1.0858985262072358e-21,
+        2.7147463155180895e-21
+      ],
+      "double_cap_optical_W": 2.596927734904968e+37,
+      "double_cap_bus_W": 7.790783204714904e+36,
+      "outward_basal_W_per_unit_on": 1.478949599149234e-09,
+      "kg_per_basal_W_on": 1.8269111992250988e+16,
+      "kg_per_basal_W_orbit_mean": 1.1335597845126794e+17
+    },
+    "single_pass_step_1Mm_cascade": {
+      "eta_c_basal_bus": 2.350000052269556e-83,
+      "eta_optical_basal": 7.050000156808668e-84,
+      "escape_work_per_bus_W": 1.9810500440632355e-83,
+      "escape_work_per_optical_W": 5.943150132189706e-84,
+      "unprojected_N_per_bus_W": 3.2195000716092916e-89,
+      "unprojected_N_per_optical_W": 9.658500214827875e-90,
+      "axial_N_per_bus_W": 3.0536851433152583e-89,
+      "axial_N_per_optical_W": 9.161055429945775e-90,
+      "N_per_sunlight_W": [
+        9.161055429945775e-91,
+        2.2902638574864437e-90
+      ],
+      "double_cap_optical_W": 3.0782479394043922e+106,
+      "double_cap_bus_W": 9.234743818213176e+105,
+      "outward_basal_W_per_unit_on": 1.2476984661931973e-78,
+      "kg_per_basal_W_on": 2.1655148731719566e+85,
+      "kg_per_basal_W_orbit_mean": 1.343656207281999e+86
+    }
+  },
+  "loops": [
+    {
+      "radius_Rsun": 1.5,
+      "field_fraction": 2.448602779803812e-11,
+      "wave_equiv_ohm": 8.744515923248087e-22,
+      "metal_ohm": 35.003625346297476,
+      "patch_eff": 2.4981743567236077e-23,
+      "broad_patch_scale": 2.962628188360925e-16
+    },
+    {
+      "radius_Rsun": 6,
+      "field_fraction": 2.3830190366367542e-14,
+      "wave_equiv_ohm": 8.282360312034955e-28,
+      "metal_ohm": 35.003625346297476,
+      "patch_eff": 2.3661435723002975e-29,
+      "broad_patch_scale": 2.857301603735582e-20
+    },
+    {
+      "radius_Rsun": 10,
+      "field_fraction": 4.0806607121151296e-15,
+      "wave_equiv_ohm": 2.4286228116495477e-29,
+      "metal_ohm": 35.003625346297476,
+      "patch_eff": 6.938203650686818e-31,
+      "broad_patch_scale": 2.7170234405371783e-21
+    }
+  ],
+  "beams": {
+    "radiation_stress_wave_per_W": 0.047959739386510415,
+    "base_stress_wave_per_W": 2.766181841931123e-07,
+    "neutral_eV": 10000.0,
+    "neutral_speed_m_s": 1384112.2175725722,
+    "neutral_kg_s_per_W": 1.0439684916788021e-12,
+    "neutral_momentum_N_per_W": 1.44496954409344e-06,
+    "column_m2": 3.6892209364414012e+22,
+    "cross_section_for_unit_depth_m2": 2.710599384607726e-23,
+    "charge_exchange_1s_tau_at_fixed_10keV": 2910.7953188522656,
+    "neutral_transmission_trial": {
+      "1e-23": 0.6914792789827089,
+      "1e-21": 9.504232412369696e-17,
+      "1e-19": 0.0
+    }
+  },
+  "base_fpe_Hz": 240258281.74985218,
+  "critical_Rsun": 10.180722296726804,
+  "required_basal_W_ideal_axis": 2.0583941605839415e+23,
+  "favorable_base_area_m2": 1.3790186157750826e+17,
+  "required_base_area_at_reference_m2": 2.0583941605839418e+20,
+  "tested_max_basal_W": 2.4822335083951486e+21,
+  "break_even_optical_to_basal": [
+    0.01759124087591241,
+    0.007036496350364964
+  ],
+  "break_even_bus_to_basal": [
+    0.0586374695863747,
+    0.02345498783454988
+  ],
+  "break_even_bus_with_projection": [
+    0.061821480824760744,
+    0.024728592329904295
+  ]
+}

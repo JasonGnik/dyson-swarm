@@ -1,0 +1,36 @@
+Physics / Mercury surface-only peak power phase2:
+  scenario_id: legacy_surface_power_thick_phase2
+  violation_ratio: [72590, 72592]
+  reason: "Legacy surface-sunlight-only case demands 1.70e21 W against 2.34e16 W. The orbital-power redesign is assessed separately."
+  documented: "DESIGN.md §06 Manufacturing and replication"
+Physics / Mercury surface-only peak power phase3:
+  scenario_id: legacy_surface_power_thick_phase3
+  violation_ratio: [63456000, 63457000]
+  reason: "Legacy surface-sunlight-only case demands 1.48e24 W against 2.34e16 W."
+  documented: "DESIGN.md §06 Manufacturing and replication"
+Mass / Mercury mantle inventory phase3:
+  scenario_id: legacy_surface_power_thick_phase3
+  violation_ratio: [91.67, 91.69]
+  reason: "Legacy thick-collector campaign needs 7.63e24 kg against 8.32e22 kg. The thin-reflector option is a resource sensitivity."
+  documented: "DESIGN.md §05 Mercury materials"
+
+Selected / Phase 1 launch window:
+  scenario_id: earth_trailing_wired_compute
+  violation_ratio: [1.170, 1.171]
+  reason: "4.68 years at the assumed surge cadence versus a four-year accumulation window."
+  documented: "DESIGN.md §09"
+Selected / Phase 2 coverage under separation:
+  scenario_id: phase2_unique_radial_lanes
+  violation_ratio: [140.69, 140.72]
+  reason: "1% net interception exceeds even the 0.00711% unique-lane aperture upper bound."
+  documented: "DESIGN.md §08"
+Selected / Phase 3 reflector feedstock:
+  scenario_id: reflector_6_g_m2
+  violation_ratio: [235.90, 235.92]
+  reason: "The 400 K clear-view radiator case and 98% replacement recovery require 1.96e25 kg of modeled mantle feed against 8.32e22 kg."
+  documented: "DESIGN.md §05"
+Selected / Phase 2 replacement launcher power:
+  scenario_id: low_mercury_orbit_combined_limits
+  violation_ratio: [66580000000, 66600000000]
+  reason: "At the 1% inventory, replacement launch alone requires about 7.39e19 W. The selected single-ring orbital link ceiling is 1.11e9 W."
+  documented: "DESIGN.md §07"

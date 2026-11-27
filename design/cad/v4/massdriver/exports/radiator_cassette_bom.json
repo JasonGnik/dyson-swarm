@@ -1,0 +1,177 @@
+{
+  "name": "radiator_cassette",
+  "role": "Back-face assembly layout, per one 400 kg BLK1 cassette. Port deburring, flow distribution, face joints, braze, optical coating and vacuum leak qualification remain open.",
+  "materials_density_assumptions_kg_m3": {
+    "alloy": 2700,
+    "oxide": 2600,
+    "steel": 7850,
+    "liner": 1200,
+    "lock": 2700,
+    "instrument": 1650,
+    "court": 0
+  },
+  "dimensions_note": "box L W H; rectangular tube L W H thickness; disc radius height; ring outer radius inner radius height",
+  "components": [
+    {
+      "part": "Emitting skin strip",
+      "count": 10,
+      "geometry": "box",
+      "dimensions_mm": [
+        999,
+        10000,
+        0.45
+      ],
+      "material": "alloy",
+      "unit_kg": 12.13785,
+      "total_kg": 121.3785,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Bonded rectangular flow channel",
+      "count": 100,
+      "geometry": "duct_y",
+      "dimensions_mm": [
+        10.0,
+        9800.0,
+        6.0,
+        0.5
+      ],
+      "material": "alloy",
+      "unit_kg": 0.39690000000000003,
+      "total_kg": 39.690000000000005,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Distribution header",
+      "count": 1,
+      "geometry": "ported_header",
+      "dimensions_mm": [
+        10000,
+        50,
+        50,
+        2,
+        100,
+        100.0,
+        9.0,
+        5.0,
+        1
+      ],
+      "material": "alloy",
+      "unit_kg": 10.342998526425363,
+      "total_kg": 10.342998526425363,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Distribution header",
+      "count": 1,
+      "geometry": "ported_header",
+      "dimensions_mm": [
+        10000,
+        50,
+        50,
+        2,
+        100,
+        100.0,
+        9.0,
+        5.0,
+        -1
+      ],
+      "material": "alloy",
+      "unit_kg": 10.34299852642535,
+      "total_kg": 10.34299852642535,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Side stringer",
+      "count": 2,
+      "geometry": "duct_y",
+      "dimensions_mm": [
+        16,
+        9720,
+        85,
+        1.5
+      ],
+      "material": "alloy",
+      "unit_kg": 7.715735999999997,
+      "total_kg": 15.431471999999994,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Rear rib",
+      "count": 5,
+      "geometry": "duct_x",
+      "dimensions_mm": [
+        9964,
+        25,
+        39,
+        1.3
+      ],
+      "material": "alloy",
+      "unit_kg": 4.294762992000004,
+      "total_kg": 21.47381496000002,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Flexure mount foot",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        200,
+        130,
+        7
+      ],
+      "material": "alloy",
+      "unit_kg": 0.4914,
+      "total_kg": 1.9656,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Flexure mount web",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        120,
+        5,
+        106.55
+      ],
+      "material": "steel",
+      "unit_kg": 0.5018505,
+      "total_kg": 2.007402,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Coolant interface flange",
+      "count": 2,
+      "geometry": "ring",
+      "dimensions_mm": [
+        65,
+        23,
+        12
+      ],
+      "material": "steel",
+      "unit_kg": 1.093786951370314,
+      "total_kg": 2.187573902740628,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Flange bolt head",
+      "count": 12,
+      "geometry": "disc",
+      "dimensions_mm": [
+        5.5,
+        4
+      ],
+      "material": "steel",
+      "unit_kg": 0.002984041782012265,
+      "total_kg": 0.03580850138414718,
+      "mercury_bulk_candidate": false
+    }
+  ],
+  "geometric_kg": 224.85616841697552,
+  "modeled_solids": 141,
+  "bounds_mm": [
+    10000.0,
+    10000.0,
+    120.0
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "solar": {
+    "luminosity_W": 3.828e+26,
+    "mass_kg": 1.988409870698051e+30,
+    "radius_m": 695700000.0,
+    "escape_km_s": 617.6747002752088,
+    "lift_J_kg": 190761017680.0345
+  },
+  "capture_fractions": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "power_W": [
+    3.828e+24,
+    3.8280000000000003e+25,
+    3.828e+26
+  ],
+  "remaining_main_sequence_Gyr": 5.33,
+  "supported_sigma_g_m2": [
+    0.7656490149897734,
+    1.531298029979547
+  ],
+  "swarm": {
+    "mirror": {
+      "areal_density_kg_m2": 0.006,
+      "useful_fraction_of_intercept": 0.76,
+      "beta": 0.24245552141342824,
+      "mass_kg_by_radius_AU": {
+        "0.1": [
+          1.6873762749588307e+17,
+          1.6873762749588308e+18,
+          1.6873762749588308e+19
+        ],
+        "0.4": [
+          2.699802039934129e+18,
+          2.6998020399341294e+19,
+          2.6998020399341293e+20
+        ],
+        "1": [
+          1.6873762749588308e+19,
+          1.6873762749588308e+20,
+          1.6873762749588308e+21
+        ]
+      }
+    },
+    "PV": {
+      "areal_density_kg_m2": 0.29,
+      "useful_fraction_of_intercept": 0.0326,
+      "beta": 0.0026401690172061154,
+      "mass_kg_by_radius_AU": {
+        "0.1": [
+          8.155651995634349e+18,
+          8.155651995634349e+19,
+          8.155651995634349e+20
+        ],
+        "0.4": [
+          1.3049043193014958e+20,
+          1.3049043193014958e+21,
+          1.3049043193014958e+22
+        ],
+        "1": [
+          8.155651995634349e+20,
+          8.155651995634348e+21,
+          8.155651995634349e+22
+        ]
+      }
+    }
+  },
+  "thermal_example": {
+    "hot_K": 500.0,
+    "cold_K": 300.0,
+    "Carnot_max": 0.4,
+    "ideal_black_sink_area_m2_eps_0.1": 5.000649597250746e+22
+  },
+  "fusion_feed_budget_fractions": [
+    0.001,
+    0.01,
+    0.1
+  ],
+  "fusion": {
+    "He_to_C": {
+      "mass_defect": 0.0006504114311587372,
+      "Q_J_kg": 58456064206354.02,
+      "effective_exhaust_km_s": 10810.832896698,
+      "delta_v_km_s": [
+        10.816241914769016,
+        108.65249671064095,
+        1139.0294478614128
+      ],
+      "lift_time_Myr_eps_0.1": [
+        0.3139927676222472,
+        3.139927676222472,
+        31.39927676222472
+      ],
+      "lift_fraction_of_window_eps_0.1": [
+        5.891046296852668e-05,
+        0.0005891046296852667,
+        0.005891046296852668
+      ],
+      "lift_time_Myr_eps_1.0": [
+        0.03139927676222472,
+        0.3139927676222472,
+        3.139927676222472
+      ],
+      "lift_fraction_of_window_eps_1.0": [
+        5.891046296852668e-06,
+        5.891046296852668e-05,
+        0.0005891046296852667
+      ]
+    },
+    "H_to_He": {
+      "mass_defect": 0.007118509077218338,
+      "Q_J_kg": 639779689803502.6,
+      "effective_exhaust_km_s": 35707.213586020946,
+      "delta_v_km_s": [
+        35.72507893504725,
+        358.86931751805844,
+        3761.9329613968866
+      ],
+      "lift_time_Myr_eps_0.1": [
+        0.3139927676222472,
+        3.139927676222472,
+        31.39927676222472
+      ],
+      "lift_fraction_of_window_eps_0.1": [
+        5.891046296852668e-05,
+        0.0005891046296852667,
+        0.005891046296852668
+      ],
+      "lift_time_Myr_eps_1.0": [
+        0.03139927676222472,
+        0.3139927676222472,
+        3.139927676222472
+      ],
+      "lift_fraction_of_window_eps_1.0": [
+        5.891046296852668e-06,
+        5.891046296852668e-05,
+        0.0005891046296852667
+      ]
+    }
+  },
+  "lift": {
+    "S equivalent jet (S itself needs zero lift)": {
+      "gravity_floor_W": 7.284966323657988e+22,
+      "eta_at_eps_0.1": 0.0019030737522617522,
+      "eta_at_eps_1": 0.00019030737522617524
+    },
+    "R": {
+      "gravity_floor_W": 1.4642100000000002e+25,
+      "eta_at_eps_0.1": 0.3825,
+      "eta_at_eps_1": 0.038250000000000006
+    },
+    "Caplan Eq. 7": {
+      "gravity_floor_W": 3.828e+26,
+      "eta_at_eps_0.1": 10.0,
+      "eta_at_eps_1": 1.0
+    },
+    "Alpha Cen 1 Myr (R-like jet)": {
+      "gravity_floor_W": 7.519965237324374e+23,
+      "eta_at_eps_0.1": 0.019644632281411632,
+      "eta_at_eps_1": 0.0019644632281411636
+    },
+    "Polar 1 Myr (R-like jet)": {
+      "gravity_floor_W": 1.4424071252626495e+25,
+      "eta_at_eps_0.1": 0.37680436919086974,
+      "eta_at_eps_1": 0.03768043691908698
+    }
+  },
+  "R_sim_lift_a_at_eps_0.1_m_s2": [
+    2.7103586993776983e-18,
+    5.420717398755398e-16,
+    2.168286959502159e-13
+  ],
+  "cold_delta_v_km_s": [
+    0.6179837436714555,
+    6.207838185976688,
+    65.07852492978931
+  ],
+  "ejection": {
+    "Kuiper belt": {
+      "mass_kg": 1.1765170699549016e+23,
+      "launch_radius_AU": 40.0,
+      "assumed_terminal_km_s": 6.660059562004021,
+      "retained_recoil_m_s": 0.0003940673337566618,
+      "impulsive_coast_Gyr": 3324.5410853288026
+    },
+    "Inner Oort subset": {
+      "mass_kg": 4.001352471420224e+25,
+      "launch_radius_AU": 5000.0,
+      "assumed_terminal_km_s": 0.5956938365935386,
+      "retained_recoil_m_s": 0.011987372625677882,
+      "impulsive_coast_Gyr": 109.28942332648266
+    },
+    "Jupiter": {
+      "mass_kg": 1.8981245973360505e+27,
+      "launch_radius_AU": 5.2,
+      "assumed_terminal_km_s": 18.47168172957672,
+      "retained_recoil_m_s": 17.632960870770464,
+      "impulsive_coast_Gyr": 0.07429796113434896
+    }
+  },
+  "ism": {
+    "effective_radius_AU": 100.0,
+    "density_kg_m3": 5.7722200827264995e-22,
+    "flow_kg_s": 10673314996.82098,
+    "reflection_radius_AU_at_alpha_screen": 9064.720385048433
+  },
+  "coacceleration": {
+    "planet_mass_fraction": 0.0013,
+    "planet_extra_N": {
+      "Alpha": 5997044170025320.0,
+      "pole": 1.1502951101988224e+17,
+      "R": 1.1676825313779053e+17
+    },
+    "planet_ideal_photon_power_share_L_at_R": 0.09144786213308369,
+    "oort_saddle_AU": {
+      "S": 162435.3523244657,
+      "R": 11457.573309955267,
+      "gentle": 544521.9700871949
+    }
+  },
+  "starshot": {
+    "peak_transmitted_W": 200000000000.0,
+    "stored_GWh": 63,
+    "cruise_year": 21.85,
+    "peak_fraction_L": 5.22466039707419e-16
+  },
+  "ship": {
+    "assumed_mass_kg": 1000000000.0,
+    "assumed_speed_c": 0.01,
+    "kinetic_J": 4.494112954964672e+21,
+    "accel_and_unrecovered_brake_energy_J": 8.988225909929344e+21,
+    "cruise_year": 437.0,
+    "ideal_reflector_incident_J": 4.5164711641066606e+23,
+    "kinetic_average_over_crossing_W": 325880654377.7703
+  },
+  "earth": {
+    "radius_ratio": 1.4832396974191326,
+    "orbital_energy_J": 8.630570333971289e+32,
+    "mean_power_W": 4341051914730720.0,
+    "ideal_energy_only_s_at_eps_0.1": 22545899.514031578,
+    "ideal_energy_only_s_at_eps_1": 2254589.951403158
+  },
+  "comparison": [
+    {
+      "engine": "One-sided photon beam",
+      "formula": "\u03b5L/(Mc)",
+      "issues": "Neptune screen; below 1 Myr limits",
+      "0.1": {
+        "a_m_s2": 6.421630546272956e-14,
+        "accelerate_Myr": 35.95766039168207,
+        "accelerate_brake_Myr": 50.851810997122634
+      },
+      "1.0": {
+        "a_m_s2": 6.421630546272955e-13,
+        "accelerate_Myr": 11.370810616853758,
+        "accelerate_brake_Myr": 16.080754589530564
+      }
+    },
+    {
+      "engine": "Selected-cap photon ceiling",
+      "formula": "(2\u2212\u03b5)\u03b5L/(Mc)",
+      "issues": "Neptune screen; below 1 Myr limits",
+      "0.1": {
+        "a_m_s2": 1.2201098037918615e-13,
+        "accelerate_Myr": 26.086428623686796,
+        "accelerate_brake_Myr": 36.891781153495586
+      },
+      "1.0": {
+        "a_m_s2": 6.421630546272955e-13,
+        "accelerate_Myr": 11.370810616853758,
+        "accelerate_brake_Myr": 16.080754589530564
+      }
+    },
+    {
+      "engine": "Shkadov, 90\u00b0 cap, fixed emission",
+      "formula": "0.9 min(\u03b5,\u00bd)L/(2Mc)",
+      "issues": "Neptune screen; statite support",
+      "0.1": {
+        "a_m_s2": 2.88973374582283e-14,
+        "accelerate_Myr": 53.60251529843521,
+        "accelerate_brake_Myr": 75.80540411235839
+      },
+      "1.0": {
+        "a_m_s2": 1.444866872911415e-13,
+        "accelerate_Myr": 23.971773594454714,
+        "accelerate_brake_Myr": 33.901207331415094
+      }
+    },
+    {
+      "engine": "Project S hardware (fixed reference)",
+      "formula": "a_S at reference geometry",
+      "issues": "Neptune screen; statite support and comet history",
+      "0.1": {
+        "a_m_s2": 2.2475e-13,
+        "accelerate_Myr": 19.220480211315557,
+        "accelerate_brake_Myr": 27.181863790166155
+      },
+      "1.0": {
+        "a_m_s2": 2.2475e-13,
+        "accelerate_Myr": 19.220480211315557,
+        "accelerate_brake_Myr": 27.181863790166155
+      }
+    },
+    {
+      "engine": "Cold solar ejecta",
+      "formula": "\u03b5L/(M w)",
+      "issues": "Lift implementation; Neptune",
+      "0.1": {
+        "a_m_s2": 3.116780410428477e-11,
+        "accelerate_Myr": 1.6321534277947727,
+        "accelerate_brake_Myr": 2.3082135134611037
+      },
+      "1.0": {
+        "a_m_s2": 3.116780410428477e-10,
+        "accelerate_Myr": 0.5161322322682653,
+        "accelerate_brake_Myr": 0.7299212028516813
+      }
+    },
+    {
+      "engine": "He\u2192C ideal fusion feed",
+      "formula": "\u03b5L p_eff/(M b)",
+      "issues": "Lift; Neptune",
+      "0.1": {
+        "a_m_s2": 1.0910271111260046e-09,
+        "accelerate_Myr": 0.2758648154735219,
+        "accelerate_brake_Myr": 0.39013176342420597
+      },
+      "1.0": {
+        "a_m_s2": 1.0910271111260046e-08,
+        "accelerate_Myr": 0.08723611431983905,
+        "accelerate_brake_Myr": 0.12337049599984616
+      }
+    },
+    {
+      "engine": "H\u2192He ideal fusion feed",
+      "formula": "\u03b5L p_eff/(M b)",
+      "issues": "Lift; Neptune; reactor unverified",
+      "0.1": {
+        "a_m_s2": 3.603564910989848e-09,
+        "accelerate_Myr": 0.1517916596776363,
+        "accelerate_brake_Myr": 0.21466582377123453
+      },
+      "1.0": {
+        "a_m_s2": 3.603564910989847e-08,
+        "accelerate_Myr": 0.04800073743984707,
+        "accelerate_brake_Myr": 0.06788329389134173
+      }
+    },
+    {
+      "engine": "Retired R He-pusher",
+      "formula": "(\u03b5/0.1) a_R",
+      "issues": "Optical lift; hover; Neptune",
+      "0.1": {
+        "a_m_s2": 4.517264498962832e-11,
+        "accelerate_Myr": 1.3557397322831637,
+        "accelerate_brake_Myr": 1.9173055164429191
+      },
+      "1.0": {
+        "a_m_s2": 4.517264498962832e-10,
+        "accelerate_Myr": 0.4287225468401708,
+        "accelerate_brake_Myr": 0.6063052402365041
+      }
+    },
+    {
+      "engine": "Caplan Eq. 7 all-stream",
+      "formula": "\u03b5L (0.004c)/(M b)",
+      "issues": "Optical lift; Neptune; coupling unclosed",
+      "0.1": {
+        "a_m_s2": 1.2101998153685495e-10,
+        "accelerate_Myr": 0.8282959599410166,
+        "accelerate_brake_Myr": 1.1713873802074277
+      },
+      "1.0": {
+        "a_m_s2": 1.2101998153685496e-09,
+        "accelerate_Myr": 0.26193018101292,
+        "accelerate_brake_Myr": 0.3704252143833112
+      }
+    },
+    {
+      "engine": "ISM ideal passive reflection",
+      "formula": "2 \u03c1 A V\u00b2/M",
+      "issues": "Neptune screen; flow direction and speed vary",
+      "0.1": {
+        "a_m_s2": 2.8234438840101555e-16,
+        "accelerate_Myr": 542.2811444913614,
+        "accelerate_brake_Myr": 766.9013491588873
+      },
+      "1.0": {
+        "a_m_s2": 2.8234438840101555e-16,
+        "accelerate_Myr": 542.2811444913614,
+        "accelerate_brake_Myr": 766.9013491588873
+      }
+    },
+    {
+      "engine": "ISM ideal powered collector",
+      "formula": "q(V+p_out/kg)/M",
+      "issues": "Neptune; capture and coupling unclosed",
+      "0.1": {
+        "a_m_s2": 4.592701966188438e-13,
+        "accelerate_Myr": 13.445592734589097,
+        "accelerate_brake_Myr": 19.014939599401053
+      },
+      "1.0": {
+        "a_m_s2": 1.5746666502924062e-12,
+        "accelerate_Myr": 7.26139011033633,
+        "accelerate_brake_Myr": 10.269156375719504
+      }
+    },
+    {
+      "engine": "Neptune, 1 Myr Alpha Cen screen",
+      "formula": "project trajectory limit",
+      "issues": "At criterion for specified history",
+      "0.1": {
+        "a_m_s2": 2.32e-12,
+        "accelerate_Myr": 5.982326221400199,
+        "accelerate_brake_Myr": 8.460286876844354
+      },
+      "1.0": {
+        "a_m_s2": 2.32e-12,
+        "accelerate_Myr": 5.982326221400199,
+        "accelerate_brake_Myr": 8.460286876844354
+      }
+    },
+    {
+      "engine": "Neptune, 1 Myr polar screen",
+      "formula": "project trajectory limit",
+      "issues": "At criterion for specified history",
+      "0.1": {
+        "a_m_s2": 4.45e-11,
+        "accelerate_Myr": 1.3659477237160533,
+        "accelerate_brake_Myr": 1.9317417963719001
+      },
+      "1.0": {
+        "a_m_s2": 4.45e-11,
+        "accelerate_Myr": 1.3659477237160533,
+        "accelerate_brake_Myr": 1.9317417963719001
+      }
+    },
+    {
+      "engine": "Oort gentle screening reference",
+      "formula": "project trajectory reference",
+      "issues": "Comet-history screen",
+      "0.1": {
+        "a_m_s2": 2e-14,
+        "accelerate_Myr": 64.43162526456457,
+        "accelerate_brake_Myr": 91.12007829488817
+      },
+      "1.0": {
+        "a_m_s2": 2e-14,
+        "accelerate_Myr": 64.43162526456457,
+        "accelerate_brake_Myr": 91.12007829488817
+      }
+    }
+  ]
+}

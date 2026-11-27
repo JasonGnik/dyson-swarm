@@ -1,0 +1,1086 @@
+{
+  "realistic": {
+    "captured_power": {
+      "value": 3.8280000000000003e+25,
+      "unit": "watt"
+    },
+    "delivered": {
+      "value": 2.9284200000000004e+25,
+      "unit": "watt"
+    },
+    "lift_work": {
+      "value": 1.4642100000000002e+25,
+      "unit": "watt"
+    },
+    "lift_efficiency": 0.5,
+    "gross_lift": {
+      "value": 76756248095506.36,
+      "unit": "kilogram / second"
+    },
+    "mass_loss": {
+      "value": 19189062023876.59,
+      "unit": "kilogram / second"
+    },
+    "escaping_ash": {
+      "value": 19176581645034.91,
+      "unit": "kilogram / second"
+    },
+    "hydrogen_return": {
+      "value": 57567186071629.766,
+      "unit": "kilogram / second"
+    },
+    "thrust": {
+      "value": 8.98217331829158e+19,
+      "unit": "newton"
+    },
+    "primary_speed": {
+      "value": 4683.356701655451,
+      "unit": "kilometer / second"
+    },
+    "return_speed": {
+      "value": 1560.2729004651526,
+      "unit": "kilometer / second"
+    },
+    "primary_kinetic": {
+      "value": 2.1034644240390668e+26,
+      "unit": "watt"
+    },
+    "return_kinetic": {
+      "value": 7.007368549388002e+25,
+      "unit": "watt"
+    },
+    "fusion_directed_power": {
+      "value": 2.804201278977867e+26,
+      "unit": "watt"
+    },
+    "solar_return_power": {
+      "value": 0.0,
+      "unit": "watt"
+    },
+    "lift_efficiency_net_optical": 0.5,
+    "lift_efficiency_total_delivered": 0.5,
+    "fusion_power": {
+      "value": 1.1216805116557115e+27,
+      "unit": "watt"
+    },
+    "burn_all_power": {
+      "value": 1.1216805116557115e+27,
+      "unit": "watt"
+    },
+    "burn_all_over_L": {
+      "value": 2.930199873708755,
+      "unit": "dimensionless"
+    },
+    "helium_burn_fraction": {
+      "value": 1.0,
+      "unit": "dimensionless"
+    },
+    "waste_heat": {
+      "value": 8.412603837579248e+26,
+      "unit": "watt"
+    },
+    "waste_over_L": {
+      "value": 2.1976499053237326,
+      "unit": "dimensionless"
+    },
+    "radiator_area": {
+      "value": 1.628100313231512e+21,
+      "unit": "meter ** 2"
+    },
+    "radiator_mass": {
+      "value": 8.14050156615756e+21,
+      "unit": "kilogram"
+    },
+    "station_mass": {
+      "value": 100000000000000.0,
+      "unit": "kilogram"
+    },
+    "station_and_radiators_mass": {
+      "value": 8.140501666157561e+21,
+      "unit": "kilogram"
+    },
+    "radiator_support": "independent",
+    "radiator_projected_area_over_sphere": {
+      "value": 0.03618265982059711,
+      "unit": "dimensionless"
+    },
+    "gravity_on_station": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "station_pull_on_sun": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "sunward_jet_momentum": {
+      "value": 8.9821736889218e+19,
+      "unit": "newton"
+    },
+    "specific_return_energy": {
+      "value": 912937868024.6154,
+      "unit": "joule / kilogram"
+    }
+  },
+  "fallback": {
+    "captured_power": {
+      "value": 3.8280000000000003e+25,
+      "unit": "watt"
+    },
+    "delivered": {
+      "value": 2.9284200000000004e+25,
+      "unit": "watt"
+    },
+    "lift_work": {
+      "value": 1.2654711636407154e+25,
+      "unit": "watt"
+    },
+    "lift_efficiency": 0.5,
+    "gross_lift": {
+      "value": 66338037982335.78,
+      "unit": "kilogram / second"
+    },
+    "mass_loss": {
+      "value": 16584509495583.945,
+      "unit": "kilogram / second"
+    },
+    "escaping_ash": {
+      "value": 16584509495583.945,
+      "unit": "kilogram / second"
+    },
+    "hydrogen_return": {
+      "value": 49753528486751.836,
+      "unit": "kilogram / second"
+    },
+    "thrust": {
+      "value": 1.9887643465621803e+19,
+      "unit": "newton"
+    },
+    "primary_speed": {
+      "value": 1199.1602387564628,
+      "unit": "kilometer / second"
+    },
+    "return_speed": {
+      "value": 399.7229965172818,
+      "unit": "kilometer / second"
+    },
+    "primary_kinetic": {
+      "value": 1.1924283339830227e+25,
+      "unit": "watt"
+    },
+    "return_kinetic": {
+      "value": 3.9747767271856913e+24,
+      "unit": "watt"
+    },
+    "fusion_directed_power": {
+      "value": 1.1924283339830227e+25,
+      "unit": "watt"
+    },
+    "solar_return_power": {
+      "value": 3.9747767271856913e+24,
+      "unit": "watt"
+    },
+    "lift_efficiency_net_optical": 0.5,
+    "lift_efficiency_total_delivered": 0.4321344491707867,
+    "fusion_power": {
+      "value": 4.769713335932091e+25,
+      "unit": "watt"
+    },
+    "burn_all_power": {
+      "value": 9.694335800998943e+26,
+      "unit": "watt"
+    },
+    "burn_all_over_L": {
+      "value": 2.5324806167708838,
+      "unit": "dimensionless"
+    },
+    "helium_burn_fraction": {
+      "value": 0.049201032787007444,
+      "unit": "dimensionless"
+    },
+    "waste_heat": {
+      "value": 3.577285001949068e+25,
+      "unit": "watt"
+    },
+    "waste_over_L": {
+      "value": 0.09345049639365381,
+      "unit": "dimensionless"
+    },
+    "radiator_area": {
+      "value": 6.92315832842973e+19,
+      "unit": "meter ** 2"
+    },
+    "radiator_mass": {
+      "value": 3.4615791642148654e+20,
+      "unit": "kilogram"
+    },
+    "station_mass": {
+      "value": 100000000000000.0,
+      "unit": "kilogram"
+    },
+    "station_and_radiators_mass": {
+      "value": 3.461580164214865e+20,
+      "unit": "kilogram"
+    },
+    "radiator_support": "independent",
+    "radiator_projected_area_over_sphere": {
+      "value": 0.0015385924358954804,
+      "unit": "dimensionless"
+    },
+    "gravity_on_station": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "station_pull_on_sun": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "sunward_jet_momentum": {
+      "value": 1.9887647171924005e+19,
+      "unit": "newton"
+    },
+    "specific_return_energy": {
+      "value": 59917007618.52617,
+      "unit": "joule / kilogram"
+    }
+  },
+  "realistic_ideal": {
+    "captured_power": {
+      "value": 3.8280000000000003e+25,
+      "unit": "watt"
+    },
+    "delivered": {
+      "value": 3.8280000000000003e+25,
+      "unit": "watt"
+    },
+    "lift_work": {
+      "value": 3.8280000000000003e+25,
+      "unit": "watt"
+    },
+    "lift_efficiency": 1.0,
+    "gross_lift": {
+      "value": 200669929661454.53,
+      "unit": "kilogram / second"
+    },
+    "mass_loss": {
+      "value": 50167482415363.63,
+      "unit": "kilogram / second"
+    },
+    "escaping_ash": {
+      "value": 50134853973947.48,
+      "unit": "kilogram / second"
+    },
+    "hydrogen_return": {
+      "value": 150502447246090.9,
+      "unit": "kilogram / second"
+    },
+    "thrust": {
+      "value": 2.3482806210416627e+20,
+      "unit": "newton"
+    },
+    "primary_speed": {
+      "value": 4683.356731468816,
+      "unit": "kilometer / second"
+    },
+    "return_speed": {
+      "value": 1560.2728706453165,
+      "unit": "kilometer / second"
+    },
+    "primary_kinetic": {
+      "value": 5.4992534662078055e+26,
+      "unit": "watt"
+    },
+    "return_kinetic": {
+      "value": 1.8319917075905368e+26,
+      "unit": "watt"
+    },
+    "fusion_directed_power": {
+      "value": 7.331245173798342e+26,
+      "unit": "watt"
+    },
+    "solar_return_power": {
+      "value": 0.0,
+      "unit": "watt"
+    },
+    "lift_efficiency_net_optical": 1.0,
+    "lift_efficiency_total_delivered": 1.0,
+    "fusion_power": {
+      "value": 2.932498069688135e+27,
+      "unit": "watt"
+    },
+    "burn_all_power": {
+      "value": 2.932498069688135e+27,
+      "unit": "watt"
+    },
+    "burn_all_over_L": {
+      "value": 7.660653264598054,
+      "unit": "dimensionless"
+    },
+    "helium_burn_fraction": {
+      "value": 1.0,
+      "unit": "dimensionless"
+    },
+    "waste_heat": {
+      "value": 2.1993735523083007e+27,
+      "unit": "watt"
+    },
+    "waste_over_L": {
+      "value": 5.745489948558779,
+      "unit": "dimensionless"
+    },
+    "radiator_area": {
+      "value": 4.256471407141209e+21,
+      "unit": "meter ** 2"
+    },
+    "radiator_mass": {
+      "value": 2.1282357035706045e+22,
+      "unit": "kilogram"
+    },
+    "station_mass": {
+      "value": 100000000000000.0,
+      "unit": "kilogram"
+    },
+    "station_and_radiators_mass": {
+      "value": 2.1282357135706046e+22,
+      "unit": "kilogram"
+    },
+    "radiator_support": "independent",
+    "radiator_projected_area_over_sphere": {
+      "value": 0.09459518907345653,
+      "unit": "dimensionless"
+    },
+    "gravity_on_station": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "station_pull_on_sun": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "sunward_jet_momentum": {
+      "value": 2.3482806581046847e+20,
+      "unit": "newton"
+    },
+    "specific_return_energy": {
+      "value": 912937833127.8864,
+      "unit": "joule / kilogram"
+    }
+  },
+  "fallback_ideal": {
+    "captured_power": {
+      "value": 3.8280000000000003e+25,
+      "unit": "watt"
+    },
+    "delivered": {
+      "value": 3.8280000000000003e+25,
+      "unit": "watt"
+    },
+    "lift_work": {
+      "value": 2.91303241121201e+25,
+      "unit": "watt"
+    },
+    "lift_efficiency": 1.0,
+    "gross_lift": {
+      "value": 152705853986272.53,
+      "unit": "kilogram / second"
+    },
+    "mass_loss": {
+      "value": 38176463496568.13,
+      "unit": "kilogram / second"
+    },
+    "escaping_ash": {
+      "value": 38176463496568.13,
+      "unit": "kilogram / second"
+    },
+    "hydrogen_return": {
+      "value": 114529390489704.4,
+      "unit": "kilogram / second"
+    },
+    "thrust": {
+      "value": 4.578006331753374e+19,
+      "unit": "newton"
+    },
+    "primary_speed": {
+      "value": 1199.1602387564628,
+      "unit": "kilometer / second"
+    },
+    "return_speed": {
+      "value": 399.7229543852858,
+      "unit": "kilometer / second"
+    },
+    "primary_kinetic": {
+      "value": 2.744892562345484e+25,
+      "unit": "watt"
+    },
+    "return_kinetic": {
+      "value": 9.149675887879902e+24,
+      "unit": "watt"
+    },
+    "fusion_directed_power": {
+      "value": 2.744892562345484e+25,
+      "unit": "watt"
+    },
+    "solar_return_power": {
+      "value": 9.149675887879902e+24,
+      "unit": "watt"
+    },
+    "lift_efficiency_net_optical": 1.0,
+    "lift_efficiency_total_delivered": 0.7609802537126462,
+    "fusion_power": {
+      "value": 1.0979570249381936e+26,
+      "unit": "watt"
+    },
+    "burn_all_power": {
+      "value": 2.231573125083122e+27,
+      "unit": "watt"
+    },
+    "burn_all_over_L": {
+      "value": 5.829605864898437,
+      "unit": "dimensionless"
+    },
+    "helium_burn_fraction": {
+      "value": 0.04920103278700745,
+      "unit": "dimensionless"
+    },
+    "waste_heat": {
+      "value": 8.234677687036452e+25,
+      "unit": "watt"
+    },
+    "waste_over_L": {
+      "value": 0.21511697197064922,
+      "unit": "dimensionless"
+    },
+    "radiator_area": {
+      "value": 1.5936660730100967e+20,
+      "unit": "meter ** 2"
+    },
+    "radiator_mass": {
+      "value": 7.968330365050484e+20,
+      "unit": "kilogram"
+    },
+    "station_mass": {
+      "value": 100000000000000.0,
+      "unit": "kilogram"
+    },
+    "station_and_radiators_mass": {
+      "value": 7.968331365050484e+20,
+      "unit": "kilogram"
+    },
+    "radiator_support": "independent",
+    "radiator_projected_area_over_sphere": {
+      "value": 0.003541739837448926,
+      "unit": "dimensionless"
+    },
+    "gravity_on_station": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "station_pull_on_sun": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "sunward_jet_momentum": {
+      "value": 4.578006702383594e+19,
+      "unit": "newton"
+    },
+    "specific_return_energy": {
+      "value": 59916994987.64737,
+      "unit": "joule / kilogram"
+    }
+  },
+  "corrected_ceiling": {
+    "captured_power": {
+      "value": 3.828e+26,
+      "unit": "watt"
+    },
+    "delivered": {
+      "value": 3.828e+26,
+      "unit": "watt"
+    },
+    "lift_work": {
+      "value": 2.913032512676906e+26,
+      "unit": "watt"
+    },
+    "lift_efficiency": 1.0,
+    "gross_lift": {
+      "value": 1527058593052259.2,
+      "unit": "kilogram / second"
+    },
+    "mass_loss": {
+      "value": 381764648263064.8,
+      "unit": "kilogram / second"
+    },
+    "escaping_ash": {
+      "value": 381764648263064.8,
+      "unit": "kilogram / second"
+    },
+    "hydrogen_return": {
+      "value": 1145293944789194.5,
+      "unit": "kilogram / second"
+    },
+    "thrust": {
+      "value": 4.578006491211585e+20,
+      "unit": "newton"
+    },
+    "primary_speed": {
+      "value": 1199.1602387564628,
+      "unit": "kilometer / second"
+    },
+    "return_speed": {
+      "value": 399.722925260333,
+      "unit": "kilometer / second"
+    },
+    "primary_kinetic": {
+      "value": 2.7448926579538394e+26,
+      "unit": "watt"
+    },
+    "return_kinetic": {
+      "value": 9.149674873230943e+25,
+      "unit": "watt"
+    },
+    "fusion_directed_power": {
+      "value": 2.7448926579538394e+26,
+      "unit": "watt"
+    },
+    "solar_return_power": {
+      "value": 9.149674873230943e+25,
+      "unit": "watt"
+    },
+    "lift_efficiency_net_optical": 1.0,
+    "lift_efficiency_total_delivered": 0.7609802802186275,
+    "fusion_power": {
+      "value": 1.0979570631815358e+27,
+      "unit": "watt"
+    },
+    "burn_all_power": {
+      "value": 2.2315732028118608e+28,
+      "unit": "watt"
+    },
+    "burn_all_over_L": {
+      "value": 58.29606067951569,
+      "unit": "dimensionless"
+    },
+    "helium_burn_fraction": {
+      "value": 0.049201032787007444,
+      "unit": "dimensionless"
+    },
+    "waste_heat": {
+      "value": 8.234677973861518e+26,
+      "unit": "watt"
+    },
+    "waste_over_L": {
+      "value": 2.1511697946346704,
+      "unit": "dimensionless"
+    },
+    "radiator_area": {
+      "value": 1.593666128519662e+21,
+      "unit": "meter ** 2"
+    },
+    "radiator_mass": {
+      "value": 7.96833064259831e+21,
+      "unit": "kilogram"
+    },
+    "station_mass": {
+      "value": 100000000000000.0,
+      "unit": "kilogram"
+    },
+    "station_and_radiators_mass": {
+      "value": 7.96833074259831e+21,
+      "unit": "kilogram"
+    },
+    "radiator_support": "independent",
+    "radiator_projected_area_over_sphere": {
+      "value": 0.0354173996081256,
+      "unit": "dimensionless"
+    },
+    "gravity_on_station": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "station_pull_on_sun": {
+      "value": 3706302198845.5005,
+      "unit": "newton"
+    },
+    "sunward_jet_momentum": {
+      "value": 4.578006528274607e+20,
+      "unit": "newton"
+    },
+    "specific_return_energy": {
+      "value": 59916986256.19025,
+      "unit": "joule / kilogram"
+    }
+  },
+  "published_ceiling": {
+    "captured_power": {
+      "value": 3.828e+26,
+      "unit": "watt"
+    },
+    "lift_work": {
+      "value": 3.828e+26,
+      "unit": "watt"
+    },
+    "gross_lift": {
+      "value": 2006699296614545.2,
+      "unit": "kilogram / second"
+    },
+    "mass_loss": {
+      "value": 2006699296614545.2,
+      "unit": "kilogram / second"
+    },
+    "thrust": {
+      "value": 2.406373258395782e+21,
+      "unit": "newton"
+    },
+    "status": "All-stream ideal Eq. 7 bound; station momentum and jet energy unclosed"
+  },
+  "reconciliation": {
+    "return_power_gain": {
+      "value": 1.314094544662929,
+      "unit": "dimensionless"
+    },
+    "nozzle_gain": {
+      "value": 3.9034353674743754,
+      "unit": "dimensionless"
+    },
+    "combined_gain": {
+      "value": 5.129483121842412,
+      "unit": "dimensionless"
+    }
+  },
+  "realistic_lift_sensitivity": {
+    "0.1": {
+      "captured_power": {
+        "value": 3.8280000000000003e+25,
+        "unit": "watt"
+      },
+      "delivered": {
+        "value": 2.9284200000000004e+25,
+        "unit": "watt"
+      },
+      "lift_work": {
+        "value": 2.9284200000000004e+24,
+        "unit": "watt"
+      },
+      "lift_efficiency": 0.1,
+      "gross_lift": {
+        "value": 15351249619101.271,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 3837812404775.318,
+        "unit": "kilogram / second"
+      },
+      "escaping_ash": {
+        "value": 3835316329006.982,
+        "unit": "kilogram / second"
+      },
+      "hydrogen_return": {
+        "value": 11513437214325.953,
+        "unit": "kilogram / second"
+      },
+      "thrust": {
+        "value": 1.796434589562399e+19,
+        "unit": "newton"
+      },
+      "primary_speed": {
+        "value": 4683.356508532413,
+        "unit": "kilometer / second"
+      },
+      "return_speed": {
+        "value": 1560.2730936300763,
+        "unit": "kilometer / second"
+      },
+      "primary_kinetic": {
+        "value": 4.20692850106053e+25,
+        "unit": "watt"
+      },
+      "return_kinetic": {
+        "value": 1.401474056895201e+25,
+        "unit": "watt"
+      },
+      "fusion_directed_power": {
+        "value": 5.608402557955731e+25,
+        "unit": "watt"
+      },
+      "solar_return_power": {
+        "value": 0.0,
+        "unit": "watt"
+      },
+      "lift_efficiency_net_optical": 0.1,
+      "lift_efficiency_total_delivered": 0.1,
+      "fusion_power": {
+        "value": 2.243361023311423e+26,
+        "unit": "watt"
+      },
+      "burn_all_power": {
+        "value": 2.243361023311423e+26,
+        "unit": "watt"
+      },
+      "burn_all_over_L": {
+        "value": 0.5860399747417511,
+        "unit": "dimensionless"
+      },
+      "helium_burn_fraction": {
+        "value": 1.0,
+        "unit": "dimensionless"
+      },
+      "waste_heat": {
+        "value": 1.68252076751585e+26,
+        "unit": "watt"
+      },
+      "waste_over_L": {
+        "value": 0.43952998106474656,
+        "unit": "dimensionless"
+      },
+      "radiator_area": {
+        "value": 3.256200626463025e+20,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 1.6281003132315123e+21,
+        "unit": "kilogram"
+      },
+      "station_mass": {
+        "value": 100000000000000.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 1.6281004132315124e+21,
+        "unit": "kilogram"
+      },
+      "radiator_support": "independent",
+      "radiator_projected_area_over_sphere": {
+        "value": 0.007236531964119424,
+        "unit": "dimensionless"
+      },
+      "gravity_on_station": {
+        "value": 3706302198845.5005,
+        "unit": "newton"
+      },
+      "station_pull_on_sun": {
+        "value": 3706302198845.5005,
+        "unit": "newton"
+      },
+      "sunward_jet_momentum": {
+        "value": 1.7964349601926187e+19,
+        "unit": "newton"
+      },
+      "specific_return_energy": {
+        "value": 912938094076.311,
+        "unit": "joule / kilogram"
+      }
+    },
+    "0.5": {
+      "captured_power": {
+        "value": 3.8280000000000003e+25,
+        "unit": "watt"
+      },
+      "delivered": {
+        "value": 2.9284200000000004e+25,
+        "unit": "watt"
+      },
+      "lift_work": {
+        "value": 1.4642100000000002e+25,
+        "unit": "watt"
+      },
+      "lift_efficiency": 0.5,
+      "gross_lift": {
+        "value": 76756248095506.36,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 19189062023876.59,
+        "unit": "kilogram / second"
+      },
+      "escaping_ash": {
+        "value": 19176581645034.91,
+        "unit": "kilogram / second"
+      },
+      "hydrogen_return": {
+        "value": 57567186071629.766,
+        "unit": "kilogram / second"
+      },
+      "thrust": {
+        "value": 8.98217331829158e+19,
+        "unit": "newton"
+      },
+      "primary_speed": {
+        "value": 4683.356701655451,
+        "unit": "kilometer / second"
+      },
+      "return_speed": {
+        "value": 1560.2729004651526,
+        "unit": "kilometer / second"
+      },
+      "primary_kinetic": {
+        "value": 2.1034644240390668e+26,
+        "unit": "watt"
+      },
+      "return_kinetic": {
+        "value": 7.007368549388002e+25,
+        "unit": "watt"
+      },
+      "fusion_directed_power": {
+        "value": 2.804201278977867e+26,
+        "unit": "watt"
+      },
+      "solar_return_power": {
+        "value": 0.0,
+        "unit": "watt"
+      },
+      "lift_efficiency_net_optical": 0.5,
+      "lift_efficiency_total_delivered": 0.5,
+      "fusion_power": {
+        "value": 1.1216805116557115e+27,
+        "unit": "watt"
+      },
+      "burn_all_power": {
+        "value": 1.1216805116557115e+27,
+        "unit": "watt"
+      },
+      "burn_all_over_L": {
+        "value": 2.930199873708755,
+        "unit": "dimensionless"
+      },
+      "helium_burn_fraction": {
+        "value": 1.0,
+        "unit": "dimensionless"
+      },
+      "waste_heat": {
+        "value": 8.412603837579248e+26,
+        "unit": "watt"
+      },
+      "waste_over_L": {
+        "value": 2.1976499053237326,
+        "unit": "dimensionless"
+      },
+      "radiator_area": {
+        "value": 1.628100313231512e+21,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 8.14050156615756e+21,
+        "unit": "kilogram"
+      },
+      "station_mass": {
+        "value": 100000000000000.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 8.140501666157561e+21,
+        "unit": "kilogram"
+      },
+      "radiator_support": "independent",
+      "radiator_projected_area_over_sphere": {
+        "value": 0.03618265982059711,
+        "unit": "dimensionless"
+      },
+      "gravity_on_station": {
+        "value": 3706302198845.5005,
+        "unit": "newton"
+      },
+      "station_pull_on_sun": {
+        "value": 3706302198845.5005,
+        "unit": "newton"
+      },
+      "sunward_jet_momentum": {
+        "value": 8.9821736889218e+19,
+        "unit": "newton"
+      },
+      "specific_return_energy": {
+        "value": 912937868024.6154,
+        "unit": "joule / kilogram"
+      }
+    },
+    "1.0": {
+      "captured_power": {
+        "value": 3.8280000000000003e+25,
+        "unit": "watt"
+      },
+      "delivered": {
+        "value": 2.9284200000000004e+25,
+        "unit": "watt"
+      },
+      "lift_work": {
+        "value": 2.9284200000000004e+25,
+        "unit": "watt"
+      },
+      "lift_efficiency": 1.0,
+      "gross_lift": {
+        "value": 153512496191012.72,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 38378124047753.18,
+        "unit": "kilogram / second"
+      },
+      "escaping_ash": {
+        "value": 38353163290069.82,
+        "unit": "kilogram / second"
+      },
+      "hydrogen_return": {
+        "value": 115134372143259.53,
+        "unit": "kilogram / second"
+      },
+      "thrust": {
+        "value": 1.7964346729203047e+20,
+        "unit": "newton"
+      },
+      "primary_speed": {
+        "value": 4683.356725795828,
+        "unit": "kilometer / second"
+      },
+      "return_speed": {
+        "value": 1560.2728763195362,
+        "unit": "kilometer / second"
+      },
+      "primary_kinetic": {
+        "value": 4.20692889145533e+26,
+        "unit": "watt"
+      },
+      "return_kinetic": {
+        "value": 1.4014736665004019e+26,
+        "unit": "watt"
+      },
+      "fusion_directed_power": {
+        "value": 5.608402557955732e+26,
+        "unit": "watt"
+      },
+      "solar_return_power": {
+        "value": 0.0,
+        "unit": "watt"
+      },
+      "lift_efficiency_net_optical": 1.0,
+      "lift_efficiency_total_delivered": 1.0,
+      "fusion_power": {
+        "value": 2.243361023311423e+27,
+        "unit": "watt"
+      },
+      "burn_all_power": {
+        "value": 2.243361023311423e+27,
+        "unit": "watt"
+      },
+      "burn_all_over_L": {
+        "value": 5.86039974741751,
+        "unit": "dimensionless"
+      },
+      "helium_burn_fraction": {
+        "value": 1.0,
+        "unit": "dimensionless"
+      },
+      "waste_heat": {
+        "value": 1.6825207675158496e+27,
+        "unit": "watt"
+      },
+      "waste_over_L": {
+        "value": 4.395299810647465,
+        "unit": "dimensionless"
+      },
+      "radiator_area": {
+        "value": 3.256200626463024e+21,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 1.628100313231512e+22,
+        "unit": "kilogram"
+      },
+      "station_mass": {
+        "value": 100000000000000.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 1.6281003232315121e+22,
+        "unit": "kilogram"
+      },
+      "radiator_support": "independent",
+      "radiator_projected_area_over_sphere": {
+        "value": 0.07236531964119422,
+        "unit": "dimensionless"
+      },
+      "gravity_on_station": {
+        "value": 3706302198845.5005,
+        "unit": "newton"
+      },
+      "station_pull_on_sun": {
+        "value": 3706302198845.5005,
+        "unit": "newton"
+      },
+      "sunward_jet_momentum": {
+        "value": 1.7964347099833267e+20,
+        "unit": "newton"
+      },
+      "specific_return_energy": {
+        "value": 912937839768.1544,
+        "unit": "joule / kilogram"
+      }
+    }
+  },
+  "lift_to_station": {
+    "value": 188543198011.56244,
+    "unit": "joule / kilogram"
+  },
+  "lift_to_infinity": {
+    "value": 190761017680.0345,
+    "unit": "joule / kilogram"
+  },
+  "triple_alpha_energy": {
+    "value": 7.274747617728013,
+    "unit": "megaelectron_volt"
+  },
+  "energy_per_helium_mass": {
+    "value": 58454160513944.12,
+    "unit": "joule / kilogram"
+  },
+  "primary_speed": {
+    "value": 1199.169832,
+    "unit": "kilometer / second"
+  },
+  "absorbed_by_lifting_swarm": {
+    "value": 3.828e+24,
+    "unit": "watt"
+  },
+  "station": {
+    "radius": {
+      "value": 0.39999999999999997,
+      "unit": "astronomical_unit"
+    },
+    "hardware": {
+      "magnetic_collector": {
+        "value": 40000000000000.0,
+        "unit": "kilogram"
+      },
+      "reactor": {
+        "value": 30000000000000.0,
+        "unit": "kilogram"
+      },
+      "accelerators": {
+        "value": 30000000000000.0,
+        "unit": "kilogram"
+      }
+    },
+    "dry_mass": {
+      "value": 100000000000000.0,
+      "unit": "kilogram"
+    },
+    "reference_kepler_period": {
+      "value": 92.4034983985798,
+      "unit": "day"
+    },
+    "free_fall_to_photosphere": {
+      "value": 16.326063829859812,
+      "unit": "day"
+    },
+    "open_loop_efold": {
+      "value": 10.399047159779801,
+      "unit": "day"
+    },
+    "controller_response_target": {
+      "value": 1.0399047159779804,
+      "unit": "day"
+    },
+    "radial_model": "Unstable with fixed jet momentum, neutral for exact inverse-square feedforward",
+    "isolated_mirror_flux": {
+      "value": 8507.290408803598,
+      "unit": "watt / meter ** 2"
+    }
+  }
+}

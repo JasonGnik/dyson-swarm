@@ -1,0 +1,219 @@
+{
+  "name": "transfer_pallet",
+  "role": "External rack transfer pallet after rendezvous or on surface. Two in each location. Static concept. Receiver arm, docking unit and carrier are separate.",
+  "materials_density_assumptions_kg_m3": {
+    "alloy": 2700,
+    "oxide": 2600,
+    "steel": 7850,
+    "liner": 1200,
+    "lock": 2700,
+    "instrument": 1650,
+    "court": 0
+  },
+  "dimensions_note": "box L W H; rectangular tube L W H thickness; disc radius height; ring outer radius inner radius height",
+  "components": [
+    {
+      "part": "Longeron top flange",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        3800,
+        110,
+        8
+      ],
+      "material": "alloy",
+      "unit_kg": 9.028800000000002,
+      "total_kg": 18.057600000000004,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Longeron bottom flange",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        3800,
+        110,
+        8
+      ],
+      "material": "alloy",
+      "unit_kg": 9.028800000000002,
+      "total_kg": 18.057600000000004,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Longeron web",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        3800,
+        6,
+        94
+      ],
+      "material": "alloy",
+      "unit_kg": 5.78664,
+      "total_kg": 11.57328,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Contact pad",
+      "count": 6,
+      "geometry": "box",
+      "dimensions_mm": [
+        190,
+        108,
+        9
+      ],
+      "material": "liner",
+      "unit_kg": 0.221616,
+      "total_kg": 1.329696,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Crossmember web",
+      "count": 5,
+      "geometry": "box",
+      "dimensions_mm": [
+        7,
+        1814,
+        77
+      ],
+      "material": "alloy",
+      "unit_kg": 2.6399142000000007,
+      "total_kg": 13.199571000000002,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Crossmember flange",
+      "count": 5,
+      "geometry": "box",
+      "dimensions_mm": [
+        82,
+        1700,
+        6
+      ],
+      "material": "alloy",
+      "unit_kg": 2.25828,
+      "total_kg": 11.2914,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Ground handling foot",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        200,
+        155,
+        10
+      ],
+      "material": "steel",
+      "unit_kg": 2.4335,
+      "total_kg": 9.734,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Foot stanchion",
+      "count": 4,
+      "geometry": "tube",
+      "dimensions_mm": [
+        105,
+        95,
+        58,
+        5
+      ],
+      "material": "alloy",
+      "unit_kg": 0.29753999999999997,
+      "total_kg": 1.1901599999999999,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Outboard keeper base",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        140,
+        90,
+        12
+      ],
+      "material": "alloy",
+      "unit_kg": 0.40824000000000005,
+      "total_kg": 1.6329600000000002,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Removable keeper",
+      "count": 4,
+      "geometry": "box",
+      "dimensions_mm": [
+        66,
+        20,
+        74
+      ],
+      "material": "lock",
+      "unit_kg": 0.263736,
+      "total_kg": 1.054944,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Retained keeper pin",
+      "count": 4,
+      "geometry": "disc",
+      "dimensions_mm": [
+        7.5,
+        12
+      ],
+      "material": "steel",
+      "unit_kg": 0.01664651407320892,
+      "total_kg": 0.06658605629283568,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Wear strip support",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        3340,
+        72,
+        8
+      ],
+      "material": "alloy",
+      "unit_kg": 5.194368000000001,
+      "total_kg": 10.388736000000002,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Slip pad for cargo rack",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        3340,
+        68,
+        9
+      ],
+      "material": "liner",
+      "unit_kg": 2.452896,
+      "total_kg": 4.905792,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Pallet serial plaque",
+      "count": 1,
+      "geometry": "box",
+      "dimensions_mm": [
+        210,
+        3,
+        43
+      ],
+      "material": "instrument",
+      "unit_kg": 0.0446985,
+      "total_kg": 0.0446985,
+      "mercury_bulk_candidate": false
+    }
+  ],
+  "geometric_kg": 102.52702355629285,
+  "modeled_solids": 47,
+  "bounds_mm": [
+    3800.0,
+    1975.0,
+    264.0
+  ]
+}

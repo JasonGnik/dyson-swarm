@@ -1,0 +1,993 @@
+{
+  "cases": {
+    "S": {
+      "station_mass": {
+        "value": 0.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 0.0,
+        "unit": "kilogram"
+      },
+      "fusion_power": {
+        "value": 0.0,
+        "unit": "watt"
+      },
+      "waste_heat": {
+        "value": 0.0,
+        "unit": "watt"
+      },
+      "radiator_area": {
+        "value": 0.0,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 0.0,
+        "unit": "kilogram"
+      },
+      "status": "Recycling-corrected hardware sizing; finite-disk optics and controls unverified",
+      "captured_power": {
+        "value": 1.4186203476737754e+26,
+        "unit": "watt"
+      },
+      "captured_fraction": 0.37059047744873963,
+      "radius": {
+        "value": 0.5591568837930753,
+        "unit": "astronomical_unit"
+      },
+      "mirror_area": {
+        "value": 3.2585342902424887e+22,
+        "unit": "meter ** 2"
+      },
+      "sphere_area_fraction": 0.37059047744873963,
+      "mirror_mass": {
+        "value": 7.112560131979509e+19,
+        "unit": "kilogram"
+      },
+      "body_mass_fractions": {
+        "Mercury": 0.000215460305109797,
+        "Moon": 0.0009687496774692876,
+        "main_belt": 0.02977212277931984
+      },
+      "temperature": {
+        "value": 400.0,
+        "unit": "kelvin"
+      },
+      "gross_lift": {
+        "value": 0.0,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 0.0,
+        "unit": "kilogram / second"
+      },
+      "luminosity_change_at_fuel_cap": null,
+      "solar_masses_per_year": 0.0,
+      "thrust": {
+        "value": 4.468884368560316e+17,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 2.2474663973537157e-13,
+        "unit": "meter / second ** 2"
+      },
+      "solar_return_share": 0,
+      "fuel_cap_time": null,
+      "trajectory_Myr": {
+        "1": {
+          "dv": {
+            "value": 0.007092464558112961,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 0.011828957615259563,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 1.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.00035718673532049894,
+          "remaining_solar_mass_fraction": 1.0,
+          "luminosity_change_fraction": 0.0
+        },
+        "10": {
+          "dv": {
+            "value": 0.07092464558112963,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 1.1828957615259568,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 10.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.0035718673532049894,
+          "remaining_solar_mass_fraction": 1.0,
+          "luminosity_change_fraction": 0.0
+        },
+        "100": {
+          "dv": {
+            "value": 0.7092464558112963,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 118.28957615259563,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 100.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.03571867353204991,
+          "remaining_solar_mass_fraction": 1.0,
+          "luminosity_change_fraction": 0.0
+        }
+      }
+    },
+    "R": {
+      "station_mass": {
+        "value": 100000000000000.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 8.140501666157561e+21,
+        "unit": "kilogram"
+      },
+      "fusion_power": {
+        "value": 1.1216805116557115e+27,
+        "unit": "watt"
+      },
+      "waste_heat": {
+        "value": 8.412603837579248e+26,
+        "unit": "watt"
+      },
+      "radiator_area": {
+        "value": 1.628100313231512e+21,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 8.14050156615756e+21,
+        "unit": "kilogram"
+      },
+      "status": "Conditional on collection, fusion and distributed heat rejection",
+      "captured_power": {
+        "value": 3.8280000000000003e+25,
+        "unit": "watt"
+      },
+      "captured_fraction": 0.1,
+      "radius": {
+        "value": 0.39999999999999997,
+        "unit": "astronomical_unit"
+      },
+      "mirror_area": {
+        "value": 4.4996700665568816e+21,
+        "unit": "meter ** 2"
+      },
+      "sphere_area_fraction": 0.1,
+      "mirror_mass": {
+        "value": 2.699802039934129e+19,
+        "unit": "kilogram"
+      },
+      "body_mass_fractions": {
+        "Mercury": 8.178492138784432e-05,
+        "Moon": 0.00036772024515583344,
+        "main_belt": 0.011300971284780784
+      },
+      "temperature": {
+        "value": 427.3087165753231,
+        "unit": "kelvin"
+      },
+      "gross_lift": {
+        "value": 76756248095506.36,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 19189062023876.59,
+        "unit": "kilogram / second"
+      },
+      "luminosity_change_at_fuel_cap": -0.3084098757211754,
+      "solar_masses_per_year": 3.0454523116609744e-10,
+      "thrust": {
+        "value": 8.98217331829158e+19,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 4.517264498962832e-11,
+        "unit": "meter / second ** 2"
+      },
+      "solar_return_share": 0,
+      "fuel_cap_time": {
+        "value": 391.4797612248174,
+        "unit": "megayear"
+      },
+      "trajectory_Myr": {
+        "1": {
+          "dv": {
+            "value": 1.4250412318309158,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 2.3769903114747657,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 1.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.07177805535756986,
+          "remaining_solar_mass_fraction": 0.9996956077157552,
+          "luminosity_change_fraction": -0.001064967692400054
+        },
+        "10": {
+          "dv": {
+            "value": 14.205708266504773,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 237.20133941122106,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 10.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.7165066286649284,
+          "remaining_solar_mass_fraction": 0.9969697645976461,
+          "luminosity_change_fraction": -0.010565712072666322
+        },
+        "100": {
+          "dv": {
+            "value": 137.78294013909095,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 23238.99306396657,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 100.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 7.042081684130261,
+          "remaining_solar_mass_fraction": 0.9709937451538577,
+          "luminosity_change_fraction": -0.09789412095933436
+        }
+      }
+    },
+    "R0": {
+      "station_mass": {
+        "value": 100000000000000.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 3.461580164214865e+20,
+        "unit": "kilogram"
+      },
+      "fusion_power": {
+        "value": 4.769713335932091e+25,
+        "unit": "watt"
+      },
+      "waste_heat": {
+        "value": 3.577285001949068e+25,
+        "unit": "watt"
+      },
+      "radiator_area": {
+        "value": 6.92315832842973e+19,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 3.4615791642148654e+20,
+        "unit": "kilogram"
+      },
+      "status": "Conditional on collection, fusion and distributed heat rejection",
+      "captured_power": {
+        "value": 3.8280000000000003e+25,
+        "unit": "watt"
+      },
+      "captured_fraction": 0.1,
+      "radius": {
+        "value": 0.39999999999999997,
+        "unit": "astronomical_unit"
+      },
+      "mirror_area": {
+        "value": 4.4996700665568816e+21,
+        "unit": "meter ** 2"
+      },
+      "sphere_area_fraction": 0.1,
+      "mirror_mass": {
+        "value": 2.699802039934129e+19,
+        "unit": "kilogram"
+      },
+      "body_mass_fractions": {
+        "Mercury": 8.178492138784432e-05,
+        "Moon": 0.00036772024515583344,
+        "main_belt": 0.011300971284780784
+      },
+      "temperature": {
+        "value": 427.3087165753231,
+        "unit": "kelvin"
+      },
+      "gross_lift": {
+        "value": 66338037982335.78,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 16584509495583.945,
+        "unit": "kilogram / second"
+      },
+      "luminosity_change_at_fuel_cap": -0.3084098757211754,
+      "solar_masses_per_year": 2.6320897143510287e-10,
+      "thrust": {
+        "value": 1.9887643465621803e+19,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 1.0001782710241752e-11,
+        "unit": "meter / second ** 2"
+      },
+      "solar_return_share": 0.13573110165842642,
+      "fuel_cap_time": {
+        "value": 453.6393580484734,
+        "unit": "megayear"
+      },
+      "trajectory_Myr": {
+        "1": {
+          "dv": {
+            "value": 0.31553563105045745,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 0.5263104942434654,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 1.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.015892919911084494,
+          "remaining_solar_mass_fraction": 0.9997369062220542,
+          "luminosity_change_fraction": -0.0009205254324252676
+        },
+        "10": {
+          "dv": {
+            "value": 3.1466952124970216,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 52.53464059936774,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 10.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.1586802075072627,
+          "remaining_solar_mass_fraction": 0.997379378486,
+          "luminosity_change_fraction": -0.009142168655798422
+        },
+        "100": {
+          "dv": {
+            "value": 30.63429087646388,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 5159.872114959548,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 100.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 1.5626621267359162,
+          "remaining_solar_mass_fraction": 0.974777295647311,
+          "luminosity_change_fraction": -0.0855311470043365
+        }
+      }
+    },
+    "C": {
+      "station_mass": null,
+      "station_and_radiators_mass": null,
+      "fusion_power": null,
+      "waste_heat": null,
+      "radiator_area": null,
+      "radiator_mass": null,
+      "status": "All-stream ideal Eq. 7 bound; station momentum and jet energy unclosed",
+      "captured_power": {
+        "value": 3.828e+26,
+        "unit": "watt"
+      },
+      "captured_fraction": 1.0,
+      "radius": {
+        "value": 0.39999999999999997,
+        "unit": "astronomical_unit"
+      },
+      "mirror_area": {
+        "value": 4.499670066556881e+22,
+        "unit": "meter ** 2"
+      },
+      "sphere_area_fraction": 1.0,
+      "mirror_mass": {
+        "value": 2.699802039934129e+20,
+        "unit": "kilogram"
+      },
+      "body_mass_fractions": {
+        "Mercury": 0.0008178492138784432,
+        "Moon": 0.003677202451558334,
+        "main_belt": 0.11300971284780784
+      },
+      "temperature": {
+        "value": 427.3087165753231,
+        "unit": "kelvin"
+      },
+      "gross_lift": {
+        "value": 2006699296614545.2,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 2006699296614545.2,
+        "unit": "kilogram / second"
+      },
+      "luminosity_change_at_fuel_cap": -0.3084098757211754,
+      "solar_masses_per_year": 3.1847867311487316e-08,
+      "thrust": {
+        "value": 2.406373258395782e+21,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 1.2101998153685492e-09,
+        "unit": "meter / second ** 2"
+      },
+      "solar_return_share": 0,
+      "fuel_cap_time": {
+        "value": 3.7435252167123165,
+        "unit": "megayear"
+      },
+      "trajectory_Myr": {
+        "1": {
+          "dv": {
+            "value": 36.85701475071591,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 62.19506856898859,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 1.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 1.8849920162502942,
+          "remaining_solar_mass_fraction": 0.9697320895805096,
+          "luminosity_change_fraction": -0.10198997477932015
+        },
+        "10": {
+          "dv": {
+            "value": 126.34515186077512,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 3457.409798903094,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 3.7435252167123165,
+            "unit": "megayear"
+          },
+          "stark_phase": 6.710213414646277,
+          "remaining_solar_mass_fraction": 0.9000000000000409,
+          "luminosity_change_fraction": -0.3084098757210655
+        },
+        "100": {
+          "dv": {
+            "value": 126.34515186077512,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 41387.19543570441,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 3.7435252167123165,
+            "unit": "megayear"
+          },
+          "stark_phase": 6.710213414646277,
+          "remaining_solar_mass_fraction": 0.9000000000000409,
+          "luminosity_change_fraction": -0.3084098757210655
+        }
+      }
+    },
+    "C_corrected": {
+      "station_mass": {
+        "value": 100000000000000.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 7.96833074259831e+21,
+        "unit": "kilogram"
+      },
+      "fusion_power": {
+        "value": 1.0979570631815358e+27,
+        "unit": "watt"
+      },
+      "waste_heat": {
+        "value": 8.234677973861518e+26,
+        "unit": "watt"
+      },
+      "radiator_area": {
+        "value": 1.593666128519662e+21,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 7.96833064259831e+21,
+        "unit": "kilogram"
+      },
+      "status": "Conditional on collection, fusion and distributed heat rejection",
+      "captured_power": {
+        "value": 3.828e+26,
+        "unit": "watt"
+      },
+      "captured_fraction": 1.0,
+      "radius": {
+        "value": 0.39999999999999997,
+        "unit": "astronomical_unit"
+      },
+      "mirror_area": {
+        "value": 4.499670066556881e+22,
+        "unit": "meter ** 2"
+      },
+      "sphere_area_fraction": 1.0,
+      "mirror_mass": {
+        "value": 2.699802039934129e+20,
+        "unit": "kilogram"
+      },
+      "body_mass_fractions": {
+        "Mercury": 0.0008178492138784432,
+        "Moon": 0.003677202451558334,
+        "main_belt": 0.11300971284780784
+      },
+      "temperature": {
+        "value": 427.3087165753231,
+        "unit": "kelvin"
+      },
+      "gross_lift": {
+        "value": 1527058593052259.2,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 381764648263064.8,
+        "unit": "kilogram / second"
+      },
+      "luminosity_change_at_fuel_cap": -0.3084098757211754,
+      "solar_masses_per_year": 6.0588997477653205e-09,
+      "thrust": {
+        "value": 4.578006491211585e+20,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 2.3023454865492248e-10,
+        "unit": "meter / second ** 2"
+      },
+      "solar_return_share": 0.2390197197813726,
+      "fuel_cap_time": {
+        "value": 19.72930832847428,
+        "unit": "megayear"
+      },
+      "trajectory_Myr": {
+        "1": {
+          "dv": {
+            "value": 7.214457055273377,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 12.06074545069893,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 1.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.36442558442595885,
+          "remaining_solar_mass_fraction": 0.9940018515509621,
+          "luminosity_change_fraction": -0.02083658847161529
+        },
+        "10": {
+          "dv": {
+            "value": 67.93162172234584,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 1158.086741437969,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 10.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 3.519892065968538,
+          "remaining_solar_mass_fraction": 0.9449257983480421,
+          "luminosity_change_fraction": -0.17985248776459206
+        },
+        "100": {
+          "dv": {
+            "value": 126.34515186077971,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 38158.0789415885,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 19.72930832847428,
+            "unit": "megayear"
+          },
+          "stark_phase": 6.710213414646428,
+          "remaining_solar_mass_fraction": 0.9000000000000371,
+          "luminosity_change_fraction": -0.3084098757210757
+        }
+      }
+    }
+  },
+  "ideal_lift_cases": {
+    "R": {
+      "station_mass": {
+        "value": 100000000000000.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 2.1282357135706046e+22,
+        "unit": "kilogram"
+      },
+      "fusion_power": {
+        "value": 2.932498069688135e+27,
+        "unit": "watt"
+      },
+      "waste_heat": {
+        "value": 2.1993735523083007e+27,
+        "unit": "watt"
+      },
+      "radiator_area": {
+        "value": 4.256471407141209e+21,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 2.1282357035706045e+22,
+        "unit": "kilogram"
+      },
+      "status": "Speed-up benchmark with lossless delivery and ideal lift",
+      "captured_power": {
+        "value": 3.8280000000000003e+25,
+        "unit": "watt"
+      },
+      "captured_fraction": 0.1,
+      "radius": {
+        "value": 0.39999999999999997,
+        "unit": "astronomical_unit"
+      },
+      "mirror_area": {
+        "value": 4.4996700665568816e+21,
+        "unit": "meter ** 2"
+      },
+      "sphere_area_fraction": 0.1,
+      "mirror_mass": {
+        "value": 2.699802039934129e+19,
+        "unit": "kilogram"
+      },
+      "body_mass_fractions": {
+        "Mercury": 8.178492138784432e-05,
+        "Moon": 0.00036772024515583344,
+        "main_belt": 0.011300971284780784
+      },
+      "temperature": {
+        "value": 427.3087165753231,
+        "unit": "kelvin"
+      },
+      "gross_lift": {
+        "value": 200669929661454.53,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 50167482415363.63,
+        "unit": "kilogram / second"
+      },
+      "luminosity_change_at_fuel_cap": -0.3084098757211754,
+      "solar_masses_per_year": 7.961966827871828e-10,
+      "thrust": {
+        "value": 2.3482806210416627e+20,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 1.1809841902551388e-10,
+        "unit": "meter / second ** 2"
+      },
+      "solar_return_share": 0,
+      "fuel_cap_time": {
+        "value": 149.7410086684927,
+        "unit": "megayear"
+      },
+      "trajectory_Myr": {
+        "1": {
+          "dv": {
+            "value": 3.7234943788912984,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 6.212013816656112,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 1.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.1875951455683727,
+          "remaining_solar_mass_fraction": 0.999204847748188,
+          "luminosity_change_fraction": -0.0027802678124173585
+        },
+        "10": {
+          "dv": {
+            "value": 36.93189136050548,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 617.8205864640838,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 10.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 1.8673000259495434,
+          "remaining_solar_mass_fraction": 0.9921411009626131,
+          "luminosity_change_fraction": -0.02723699732708229
+        },
+        "100": {
+          "dv": {
+            "value": 342.232391435567,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 58677.1724967538,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 100.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 17.88101751650794,
+          "remaining_solar_mass_fraction": 0.929495975619006,
+          "luminosity_change_fraction": -0.22577659111564796
+        }
+      }
+    },
+    "R0": {
+      "station_mass": {
+        "value": 100000000000000.0,
+        "unit": "kilogram"
+      },
+      "station_and_radiators_mass": {
+        "value": 7.968331365050484e+20,
+        "unit": "kilogram"
+      },
+      "fusion_power": {
+        "value": 1.0979570249381936e+26,
+        "unit": "watt"
+      },
+      "waste_heat": {
+        "value": 8.234677687036452e+25,
+        "unit": "watt"
+      },
+      "radiator_area": {
+        "value": 1.5936660730100967e+20,
+        "unit": "meter ** 2"
+      },
+      "radiator_mass": {
+        "value": 7.968330365050484e+20,
+        "unit": "kilogram"
+      },
+      "status": "Speed-up benchmark with lossless delivery and ideal lift",
+      "captured_power": {
+        "value": 3.8280000000000003e+25,
+        "unit": "watt"
+      },
+      "captured_fraction": 0.1,
+      "radius": {
+        "value": 0.39999999999999997,
+        "unit": "astronomical_unit"
+      },
+      "mirror_area": {
+        "value": 4.4996700665568816e+21,
+        "unit": "meter ** 2"
+      },
+      "sphere_area_fraction": 0.1,
+      "mirror_mass": {
+        "value": 2.699802039934129e+19,
+        "unit": "kilogram"
+      },
+      "body_mass_fractions": {
+        "Mercury": 8.178492138784432e-05,
+        "Moon": 0.00036772024515583344,
+        "main_belt": 0.011300971284780784
+      },
+      "temperature": {
+        "value": 427.3087165753231,
+        "unit": "kelvin"
+      },
+      "gross_lift": {
+        "value": 152705853986272.53,
+        "unit": "kilogram / second"
+      },
+      "mass_loss": {
+        "value": 38176463496568.13,
+        "unit": "kilogram / second"
+      },
+      "luminosity_change_at_fuel_cap": -0.3084098757211754,
+      "solar_masses_per_year": 6.058899536725577e-10,
+      "thrust": {
+        "value": 4.578006331753374e+19,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 2.3023454063553904e-11,
+        "unit": "meter / second ** 2"
+      },
+      "solar_return_share": 0.23901974628735376,
+      "fuel_cap_time": {
+        "value": 197.293090214312,
+        "unit": "megayear"
+      },
+      "trajectory_Myr": {
+        "1": {
+          "dv": {
+            "value": 0.7260486699317382,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 1.2112057253952753,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 1.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.03657592874993666,
+          "remaining_solar_mass_fraction": 0.999394723834429,
+          "luminosity_change_fraction": -0.002116864242876715
+        },
+        "10": {
+          "dv": {
+            "value": 7.21445680563405,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 120.6074503257241,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 10.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 0.36442557177795787,
+          "remaining_solar_mass_fraction": 0.9940018517578919,
+          "luminosity_change_fraction": -0.020836587758172653
+        },
+        "100": {
+          "dv": {
+            "value": 67.93161949702963,
+            "unit": "kilometer / second"
+          },
+          "displacement": {
+            "value": 11580.867027358065,
+            "unit": "light_year"
+          },
+          "burn_time": {
+            "value": 100.0,
+            "unit": "megayear"
+          },
+          "stark_phase": 3.519891947366492,
+          "remaining_solar_mass_fraction": 0.9449258001015542,
+          "luminosity_change_fraction": -0.17985248243773455
+        }
+      }
+    }
+  },
+  "effective_cap_solar_mass_fraction": 0.1,
+  "aperture_over_sphere_to_deliver_one_L_at_baseline_optics": 1.3071895424836601,
+  "model": "Straight-line evolving solar mass and luminosity, then coast; ignores the Galactic potential",
+  "ideal_BC_Eq34_upper_bound": {
+    "thrust": {
+      "value": 4.7320081270149075e+17,
+      "unit": "newton"
+    },
+    "acceleration": {
+      "value": 2.379795130142705e-13,
+      "unit": "newton / kilogram"
+    },
+    "trajectory_Myr": {
+      "1": {
+        "dv": {
+          "value": 0.0075100622798991434,
+          "unit": "kilometer / second"
+        },
+        "displacement": {
+          "value": 0.012525435646381674,
+          "unit": "light_year"
+        },
+        "burn_time": {
+          "value": 1.0,
+          "unit": "megayear"
+        },
+        "stark_phase": 0.0003782175583439939,
+        "remaining_solar_mass_fraction": 1.0,
+        "luminosity_change_fraction": 0.0
+      },
+      "10": {
+        "dv": {
+          "value": 0.07510062279899142,
+          "unit": "kilometer / second"
+        },
+        "displacement": {
+          "value": 1.2525435646381673,
+          "unit": "light_year"
+        },
+        "burn_time": {
+          "value": 10.0,
+          "unit": "megayear"
+        },
+        "stark_phase": 0.0037821755834399383,
+        "remaining_solar_mass_fraction": 1.0,
+        "luminosity_change_fraction": 0.0
+      },
+      "100": {
+        "dv": {
+          "value": 0.751006227989914,
+          "unit": "kilometer / second"
+        },
+        "displacement": {
+          "value": 125.25435646381638,
+          "unit": "light_year"
+        },
+        "burn_time": {
+          "value": 100.0,
+          "unit": "megayear"
+        },
+        "stark_phase": 0.03782175583439941,
+        "remaining_solar_mass_fraction": 1.0,
+        "luminosity_change_fraction": 0.0
+      }
+    }
+  },
+  "ideal_passive_comparisons": {
+    "BC_hemisphere": {
+      "thrust": {
+        "value": 6.38441678209263e+17,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 3.2108152731364775e-13,
+        "unit": "meter / second ** 2"
+      }
+    },
+    "Caplan_parabolic": {
+      "thrust": {
+        "value": 8.51255570945684e+17,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 4.2810870308486365e-13,
+        "unit": "meter / second ** 2"
+      }
+    },
+    "integrated_parabolic_bound": {
+      "thrust": {
+        "value": 9.576625173138945e+17,
+        "unit": "newton"
+      },
+      "acceleration": {
+        "value": 4.816222909704716e-13,
+        "unit": "meter / second ** 2"
+      }
+    }
+  }
+}

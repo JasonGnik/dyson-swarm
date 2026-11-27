@@ -1,0 +1,41 @@
+{
+  "revision": "r3",
+  "method": "Twenty years simultaneous orbital sample, 80% conditional availability. Fixed remote equipment, Gaussian/Airy profile and low-flux nonlinear conversion excluded. Results are optimistic test-block estimates. No such source or gateway installed.",
+  "sites": {
+    "Moon": {
+      "source_radius_AU": 0.94,
+      "site": "polar surface beneath circular 200 km polar gateway orbit",
+      "simultaneous_fraction": 0.13434219360351562,
+      "farthest_sampled_AU": 1.954431325576265,
+      "max_visible_slant_m": 857288.7117056448,
+      "mean_service_fraction_before_availability": 0.029333061902087183,
+      "full_contact_source_DC_W": 104501446428.53087,
+      "demand_as_test_block_W": 408349.93962257274,
+      "conditional_legacy_generator_substitution_W": 9582.523245329992,
+      "legacy_operating_demand_ceiling_W": 227550,
+      "conditional_mean_W": 7688.203378320217,
+      "r1_published_W": 47494.32376786099,
+      "selected_source_to_remote_W": 0.0,
+      "selected_surface_service_W": 0.0,
+      "max_sampled_nonocculted_distance_AU": 1.948739813684492
+    },
+    "Mercury": {
+      "source_radius_AU": 0.94,
+      "site": "polar surface beneath circular 200 km polar gateway orbit",
+      "simultaneous_fraction": 0.11172866821289062,
+      "farthest_sampled_AU": 1.4057976575396518,
+      "max_visible_slant_m": 1007891.7985113224,
+      "mean_service_fraction_before_availability": 0.021025535851670496,
+      "full_contact_source_DC_W": 48946294048.72937,
+      "demand_as_test_block_W": 1000000.0,
+      "conditional_legacy_generator_substitution_W": 16820.428681336398,
+      "legacy_operating_demand_ceiling_W": 1000000.0,
+      "conditional_mean_W": 16820.428681336398,
+      "r1_published_W": 98975.44732075857,
+      "selected_source_to_remote_W": 0.0,
+      "selected_surface_service_W": 0.0,
+      "max_sampled_nonocculted_distance_AU": 1.3963647545326578
+    }
+  },
+  "calculation_basis": "Frozen Round 2 sparse analyses carried forward, independent of the R3 dense design."
+}

@@ -1,0 +1,543 @@
+02:53:21 | INFO: Data are loaded, start creating Blender stuff
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~white
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~orange
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~foil
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~cell
+02:53:21 | INFO: Blender create Mesh node Digger~fixed~copper
+02:53:21 | INFO: Blender create Mesh node Hauler~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Hauler~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Hauler~fixed~white
+02:53:21 | INFO: Blender create Mesh node Hauler~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Sorter~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Sorter~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Sorter~fixed~copper
+02:53:21 | INFO: Blender create Mesh node Sorter~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Silo~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Silo~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Silo~fixed~white
+02:53:21 | INFO: Blender create Mesh node Cartridge~frame~iron
+02:53:21 | INFO: Blender create Mesh node Cartridge~frame~alloy
+02:53:21 | INFO: Blender create Mesh node Cartridge~liner_front~oxide
+02:53:21 | INFO: Blender create Mesh node Cartridge~liner~oxide
+02:53:21 | INFO: Blender create Mesh node Cartridge~liner~ceramic
+02:53:21 | INFO: Blender create Mesh node Cartridge~heater_front~ceramic
+02:53:21 | INFO: Blender create Mesh node Cartridge~heater~ceramic
+02:53:21 | INFO: Blender create Mesh node Cartridge~heater~copper
+02:53:21 | INFO: Blender create Mesh node Cartridge~jacket_front~alloy
+02:53:21 | INFO: Blender create Mesh node Cartridge~jacket~alloy
+02:53:21 | INFO: Blender create Mesh node Cartridge~jacket~teal
+02:53:21 | INFO: Blender create Mesh node Cartridge~electrodes~iron
+02:53:21 | INFO: Blender create Mesh node Cartridge~electrodes~ceramic
+02:53:21 | INFO: Blender create Mesh node Cartridge~electrodes~copper
+02:53:21 | INFO: Blender create Mesh node Cartridge~spacers~ceramic
+02:53:21 | INFO: Blender create Mesh node Cartridge~hood~iron
+02:53:21 | INFO: Blender create Mesh node Cartridge~hood~alloy
+02:53:21 | INFO: Blender create Mesh node Cartridge~hood~copper
+02:53:21 | INFO: Blender create Mesh node Cartridge~frame~oxide
+02:53:21 | INFO: Blender create Mesh node Rectifier~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Rectifier~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Rectifier~fixed~white
+02:53:21 | INFO: Blender create Mesh node Rectifier~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Rectifier~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Metal tap~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Metal tap~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Metal tap~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Metal tap~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Metal tap~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Retort~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Retort~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Retort~fixed~oxide
+02:53:21 | INFO: Blender create Mesh node Retort~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Retort~near~oxide
+02:53:21 | INFO: Blender create Mesh node Retort~near~ceramic
+02:53:21 | INFO: Blender create Mesh node Retort~near~alloy
+02:53:21 | INFO: Blender create Mesh node Retort~near~iron
+02:53:21 | INFO: Blender create Mesh node Retort~fixed~bath
+02:53:21 | INFO: Blender create Mesh node Retort~lid~alloy
+02:53:21 | INFO: Blender create Mesh node Retort~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Gas recycle~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Gas recycle~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Gas recycle~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Gas recycle~fixed~teal
+02:53:21 | INFO: Blender create Mesh node FFC pot~fixed~iron
+02:53:21 | INFO: Blender create Mesh node FFC pot~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node FFC pot~fixed~oxide
+02:53:21 | INFO: Blender create Mesh node FFC pot~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node FFC pot~near~oxide
+02:53:21 | INFO: Blender create Mesh node FFC pot~near~ceramic
+02:53:21 | INFO: Blender create Mesh node FFC pot~near~alloy
+02:53:21 | INFO: Blender create Mesh node FFC pot~near~iron
+02:53:21 | INFO: Blender create Mesh node FFC pot~fixed~bath
+02:53:21 | INFO: Blender create Mesh node FFC pot~fixed~dark
+02:53:21 | INFO: Blender create Mesh node FFC pot~lid~alloy
+02:53:21 | INFO: Blender create Mesh node FFC pot~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Salt wash~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Salt wash~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Salt wash~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Salt wash~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Leach filter~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Leach filter~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Leach filter~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Leach filter~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Roaster~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Roaster~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Roaster~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Roaster~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Al pot~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Al pot~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Al pot~fixed~oxide
+02:53:21 | INFO: Blender create Mesh node Al pot~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Al pot~near~oxide
+02:53:21 | INFO: Blender create Mesh node Al pot~near~ceramic
+02:53:21 | INFO: Blender create Mesh node Al pot~near~alloy
+02:53:21 | INFO: Blender create Mesh node Al pot~near~iron
+02:53:21 | INFO: Blender create Mesh node Al pot~fixed~bath
+02:53:21 | INFO: Blender create Mesh node Al pot~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Al pot~lid~alloy
+02:53:21 | INFO: Blender create Mesh node Al pot~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Si feed~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Si feed~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Si feed~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Si feed~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Si columns~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Si columns~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Si columns~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Si bell~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Si bell~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Si bell~shell~alloy
+02:53:21 | INFO: Blender create Mesh node Si bell~near~alloy
+02:53:21 | INFO: Blender create Mesh node Si bell~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Si bell~fixed~copper
+02:53:21 | INFO: Blender create Mesh node Melter~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Melter~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Melter~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Melter~fixed~oxide
+02:53:21 | INFO: Blender create Mesh node Deposition chamber~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Deposition chamber~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Deposition chamber~fixed~copper
+02:53:21 | INFO: Blender create Mesh node Deposition chamber~fixed~cell
+02:53:21 | INFO: Blender create Mesh node Deposition chamber~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Deposition chamber~cover~white
+02:53:21 | INFO: Blender create Mesh node Deposition chamber~cover~alloy
+02:53:21 | INFO: Blender create Mesh node Fab line~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Fab line~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Fab line~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Fab line~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Fab line~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Clean hall~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Clean hall~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Clean hall~cover~white
+02:53:21 | INFO: Blender create Mesh node Clean hall~cover~ice
+02:53:21 | INFO: Blender create Mesh node Machine cell~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Machine cell~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Machine cell~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Machine cell~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Machine cell~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Proof lab~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Proof lab~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Proof lab~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Proof lab~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Proof lab~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Gas plant~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Gas plant~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Gas plant~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Gas plant~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Oxygen sphere~fixed~white
+02:53:21 | INFO: Blender create Mesh node Oxygen sphere~near~white
+02:53:21 | INFO: Blender create Mesh node Oxygen sphere~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Oxygen sphere~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Tracker wing~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Tracker wing~fixed~cell
+02:53:21 | INFO: Blender create Mesh node Tracker wing~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Tracker wing~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Tracker mast~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Tracker mast~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Tracker mast~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Feeder station~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Feeder station~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Feeder station~fixed~white
+02:53:21 | INFO: Blender create Mesh node Feeder station~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Feeder station~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Battery~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Battery~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Battery~fixed~white
+02:53:21 | INFO: Blender create Mesh node Battery~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Battery~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Dark bus~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Dark bus~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Dark bus~fixed~white
+02:53:21 | INFO: Blender create Mesh node Dark bus~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Dark bus~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Warm radiator~lift~white
+02:53:21 | INFO: Blender create Mesh node Warm radiator~fixed~white
+02:53:21 | INFO: Blender create Mesh node Warm radiator~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Warm radiator~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Warm radiator~lift~ice
+02:53:21 | INFO: Blender create Mesh node Warm radiator~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Warm radiator~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Warm radiator~fixed~copper
+02:53:21 | INFO: Blender create Mesh node Warm radiator~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Warm radiator~fixed~foil
+02:53:21 | INFO: Blender create Mesh node Cold radiator~lift~white
+02:53:21 | INFO: Blender create Mesh node Cold radiator~fixed~white
+02:53:21 | INFO: Blender create Mesh node Cold radiator~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Cold radiator~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Cold radiator~lift~ice
+02:53:21 | INFO: Blender create Mesh node Cold radiator~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Cold radiator~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Cold radiator~fixed~copper
+02:53:21 | INFO: Blender create Mesh node Cold radiator~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Cold radiator~fixed~foil
+02:53:21 | INFO: Blender create Mesh node Loop pump~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Loop pump~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Loop pump~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Loop pump~fixed~copper
+02:53:21 | INFO: Blender create Mesh node Thermal branch~fixed~copper
+02:53:21 | INFO: Blender create Mesh node Thermal branch~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Thermal branch~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Service rover~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Service rover~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Service rover~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Service rover~fixed~orange
+02:53:21 | INFO: Blender create Mesh node Service rover~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Service rover~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Gantry~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node Gantry~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Gantry~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Gantry~fixed~orange
+02:53:21 | INFO: Blender create Mesh node Apron tile~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node Pad beacon~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Pad beacon~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Pad beacon~fixed~white
+02:53:21 | INFO: Blender create Mesh node Pad beacon~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Pad beacon~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Service hall~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Service hall~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Service hall~cover~white
+02:53:21 | INFO: Blender create Mesh node Service hall~cover~ice
+02:53:21 | INFO: Blender create Mesh node Footing~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node Bay paver~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node Packing bench~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Packing bench~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Packing bench~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Packing bench~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Packing bench~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Stillage~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Stillage~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Stillage~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Stillage~fixed~white
+02:53:21 | INFO: Blender create Mesh node Stillage~fixed~ice
+02:53:21 | INFO: Blender create Mesh node Stillage~fixed~cloth
+02:53:21 | INFO: Blender create Mesh node Stillage~fixed~orange
+02:53:21 | INFO: Blender create Mesh node Stillage~lid~white
+02:53:21 | INFO: Blender create Mesh node Stillage~lid~alloy
+02:53:21 | INFO: Blender create Mesh node Stillage~lid~seal
+02:53:21 | INFO: Blender create Mesh node Comms~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Comms~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Comms~fixed~white
+02:53:21 | INFO: Blender create Mesh node Comms~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Comms~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Reagent locker~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Reagent locker~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Reagent locker~fixed~white
+02:53:21 | INFO: Blender create Mesh node Reagent locker~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Reagent locker~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Tools locker~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Tools locker~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Tools locker~fixed~white
+02:53:21 | INFO: Blender create Mesh node Tools locker~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Tools locker~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Trunk end~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Trunk end~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Trunk end~fixed~white
+02:53:21 | INFO: Blender create Mesh node Trunk end~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Trunk end~fixed~teal
+02:53:21 | INFO: Blender create Mesh node Converter~fixed~iron
+02:53:21 | INFO: Blender create Mesh node Converter~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node Converter~fixed~white
+02:53:21 | INFO: Blender create Mesh node Converter~fixed~dark
+02:53:21 | INFO: Blender create Mesh node Converter~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P tracker~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P tracker~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P tracker~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P tracker~fixed~cell
+02:53:21 | INFO: Blender create Mesh node P tracker~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P battery~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P battery~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P battery~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P battery~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P battery~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~white
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~orange
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~foil
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~cell
+02:53:21 | INFO: Blender create Mesh node P digger~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P hauler~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P hauler~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P hauler~fixed~white
+02:53:21 | INFO: Blender create Mesh node P hauler~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P stillage~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P stillage~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P stillage~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P stillage~fixed~white
+02:53:21 | INFO: Blender create Mesh node P stillage~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P stillage~fixed~cloth
+02:53:21 | INFO: Blender create Mesh node P stillage~fixed~orange
+02:53:21 | INFO: Blender create Mesh node P stillage~lid~white
+02:53:21 | INFO: Blender create Mesh node P stillage~lid~alloy
+02:53:21 | INFO: Blender create Mesh node P stillage~lid~seal
+02:53:21 | INFO: Blender create Mesh node P relay~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P relay~fixed~white
+02:53:21 | INFO: Blender create Mesh node P relay~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P rover~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P rover~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P rover~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P rover~fixed~orange
+02:53:21 | INFO: Blender create Mesh node P rover~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P rover~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P gantry~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P gantry~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P gantry~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P gantry~fixed~orange
+02:53:21 | INFO: Blender create Mesh node P screen~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P screen~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P screen~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P screen~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P kiln~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P kiln~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P kiln~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P kiln~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P anneal~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P anneal~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P anneal~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P anneal~fixed~oxide
+02:53:21 | INFO: Blender create Mesh node P repair~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P repair~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P repair~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P repair~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P oxygen~fixed~white
+02:53:21 | INFO: Blender create Mesh node P oxygen~near~white
+02:53:21 | INFO: Blender create Mesh node P oxygen~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P oxygen~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P warm~lift~white
+02:53:21 | INFO: Blender create Mesh node P warm~fixed~white
+02:53:21 | INFO: Blender create Mesh node P warm~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P warm~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P warm~lift~ice
+02:53:21 | INFO: Blender create Mesh node P warm~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P warm~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P warm~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P warm~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P warm~fixed~foil
+02:53:21 | INFO: Blender create Mesh node P cold~lift~white
+02:53:21 | INFO: Blender create Mesh node P cold~fixed~white
+02:53:21 | INFO: Blender create Mesh node P cold~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P cold~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P cold~lift~ice
+02:53:21 | INFO: Blender create Mesh node P cold~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P cold~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P cold~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P cold~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P cold~fixed~foil
+02:53:21 | INFO: Blender create Mesh node P feeder reel~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P feeder reel~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P fiber reel~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P fiber reel~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P liner~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node P die~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node P plinth~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node P ballast~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node P paver~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node P shoe~fixed~basalt
+02:53:21 | INFO: Blender create Mesh node P converter~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P converter~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P converter~fixed~white
+02:53:21 | INFO: Blender create Mesh node P converter~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P converter~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P node~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P node~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P node~fixed~white
+02:53:21 | INFO: Blender create Mesh node P node~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P node~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P assay kit~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P assay kit~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P assay kit~fixed~white
+02:53:21 | INFO: Blender create Mesh node P assay kit~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P assay kit~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P starter~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P starter~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P starter~fixed~white
+02:53:21 | INFO: Blender create Mesh node P starter~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P starter~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P PSU~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P PSU~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P PSU~fixed~white
+02:53:21 | INFO: Blender create Mesh node P PSU~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P PSU~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P drawer~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P drawer~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P drawer~fixed~white
+02:53:21 | INFO: Blender create Mesh node P drawer~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P drawer~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P spare cartridge~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P spare cartridge~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P spare cartridge~fixed~white
+02:53:21 | INFO: Blender create Mesh node P spare cartridge~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P spare cartridge~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P locker~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P locker~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P locker~fixed~white
+02:53:21 | INFO: Blender create Mesh node P locker~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P locker~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P test furnace~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P test furnace~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P test furnace~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P test furnace~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P gas skid~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P gas skid~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P gas skid~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P gas skid~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P coupon bench~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P coupon bench~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P coupon bench~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P coupon bench~fixed~cell
+02:53:21 | INFO: Blender create Mesh node P coupon bench~fixed~ceramic
+02:53:21 | INFO: Blender create Mesh node P coupon bench~cover~white
+02:53:21 | INFO: Blender create Mesh node P coupon bench~cover~alloy
+02:53:21 | INFO: Blender create Mesh node P loop~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P loop~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P loop~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P loop~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P canopy~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P canopy~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P canopy~cover~white
+02:53:21 | INFO: Blender create Mesh node P canopy~cover~ice
+02:53:21 | INFO: Blender create Mesh node P scale~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P scale~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P scale~fixed~ice
+02:53:21 | INFO: Blender create Mesh node P scale~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P scale~fixed~dark
+02:53:21 | INFO: Blender create Mesh node P feed screw~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P feed screw~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P feed screw~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P tube branch~fixed~copper
+02:53:21 | INFO: Blender create Mesh node P tube branch~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P tube branch~fixed~teal
+02:53:21 | INFO: Blender create Mesh node P ramp~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node P ramp~fixed~iron
+02:53:21 | INFO: Blender create Mesh node P ramp~fixed~teal
+02:53:21 | INFO: Blender create Mesh node D rack~fixed~iron
+02:53:21 | INFO: Blender create Mesh node D rack~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node D arm~fixed~iron
+02:53:21 | INFO: Blender create Mesh node D arm~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node D arm~fixed~orange
+02:53:21 | INFO: Blender create Mesh node D assay~fixed~iron
+02:53:21 | INFO: Blender create Mesh node D assay~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node D assay~fixed~ice
+02:53:21 | INFO: Blender create Mesh node D assay~fixed~dark
+02:53:21 | INFO: Blender create Mesh node D assay~fixed~teal
+02:53:21 | INFO: Blender create Mesh node D docking truss~fixed~iron
+02:53:21 | INFO: Blender create Mesh node D docking truss~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node D PV~fixed~cell
+02:53:21 | INFO: Blender create Mesh node D PV~fixed~ice
+02:53:21 | INFO: Blender create Mesh node D PV~fixed~white
+02:53:21 | INFO: Blender create Mesh node D radiator~fixed~white
+02:53:21 | INFO: Blender create Mesh node D service~fixed~iron
+02:53:21 | INFO: Blender create Mesh node D service~fixed~alloy
+02:53:21 | INFO: Blender create Mesh node D service~fixed~ice
+02:53:21 | INFO: Blender create Mesh node D service~fixed~dark
+02:53:21 | INFO: Blender create Mesh node D service~fixed~teal
+02:53:21 | INFO: glTF import finished in 0.35s
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Fra:1 Mem:53.04M (Peak 53.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Retort / fixed
+Fra:1 Mem:53.04M (Peak 53.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Retort / fixed.002
+Fra:1 Mem:55.07M (Peak 55.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Feeder route
+Fra:1 Mem:55.07M (Peak 55.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube
+Fra:1 Mem:55.07M (Peak 55.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deposition chamber / fixed.004
+Fra:1 Mem:55.43M (Peak 55.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Retort / fixed.003
+Fra:1 Mem:55.41M (Peak 55.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deposition chamber / fixed.003
+Fra:1 Mem:55.40M (Peak 55.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Retort / fixed.004
+Fra:1 Mem:55.41M (Peak 55.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deposition chamber / fixed.002
+Fra:1 Mem:55.48M (Peak 55.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deposition chamber / fixed.001
+Fra:1 Mem:55.49M (Peak 55.49M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deposition chamber / fixed
+Fra:1 Mem:55.52M (Peak 55.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Retort / fixed.005
+Fra:1 Mem:55.50M (Peak 55.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Si bell / fixed.003
+Fra:1 Mem:55.50M (Peak 55.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gas recycle / fixed
+Fra:1 Mem:55.65M (Peak 55.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gas recycle / fixed.001
+Fra:1 Mem:56.23M (Peak 56.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Si bell / fixed.002
+Fra:1 Mem:56.22M (Peak 56.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gas recycle / fixed.002
+Fra:1 Mem:56.46M (Peak 56.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gas recycle / fixed.003
+Fra:1 Mem:56.61M (Peak 56.61M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | FFC pot / fixed
+Fra:1 Mem:56.64M (Peak 56.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | FFC pot / fixed.001
+Fra:1 Mem:56.84M (Peak 56.84M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Si bell / shell
+Fra:1 Mem:57.07M (Peak 57.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | FFC pot / fixed.002
+Fra:1 Mem:56.97M (Peak 57.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Si bell / fixed.001
+Fra:1 Mem:57.04M (Peak 57.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Si bell / fixed
+Fra:1 Mem:57.26M (Peak 57.26M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Al pot / fixed.006
+Fra:1 Mem:57.34M (Peak 57.34M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | FFC pot / fixed.003
+Fra:1 Mem:57.41M (Peak 57.41M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | FFC pot / fixed.004
+Fra:1 Mem:57.58M (Peak 57.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | FFC pot / fixed.005
+Fra:1 Mem:57.90M (Peak 57.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | FFC pot / fixed.006
+Fra:1 Mem:58.33M (Peak 58.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Al pot / fixed
+Fra:1 Mem:58.11M (Peak 58.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Al pot / fixed.005
+Fra:1 Mem:58.20M (Peak 58.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Al pot / fixed.001
+Fra:1 Mem:58.26M (Peak 58.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Al pot / fixed.004
+Fra:1 Mem:58.40M (Peak 58.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Al pot / fixed.002
+Fra:1 Mem:58.40M (Peak 58.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Al pot / fixed.003
+Fra:1 Mem:57.58M (Peak 58.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:55.77M (Peak 58.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:55.77M (Peak 58.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:55.77M (Peak 58.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:55.77M (Peak 58.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:55.86M (Peak 58.40M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:55.86M (Peak 58.40M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:55.86M (Peak 58.40M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:55.86M (Peak 58.40M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:55.86M (Peak 58.40M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:55.86M (Peak 58.40M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:55.87M (Peak 58.40M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:55.87M (Peak 58.40M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:55.87M (Peak 58.40M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:55.87M (Peak 58.40M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:56.40M (Peak 58.40M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:56.75M (Peak 58.40M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:56.74M (Peak 58.40M) | Time:00:00.01 | Mem:0.36M, Peak:0.36M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:56.74M (Peak 58.40M) | Time:00:00.01 | Mem:0.36M, Peak:0.36M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:56.74M (Peak 58.40M) | Time:00:00.01 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:56.74M (Peak 58.40M) | Time:00:00.01 | Mem:2.70M, Peak:3.77M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:56.74M (Peak 58.40M) | Time:00:00.01 | Mem:2.70M, Peak:3.77M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:2.70M, Peak:3.77M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.28M, Peak:4.28M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.28M, Peak:4.28M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.28M, Peak:4.28M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.28M, Peak:4.28M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.28M, Peak:4.28M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.36M, Peak:4.36M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.36M, Peak:4.36M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.36M, Peak:4.36M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.36M, Peak:4.36M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.28M, Peak:4.36M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.36M, Peak:4.36M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:58.32M (Peak 58.40M) | Time:00:00.01 | Mem:4.36M, Peak:4.36M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:58.33M (Peak 58.40M) | Time:00:00.01 | Mem:4.36M, Peak:4.36M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:58.33M (Peak 58.40M) | Time:00:00.01 | Mem:4.36M, Peak:4.36M | Scene, ViewLayer | Sample 0/64
+Fra:1 Mem:82.39M (Peak 82.39M) | Time:00:00.20 | Remaining:00:11.80 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Sample 1/64
+Fra:1 Mem:82.39M (Peak 82.39M) | Time:00:02.87 | Remaining:00:08.56 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Sample 16/64
+Fra:1 Mem:82.39M (Peak 82.39M) | Time:00:03.54 | Remaining:00:03.52 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Sample 32/64
+Fra:1 Mem:82.39M (Peak 82.39M) | Time:00:03.76 | Remaining:00:01.24 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Sample 48/64
+Fra:1 Mem:92.52M (Peak 107.71M) | Time:00:04.73 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Sample 64/64
+Fra:1 Mem:92.52M (Peak 107.71M) | Time:00:04.73 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Finished
+Saved: '/workspace/dyson-swarm/design/swarm/moon/cad/.r3/preview/processing_plant_cutaway.png'
+Time: 00:04.87 (Saving: 00:00.14)
+
+Extensions: writing cache failed ([Errno 30] Read-only file system: '/home/box/.config/blender').
+
+Blender quit

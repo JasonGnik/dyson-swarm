@@ -1,0 +1,94 @@
+path,mtime_Chicago,window
+design/CODEX_REVIEW_2026-11-27.md,2026-11-27T08:07:33.119648-06:00,review setup/current
+design/cad/v4/README.md,2026-11-27T04:15:31.128081-06:00,overnight
+design/cad/v4/STATUS.md,2026-11-27T08:08:35.890841-06:00,review setup/current
+design/cad/v4/a_plates_extra.py,2026-11-27T04:13:12.593035-06:00,overnight
+design/cad/v4/cap_plates.py,2026-11-27T04:13:57.631325-06:00,overnight
+design/cad/v4/overview_sheet.py,2026-11-27T04:14:37.577357-06:00,overnight
+design/cad/v4/renders/antenna_detail.png,2026-11-27T04:08:49.419649-06:00,overnight
+design/cad/v4/renders/antenna_hero.png,2026-11-27T04:08:48.791617-06:00,overnight
+design/cad/v4/renders/antenna_orbit.png,2026-11-27T04:13:03.964596-06:00,overnight
+design/cad/v4/renders/cap_sector.png,2026-11-27T04:13:59.795435-06:00,overnight
+design/cad/v4/renders/overview_sheet.png,2026-11-27T04:14:38.253392-06:00,overnight
+design/cad/v4/renders/shade_cloud.png,2026-11-27T04:13:03.504572-06:00,overnight
+design/cad/v4/renders/shade_flyer.png,2026-11-27T04:08:49.991678-06:00,overnight
+design/cad/v4/renders/station_future.png,2026-11-27T04:13:02.428517-06:00,overnight
+design/cad/v4/renders/station_future_jets.png,2026-11-27T04:13:13.613086-06:00,overnight
+design/cad/v4/renders/system_view.png,2026-11-27T04:13:26.617748-06:00,overnight
+design/cad/v4/v4_anchor.py,2026-11-27T04:09:37.230080-06:00,overnight
+design/review1127/CHECKPOINTS.md,2026-11-27T08:08:58.143973-06:00,review setup/current
+design/review1127/baseline/engine_results.md,2026-11-27T08:07:33.051645-06:00,review setup/current
+design/review1127/baseline/swarm_results.md,2026-11-27T08:07:33.051645-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/antenna_detail.png,2026-11-27T08:07:33.063645-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/antenna_hero.png,2026-11-27T08:07:33.063645-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/antenna_orbit.png,2026-11-27T08:07:33.075646-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/cap_layout.png,2026-11-27T08:07:33.063645-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/cap_sector.png,2026-11-27T08:07:33.055645-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/cap_tilted.png,2026-11-27T08:07:33.063645-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/overview_sheet.png,2026-11-27T08:07:33.075646-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/panel_ballast_states.png,2026-11-27T08:07:33.107648-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/panel_exploded.png,2026-11-27T08:07:33.115648-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/panel_hero.png,2026-11-27T08:07:33.091647-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/panel_hub_detail.png,2026-11-27T08:07:33.099647-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/panel_service.png,2026-11-27T08:07:33.119648-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/panel_vane_detail.png,2026-11-27T08:07:33.107648-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/shade_cloud.png,2026-11-27T08:07:33.067646-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/shade_flyer.png,2026-11-27T08:07:33.067646-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/station_future.png,2026-11-27T08:07:33.067646-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/station_future_jets.png,2026-11-27T08:07:33.067646-06:00,review setup/current
+design/review1127/baseline/v4_renders_before/system_view.png,2026-11-27T08:07:33.075646-06:00,review setup/current
+design/review1127/page_source_harness_the_sun.txt,2026-11-27T08:05:32.465511-06:00,review setup/current
+design/review1127/runs/AUD-last.md,2026-11-27T08:07:33.215653-06:00,review setup/current
+design/review1127/runs/AUD.err,2026-11-27T08:07:33.123648-06:00,review setup/current
+design/review1127/runs/AUD.jsonl,2026-11-27T08:09:23.085242-06:00,review setup/current
+design/review1127/runs/AUD.pid,2026-11-27T08:07:33.123648-06:00,review setup/current
+design/review1127/runs/BLK1-last.md,2026-11-27T08:07:33.219653-06:00,review setup/current
+design/review1127/runs/BLK1.err,2026-11-27T08:07:33.195652-06:00,review setup/current
+design/review1127/runs/BLK1.jsonl,2026-11-27T08:09:19.049036-06:00,review setup/current
+design/review1127/runs/BLK1.pid,2026-11-27T08:07:33.135649-06:00,review setup/current
+design/review1127/runs/BLK2-last.md,2026-11-27T08:07:33.215653-06:00,review setup/current
+design/review1127/runs/BLK2.err,2026-11-27T08:07:33.199652-06:00,review setup/current
+design/review1127/runs/BLK2.jsonl,2026-11-27T08:09:23.161245-06:00,review setup/current
+design/review1127/runs/BLK2.pid,2026-11-27T08:07:33.139649-06:00,review setup/current
+design/review1127/runs/CAD1-last.md,2026-11-27T08:07:33.215653-06:00,review setup/current
+design/review1127/runs/CAD1.err,2026-11-27T08:07:33.195652-06:00,review setup/current
+design/review1127/runs/CAD1.jsonl,2026-11-27T08:09:12.212688-06:00,review setup/current
+design/review1127/runs/CAD1.pid,2026-11-27T08:07:33.127649-06:00,review setup/current
+design/review1127/runs/CAD2-last.md,2026-11-27T08:07:33.211653-06:00,review setup/current
+design/review1127/runs/CAD2.err,2026-11-27T08:07:33.195652-06:00,review setup/current
+design/review1127/runs/CAD2.jsonl,2026-11-27T08:09:18.264996-06:00,review setup/current
+design/review1127/runs/CAD2.pid,2026-11-27T08:07:33.131649-06:00,review setup/current
+design/review1127/runs/FILM-last.md,2026-11-27T08:07:33.215653-06:00,review setup/current
+design/review1127/runs/FILM.err,2026-11-27T08:07:33.143650-06:00,review setup/current
+design/review1127/runs/FILM.jsonl,2026-11-27T08:09:18.276997-06:00,review setup/current
+design/review1127/runs/FILM.pid,2026-11-27T08:07:33.143650-06:00,review setup/current
+design/review1127/runs/SPX-last.md,2026-11-27T08:07:33.219653-06:00,review setup/current
+design/review1127/runs/SPX.err,2026-11-27T08:07:33.203653-06:00,review setup/current
+design/review1127/runs/SPX.jsonl,2026-11-27T08:09:18.505008-06:00,review setup/current
+design/review1127/runs/SPX.pid,2026-11-27T08:07:33.147650-06:00,review setup/current
+design/review1127/runs/SWX-last.md,2026-11-27T08:07:33.215653-06:00,review setup/current
+design/review1127/runs/SWX.err,2026-11-27T08:07:33.127649-06:00,review setup/current
+design/review1127/runs/SWX.jsonl,2026-11-27T08:09:22.169195-06:00,review setup/current
+design/review1127/runs/SWX.pid,2026-11-27T08:07:33.127649-06:00,review setup/current
+design/review1127/runs/common.txt,2026-11-27T08:06:09.043372-06:00,review setup/current
+design/review1127/runs/full-AUD.txt,2026-11-27T08:07:33.123648-06:00,review setup/current
+design/review1127/runs/full-BLK1.txt,2026-11-27T08:07:33.135649-06:00,review setup/current
+design/review1127/runs/full-BLK2.txt,2026-11-27T08:07:33.139649-06:00,review setup/current
+design/review1127/runs/full-CAD1.txt,2026-11-27T08:07:33.127649-06:00,review setup/current
+design/review1127/runs/full-CAD2.txt,2026-11-27T08:07:33.131649-06:00,review setup/current
+design/review1127/runs/full-FILM.txt,2026-11-27T08:07:33.143650-06:00,review setup/current
+design/review1127/runs/full-SPX.txt,2026-11-27T08:07:33.147650-06:00,review setup/current
+design/review1127/runs/full-SWX.txt,2026-11-27T08:07:33.123648-06:00,review setup/current
+design/review1127/runs/go.sh,2026-11-27T08:06:04.495141-06:00,review setup/current
+design/review1127/runs/p-AUD.txt,2026-11-27T08:07:22.403103-06:00,review setup/current
+design/review1127/runs/p-BLK1.txt,2026-11-27T08:07:22.411103-06:00,review setup/current
+design/review1127/runs/p-BLK2.txt,2026-11-27T08:07:22.411103-06:00,review setup/current
+design/review1127/runs/p-CAD1.txt,2026-11-27T08:07:22.407103-06:00,review setup/current
+design/review1127/runs/p-CAD2.txt,2026-11-27T08:07:22.407103-06:00,review setup/current
+design/review1127/runs/p-FILM.txt,2026-11-27T08:07:22.411103-06:00,review setup/current
+design/review1127/runs/p-SPX.txt,2026-11-27T08:07:22.411103-06:00,review setup/current
+design/review1127/runs/p-SWX.txt,2026-11-27T08:07:22.407103-06:00,review setup/current
+design/review1127/runs/st.sh,2026-11-27T08:09:12.764717-06:00,review setup/current
+design/review1127/runs/test-last.md,2026-11-27T08:05:01.647944-06:00,review setup/current
+design/review1127/runs/test.err,2026-11-27T08:04:55.055609-06:00,review setup/current
+design/review1127/runs/test.jsonl,2026-11-27T08:05:01.479935-06:00,review setup/current

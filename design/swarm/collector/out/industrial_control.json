@@ -1,0 +1,828 @@
+{
+  "method": "IAS15 perturbing planets, prescribed 8 degree inclined circular slot, sunlight/cap off, 100 yr sampled daily. Four forcing bodies, paired-control convex hull. Residual is sufficient by construction; no autonomous orbit or collision clearance.",
+  "software": "collector/calcs/r3_orbit.py",
+  "grow_mass_with_compute_kg": 2427.8254426416875,
+  "actuator_scale_sweep": [
+    {
+      "vane_area_m2": 0,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 1.0,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00019794446718026976,
+      "nominal_radial_bias_N": 0.0,
+      "radial_bias_shift_m_s2": 0.0,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0,
+      "negative_radial_increment_N": 0.0,
+      "transverse_increment_N": 0.0,
+      "full_max_rolling20_m_s": 96.73095761979219,
+      "residual_max_rolling20_m_s": 96.73095761979219,
+      "days_fraction_fully_photonic": 0.0,
+      "peak_residual_N": 0.007481632854458607,
+      "extrema_requested_um_s2": [
+        [
+          -3.080447692234983,
+          -1.2344336860102196,
+          -1.142385732281744
+        ],
+        [
+          0.08850258822904168,
+          1.0533568408617224,
+          0.9535622867220525
+        ]
+      ],
+      "median_residual_N": 0.00014165891994251213
+    },
+    {
+      "vane_area_m2": 32,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 1.0,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00020462252606132602,
+      "nominal_radial_bias_N": 0.00022756307777155858,
+      "radial_bias_shift_m_s2": 0.0,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0003671071301687502,
+      "negative_radial_increment_N": 0.00022756307777155858,
+      "transverse_increment_N": 0.00018379360549879349,
+      "full_max_rolling20_m_s": 96.73320793295778,
+      "residual_max_rolling20_m_s": 66.50047908035779,
+      "days_fraction_fully_photonic": 0.5415742034464809,
+      "peak_residual_N": 0.00726209177575194,
+      "extrema_requested_um_s2": [
+        [
+          -3.080788081546947,
+          -1.2349849702231808,
+          -1.1512686756562251
+        ],
+        [
+          0.0885008789327798,
+          1.052899903601934,
+          0.9630720824383517
+        ]
+      ],
+      "median_residual_N": 0.0
+    },
+    {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 1.0,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00021297009966264637,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": 0.0,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0008259910428796882,
+      "negative_radial_increment_N": 0.0005120169249860067,
+      "transverse_increment_N": 0.00041353561237228534,
+      "full_max_rolling20_m_s": 96.73588507562722,
+      "residual_max_rolling20_m_s": 52.29784325806021,
+      "days_fraction_fully_photonic": 0.814032492260486,
+      "peak_residual_N": 0.007001751617105429,
+      "extrema_requested_um_s2": [
+        [
+          -3.0806760407125835,
+          -1.2332036172267125,
+          -1.159830665175722
+        ],
+        [
+          0.08849823869998215,
+          1.0523255788263717,
+          0.975530129946288
+        ]
+      ],
+      "median_residual_N": 0.0
+    },
+    {
+      "vane_area_m2": 128,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 1.0,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00022465670270449485,
+      "nominal_radial_bias_N": 0.0009102523110862343,
+      "radial_bias_shift_m_s2": 0.0,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0014684285206750009,
+      "negative_radial_increment_N": 0.0009102523110862343,
+      "transverse_increment_N": 0.0007351744219951739,
+      "full_max_rolling20_m_s": 96.73937983707728,
+      "residual_max_rolling20_m_s": 43.60226884445287,
+      "days_fraction_fully_photonic": 0.8940303005397112,
+      "peak_residual_N": 0.006655951523126775,
+      "extrema_requested_um_s2": [
+        [
+          -3.0795160793913423,
+          -1.2456577161659845,
+          -1.1689030003123915
+        ],
+        [
+          0.08849360483863575,
+          1.0515156280949982,
+          0.9936368198062105
+        ]
+      ],
+      "median_residual_N": 0.0
+    },
+    {
+      "vane_area_m2": 288,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 1.0,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.0002580469971097762,
+      "nominal_radial_bias_N": 0.002048067699944027,
+      "radial_bias_shift_m_s2": 0.0,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0033039641715187527,
+      "negative_radial_increment_N": 0.002048067699944027,
+      "transverse_increment_N": 0.0016541424494891414,
+      "full_max_rolling20_m_s": 96.74774216500337,
+      "residual_max_rolling20_m_s": 29.285541463502312,
+      "days_fraction_fully_photonic": 0.9331251198597299,
+      "peak_residual_N": 0.0057098788181447965,
+      "extrema_requested_um_s2": [
+        [
+          -3.0789301505701245,
+          -1.267273552552785,
+          -1.1739457354034508
+        ],
+        [
+          0.08847437226720674,
+          1.0491634511223604,
+          1.050454567275076
+        ]
+      ],
+      "median_residual_N": 0.0
+    },
+    {
+      "vane_area_m2": 512,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 1.0,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00030479340927717013,
+      "nominal_radial_bias_N": 0.0036410092443449373,
+      "radial_bias_shift_m_s2": 0.0,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0058737140827000035,
+      "negative_radial_increment_N": 0.0036410092443449373,
+      "transverse_increment_N": 0.0029406976879806958,
+      "full_max_rolling20_m_s": 96.75545595666122,
+      "residual_max_rolling20_m_s": 15.707694149402794,
+      "days_fraction_fully_photonic": 0.9571792553628667,
+      "peak_residual_N": 0.004481965923063224,
+      "extrema_requested_um_s2": [
+        [
+          -3.069309400918661,
+          -1.2713636718679413,
+          -1.1803595539301004
+        ],
+        [
+          0.08843268605267335,
+          1.061927058762226,
+          1.1345500186692663
+        ]
+      ],
+      "median_residual_N": 0.0
+    }
+  ],
+  "service_cases": {
+    "nominal": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 1.0,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00021297009966264637,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": 0.0,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0008259910428796882,
+      "negative_radial_increment_N": 0.0005120169249860067,
+      "transverse_increment_N": 0.00041353561237228534,
+      "full_max_rolling20_m_s": 96.73588507562722,
+      "residual_max_rolling20_m_s": 52.29784325806021,
+      "days_fraction_fully_photonic": 0.814032492260486,
+      "peak_residual_N": 0.007001751617105429,
+      "extrema_requested_um_s2": [
+        [
+          -3.0806760407125835,
+          -1.2332036172267125,
+          -1.159830665175722
+        ],
+        [
+          0.08849823869998215,
+          1.0523255788263717,
+          0.975530129946288
+        ]
+      ],
+      "median_residual_N": 0.0
+    },
+    "trim_time_reserved": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 0.8,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00021297009966264637,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -4.2179055873875935e-08,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0006607928343037503,
+      "negative_radial_increment_N": 0.00040961353998880543,
+      "transverse_increment_N": 0.0003308284898978282,
+      "full_max_rolling20_m_s": 96.73588507562722,
+      "residual_max_rolling20_m_s": 54.014413104061255,
+      "days_fraction_fully_photonic": 0.7803073888386619,
+      "peak_residual_N": 0.006989282420019792,
+      "extrema_requested_um_s2": [
+        [
+          -3.0806760407125835,
+          -1.2332036172267125,
+          -1.159830665175722
+        ],
+        [
+          0.08849823869998215,
+          1.0523255788263717,
+          0.975530129946288
+        ]
+      ],
+      "median_residual_N": 0.0
+    },
+    "one_pair_parked_and_trim": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 0.6,
+      "solar_fraction": 1.0,
+      "reflectance": 0.65,
+      "phase_rad": 0,
+      "beta": 0.00021297009966264637,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -9.255097332008385e-08,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.00039678207678924064,
+      "negative_radial_increment_N": 0.00028731931721825515,
+      "transverse_increment_N": 0.00017242445250224676,
+      "full_max_rolling20_m_s": 96.73588507562722,
+      "residual_max_rolling20_m_s": 68.73343769404094,
+      "days_fraction_fully_photonic": 0.35136023670584365,
+      "peak_residual_N": 0.006986804548903493,
+      "extrema_requested_um_s2": [
+        [
+          -3.0806760407125835,
+          -1.2332036172267125,
+          -1.159830665175722
+        ],
+        [
+          0.08849823869998215,
+          1.0523255788263717,
+          0.975530129946288
+        ]
+      ],
+      "median_residual_N": 3.7041045771218446e-05
+    },
+    "persistent_10pct_shadow": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 0.6,
+      "solar_fraction": 0.9,
+      "reflectance": 0.65,
+      "phase_rad": 0,
+      "beta": 0.00021297009966264637,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -3.822143322883875e-07,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0003571038691103165,
+      "negative_radial_increment_N": 0.0002585873854964296,
+      "transverse_increment_N": 0.00015518200725202203,
+      "full_max_rolling20_m_s": 96.73588507562722,
+      "residual_max_rolling20_m_s": 199.24409230955905,
+      "days_fraction_fully_photonic": 0.0,
+      "peak_residual_N": 0.006313015754732473,
+      "extrema_requested_um_s2": [
+        [
+          -3.0806760407125835,
+          -1.2332036172267125,
+          -1.159830665175722
+        ],
+        [
+          0.08849823869998215,
+          1.0523255788263717,
+          0.975530129946288
+        ]
+      ],
+      "median_residual_N": 0.0006445392154247751
+    },
+    "phase_90_deg": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 0.6,
+      "solar_fraction": 1.0,
+      "reflectance": 0.65,
+      "phase_rad": 1.5707963267948966,
+      "beta": 0.00021297009966264637,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -9.255097332008385e-08,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.00039678207678924064,
+      "negative_radial_increment_N": 0.00028731931721825515,
+      "transverse_increment_N": 0.00017242445250224676,
+      "full_max_rolling20_m_s": 95.68869746636763,
+      "residual_max_rolling20_m_s": 67.20564801849957,
+      "days_fraction_fully_photonic": 0.3552505410810663,
+      "peak_residual_N": 0.005993461225629762,
+      "extrema_requested_um_s2": [
+        [
+          -2.4505232039821974,
+          -1.269093127474283,
+          -1.1952642644463554
+        ],
+        [
+          0.09628422846642314,
+          1.175255204377983,
+          1.2143623741101894
+        ]
+      ],
+      "median_residual_N": 3.6808094206895706e-05
+    },
+    "phase_180_deg": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2427.8254426416875,
+      "live_area_fraction": 0.6,
+      "solar_fraction": 1.0,
+      "reflectance": 0.65,
+      "phase_rad": 3.141592653589793,
+      "beta": 0.00021297009966264637,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -9.255097332008385e-08,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.00039678207678924064,
+      "negative_radial_increment_N": 0.00028731931721825515,
+      "transverse_increment_N": 0.00017242445250224676,
+      "full_max_rolling20_m_s": 96.18650037829195,
+      "residual_max_rolling20_m_s": 67.20243714897586,
+      "days_fraction_fully_photonic": 0.3472233637434591,
+      "peak_residual_N": 0.0060292430552196016,
+      "extrema_requested_um_s2": [
+        [
+          -2.432886290262369,
+          -1.064980880079433,
+          -1.1558067080995647
+        ],
+        [
+          0.09598511406386699,
+          1.2748517226543468,
+          1.2782026128374266
+        ]
+      ],
+      "median_residual_N": 3.97891265550705e-05
+    }
+  },
+  "reference_service_cases": {
+    "nominal": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2908.736092801624,
+      "live_area_fraction": 1.0,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00017775907128958357,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": 0.0,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0008259910428796882,
+      "negative_radial_increment_N": 0.0005120169249860067,
+      "transverse_increment_N": 0.0004135356123722853,
+      "full_max_rolling20_m_s": 96.72356896006403,
+      "residual_max_rolling20_m_s": 55.95448580421601,
+      "days_fraction_fully_photonic": 0.7697323361003808,
+      "peak_residual_N": 0.008480446981509682,
+      "extrema_requested_um_s2": [
+        [
+          -3.0770984685475233,
+          -1.2271596873904769,
+          -1.1065109083911338
+        ],
+        [
+          0.08850557010270446,
+          1.0547243985290908,
+          0.9485296421968842
+        ]
+      ],
+      "median_residual_N": 0.0
+    },
+    "trim_time_reserved": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2908.736092801624,
+      "live_area_fraction": 0.8,
+      "solar_fraction": 1.0,
+      "reflectance": 0.82,
+      "phase_rad": 0,
+      "beta": 0.00017775907128958357,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -3.520545753553354e-08,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0006607928343037503,
+      "negative_radial_increment_N": 0.00040961353998880543,
+      "transverse_increment_N": 0.0003308284898978282,
+      "full_max_rolling20_m_s": 96.72356896006403,
+      "residual_max_rolling20_m_s": 57.724052657893395,
+      "days_fraction_fully_photonic": 0.7293224843154982,
+      "peak_residual_N": 0.008470937951961433,
+      "extrema_requested_um_s2": [
+        [
+          -3.0770984685475233,
+          -1.2271596873904769,
+          -1.1065109083911338
+        ],
+        [
+          0.08850557010270446,
+          1.0547243985290908,
+          0.9485296421968842
+        ]
+      ],
+      "median_residual_N": 0.0
+    },
+    "one_pair_parked_and_trim": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2908.736092801624,
+      "live_area_fraction": 0.6,
+      "solar_fraction": 1.0,
+      "reflectance": 0.65,
+      "phase_rad": 0,
+      "beta": 0.00017775907128958357,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -7.724922461127379e-08,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.00039678207678924064,
+      "negative_radial_increment_N": 0.00028731931721825515,
+      "transverse_increment_N": 0.00017242445250224673,
+      "full_max_rolling20_m_s": 96.72356896006403,
+      "residual_max_rolling20_m_s": 71.72677487731315,
+      "days_fraction_fully_photonic": 0.28895098764417415,
+      "peak_residual_N": 0.008468672625605241,
+      "extrema_requested_um_s2": [
+        [
+          -3.0770984685475233,
+          -1.2271596873904769,
+          -1.1065109083911338
+        ],
+        [
+          0.08850557010270446,
+          1.0547243985290908,
+          0.9485296421968842
+        ]
+      ],
+      "median_residual_N": 6.210950608950057e-05
+    },
+    "persistent_10pct_shadow": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2908.736092801624,
+      "live_area_fraction": 0.6,
+      "solar_fraction": 0.9,
+      "reflectance": 0.65,
+      "phase_rad": 0,
+      "beta": 0.00017775907128958357,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -3.19021613122101e-07,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.0003571038691103165,
+      "negative_radial_increment_N": 0.0002585873854964296,
+      "transverse_increment_N": 0.00015518200725202203,
+      "full_max_rolling20_m_s": 96.72356896006403,
+      "residual_max_rolling20_m_s": 177.00485635309187,
+      "days_fraction_fully_photonic": 0.0,
+      "peak_residual_N": 0.007794545533698567,
+      "extrema_requested_um_s2": [
+        [
+          -3.0770984685475233,
+          -1.2271596873904769,
+          -1.1065109083911338
+        ],
+        [
+          0.08850557010270446,
+          1.0547243985290908,
+          0.9485296421968842
+        ]
+      ],
+      "median_residual_N": 0.0006567567323788488
+    },
+    "phase_90_deg": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2908.736092801624,
+      "live_area_fraction": 0.6,
+      "solar_fraction": 1.0,
+      "reflectance": 0.65,
+      "phase_rad": 1.5707963267948966,
+      "beta": 0.00017775907128958357,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -7.724922461127379e-08,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.00039678207678924064,
+      "negative_radial_increment_N": 0.00028731931721825515,
+      "transverse_increment_N": 0.00017242445250224673,
+      "full_max_rolling20_m_s": 95.78433698125473,
+      "residual_max_rolling20_m_s": 70.37409920656482,
+      "days_fraction_fully_photonic": 0.2859921645982302,
+      "peak_residual_N": 0.007308540362809417,
+      "extrema_requested_um_s2": [
+        [
+          -2.4790030970283463,
+          -1.2787183934164055,
+          -1.1898856270533273
+        ],
+        [
+          0.09674831815010636,
+          1.0965305824231957,
+          1.1554448487970483
+        ]
+      ],
+      "median_residual_N": 6.0416200414624775e-05
+    },
+    "phase_180_deg": {
+      "vane_area_m2": 72,
+      "maneuver_mass_kg": 2908.736092801624,
+      "live_area_fraction": 0.6,
+      "solar_fraction": 1.0,
+      "reflectance": 0.65,
+      "phase_rad": 3.141592653589793,
+      "beta": 0.00017775907128958357,
+      "nominal_radial_bias_N": 0.0005120169249860067,
+      "radial_bias_shift_m_s2": -7.724922461127379e-08,
+      "thermal_recoil_fraction_of_absorbed_along_normal": 0.5040650406504066,
+      "positive_radial_increment_N": 0.00039678207678924064,
+      "negative_radial_increment_N": 0.00028731931721825515,
+      "transverse_increment_N": 0.00017242445250224673,
+      "full_max_rolling20_m_s": 95.82465785974946,
+      "residual_max_rolling20_m_s": 69.92639593294933,
+      "days_fraction_fully_photonic": 0.2836360647653489,
+      "peak_residual_N": 0.0066793801656785225,
+      "extrema_requested_um_s2": [
+        [
+          -2.1202009161071573,
+          -1.0907188309130091,
+          -1.1558124926563516
+        ],
+        [
+          0.09559659098302761,
+          1.2529946525675482,
+          1.2600698135654829
+        ]
+      ],
+      "median_residual_N": 6.52722107355032e-05
+    }
+  },
+  "historical_20yr_reference_m_s": 96.76854488332263,
+  "full_impulse_reserve_case_m_s": 220.9167971175512,
+  "reference_impulse_reserve_case_m_s": 224.65846859664143,
+  "available_delivered_delta_v_m_s": 258.08218236643614,
+  "reference_available_delivered_delta_v_m_s": 229.48835233191474,
+  "regular_ops_electric_GWh_20yr": 0.0034967158850959675,
+  "propulsion_peak_input_W": 2400,
+  "propulsion_peak_delivered_N": 0.031815145844911366,
+  "minimum_two_pod_bus_W": 112386.27827696456,
+  "powered_actuator_average_W": 18,
+  "original_hotel_W": 480,
+  "revised_average_hotel_W": 452.53669219322046,
+  "operating_point_during_full_burn": {
+    "tech": "Si",
+    "r_AU": 0.65,
+    "cosine": 0.9168370471662237,
+    "cant_deg": 23.532025932609795,
+    "PV_K": 403.4699895639621,
+    "open_K": 412.0,
+    "PV_limit_K": 413,
+    "max_MPP_gross_W": 179922.30821592518,
+    "max_MPP_bus_W": 173780.85488867026,
+    "dispatched_gross_W": 115926.6582644576,
+    "bus_W": 112386.27827696456,
+    "root_loss_W": 40.95192758817737,
+    "endpoint_loss_W": 2194.1465269875334,
+    "leaf_loss_W": 2801.13793757208,
+    "POL_loss_W": 4712.041884816761,
+    "tap_loss_W": 535.7163106707285,
+    "MPPT_loss_W": 2769.3826068908875,
+    "gen_trunk_loss_W": 235.28106993142495,
+    "rail_W": 100000.00000000001,
+    "hot_string_V": 96.01620883273195,
+    "PV_retention": 0.9932727300785684,
+    "plate_K": 307.62119165621533,
+    "junction_K": 327.44775779268656,
+    "mppt_fin_K": 274.2995085846855,
+    "endpoint_fin_K": 339.8875528074206,
+    "thermal_pass": true,
+    "eligible_load_W": 100000.00000000001,
+    "PV_direct_incident_W": 1846106.2764007165,
+    "PV_direct_reflected_W": 258454.87869610032,
+    "PV_secondary_incident_W": 0.0,
+    "PV_secondary_reflected_W": 0.0,
+    "PV_emitted_W": 1460196.26829387,
+    "PV_transmitted_W": 0.0,
+    "rack_net_electrical_heat_W": 107513.17982238886,
+    "rack_external_absorbed_W": 13747.441531705303,
+    "rack_emitted_W": 121260.62135409418,
+    "rack_direct_incident_W": 21133.05128968022,
+    "rack_direct_reflected_W": 18914.080904263796,
+    "rack_secondary_incident_W": 0.0,
+    "rack_secondary_reflected_W": 0.0,
+    "PV_to_rack_net_IR_W": 11528.47114628888,
+    "panel_residual_W": -3.2014213502407074e-10,
+    "rack_residual_W": -1.4551915228366852e-11
+  },
+  "heat": [
+    {
+      "live_petals_per_pod": 4,
+      "waste_W": 984.0000000000001,
+      "skin_K": 311.83816481441545,
+      "peak_case_K": 336.20753981441544,
+      "each_pipe_W": 123.00000000000001,
+      "accepted_at_full_power": true
+    },
+    {
+      "live_petals_per_pod": 3,
+      "waste_W": 984.0000000000001,
+      "skin_K": 329.9251552994983,
+      "peak_case_K": 362.4176552994983,
+      "each_pipe_W": 164.00000000000003,
+      "accepted_at_full_power": true
+    },
+    {
+      "live_petals_per_pod": 2,
+      "waste_W": 984.0000000000001,
+      "skin_K": 359.12223749104743,
+      "peak_case_K": 407.8609874910474,
+      "each_pipe_W": 246.00000000000003,
+      "accepted_at_full_power": false
+    }
+  ],
+  "vane_heat_W": 29523.95477553398,
+  "vane_reflected_W": 134498.01619965472,
+  "vane_incident_W": 164021.9709751887,
+  "vane_equilibrium_K": 306.4461090580851,
+  "dark_safe_h": 6.5777777777777775,
+  "propellant_trades": [
+    {
+      "option": "Mg Hall",
+      "assumed_Isp_s": 1800,
+      "assumed_wall_efficiency": 0.18,
+      "fill_for_common_delta_v_kg": 51.44259795523969,
+      "wall_energy_for_common_delta_v_MWh": 11.23882784975903,
+      "evidence": "derated from measured Mg Hall anode data; gas-free neutralizer unverified"
+    },
+    {
+      "option": "Al cathodic arc",
+      "assumed_Isp_s": 800,
+      "assumed_wall_efficiency": 0.1,
+      "fill_for_common_delta_v_kg": 114.3685085278207,
+      "wall_energy_for_common_delta_v_MWh": 8.991062279807224,
+      "evidence": "metal plasma experiment family; assumed system Isp/efficiency"
+    },
+    {
+      "option": "S pulsed discharge",
+      "assumed_Isp_s": 550,
+      "assumed_wall_efficiency": 0.08,
+      "fill_for_common_delta_v_kg": 164.73870851281157,
+      "wall_energy_for_common_delta_v_MWh": 7.726694146709331,
+      "evidence": "solid S discharge experiment; assumed system Isp/efficiency"
+    },
+    {
+      "option": "Na ion",
+      "assumed_Isp_s": 1800,
+      "assumed_wall_efficiency": 0.2,
+      "fill_for_common_delta_v_kg": 51.44259795523969,
+      "wall_energy_for_common_delta_v_MWh": 10.114945064783125,
+      "evidence": "laboratory Na ion-source evidence only; assumed system Isp/efficiency"
+    }
+  ],
+  "daily_minus_180_steps_yr_residual_m_s": -0.0007458315183725972,
+  "wing_only": [
+    {
+      "assumed_specular_fraction": 0.05,
+      "unlimited_roll": false,
+      "radial_plus_N": 0.0004370294254917133,
+      "radial_minus_N": 0.0010109777351342405,
+      "transverse_N": 0.00022541635210640624,
+      "residual_max_rolling20_m_s": 60.77370816591181,
+      "days_fraction_fully_photonic": 0.0
+    },
+    {
+      "assumed_specular_fraction": 0.05,
+      "unlimited_roll": true,
+      "radial_plus_N": 0.0004370294254917133,
+      "radial_minus_N": 0.0010109777351342405,
+      "transverse_N": 0.00022541635210640624,
+      "residual_max_rolling20_m_s": 55.76722492873206,
+      "days_fraction_fully_photonic": 0.761595572724035
+    },
+    {
+      "assumed_specular_fraction": 0.14,
+      "unlimited_roll": false,
+      "radial_plus_N": 0.0005773839584608748,
+      "radial_minus_N": 0.0012732612808191964,
+      "transverse_N": 0.0006311657858979376,
+      "residual_max_rolling20_m_s": 51.4653873102494,
+      "days_fraction_fully_photonic": 0.0
+    },
+    {
+      "assumed_specular_fraction": 0.14,
+      "unlimited_roll": true,
+      "radial_plus_N": 0.0005773839584608748,
+      "radial_minus_N": 0.0012732612808191964,
+      "transverse_N": 0.0006311657858979376,
+      "residual_max_rolling20_m_s": 41.390438097179135,
+      "days_fraction_fully_photonic": 0.8973178817018712
+    }
+  ],
+  "worst_conjunction_feedback": {
+    "window_start_year": 15.931506849315069,
+    "duration_days": 12,
+    "integrator_dt_s": 30.0,
+    "pulse_period_s": 5400.0,
+    "initial_position_error_m": [
+      10,
+      -12,
+      6
+    ],
+    "maximum_error_m": 19.862698286262273,
+    "end_error_m": 1.43435601626597,
+    "maximum_speed_error_m_s": 0.006048330026356304,
+    "pulse_starts": 192,
+    "hot_duty_fraction": 0.21173567353705308,
+    "delivered_Mg_delta_v_m_s": 2.876772267305183,
+    "ideal_continuous_residual_in_window_m_s": 2.8767632280615554,
+    "impulse_ratio": 1.0000031421576652,
+    "accepted_flight_slot": false,
+    "limitations": "Uses perfect state, 1-day forcing interpolation, instantaneous hot Mg thrust and pair-averaged vane authority. Startup, attitude jitter and debris remain open."
+  },
+  "standby_budget_W": 194.59192898824688,
+  "full_life_station_and_idle_MWh": 40.768332875315416,
+  "depot_comparison": {
+    "refill_mass_kg": 20,
+    "canister_kg": 3,
+    "assumed_accepted_receipt": 0.9,
+    "assumed_handling_loss": 0.02,
+    "surface_dispatch_kg_per_accepted_fill": 26.077097505668934,
+    "fleet_visits_per_year_if_one_refill_per_life": 10367767145733.65,
+    "case": "One optional 20 kg maintenance fill per 20 yr; fuel-only calculation omits carrier, circularization, depot and flight acceptance.",
+    "firm_depot_kg_yr": 0,
+    "coplanar_parking_to_lane_dv_m_s": 10755.322130806628,
+    "assumed_depot_delivery_carrier_dry_kg": 10,
+    "transfer_propellant_lower_kg": 30.273776419917176,
+    "dispatch_lower_bound_with_one_way_carrier_kg": 66.35087392558611,
+    "one_way_transfer_electric_MWh": 7.278601775423735,
+    "gross_Mg_feed_toward_one_fill_kg": 52.94951338136842,
+    "peer_surface_capacity": {
+      "annual_gross_kg": 17761005.954668507,
+      "surface_budget_MJ_per_kg": 45,
+      "qualified_surface_to_lane_t": 0,
+      "certified_payload_g_limit": null
+    },
+    "surface_input_MWh_for_accepted_refill_and_carrier": 0.8293859240698265
+  },
+  "attitude": {
+    "RCD_surface_m2": 4,
+    "RCD_delta_reflectivity_assumed": 0.15,
+    "RCD_force_upper_N": 6.447852219380994e-06,
+    "RCD_translation_upper_20yr_m_s": 1.6762221667545825,
+    "CoM_translation_if_20kg_pack_moves_0p6m_m": 0.004942694721471798,
+    "CoM_translation_torque_Nm": 3.784534609135803e-05,
+    "disturbance_torque_if_CoP_off_50mm_Nm": 0.0003828412255257465,
+    "differential_tip_torque_Nm": 0.002282539685660872,
+    "roll_torque_from_transverse_tip_pair_Nm": 0.0004739171381245031,
+    "steering_cycle_30min_lifetime": 350640.0,
+    "gimbal_assumed_max_torque_Nm": 0.2,
+    "gimbal_required_90deg_in_30s_Nm": 0.012566370614359173,
+    "trim_authority_fraction_reserved": 0.2,
+    "wheel_skew_momentum_Nms": 3.088384
+  },
+  "input_sha256": {
+    "evals/orbit.py": "0cdb6d6e77c762e39a48d9e2926d215a2b062bb640158b30604e47b61f7dc8a7",
+    "collector/round2/out/industrial_generator.json": "5c4e7ce285a8cb8d8083a7bc05e6af600830275dad510d7119735d8dab48350a",
+    "collector/params.yaml": "4399a4ddb5c8a159bbd8a3084232ccdd58d885da11ed25aa5dccb2258ce35fa1",
+    "mercury/params.yaml": "b2da0d51288d4006c3268293748d3b0c9a05d8c8d9713e78fe93885ba0203f03"
+  },
+  "checks": {
+    "chemistry_and_mass_close": true,
+    "zero_Xe_in_both": true,
+    "signed_trim_increments": true,
+    "reference_95pct": true,
+    "full_thrust_exceeds_peak": true,
+    "healthy_and_single_petal_thermal": true,
+    "repeated_heat_pipe_failure_derates": true,
+    "reference_reserve": true,
+    "bus_and_customer_close": true
+  },
+  "revision": "r3"
+}

@@ -1,0 +1,25 @@
+{
+  "solids": 104,
+  "valid_solids": 104,
+  "subgroups": 1,
+  "size_m": [
+    3.4,
+    1.7,
+    13.6
+  ],
+  "glb_size_m": [
+    3.4,
+    1.7,
+    13.6
+  ],
+  "named_solid_counts": {
+    "generator and host crate 01": 13,
+    "generator and host crate 02": 13,
+    "generator and host crate 03": 13,
+    "generator and host crate 04": 13,
+    "generator and host crate 05": 13,
+    "generator and host crate 06": 13,
+    "service crate 01": 13,
+    "service crate 02": 13
+  }
+}

@@ -1,0 +1,13 @@
+Updated the Mercury CAD to the R3 regional reference design. All seven 1920 × 1080 plates were visually reviewed. All seven STEP and GLB pairs reopened successfully, with **5,809 valid STEP solids** across the files. The six R1 plates are archived with `_r1` suffixes. [CAD README and exports](/workspace/dyson-swarm/design/swarm/mercury/cad/README.md) · [Bill of materials](/workspace/dyson-swarm/design/swarm/mercury/cad/exports/mercury_bom.json)
+
+**Two requested mass-driver views remain outstanding.** The issued design leaves the track alignment, stator, carrier and dynamic cargo limits unresolved. The two freight plates retain the requested filenames and depict the documented terminal and cargo interfaces. [Mercury CAD handoff](/workspace/dyson-swarm/design/swarm/mercury/notes/cad_spec.md) · [Freight-terminal study](/workspace/dyson-swarm/design/swarm/massdriver/notes/design.md)
+
+| Plate | Reference figures and open issues |
+|---|---|
+| [01 · Base and complex hero](/workspace/dyson-swarm/design/swarm/renders/mercury_base_hero.png) | **900 productive cells and 100 support groups** occupy 40 × 25 km. Installed equipment totals 100,000 t, with 77.09% locally manufacturable under the reference assumptions. |
+| [02 · Plant cutaway](/workspace/dyson-swarm/design/swarm/renders/mercury_factory_cutaway.png) | Each 100 t productive cell includes two electrolysis vessels and two strip casters. The cutaway follows material through electrical inspection. |
+| [03 · Replication module exploded](/workspace/dyson-swarm/design/swarm/renders/mercury_replication_module_exploded.png) | The 1,050 kg caster separates into two 190 kg rolls, a 320 kg frame, a 180 kg die and 170 kg of drive and gauge hardware. Daughter strip gauge still requires measurement. |
+| [04 · Freight terminal hero](/workspace/dyson-swarm/design/swarm/renders/mercury_mass_driver_hero.png) | Two 24 × 12 × 6 m inspection halls serve the yard. The separate 10,000 t port-and-berth allowance remains unallocated. |
+| [05 · Cargo rack cutaway](/workspace/dyson-swarm/design/swarm/renders/mercury_mass_driver_detail.png) | Four loaded product racks total 2,877.6 kg. Cruise hardware, cartridge tare and transfer propellant bring initial dispatch to 6,459.2 kg. Loaded mass centres await weighing. |
+| [06 · Thermal detail](/workspace/dyson-swarm/design/swarm/renders/mercury_thermal_radiator_detail.png) | The terminal’s 42.0 MW operating heat load uses 54,187 m² of the district’s 200,000 m² auxiliary radiator area. |
+| [07 · Pilot plate](/workspace/dyson-swarm/design/swarm/renders/mercury_pilot.png) | The proposed 10 t boot kit carries 84 water cells and four PV wings with a modeled 32.26 kW peak. Qualified factory mass and orbital freight throughput both remain zero. |

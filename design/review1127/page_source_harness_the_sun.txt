@@ -1,0 +1,510 @@
+<cursor_untrusted_data_1337 source="ReadCanvas">
+
+Canvas "Harness the Sun, move the solar system: a visual walkthrough" (https://cursor.com/canvas/store-c8e2f80a-126e-45b4-b6c0-365ec2f1a8bf/17c19afd-4649-4752-8055-6012da831194):
+
+import {
+  Page,
+  Section,
+  Text,
+  Image,
+  Callout,
+  Quote,
+  Rows,
+  Table,
+  Bars,
+  Metrics,
+  Grid,
+  BulletList,
+  Steps,
+  TableOfContents,
+  LinkCards,
+  useGrokTheme,
+} from "grok/canvas";
+
+function Concepts() {
+  const theme = useGrokTheme();
+  const f = theme.font.family;
+  const sun = (x: number, y: number, r: number) => (
+    <g>
+      <circle cx={x} cy={y} r={r * 2.2} fill="#ffb347" opacity={0.12} />
+      <circle cx={x} cy={y} r={r} fill="#ffc861" />
+    </g>
+  );
+  const orbitDots: { cx: number; cy: number }[] = [];
+  const radii = [52, 80, 108];
+  radii.forEach((r, ri) => {
+    const n = 7 + ri * 4;
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2 + ri * 0.7;
+      orbitDots.push({ cx: 600 + Math.cos(a) * r * 1.0, cy: 160 + Math.sin(a) * r * 0.62 });
+    }
+  });
+  return (
+    <svg viewBox="0 0 1200 340" width="100%" role="img" aria-label="Three sketches: a solid shell around the Sun, many separate satellites orbiting the Sun, and a mirror cap over the Sun's north pole">
+      <rect x="0" y="0" width="1200" height="340" rx="14" fill="#070b16" />
+      {Array.from({ length: 60 }).map((_, i) => (
+        <circle key={i} cx={(i * 197) % 1200} cy={(i * 89) % 340} r={(i % 3) * 0.5 + 0.6} fill="#9fb4d8" opacity={0.5} />
+      ))}
+      {/* sphere */}
+      {sun(200, 160, 22)}
+      <circle cx={200} cy={160} r={110} fill="none" stroke="#6ea8ff" strokeWidth={7} opacity={0.9} />
+      <circle cx={200} cy={160} r={102} fill="#6ea8ff" opacity={0.07} />
+      <text x={200} y={303} textAnchor="middle" fontSize={26} fill="#e8eefc" fontFamily={f} fontWeight={600}>Dyson sphere</text>
+      <text x={200} y={329} textAnchor="middle" fontSize={17} fill="#9fb4d8" fontFamily={f}>one solid shell (the old sci-fi idea)</text>
+      {/* swarm */}
+      {sun(600, 160, 22)}
+      {radii.map((r) => (
+        <ellipse key={r} cx={600} cy={160} rx={r} ry={r * 0.62} fill="none" stroke="#3a4a6e" strokeWidth={1.2} />
+      ))}
+      {orbitDots.map((d, i) => (
+        <rect key={i} x={d.cx - 4} y={d.cy - 3} width={8} height={6} fill="#5fe3c0" />
+      ))}
+      <text x={600} y={303} textAnchor="middle" fontSize={26} fill="#e8eefc" fontFamily={f} fontWeight={600}>Dyson swarm</text>
+      <text x={600} y={329} textAnchor="middle" fontSize={17} fill="#9fb4d8" fontFamily={f}>many separate solar satellites (what we build)</text>
+      {/* engine */}
+      {sun(1000, 190, 22)}
+      <path d="M 905 170 A 95 95 0 0 1 1095 170" fill="none" stroke="#c9d6f0" strokeWidth={9} />
+      <path d="M 980 120 L 970 60" stroke="#ffd98a" strokeWidth={3} markerEnd="url(#a)" opacity={0} />
+      <g stroke="#ffd98a" strokeWidth={3} fill="none">
+        <path d="M 1000 232 L 1000 292" />
+        <path d="M 960 228 L 950 288" />
+        <path d="M 1040 228 L 1050 288" />
+      </g>
+      <g fill="#ffd98a">
+        <polygon points="1000,300 992,284 1008,284" />
+        <polygon points="950,296 942,280 958,280" />
+        <polygon points="1050,296 1042,280 1058,280" />
+      </g>
+      <path d="M 1130 120 L 1130 40" stroke="#5fe3c0" strokeWidth={5} fill="none" />
+      <polygon points="1130,28 1120,50 1140,50" fill="#5fe3c0" />
+      <text x={1122} y={150} textAnchor="end" fontSize={16} fill="#5fe3c0" fontFamily={f}>Sun and cap</text>
+      <text x={1122} y={168} textAnchor="end" fontSize={16} fill="#5fe3c0" fontFamily={f}>recoil north</text>
+      <text x={1000} y={55} textAnchor="middle" fontSize={26} fill="#e8eefc" fontFamily={f} fontWeight={600}>Stellar engine</text>
+      <text x={1000} y={80} textAnchor="middle" fontSize={17} fill="#9fb4d8" fontFamily={f}>mirror cap: light goes south, Sun goes north</text>
+    </svg>
+  );
+}
+
+export default function App() {
+  return (
+    <Page
+      title="Harness the Sun, move the solar system"
+      summary="A picture walkthrough of Jason King's project: build a swarm of solar satellites to use the Sun's power, then use a giant mirror cap to slowly push the Sun, and the planets with it. Every number comes from the project files. Status as of Nov 27, 2026: all of it is design on paper, checked by computer."
+      width="wide"
+    >
+      <TableOfContents
+        items={[
+          { label: "1 · The big idea", id: "big-idea" },
+          { label: "2 · Swarm, sphere, engine", id: "concepts" },
+          { label: "3 · Step 1, Earth", id: "earth" },
+          { label: "4 · Step 2, Moon", id: "moon" },
+          { label: "5 · Step 3, Mercury", id: "mercury" },
+          { label: "6 · The swarm satellite", id: "satellite" },
+          { label: "7 · The engine: photon cap", id: "engine" },
+          { label: "8 · Moving the solar system", id: "moving" },
+          { label: "9 · Materials list", id: "bom" },
+          { label: "10 · Timeline", id: "timeline" },
+          { label: "11 · Open problems and discoveries", id: "open" },
+        ]}
+      />
+
+      <Section heading="1 · The big idea" id="big-idea">
+        <Image
+          src="asset:story.png"
+          alt="Poster: six stages from Earth launch, Moon base, Mercury factory, collector swarm, compute and factories, to the Shkadov photon cap"
+          ratio="3270/1635"
+          caption="The project in six stages: Earth starts the industry, the swarm powers local work, a separate mirror cap uses sunlight itself to push the Sun."
+        />
+        <Quote cite="Elon Musk, Dwarkesh Patel and John Collison podcast, Feb 5, 2026">
+          The Sun is essentially all the energy.
+        </Quote>
+        <Text>
+          Earth catches only about half a billionth of the Sun's output. The rest goes into empty space. Catching even a millionth of it, Elon says, is roughly 100,000 times all the electricity we make today.
+        </Text>
+        <Text>
+          Our plan has two jobs. The swarm harnesses the Sun's power. The engine moves us. They are separate machines: the engine needs no electricity from the swarm.
+        </Text>
+      </Section>
+
+      <Section heading="2 · Dyson swarm vs. Dyson sphere vs. stellar engine" id="concepts">
+        <Concepts />
+        <Rows
+          rows={[
+            {
+              title: "Dyson sphere",
+              detail: "A single solid shell around the Sun. It is the famous picture, but not what we draw.",
+            },
+            {
+              title: "Dyson swarm",
+              detail: "Huge numbers of separate satellites, each on its own orbit, each turning sunlight into electricity. This is the power plant.",
+            },
+            {
+              title: "Stellar engine",
+              detail: "A machine that pushes a star. Ours is a mirror cap over the Sun's north pole. It bounces light south, so the Sun and cap recoil north.",
+            },
+          ]}
+        />
+      </Section>
+
+      <Section heading="3 · Step 1, Earth: the pilot solar-AI satellite" id="earth">
+        <Image
+          src="asset:earth_host.png"
+          alt="Cutaway of a compute host: two 13 m leaves of radiating tiles carrying customer electronics, with a distribution rail and converters"
+          ratio="1920/1080"
+          caption="The computer that rides on the satellite (Mercury-era version): two 13 m leaves of tiles that also act as radiators."
+        />
+        <Text>
+          First we fly one solar satellite near Earth, wired straight to an AI computer. The near-Earth pilot weighs 899 kg, has 625 m² of solar panel in 4 wings, flies at 550 km, and makes 207–214 kW.
+        </Text>
+        <Text>
+          It pays back all the energy used to build and launch it in 2.49 years, and returns 5.14 times its cost over 20 years. This is Elon's space-AI idea in small. He says panels work about five times better in space and need no batteries.
+        </Text>
+        <Metrics
+          metrics={[
+            { value: "899 kg", label: "Pilot satellite", detail: "Earth-built, 625 m² of panel" },
+            { value: "2.49 yr", label: "Energy payback", detail: "Shared launch" },
+            { value: "2035 / 2040 / 2048", label: "First near-Earth collector", detail: "Optimistic / central / pessimistic" },
+          ]}
+        />
+      </Section>
+
+      <Section heading="4 · Step 2, Moon: the robot pilot grows into a factory" id="moon">
+        <Image
+          src="asset:moon_base.png"
+          alt="Top: the Moon base on a polar ridge. Bottom: the Moon mass driver, a long magnetic launch track"
+          ratio="1920/2174"
+          caption="Top: the Moon base. Bottom: the mass driver, a magnetic track that throws cargo off the surface (stage hardware not yet designed)."
+        />
+        <Image
+          src="asset:moon_plant.png"
+          alt="Cutaway of the lunar processing plant that turns regolith into oxygen, metals, glass and solar cells"
+          ratio="1920/1080"
+          caption="Inside a Moon plant: rock in, oxygen, metals, glass and solar cells out."
+        />
+        <Text>
+          The site is the Shackleton–de Gerlache ridge at the lunar south pole, with no crew. A 28 t robot pilot lands first, around 2033. It has 102 kW of solar power and nine 140 kWh battery racks, and it survived two 168-hour blackouts in simulation.
+        </Text>
+        <Text>
+          The mature plant is 8,827 t across ten campuses with 40.9 MW. It digs 12,040 t of regolith a year and makes 229 t of oxygen, 137 t of aluminium, 93 t of iron, 1.9 t of titanium and 11 t of ultra-pure silicon. It also makes 40,320 m² of solar cells a year, and ships 500 t a year toward a depot at Earth–Moon L2.
+        </Text>
+        <Text>
+          The mass driver launches at about 2.4 km/s. Elon's petawatt-a-year Moon launcher would need 16.9 million times the freight our big Moon factory ships.
+        </Text>
+        <Steps
+          steps={[
+            { title: "What America must build first", detail: "Starship with refilling in orbit, the HLS lander, the Artemis base, Fission Surface Power, resource-use pilots on the Moon, and the LunaNet comms network." },
+            { title: "Phase 1 · Pilot", detail: "28 t, around 2033." },
+            { title: "Phase 2", detail: "906 t, 4.19 MW." },
+            { title: "Phase 3 · Mature plant", detail: "8,827 t, 40.9 MW, undated." },
+          ]}
+        />
+        <Callout tone="warning" lead="Honest note">
+          Copying itself is weak on the Moon: a daughter factory comes out only about 12–14% locally made.
+        </Callout>
+      </Section>
+
+      <Section heading="5 · Step 3, Mercury: factories that copy themselves" id="mercury">
+        <Image
+          src="asset:merc_base.png"
+          alt="Top: the Mercury polar factory district. Bottom: the Mercury mass driver"
+          ratio="1920/2174"
+          caption="Top: the Mercury district. Bottom: its mass driver, which throws satellites off the planet."
+        />
+        <Image
+          src="asset:merc_factory.png"
+          alt="Cutaway of a Mercury factory"
+          ratio="1920/1080"
+          caption="Inside a Mercury factory."
+        />
+        <Image
+          src="asset:trajectory.png"
+          alt="Map of the Earth to Mercury route with a Venus gravity assist"
+          ratio="1920/1080"
+          caption="Getting there: Earth to Mercury via Venus. The first workshop lands in June 2057."
+        />
+        <Text>
+          Mercury is close to the Sun, so sunlight is strong. Robots there make copies of their own machines. The seed is 100 t. A daughter is 100 t, of which 75.2 t is made locally and 24.8 t is bought, using 1,387 t of ore.
+        </Text>
+        <Text>
+          In simulation the factory raises a daughter in 2078 and a granddaughter in 2083. The full district is 100,000 t on about 1,000 km² of polar ground, assumed ready in 2150. A mass driver there throws satellites off at 4.25 km/s, about 17,761 t a year.
+        </Text>
+        <Image
+          src="asset:material_flow.png"
+          alt="Flow diagram of one generator's mass: Mercury 1,321.1 kg and Earth 47.6 kg through metals, silicon, films and devices into power electronics, wing blankets, frame and flight parts"
+          ratio="2160/1476"
+          caption="Making one generator on Mercury: 96.52% of its 1,368.7 kg is local, with 47.6 kg from Earth."
+        />
+        <Callout tone="warning" lead="Honest note">
+          Growth has to be slow. If doubling is faster than about 20–30 years, the factories spend more energy than their satellites give back. The mass-driver launch stages are also not yet designed.
+        </Callout>
+      </Section>
+
+      <Section heading="6 · The swarm satellite up close" id="satellite">
+        <Image
+          src="asset:collector_hero.png"
+          alt="Top: the solar collector satellite with four wings. Bottom: its exploded view showing the parts"
+          ratio="1920/2174"
+          caption="Top: the satellite. Bottom: pulled apart to show the parts."
+        />
+        <Image
+          src="asset:power_flow.png"
+          alt="Diagram of where each satellite's power goes"
+          ratio="2160/1476"
+          caption="Where the power goes: straight into the computer or factory sitting next to it."
+        />
+        <Text>
+          Each satellite has four solar wings 52.1 m across, a 625 m² collecting area, and weighs 961 kg, about a small car. At 0.65 times Earth's distance from the Sun it makes up to 174 kW. 100 kW of that runs a computer bolted beside it, which adds 1,096 kg and 156 m² of radiator.
+        </Text>
+        <Text>
+          Steering uses eight 3 m by 3 m light-pushed vanes and two small magnesium thrusters. Life is 20 years. It does not beam power far away: a laser beam would need a catcher 170 km wide at Earth's distance. So the computer or factory sits on a 4 m cable.
+        </Text>
+        <Image
+          src="asset:swarm_arch.png"
+          alt="3D layout of the swarm: rings of satellites around the Sun"
+          ratio="2160/1476"
+          caption="How the swarm is laid out: separate rings of satellites on lanes that never cross."
+        />
+        <Table
+          columns={["Count", "What it means"]}
+          rows={[
+            ["33.4 million pairs", "Peak of the bounded plan, in the year 2413, giving 2.72 TW of compute"],
+            ["4.9–6.3 × 10¹⁹ pairs", "Catching 10% of the Sun, using 37–47% of Mercury's mass"],
+            ["2.07 × 10¹⁴ generators", "Catching a millionth of the Sun (the first target)"],
+          ]}
+        />
+      </Section>
+
+      <Section heading="7 · The engine: the photon statite cap" id="engine">
+        <Image
+          src="asset:photon_cap.png"
+          alt="Diagram of photon paths: sunlight reflects off the cap to the south, the Sun and cap recoil north, with the Earth sightline and the L1 shade"
+          ratio="1920/1080"
+          caption="How it pushes: the cap sends more light south, the Sun and cap recoil north."
+        />
+        <Text>
+          A statite is a mirror that hovers. Sunlight pushes it out and gravity pulls it in. With the right weight per square metre, the two cancel and it stays put over the pole with no fuel. The cap is 64 rings of 1 km square mirror panels at 0.688 AU, reaching 75° from the pole, and gives 3.865 × 10¹⁷ N of push.
+        </Text>
+        <Image
+          src="asset:loop_verdict.png"
+          alt="Bar chart on a log scale comparing push per intercepted sunlight watt: photon cap 3.3e-9, wave and tug designs far lower, thermal, laser and radio heating zero credited"
+          ratio="1920/1080"
+          caption="The engine verdict. Push per watt of sunlight on a log scale. The photon cap wins by a wide margin."
+        />
+        <Text>
+          Why the cap beat gas lifting (the Caplan jet idea): lifting gas off the Sun means heating it, with lasers, radio, or magnetic waves, and then aiming it. We tried all of them. The cap gives 3.3 × 10⁻⁹ N per watt of sunlight. The best wave idea, with a real antenna, gives 5.14 × 10⁻¹⁴ to 1.28 × 10⁻¹³. Heating, laser and radio gave zero credited push.
+        </Text>
+        <Text>
+          Catching the gas at a station also lost: letting it escape gives 275.6 times the push.
+        </Text>
+        <Image
+          src="asset:collector_exploded.png"
+          alt="Top: one statite panel. Bottom: panel with removable ballast in light insertion and ballasted service states"
+          ratio="1920/2174"
+          caption="One panel is 1 km wide. Bottom: light for launch (1,425.64 kg), ballast added once it is in place (1,934.25 kg)."
+        />
+        <Bars
+          bars={[
+            { label: "Film", value: 880, display: "880 kg" },
+            { label: "Removable ballast", value: 508.61, display: "508.61 kg" },
+            { label: "Frame", value: 210, display: "210 kg" },
+            { label: "Vanes", value: 161.64, display: "161.64 kg" },
+            { label: "Hub", value: 102, display: "102 kg" },
+            { label: "Controls", value: 72, display: "72 kg" },
+          ]}
+        />
+        <Text>
+          What one panel is made of, adding up to 1,934.25 kg. Averaged over its area, the all-up loading is 1.934 g/m², about 1.4 µm if it were all film. The drawings show it much thicker so you can see it.
+        </Text>
+        <Image
+          src="asset:collector_pv.png"
+          alt="Top: the full cap of 64 rings over the Sun's north pole. Bottom: from shell to ring to slot to segment, with vane sweep"
+          ratio="1920/2174"
+          caption="Top: the cap layout, 64 rings. Bottom: zooming in from shell to ring to a single slotted panel."
+        />
+        <Text>
+          The cap has 4.077 × 10¹⁶ panels on 1.1 km centers, 82.64% fill, 7.886 × 10¹⁹ kg in total, and peaks at 357.7 K against a 400 K limit.
+        </Text>
+        <Image
+          src="asset:moon_pilot.png"
+          alt="Top: Earth's illumination and the L1 sunshade. Bottom: the future research station, not part of the engine"
+          ratio="1920/2174"
+          caption="Top: the L1 sunshade. Bottom: the old jet station, kept only as future research. It adds 0 N of credited push."
+        />
+        <Text>
+          Earth would get 1.194 times its usual direct sunlight, plus 0.032105 Suns of infrared from the cap. A sunshade parked between Earth and the Sun at L1 must block 18.97% of the brightened disk to bring the total back to 1.000. It is 4.953 × 10¹³ m², about 2.080 × 10¹¹ kg.
+        </Text>
+        <Image
+          src="asset:merc_driver.png"
+          alt="Overview sheet of the six CAD plates: panel, cap, hub, shell to slot, Earth illumination and shade, future station"
+          ratio="1920/1080"
+          caption="All the engine hardware at a glance."
+        />
+      </Section>
+
+      <Section heading="8 · Moving the solar system" id="moving">
+        <Metrics
+          metrics={[
+            { value: "0.0102 ly", label: "After 1 million years" },
+            { value: "1.023 ly", label: "After 10 million years" },
+            { value: "102.3 ly", label: "After 100 million years" },
+            { value: "54.3 Myr", label: "Push and brake over 4.37 ly", detail: "Alpha Centauri's distance" },
+          ]}
+        />
+        <Text>
+          The push is 1.944 × 10⁻¹³ m/s². That is gentle on purpose. For the Alpha Centauri case the cap's rim narrows to 35.103° and gives 1.120 × 10¹⁷ N. Half the way it pushes, then it must reverse and brake. Reversing a cap, and hitting a moving star, are still open.
+        </Text>
+        <Bars
+          bars={[
+            { label: "Allowed limit", value: 70, display: "70%" },
+            { label: "Mars, conservative bound with coast", value: 30.91, display: "30.91%" },
+            { label: "Neptune, push-and-brake", value: 5.007, display: "5.007%" },
+            { label: "Neptune, 100 Myr push", value: 0.373, display: "0.373%" },
+          ]}
+        />
+        <Text>
+          Planet safety: how much each planet's orbit gets stretched, as a share of the limit. All eight planets pass the thrust-only test, and Neptune, the slowest on the longest string, is the one that stretches most in the 100 Myr run. Sampled Kuiper-belt orbits at 30 and 50 AU stay bound. Open: adding the cap's own gravity.
+        </Text>
+        <Callout tone="warning" lead="The Oort comets">
+          Far out, the Sun's grip is weak. In the cap's comet test, about 100 times as many comets pass inside 1 AU as in a tide-only control. How many are thrown out is unknown. A comet storm is the biggest risk of moving the Sun at all (see Discovery 3 below).
+        </Callout>
+      </Section>
+
+      <Section heading="9 · Materials list (summary)" id="bom">
+        <Image
+          src="asset:build_seq.png"
+          alt="Table-style diagram of the build sequence from Earth launch to industrial power"
+          ratio="2160/1476"
+          caption="The build sequence, stage by stage, with what is qualified today: nothing."
+        />
+        <Table
+          columns={["Item", "Mass", "Comes from"]}
+          rows={[
+            ["Industrial generator, current grade", "961 kg", "598 kg Earth, 305 kg Mercury"],
+            ["Industrial generator, localized", "1,369 kg", "47.6 kg Earth, rest Mercury"],
+            ["Near-Earth pilot", "899 kg", "Earth, includes 35 kg xenon"],
+            ["Moon plant, Phases 2 and 3", "906 t and 8,827 t", "Installed on the Moon"],
+            ["Mercury district", "100,000–308,000 t, plus 10,000 t per freight port", "Mercury, regional suppliers or all local"],
+            ["Cap film", "8.3 × 10¹⁹ kg", "Mercury ore, about 0.025% of Mercury"],
+            ["L1 sunshade", "2.080 × 10¹¹ kg", "Sized to block 18.97% of the Sun's disk"],
+          ]}
+        />
+        <Text>
+          The full list has 9,817 rows across 121 scenarios and 98 part schedules, with mass, source body, element and production energy for each line. Gaps: 26 hardware rows are unpriced and the supplier of precision imports is unnamed.
+        </Text>
+        <Callout lead="Recycling is required">
+          The cap film must last 50 years and 99.9% of retired film must come back as usable material. Both are unverified. At 99.9% recovery the first 10 million years use 0.505 Mercury masses of ore; with no recovery it would be 502.9.
+        </Callout>
+      </Section>
+
+      <Section heading="10 · Timeline" id="timeline">
+        <Table
+          columns={["Year", "Milestone"]}
+          rows={[
+            ["2026", "Earth and orbital refilling: flight development"],
+            ["2033", "28 t lunar pilot (central scenario)"],
+            ["2035 / 2040 / 2048", "First near-Earth collector (optimistic / central / pessimistic)"],
+            ["2057", "10 t Mercury workshop lands, June"],
+            ["2078 · 2083", "Daughter and granddaughter factories (simulation)"],
+            ["2150", "Mercury district assumed ready"],
+            ["2155", "First swarm pair in service"],
+            ["2413", "Peak of the bounded fleet: 33.39 million pairs"],
+            ["2972 · 3221 · 3304 · 3387", "Unlimited-growth dates for 10⁻⁶, 10⁻³, 10⁻² and 0.1 of the Sun's light (regional supply)"],
+            ["Undated", "Full Moon plant and the photon cap itself"],
+          ]}
+        />
+        <Image
+          src="asset:growth.png"
+          alt="Chart of the fraction of the Sun's light intercepted over calendar years, bounded fleet plateau versus unconstrained dates"
+          ratio="2160/1476"
+          caption="Growth is limited by freight, ore and replacements, not by sunlight. The bounded fleet plateaus."
+        />
+        <Text>
+          Elon's launch rates, a terawatt a year from Earth and a petawatt a year from the Moon, sit far above the green line in this chart. Our bounded Mercury plan is much slower.
+        </Text>
+      </Section>
+
+      <Section heading="11 · Honest open problems, and what we discovered" id="open">
+        <Callout tone="warning" lead="Where we stand">
+          The first step works: a satellite powering its own computer. The full Mercury chain still has five unsolved blocking problems, and zero of any of this exists today.
+        </Callout>
+        <Grid columns={2}>
+          <BulletList
+            items={[
+              "Mercury growth outruns the launch track.",
+              "No dated path from the 10 t workshop (2057) to the 100,000 t district.",
+              "Growth depends on an unnamed precision-parts supplier.",
+              "A dense swarm has traffic and debris problems.",
+              "Dense capture makes Earth 1.61–1.63 times brighter; the L1 shade is required.",
+            ]}
+          />
+          <BulletList
+            items={[
+              "Cap deployment: weigh a real panel with all hardware, and shed ballast in a blackout. Blocking.",
+              "Cap film life and 99.9% recycling are unverified.",
+              "Reversing the cap, and the climate response to Earth's new light mix.",
+              "The cap's own gravity on the planets is not yet modeled.",
+              "Mass-driver stage hardware is not designed.",
+            ]}
+          />
+        </Grid>
+
+        <Rows
+          rows={[
+            {
+              lead: "Discovery 1",
+              title: "Caplan's balancing jet doesn't add up",
+              detail: "In Caplan's 2019 paper the sunward hydrogen jet at about 10⁻⁴ c carries only 7.5% of the momentum it must balance. It needs about 400 km/s, costing about 1.6 × 10⁻⁴ L☉ at 10¹⁵ g/s, roughly 180 times the paper's figure. Svoronos (2020) already flagged the energy side, so any public post should credit him.",
+            },
+            {
+              lead: "Discovery 2",
+              title: "The outer planets set the speed limit",
+              detail: "Neptune, not Earth, is the problem. Aim the slowest realistic engine in that study at Alpha Centauri and Neptune's orbit stretches about 19 times past the safety line. Pushing about 10 times more gently, or mostly out of the planets' flat plane, keeps all planets safe.",
+            },
+            {
+              lead: "Discovery 3",
+              title: "Moving the Sun can start a comet storm",
+              detail: "In that study's baseline engine (2.3 × 10⁻¹¹ m/s²), the pull at the Oort cloud is about 2,700 times the Galaxy's own tug. About 6 of every 10 comets get left behind. Keeping the storm under 2 times would need a push about 1,000 times gentler than any engine we designed.",
+            },
+            {
+              lead: "Discovery 4",
+              title: "A lie detector for alien engines",
+              detail: "A star that is speeding up under its own light must be throwing off a minimum amount of gas. If you can't see that gas, it isn't a starlight engine.",
+            },
+          ]}
+        />
+
+        <Image
+          src="asset:moon_driver.png"
+          alt="Ranking chart of dozens of stellar engine designs by acceleration, with reference lines for the Oort screen, Neptune and the whole photon ceiling"
+          ratio="1800/3421"
+          caption="The alternatives ranking: dozens of engine designs sorted by acceleration, with reference lines for the Oort screen, Neptune and the photon ceiling."
+        />
+        <Table
+          columns={["Mirror design", "Time to cross 4.37 ly and brake"]}
+          rows={[
+            ["Corrected parabolic mirror (Caplan, Svoronos)", "18.6 million years at ideal thrust"],
+            ["Project Shkadov version", "27.2 million years at modeled thrust"],
+            ["Ring-supported mirror (McInnes)", "35.8 million years, middle case"],
+            ["Orbiting gravity tugs (our variant)", "11 million years, if the magnetic gas lifting works"],
+          ]}
+        />
+        <Text>
+          No design has yet cleared every test for taking all eight planets to Alpha Centauri quickly. Moving Earth with asteroid flybys gives the Solar System as a whole zero push.
+        </Text>
+        <Callout lead="Why laser ships are the faster way to reach stars">
+          Parkin's published sail model flies past Alpha Centauri in about 22 years, and Heller and Hippke model about 95 years with braking. Our illustrative big ship takes 437 years of cruise. Moving the whole solar system is the slow, bring-everything-with-us version, and the swarm's power is what launches the fast ships.
+        </Callout>
+        <LinkCards
+          links={[
+            { title: "Elon Musk interview, official transcript", site: "dwarkesh.com", href: "https://www.dwarkesh.com/p/elon-musk" },
+            { title: "Caplan 2019, stellar engine paper", site: "doi.org", href: "https://doi.org/10.1016/j.actaastro.2019.08.027" },
+            { title: "Svoronos 2020, The Star Tug", site: "doi.org", href: "https://doi.org/10.1016/j.actaastro.2020.07.005" },
+          ]}
+        />
+      </Section>
+    </Page>
+  );
+}
+
+
+</cursor_untrusted_data_1337>

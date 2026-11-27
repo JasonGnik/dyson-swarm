@@ -1,0 +1,130 @@
+{
+  "input_sha256": {
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "mercury/out/reference_history.json": "41a395ddffab2d869f915bd5c7d91b0d0171e05be74a7d013e93158a292ce9df",
+    "mercury/out/blk1_bootstrap.json": "1dede74700648ffbe4066954fe6bc087b2309535f5444398f837bb4bc4adae74",
+    "bom/out/blk1_supply.json": "2ac2b033af1a0f6b3504140cf989d88c7cd22da92732fdc86d8ab1111320fd38",
+    "massdriver/params.yaml": "9e776b5135bdf75b9cb797c1875648133e9d2dbd1b8a7f4a668fcb56b735486d"
+  },
+  "port": {
+    "science_basis": "circular coplanar comparator; separate R3 surface-to-parking and SEP service",
+    "first_consignment_kg": 6459.2438516254915,
+    "first_year_grid_GWh": 222.01257443335635,
+    "first_year_ground_heat_GWh": 122.106915938346,
+    "first_year_operating_MW": 84.86886092218313,
+    "first_district_t": 17761.005954668508,
+    "R3_peak_t_per_district_year": 22205.470995302672,
+    "max_network_t": 16587486.833491096,
+    "R3_years_checked": 6001,
+    "blocks_per_site": 6,
+    "block_service_life_years_assumed": 20,
+    "block_active_h_per_20yr": 52318.97118,
+    "block_throughput_t_per_20yr": 104637.94236,
+    "first_year_grid_GWh_at_actual_steady_starts": 1.4533298666157353
+  },
+  "route": {
+    "Mercury_escape_km_s": 4.25,
+    "escape_energy_MJ_kg": 9.03125,
+    "excess_departure_km_s": 5.725325931899977,
+    "receiving_circularization_km_s": 5.024130796993181,
+    "ideal_coplanar_transfer_days": 68.19521935032971
+  },
+  "thermal_cases": [
+    {
+      "sink_K": 270,
+      "heat_share": 0.55,
+      "productive_h": 2615.948559,
+      "net_W_m2": 775.2828496976821,
+      "signed_rejection_MW": 24.809051190325825,
+      "grid_MW": 25,
+      "annual_t": 5231.897118
+    },
+    {
+      "sink_K": 330,
+      "heat_share": 0.55,
+      "productive_h": 2615.948559,
+      "net_W_m2": 448.70194451993547,
+      "signed_rejection_MW": 14.358462224637934,
+      "grid_MW": 25,
+      "annual_t": 5231.897118
+    },
+    {
+      "sink_K": 350,
+      "heat_share": 0.55,
+      "productive_h": 2615.948559,
+      "net_W_m2": 291.6668675381216,
+      "signed_rejection_MW": 9.333339761219891,
+      "grid_MW": 16.969708656763437,
+      "annual_t": 3551.3507925848107
+    },
+    {
+      "sink_K": 400,
+      "heat_share": 0.55,
+      "productive_h": 2615.948559,
+      "net_W_m2": -236.9537876731534,
+      "signed_rejection_MW": -7.5825212055409095,
+      "grid_MW": 0.0,
+      "annual_t": 0.0
+    },
+    {
+      "sink_K": 330,
+      "heat_share": 1.0,
+      "productive_h": 2615.948559,
+      "net_W_m2": 448.70194451993547,
+      "signed_rejection_MW": 14.358462224637934,
+      "grid_MW": 14.358462224637934,
+      "annual_t": 3004.8798852798027
+    }
+  ],
+  "inventory": {
+    "total_port_budget_kg": 10000000,
+    "identified_utility_kg": 1656000,
+    "identified_utility_earth_kg": 275040.0,
+    "unitemized_procurement_kg": 8344000
+  },
+  "constrained_operation": {
+    "no_daughter_build": true,
+    "inbound_cap_t": 1000.0,
+    "overhaul_earth_t": 410.504112,
+    "tool_kits_earth_t": 409.0152305015239,
+    "available_for_products_earth_t": 39.648657498476155,
+    "annual_port_renewal_earth_t": 140.832,
+    "port_replacement_period_yr": 20,
+    "expected_starts_without_port_renewal": 76.11416085040177,
+    "port_life_sensitivity_expected_starts": {
+      "10": 0.0,
+      "20": 16.415999999999997,
+      "40": 45.599999999999994
+    },
+    "attempts_per_nonempty_service_age_yr": 18,
+    "steady_product_earth_t_by_family": {
+      "PV junctions and process kits": 2.8988928000000005,
+      "Other industrial supply": 22.504900061714203,
+      "Optics, sensors and gauges": 0.4149019468799999,
+      "Bearings and motion assemblies": 0.8340480000000001,
+      "Other electronics and electrical": 1.7133839999999998,
+      "Compute packages, memory and boards": 10.5592248
+    },
+    "starts_per_year_upper_bounds": {
+      "shop": 6680.244740085024,
+      "mining": 3048.1937197558295,
+      "refinery": 2305.1227180911737,
+      "web_m2": 9100.609773342716,
+      "inbound": 16.721040006001655,
+      "surface_MJ": 2113.5762191524545,
+      "terminal": 511.1841598320239
+    },
+    "stationary_expected_accepted_pairs_per_yr": 16.415999999999997,
+    "steady_annual_earth_product_t": 38.9253516085942,
+    "steady_annual_surface_t": 168.01542347734437,
+    "steady_attempts_per_yr": 71.99999999999999,
+    "expected_steady_live_pair_equivalents": 328.31999999999994,
+    "first_dispatch_batch_year": 2259,
+    "first_meter_year_if_qualified": 2263,
+    "pilot_service_blocks": 2,
+    "pilot_capital_kg": 8896000.0,
+    "pilot_capital_earth_kg": 2816640.0,
+    "real_first_meter_year": null,
+    "qualified_surface_t_per_year": 0
+  }
+}

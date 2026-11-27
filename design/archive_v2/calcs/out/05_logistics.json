@@ -1,0 +1,147 @@
+{
+  "derated_lunar_payload_allowance": {
+    "value": 75000.0,
+    "unit": "kilogram"
+  },
+  "derated_lunar_payload_flights": 2,
+  "lunar_landed_payload_allowance": {
+    "value": 100000.0,
+    "unit": "kilogram"
+  },
+  "baseline_lunar_payload_flights": 1,
+  "lunar_payload_flight_sensitivity": [
+    {
+      "seed": {
+        "value": 50000.0,
+        "unit": "kilogram"
+      },
+      "flights": 1,
+      "derated_flights": 1
+    },
+    {
+      "seed": {
+        "value": 100000.0,
+        "unit": "kilogram"
+      },
+      "flights": 1,
+      "derated_flights": 2
+    },
+    {
+      "seed": {
+        "value": 500000.0,
+        "unit": "kilogram"
+      },
+      "flights": 5,
+      "derated_flights": 7
+    }
+  ],
+  "lunar_driver": {
+    "escape_speed": {
+      "value": 2.38,
+      "unit": "kilometer / second"
+    },
+    "kinetic": {
+      "value": 2.8322,
+      "unit": "megajoule / kilogram"
+    },
+    "electrical": {
+      "value": 3.5402499999999995,
+      "unit": "megajoule / kilogram"
+    }
+  },
+  "mercury_driver": {
+    "escape_speed": {
+      "value": 4.25,
+      "unit": "kilometer / second"
+    },
+    "kinetic": {
+      "value": 9.03125,
+      "unit": "megajoule / kilogram"
+    },
+    "electrical": {
+      "value": 11.2890625,
+      "unit": "megajoule / kilogram"
+    }
+  },
+  "earth_to_mercury": {
+    "departure": {
+      "value": 7.532899414994245,
+      "unit": "kilometer / second"
+    },
+    "arrival": {
+      "value": 9.611496499076239,
+      "unit": "kilometer / second"
+    },
+    "delta_v": {
+      "value": 17.144395914070483,
+      "unit": "kilometer / second"
+    },
+    "sail_circular_spiral_time": {
+      "value": 264.0412229394564,
+      "unit": "day"
+    },
+    "hohmann_coast": {
+      "value": 105.48340882134768,
+      "unit": "day"
+    },
+    "sail_tangential_acceleration": {
+      "value": 0.00028755629828378283,
+      "unit": "meter / second ** 2"
+    },
+    "sail_impulse_time_proxy": {
+      "value": 690.0579449971848,
+      "unit": "day"
+    },
+    "sep_mass_ratio": 1.790951929186226,
+    "sep_propellant_for_seed": {
+      "value": 79095.19291862259,
+      "unit": "kilogram"
+    }
+  },
+  "mercury_to_swarm": {
+    "departure": {
+      "value": 0.3907617069278058,
+      "unit": "kilometer / second"
+    },
+    "arrival": {
+      "value": 0.38757174871446753,
+      "unit": "kilometer / second"
+    },
+    "delta_v": {
+      "value": 0.7783334556422734,
+      "unit": "kilometer / second"
+    },
+    "sail_circular_spiral_time": {
+      "value": 4.22262134649827,
+      "unit": "day"
+    },
+    "hohmann_coast": {
+      "value": 45.088589658735295,
+      "unit": "day"
+    },
+    "sail_tangential_acceleration": {
+      "value": 0.0017972268642736432,
+      "unit": "meter / second ** 2"
+    },
+    "sail_impulse_time_proxy": {
+      "value": 5.0124384678472635,
+      "unit": "day"
+    },
+    "initial_circular_srp_speed_deficit": {
+      "value": 6.205647829507698,
+      "unit": "kilometer / second"
+    }
+  },
+  "asteroid_first_campaign": {
+    "value": 100000000.0,
+    "unit": "kilogram"
+  },
+  "asteroid_total_with_station_allocation": {
+    "value": 8.140501666167562e+19,
+    "unit": "kilogram"
+  },
+  "asteroid_fraction_of_main_belt": {
+    "value": 0.03407493372192366,
+    "unit": "dimensionless"
+  }
+}

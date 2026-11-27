@@ -1,0 +1,35 @@
+{
+  "pallet_kg": 102.52702355629285,
+  "pallet_local_each_kg": 85.39130700000001,
+  "ledger_itemized_kg": 442.6080942251714,
+  "ledger_unresolved_kg": 8343557.391905775,
+  "cassette_modeled_dry_kg": 224.85616841697552,
+  "cassette_bulk_local_kg": 220.62538401285073,
+  "imported_fluid_kg": 75.1854,
+  "remaining_panel_allocation_kg": 99.95843158302448,
+  "incremental_imported_dry_support_per_four_visits_kg": 833.1016997943736,
+  "old_import_t_per_four_visits": 2.162519533810789,
+  "new_import_t_per_four_visits": 2.9956212336051626,
+  "constrained_cases": [
+    {
+      "other_panel_mass_earth_fraction": 0,
+      "earth_kg_each": 79.41618440412479,
+      "first_site_reclassified_local_to_import_t": 31.532947523299836,
+      "extra_renewal_t_yr": 1.5766473761649917,
+      "remaining_earth_product_t_yr": 38.07201012231116,
+      "whole_four_visit_sets": 12,
+      "expected_new_pairs_yr": 10.943999999999999,
+      "annual_gross_t": 148.4540729181147
+    },
+    {
+      "other_panel_mass_earth_fraction": 1,
+      "earth_kg_each": 179.37461598714927,
+      "first_site_reclassified_local_to_import_t": 111.4996927897194,
+      "extra_renewal_t_yr": 5.574984639485971,
+      "remaining_earth_product_t_yr": 34.073672858990186,
+      "whole_four_visit_sets": 11,
+      "expected_new_pairs_yr": 10.032,
+      "annual_gross_t": 136.08290017493846
+    }
+  ]
+}

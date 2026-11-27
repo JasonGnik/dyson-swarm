@@ -1,0 +1,1 @@
+Wrote [part2.md](/workspace/dyson-swarm/part2.md), a five-bullet brief for Jason. It connects agent protocols, learned communication, and SETI message design, then proposes a solo Python project that scores whether a fresh LLM can decode a self-describing message. I opened every cited source and changed only `part2.md`.

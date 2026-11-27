@@ -1,0 +1,3 @@
+# Statite logistics
+
+The cap requires 1.00610 × 10²⁰ kg of finished material. Each 1 km square segment carries 2,271–2,667 kg according to its ring, averaging 2,468 kg. The shade adds 3.3686 × 10¹¹ kg. At the assumed 10% recovery, the first cap requires 1.00610 × 10²¹ kg of ore. The ledger retains the lunar and Mercury mass-driver sensitivities and an ideal circular Mercury-to-cap-radius transfer. The seed-launch allowance, polar insertion, deployment, placement energy and transition from parking orbit to statite hover remain **UNVERIFIED**. [Logistics ledger](../calcs/out/05_logistics.json) · [Graded loading and shade](../calcs/out/01_mirrors.json)

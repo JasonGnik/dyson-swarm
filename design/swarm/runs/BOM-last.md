@@ -1,0 +1,12 @@
+Completed the [round-two bill of materials](/workspace/dyson-swarm/design/swarm/bom/BOM.md), with [CSV part schedules](/workspace/dyson-swarm/design/swarm/bom/out/bom.csv), [JSON totals and source records](/workspace/dyson-swarm/design/swarm/bom/out/bom.json), and the [reproducible builder](/workspace/dyson-swarm/design/swarm/bom/calcs/bom.py).
+
+All six designers posted completion markers. Two builds produced byte-identical deliverables, and independent checks reconciled **4,952 part extensions across 79 scenarios**. The live lunar interface had advanced to round three, so the final build used the archived round-two file, verified byte-for-byte against the collector team’s peer copy.
+
+- **Industrial generator:** 902.35 kg wet at 0.65 AU. It intercepts 1.846 MW of sunlight and produces 179.9 kW gross electrical power. The factory bill assigns 305.30 kg to Mercury and 597.05 kg to Earth.
+- **Four capture milestones:** At \(10^{-6}, 10^{-3}, 10^{-2}\) and \(0.1\,L_\odot\), the minimum installed generator masses are **1.87 × 10¹⁷, 10²⁰, 10²¹ and 10²² kg**, respectively. These are clear-light lower bounds.
+- **Smallest milestone:** 207.36 trillion generators require 1.51 × 10¹⁸ kg of treated Mercury ore, **6.98 times** the assumed shallow inventory. Their xenon fill alone requires about **3,629 times** Earth’s estimated atmospheric xenon inventory. [NASA xenon study](https://ntrs.nasa.gov/api/citations/20150023080/downloads/20150023080.pdf)
+- **Earth pilot and power network:** The III–V pilot weighs 899.21 kg alone and 1,995.57 kg with its wired compute host. Commissioned wireless links and firm external engine power are both zero.
+- **Moon base:** The 28 t landing budget contains 26.377 t of itemized hardware and 1.623 t of margin. The bill tracks upkeep and locally produced parts for each operating year.
+- **Mercury factory:** The 100 t seed shipment includes its 10 t startup rack. The conditional grown site contains 400 t of productive machinery plus that rack. Qualified orbital exports remain zero.
+- **Logistics:** The dated campaign schedules 521 launches and four independent 10 t Mercury workcells. Those deliveries do not commission the 100 t replicating factory.
+- **Open procurement data:** One industrial generator has 106.09 kg of incompletely specified elemental composition. Priced production energy totals about 300,020 MJ per unit, with supplier energy for its 35 kg xenon fill still unknown.

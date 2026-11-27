@@ -1,0 +1,8 @@
+component,count_per_block,dimensions_m,material,each_kg,district_count,district_kg,district_earth_kg
+shielded cooling panel,400,10 x 10 x 0.12,"Al channels, ceramic face, fluid and manifold",400,2400,960000,95999.99999999999
+pump and shade station,80,6 x 4 x 3; folding shade,"Al baffle, ceramic feet, imported pumps",1000,480,480000,144000.00000000003
+bus isolation and power equipment,4,3 x 2 x 2,"Al conductors, ceramic bushings, purchased switches",1000,24,24000,8880.0
+covered receiving and inspection bay,2,24 x 12 x 6,"Al frame, ceramic supports, glass isolation",6000,12,72000,5039.999999999996
+cargo handling and metrology cart,4,5 x 3 x 2,"Al frame, Fe rails, purchased drive and instruments",2000,24,48000,11040.0
+return-goods and critical spares store,2,12 x 8 x 5,"Al racks, oxide footing, purchased seals",3000,12,36000,3959.9999999999995
+utility trenches and powered connectors,4,50 x 1 x 1,"Al conductors, ceramic ducts, purchased control boxes",1500,24,36000,6120.000000000002

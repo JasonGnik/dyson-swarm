@@ -1,0 +1,3716 @@
+{
+  "status": "engineering feasibility screen; net loads and simultaneous contact are scenarios; baseline firm external delivery zero",
+  "provenance": {
+    "architecture/out/architecture.json": {
+      "sha256": "2e9902396c4a506eef24ebcdc7dca82a6a9c37bb3c668cda3b0c97752408ce09",
+      "revision": "2 integrated"
+    },
+    "architecture/out/engine_interface.json": {
+      "sha256": "4be541d40b7e27687352e68ee12a4ebec35d96259b5b88809310f8596a77f3a8",
+      "revision": "2 integrated"
+    },
+    "architecture/out/photon_transport.json": {
+      "sha256": "2303212f66a221206aabf72b3d62e6b6847f5e62981406403d112ba2ce1ab8c5",
+      "revision": "see source"
+    },
+    "architecture/out/service_host.json": {
+      "sha256": "ef883b9dc7560ad70b5931c99a1d5d9e437fc075f948434d2ed4aeed0e907e5a",
+      "revision": "conditional local 10 kW service block; load electronics are a customer allowance"
+    },
+    "architecture/out/traffic.json": {
+      "sha256": "659876bfaaedbb2cd13834fdacfa447b02f3171e10caf08dbe16d1b405b36450",
+      "revision": "see source"
+    },
+    "collector/out/element.json": {
+      "sha256": "98718d49fea409486f62f6c46424bed259671707a0f5863b0f5ecccf40344be0",
+      "revision": "COL v5. Sizing assumptions, unqualified; continuous sun-normal EOL with EP allocation, unshaded, ordinary solar luminosity."
+    },
+    "moon/out/moon.json": {
+      "sha256": "72781c6185c2053121ad75cff03eecfd73b0c71abe8183f472c569d7cf8a0a63",
+      "revision": "2.0 \u2014 sized seed, conditional scenario"
+    },
+    "mercury/out/mercury.json": {
+      "sha256": "16ebe225a629a3d2fa3cc45463637c8e07a32d7d575320f1c89702214c53cdf8",
+      "revision": "Conditional engineering study; no qualified Mercury freight or self-copy service"
+    }
+  },
+  "collector": {
+    "radius_AU": 0.94,
+    "installed_heads": 50,
+    "host_terminal_DC_for_sizing_W": 1425121.2842449166,
+    "reported_P_electric_W": 1599947.8020273752,
+    "reported_P_beamed_W": 498792.4494857208,
+    "reported_tx_DC_W": 1425121.2842449166,
+    "reconciled_beam_W": 498792.4494857208,
+    "intercepted_solar_W": 15404781.183890628
+  },
+  "modes": {
+    "rows": [
+      {
+        "mode": "S",
+        "wavelength_m": 0.12236426857142857,
+        "dc_to_launched": 0.7,
+        "aperture_intercept_to_dc": 0.72,
+        "conditioned_dc_over_tx_dc": 0.4112639999999999,
+        "path_rms_for_90pct_coherent_gain_m": 0.006321406140258689,
+        "equivalent_delay_s": 2.1085941195554322e-11,
+        "aperture_product": [
+          {
+            "distance_AU": 0.01,
+            "ideal_m2": 549201968.2809663,
+            "guarded_m2": 975730898.3482721
+          },
+          {
+            "distance_AU": 0.05,
+            "ideal_m2": 2746009841.4048314,
+            "guarded_m2": 4878654491.741361
+          },
+          {
+            "distance_AU": 0.1,
+            "ideal_m2": 5492019682.809663,
+            "guarded_m2": 9757308983.482721
+          },
+          {
+            "distance_AU": 0.3,
+            "ideal_m2": 16476059048.428988,
+            "guarded_m2": 29271926950.448162
+          },
+          {
+            "distance_AU": 0.6,
+            "ideal_m2": 32952118096.857975,
+            "guarded_m2": 58543853900.896324
+          },
+          {
+            "distance_AU": 1.0,
+            "ideal_m2": 54920196828.09663,
+            "guarded_m2": 97573089834.82721
+          },
+          {
+            "distance_AU": 1.5,
+            "ideal_m2": 82380295242.14493,
+            "guarded_m2": 146359634752.2408
+          }
+        ]
+      },
+      {
+        "mode": "C",
+        "wavelength_m": 0.05168835482758621,
+        "dc_to_launched": 0.55,
+        "aperture_intercept_to_dc": 0.65,
+        "conditioned_dc_over_tx_dc": 0.29172,
+        "path_rms_for_90pct_coherent_gain_m": 0.0026702491454541014,
+        "equivalent_delay_s": 8.90699240157036e-12,
+        "aperture_product": [
+          {
+            "distance_AU": 0.01,
+            "ideal_m2": 231990486.60144264,
+            "guarded_m2": 412162189.81952876
+          },
+          {
+            "distance_AU": 0.05,
+            "ideal_m2": 1159952433.007213,
+            "guarded_m2": 2060810949.0976439
+          },
+          {
+            "distance_AU": 0.1,
+            "ideal_m2": 2319904866.014426,
+            "guarded_m2": 4121621898.1952877
+          },
+          {
+            "distance_AU": 0.3,
+            "ideal_m2": 6959714598.04328,
+            "guarded_m2": 12364865694.585863
+          },
+          {
+            "distance_AU": 0.6,
+            "ideal_m2": 13919429196.08656,
+            "guarded_m2": 24729731389.171726
+          },
+          {
+            "distance_AU": 1.0,
+            "ideal_m2": 23199048660.144264,
+            "guarded_m2": 41216218981.95287
+          },
+          {
+            "distance_AU": 1.5,
+            "ideal_m2": 34798572990.2164,
+            "guarded_m2": 61824328472.92931
+          }
+        ]
+      },
+      {
+        "mode": "Ka",
+        "wavelength_m": 0.0085654988,
+        "dc_to_launched": 0.42,
+        "aperture_intercept_to_dc": 0.5,
+        "conditioned_dc_over_tx_dc": 0.17135999999999998,
+        "path_rms_for_90pct_coherent_gain_m": 0.00044249842981810823,
+        "equivalent_delay_s": 1.4760158836888025e-12,
+        "aperture_product": [
+          {
+            "distance_AU": 0.01,
+            "ideal_m2": 38444137.77966764,
+            "guarded_m2": 68301162.88437904
+          },
+          {
+            "distance_AU": 0.05,
+            "ideal_m2": 192220688.8983382,
+            "guarded_m2": 341505814.4218952
+          },
+          {
+            "distance_AU": 0.1,
+            "ideal_m2": 384441377.7966764,
+            "guarded_m2": 683011628.8437904
+          },
+          {
+            "distance_AU": 0.3,
+            "ideal_m2": 1153324133.3900292,
+            "guarded_m2": 2049034886.5313714
+          },
+          {
+            "distance_AU": 0.6,
+            "ideal_m2": 2306648266.7800584,
+            "guarded_m2": 4098069773.0627427
+          },
+          {
+            "distance_AU": 1.0,
+            "ideal_m2": 3844413777.966764,
+            "guarded_m2": 6830116288.437904
+          },
+          {
+            "distance_AU": 1.5,
+            "ideal_m2": 5766620666.950146,
+            "guarded_m2": 10245174432.656857
+          }
+        ]
+      },
+      {
+        "mode": "W",
+        "wavelength_m": 0.0031892814680851062,
+        "dc_to_launched": 0.3,
+        "aperture_intercept_to_dc": 0.4,
+        "conditioned_dc_over_tx_dc": 0.09792000000000001,
+        "path_rms_for_90pct_coherent_gain_m": 0.0001647600536556786,
+        "equivalent_delay_s": 5.495803822245542e-13,
+        "aperture_product": [
+          {
+            "distance_AU": 0.01,
+            "ideal_m2": 14314306.620089013,
+            "guarded_m2": 25431284.052694324
+          },
+          {
+            "distance_AU": 0.05,
+            "ideal_m2": 71571533.10044506,
+            "guarded_m2": 127156420.26347162
+          },
+          {
+            "distance_AU": 0.1,
+            "ideal_m2": 143143066.20089012,
+            "guarded_m2": 254312840.52694324
+          },
+          {
+            "distance_AU": 0.3,
+            "ideal_m2": 429429198.60267043,
+            "guarded_m2": 762938521.5808297
+          },
+          {
+            "distance_AU": 0.6,
+            "ideal_m2": 858858397.2053409,
+            "guarded_m2": 1525877043.1616595
+          },
+          {
+            "distance_AU": 1.0,
+            "ideal_m2": 1431430662.0089014,
+            "guarded_m2": 2543128405.2694325
+          },
+          {
+            "distance_AU": 1.5,
+            "ideal_m2": 2147145993.0133522,
+            "guarded_m2": 3814692607.9041486
+          }
+        ]
+      },
+      {
+        "mode": "IR_comparison",
+        "wavelength_m": 1e-06,
+        "dc_to_launched": 0.35,
+        "aperture_intercept_to_dc": 0.35,
+        "conditioned_dc_over_tx_dc": 0.09996,
+        "path_rms_for_90pct_coherent_gain_m": 5.166055592910809e-08,
+        "equivalent_delay_s": 1.723210659592647e-16,
+        "aperture_product": [
+          {
+            "distance_AU": 0.01,
+            "ideal_m2": 4488.254411951775,
+            "guarded_m2": 7973.9854594783255
+          },
+          {
+            "distance_AU": 0.05,
+            "ideal_m2": 22441.272059758874,
+            "guarded_m2": 39869.92729739163
+          },
+          {
+            "distance_AU": 0.1,
+            "ideal_m2": 44882.54411951775,
+            "guarded_m2": 79739.85459478326
+          },
+          {
+            "distance_AU": 0.3,
+            "ideal_m2": 134647.63235855324,
+            "guarded_m2": 239219.56378434977
+          },
+          {
+            "distance_AU": 0.6,
+            "ideal_m2": 269295.2647171065,
+            "guarded_m2": 478439.12756869954
+          },
+          {
+            "distance_AU": 1.0,
+            "ideal_m2": 448825.4411951775,
+            "guarded_m2": 797398.5459478326
+          },
+          {
+            "distance_AU": 1.5,
+            "ideal_m2": 673238.1617927662,
+            "guarded_m2": 1196097.8189217488
+          }
+        ]
+      },
+      {
+        "mode": "green",
+        "wavelength_m": 5e-07,
+        "dc_to_launched": 0.22,
+        "aperture_intercept_to_dc": 0.3,
+        "conditioned_dc_over_tx_dc": 0.053855999999999994,
+        "path_rms_for_90pct_coherent_gain_m": 2.5830277964554046e-08,
+        "equivalent_delay_s": 8.616053297963235e-17,
+        "aperture_product": [
+          {
+            "distance_AU": 0.01,
+            "ideal_m2": 2244.1272059758876,
+            "guarded_m2": 3986.9927297391628
+          },
+          {
+            "distance_AU": 0.05,
+            "ideal_m2": 11220.636029879437,
+            "guarded_m2": 19934.963648695815
+          },
+          {
+            "distance_AU": 0.1,
+            "ideal_m2": 22441.272059758874,
+            "guarded_m2": 39869.92729739163
+          },
+          {
+            "distance_AU": 0.3,
+            "ideal_m2": 67323.81617927662,
+            "guarded_m2": 119609.78189217488
+          },
+          {
+            "distance_AU": 0.6,
+            "ideal_m2": 134647.63235855324,
+            "guarded_m2": 239219.56378434977
+          },
+          {
+            "distance_AU": 1.0,
+            "ideal_m2": 224412.72059758875,
+            "guarded_m2": 398699.2729739163
+          },
+          {
+            "distance_AU": 1.5,
+            "ideal_m2": 336619.0808963831,
+            "guarded_m2": 598048.9094608744
+          }
+        ]
+      },
+      {
+        "mode": "IR_selected",
+        "wavelength_m": 1.064e-06,
+        "dc_to_launched": 0.35,
+        "aperture_intercept_to_dc": 0.35,
+        "conditioned_dc_over_tx_dc": 0.09996,
+        "path_rms_for_90pct_coherent_gain_m": 5.4966831508571017e-08,
+        "equivalent_delay_s": 1.8334961418065766e-16,
+        "aperture_product": [
+          {
+            "distance_AU": 0.01,
+            "ideal_m2": 4775.5026943166895,
+            "guarded_m2": 8484.32052888494
+          },
+          {
+            "distance_AU": 0.05,
+            "ideal_m2": 23877.513471583447,
+            "guarded_m2": 42421.602644424696
+          },
+          {
+            "distance_AU": 0.1,
+            "ideal_m2": 47755.02694316689,
+            "guarded_m2": 84843.20528884939
+          },
+          {
+            "distance_AU": 0.3,
+            "ideal_m2": 143265.0808295007,
+            "guarded_m2": 254529.6158665482
+          },
+          {
+            "distance_AU": 0.6,
+            "ideal_m2": 286530.1616590014,
+            "guarded_m2": 509059.2317330964
+          },
+          {
+            "distance_AU": 1.0,
+            "ideal_m2": 477550.2694316689,
+            "guarded_m2": 848432.052888494
+          },
+          {
+            "distance_AU": 1.5,
+            "ideal_m2": 716325.4041475034,
+            "guarded_m2": 1272648.079332741
+          }
+        ]
+      }
+    ],
+    "ideal_product_over_lambda_L": 3.000212764359737,
+    "guarded_product_over_lambda_L": 5.330280051558465,
+    "ideal_tau": 2.356361594929719,
+    "guarded_tau": 4.186392162888074,
+    "first_null_capture": 0.8377848691733143,
+    "offset_quadrature_capture": 0.8597688192569091,
+    "guaranteed_capture": 0.8499999999999999,
+    "bounded_disk_offset_fraction": 0.1,
+    "one_axis_jitter_over_max_offset_at_99_7pct": 0.2933789627966548
+  },
+  "receivers_per_1MW_net": {
+    "optical_space": {
+      "type": "optical_space",
+      "required_output_W": 1000000.0,
+      "incident_W": 4191946.51007068,
+      "housekeeping_W": 13992.050000000001,
+      "conversion_heat_including_housekeeping_W": 3191946.51007068,
+      "mean_flux_W_m2": 14.979743890533125,
+      "mean_conversion_efficiency": 0.2519692739906146,
+      "model_effective_emissivity_view": 0.112,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 4485198.039735358,
+      "envelope_peak_W_m2": 299.5948778106625,
+      "projected_square_side_m": 529,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 279841,
+      "face_area_m2": 279841,
+      "back_radiator_area_m2": 279841,
+      "environment_heat_W": 1399205,
+      "equilibrium_mean_skin_K": 229.84128751115963,
+      "equilibrium_hot_skin_K": 270.0,
+      "limit_skin_K": 320,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 300,
+      "unit_tile_mass_kg": 5.5680000000000005,
+      "installed_tile_mass_kg": 1558154.688,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "PV submodule",
+          "material": "InGaAs on thinned carrier silica cover and contacts",
+          "dimensions_m": "0.25 x 0.25 x 0.0015",
+          "count": 16,
+          "unit_kg": 0.14,
+          "total_kg": 2.24
+        },
+        {
+          "name": "spreader bond pad",
+          "material": "graphite and adhesive",
+          "dimensions_m": "0.25 x 0.25 x 0.0005",
+          "count": 16,
+          "unit_kg": 0.05,
+          "total_kg": 0.8
+        },
+        {
+          "name": "passive emissivity louver cassette",
+          "material": "Al blades and bimetal hinges",
+          "dimensions_m": "1 x 1 x 0.025",
+          "count": 1,
+          "unit_kg": 0.65,
+          "total_kg": 0.65
+        },
+        {
+          "name": "deployable hinge and strut",
+          "material": "Ti and CFRP",
+          "dimensions_m": "1 x 0.025 OD hollow",
+          "count": 2,
+          "unit_kg": 0.12,
+          "total_kg": 0.24
+        }
+      ]
+    },
+    "rf_space": {
+      "type": "rf_space",
+      "required_output_W": 1000000.0,
+      "incident_W": 1454444.5496078413,
+      "housekeeping_W": 4867.2,
+      "conversion_heat_including_housekeeping_W": 454444.5496078413,
+      "mean_flux_W_m2": 14.94128605366372,
+      "mean_conversion_efficiency": 0.7196813841743888,
+      "model_effective_emissivity_view": 0.112,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 2216086.0697664428,
+      "envelope_peak_W_m2": 298.8257210732744,
+      "projected_square_side_m": 312,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 97344,
+      "face_area_m2": 97344,
+      "back_radiator_area_m2": 97344,
+      "environment_heat_W": 486720,
+      "equilibrium_mean_skin_K": 203.93698140587523,
+      "equilibrium_hot_skin_K": 270.0,
+      "limit_skin_K": 320,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 300,
+      "unit_tile_mass_kg": 3.488,
+      "installed_tile_mass_kg": 339535.872,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "patterned receive and rectifier card",
+          "material": "Cu on polyimide with Schottky dice",
+          "dimensions_m": "0.25 x 0.25 x 0.0006",
+          "count": 16,
+          "unit_kg": 0.04,
+          "total_kg": 0.64
+        },
+        {
+          "name": "card spacer and rear screen",
+          "material": "honeycomb and Al mesh",
+          "dimensions_m": "0.5 x 0.5 x 0.025",
+          "count": 4,
+          "unit_kg": 0.08,
+          "total_kg": 0.32
+        },
+        {
+          "name": "passive emissivity louver cassette",
+          "material": "Al blades and bimetal hinges",
+          "dimensions_m": "1 x 1 x 0.025",
+          "count": 1,
+          "unit_kg": 0.65,
+          "total_kg": 0.65
+        },
+        {
+          "name": "deployable hinge and strut",
+          "material": "Ti and CFRP",
+          "dimensions_m": "1 x 0.025 OD hollow",
+          "count": 2,
+          "unit_kg": 0.12,
+          "total_kg": 0.24
+        }
+      ]
+    },
+    "rf_mercury": {
+      "type": "rf_mercury",
+      "required_output_W": 1000000.0,
+      "incident_W": 1472890.6694032429,
+      "housekeeping_W": 5478.05,
+      "conversion_heat_including_housekeeping_W": 472890.6694032429,
+      "mean_flux_W_m2": 13.443567231069842,
+      "mean_conversion_efficiency": 0.7111002809016057,
+      "model_effective_emissivity_view": 0.68,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 0.0,
+      "envelope_peak_W_m2": 268.8713446213968,
+      "projected_square_side_m": 331,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 109561,
+      "face_area_m2": 109561,
+      "back_radiator_area_m2": 109561,
+      "environment_heat_W": 3286830,
+      "equilibrium_mean_skin_K": 263.1630673819506,
+      "equilibrium_hot_skin_K": 288.1958878848111,
+      "limit_skin_K": 340,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 270,
+      "unit_tile_mass_kg": 14.848,
+      "installed_tile_mass_kg": 1626761.7280000001,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "patterned receive and rectifier card",
+          "material": "Cu on polyimide with Schottky dice",
+          "dimensions_m": "0.25 x 0.25 x 0.0006",
+          "count": 16,
+          "unit_kg": 0.04,
+          "total_kg": 0.64
+        },
+        {
+          "name": "card spacer and rear screen",
+          "material": "honeycomb and Al mesh",
+          "dimensions_m": "0.5 x 0.5 x 0.025",
+          "count": 4,
+          "unit_kg": 0.08,
+          "total_kg": 0.32
+        },
+        {
+          "name": "pedestal",
+          "material": "alumina and Ti",
+          "dimensions_m": "0.8 x 0.04 OD",
+          "count": 2,
+          "unit_kg": 0.7,
+          "total_kg": 1.4
+        },
+        {
+          "name": "ground IR skirt",
+          "material": "Al coated glass fabric",
+          "dimensions_m": "1 x 1 x 0.001",
+          "count": 1,
+          "unit_kg": 0.45,
+          "total_kg": 0.45
+        },
+        {
+          "name": "anchoring shoe",
+          "material": "sintered regolith",
+          "dimensions_m": "0.20 x 0.20 x 0.08",
+          "count": 2,
+          "unit_kg": 5.2,
+          "total_kg": 10.4
+        }
+      ]
+    },
+    "rf_moon": {
+      "type": "rf_moon",
+      "required_output_W": 1000000.0,
+      "incident_W": 1454444.5496078413,
+      "housekeeping_W": 4867.2,
+      "conversion_heat_including_housekeeping_W": 454444.5496078413,
+      "mean_flux_W_m2": 14.94128605366372,
+      "mean_conversion_efficiency": 0.7196813841743888,
+      "model_effective_emissivity_view": 0.68,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 0.0,
+      "envelope_peak_W_m2": 298.8257210732744,
+      "projected_square_side_m": 312,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 97344,
+      "face_area_m2": 97344,
+      "back_radiator_area_m2": 97344,
+      "environment_heat_W": 973440,
+      "equilibrium_mean_skin_K": 210.95475638669788,
+      "equilibrium_hot_skin_K": 255.4201911422048,
+      "limit_skin_K": 330,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 300,
+      "unit_tile_mass_kg": 13.898,
+      "installed_tile_mass_kg": 1352886.912,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "patterned receive and rectifier card",
+          "material": "Cu on polyimide with Schottky dice",
+          "dimensions_m": "0.25 x 0.25 x 0.0006",
+          "count": 16,
+          "unit_kg": 0.04,
+          "total_kg": 0.64
+        },
+        {
+          "name": "card spacer and rear screen",
+          "material": "honeycomb and Al mesh",
+          "dimensions_m": "0.5 x 0.5 x 0.025",
+          "count": 4,
+          "unit_kg": 0.08,
+          "total_kg": 0.32
+        },
+        {
+          "name": "anchored leg",
+          "material": "Al with alloy foot",
+          "dimensions_m": "0.8 x 0.04 OD",
+          "count": 2,
+          "unit_kg": 0.45,
+          "total_kg": 0.9
+        },
+        {
+          "name": "anchor block",
+          "material": "sintered regolith",
+          "dimensions_m": "0.20 x 0.20 x 0.08",
+          "count": 2,
+          "unit_kg": 5.2,
+          "total_kg": 10.4
+        }
+      ]
+    },
+    "rf_earth": {
+      "type": "rf_earth",
+      "required_output_W": 1000000.0,
+      "incident_W": 3781172.916666667,
+      "housekeeping_W": 88977.8,
+      "conversion_heat_including_housekeeping_W": 2781172.916666667,
+      "mean_flux_W_m2": 0.08499137799915635,
+      "mean_conversion_efficiency": 0.3,
+      "model_effective_emissivity_view": 0.65,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 0.0,
+      "envelope_peak_W_m2": 1.699827559983127,
+      "projected_square_side_m": 6670,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 44488900,
+      "face_area_m2": 44488900,
+      "back_radiator_area_m2": 44488900,
+      "environment_heat_W": 222444500,
+      "equilibrium_mean_skin_K": 306.2031304957397,
+      "equilibrium_hot_skin_K": 306.4744102611058,
+      "limit_skin_K": 325,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 1.7,
+      "unit_tile_mass_kg": 35.398,
+      "installed_tile_mass_kg": 1574818082.2,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "patterned receive and rectifier card",
+          "material": "Cu on polyimide with Schottky dice",
+          "dimensions_m": "0.25 x 0.25 x 0.0006",
+          "count": 16,
+          "unit_kg": 0.04,
+          "total_kg": 0.64
+        },
+        {
+          "name": "card spacer and rear screen",
+          "material": "honeycomb and Al mesh",
+          "dimensions_m": "0.5 x 0.5 x 0.025",
+          "count": 4,
+          "unit_kg": 0.08,
+          "total_kg": 0.32
+        },
+        {
+          "name": "rack and ground bond",
+          "material": "galvanized steel",
+          "dimensions_m": "1 x 0.05 x 0.04 channel",
+          "count": 2,
+          "unit_kg": 1.15,
+          "total_kg": 2.3
+        },
+        {
+          "name": "ballast foot",
+          "material": "concrete",
+          "dimensions_m": "0.25 x 0.25 x 0.10",
+          "count": 2,
+          "unit_kg": 14.5,
+          "total_kg": 29.0
+        },
+        {
+          "name": "weather cover",
+          "material": "dielectric composite",
+          "dimensions_m": "1 x 1 x 0.001",
+          "count": 1,
+          "unit_kg": 1.5,
+          "total_kg": 1.5
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "destination": "compute",
+      "geometry": {
+        "range_min_AU": 0.0001,
+        "range_max_AU": 0.0001,
+        "design_range_AU": 0.0001,
+        "solar_mask_visible_fraction": 1.0,
+        "one_way_light_time_s": 0.049900478383615644
+      },
+      "requested_net_load_W": 1000000.0,
+      "service_basis": "during favorable simultaneous contact; conditional",
+      "committed_firm_W": 0,
+      "number_of_hops": 1,
+      "source_DC_W": 14090576.504439263,
+      "source_launched_W": 4931701.776553742,
+      "simultaneous_independent_optical_links": 495,
+      "active_collector_equivalents_rounded": 10,
+      "equivalent_host_basis_dc_W": 1425121.2842449166,
+      "operating_DC_per_head_W": 28502.42568489833,
+      "optical_receiver": {
+        "type": "optical_space",
+        "required_output_W": 1000000.0,
+        "incident_W": 4191946.51007068,
+        "housekeeping_W": 13992.050000000001,
+        "conversion_heat_including_housekeeping_W": 3191946.51007068,
+        "mean_flux_W_m2": 14.979743890533125,
+        "mean_conversion_efficiency": 0.2519692739906146,
+        "model_effective_emissivity_view": 0.112,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 4485198.039735358,
+        "envelope_peak_W_m2": 299.5948778106625,
+        "projected_square_side_m": 529,
+        "minimum_diffraction_disk_diameter_m": 16.96864105776988,
+        "tile_count": 279841,
+        "face_area_m2": 279841,
+        "back_radiator_area_m2": 279841,
+        "environment_heat_W": 1399205,
+        "equilibrium_mean_skin_K": 229.84128751115963,
+        "equilibrium_hot_skin_K": 270.0,
+        "limit_skin_K": 320,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 300,
+        "unit_tile_mass_kg": 5.5680000000000005,
+        "installed_tile_mass_kg": 1558154.688,
+        "area_limited_by": "flux",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "PV submodule",
+            "material": "InGaAs on thinned carrier silica cover and contacts",
+            "dimensions_m": "0.25 x 0.25 x 0.0015",
+            "count": 16,
+            "unit_kg": 0.14,
+            "total_kg": 2.24
+          },
+          {
+            "name": "spreader bond pad",
+            "material": "graphite and adhesive",
+            "dimensions_m": "0.25 x 0.25 x 0.0005",
+            "count": 16,
+            "unit_kg": 0.05,
+            "total_kg": 0.8
+          },
+          {
+            "name": "passive emissivity louver cassette",
+            "material": "Al blades and bimetal hinges",
+            "dimensions_m": "1 x 1 x 0.025",
+            "count": 1,
+            "unit_kg": 0.65,
+            "total_kg": 0.65
+          },
+          {
+            "name": "deployable hinge and strut",
+            "material": "Ti and CFRP",
+            "dimensions_m": "1 x 0.025 OD hollow",
+            "count": 2,
+            "unit_kg": 0.12,
+            "total_kg": 0.24
+          }
+        ]
+      },
+      "useful_DC_over_source_DC": 0.07096941702030063,
+      "losses": {
+        "source_heat_W": 9158874.727885522,
+        "optical_spill_W": 739755.2664830615,
+        "optical_rx_heat_W": 3191946.51007068,
+        "rf_conversion_heat_W": 0.0,
+        "rf_path_absorbed_or_scattered_W": 0.0,
+        "rf_spill_W": 0.0,
+        "final_rectenna_heat_W": 0.0
+      },
+      "energy_residual_W": -1.862645149230957e-09,
+      "effective_storage_1h_outage_J": 3600000000.0
+    },
+    {
+      "destination": "station_demo",
+      "geometry": {
+        "range_min_AU": 1.0215674231297707,
+        "range_max_AU": 1.0215674231297707,
+        "design_range_AU": 1.0215674231297707,
+        "solar_mask_visible_fraction": 1.0,
+        "one_way_light_time_s": 509.76703115293054
+      },
+      "requested_net_load_W": 1000000.0,
+      "service_basis": "during favorable simultaneous contact; conditional",
+      "committed_firm_W": 0,
+      "number_of_hops": 2,
+      "source_DC_W": 29052507404.927074,
+      "source_launched_W": 10168377591.724476,
+      "simultaneous_independent_optical_links": 1019300,
+      "active_collector_equivalents_rounded": 20386,
+      "equivalent_host_basis_dc_W": 1425121.2842449166,
+      "operating_DC_per_head_W": 28502.42568489833,
+      "optical_receiver": {
+        "type": "optical_space",
+        "required_output_W": 2632478.8228196222,
+        "incident_W": 8643120952.965805,
+        "housekeeping_W": 1502459120.45,
+        "conversion_heat_including_housekeeping_W": 8640488474.142986,
+        "mean_flux_W_m2": 0.2876324831512591,
+        "mean_conversion_efficiency": 0.18139324415037184,
+        "model_effective_emissivity_view": 0.112,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 815727338103.7417,
+        "envelope_peak_W_m2": 5.752649663025182,
+        "projected_square_side_m": 173347,
+        "minimum_diffraction_disk_diameter_m": 173346.10919400002,
+        "tile_count": 30049182409,
+        "face_area_m2": 30049182409,
+        "back_radiator_area_m2": 30049182409,
+        "environment_heat_W": 150245912045,
+        "equilibrium_mean_skin_K": 179.57742388189402,
+        "equilibrium_hot_skin_K": 204.5489752737209,
+        "limit_skin_K": 320,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 300,
+        "unit_tile_mass_kg": 5.5680000000000005,
+        "installed_tile_mass_kg": 167313847653.312,
+        "area_limited_by": "diffraction",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "PV submodule",
+            "material": "InGaAs on thinned carrier silica cover and contacts",
+            "dimensions_m": "0.25 x 0.25 x 0.0015",
+            "count": 16,
+            "unit_kg": 0.14,
+            "total_kg": 2.24
+          },
+          {
+            "name": "spreader bond pad",
+            "material": "graphite and adhesive",
+            "dimensions_m": "0.25 x 0.25 x 0.0005",
+            "count": 16,
+            "unit_kg": 0.05,
+            "total_kg": 0.8
+          },
+          {
+            "name": "passive emissivity louver cassette",
+            "material": "Al blades and bimetal hinges",
+            "dimensions_m": "1 x 1 x 0.025",
+            "count": 1,
+            "unit_kg": 0.65,
+            "total_kg": 0.65
+          },
+          {
+            "name": "deployable hinge and strut",
+            "material": "Ti and CFRP",
+            "dimensions_m": "1 x 0.025 OD hollow",
+            "count": 2,
+            "unit_kg": 0.12,
+            "total_kg": 0.24
+          }
+        ]
+      },
+      "final_hop_m": 1000,
+      "surface_or_station_receiver": {
+        "type": "rf_space",
+        "required_output_W": 1000000.0,
+        "incident_W": 1454444.5496078413,
+        "housekeeping_W": 4867.2,
+        "conversion_heat_including_housekeeping_W": 454444.5496078413,
+        "mean_flux_W_m2": 14.94128605366372,
+        "mean_conversion_efficiency": 0.7196813841743888,
+        "model_effective_emissivity_view": 0.112,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 2216086.0697664428,
+        "envelope_peak_W_m2": 298.8257210732744,
+        "projected_square_side_m": 312,
+        "minimum_diffraction_disk_diameter_m": 81.52947747372852,
+        "tile_count": 97344,
+        "face_area_m2": 97344,
+        "back_radiator_area_m2": 97344,
+        "environment_heat_W": 486720,
+        "equilibrium_mean_skin_K": 203.93698140587523,
+        "equilibrium_hot_skin_K": 270.0,
+        "limit_skin_K": 320,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 300,
+        "unit_tile_mass_kg": 3.488,
+        "installed_tile_mass_kg": 339535.872,
+        "area_limited_by": "flux",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "patterned receive and rectifier card",
+            "material": "Cu on polyimide with Schottky dice",
+            "dimensions_m": "0.25 x 0.25 x 0.0006",
+            "count": 16,
+            "unit_kg": 0.04,
+            "total_kg": 0.64
+          },
+          {
+            "name": "card spacer and rear screen",
+            "material": "honeycomb and Al mesh",
+            "dimensions_m": "0.5 x 0.5 x 0.025",
+            "count": 4,
+            "unit_kg": 0.08,
+            "total_kg": 0.32
+          },
+          {
+            "name": "passive emissivity louver cassette",
+            "material": "Al blades and bimetal hinges",
+            "dimensions_m": "1 x 1 x 0.025",
+            "count": 1,
+            "unit_kg": 0.65,
+            "total_kg": 0.65
+          },
+          {
+            "name": "deployable hinge and strut",
+            "material": "Ti and CFRP",
+            "dimensions_m": "1 x 0.025 OD hollow",
+            "count": 2,
+            "unit_kg": 0.12,
+            "total_kg": 0.24
+          }
+        ]
+      },
+      "gateway": {
+        "dc_input_W": 2632478.8228196222,
+        "launched_rf_W": 1711111.2348327546,
+        "RF_conversion_heat_W": 921367.5879868678,
+        "pack_count": 11,
+        "nameplate_dc_per_pack_W": 250000,
+        "pack_parts": [
+          {
+            "name": "sealed RF service enclosure",
+            "material": "electronics Al and Cu",
+            "dimensions_m": "1.2 x 0.9 x 0.7",
+            "count": 1,
+            "unit_kg": 160,
+            "total_kg": 160
+          },
+          {
+            "name": "isolation and controls",
+            "material": "SiC and Al",
+            "dimensions_m": "0.6 x 0.4 x 0.25",
+            "count": 2,
+            "unit_kg": 12,
+            "total_kg": 24
+          },
+          {
+            "name": "cold plate",
+            "material": "Al water",
+            "dimensions_m": "1.2 x 0.9 x 0.06",
+            "count": 1,
+            "unit_kg": 26,
+            "total_kg": 26
+          },
+          {
+            "name": "pump and accumulator",
+            "material": "steel and water",
+            "dimensions_m": "0.6 x 0.4 x 0.35",
+            "count": 2,
+            "unit_kg": 12,
+            "total_kg": 24
+          },
+          {
+            "name": "bus truss",
+            "material": "Al hollow",
+            "dimensions_m": "2.0 x 1.8 x 0.4 envelope",
+            "count": 1,
+            "unit_kg": 35,
+            "total_kg": 35
+          },
+          {
+            "name": "services and avionics",
+            "material": "electronics harness Ti fittings",
+            "dimensions_m": "0.8 x 0.6 x 0.3",
+            "count": 1,
+            "unit_kg": 35,
+            "total_kg": 35
+          },
+          {
+            "name": "radiator panel",
+            "material": "coated Al fluid panel",
+            "dimensions_m": "2 x 2 x 0.03",
+            "count": 31,
+            "unit_kg": 24,
+            "total_kg": 744
+          }
+        ],
+        "aperture_diameter_m": 8,
+        "aperture_panel_count_area_equivalent": 51,
+        "aperture_panel_material": "metal mesh and CFRP frame",
+        "aperture_panel_dimensions_m": "1 x 1 x 0.08",
+        "aperture_panel_unit_kg": 3.5,
+        "nominal_radiator_K": 320,
+        "radiator_planform_m2": 1364,
+        "installed_pack_and_rf_aperture_kg": 11706.5
+      },
+      "rf_atmosphere_W": 0.0,
+      "rf_spill_W": 256666.68522491324,
+      "geometric_horizon_upper_fraction_single_overhead_plane": null,
+      "useful_DC_over_source_DC": 3.4420436971660766e-05,
+      "losses": {
+        "source_heat_W": 18884129813.2026,
+        "optical_spill_W": 1525256638.7586708,
+        "optical_rx_heat_W": 8640488474.142986,
+        "rf_conversion_heat_W": 921367.5879868678,
+        "rf_path_absorbed_or_scattered_W": 0.0,
+        "rf_spill_W": 256666.68522491324,
+        "final_rectenna_heat_W": 454444.5496078413
+      },
+      "energy_residual_W": 0.0,
+      "effective_storage_1h_outage_J": 3600000000.0
+    },
+    {
+      "destination": "mercury",
+      "geometry": {
+        "range_min_AU": 0.552902,
+        "range_max_AU": 1.3270979999999999,
+        "design_range_AU": 1.326361461997713,
+        "solar_mask_visible_fraction": 0.9767361111111111,
+        "phase_samples": 14400,
+        "one_way_light_time_s": 661.8607146327772
+      },
+      "requested_net_load_W": 2016000.0,
+      "service_basis": "during favorable simultaneous contact; conditional",
+      "committed_firm_W": 0,
+      "number_of_hops": 2,
+      "source_DC_W": 49019040231.677895,
+      "source_launched_W": 17156664081.087263,
+      "simultaneous_independent_optical_links": 1719820,
+      "active_collector_equivalents_rounded": 34397,
+      "equivalent_host_basis_dc_W": 1425121.2842449166,
+      "operating_DC_per_head_W": 28502.42568489833,
+      "optical_receiver": {
+        "type": "optical_space",
+        "required_output_W": 6992309.966756128,
+        "incident_W": 14583164468.924173,
+        "housekeeping_W": 2532735217.8,
+        "conversion_heat_including_housekeeping_W": 14576172158.957417,
+        "mean_flux_W_m2": 0.2878935856862189,
+        "mean_conversion_efficiency": 0.18141120973625957,
+        "model_effective_emissivity_view": 0.112,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 1375082553577.0913,
+        "envelope_peak_W_m2": 5.757871713724379,
+        "projected_square_side_m": 225066,
+        "minimum_diffraction_disk_diameter_m": 225065.51561498077,
+        "tile_count": 50654704356,
+        "face_area_m2": 50654704356,
+        "back_radiator_area_m2": 50654704356,
+        "environment_heat_W": 253273521780,
+        "equilibrium_mean_skin_K": 179.57885590987823,
+        "equilibrium_hot_skin_K": 204.5683523509967,
+        "limit_skin_K": 320,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 300,
+        "unit_tile_mass_kg": 5.5680000000000005,
+        "installed_tile_mass_kg": 282045393854.208,
+        "area_limited_by": "diffraction",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "PV submodule",
+            "material": "InGaAs on thinned carrier silica cover and contacts",
+            "dimensions_m": "0.25 x 0.25 x 0.0015",
+            "count": 16,
+            "unit_kg": 0.14,
+            "total_kg": 2.24
+          },
+          {
+            "name": "spreader bond pad",
+            "material": "graphite and adhesive",
+            "dimensions_m": "0.25 x 0.25 x 0.0005",
+            "count": 16,
+            "unit_kg": 0.05,
+            "total_kg": 0.8
+          },
+          {
+            "name": "passive emissivity louver cassette",
+            "material": "Al blades and bimetal hinges",
+            "dimensions_m": "1 x 1 x 0.025",
+            "count": 1,
+            "unit_kg": 0.65,
+            "total_kg": 0.65
+          },
+          {
+            "name": "deployable hinge and strut",
+            "material": "Ti and CFRP",
+            "dimensions_m": "1 x 0.025 OD hollow",
+            "count": 2,
+            "unit_kg": 0.12,
+            "total_kg": 0.24
+          }
+        ]
+      },
+      "final_hop_m": 200000,
+      "surface_or_station_receiver": {
+        "type": "rf_mercury",
+        "required_output_W": 2016000.0,
+        "incident_W": 3863251.256632761,
+        "housekeeping_W": 85151.25,
+        "conversion_heat_including_housekeeping_W": 1847251.256632761,
+        "mean_flux_W_m2": 2.2684642072974626,
+        "mean_conversion_efficiency": 0.5665433266842932,
+        "model_effective_emissivity_view": 0.68,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 0.0,
+        "envelope_peak_W_m2": 45.36928414594925,
+        "projected_square_side_m": 1305,
+        "minimum_diffraction_disk_diameter_m": 1304.4716395796563,
+        "tile_count": 1703025,
+        "face_area_m2": 1703025,
+        "back_radiator_area_m2": 1703025,
+        "environment_heat_W": 51090750,
+        "equilibrium_mean_skin_K": 262.00583591025554,
+        "equilibrium_hot_skin_K": 268.8219965649794,
+        "limit_skin_K": 340,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 270,
+        "unit_tile_mass_kg": 14.848,
+        "installed_tile_mass_kg": 25286515.200000003,
+        "area_limited_by": "diffraction",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "patterned receive and rectifier card",
+            "material": "Cu on polyimide with Schottky dice",
+            "dimensions_m": "0.25 x 0.25 x 0.0006",
+            "count": 16,
+            "unit_kg": 0.04,
+            "total_kg": 0.64
+          },
+          {
+            "name": "card spacer and rear screen",
+            "material": "honeycomb and Al mesh",
+            "dimensions_m": "0.5 x 0.5 x 0.025",
+            "count": 4,
+            "unit_kg": 0.08,
+            "total_kg": 0.32
+          },
+          {
+            "name": "pedestal",
+            "material": "alumina and Ti",
+            "dimensions_m": "0.8 x 0.04 OD",
+            "count": 2,
+            "unit_kg": 0.7,
+            "total_kg": 1.4
+          },
+          {
+            "name": "ground IR skirt",
+            "material": "Al coated glass fabric",
+            "dimensions_m": "1 x 1 x 0.001",
+            "count": 1,
+            "unit_kg": 0.45,
+            "total_kg": 0.45
+          },
+          {
+            "name": "anchoring shoe",
+            "material": "sintered regolith",
+            "dimensions_m": "0.20 x 0.20 x 0.08",
+            "count": 2,
+            "unit_kg": 5.2,
+            "total_kg": 10.4
+          }
+        ]
+      },
+      "gateway": {
+        "dc_input_W": 6992309.966756128,
+        "launched_rf_W": 4545001.478391483,
+        "RF_conversion_heat_W": 2447308.4883646443,
+        "pack_count": 28,
+        "nameplate_dc_per_pack_W": 250000,
+        "pack_parts": [
+          {
+            "name": "sealed RF service enclosure",
+            "material": "electronics Al and Cu",
+            "dimensions_m": "1.2 x 0.9 x 0.7",
+            "count": 1,
+            "unit_kg": 160,
+            "total_kg": 160
+          },
+          {
+            "name": "isolation and controls",
+            "material": "SiC and Al",
+            "dimensions_m": "0.6 x 0.4 x 0.25",
+            "count": 2,
+            "unit_kg": 12,
+            "total_kg": 24
+          },
+          {
+            "name": "cold plate",
+            "material": "Al water",
+            "dimensions_m": "1.2 x 0.9 x 0.06",
+            "count": 1,
+            "unit_kg": 26,
+            "total_kg": 26
+          },
+          {
+            "name": "pump and accumulator",
+            "material": "steel and water",
+            "dimensions_m": "0.6 x 0.4 x 0.35",
+            "count": 2,
+            "unit_kg": 12,
+            "total_kg": 24
+          },
+          {
+            "name": "bus truss",
+            "material": "Al hollow",
+            "dimensions_m": "2.0 x 1.8 x 0.4 envelope",
+            "count": 1,
+            "unit_kg": 35,
+            "total_kg": 35
+          },
+          {
+            "name": "services and avionics",
+            "material": "electronics harness Ti fittings",
+            "dimensions_m": "0.8 x 0.6 x 0.3",
+            "count": 1,
+            "unit_kg": 35,
+            "total_kg": 35
+          },
+          {
+            "name": "radiator panel",
+            "material": "coated Al fluid panel",
+            "dimensions_m": "2 x 2 x 0.03",
+            "count": 31,
+            "unit_kg": 24,
+            "total_kg": 744
+          }
+        ],
+        "aperture_diameter_m": 100,
+        "aperture_panel_count_area_equivalent": 7854,
+        "aperture_panel_material": "metal mesh and CFRP frame",
+        "aperture_panel_dimensions_m": "1 x 1 x 0.08",
+        "aperture_panel_unit_kg": 3.5,
+        "nominal_radiator_K": 320,
+        "radiator_planform_m2": 3472,
+        "installed_pack_and_rf_aperture_kg": 56833.0
+      },
+      "rf_atmosphere_W": 0.0,
+      "rf_spill_W": 681750.2217587226,
+      "geometric_horizon_upper_fraction_single_overhead_plane": 0.124704983920092,
+      "useful_DC_over_source_DC": 4.1126876219359086e-05,
+      "losses": {
+        "source_heat_W": 31862376150.59063,
+        "optical_spill_W": 2573499612.1630898,
+        "optical_rx_heat_W": 14576172158.957417,
+        "rf_conversion_heat_W": 2447308.4883646443,
+        "rf_path_absorbed_or_scattered_W": 0.0,
+        "rf_spill_W": 681750.2217587226,
+        "final_rectenna_heat_W": 1847251.256632761
+      },
+      "energy_residual_W": 0.0,
+      "effective_storage_1h_outage_J": 7257600000.0
+    },
+    {
+      "destination": "moon",
+      "geometry": {
+        "range_min_AU": 0.06000000000000005,
+        "range_max_AU": 1.94,
+        "design_range_AU": 1.9395837420891657,
+        "solar_mask_visible_fraction": 0.986875,
+        "phase_samples": 14400,
+        "one_way_light_time_s": 967.8615659533274
+      },
+      "requested_net_load_W": 408349.93962257274,
+      "service_basis": "during favorable simultaneous contact; conditional",
+      "committed_firm_W": 0,
+      "number_of_hops": 2,
+      "source_DC_W": 104598006089.0892,
+      "source_launched_W": 36609302131.18122,
+      "simultaneous_independent_optical_links": 3669794,
+      "active_collector_equivalents_rounded": 73396,
+      "equivalent_host_basis_dc_W": 1425121.2842449166,
+      "operating_DC_per_head_W": 28502.42568489833,
+      "optical_receiver": {
+        "type": "optical_space",
+        "required_output_W": 1992969.8258163023,
+        "incident_W": 31117906811.50404,
+        "housekeeping_W": 5416064544.200001,
+        "conversion_heat_including_housekeeping_W": 31115913841.678223,
+        "mean_flux_W_m2": 0.28727415042374116,
+        "mean_conversion_efficiency": 0.18136855877327487,
+        "model_effective_emissivity_view": 0.112,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 2940565176270.4033,
+        "envelope_peak_W_m2": 5.745483008474823,
+        "projected_square_side_m": 329122,
+        "minimum_diffraction_disk_diameter_m": 329121.0032099716,
+        "tile_count": 108321290884,
+        "face_area_m2": 108321290884,
+        "back_radiator_area_m2": 108321290884,
+        "environment_heat_W": 541606454420,
+        "equilibrium_mean_skin_K": 179.57545849103073,
+        "equilibrium_hot_skin_K": 204.52237293561592,
+        "limit_skin_K": 320,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 300,
+        "unit_tile_mass_kg": 5.5680000000000005,
+        "installed_tile_mass_kg": 603132947642.112,
+        "area_limited_by": "diffraction",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "PV submodule",
+            "material": "InGaAs on thinned carrier silica cover and contacts",
+            "dimensions_m": "0.25 x 0.25 x 0.0015",
+            "count": 16,
+            "unit_kg": 0.14,
+            "total_kg": 2.24
+          },
+          {
+            "name": "spreader bond pad",
+            "material": "graphite and adhesive",
+            "dimensions_m": "0.25 x 0.25 x 0.0005",
+            "count": 16,
+            "unit_kg": 0.05,
+            "total_kg": 0.8
+          },
+          {
+            "name": "passive emissivity louver cassette",
+            "material": "Al blades and bimetal hinges",
+            "dimensions_m": "1 x 1 x 0.025",
+            "count": 1,
+            "unit_kg": 0.65,
+            "total_kg": 0.65
+          },
+          {
+            "name": "deployable hinge and strut",
+            "material": "Ti and CFRP",
+            "dimensions_m": "1 x 0.025 OD hollow",
+            "count": 2,
+            "unit_kg": 0.12,
+            "total_kg": 0.24
+          }
+        ]
+      },
+      "final_hop_m": 200000,
+      "surface_or_station_receiver": {
+        "type": "rf_moon",
+        "required_output_W": 408349.93962257274,
+        "incident_W": 1101115.828763507,
+        "housekeeping_W": 85151.25,
+        "conversion_heat_including_housekeeping_W": 692765.8891409343,
+        "mean_flux_W_m2": 0.6465646885768014,
+        "mean_conversion_efficiency": 0.4668570969208984,
+        "model_effective_emissivity_view": 0.68,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 0.0,
+        "envelope_peak_W_m2": 12.931293771536028,
+        "projected_square_side_m": 1305,
+        "minimum_diffraction_disk_diameter_m": 1304.4716395796563,
+        "tile_count": 1703025,
+        "face_area_m2": 1703025,
+        "back_radiator_area_m2": 1703025,
+        "environment_heat_W": 17030250,
+        "equilibrium_mean_skin_K": 207.94780730179428,
+        "equilibrium_hot_skin_K": 212.6721957633682,
+        "limit_skin_K": 330,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 300,
+        "unit_tile_mass_kg": 13.898,
+        "installed_tile_mass_kg": 23668641.45,
+        "area_limited_by": "diffraction",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "patterned receive and rectifier card",
+            "material": "Cu on polyimide with Schottky dice",
+            "dimensions_m": "0.25 x 0.25 x 0.0006",
+            "count": 16,
+            "unit_kg": 0.04,
+            "total_kg": 0.64
+          },
+          {
+            "name": "card spacer and rear screen",
+            "material": "honeycomb and Al mesh",
+            "dimensions_m": "0.5 x 0.5 x 0.025",
+            "count": 4,
+            "unit_kg": 0.08,
+            "total_kg": 0.32
+          },
+          {
+            "name": "anchored leg",
+            "material": "Al with alloy foot",
+            "dimensions_m": "0.8 x 0.04 OD",
+            "count": 2,
+            "unit_kg": 0.45,
+            "total_kg": 0.9
+          },
+          {
+            "name": "anchor block",
+            "material": "sintered regolith",
+            "dimensions_m": "0.20 x 0.20 x 0.08",
+            "count": 2,
+            "unit_kg": 5.2,
+            "total_kg": 10.4
+          }
+        ]
+      },
+      "gateway": {
+        "dc_input_W": 1992969.8258163023,
+        "launched_rf_W": 1295430.3867805966,
+        "RF_conversion_heat_W": 697539.4390357058,
+        "pack_count": 8,
+        "nameplate_dc_per_pack_W": 250000,
+        "pack_parts": [
+          {
+            "name": "sealed RF service enclosure",
+            "material": "electronics Al and Cu",
+            "dimensions_m": "1.2 x 0.9 x 0.7",
+            "count": 1,
+            "unit_kg": 160,
+            "total_kg": 160
+          },
+          {
+            "name": "isolation and controls",
+            "material": "SiC and Al",
+            "dimensions_m": "0.6 x 0.4 x 0.25",
+            "count": 2,
+            "unit_kg": 12,
+            "total_kg": 24
+          },
+          {
+            "name": "cold plate",
+            "material": "Al water",
+            "dimensions_m": "1.2 x 0.9 x 0.06",
+            "count": 1,
+            "unit_kg": 26,
+            "total_kg": 26
+          },
+          {
+            "name": "pump and accumulator",
+            "material": "steel and water",
+            "dimensions_m": "0.6 x 0.4 x 0.35",
+            "count": 2,
+            "unit_kg": 12,
+            "total_kg": 24
+          },
+          {
+            "name": "bus truss",
+            "material": "Al hollow",
+            "dimensions_m": "2.0 x 1.8 x 0.4 envelope",
+            "count": 1,
+            "unit_kg": 35,
+            "total_kg": 35
+          },
+          {
+            "name": "services and avionics",
+            "material": "electronics harness Ti fittings",
+            "dimensions_m": "0.8 x 0.6 x 0.3",
+            "count": 1,
+            "unit_kg": 35,
+            "total_kg": 35
+          },
+          {
+            "name": "radiator panel",
+            "material": "coated Al fluid panel",
+            "dimensions_m": "2 x 2 x 0.03",
+            "count": 31,
+            "unit_kg": 24,
+            "total_kg": 744
+          }
+        ],
+        "aperture_diameter_m": 100,
+        "aperture_panel_count_area_equivalent": 7854,
+        "aperture_panel_material": "metal mesh and CFRP frame",
+        "aperture_panel_dimensions_m": "1 x 1 x 0.08",
+        "aperture_panel_unit_kg": 3.5,
+        "nominal_radiator_K": 320,
+        "radiator_planform_m2": 992,
+        "installed_pack_and_rf_aperture_kg": 35873.0
+      },
+      "rf_atmosphere_W": 0.0,
+      "rf_spill_W": 194314.55801708953,
+      "geometric_horizon_upper_fraction_single_overhead_plane": 0.14590807388768243,
+      "useful_DC_over_source_DC": 3.903993535734984e-06,
+      "losses": {
+        "source_heat_W": 67988703957.90798,
+        "optical_spill_W": 5491395319.677181,
+        "optical_rx_heat_W": 31115913841.678223,
+        "rf_conversion_heat_W": 697539.4390357058,
+        "rf_path_absorbed_or_scattered_W": 0.0,
+        "rf_spill_W": 194314.55801708953,
+        "final_rectenna_heat_W": 692765.8891409343
+      },
+      "energy_residual_W": -1.6010599210858345e-06,
+      "effective_storage_1h_outage_J": 1470059782.6412618
+    },
+    {
+      "destination": "earth",
+      "geometry": {
+        "range_min_AU": 0.06000000000000005,
+        "range_max_AU": 1.94,
+        "design_range_AU": 1.9395837420891657,
+        "solar_mask_visible_fraction": 0.986875,
+        "phase_samples": 14400,
+        "one_way_light_time_s": 967.8615659533274
+      },
+      "requested_net_load_W": 1000000.0,
+      "service_basis": "during favorable simultaneous contact; conditional",
+      "committed_firm_W": 0,
+      "number_of_hops": 2,
+      "source_DC_W": 104920808077.83563,
+      "source_launched_W": 36722282827.24247,
+      "simultaneous_independent_optical_links": 3681119,
+      "active_collector_equivalents_rounded": 73623,
+      "equivalent_host_basis_dc_W": 1425121.2842449166,
+      "operating_DC_per_head_W": 28502.42568489833,
+      "optical_receiver": {
+        "type": "optical_space",
+        "required_output_W": 20542000.178622436,
+        "incident_W": 31213940403.156097,
+        "housekeeping_W": 5416064544.200001,
+        "conversion_heat_including_housekeeping_W": 31193398402.977474,
+        "mean_flux_W_m2": 0.28816071289791717,
+        "mean_conversion_efficiency": 0.18142957101591878,
+        "model_effective_emissivity_view": 0.112,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 2940487691709.105,
+        "envelope_peak_W_m2": 5.763214257958343,
+        "projected_square_side_m": 329122,
+        "minimum_diffraction_disk_diameter_m": 329121.0032099716,
+        "tile_count": 108321290884,
+        "face_area_m2": 108321290884,
+        "back_radiator_area_m2": 108321290884,
+        "environment_heat_W": 541606454420,
+        "equilibrium_mean_skin_K": 179.58032091708523,
+        "equilibrium_hot_skin_K": 204.5881704603738,
+        "limit_skin_K": 320,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 300,
+        "unit_tile_mass_kg": 5.5680000000000005,
+        "installed_tile_mass_kg": 603132947642.112,
+        "area_limited_by": "diffraction",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "PV submodule",
+            "material": "InGaAs on thinned carrier silica cover and contacts",
+            "dimensions_m": "0.25 x 0.25 x 0.0015",
+            "count": 16,
+            "unit_kg": 0.14,
+            "total_kg": 2.24
+          },
+          {
+            "name": "spreader bond pad",
+            "material": "graphite and adhesive",
+            "dimensions_m": "0.25 x 0.25 x 0.0005",
+            "count": 16,
+            "unit_kg": 0.05,
+            "total_kg": 0.8
+          },
+          {
+            "name": "passive emissivity louver cassette",
+            "material": "Al blades and bimetal hinges",
+            "dimensions_m": "1 x 1 x 0.025",
+            "count": 1,
+            "unit_kg": 0.65,
+            "total_kg": 0.65
+          },
+          {
+            "name": "deployable hinge and strut",
+            "material": "Ti and CFRP",
+            "dimensions_m": "1 x 0.025 OD hollow",
+            "count": 2,
+            "unit_kg": 0.12,
+            "total_kg": 0.24
+          }
+        ]
+      },
+      "final_hop_m": 35786000,
+      "surface_or_station_receiver": {
+        "type": "rf_earth",
+        "required_output_W": 1000000.0,
+        "incident_W": 10781982.343754452,
+        "housekeeping_W": 1089604.562,
+        "conversion_heat_including_housekeeping_W": 9781982.343754452,
+        "mean_flux_W_m2": 0.019790633629440425,
+        "mean_conversion_efficiency": 0.2018804473382544,
+        "model_effective_emissivity_view": 0.65,
+        "thermal_hold_setpoint_K": 270,
+        "incremental_thermal_W_to_hold_setpoint_if_required": 0.0,
+        "envelope_peak_W_m2": 0.3958126725888085,
+        "projected_square_side_m": 23341,
+        "minimum_diffraction_disk_diameter_m": 23340.91104699879,
+        "tile_count": 544802281,
+        "face_area_m2": 544802281,
+        "back_radiator_area_m2": 544802281,
+        "environment_heat_W": 2724011405,
+        "equilibrium_mean_skin_K": 306.1926026020763,
+        "equilibrium_hot_skin_K": 306.26420569345817,
+        "limit_skin_K": 325,
+        "qualified_peak_W_m2": null,
+        "assumed_cap_W_m2": 1.7,
+        "unit_tile_mass_kg": 35.398,
+        "installed_tile_mass_kg": 19284911142.838,
+        "area_limited_by": "diffraction",
+        "tile_parts": [
+          {
+            "name": "isolated DC board",
+            "material": "Si and Al enclosure",
+            "dimensions_m": "0.12 x 0.08 x 0.025",
+            "count": 1,
+            "unit_kg": 0.13,
+            "total_kg": 0.13
+          },
+          {
+            "name": "bypass and disconnect",
+            "material": "ceramic and Cu",
+            "dimensions_m": "0.06 x 0.03 x 0.02",
+            "count": 2,
+            "unit_kg": 0.025,
+            "total_kg": 0.05
+          },
+          {
+            "name": "DC loom and plug",
+            "material": "Cu polyimide",
+            "dimensions_m": "1.0 x 0.012 x 0.008",
+            "count": 2,
+            "unit_kg": 0.055,
+            "total_kg": 0.11
+          },
+          {
+            "name": "edge frame",
+            "material": "thin wall Al",
+            "dimensions_m": "1 x 0.025 x 0.018",
+            "count": 4,
+            "unit_kg": 0.065,
+            "total_kg": 0.26
+          },
+          {
+            "name": "temperature coupon",
+            "material": "Pt alumina",
+            "dimensions_m": "0.025 x 0.015 x 0.005",
+            "count": 2,
+            "unit_kg": 0.004,
+            "total_kg": 0.008
+          },
+          {
+            "name": "rear radiator skin",
+            "material": "coated Al",
+            "dimensions_m": "1 x 1 x 0.0004",
+            "count": 1,
+            "unit_kg": 1.08,
+            "total_kg": 1.08
+          },
+          {
+            "name": "patterned receive and rectifier card",
+            "material": "Cu on polyimide with Schottky dice",
+            "dimensions_m": "0.25 x 0.25 x 0.0006",
+            "count": 16,
+            "unit_kg": 0.04,
+            "total_kg": 0.64
+          },
+          {
+            "name": "card spacer and rear screen",
+            "material": "honeycomb and Al mesh",
+            "dimensions_m": "0.5 x 0.5 x 0.025",
+            "count": 4,
+            "unit_kg": 0.08,
+            "total_kg": 0.32
+          },
+          {
+            "name": "rack and ground bond",
+            "material": "galvanized steel",
+            "dimensions_m": "1 x 0.05 x 0.04 channel",
+            "count": 2,
+            "unit_kg": 1.15,
+            "total_kg": 2.3
+          },
+          {
+            "name": "ballast foot",
+            "material": "concrete",
+            "dimensions_m": "0.25 x 0.25 x 0.10",
+            "count": 2,
+            "unit_kg": 14.5,
+            "total_kg": 29.0
+          },
+          {
+            "name": "weather cover",
+            "material": "dielectric composite",
+            "dimensions_m": "1 x 1 x 0.001",
+            "count": 1,
+            "unit_kg": 1.5,
+            "total_kg": 1.5
+          }
+        ]
+      },
+      "gateway": {
+        "dc_input_W": 20542000.178622436,
+        "launched_rf_W": 13352300.116104584,
+        "RF_conversion_heat_W": 7189700.0625178525,
+        "pack_count": 83,
+        "nameplate_dc_per_pack_W": 250000,
+        "pack_parts": [
+          {
+            "name": "sealed RF service enclosure",
+            "material": "electronics Al and Cu",
+            "dimensions_m": "1.2 x 0.9 x 0.7",
+            "count": 1,
+            "unit_kg": 160,
+            "total_kg": 160
+          },
+          {
+            "name": "isolation and controls",
+            "material": "SiC and Al",
+            "dimensions_m": "0.6 x 0.4 x 0.25",
+            "count": 2,
+            "unit_kg": 12,
+            "total_kg": 24
+          },
+          {
+            "name": "cold plate",
+            "material": "Al water",
+            "dimensions_m": "1.2 x 0.9 x 0.06",
+            "count": 1,
+            "unit_kg": 26,
+            "total_kg": 26
+          },
+          {
+            "name": "pump and accumulator",
+            "material": "steel and water",
+            "dimensions_m": "0.6 x 0.4 x 0.35",
+            "count": 2,
+            "unit_kg": 12,
+            "total_kg": 24
+          },
+          {
+            "name": "bus truss",
+            "material": "Al hollow",
+            "dimensions_m": "2.0 x 1.8 x 0.4 envelope",
+            "count": 1,
+            "unit_kg": 35,
+            "total_kg": 35
+          },
+          {
+            "name": "services and avionics",
+            "material": "electronics harness Ti fittings",
+            "dimensions_m": "0.8 x 0.6 x 0.3",
+            "count": 1,
+            "unit_kg": 35,
+            "total_kg": 35
+          },
+          {
+            "name": "radiator panel",
+            "material": "coated Al fluid panel",
+            "dimensions_m": "2 x 2 x 0.03",
+            "count": 31,
+            "unit_kg": 24,
+            "total_kg": 744
+          }
+        ],
+        "aperture_diameter_m": 1000,
+        "aperture_panel_count_area_equivalent": 785399,
+        "aperture_panel_material": "metal mesh and CFRP frame",
+        "aperture_panel_dimensions_m": "1 x 1 x 0.08",
+        "aperture_panel_unit_kg": 3.5,
+        "nominal_radiator_K": 320,
+        "radiator_planform_m2": 10292,
+        "installed_pack_and_rf_aperture_kg": 2835880.5
+      },
+      "rf_atmosphere_W": 667615.0058052298,
+      "rf_spill_W": 1902702.7665449034,
+      "geometric_horizon_upper_fraction_single_overhead_plane": null,
+      "useful_DC_over_source_DC": 9.530997886121394e-06,
+      "losses": {
+        "source_heat_W": 68198525250.59316,
+        "optical_spill_W": 5508342424.086372,
+        "optical_rx_heat_W": 31193398402.977474,
+        "rf_conversion_heat_W": 7189700.0625178525,
+        "rf_path_absorbed_or_scattered_W": 667615.0058052298,
+        "rf_spill_W": 1902702.7665449034,
+        "final_rectenna_heat_W": 9781982.343754452
+      },
+      "energy_residual_W": 0.0,
+      "effective_storage_1h_outage_J": 3600000000.0
+    }
+  ],
+  "conditional_station_rectennas": {
+    "1e+18": {
+      "type": "rf_space",
+      "required_output_W": 1e+18,
+      "incident_W": 1.4537701105078262e+18,
+      "housekeeping_W": 4845900368959903.0,
+      "conversion_heat_including_housekeeping_W": 4.537701105078262e+17,
+      "mean_flux_W_m2": 14.999999998141268,
+      "mean_conversion_efficiency": 0.7199999999899331,
+      "model_effective_emissivity_view": 0.112,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 2.2050738477730253e+18,
+      "envelope_peak_W_m2": 299.99999996282537,
+      "projected_square_side_m": 311316571,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 96918007379198041,
+      "face_area_m2": 96918007379198041,
+      "back_radiator_area_m2": 96918007379198041,
+      "environment_heat_W": 484590036895990205,
+      "equilibrium_mean_skin_K": 203.9998893201623,
+      "equilibrium_hot_skin_K": 270.0,
+      "limit_skin_K": 320,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 300,
+      "unit_tile_mass_kg": 3.488,
+      "installed_tile_mass_kg": 3.380500097386428e+17,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "patterned receive and rectifier card",
+          "material": "Cu on polyimide with Schottky dice",
+          "dimensions_m": "0.25 x 0.25 x 0.0006",
+          "count": 16,
+          "unit_kg": 0.04,
+          "total_kg": 0.64
+        },
+        {
+          "name": "card spacer and rear screen",
+          "material": "honeycomb and Al mesh",
+          "dimensions_m": "0.5 x 0.5 x 0.025",
+          "count": 4,
+          "unit_kg": 0.08,
+          "total_kg": 0.32
+        },
+        {
+          "name": "passive emissivity louver cassette",
+          "material": "Al blades and bimetal hinges",
+          "dimensions_m": "1 x 1 x 0.025",
+          "count": 1,
+          "unit_kg": 0.65,
+          "total_kg": 0.65
+        },
+        {
+          "name": "deployable hinge and strut",
+          "material": "Ti and CFRP",
+          "dimensions_m": "1 x 0.025 OD hollow",
+          "count": 2,
+          "unit_kg": 0.12,
+          "total_kg": 0.24
+        }
+      ]
+    },
+    "1e+20": {
+      "type": "rf_space",
+      "required_output_W": 1e+20,
+      "incident_W": 1.453770110507826e+20,
+      "housekeeping_W": 4.845900368959902e+17,
+      "conversion_heat_including_housekeeping_W": 4.5377011050782605e+19,
+      "mean_flux_W_m2": 14.99999999814127,
+      "mean_conversion_efficiency": 0.7199999999899331,
+      "model_effective_emissivity_view": 0.112,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 2.2050738477730247e+20,
+      "envelope_peak_W_m2": 299.9999999628254,
+      "projected_square_side_m": 3113165710,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 9691800737919804100,
+      "face_area_m2": 9691800737919804100,
+      "back_radiator_area_m2": 9691800737919804100,
+      "environment_heat_W": 48459003689599020500,
+      "equilibrium_mean_skin_K": 203.9998893201623,
+      "equilibrium_hot_skin_K": 270.0,
+      "limit_skin_K": 320,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 300,
+      "unit_tile_mass_kg": 3.488,
+      "installed_tile_mass_kg": 3.3805000973864276e+19,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "patterned receive and rectifier card",
+          "material": "Cu on polyimide with Schottky dice",
+          "dimensions_m": "0.25 x 0.25 x 0.0006",
+          "count": 16,
+          "unit_kg": 0.04,
+          "total_kg": 0.64
+        },
+        {
+          "name": "card spacer and rear screen",
+          "material": "honeycomb and Al mesh",
+          "dimensions_m": "0.5 x 0.5 x 0.025",
+          "count": 4,
+          "unit_kg": 0.08,
+          "total_kg": 0.32
+        },
+        {
+          "name": "passive emissivity louver cassette",
+          "material": "Al blades and bimetal hinges",
+          "dimensions_m": "1 x 1 x 0.025",
+          "count": 1,
+          "unit_kg": 0.65,
+          "total_kg": 0.65
+        },
+        {
+          "name": "deployable hinge and strut",
+          "material": "Ti and CFRP",
+          "dimensions_m": "1 x 0.025 OD hollow",
+          "count": 2,
+          "unit_kg": 0.12,
+          "total_kg": 0.24
+        }
+      ]
+    },
+    "1.4e+25": {
+      "type": "rf_space",
+      "required_output_W": 1.4e+25,
+      "incident_W": 2.035278154681295e+25,
+      "housekeeping_W": 6.7842605156086806e+22,
+      "conversion_heat_including_housekeeping_W": 6.352781546812947e+24,
+      "mean_flux_W_m2": 14.99999999999035,
+      "mean_conversion_efficiency": 0.7199999999999477,
+      "model_effective_emissivity_view": 0.112,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 3.0871033863987815e+25,
+      "envelope_peak_W_m2": 299.999999999807,
+      "projected_square_side_m": 1164839947427,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 1356852103121736123920329,
+      "face_area_m2": 1356852103121736123920329,
+      "back_radiator_area_m2": 1356852103121736123920329,
+      "environment_heat_W": 6784260515608680619601645,
+      "equilibrium_mean_skin_K": 203.99988932214126,
+      "equilibrium_hot_skin_K": 270.0,
+      "limit_skin_K": 320,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 300,
+      "unit_tile_mass_kg": 3.488,
+      "installed_tile_mass_kg": 4.7327001356886156e+24,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "patterned receive and rectifier card",
+          "material": "Cu on polyimide with Schottky dice",
+          "dimensions_m": "0.25 x 0.25 x 0.0006",
+          "count": 16,
+          "unit_kg": 0.04,
+          "total_kg": 0.64
+        },
+        {
+          "name": "card spacer and rear screen",
+          "material": "honeycomb and Al mesh",
+          "dimensions_m": "0.5 x 0.5 x 0.025",
+          "count": 4,
+          "unit_kg": 0.08,
+          "total_kg": 0.32
+        },
+        {
+          "name": "passive emissivity louver cassette",
+          "material": "Al blades and bimetal hinges",
+          "dimensions_m": "1 x 1 x 0.025",
+          "count": 1,
+          "unit_kg": 0.65,
+          "total_kg": 0.65
+        },
+        {
+          "name": "deployable hinge and strut",
+          "material": "Ti and CFRP",
+          "dimensions_m": "1 x 0.025 OD hollow",
+          "count": 2,
+          "unit_kg": 0.12,
+          "total_kg": 0.24
+        }
+      ]
+    }
+  },
+  "cap": {
+    "radius_AU": 0.688,
+    "rim_near_pole_rim_far_AU": [
+      0.3279891754992343,
+      1.1648793928986811,
+      1.6144073527940004
+    ],
+    "baseline_propulsion_feed_W": 0,
+    "service": "passive photon thrust; a local maintenance node may use compute-type service"
+  },
+  "rf_driver": {
+    "status": "conditional open-column research envelope; no baseline allocation",
+    "rows": [
+      {
+        "source_radius_AU": 0.05,
+        "axial_path_AU": 0.04488448601294163,
+        "incident_sun_W_m2": 544466.5861634302,
+        "shield_equilibrium_K": 1140.9272612411935,
+        "max_solar_absorbed_fraction_at_320K": 0.0007707233482229478,
+        "apertures": [
+          {
+            "column_diameter_m": 2000000.0,
+            "ideal_tx_m": 15098.521938947062,
+            "guarded_tx_m": 26824.547663826143,
+            "incident_W": 6078157723041532.0
+          },
+          {
+            "column_diameter_m": 20000000.0,
+            "ideal_tx_m": 1509.8521938947063,
+            "guarded_tx_m": 2682.4547663826143,
+            "incident_W": 6.078157723041532e+17
+          },
+          {
+            "column_diameter_m": 200000000.0,
+            "ideal_tx_m": 150.98521938947061,
+            "guarded_tx_m": 268.24547663826144,
+            "incident_W": 6.078157723041532e+19
+          }
+        ]
+      },
+      {
+        "source_radius_AU": 0.1,
+        "axial_path_AU": 0.09488448601294162,
+        "incident_sun_W_m2": 136116.64654085756,
+        "shield_equilibrium_K": 806.7574032642435,
+        "max_solar_absorbed_fraction_at_320K": 0.0030828933928917913,
+        "apertures": [
+          {
+            "column_diameter_m": 2000000.0,
+            "ideal_tx_m": 31917.83221755165,
+            "guarded_tx_m": 56706.306425741976,
+            "incident_W": 6078157723041532.0
+          },
+          {
+            "column_diameter_m": 20000000.0,
+            "ideal_tx_m": 3191.783221755165,
+            "guarded_tx_m": 5670.630642574198,
+            "incident_W": 6.078157723041532e+17
+          },
+          {
+            "column_diameter_m": 200000000.0,
+            "ideal_tx_m": 319.1783221755165,
+            "guarded_tx_m": 567.0630642574197,
+            "incident_W": 6.078157723041532e+19
+          }
+        ]
+      },
+      {
+        "source_radius_AU": 0.23,
+        "axial_path_AU": 0.22488448601294161,
+        "incident_sun_W_m2": 25730.935073886118,
+        "shield_equilibrium_K": 531.9600784799327,
+        "max_solar_absorbed_fraction_at_320K": 0.016308506048397575,
+        "apertures": [
+          {
+            "column_diameter_m": 2000000.0,
+            "ideal_tx_m": 75648.03894192359,
+            "guarded_tx_m": 134398.87920672313,
+            "incident_W": 6078157723041532.0
+          },
+          {
+            "column_diameter_m": 20000000.0,
+            "ideal_tx_m": 7564.803894192359,
+            "guarded_tx_m": 13439.887920672312,
+            "incident_W": 6.078157723041532e+17
+          },
+          {
+            "column_diameter_m": 200000000.0,
+            "ideal_tx_m": 756.4803894192358,
+            "guarded_tx_m": 1343.9887920672313,
+            "incident_W": 6.078157723041532e+19
+          }
+        ]
+      },
+      {
+        "source_radius_AU": 0.4,
+        "axial_path_AU": 0.3948844860129416,
+        "incident_sun_W_m2": 8507.290408803598,
+        "shield_equilibrium_K": 403.37870163212176,
+        "max_solar_absorbed_fraction_at_320K": 0.04932629428626866,
+        "apertures": [
+          {
+            "column_diameter_m": 2000000.0,
+            "ideal_tx_m": 132833.6938891792,
+            "guarded_tx_m": 235996.85899723697,
+            "incident_W": 6078157723041532.0
+          },
+          {
+            "column_diameter_m": 20000000.0,
+            "ideal_tx_m": 13283.36938891792,
+            "guarded_tx_m": 23599.685899723696,
+            "incident_W": 6.078157723041532e+17
+          },
+          {
+            "column_diameter_m": 200000000.0,
+            "ideal_tx_m": 1328.336938891792,
+            "guarded_tx_m": 2359.9685899723695,
+            "incident_W": 6.078157723041532e+19
+          }
+        ]
+      },
+      {
+        "source_radius_AU": 0.688,
+        "axial_path_AU": 0.6828844860129416,
+        "incident_sun_W_m2": 2875.6389970266355,
+        "shield_equilibrium_K": 307.5733765076044,
+        "max_solar_absorbed_fraction_at_320K": 0.14592690901649719,
+        "apertures": [
+          {
+            "column_diameter_m": 2000000.0,
+            "ideal_tx_m": 229712.9210939416,
+            "guarded_tx_m": 408115.7894658721,
+            "incident_W": 6078157723041532.0
+          },
+          {
+            "column_diameter_m": 20000000.0,
+            "ideal_tx_m": 22971.292109394162,
+            "guarded_tx_m": 40811.578946587215,
+            "incident_W": 6.078157723041532e+17
+          },
+          {
+            "column_diameter_m": 200000000.0,
+            "ideal_tx_m": 2297.129210939416,
+            "guarded_tx_m": 4081.1578946587215,
+            "incident_W": 6.078157723041532e+19
+          }
+        ]
+      },
+      {
+        "source_radius_AU": 0.7,
+        "axial_path_AU": 0.6948844860129416,
+        "incident_sun_W_m2": 2777.890745731787,
+        "shield_equilibrium_K": 304.92563677106244,
+        "max_solar_absorbed_fraction_at_320K": 0.15106177625169778,
+        "apertures": [
+          {
+            "column_diameter_m": 2000000.0,
+            "ideal_tx_m": 233749.55556080674,
+            "guarded_tx_m": 415287.41156873194,
+            "incident_W": 6078157723041532.0
+          },
+          {
+            "column_diameter_m": 20000000.0,
+            "ideal_tx_m": 23374.955556080673,
+            "guarded_tx_m": 41528.74115687319,
+            "incident_W": 6.078157723041532e+17
+          },
+          {
+            "column_diameter_m": 200000000.0,
+            "ideal_tx_m": 2337.495555608067,
+            "guarded_tx_m": 4152.874115687319,
+            "incident_W": 6.078157723041532e+19
+          }
+        ]
+      }
+    ],
+    "frequency_Hz": 200000000,
+    "wavelength_m": 1.49896229,
+    "shell_radius_m": 765270000.0000001,
+    "source_basis": "design/v3/out/lift_compare.json and design/params.yaml",
+    "delivered_to_lift": {
+      "low": 0.0,
+      "central": 0.11254113988796599,
+      "high": 0.5276682077939943
+    },
+    "central_slab_flux_W_m2": 1934.7376930284784,
+    "trial_incident_W": 1e+25,
+    "full_shell_area_m2": 7.359346326577558e+18,
+    "required_area_over_full_shell": 702.3258705425437,
+    "central_full_shell_feed_ceiling_kg_s": 6154702013.246605,
+    "baseline_committed_RF_W": 0,
+    "native_200MHz_sunlight_to_incident_trial": 0.1,
+    "optical_gateway_txDC_to_column_before_parasitics": 0.039984,
+    "architecture_scenarios": [
+      {
+        "acceleration_m_s2": 1e-12,
+        "approximate_feed_kg_s": 1599610414604.261,
+        "central_incident_RF_W": 3.848478376438842e+24,
+        "primary_kinetic_W": 4.946297611848049e+24,
+        "return_kinetic_W": 7.480792784103109e+23
+      },
+      {
+        "acceleration_m_s2": 1e-11,
+        "approximate_feed_kg_s": 15996098451522.67,
+        "central_incident_RF_W": 3.8484770064029474e+25,
+        "primary_kinetic_W": 4.946299372459371e+25,
+        "return_kinetic_W": 7.480760775447156e+24
+      },
+      {
+        "acceleration_m_s2": 4.5e-11,
+        "approximate_feed_kg_s": 71982440817318.69,
+        "central_incident_RF_W": 1.7318145996022058e+26,
+        "primary_kinetic_W": 2.2258347860748944e+26,
+        "return_kinetic_W": 3.3663411041711717e+25
+      }
+    ],
+    "sunlight_to_column_via_optical_gateway_trial": 0.0036989846690478837
+  },
+  "architecture_belt_contacts": {
+    "station_demo": {
+      "no_cap_clear": 1.0,
+      "with_cap_clear": 0.79638671875,
+      "max_distance_AU": 1.0949875726327956,
+      "source_DC_W": 33371596726.363976,
+      "optical_square_m": 185805,
+      "min_collector_count": 23417,
+      "optical_links": 1170834
+    },
+    "mercury": {
+      "no_cap_clear": 0.992095947265625,
+      "with_cap_clear": 0.992095947265625,
+      "max_distance_AU": 1.3260977346718565,
+      "source_DC_W": 48999488977.19665,
+      "optical_square_m": 225021,
+      "min_collector_count": 34383,
+      "optical_links": 1719134
+    },
+    "moon": {
+      "no_cap_clear": 0.9964141845703125,
+      "with_cap_clear": 0.9964141845703125,
+      "max_distance_AU": 1.9386933376687734,
+      "source_DC_W": 104501446428.53087,
+      "optical_square_m": 328970,
+      "min_collector_count": 73329,
+      "optical_links": 3666406
+    },
+    "earth": {
+      "no_cap_clear": 0.9964141845703125,
+      "with_cap_clear": 0.9964141845703125,
+      "max_distance_AU": 1.9386933376687734,
+      "source_DC_W": 104824248368.83813,
+      "optical_square_m": 328970,
+      "min_collector_count": 73555,
+      "optical_links": 3677731
+    },
+    "compute": {
+      "no_cap_clear": 1.0,
+      "with_cap_clear": 1.0,
+      "max_distance_AU": 0.0001,
+      "source_DC_W": 14090576.504439263,
+      "optical_square_m": 529,
+      "min_collector_count": 10,
+      "optical_links": 495
+    }
+  },
+  "architecture_belt_basis": "ARCH sampled maximum range and cap line-of-sight probability. Upper-end contact sizing, without a duty-cycle credit.",
+  "station_peer_comparison": {
+    "engine_peak_incident_W": 1.544336678627041e+20,
+    "peer_design_peak_flux_W_m2": 40000.0,
+    "peer_face_to_bus": 0.35,
+    "peer_face_m2": 3860841696567602.5,
+    "implied_bus_W": 5.405178375194643e+19,
+    "beam_optical_face_for_same_bus": {
+      "type": "optical_space",
+      "required_output_W": 5.405178375194643e+19,
+      "incident_W": 2.2655667297972227e+20,
+      "housekeeping_W": 7.551889100514039e+17,
+      "conversion_heat_including_housekeeping_W": 1.7250488922777584e+20,
+      "mean_flux_W_m2": 14.999999997636426,
+      "mean_conversion_efficiency": 0.25199256226729755,
+      "model_effective_emissivity_view": 0.112,
+      "thermal_hold_setpoint_K": 270,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 2.4185143631959556e+20,
+      "envelope_peak_W_m2": 299.9999999527285,
+      "projected_square_side_m": 3886357961,
+      "minimum_diffraction_disk_diameter_m": 0.0,
+      "tile_count": 15103778201028077521,
+      "face_area_m2": 15103778201028077521,
+      "back_radiator_area_m2": 15103778201028077521,
+      "environment_heat_W": 75518891005140387605,
+      "equilibrium_mean_skin_K": 229.88997157896173,
+      "equilibrium_hot_skin_K": 270.0,
+      "limit_skin_K": 320,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 300,
+      "unit_tile_mass_kg": 5.5680000000000005,
+      "installed_tile_mass_kg": 8.409783702332434e+19,
+      "area_limited_by": "flux",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "PV submodule",
+          "material": "InGaAs on thinned carrier silica cover and contacts",
+          "dimensions_m": "0.25 x 0.25 x 0.0015",
+          "count": 16,
+          "unit_kg": 0.14,
+          "total_kg": 2.24
+        },
+        {
+          "name": "spreader bond pad",
+          "material": "graphite and adhesive",
+          "dimensions_m": "0.25 x 0.25 x 0.0005",
+          "count": 16,
+          "unit_kg": 0.05,
+          "total_kg": 0.8
+        },
+        {
+          "name": "passive emissivity louver cassette",
+          "material": "Al blades and bimetal hinges",
+          "dimensions_m": "1 x 1 x 0.025",
+          "count": 1,
+          "unit_kg": 0.65,
+          "total_kg": 0.65
+        },
+        {
+          "name": "deployable hinge and strut",
+          "material": "Ti and CFRP",
+          "dimensions_m": "1 x 0.025 OD hollow",
+          "count": 2,
+          "unit_kg": 0.12,
+          "total_kg": 0.24
+        }
+      ]
+    },
+    "scope": "parallel alternative at E3 bus power; flux-limited lower bound without long-span distribution"
+  },
+  "design_review": {
+    "homogeneous_equal_length_1AU_relay_trade_for_1MW": [
+      {
+        "hops": 1,
+        "source_DC_W": 27812148590.959503,
+        "receiver_tiles_kg": 160323198931.39203,
+        "total_active_heads": 695304,
+        "receiver_and_terminals_kg": 160515798139.39203
+      },
+      {
+        "hops": 2,
+        "source_DC_W": 110805685916.5298,
+        "receiver_tiles_kg": 80162544285.69601,
+        "total_active_heads": 2944298,
+        "receiver_and_terminals_kg": 80978114831.69601
+      },
+      {
+        "hops": 3,
+        "source_DC_W": 695764786942.4509,
+        "receiver_tiles_kg": 112463476145.47202,
+        "total_active_heads": 18706354,
+        "receiver_and_terminals_kg": 117645136203.47202
+      },
+      {
+        "hops": 4,
+        "source_DC_W": 5535156688992.983,
+        "receiver_tiles_kg": 674686210349.5681,
+        "total_active_heads": 148941683,
+        "receiver_and_terminals_kg": 715943056540.5681
+      }
+    ],
+    "one_AU_one_MW_receiver_standby_sensitivity": [
+      {
+        "idle_W_m2": 0.0,
+        "source_DC_W": 187616696.13197944,
+        "mean_flux_W_m2": 0.0019384799385252817,
+        "optical_conversion": 0.018662521153026915,
+        "receiver_mass_kg": 160323198931.39203
+      },
+      {
+        "idle_W_m2": 0.0005,
+        "source_DC_W": 776233472.0723549,
+        "mean_flux_W_m2": 0.008020144498043983,
+        "optical_conversion": 0.06945139907723041,
+        "receiver_mass_kg": 160323198931.39203
+      },
+      {
+        "idle_W_m2": 0.005,
+        "source_DC_W": 3798537623.2273865,
+        "mean_flux_W_m2": 0.03924698137302236,
+        "optical_conversion": 0.13362837274908648,
+        "receiver_mass_kg": 160323198931.39203
+      },
+      {
+        "idle_W_m2": 0.05,
+        "source_DC_W": 27812148590.959503,
+        "mean_flux_W_m2": 0.2873587116838138,
+        "optical_conversion": 0.1813743872624919,
+        "receiver_mass_kg": 160323198931.39203
+      }
+    ],
+    "passive_capture_face_only_at_0p1_kg_m2": 2261434468.7772393,
+    "orbit_envelopes_AU": {
+      "0.23": {
+        "mercury": {
+          "range_min_AU": 0.157098,
+          "range_max_AU": 0.617098,
+          "design_range_AU": 0.6157010807448444,
+          "solar_mask_visible_fraction": 0.9557638888888889,
+          "phase_samples": 14400
+        },
+        "moon": {
+          "range_min_AU": 0.77,
+          "range_max_AU": 1.23,
+          "design_range_AU": 1.228923359291062,
+          "solar_mask_visible_fraction": 0.9659027777777778,
+          "phase_samples": 14400
+        },
+        "earth": {
+          "range_min_AU": 0.77,
+          "range_max_AU": 1.23,
+          "design_range_AU": 1.228923359291062,
+          "solar_mask_visible_fraction": 0.9659027777777778,
+          "phase_samples": 14400
+        },
+        "station_demo": {
+          "range_min_AU": 0.4614108798023731,
+          "range_max_AU": 0.4614108798023731,
+          "design_range_AU": 0.4614108798023731,
+          "solar_mask_visible_fraction": 1.0
+        }
+      },
+      "0.3": {
+        "mercury": {
+          "range_min_AU": 0.08709800000000001,
+          "range_max_AU": 0.687098,
+          "design_range_AU": 0.6859080397241415,
+          "solar_mask_visible_fraction": 0.9622916666666667,
+          "phase_samples": 14400
+        },
+        "moon": {
+          "range_min_AU": 0.7,
+          "range_max_AU": 1.3,
+          "design_range_AU": 1.2991303165102395,
+          "solar_mask_visible_fraction": 0.9724305555555556,
+          "phase_samples": 14400
+        },
+        "earth": {
+          "range_min_AU": 0.7,
+          "range_max_AU": 1.3,
+          "design_range_AU": 1.2991303165102395,
+          "solar_mask_visible_fraction": 0.9724305555555556,
+          "phase_samples": 14400
+        },
+        "station_demo": {
+          "range_min_AU": 0.5,
+          "range_max_AU": 0.5,
+          "design_range_AU": 0.5,
+          "solar_mask_visible_fraction": 1.0
+        }
+      },
+      "0.48": {
+        "mercury": {
+          "range_min_AU": 0.09290199999999998,
+          "range_max_AU": 0.8670979999999999,
+          "design_range_AU": 0.8661640047310797,
+          "solar_mask_visible_fraction": 0.9703472222222222,
+          "phase_samples": 14400
+        },
+        "moon": {
+          "range_min_AU": 0.52,
+          "range_max_AU": 1.48,
+          "design_range_AU": 1.4793775372525861,
+          "solar_mask_visible_fraction": 0.9803472222222223,
+          "phase_samples": 14400
+        },
+        "earth": {
+          "range_min_AU": 0.52,
+          "range_max_AU": 1.48,
+          "design_range_AU": 1.4793775372525861,
+          "solar_mask_visible_fraction": 0.9803472222222223,
+          "phase_samples": 14400
+        },
+        "station_demo": {
+          "range_min_AU": 0.6248199740725323,
+          "range_max_AU": 0.6248199740725323,
+          "design_range_AU": 0.6248199740725323,
+          "solar_mask_visible_fraction": 1.0
+        }
+      },
+      "0.68": {
+        "mercury": {
+          "range_min_AU": 0.29290200000000005,
+          "range_max_AU": 1.067098,
+          "design_range_AU": 1.0662857623696513,
+          "solar_mask_visible_fraction": 0.9742361111111111,
+          "phase_samples": 14400
+        },
+        "moon": {
+          "range_min_AU": 0.31999999999999995,
+          "range_max_AU": 1.6800000000000002,
+          "design_range_AU": 1.6794992865394405,
+          "solar_mask_visible_fraction": 0.9842361111111111,
+          "phase_samples": 14400
+        },
+        "earth": {
+          "range_min_AU": 0.31999999999999995,
+          "range_max_AU": 1.6800000000000002,
+          "design_range_AU": 1.6794992865394405,
+          "solar_mask_visible_fraction": 0.9842361111111111,
+          "phase_samples": 14400
+        },
+        "station_demo": {
+          "range_min_AU": 0.7889233169326408,
+          "range_max_AU": 0.7889233169326408,
+          "design_range_AU": 0.7889233169326408,
+          "solar_mask_visible_fraction": 1.0
+        }
+      },
+      "0.8": {
+        "mercury": {
+          "range_min_AU": 0.41290200000000005,
+          "range_max_AU": 1.187098,
+          "design_range_AU": 1.1863289019721548,
+          "solar_mask_visible_fraction": 0.975625,
+          "phase_samples": 14400
+        },
+        "moon": {
+          "range_min_AU": 0.19999999999999996,
+          "range_max_AU": 1.8,
+          "design_range_AU": 1.7995424173008938,
+          "solar_mask_visible_fraction": 0.985625,
+          "phase_samples": 14400
+        },
+        "earth": {
+          "range_min_AU": 0.19999999999999996,
+          "range_max_AU": 1.8,
+          "design_range_AU": 1.7995424173008938,
+          "solar_mask_visible_fraction": 0.985625,
+          "phase_samples": 14400
+        },
+        "station_demo": {
+          "range_min_AU": 0.894427190999916,
+          "range_max_AU": 0.894427190999916,
+          "design_range_AU": 0.894427190999916,
+          "solar_mask_visible_fraction": 1.0
+        }
+      },
+      "0.94": {
+        "mercury": {
+          "range_min_AU": 0.552902,
+          "range_max_AU": 1.3270979999999999,
+          "design_range_AU": 1.326361461997713,
+          "solar_mask_visible_fraction": 0.9767361111111111,
+          "phase_samples": 14400
+        },
+        "moon": {
+          "range_min_AU": 0.06000000000000005,
+          "range_max_AU": 1.94,
+          "design_range_AU": 1.9395837420891657,
+          "solar_mask_visible_fraction": 0.986875,
+          "phase_samples": 14400
+        },
+        "earth": {
+          "range_min_AU": 0.06000000000000005,
+          "range_max_AU": 1.94,
+          "design_range_AU": 1.9395837420891657,
+          "solar_mask_visible_fraction": 0.986875,
+          "phase_samples": 14400
+        },
+        "station_demo": {
+          "range_min_AU": 1.0215674231297707,
+          "range_max_AU": 1.0215674231297707,
+          "design_range_AU": 1.0215674231297707,
+          "solar_mask_visible_fraction": 1.0
+        }
+      }
+    },
+    "destination_source_trade": {
+      "compute": {
+        "near_side_source_DC_W": 14090576.504439263,
+        "near_side_optical_square_m": 529,
+        "dc_at_local_rf_gateway_or_direct_load_W": 1000000.0
+      },
+      "station_demo": {
+        "near_side_source_DC_W": 29052507404.927074,
+        "near_side_optical_square_m": 173347,
+        "dc_at_local_rf_gateway_or_direct_load_W": 2632478.8228196222
+      },
+      "mercury": {
+        "near_side_source_DC_W": 8618448576.173538,
+        "near_side_optical_square_m": 93820,
+        "dc_at_local_rf_gateway_or_direct_load_W": 6992309.966756128
+      },
+      "moon": {
+        "near_side_source_DC_W": 134307560.8140193,
+        "near_side_optical_square_m": 10182,
+        "dc_at_local_rf_gateway_or_direct_load_W": 1992969.8258163023
+      },
+      "earth": {
+        "near_side_source_DC_W": 431844429.8489103,
+        "near_side_optical_square_m": 10182,
+        "dc_at_local_rf_gateway_or_direct_load_W": 20542000.178622436
+      }
+    },
+    "low_flux_comparison": [
+      {
+        "flux_W_m2": 0.001,
+        "optical": 0.009639162592171407,
+        "rectenna": 0.03,
+        "earth": 0.03
+      },
+      {
+        "flux_W_m2": 0.01,
+        "optical": 0.08017060359438198,
+        "rectenna": 0.15,
+        "earth": 0.15
+      },
+      {
+        "flux_W_m2": 0.1,
+        "optical": 0.15870886569270382,
+        "rectenna": 0.32499999999999996,
+        "earth": 0.3
+      },
+      {
+        "flux_W_m2": 1.0,
+        "optical": 0.20474294128704643,
+        "rectenna": 0.5,
+        "earth": 0.3
+      },
+      {
+        "flux_W_m2": 15.0,
+        "optical": 0.2519925622700131,
+        "rectenna": 0.72,
+        "earth": 0.3
+      },
+      {
+        "flux_W_m2": 300.0,
+        "optical": 0.30368942211312633,
+        "rectenna": 0.72,
+        "earth": 0.3
+      },
+      {
+        "flux_W_m2": 32000.0,
+        "optical": 0.35,
+        "rectenna": 0.72,
+        "earth": 0.3
+      }
+    ],
+    "one_MW_short_feeder": {
+      "load_W": 1000000,
+      "load_side_line_current_A": 1020.4081632653061,
+      "cable_heat_W": 19644.592530889902,
+      "source_DC_W": 1040052.755796196,
+      "conductor_kg": 243.0,
+      "harness_and_endpoint_allowance_kg": 319.0
+    },
+    "local_PV_sunlit_area_m2": 3375.7466054883644,
+    "jitter": [
+      {
+        "offset_over_radius": 0,
+        "capture": 0.8627900961094104
+      },
+      {
+        "offset_over_radius": 0.1,
+        "capture": 0.8597688192569091
+      },
+      {
+        "offset_over_radius": 0.2,
+        "capture": 0.8523468016457807
+      },
+      {
+        "offset_over_radius": 0.4,
+        "capture": 0.8402875014331664
+      },
+      {
+        "offset_over_radius": 0.7,
+        "capture": 0.781248207687041
+      }
+    ],
+    "thermal_stress": {
+      "optical_space": {
+        "open_circuit_full_flux_skin_K": 295.9296084529304,
+        "open_circuit_full_launch_intercept_skin_K": 307.7006363351789,
+        "solar_leakage_or_added_heat_margin_at_open_circuit_W_m2": 114.98823247273452
+      },
+      "rf_space": {
+        "open_circuit_full_flux_skin_K": 295.74770295643145,
+        "open_circuit_full_launch_intercept_skin_K": 307.51026148082684,
+        "solar_leakage_or_added_heat_margin_at_open_circuit_W_m2": 115.75738921012265
+      },
+      "rf_mercury": {
+        "open_circuit_full_flux_skin_K": 328.5958571179251,
+        "open_circuit_full_launch_intercept_skin_K": 336.94299615230176,
+        "solar_leakage_or_added_heat_margin_at_open_circuit_W_m2": 65.73106680595299
+      },
+      "rf_moon": {
+        "open_circuit_full_flux_skin_K": 313.1029970272216,
+        "open_circuit_full_launch_intercept_skin_K": 323.69259393578653,
+        "solar_leakage_or_added_heat_margin_at_open_circuit_W_m2": 86.70450014013875
+      },
+      "rf_earth": {
+        "open_circuit_full_flux_skin_K": 306.58969838365556,
+        "open_circuit_full_launch_intercept_skin_K": 306.6602764050845,
+        "solar_leakage_or_added_heat_margin_at_open_circuit_W_m2": 85.55196047560015
+      }
+    },
+    "mercury_hot_ground_added_W_m2": 2846.0273705963227,
+    "mercury_hot_ground_trial_peak_K": 533.0040129367287,
+    "earth_solar_absorptance_0p2_added_W_m2": 272.23329308171515,
+    "terminal_protected_radiator_minimum_m2": 33.95046158579359,
+    "terminal_kg_per_launched_W": 0.019785714285714285,
+    "terminal_full_load_heat_W": 26000.0,
+    "band_comparison": {
+      "equal_aperture_power_area_multiplier_S_over_IR": 13225922733.602716
+    },
+    "checks": {
+      "aperture_fraction": true,
+      "jitter_monotone": true,
+      "unit_terminal_energy_balance": true,
+      "mass_sum": true,
+      "each_route_conserves_energy": true,
+      "each_receiver_passes_nominal_hot_limit": true,
+      "hot_mercury_challenge_exceeds_limit": true,
+      "shaded_mercury_full_intercept_open_circuit_below_cap": true,
+      "earth_peak_all_intercept_screen": true,
+      "coronal_full_shell_fails": true,
+      "solar_power_inputs_nonnegative": true
+    },
+    "receiver_spatial_check": {
+      "samples_on_side": 401,
+      "peak_over_square_mean": 14.483569238997593,
+      "assumed_profile": "single guarded core, halo ignored, 0.1 radius offset; independent tile loads",
+      "cases": [
+        {
+          "kind": "optical_space",
+          "mean_W_m2": 0.29,
+          "homogeneous_eff": 0.18155548210972755,
+          "pixelwise_independent_eff": 0.2090949774998108
+        },
+        {
+          "kind": "optical_space",
+          "mean_W_m2": 15.0,
+          "homogeneous_eff": 0.2519925622700131,
+          "pixelwise_independent_eff": 0.2788274596731105
+        },
+        {
+          "kind": "rf_earth",
+          "mean_W_m2": 0.02,
+          "homogeneous_eff": 0.20268024924119668,
+          "pixelwise_independent_eff": 0.27340745598627686
+        }
+      ]
+    }
+  },
+  "local_compute_block": {
+    "net_user_W": 1000,
+    "range_AU": 0.0001,
+    "source_DC_W": 14125.653437966837,
+    "launched_W": 4943.978703288392,
+    "head_count": 1,
+    "receiver": {
+      "type": "optical_space",
+      "required_output_W": 1000,
+      "incident_W": 4202.381897795134,
+      "housekeeping_W": 14.450000000000001,
+      "conversion_heat_including_housekeeping_W": 3202.381897795134,
+      "mean_flux_W_m2": 14.541113833201157,
+      "mean_conversion_efficiency": 0.2514570964039297,
+      "model_effective_emissivity_view": 0.12530863294136219,
+      "thermal_hold_setpoint_K": 300,
+      "incremental_thermal_W_to_hold_setpoint_if_required": 0.0,
+      "envelope_peak_W_m2": 290.82227666402315,
+      "projected_square_side_m": 17,
+      "minimum_diffraction_disk_diameter_m": 16.96864105776988,
+      "tile_count": 289,
+      "face_area_m2": 289,
+      "back_radiator_area_m2": 289,
+      "environment_heat_W": 13005,
+      "equilibrium_mean_skin_K": 300.0,
+      "equilibrium_hot_skin_K": 300.0,
+      "limit_skin_K": 320,
+      "qualified_peak_W_m2": null,
+      "assumed_cap_W_m2": 300,
+      "unit_tile_mass_kg": 5.5680000000000005,
+      "installed_tile_mass_kg": 1609.152,
+      "area_limited_by": "diffraction",
+      "tile_parts": [
+        {
+          "name": "isolated DC board",
+          "material": "Si and Al enclosure",
+          "dimensions_m": "0.12 x 0.08 x 0.025",
+          "count": 1,
+          "unit_kg": 0.13,
+          "total_kg": 0.13
+        },
+        {
+          "name": "bypass and disconnect",
+          "material": "ceramic and Cu",
+          "dimensions_m": "0.06 x 0.03 x 0.02",
+          "count": 2,
+          "unit_kg": 0.025,
+          "total_kg": 0.05
+        },
+        {
+          "name": "DC loom and plug",
+          "material": "Cu polyimide",
+          "dimensions_m": "1.0 x 0.012 x 0.008",
+          "count": 2,
+          "unit_kg": 0.055,
+          "total_kg": 0.11
+        },
+        {
+          "name": "edge frame",
+          "material": "thin wall Al",
+          "dimensions_m": "1 x 0.025 x 0.018",
+          "count": 4,
+          "unit_kg": 0.065,
+          "total_kg": 0.26
+        },
+        {
+          "name": "temperature coupon",
+          "material": "Pt alumina",
+          "dimensions_m": "0.025 x 0.015 x 0.005",
+          "count": 2,
+          "unit_kg": 0.004,
+          "total_kg": 0.008
+        },
+        {
+          "name": "rear radiator skin",
+          "material": "coated Al",
+          "dimensions_m": "1 x 1 x 0.0004",
+          "count": 1,
+          "unit_kg": 1.08,
+          "total_kg": 1.08
+        },
+        {
+          "name": "PV submodule",
+          "material": "InGaAs on thinned carrier silica cover and contacts",
+          "dimensions_m": "0.25 x 0.25 x 0.0015",
+          "count": 16,
+          "unit_kg": 0.14,
+          "total_kg": 2.24
+        },
+        {
+          "name": "spreader bond pad",
+          "material": "graphite and adhesive",
+          "dimensions_m": "0.25 x 0.25 x 0.0005",
+          "count": 16,
+          "unit_kg": 0.05,
+          "total_kg": 0.8
+        },
+        {
+          "name": "passive emissivity louver cassette",
+          "material": "Al blades and bimetal hinges",
+          "dimensions_m": "1 x 1 x 0.025",
+          "count": 1,
+          "unit_kg": 0.65,
+          "total_kg": 0.65
+        },
+        {
+          "name": "deployable hinge and strut",
+          "material": "Ti and CFRP",
+          "dimensions_m": "1 x 0.025 OD hollow",
+          "count": 2,
+          "unit_kg": 0.12,
+          "total_kg": 0.24
+        }
+      ]
+    },
+    "solar_thermal_input_W": 13005,
+    "required_absorbed_fraction_of_local_normal_sun": 0.029211709963824894,
+    "field_parts": [
+      [
+        "row conductors",
+        "insulated Al",
+        "17 m x 4 mm\u00b2",
+        34,
+        0.4896
+      ],
+      [
+        "vertical spine conductor",
+        "insulated Al",
+        "17 m x 70 mm\u00b2",
+        2,
+        4.913
+      ],
+      [
+        "load leads",
+        "insulated Al",
+        "2 m x 35 mm\u00b2",
+        2,
+        0.309
+      ],
+      [
+        "field perimeter and row tubes",
+        "CFRP",
+        "17 m OD0.06 wall0.001",
+        36,
+        5.041627890480893
+      ],
+      [
+        "grid node fitting",
+        "Ti alloy",
+        "0.06 x 0.06 x 0.03 hollow",
+        324,
+        0.035
+      ],
+      [
+        "rack feed disconnect",
+        "Cu ceramic Al",
+        "0.20 x 0.14 x 0.08",
+        2,
+        1.1
+      ]
+    ],
+    "field_kg": 222.12900405731216,
+    "tile_and_field_kg": 1831.2810040573122,
+    "bus_current_A": 20.833333333333332,
+    "uniform_row_and_short_leads_loss_bound_without_spine_W": 11.197916666666666,
+    "spatial_map_total_wire_loss_W": 19.11139189960314,
+    "peak_row_current_A": 4.760929338638087,
+    "conditioning_loss_allocated_W": 42.26875000000005,
+    "branch_current_A": 1.2254901960784312,
+    "blackout_end_K": 273.4580788329286,
+    "blackout_s": 1800,
+    "one_blackout_user_energy_J": 1800000,
+    "status": "candidate separated local load; thermal absorption and end-to-end qualification required"
+  }
+}

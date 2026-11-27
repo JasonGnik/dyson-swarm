@@ -1,0 +1,8 @@
+system	article	per_campus	size_m	materials	kg_each	conditional_local_kg_each
+Depot	Stowage and restraint rack	4	2.4 x 1.6 x 1.6, 750 kg working stock each	Al struts, fabric nests and latches	350	0
+Depot	Berth-side handling arm	2	2.4 reach, 0.6 dia base	Ti links, electric joints, compatible handling fixture	240	0
+Depot	Receiving assay and inventory drawer	1	1.3 x 0.8 x 1.5	scale surrogate via calibrated inertial measurement, optical inspection and ID reader	190	0
+Depot	Ordinary carrier docking truss	1	4 x 3 x 2.4	Al truss, compliant connector and low-speed fixtures	580	0
+Depot	Local PV and power regulation	1	4 x 4 wing plus 1.2 x 0.8 x 1.2 cabinet	Si cells, Al truss, converters and 30 kWh buffer	440	0
+Depot	Coldplate and rejection panel	2	2 x 3 x 0.08 active face	Al tubes, pumped coolant and optical coating	85	0
+Depot	Radio and service enclosure	1	1.8 x 1.4 x 1.4	Al shielding, radios, interlocks and wiring	310	0

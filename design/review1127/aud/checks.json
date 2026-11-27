@@ -1,0 +1,98 @@
+{
+  "checks": {
+    "thrust": {
+      "actual": 3.8653084311631526e+17,
+      "reference": 3.865261437611793e+17,
+      "max_relative_difference": 0.001,
+      "pass_check": true
+    },
+    "total mass": {
+      "actual": 7.885994251737542e+19,
+      "reference": 7.886025538101513e+19,
+      "max_relative_difference": 0.001,
+      "pass_check": true
+    },
+    "area": {
+      "actual": 4.077053871109868e+22,
+      "reference": 4.0770538711098686e+22,
+      "max_relative_difference": 1e-12,
+      "pass_check": true
+    },
+    "bright disk": {
+      "actual": 1.1944242285656428,
+      "reference": 1.19445480767543,
+      "max_relative_difference": 0.0003,
+      "pass_check": true
+    },
+    "shade": {
+      "actual": 0.1896548892599037,
+      "reference": 0.1896760062780808,
+      "max_relative_difference": 0.001,
+      "pass_check": true
+    },
+    "peak temperature": {
+      "actual": 357.6676824183642,
+      "reference": 357.6679694367906,
+      "max_relative_difference": 0.001,
+      "pass_check": true
+    },
+    "narrow rim": {
+      "actual": 1.1200224602105325e+17,
+      "reference": 1.1200693102486222e+17,
+      "max_relative_difference": 0.001,
+      "pass_check": true
+    },
+    "time": {
+      "actual": 54.29610441246186,
+      "reference": 54.29496885721665,
+      "max_relative_difference": 0.001,
+      "pass_check": true
+    },
+    "Neptune 1": {
+      "actual": 0.0035218067826870564,
+      "reference": 0.003521787991661468,
+      "max_relative_difference": 0.002,
+      "pass_check": true
+    },
+    "Neptune 10": {
+      "actual": 0.0035218067826870564,
+      "reference": 0.0035217903227300873,
+      "max_relative_difference": 0.002,
+      "pass_check": true
+    },
+    "Neptune 100": {
+      "actual": 0.003725620179598085,
+      "reference": 0.0037255986255355263,
+      "max_relative_difference": 0.002,
+      "pass_check": true
+    },
+    "Neptune Alpha": {
+      "actual": 0.050058263926704885,
+      "reference": 0.05006907724924383,
+      "max_relative_difference": 0.002,
+      "pass_check": true
+    },
+    "paired cant optical force vs exact point-source limit": {
+      "actual": 4.67534246793616e+17,
+      "reference": 4.6754313598841946e+17,
+      "max_relative_difference": 0.0001,
+      "pass_check": true
+    }
+  },
+  "diagnostics": {
+    "dense_incident": 1.4575167031012763,
+    "dense_absorbed": 1.6195706233374147,
+    "dense_direct_only_block_absorbed": 0.6041022400953497,
+    "sparse_direct_only_block_absorbed": 0.20117418705730575,
+    "sparse_absorbed_after_bolometric_shade": 1.01375892838528,
+    "CAD_fixed_foil_kg": 3.587807406576684e+19,
+    "CAD_fixed_film_fraction": 0.8877039239531078,
+    "older_passive_30deg_ShK_N": 7.980520977615786e+16,
+    "ShK_75deg_accel": 1.4978657166329344e-13,
+    "ideal_polar_no_return_check_N": 4.6754313598841946e+17,
+    "paired_final_improvement": 0.22277891030512276,
+    "paired_final_vs_control_trimmed": 0.1801679852917899,
+    "paired_final_alpha_Myr": 44.602765407313065,
+    "bom_csv_data_lines": 9817
+  }
+}

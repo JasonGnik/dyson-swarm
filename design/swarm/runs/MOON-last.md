@@ -1,0 +1,12 @@
+The lunar design selects an **uncrewed factory near Shackleton–de Gerlache Connecting Ridge**. Its first useful products are cast glass and mixed-metal blanks. The solar-cell pilot uses imported high-purity silicon while it tests lunar feedstock. The freight design covers surface handling, energy and annual capacity. Accelerator construction and aiming details are excluded.
+
+[Technical design](/workspace/dyson-swarm/design/swarm/moon/notes/design.md) · [Factory interface and phased exports](/workspace/dyson-swarm/design/swarm/moon/out/moon.json) · [CAD specification](/workspace/dyson-swarm/design/swarm/moon/notes/cad_spec.md) · [Iteration record](/workspace/dyson-swarm/design/swarm/moon/notes/iterations.md) · [Base layout](/workspace/dyson-swarm/design/swarm/moon/out/layout.png)
+
+- **Seed:** 69 equipment lines total **100.0 t**, split into 60.425 t and 39.575 t cargo loads. Six mobile robots operate the plant. The manifest has zero unallocated mass-growth margin.
+- **Power:** 408 kW of installed PV supplies a modeled 258 kW during illuminated periods after losses and mutual shading. Scheduled peak demand is 228 kW.
+- **Storage:** The 1.68 MWh battery supports **217 hours at 5 kW** at assumed end of life. The simulated 8,766-hour year served all survival demand and 3,997 production hours. Actual ridge illumination remains unverified.
+- **Production:** One mature block processes **127 t of regolith per year**, yielding 46.2 t of glass stock, 4.14 t of mixed-metal blanks and 3.99 t of oxygen at the gas receiver.
+- **Solar cells:** The pilot targets **1,559 m²/year** of accepted coupons. Local 6N silicon production, flight-cell qualification and electrode service life remain open.
+- **Replication:** Each additional 100 t block can supply **13.92 t locally** and requires **86.08 t from Earth**. A mature block also needs about 2.34 t/year of operating imports.
+- **Freight:** Eight blocks could offer 241.5 t/year at the surface. The assumed service could dispatch **110.1 t of glass and 9.9 t of alloy annually**. Confirmed delivery remains zero pending a qualified carrier and receiver.
+- **Petawatt comparison:** At the current collector’s **22.93 W/kg**, adding 1 PW of collector DC per year requires **4.36 × 10¹³ kg/year** of complete collectors and about **7.64 TW** of mean lunar departure electricity in the modeled case.

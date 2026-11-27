@@ -1,0 +1,180 @@
+Running experiment.py
+tide/polar/step 4.5s q1/q5 raw 2 10
+baseline/polar/step 5.3s q1/q5 raw 121 556
+baseline/alpha/step 5.3s q1/q5 raw 113 525
+fastest/polar/step 5.5s q1/q5 raw 24 97
+fastest/alpha/step 5.5s q1/q5 raw 16 75
+caplan/polar/step 5.5s q1/q5 raw 2 13
+caplan/alpha/step 5.5s q1/q5 raw 4 14
+stretch/polar/step 5.5s q1/q5 raw 2 7
+stretch/alpha/step 5.5s q1/q5 raw 1 12
+ceiling/polar/step 5.6s q1/q5 raw 0 0
+ceiling/alpha/step 5.6s q1/q5 raw 0 0
+baseline/polar/brake 5.2s q1/q5 raw 108 507
+baseline/alpha/brake 5.2s q1/q5 raw 115 494
+fastest/polar/brake 5.3s q1/q5 raw 24 88
+fastest/alpha/brake 5.2s q1/q5 raw 17 70
+caplan/polar/brake 5.2s q1/q5 raw 2 13
+caplan/alpha/brake 5.2s q1/q5 raw 4 14
+stretch/polar/brake 5.3s q1/q5 raw 2 7
+stretch/alpha/brake 5.2s q1/q5 raw 1 12
+baseline/alpha/smooth 5.6s q1/q5 raw 118 522
+baseline/alpha/impulse 5.5s q1/q5 raw 1 2
+grid-5e-13/polar/step 4.6s q1/q5 raw 85 360
+grid-5e-13/alpha/step 4.5s q1/q5 raw 78 313
+grid-1e-12/polar/step 4.6s q1/q5 raw 138 499
+grid-1e-12/alpha/step 4.6s q1/q5 raw 128 455
+grid-2e-12/polar/step 4.7s q1/q5 raw 162 574
+grid-2e-12/alpha/step 4.7s q1/q5 raw 143 552
+grid-4e-12/polar/step 4.9s q1/q5 raw 165 637
+grid-4e-12/alpha/step 4.9s q1/q5 raw 148 614
+grid-8e-12/polar/step 5.1s q1/q5 raw 130 660
+grid-8e-12/alpha/step 5.1s q1/q5 raw 134 630
+grid-1.2e-11/polar/step 5.2s q1/q5 raw 133 695
+grid-1.2e-11/alpha/step 5.2s q1/q5 raw 129 676
+grid-1.7e-11/polar/step 5.2s q1/q5 raw 113 566
+grid-1.7e-11/alpha/step 5.2s q1/q5 raw 122 580
+tide/polar/fine 8.7s q1/q5 raw 2 10
+baseline/alpha/fine 10.5s q1/q5 raw 110 526
+stretch/alpha/fine 18.1s q1/q5 raw 1 12
+Running rare_flux.py
+0/polar/2000 4.5s 498 2.084653506411721e-07
+0/polar/1000 9.0s 498 2.084656257356878e-07
+1e-14/polar/2000 4.6s 556 2.5084200524477855e-07
+1e-14/alpha/2000 4.5s 553 2.485132969386477e-07
+1.5e-14/polar/2000 4.5s 607 2.9078414554659593e-07
+1.5e-14/alpha/2000 4.6s 607 2.905081493614812e-07
+2e-14/polar/2000 4.5s 690 3.722289925477019e-07
+2e-14/alpha/2000 4.5s 689 3.5856368688807406e-07
+2e-14/alpha/1000 8.7s 689 3.5855631470853266e-07
+2.5e-14/polar/2000 4.5s 788 4.5362656104415846e-07
+2.5e-14/alpha/2000 4.6s 776 4.3795245535364206e-07
+3e-14/polar/2000 4.5s 900 5.506648881413913e-07
+3e-14/alpha/2000 4.5s 927 5.603724996202465e-07
+1e-13/polar/2000 4.6s 3956 6.528193031435524e-06
+1e-13/alpha/2000 4.5s 3788 6.403848899959583e-06
+1e-13/alpha/1000 8.9s 3783 6.404411461654904e-06
+3e-13/polar/2000 4.6s 7836 3.7656353562802686e-05
+3e-13/alpha/2000 4.6s 7834 3.7553019509363185e-05
+1e-12/polar/2000 4.6s 11413 0.00018057323124138412
+1e-12/alpha/2000 4.6s 11430 0.00018232062895047997
+3e-12/polar/2000 4.7s 10903 0.000684277020840838
+3e-12/alpha/2000 4.7s 10876 0.0006647780995723753
+1e-11/polar/2000 4.6s 6406 0.0020811964503106304
+1e-11/alpha/2000 4.5s 6368 0.0020142632412914426
+1.61e-13/polar/2000 4.5s 5627 1.4902187649365917e-05
+4.28e-13/polar/2000 4.6s 8991 5.980115034341296e-05
+2.3e-11/polar/2000 4.3s 3236 0.0014352488910857775
+2.3e-11/alpha/2000 4.3s 3125 0.001391248454814897
+2.3e-11/alpha/1000 8.4s 3002 0.001408301216427249
+Running validation.py
+{
+  "ias15": [
+    {
+      "a_au": 1000.0,
+      "initial_e": 0.0,
+      "orbital_periods": 208.66981427604057,
+      "a_engine_over_solar_gravity": 0.0003,
+      "predicted_e_vector": [
+        0.3512731218919015,
+        0.07120658701194958,
+        0.0
+      ],
+      "ias15_e_vector": [
+        0.35120076354266594,
+        0.071158628008546,
+        4.033647252099648e-05
+      ],
+      "abs_vector_error": 9.572266046762435e-05
+    },
+    {
+      "a_au": 1000.0,
+      "initial_e": 0.75,
+      "orbital_periods": 208.66981427604057,
+      "a_engine_over_solar_gravity": 0.0003,
+      "predicted_e_vector": [
+        0.6810356692317903,
+        0.38451325944045944,
+        0.45272575220037325
+      ],
+      "ias15_e_vector": [
+        0.6809177675354894,
+        0.3844371291255543,
+        0.452924847186833
+      ],
+      "abs_vector_error": 0.00024358868707638321
+    }
+  ],
+  "stark_channel": {
+    "analytic_critical_a_over_r_stark": 0.4142135623730948,
+    "test_initial_a_au": [
+      4000.0,
+      4300.0
+    ],
+    "channel_open": [
+      false,
+      true
+    ],
+    "final_r_au": [
+      5300.890566701901,
+      3984159.931197739
+    ]
+  },
+  "kepler_flux": {
+    "kepler_exact": 0.0013205718261169134,
+    "kepler_backward_replicates": [
+      0.0013171187193914736,
+      0.0013316569483465329,
+      0.0013346558985333943,
+      0.0013206979477006383
+    ],
+    "relative_error": 0.004134990818449369
+  },
+  "circular_45au_planet_rings": {
+    "g_rad_per_myr": 1.704958346993718,
+    "precession_period_myr": 3.6852427030011996,
+    "alpha_e_max": {
+      "baseline": 0.21175178381350748,
+      "fastest": 1.0863787169562555,
+      "caplan": 9.206599296239455,
+      "stretch": 14.638492881020733,
+      "ceiling": 292.7698576204146
+    }
+  },
+  "analytic_tiers": {
+    "baseline": {
+      "r_stark_au": 16057.076887794881,
+      "delta_v_3myr_kms": 2.1774744000000004,
+      "omega_at_10000au_per_myr": 3.655358283462923
+    },
+    "fastest": {
+      "r_stark_au": 7089.072229078466,
+      "delta_v_3myr_kms": 11.171390400000002,
+      "omega_at_10000au_per_myr": 18.753577280374998
+    },
+    "caplan": {
+      "r_stark_au": 2435.17628071415,
+      "delta_v_3myr_kms": 94.67280000000001,
+      "omega_at_10000au_per_myr": 158.9286210201271
+    },
+    "stretch": {
+      "r_stark_au": 1931.2204109235693,
+      "delta_v_3myr_kms": 150.529752,
+      "omega_at_10000au_per_myr": 252.6965074220021
+    },
+    "ceiling": {
+      "r_stark_au": 431.8340118360178,
+      "delta_v_3myr_kms": 3010.59504,
+      "omega_at_10000au_per_myr": 5053.93014844004
+    }
+  },
+  "tide_at_z_10000au_m_s2": 8.491712351109173e-15,
+  "alpha_ecliptic_latitude_deg": -42.59432542807212,
+  "period_au_myr": {
+    "3000": 0.16431987066062587,
+    "10000": 1.000018886746179,
+    "100000": 31.623373853038945
+  },
+  "vcirc_10000au_kms": 0.2978469182967693
+}
+Running report.py

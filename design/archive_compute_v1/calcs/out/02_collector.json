@@ -1,0 +1,1486 @@
+{
+  "side": {
+    "value": 50.0,
+    "unit": "meter"
+  },
+  "area": {
+    "value": 2500.0,
+    "unit": "meter ** 2"
+  },
+  "mass": {
+    "value": 715.3683217333279,
+    "unit": "kilogram"
+  },
+  "areal_density": {
+    "value": 0.28614732869333115,
+    "unit": "kilogram / meter ** 2"
+  },
+  "mass_by_item": {
+    "polyimide_film": {
+      "value": 88.75,
+      "unit": "kilogram"
+    },
+    "pv_and_coatings": {
+      "value": 102.5,
+      "unit": "kilogram"
+    },
+    "wiring": {
+      "value": 23.34047967114865,
+      "unit": "kilogram"
+    },
+    "structure": {
+      "value": 459.7778420621793,
+      "unit": "kilogram"
+    },
+    "attitude_control": {
+      "value": 16.0,
+      "unit": "kilogram"
+    },
+    "redundant_sensing_and_safing": {
+      "value": 10.0,
+      "unit": "kilogram"
+    },
+    "comms_avionics": {
+      "value": 15.0,
+      "unit": "kilogram"
+    }
+  },
+  "areal_by_item": {
+    "polyimide_film": {
+      "value": 0.0355,
+      "unit": "kilogram / meter ** 2"
+    },
+    "pv_and_coatings": {
+      "value": 0.041,
+      "unit": "kilogram / meter ** 2"
+    },
+    "wiring": {
+      "value": 0.00933619186845946,
+      "unit": "kilogram / meter ** 2"
+    },
+    "structure": {
+      "value": 0.1839111368248717,
+      "unit": "kilogram / meter ** 2"
+    },
+    "attitude_control": {
+      "value": 0.0064,
+      "unit": "kilogram / meter ** 2"
+    },
+    "redundant_sensing_and_safing": {
+      "value": 0.004,
+      "unit": "kilogram / meter ** 2"
+    },
+    "comms_avionics": {
+      "value": 0.006,
+      "unit": "kilogram / meter ** 2"
+    }
+  },
+  "baseline_conversion_eff": {
+    "value": 0.2,
+    "unit": "dimensionless"
+  },
+  "cell_reference_efficiency": {
+    "value": 0.2,
+    "unit": "dimensionless"
+  },
+  "baseline_side": {
+    "value": 50.0,
+    "unit": "meter"
+  },
+  "baseline_areal_density": {
+    "value": 0.29,
+    "unit": "kilogram / meter ** 2"
+  },
+  "solar_flux": {
+    "value": 1361.1664654085753,
+    "unit": "watt / meter ** 2"
+  },
+  "orbit_radius": {
+    "value": 0.9999999999999999,
+    "unit": "astronomical_unit"
+  },
+  "hybrid_bol": {
+    "temperature": {
+      "value": 277.81874226854455,
+      "unit": "kelvin"
+    },
+    "cell_conversion": {
+      "value": 0.21545175587590612,
+      "unit": "dimensionless"
+    },
+    "gross_dc": {
+      "value": 219949.27875875877,
+      "unit": "watt"
+    },
+    "bus_dc": {
+      "value": 211239.2873199119,
+      "unit": "watt"
+    },
+    "membrane_heat": {
+      "value": 984683.0431278299,
+      "unit": "watt"
+    },
+    "absorptance": 0.354,
+    "emissivity_sum": 1.166
+  },
+  "aperture_to_bus_efficiency": {
+    "value": 6.207595990296606,
+    "unit": "percent"
+  },
+  "hybrid_open_circuit": {
+    "temperature": {
+      "value": 292.1803829733559,
+      "unit": "kelvin"
+    },
+    "cell_conversion": {
+      "value": 0.0,
+      "unit": "dimensionless"
+    },
+    "gross_dc": {
+      "value": 0.0,
+      "unit": "watt"
+    },
+    "bus_dc": {
+      "value": 0.0,
+      "unit": "watt"
+    },
+    "membrane_heat": {
+      "value": 1204632.3218865888,
+      "unit": "watt"
+    },
+    "absorptance": 0.354,
+    "emissivity_sum": 1.166
+  },
+  "hybrid_eol_scenario": {
+    "temperature": {
+      "value": 280.35874558150914,
+      "unit": "kelvin"
+    },
+    "cell_conversion": {
+      "value": 0.17969089031523158,
+      "unit": "dimensionless"
+    },
+    "gross_dc": {
+      "value": 183441.91052737783,
+      "unit": "watt"
+    },
+    "bus_dc": {
+      "value": 176177.61087049366,
+      "unit": "watt"
+    },
+    "membrane_heat": {
+      "value": 1021190.4113592103,
+      "unit": "watt"
+    },
+    "absorptance": 0.354,
+    "emissivity_sum": 1.166
+  },
+  "scenario_years": {
+    "value": 5.0,
+    "unit": "year"
+  },
+  "scenario_loss_rate": {
+    "value": 0.03,
+    "unit": "1 / year"
+  },
+  "scenario_puncture_loss": {
+    "value": 0.02,
+    "unit": "dimensionless"
+  },
+  "full_pv_bol": {
+    "temperature": {
+      "value": 318.44678673032894,
+      "unit": "kelvin"
+    },
+    "cell_conversion": {
+      "value": 0.18457444208495,
+      "unit": "dimensionless"
+    },
+    "gross_dc": {
+      "value": 628091.352343828,
+      "unit": "watt"
+    },
+    "bus_dc": {
+      "value": 603218.9347910123,
+      "unit": "watt"
+    },
+    "membrane_heat": {
+      "value": 2434533.1948254663,
+      "unit": "watt"
+    },
+    "absorptance": 0.9,
+    "emissivity_sum": 1.67
+  },
+  "mirror_temperature": {
+    "value": 234.66011884209877,
+    "unit": "kelvin"
+  },
+  "mirror_receiver_dc_example": {
+    "value": 763614.3870942107,
+    "unit": "watt"
+  },
+  "mirror_optical_intercept_assumption": 0.85,
+  "receiver_efficiency_assumption": 0.3,
+  "spread_pitch": {
+    "value": 5.0,
+    "unit": "millimeter"
+  },
+  "temperature_ripple": {
+    "value": 0.21542600434180922,
+    "unit": "kelvin"
+  },
+  "temperature_coefficient": {
+    "value": -0.0038,
+    "unit": "1 / kelvin"
+  },
+  "cell_reference_temperature": {
+    "value": 298.15,
+    "unit": "kelvin"
+  },
+  "trunk_voltage": {
+    "value": 1000.0,
+    "unit": "volt"
+  },
+  "trunk_current": {
+    "value": 27.493659844844846,
+    "unit": "ampere"
+  },
+  "trunk_conductor_area": {
+    "value": 3.093036732545045,
+    "unit": "millimeter ** 2"
+  },
+  "bus_losses": {
+    "value": 8.709991438846862,
+    "unit": "kilowatt"
+  },
+  "srp_pressure": {
+    "value": 4.540362604480781e-06,
+    "unit": "pascal"
+  },
+  "srp_force": {
+    "value": 0.018820166224581197,
+    "unit": "newton"
+  },
+  "srp_acceleration": {
+    "value": 2.6308358439719816e-05,
+    "unit": "meter / second ** 2"
+  },
+  "thermal_recoil_radial": {
+    "value": -0.0010028297372923801,
+    "unit": "newton"
+  },
+  "net_radial_acceleration": {
+    "value": 2.4906521502262847e-05,
+    "unit": "meter / second ** 2"
+  },
+  "wheel_only_saturation_example": {
+    "value": 14.759581528826752,
+    "unit": "hour"
+  },
+  "wheel_momentum_example": {
+    "value": 10.0,
+    "unit": "meter * newton * second"
+  },
+  "max_single_axis_pressure_offset": {
+    "value": 29.427874674698444,
+    "unit": "millimeter"
+  },
+  "pv_aperture_fraction": {
+    "value": 0.3,
+    "unit": "dimensionless"
+  },
+  "vane_count": 4,
+  "vane_width": {
+    "value": 2.0,
+    "unit": "meter"
+  },
+  "vane_length": {
+    "value": 2.0,
+    "unit": "meter"
+  },
+  "vane_cant_for_torque": {
+    "value": 45.0,
+    "unit": "degree"
+  },
+  "srp_to_solar_gravity": {
+    "value": 0.004436422919781496,
+    "unit": "dimensionless"
+  },
+  "pressure_center_offset": {
+    "value": 10.0,
+    "unit": "millimeter"
+  },
+  "disturbance_torque": {
+    "value": 0.000188201662245812,
+    "unit": "meter * newton"
+  },
+  "vane_pitch_torque": {
+    "value": 0.000553837493013968,
+    "unit": "meter * newton"
+  },
+  "vane_yaw_torque": {
+    "value": 0.001175307596017682,
+    "unit": "meter * newton"
+  },
+  "pitch_inertia": {
+    "value": 209049.2338428445,
+    "unit": "kilogram * meter ** 2"
+  },
+  "net_pitch_accel": {
+    "value": 1.7490417163787722e-09,
+    "unit": "radian / second ** 2"
+  },
+  "yaw_accel": {
+    "value": 2.811078458439209e-09,
+    "unit": "radian / second ** 2"
+  },
+  "assumed_pointing_error": {
+    "value": 5.0,
+    "unit": "degree"
+  },
+  "pointing_cosine_loss": {
+    "value": 0.003805301908254455,
+    "unit": "dimensionless"
+  },
+  "pitch_slew_ideal": {
+    "value": 14127.118810858552,
+    "unit": "second"
+  },
+  "membrane_tension": {
+    "value": 1.0,
+    "unit": "newton / meter"
+  },
+  "one_way_sag": {
+    "value": 2.335449014679802,
+    "unit": "millimeter"
+  },
+  "boom_compression": {
+    "value": 35.35533905932737,
+    "unit": "newton"
+  },
+  "ideal_boom_euler_load": {
+    "value": 1225.6548845061761,
+    "unit": "newton"
+  },
+  "edge_in_plane_deflection": {
+    "value": 0.15362160653096718,
+    "unit": "meter"
+  },
+  "ideal_bol_count_for_target_at_dc_bus": 4733968,
+  "ideal_eol_count_for_target_at_dc_bus": 5676091,
+  "phases": {
+    "phase1": {
+      "side": {
+        "value": 50.0,
+        "unit": "meter"
+      },
+      "area": {
+        "value": 2500.0,
+        "unit": "meter ** 2"
+      },
+      "mass": {
+        "value": 715.3683217333279,
+        "unit": "kilogram"
+      },
+      "areal_density": {
+        "value": 0.28614732869333115,
+        "unit": "kilogram / meter ** 2"
+      },
+      "mass_by_item": {
+        "polyimide_film": {
+          "value": 88.75,
+          "unit": "kilogram"
+        },
+        "pv_and_coatings": {
+          "value": 102.5,
+          "unit": "kilogram"
+        },
+        "wiring": {
+          "value": 23.34047967114865,
+          "unit": "kilogram"
+        },
+        "structure": {
+          "value": 459.7778420621793,
+          "unit": "kilogram"
+        },
+        "attitude_control": {
+          "value": 16.0,
+          "unit": "kilogram"
+        },
+        "redundant_sensing_and_safing": {
+          "value": 10.0,
+          "unit": "kilogram"
+        },
+        "comms_avionics": {
+          "value": 15.0,
+          "unit": "kilogram"
+        }
+      },
+      "areal_by_item": {
+        "polyimide_film": {
+          "value": 0.0355,
+          "unit": "kilogram / meter ** 2"
+        },
+        "pv_and_coatings": {
+          "value": 0.041,
+          "unit": "kilogram / meter ** 2"
+        },
+        "wiring": {
+          "value": 0.00933619186845946,
+          "unit": "kilogram / meter ** 2"
+        },
+        "structure": {
+          "value": 0.1839111368248717,
+          "unit": "kilogram / meter ** 2"
+        },
+        "attitude_control": {
+          "value": 0.0064,
+          "unit": "kilogram / meter ** 2"
+        },
+        "redundant_sensing_and_safing": {
+          "value": 0.004,
+          "unit": "kilogram / meter ** 2"
+        },
+        "comms_avionics": {
+          "value": 0.006,
+          "unit": "kilogram / meter ** 2"
+        }
+      },
+      "baseline_conversion_eff": {
+        "value": 0.2,
+        "unit": "dimensionless"
+      },
+      "cell_reference_efficiency": {
+        "value": 0.2,
+        "unit": "dimensionless"
+      },
+      "baseline_side": {
+        "value": 50.0,
+        "unit": "meter"
+      },
+      "baseline_areal_density": {
+        "value": 0.29,
+        "unit": "kilogram / meter ** 2"
+      },
+      "solar_flux": {
+        "value": 1361.1664654085753,
+        "unit": "watt / meter ** 2"
+      },
+      "orbit_radius": {
+        "value": 0.9999999999999999,
+        "unit": "astronomical_unit"
+      },
+      "hybrid_bol": {
+        "temperature": {
+          "value": 277.81874226854455,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.21545175587590612,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 219949.27875875877,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 211239.2873199119,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 984683.0431278299,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "aperture_to_bus_efficiency": {
+        "value": 6.207595990296606,
+        "unit": "percent"
+      },
+      "hybrid_open_circuit": {
+        "temperature": {
+          "value": 292.1803829733559,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.0,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 0.0,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 0.0,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 1204632.3218865888,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "hybrid_eol_scenario": {
+        "temperature": {
+          "value": 280.35874558150914,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.17969089031523158,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 183441.91052737783,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 176177.61087049366,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 1021190.4113592103,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "scenario_years": {
+        "value": 5.0,
+        "unit": "year"
+      },
+      "scenario_loss_rate": {
+        "value": 0.03,
+        "unit": "1 / year"
+      },
+      "scenario_puncture_loss": {
+        "value": 0.02,
+        "unit": "dimensionless"
+      },
+      "full_pv_bol": {
+        "temperature": {
+          "value": 318.44678673032894,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.18457444208495,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 628091.352343828,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 603218.9347910123,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 2434533.1948254663,
+          "unit": "watt"
+        },
+        "absorptance": 0.9,
+        "emissivity_sum": 1.67
+      },
+      "mirror_temperature": {
+        "value": 234.66011884209877,
+        "unit": "kelvin"
+      },
+      "mirror_receiver_dc_example": {
+        "value": 763614.3870942107,
+        "unit": "watt"
+      },
+      "mirror_optical_intercept_assumption": 0.85,
+      "receiver_efficiency_assumption": 0.3,
+      "spread_pitch": {
+        "value": 5.0,
+        "unit": "millimeter"
+      },
+      "temperature_ripple": {
+        "value": 0.21542600434180922,
+        "unit": "kelvin"
+      },
+      "temperature_coefficient": {
+        "value": -0.0038,
+        "unit": "1 / kelvin"
+      },
+      "cell_reference_temperature": {
+        "value": 298.15,
+        "unit": "kelvin"
+      },
+      "trunk_voltage": {
+        "value": 1000.0,
+        "unit": "volt"
+      },
+      "trunk_current": {
+        "value": 27.493659844844846,
+        "unit": "ampere"
+      },
+      "trunk_conductor_area": {
+        "value": 3.093036732545045,
+        "unit": "millimeter ** 2"
+      },
+      "bus_losses": {
+        "value": 8.709991438846862,
+        "unit": "kilowatt"
+      },
+      "srp_pressure": {
+        "value": 4.540362604480781e-06,
+        "unit": "pascal"
+      },
+      "srp_force": {
+        "value": 0.018820166224581197,
+        "unit": "newton"
+      },
+      "srp_acceleration": {
+        "value": 2.6308358439719816e-05,
+        "unit": "meter / second ** 2"
+      },
+      "thermal_recoil_radial": {
+        "value": -0.0010028297372923801,
+        "unit": "newton"
+      },
+      "net_radial_acceleration": {
+        "value": 2.4906521502262847e-05,
+        "unit": "meter / second ** 2"
+      },
+      "wheel_only_saturation_example": {
+        "value": 14.759581528826752,
+        "unit": "hour"
+      },
+      "wheel_momentum_example": {
+        "value": 10.0,
+        "unit": "meter * newton * second"
+      },
+      "max_single_axis_pressure_offset": {
+        "value": 29.427874674698444,
+        "unit": "millimeter"
+      },
+      "pv_aperture_fraction": {
+        "value": 0.3,
+        "unit": "dimensionless"
+      },
+      "vane_count": 4,
+      "vane_width": {
+        "value": 2.0,
+        "unit": "meter"
+      },
+      "vane_length": {
+        "value": 2.0,
+        "unit": "meter"
+      },
+      "vane_cant_for_torque": {
+        "value": 45.0,
+        "unit": "degree"
+      },
+      "srp_to_solar_gravity": {
+        "value": 0.004436422919781496,
+        "unit": "dimensionless"
+      },
+      "pressure_center_offset": {
+        "value": 10.0,
+        "unit": "millimeter"
+      },
+      "disturbance_torque": {
+        "value": 0.000188201662245812,
+        "unit": "meter * newton"
+      },
+      "vane_pitch_torque": {
+        "value": 0.000553837493013968,
+        "unit": "meter * newton"
+      },
+      "vane_yaw_torque": {
+        "value": 0.001175307596017682,
+        "unit": "meter * newton"
+      },
+      "pitch_inertia": {
+        "value": 209049.2338428445,
+        "unit": "kilogram * meter ** 2"
+      },
+      "net_pitch_accel": {
+        "value": 1.7490417163787722e-09,
+        "unit": "radian / second ** 2"
+      },
+      "yaw_accel": {
+        "value": 2.811078458439209e-09,
+        "unit": "radian / second ** 2"
+      },
+      "assumed_pointing_error": {
+        "value": 5.0,
+        "unit": "degree"
+      },
+      "pointing_cosine_loss": {
+        "value": 0.003805301908254455,
+        "unit": "dimensionless"
+      },
+      "pitch_slew_ideal": {
+        "value": 14127.118810858552,
+        "unit": "second"
+      },
+      "membrane_tension": {
+        "value": 1.0,
+        "unit": "newton / meter"
+      },
+      "one_way_sag": {
+        "value": 2.335449014679802,
+        "unit": "millimeter"
+      },
+      "boom_compression": {
+        "value": 35.35533905932737,
+        "unit": "newton"
+      },
+      "ideal_boom_euler_load": {
+        "value": 1225.6548845061761,
+        "unit": "newton"
+      },
+      "edge_in_plane_deflection": {
+        "value": 0.15362160653096718,
+        "unit": "meter"
+      },
+      "ideal_bol_count_for_target_at_dc_bus": 4733968,
+      "ideal_eol_count_for_target_at_dc_bus": 5676091
+    },
+    "phase2": {
+      "side": {
+        "value": 50.0,
+        "unit": "meter"
+      },
+      "area": {
+        "value": 2500.0,
+        "unit": "meter ** 2"
+      },
+      "mass": {
+        "value": 719.009483370482,
+        "unit": "kilogram"
+      },
+      "areal_density": {
+        "value": 0.2876037933481928,
+        "unit": "kilogram / meter ** 2"
+      },
+      "mass_by_item": {
+        "polyimide_film": {
+          "value": 88.75,
+          "unit": "kilogram"
+        },
+        "pv_and_coatings": {
+          "value": 102.5,
+          "unit": "kilogram"
+        },
+        "wiring": {
+          "value": 26.981641308302713,
+          "unit": "kilogram"
+        },
+        "structure": {
+          "value": 459.7778420621793,
+          "unit": "kilogram"
+        },
+        "attitude_control": {
+          "value": 16.0,
+          "unit": "kilogram"
+        },
+        "redundant_sensing_and_safing": {
+          "value": 10.0,
+          "unit": "kilogram"
+        },
+        "comms_avionics": {
+          "value": 15.0,
+          "unit": "kilogram"
+        }
+      },
+      "areal_by_item": {
+        "polyimide_film": {
+          "value": 0.0355,
+          "unit": "kilogram / meter ** 2"
+        },
+        "pv_and_coatings": {
+          "value": 0.041,
+          "unit": "kilogram / meter ** 2"
+        },
+        "wiring": {
+          "value": 0.010792656523321086,
+          "unit": "kilogram / meter ** 2"
+        },
+        "structure": {
+          "value": 0.1839111368248717,
+          "unit": "kilogram / meter ** 2"
+        },
+        "attitude_control": {
+          "value": 0.0064,
+          "unit": "kilogram / meter ** 2"
+        },
+        "redundant_sensing_and_safing": {
+          "value": 0.004,
+          "unit": "kilogram / meter ** 2"
+        },
+        "comms_avionics": {
+          "value": 0.006,
+          "unit": "kilogram / meter ** 2"
+        }
+      },
+      "baseline_conversion_eff": {
+        "value": 0.2,
+        "unit": "dimensionless"
+      },
+      "cell_reference_efficiency": {
+        "value": 0.2,
+        "unit": "dimensionless"
+      },
+      "baseline_side": {
+        "value": 50.0,
+        "unit": "meter"
+      },
+      "baseline_areal_density": {
+        "value": 0.29,
+        "unit": "kilogram / meter ** 2"
+      },
+      "solar_flux": {
+        "value": 4499.723852590331,
+        "unit": "watt / meter ** 2"
+      },
+      "orbit_radius": {
+        "value": 0.5499999999999999,
+        "unit": "astronomical_unit"
+      },
+      "hybrid_bol": {
+        "temperature": {
+          "value": 382.0779693722712,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.1362147432770739,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 459696.5470487384,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 441492.56378560833,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 3522559.0624937043,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "aperture_to_bus_efficiency": {
+        "value": 3.9246191832990522,
+        "unit": "percent"
+      },
+      "hybrid_open_circuit": {
+        "temperature": {
+          "value": 393.9759480301879,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.0,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 0.0,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 0.0,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 3982255.6095424425,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "hybrid_eol_scenario": {
+        "temperature": {
+          "value": 384.1576731720629,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.11330264258930386,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 382372.9525654558,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 367230.98364386376,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 3599882.6569769867,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "scenario_years": {
+        "value": 5.0,
+        "unit": "year"
+      },
+      "scenario_loss_rate": {
+        "value": 0.03,
+        "unit": "1 / year"
+      },
+      "scenario_puncture_loss": {
+        "value": 0.02,
+        "unit": "dimensionless"
+      },
+      "full_pv_bol": {
+        "temperature": {
+          "value": 442.93565466462366,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.08996290245488602,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 1012020.5450612697,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 971944.5314768434,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 9112358.12326697,
+          "unit": "watt"
+        },
+        "absorptance": 0.9,
+        "emissivity_sum": 1.67
+      },
+      "mirror_temperature": {
+        "value": 316.415639697902,
+        "unit": "kelvin"
+      },
+      "mirror_receiver_dc_example": {
+        "value": 2524345.081303176,
+        "unit": "watt"
+      },
+      "mirror_optical_intercept_assumption": 0.85,
+      "receiver_efficiency_assumption": 0.3,
+      "spread_pitch": {
+        "value": 5.0,
+        "unit": "millimeter"
+      },
+      "temperature_ripple": {
+        "value": 0.8313005159285521,
+        "unit": "kelvin"
+      },
+      "temperature_coefficient": {
+        "value": -0.0038,
+        "unit": "1 / kelvin"
+      },
+      "cell_reference_temperature": {
+        "value": 298.15,
+        "unit": "kelvin"
+      },
+      "trunk_voltage": {
+        "value": 1000.0,
+        "unit": "volt"
+      },
+      "trunk_current": {
+        "value": 57.4620683810923,
+        "unit": "ampere"
+      },
+      "trunk_conductor_area": {
+        "value": 6.464482692872884,
+        "unit": "millimeter ** 2"
+      },
+      "bus_losses": {
+        "value": 18.203983263130066,
+        "unit": "kilowatt"
+      },
+      "srp_pressure": {
+        "value": 1.5009463155308368e-05,
+        "unit": "pascal"
+      },
+      "srp_force": {
+        "value": 0.062215425535805606,
+        "unit": "newton"
+      },
+      "srp_acceleration": {
+        "value": 8.652935319317344e-05,
+        "unit": "meter / second ** 2"
+      },
+      "thermal_recoil_radial": {
+        "value": -0.00358747619743348,
+        "unit": "newton"
+      },
+      "net_radial_acceleration": {
+        "value": 8.153988326210027e-05,
+        "unit": "meter / second ** 2"
+      },
+      "wheel_only_saturation_example": {
+        "value": 4.464773412470093,
+        "unit": "hour"
+      },
+      "wheel_momentum_example": {
+        "value": 10.0,
+        "unit": "meter * newton * second"
+      },
+      "max_single_axis_pressure_offset": {
+        "value": 29.427874674698447,
+        "unit": "millimeter"
+      },
+      "pv_aperture_fraction": {
+        "value": 0.3,
+        "unit": "dimensionless"
+      },
+      "vane_count": 4,
+      "vane_width": {
+        "value": 2.0,
+        "unit": "meter"
+      },
+      "vane_length": {
+        "value": 2.0,
+        "unit": "meter"
+      },
+      "vane_cant_for_torque": {
+        "value": 45.0,
+        "unit": "degree"
+      },
+      "srp_to_solar_gravity": {
+        "value": 0.004413956271823006,
+        "unit": "dimensionless"
+      },
+      "pressure_center_offset": {
+        "value": 10.0,
+        "unit": "millimeter"
+      },
+      "disturbance_torque": {
+        "value": 0.0006221542553580561,
+        "unit": "meter * newton"
+      },
+      "vane_pitch_torque": {
+        "value": 0.0018308677455007207,
+        "unit": "meter * newton"
+      },
+      "vane_yaw_torque": {
+        "value": 0.0038853143670006017,
+        "unit": "meter * newton"
+      },
+      "pitch_inertia": {
+        "value": 209807.8091839183,
+        "unit": "kilogram * meter ** 2"
+      },
+      "net_pitch_accel": {
+        "value": 5.761051005890357e-09,
+        "unit": "radian / second ** 2"
+      },
+      "yaw_accel": {
+        "value": 9.259222481072478e-09,
+        "unit": "radian / second ** 2"
+      },
+      "assumed_pointing_error": {
+        "value": 5.0,
+        "unit": "degree"
+      },
+      "pointing_cosine_loss": {
+        "value": 0.003805301908254455,
+        "unit": "dimensionless"
+      },
+      "pitch_slew_ideal": {
+        "value": 7783.999896335225,
+        "unit": "second"
+      },
+      "membrane_tension": {
+        "value": 1.0,
+        "unit": "newton / meter"
+      },
+      "one_way_sag": {
+        "value": 7.720492610511741,
+        "unit": "millimeter"
+      },
+      "boom_compression": {
+        "value": 35.35533905932737,
+        "unit": "newton"
+      },
+      "ideal_boom_euler_load": {
+        "value": 1225.6548845061761,
+        "unit": "newton"
+      },
+      "edge_in_plane_deflection": {
+        "value": 0.15362160653096718,
+        "unit": "meter"
+      },
+      "ideal_bol_count_for_target_at_dc_bus": 2265044,
+      "ideal_eol_count_for_target_at_dc_bus": 2723082
+    },
+    "phase3": {
+      "side": {
+        "value": 50.0,
+        "unit": "meter"
+      },
+      "area": {
+        "value": 2500.0,
+        "unit": "meter ** 2"
+      },
+      "mass": {
+        "value": 719.009483370482,
+        "unit": "kilogram"
+      },
+      "areal_density": {
+        "value": 0.2876037933481928,
+        "unit": "kilogram / meter ** 2"
+      },
+      "mass_by_item": {
+        "polyimide_film": {
+          "value": 88.75,
+          "unit": "kilogram"
+        },
+        "pv_and_coatings": {
+          "value": 102.5,
+          "unit": "kilogram"
+        },
+        "wiring": {
+          "value": 26.981641308302713,
+          "unit": "kilogram"
+        },
+        "structure": {
+          "value": 459.7778420621793,
+          "unit": "kilogram"
+        },
+        "attitude_control": {
+          "value": 16.0,
+          "unit": "kilogram"
+        },
+        "redundant_sensing_and_safing": {
+          "value": 10.0,
+          "unit": "kilogram"
+        },
+        "comms_avionics": {
+          "value": 15.0,
+          "unit": "kilogram"
+        }
+      },
+      "areal_by_item": {
+        "polyimide_film": {
+          "value": 0.0355,
+          "unit": "kilogram / meter ** 2"
+        },
+        "pv_and_coatings": {
+          "value": 0.041,
+          "unit": "kilogram / meter ** 2"
+        },
+        "wiring": {
+          "value": 0.010792656523321086,
+          "unit": "kilogram / meter ** 2"
+        },
+        "structure": {
+          "value": 0.1839111368248717,
+          "unit": "kilogram / meter ** 2"
+        },
+        "attitude_control": {
+          "value": 0.0064,
+          "unit": "kilogram / meter ** 2"
+        },
+        "redundant_sensing_and_safing": {
+          "value": 0.004,
+          "unit": "kilogram / meter ** 2"
+        },
+        "comms_avionics": {
+          "value": 0.006,
+          "unit": "kilogram / meter ** 2"
+        }
+      },
+      "baseline_conversion_eff": {
+        "value": 0.2,
+        "unit": "dimensionless"
+      },
+      "cell_reference_efficiency": {
+        "value": 0.2,
+        "unit": "dimensionless"
+      },
+      "baseline_side": {
+        "value": 50.0,
+        "unit": "meter"
+      },
+      "baseline_areal_density": {
+        "value": 0.29,
+        "unit": "kilogram / meter ** 2"
+      },
+      "solar_flux": {
+        "value": 4499.723852590331,
+        "unit": "watt / meter ** 2"
+      },
+      "orbit_radius": {
+        "value": 0.5499999999999999,
+        "unit": "astronomical_unit"
+      },
+      "hybrid_bol": {
+        "temperature": {
+          "value": 382.0779693722712,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.1362147432770739,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 459696.5470487384,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 441492.56378560833,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 3522559.0624937043,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "aperture_to_bus_efficiency": {
+        "value": 3.9246191832990522,
+        "unit": "percent"
+      },
+      "hybrid_open_circuit": {
+        "temperature": {
+          "value": 393.9759480301879,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.0,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 0.0,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 0.0,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 3982255.6095424425,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "hybrid_eol_scenario": {
+        "temperature": {
+          "value": 384.1576731720629,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.11330264258930386,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 382372.9525654558,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 367230.98364386376,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 3599882.6569769867,
+          "unit": "watt"
+        },
+        "absorptance": 0.354,
+        "emissivity_sum": 1.166
+      },
+      "scenario_years": {
+        "value": 5.0,
+        "unit": "year"
+      },
+      "scenario_loss_rate": {
+        "value": 0.03,
+        "unit": "1 / year"
+      },
+      "scenario_puncture_loss": {
+        "value": 0.02,
+        "unit": "dimensionless"
+      },
+      "full_pv_bol": {
+        "temperature": {
+          "value": 442.93565466462366,
+          "unit": "kelvin"
+        },
+        "cell_conversion": {
+          "value": 0.08996290245488602,
+          "unit": "dimensionless"
+        },
+        "gross_dc": {
+          "value": 1012020.5450612697,
+          "unit": "watt"
+        },
+        "bus_dc": {
+          "value": 971944.5314768434,
+          "unit": "watt"
+        },
+        "membrane_heat": {
+          "value": 9112358.12326697,
+          "unit": "watt"
+        },
+        "absorptance": 0.9,
+        "emissivity_sum": 1.67
+      },
+      "mirror_temperature": {
+        "value": 316.415639697902,
+        "unit": "kelvin"
+      },
+      "mirror_receiver_dc_example": {
+        "value": 2524345.081303176,
+        "unit": "watt"
+      },
+      "mirror_optical_intercept_assumption": 0.85,
+      "receiver_efficiency_assumption": 0.3,
+      "spread_pitch": {
+        "value": 5.0,
+        "unit": "millimeter"
+      },
+      "temperature_ripple": {
+        "value": 0.8313005159285521,
+        "unit": "kelvin"
+      },
+      "temperature_coefficient": {
+        "value": -0.0038,
+        "unit": "1 / kelvin"
+      },
+      "cell_reference_temperature": {
+        "value": 298.15,
+        "unit": "kelvin"
+      },
+      "trunk_voltage": {
+        "value": 1000.0,
+        "unit": "volt"
+      },
+      "trunk_current": {
+        "value": 57.4620683810923,
+        "unit": "ampere"
+      },
+      "trunk_conductor_area": {
+        "value": 6.464482692872884,
+        "unit": "millimeter ** 2"
+      },
+      "bus_losses": {
+        "value": 18.203983263130066,
+        "unit": "kilowatt"
+      },
+      "srp_pressure": {
+        "value": 1.5009463155308368e-05,
+        "unit": "pascal"
+      },
+      "srp_force": {
+        "value": 0.062215425535805606,
+        "unit": "newton"
+      },
+      "srp_acceleration": {
+        "value": 8.652935319317344e-05,
+        "unit": "meter / second ** 2"
+      },
+      "thermal_recoil_radial": {
+        "value": -0.00358747619743348,
+        "unit": "newton"
+      },
+      "net_radial_acceleration": {
+        "value": 8.153988326210027e-05,
+        "unit": "meter / second ** 2"
+      },
+      "wheel_only_saturation_example": {
+        "value": 4.464773412470093,
+        "unit": "hour"
+      },
+      "wheel_momentum_example": {
+        "value": 10.0,
+        "unit": "meter * newton * second"
+      },
+      "max_single_axis_pressure_offset": {
+        "value": 29.427874674698447,
+        "unit": "millimeter"
+      },
+      "pv_aperture_fraction": {
+        "value": 0.3,
+        "unit": "dimensionless"
+      },
+      "vane_count": 4,
+      "vane_width": {
+        "value": 2.0,
+        "unit": "meter"
+      },
+      "vane_length": {
+        "value": 2.0,
+        "unit": "meter"
+      },
+      "vane_cant_for_torque": {
+        "value": 45.0,
+        "unit": "degree"
+      },
+      "srp_to_solar_gravity": {
+        "value": 0.004413956271823006,
+        "unit": "dimensionless"
+      },
+      "pressure_center_offset": {
+        "value": 10.0,
+        "unit": "millimeter"
+      },
+      "disturbance_torque": {
+        "value": 0.0006221542553580561,
+        "unit": "meter * newton"
+      },
+      "vane_pitch_torque": {
+        "value": 0.0018308677455007207,
+        "unit": "meter * newton"
+      },
+      "vane_yaw_torque": {
+        "value": 0.0038853143670006017,
+        "unit": "meter * newton"
+      },
+      "pitch_inertia": {
+        "value": 209807.8091839183,
+        "unit": "kilogram * meter ** 2"
+      },
+      "net_pitch_accel": {
+        "value": 5.761051005890357e-09,
+        "unit": "radian / second ** 2"
+      },
+      "yaw_accel": {
+        "value": 9.259222481072478e-09,
+        "unit": "radian / second ** 2"
+      },
+      "assumed_pointing_error": {
+        "value": 5.0,
+        "unit": "degree"
+      },
+      "pointing_cosine_loss": {
+        "value": 0.003805301908254455,
+        "unit": "dimensionless"
+      },
+      "pitch_slew_ideal": {
+        "value": 7783.999896335225,
+        "unit": "second"
+      },
+      "membrane_tension": {
+        "value": 1.0,
+        "unit": "newton / meter"
+      },
+      "one_way_sag": {
+        "value": 7.720492610511741,
+        "unit": "millimeter"
+      },
+      "boom_compression": {
+        "value": 35.35533905932737,
+        "unit": "newton"
+      },
+      "ideal_boom_euler_load": {
+        "value": 1225.6548845061761,
+        "unit": "newton"
+      },
+      "edge_in_plane_deflection": {
+        "value": 0.15362160653096718,
+        "unit": "meter"
+      },
+      "ideal_bol_count_for_target_at_dc_bus": 2265044,
+      "ideal_eol_count_for_target_at_dc_bus": 2723082
+    }
+  }
+}

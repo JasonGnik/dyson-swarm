@@ -1,0 +1,331 @@
+{
+  "primary_case": "S",
+  "polar_latitude": {
+    "value": 90.0,
+    "unit": "degree"
+  },
+  "polar_screen": {
+    "1": {
+      "cap": {
+        "value": 3.788129903955537e-11,
+        "unit": "meter / second ** 2"
+      },
+      "fraction_of_cap": 0.0051315445073551605,
+      "passes": true
+    },
+    "10": {
+      "cap": {
+        "value": 3.455632071428312e-11,
+        "unit": "meter / second ** 2"
+      },
+      "fraction_of_cap": 0.005625297138116961,
+      "passes": true
+    },
+    "100": {
+      "cap": {
+        "value": 1.7456279523739322e-11,
+        "unit": "meter / second ** 2"
+      },
+      "fraction_of_cap": 0.011135796247622665,
+      "passes": true
+    }
+  },
+  "allowed_fraction_of_project_orbital_limits": 0.7,
+  "mission_source": "sim/out/mission_profile.json",
+  "alpha_cen": {
+    "acceleration": {
+      "value": 5.6329900930104056e-14,
+      "unit": "meter / second ** 2"
+    },
+    "thrust": {
+      "value": 1.1200693102486222e+17,
+      "unit": "newton"
+    },
+    "rim": {
+      "value": 35.102711953678714,
+      "unit": "degree"
+    },
+    "trace_source": "calcs/out/alpha_cap_trace.json",
+    "step_brake_caps_Myr": {
+      "0.1": {
+        "value": 1.9250593203523878e-11,
+        "unit": "meter / second ** 2"
+      },
+      "0.1333521432163324": {
+        "value": 1.1357873034083402e-11,
+        "unit": "meter / second ** 2"
+      },
+      "0.1778279410038923": {
+        "value": 6.984121511520506e-12,
+        "unit": "meter / second ** 2"
+      },
+      "0.23713737056616552": {
+        "value": 4.577331003427331e-12,
+        "unit": "meter / second ** 2"
+      },
+      "0.31622776601683794": {
+        "value": 3.332098277938866e-12,
+        "unit": "meter / second ** 2"
+      },
+      "0.4216965034285822": {
+        "value": 2.7312332028207514e-12,
+        "unit": "meter / second ** 2"
+      },
+      "0.5623413251903491": {
+        "value": 3.089652828726452e-12,
+        "unit": "meter / second ** 2"
+      },
+      "0.7498942093324558": {
+        "value": 2.4627327977180425e-12,
+        "unit": "meter / second ** 2"
+      },
+      "1.0": {
+        "value": 1.519437982624963e-12,
+        "unit": "meter / second ** 2"
+      },
+      "1.333521432163324": {
+        "value": 1.0194508882953717e-12,
+        "unit": "meter / second ** 2"
+      },
+      "1.7782794100389228": {
+        "value": 7.959590126985294e-13,
+        "unit": "meter / second ** 2"
+      },
+      "2.371373705661655": {
+        "value": 7.617260510154186e-13,
+        "unit": "meter / second ** 2"
+      },
+      "3.1622776601683795": {
+        "value": 9.476952766892498e-13,
+        "unit": "meter / second ** 2"
+      },
+      "4.216965034285822": {
+        "value": 1.4072629266858626e-12,
+        "unit": "meter / second ** 2"
+      },
+      "5.62341325190349": {
+        "value": 8.204758761303684e-13,
+        "unit": "meter / second ** 2"
+      },
+      "7.498942093324558": {
+        "value": 1.0248562652784777e-12,
+        "unit": "meter / second ** 2"
+      },
+      "10.0": {
+        "value": 7.705270126142271e-13,
+        "unit": "meter / second ** 2"
+      }
+    },
+    "below_every_tabulated_step_brake_cap": true,
+    "tabulated_caps_cover_trip_duration": false,
+    "reference_verified_fastest_step": {
+      "a_max_m_s2": 1.1673800090394366e-12,
+      "pulses": [
+        {
+          "start_Myr": 0.0,
+          "stop_Myr": 5.963386536131528,
+          "direction_xyz": [
+            -0.37412871101802647,
+            -0.6339295144242362,
+            -0.6768759696826607
+          ],
+          "ramp_kyr": 0.0,
+          "ramp_shape": "linear"
+        },
+        {
+          "start_Myr": 5.963386536131528,
+          "stop_Myr": 11.926773072263057,
+          "direction_xyz": [
+            0.37412871101802647,
+            0.6339295144242362,
+            0.6768759696826607
+          ],
+          "ramp_kyr": 0.0,
+          "ramp_shape": "linear"
+        }
+      ],
+      "kinematics": [
+        {
+          "time_Myr": 11.926773072263057,
+          "delta_v_m_s": 0.0,
+          "distance_ly": 4.37
+        }
+      ],
+      "peak_delta_e_bound": 0.006953286720308326,
+      "peak_plane_deg_bound": 0.13101749242682498,
+      "worst_fraction_bound": 0.6953286720308326,
+      "binding_planet": "Neptune",
+      "binding_metric": "delta_e",
+      "worst_case": [
+        "nominal",
+        1
+      ]
+    },
+    "trips": {
+      "benchmark": {
+        "distance": {
+          "value": 4.37,
+          "unit": "light_year"
+        },
+        "push_brake_time": {
+          "value": 54.29496885721665,
+          "unit": "megayear"
+        },
+        "orbit_screen": {
+          "a_max_m_s2": 5.6329900930104056e-14,
+          "pulses": [
+            {
+              "start_Myr": 0,
+              "stop_Myr": 27.147484428608326,
+              "direction_xyz": [
+                -0.3741887497045952,
+                -0.6340312449097677,
+                -0.6767474861960566
+              ],
+              "ramp_kyr": 0.0,
+              "ramp_shape": "linear"
+            },
+            {
+              "start_Myr": 27.147484428608326,
+              "stop_Myr": 54.29496885721665,
+              "direction_xyz": [
+                0.3741887497045952,
+                0.6340312449097677,
+                0.6767474861960566
+              ],
+              "ramp_kyr": 0.0,
+              "ramp_shape": "linear"
+            }
+          ],
+          "kinematics": [
+            {
+              "time_Myr": 54.29496885721665,
+              "delta_v_m_s": 0.0,
+              "distance_ly": 4.370000000000001
+            }
+          ],
+          "peak_delta_e_bound": 0.0030910749256341315,
+          "peak_plane_deg_bound": 0.13917445331742442,
+          "worst_fraction_bound": 0.30910749256341313,
+          "binding_planet": "Mars",
+          "binding_metric": "delta_e",
+          "worst_case": [
+            "alternate",
+            1
+          ]
+        },
+        "passes": true
+      },
+      "present_distance": {
+        "distance": {
+          "value": 4.34407679477527,
+          "unit": "light_year"
+        },
+        "push_brake_time": {
+          "value": 54.13368817232851,
+          "unit": "megayear"
+        },
+        "orbit_screen": {
+          "a_max_m_s2": 5.6329900930104056e-14,
+          "pulses": [
+            {
+              "start_Myr": 0,
+              "stop_Myr": 27.066844086164256,
+              "direction_xyz": [
+                -0.3741887497045952,
+                -0.6340312449097677,
+                -0.6767474861960566
+              ],
+              "ramp_kyr": 0.0,
+              "ramp_shape": "linear"
+            },
+            {
+              "start_Myr": 27.066844086164256,
+              "stop_Myr": 54.13368817232851,
+              "direction_xyz": [
+                0.3741887497045952,
+                0.6340312449097677,
+                0.6767474861960566
+              ],
+              "ramp_kyr": 0.0,
+              "ramp_shape": "linear"
+            }
+          ],
+          "kinematics": [
+            {
+              "time_Myr": 54.13368817232851,
+              "delta_v_m_s": 0.0,
+              "distance_ly": 4.34407679477527
+            }
+          ],
+          "peak_delta_e_bound": 0.003089529817626792,
+          "peak_plane_deg_bound": 0.13916602250285243,
+          "worst_fraction_bound": 0.3089529817626792,
+          "binding_planet": "Mars",
+          "binding_metric": "delta_e",
+          "worst_case": [
+            "alternate",
+            1
+          ]
+        },
+        "passes": true
+      }
+    },
+    "status": "Fixed displacement relative to the unforced Sun, with instantaneous thrust reversal. Rendezvous, target motion, Galactic dynamics and cap reorientation are UNVERIFIED."
+  },
+  "retention": {
+    "source": "research/novel/C_oort/RESULT.md",
+    "saddle": {
+      "value": 174660.18795213857,
+      "unit": "astronomical_unit"
+    },
+    "initially_closed_lobe_radius": {
+      "value": 43665.04698803464,
+      "unit": "astronomical_unit"
+    },
+    "requirement": "Planets and Kuiper belt within the 50 AU baseline screen",
+    "required_radius_inside_lobe": true,
+    "samples": [
+      {
+        "initial_radius_AU": 30,
+        "initially_closed_lobe": true
+      },
+      {
+        "initial_radius_AU": 50,
+        "initially_closed_lobe": true
+      },
+      {
+        "initial_radius_AU": 2000,
+        "initially_closed_lobe": true
+      },
+      {
+        "initial_radius_AU": 5000,
+        "initially_closed_lobe": true
+      },
+      {
+        "initial_radius_AU": 10000,
+        "initially_closed_lobe": true
+      },
+      {
+        "initial_radius_AU": 20000,
+        "initially_closed_lobe": true
+      },
+      {
+        "initial_radius_AU": 50000,
+        "initially_closed_lobe": false
+      },
+      {
+        "initial_radius_AU": 100000,
+        "initially_closed_lobe": false
+      }
+    ],
+    "status": "Isolated Sun with a continuous polar step; circular ecliptic test particles. Open lobe allows escape, with outcome depending on phase and dynamics.",
+    "outer_cloud_disposition": "UNVERIFIED: expected Oort perturbation; actual retention needs an ensemble with tides, encounters and the v3 thrust history.",
+    "oort_reference_threshold": {
+      "value": 2e-14,
+      "unit": "meter / second ** 2"
+    },
+    "multiple_of_oort_reference": 9.719478600895435,
+    "oort_effect": "Expect enhanced comet injection and potential outer-cloud erosion. Quantitative flux and stripping for 1\u2013100 Myr are UNVERIFIED."
+  }
+}

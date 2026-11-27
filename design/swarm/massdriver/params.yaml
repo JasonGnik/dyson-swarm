@@ -1,0 +1,22 @@
+revision: MDRIVE-1
+scope: terminal service feasibility and cargo custody
+# Peer rates, component quantities and masses are loaded live. Numbers below are
+# explicit scenario assumptions except for the two speeds supplied in the brief.
+calendar_days: 365.25
+moon:
+  departure_energy_scale_km_s: 2.5
+  additional_moving_mass_fraction: 0.15  # MOON R3 comparison
+  grid_to_moving_kinetic: 0.65          # MOON R3 comparison
+  warehouse_outage_productive_hours: 240  # ASSUMPTION, from empty stock
+  receipt_fraction_stress: 0.75          # ASSUMPTION
+mercury:
+  escape_scale_km_s: 4.25
+  circular_orbit_comparator_AU: 0.38709927  # JPL J2000 semimajor axis, notes/design.md
+  lane_center_AU: 0.65                     # R3 architecture/logistics
+  panel_face_K: 380                     # MERC R3
+  emissivity: 0.88                      # MERC R3, effective uniform gray face
+  stress_sink_K: 330                    # ASSUMPTION, net incident flux incl. surroundings
+  severe_sink_K: 350                    # ASSUMPTION
+  hot_sink_K: 400                       # ASSUMPTION
+  productive_hours_lost_fraction: 0.10   # ASSUMPTION, coincident with warm sink
+  cooling_groups_unavailable_fraction: 0.20  # ASSUMPTION, rounded up to whole groups

@@ -1,0 +1,175 @@
+{
+  "name": "magnesium_drum",
+  "role": "Ordinary solids transport drum. Static handling envelope. In MERC cruise tare. Geometry excludes feed equipment and payload.",
+  "materials_density_assumptions_kg_m3": {
+    "alloy": 2700,
+    "oxide": 2600,
+    "steel": 7850,
+    "liner": 1200,
+    "lock": 2700,
+    "instrument": 1650,
+    "court": 0
+  },
+  "dimensions_note": "box L W H; rectangular tube L W H thickness; disc radius height; ring outer radius inner radius height",
+  "components": [
+    {
+      "part": "Bulk Mg bin wall",
+      "count": 1,
+      "geometry": "ring",
+      "dimensions_mm": [
+        493.0,
+        490.0,
+        1040.0
+      ],
+      "material": "alloy",
+      "unit_kg": 26.01487531310522,
+      "total_kg": 26.01487531310522,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Bottom closure",
+      "count": 1,
+      "geometry": "disc",
+      "dimensions_mm": [
+        493.0,
+        5
+      ],
+      "material": "alloy",
+      "unit_kg": 10.308072863641668,
+      "total_kg": 10.308072863641668,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Removable cover",
+      "count": 1,
+      "geometry": "disc",
+      "dimensions_mm": [
+        496.0,
+        4
+      ],
+      "material": "alloy",
+      "unit_kg": 8.347126229267902,
+      "total_kg": 8.347126229267902,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Cover seat",
+      "count": 1,
+      "geometry": "ring",
+      "dimensions_mm": [
+        508.0,
+        493.0,
+        10
+      ],
+      "material": "alloy",
+      "unit_kg": 1.2736173697285669,
+      "total_kg": 1.2736173697285669,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Rolled external hoop",
+      "count": 3,
+      "geometry": "ring",
+      "dimensions_mm": [
+        500.0,
+        493.0,
+        24
+      ],
+      "material": "alloy",
+      "unit_kg": 1.4150512426746535,
+      "total_kg": 4.24515372802396,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Captive lid dog",
+      "count": 12,
+      "geometry": "box",
+      "dimensions_mm": [
+        41,
+        18,
+        12
+      ],
+      "material": "lock",
+      "unit_kg": 0.0239112,
+      "total_kg": 0.28693440000000003,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Dog pin",
+      "count": 12,
+      "geometry": "disc",
+      "dimensions_mm": [
+        4.8,
+        4
+      ],
+      "material": "steel",
+      "unit_kg": 0.002272804054795457,
+      "total_kg": 0.027273648657545484,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Skid bearing strip",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        110,
+        790,
+        9
+      ],
+      "material": "liner",
+      "unit_kg": 0.93852,
+      "total_kg": 1.87704,
+      "mercury_bulk_candidate": false
+    },
+    {
+      "part": "Skid post",
+      "count": 4,
+      "geometry": "tube",
+      "dimensions_mm": [
+        90,
+        90,
+        90,
+        4
+      ],
+      "material": "alloy",
+      "unit_kg": 0.3343680000000004,
+      "total_kg": 1.3374720000000015,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Skid load spreader",
+      "count": 2,
+      "geometry": "box",
+      "dimensions_mm": [
+        155,
+        850,
+        11
+      ],
+      "material": "alloy",
+      "unit_kg": 3.9129750000000008,
+      "total_kg": 7.8259500000000015,
+      "mercury_bulk_candidate": true
+    },
+    {
+      "part": "Lot plate",
+      "count": 1,
+      "geometry": "box",
+      "dimensions_mm": [
+        132,
+        3,
+        65
+      ],
+      "material": "instrument",
+      "unit_kg": 0.042471,
+      "total_kg": 0.042471,
+      "mercury_bulk_candidate": false
+    }
+  ],
+  "geometric_kg": 61.58598655242487,
+  "modeled_solids": 40,
+  "bounds_mm": [
+    1027.0,
+    1027.0,
+    1175.0
+  ]
+}

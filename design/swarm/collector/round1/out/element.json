@@ -1,0 +1,1379 @@
+{
+  "revision": "COL v5. Sizing assumptions, unqualified; continuous sun-normal EOL with EP allocation, unshaded, ordinary solar luminosity.",
+  "aperture_m": 100,
+  "area_m2": 10000,
+  "mass_kg": 69774.1732272181,
+  "areal_density_kg_m2": 6.977417322721809,
+  "orbit_radius_AU": 0.94,
+  "P_sun_intercepted_W": 15404781.183890628,
+  "P_electric_W": 1599947.8020273752,
+  "P_beamed_W": 498792.4494857208,
+  "P_tx_input_W": 1425121.2842449166,
+  "P_beamed_definition": "Radiant watts leaving transmitter apertures. P_tx_input_W is DC input. Receiver capture, outages and conversion external.",
+  "specific_power_W_kg": 22.930372772991227,
+  "specific_aperture_power_W_kg": 7.148668718171892,
+  "lifetime_yr": 5,
+  "lifetime_status": "assumed replacement/service interval",
+  "materials_by_mass_kg": {
+    "Si": 4387.40827299106,
+    "O": 2588.957756096,
+    "Ga": 106.24012185599997,
+    "In": 34.97269248,
+    "P": 410.1797376,
+    "As": 119.440088064,
+    "Ni": 478.83334399999995,
+    "Ag": 21.363449599999996,
+    "silicone": 270.6352,
+    "polyimide": 1096.0642754662842,
+    "Al": 33405.26228693665,
+    "Cu": 2655.0028639999996,
+    "resin": 3280.4885615549965,
+    "Fe": 1751.124,
+    "Sn": 67.06349999999999,
+    "Au": 9.5805,
+    "Mg": 414.5857381741179,
+    "NH3": 2016.7830164988004,
+    "Cr": 66.62,
+    "N2": 82.0,
+    "C": 7975.577903680044,
+    "Ti": 771.64,
+    "rare_earth_glass_dopants": 41.0,
+    "other_electronics": 246.0,
+    "working_fluid_UNVERIFIED": 94.0,
+    "V": 16.32,
+    "liquid_crystal_laminate": 44.0,
+    "Li": 112.0,
+    "electrolyte_separator": 268.8,
+    "Mo": 45.0,
+    "ceramics": 39.6,
+    "Xe": 6857.629918220155,
+    "Ge": 0.0
+  },
+  "parts": [
+    {
+      "name": "Window and antireflection layer",
+      "subsystem": "PV",
+      "material": "oxide equivalent",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 0.15 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 4.1472e-06,
+      "mass_kg": 2.28096,
+      "composition": {
+        "Si": 0.4674,
+        "O": 0.5326
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Top junction",
+      "subsystem": "PV",
+      "material": "GaInP",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 1.2 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 4.97664e-05,
+      "mass_kg": 27.37152,
+      "composition": {
+        "Ga": 0.286,
+        "In": 0.459,
+        "P": 0.255
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Middle junction",
+      "subsystem": "PV",
+      "material": "GaAs",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 3 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 0.00014708735999999998,
+      "mass_kg": 80.89804799999999,
+      "composition": {
+        "Ga": 0.482,
+        "As": 0.518
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Bottom junction",
+      "subsystem": "PV",
+      "material": "InGaAs",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 3.5 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 0.000177408,
+      "mass_kg": 97.5744,
+      "composition": {
+        "In": 0.198,
+        "Ga": 0.324,
+        "As": 0.478
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Graded buffer and tunnel interconnects",
+      "subsystem": "PV",
+      "material": "III\u2013V equivalent",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 2.3 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 0.00011234303999999998,
+      "mass_kg": 61.78867199999999,
+      "composition": {
+        "Ga": 0.45,
+        "In": 0.05,
+        "As": 0.5
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Rear contact and foil handle",
+      "subsystem": "PV",
+      "material": "Ni",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 9.2 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 0.0007546060799999999,
+      "mass_kg": 415.03334399999994,
+      "composition": {
+        "Ni": 1
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Front collection grid equivalent",
+      "subsystem": "PV",
+      "material": "Ag",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 0.3 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 2.9002751999999998e-05,
+      "mass_kg": 15.951513599999998,
+      "composition": {
+        "Ag": 1
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Segmented coverglass",
+      "subsystem": "PV",
+      "material": "fused silica",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 50 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 0.0010137599999999998,
+      "mass_kg": 557.5679999999999,
+      "composition": {
+        "Si": 0.4674,
+        "O": 0.5326
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Glass adhesive",
+      "subsystem": "PV",
+      "material": "silicone",
+      "dims": "0.096 \u00d7 0.096 m \u00d7 15 \u00b5m",
+      "count": 550000,
+      "unit_mass_kg": 0.00015206399999999999,
+      "mass_kg": 83.6352,
+      "composition": {
+        "silicone": 1
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Rear carrier sheet",
+      "subsystem": "PV",
+      "material": "polyimide",
+      "dims": "1 \u00d7 1 m \u00d7 50 \u00b5m",
+      "count": 5500,
+      "unit_mass_kg": 0.071,
+      "mass_kg": 390.49999999999994,
+      "composition": {
+        "polyimide": 1
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Structural bond",
+      "subsystem": "PV",
+      "material": "silicone",
+      "dims": "1 \u00d7 1 m \u00d7 20 \u00b5m",
+      "count": 5500,
+      "unit_mass_kg": 0.022,
+      "mass_kg": 121.0,
+      "composition": {
+        "silicone": 1
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Rear high-emittance coating",
+      "subsystem": "PV",
+      "material": "alumina-filled ceramic equivalent",
+      "dims": "1 \u00d7 1 m \u00d7 12 \u00b5m",
+      "count": 5500,
+      "unit_mass_kg": 0.0324,
+      "mass_kg": 178.2,
+      "composition": {
+        "Al": 0.529,
+        "O": 0.471
+      },
+      "basis": "area \u00d7 thickness \u00d7 assumed bulk density"
+    },
+    {
+      "name": "Serpentine cell links",
+      "subsystem": "PV",
+      "material": "Ag-plated Cu",
+      "dims": "12 \u00d7 2 \u00d7 0.08 mm",
+      "count": 1100000,
+      "unit_mass_kg": 1.7088000000000003e-05,
+      "mass_kg": 18.796800000000005,
+      "composition": {
+        "Cu": 0.98,
+        "Ag": 0.02
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "String protection package",
+      "subsystem": "PMAD",
+      "material": "Si diode + Cu tab",
+      "dims": "15 \u00d7 12 \u00d7 3 mm, bypass per 10 cells; blocking per 50",
+      "count": 66000,
+      "unit_mass_kg": 0.0018,
+      "mass_kg": 118.8,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Card pair of low voltage leads",
+      "subsystem": "PMAD",
+      "material": "insulated Cu",
+      "dims": "2 \u00d7 1.5 m; 4 mm\u00b2 Cu per leg",
+      "count": 5500,
+      "unit_mass_kg": 0.1344,
+      "mass_kg": 739.1999999999999,
+      "composition": {
+        "Cu": 0.8,
+        "polyimide": 0.2
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "PV row collector and return",
+      "subsystem": "PMAD",
+      "material": "insulated Al",
+      "dims": "2 \u00d7 16 m per 10-card strip, metal 15 \u00d7 2 mm; 10 m tapped and 6 m feeder",
+      "count": 550,
+      "unit_mass_kg": 3.0494117647058827,
+      "mass_kg": 1677.1764705882356,
+      "composition": {
+        "Al": 0.85,
+        "polyimide": 0.15
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "String combiner harness",
+      "subsystem": "PMAD",
+      "material": "Cu and polyimide",
+      "dims": "1 m card edge, 25 \u00d7 6 mm header + potted fuses",
+      "count": 5500,
+      "unit_mass_kg": 0.06,
+      "mass_kg": 330.0,
+      "composition": {
+        "Cu": 0.68,
+        "polyimide": 0.32
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Rad strip skins",
+      "subsystem": "thermal",
+      "material": "welded Al alloy",
+      "dims": "1 \u00d7 1 m tile, two 0.40 mm skins; developed area factor 1.10",
+      "count": 4000,
+      "unit_mass_kg": 2.3760000000000003,
+      "mass_kg": 9504.000000000002,
+      "composition": {
+        "Al": 0.97,
+        "Mg": 0.02,
+        "Si": 0.01
+      },
+      "basis": "developed sheet volume"
+    },
+    {
+      "name": "Radiator front optical finish",
+      "subsystem": "thermal",
+      "material": "silvered silica laminate",
+      "dims": "1 \u00d7 1 m; 50 \u00b5m silica, 0.12 \u00b5m Ag, 15 \u00b5m adhesive",
+      "count": 4000,
+      "unit_mass_kg": 0.127759,
+      "mass_kg": 511.03600000000006,
+      "composition": {
+        "Si": 0.40242957443311234,
+        "O": 0.45856651977551477,
+        "Ag": 0.00985449166007874,
+        "silicone": 0.12914941413129408
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Radiator rear ceramic finish",
+      "subsystem": "thermal",
+      "material": "alumina equivalent",
+      "dims": "1 \u00d7 1 m \u00d7 20 \u00b5m",
+      "count": 4000,
+      "unit_mass_kg": 0.054,
+      "mass_kg": 216.0,
+      "composition": {
+        "Al": 0.529,
+        "O": 0.471
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Channel working fluid",
+      "subsystem": "thermal",
+      "material": "liquid ammonia",
+      "dims": "20 channels \u00d7 1 m per tile, ID 4 mm",
+      "count": 4000,
+      "unit_mass_kg": 0.15079644737231004,
+      "mass_kg": 603.1857894892402,
+      "composition": {
+        "NH3": 1
+      },
+      "basis": "liquid hold-up"
+    },
+    {
+      "name": "Paired row header and working fluid",
+      "subsystem": "thermal",
+      "material": "Al tube + ammonia",
+      "dims": "2 \u00d7 1 m OD 16 mm, ID 13 mm per tile",
+      "count": 4000,
+      "unit_mass_kg": 0.5282588047011237,
+      "mass_kg": 2113.035218804495,
+      "composition": {
+        "Al": 0.6984834968777877,
+        "NH3": 0.3015165031222123
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Tile isolation fittings",
+      "subsystem": "thermal",
+      "material": "Al and steel",
+      "dims": "4 \u00d7 OD 25 \u00d7 40 mm body per tile",
+      "count": 16000,
+      "unit_mass_kg": 0.026,
+      "mass_kg": 416.0,
+      "composition": {
+        "Al": 0.7,
+        "Fe": 0.23,
+        "Ni": 0.03,
+        "Cr": 0.04
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Bay pump cartridges",
+      "subsystem": "thermal",
+      "material": "canned motor and impeller",
+      "dims": "0.25 \u00d7 0.16 \u00d7 0.16 m; duty / standby",
+      "count": 100,
+      "unit_mass_kg": 3.6,
+      "mass_kg": 360.0,
+      "composition": {
+        "Al": 0.55,
+        "Fe": 0.2,
+        "Cu": 0.2,
+        "resin": 0.05
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Bay manifold trunk and liquid",
+      "subsystem": "thermal",
+      "material": "Al + ammonia",
+      "dims": "two 10 m tubes, 45 mm OD, 40 mm ID",
+      "count": 50,
+      "unit_mass_kg": 33.104532587202435,
+      "mass_kg": 1655.2266293601217,
+      "composition": {
+        "Al": 0.5444839857651245,
+        "NH3": 0.4555160142348756
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Drainback accumulator",
+      "subsystem": "thermal",
+      "material": "Al alloy diaphragm vessel",
+      "dims": "sphere OD 0.563 m, 8 mm wall; 4 MPa design",
+      "count": 50,
+      "unit_mass_kg": 23.315738174117918,
+      "mass_kg": 1165.786908705896,
+      "composition": {
+        "Al": 0.97,
+        "Mg": 0.02,
+        "Si": 0.01
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Drain sweep gas and separator kit",
+      "subsystem": "thermal",
+      "material": "Al-lined pressure vessel, N2, steel and membrane",
+      "dims": "0.18 m OD \u00d7 0.55 m, 15 MPa gas bottle; 0.15 m OD coalescer and dry coupling",
+      "count": 50,
+      "unit_mass_kg": 8.2,
+      "mass_kg": 409.99999999999994,
+      "composition": {
+        "Al": 0.6,
+        "Fe": 0.14,
+        "N2": 0.2,
+        "polyimide": 0.06
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Drain heat trace and bay temperature string",
+      "subsystem": "thermal",
+      "material": "Ni alloy and polyimide",
+      "dims": "12 m \u00d7 12 mm flexible strip, 8 resistance thermometers",
+      "count": 50,
+      "unit_mass_kg": 0.8,
+      "mass_kg": 40.0,
+      "composition": {
+        "Ni": 0.55,
+        "Cr": 0.15,
+        "polyimide": 0.3
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "External PMAD cold strap and valves",
+      "subsystem": "thermal",
+      "material": "Al Cu and steel",
+      "dims": "0.5 \u00d7 0.3 \u00d7 0.03 m plate, 0.4 m bypass block",
+      "count": 50,
+      "unit_mass_kg": 5,
+      "mass_kg": 250,
+      "composition": {
+        "Al": 0.65,
+        "Cu": 0.15,
+        "Fe": 0.2
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "MPPT module",
+      "subsystem": "PMAD",
+      "material": "potted SiC switches, winding, housing",
+      "dims": "0.4 \u00d7 0.3 \u00d7 0.16 m; two 25 kW modules per bay",
+      "count": 100,
+      "unit_mass_kg": 7.0,
+      "mass_kg": 700.0,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Switchgear and isolated hotel converter",
+      "subsystem": "PMAD",
+      "material": "electronics assembly",
+      "dims": "0.38 \u00d7 0.22 \u00d7 0.15 m",
+      "count": 50,
+      "unit_mass_kg": 3.4,
+      "mass_kg": 170.0,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "300 V feeder including insulation",
+      "subsystem": "PMAD",
+      "material": "Al ribbon, polyimide",
+      "dims": "2 \u00d7 6 m; 14 \u00d7 3 mm metal, 0.5 mm jacket",
+      "count": 50,
+      "unit_mass_kg": 1.62,
+      "mass_kg": 81.0,
+      "composition": {
+        "Al": 0.84,
+        "polyimide": 0.16
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Housekeeping / propulsion distribution spines",
+      "subsystem": "PMAD",
+      "material": "insulated Al",
+      "dims": "8 \u00d7 52 m, 50 mm\u00b2 conductor per lead",
+      "count": 8,
+      "unit_mass_kg": 8.560975609756099,
+      "mass_kg": 68.48780487804879,
+      "composition": {
+        "Al": 0.82,
+        "polyimide": 0.18
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Grid truss chords",
+      "subsystem": "structure",
+      "material": "CFRP",
+      "dims": "10 m \u00d7 OD 80 mm \u00d7 wall 1.8 mm",
+      "count": 880,
+      "unit_mass_kg": 6.854264019749139,
+      "mass_kg": 6031.752337379242,
+      "composition": {
+        "C": 0.67,
+        "resin": 0.33
+      },
+      "basis": "tube wall volume"
+    },
+    {
+      "name": "Grid truss diagonal battens",
+      "subsystem": "structure",
+      "material": "CFRP",
+      "dims": "2.33238 m \u00d7 OD 35 mm \u00d7 wall 1 mm",
+      "count": 2200,
+      "unit_mass_kg": 0.3861534664128136,
+      "mass_kg": 849.53762610819,
+      "composition": {
+        "C": 0.67,
+        "resin": 0.33
+      },
+      "basis": "tube wall volume"
+    },
+    {
+      "name": "Grid truss transverse ties",
+      "subsystem": "structure",
+      "material": "CFRP",
+      "dims": "1.2 m \u00d7 OD 35 mm \u00d7 wall 1 mm",
+      "count": 2640,
+      "unit_mass_kg": 0.19867431941301852,
+      "mass_kg": 524.5002032503689,
+      "composition": {
+        "C": 0.67,
+        "resin": 0.33
+      },
+      "basis": "tube wall volume"
+    },
+    {
+      "name": "Grid couplers and latch bolts",
+      "subsystem": "structure",
+      "material": "Al alloy and Ti",
+      "dims": "0.15 \u00d7 0.14 \u00d7 0.12 m socket",
+      "count": 1760,
+      "unit_mass_kg": 0.68,
+      "mass_kg": 1196.8000000000002,
+      "composition": {
+        "Al": 0.95,
+        "Ti": 0.05
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Bay side rails and trays",
+      "subsystem": "structure",
+      "material": "Al extrusions",
+      "dims": "2 \u00d7 10 m, 45 \u00d7 35 mm U, 1 mm wall",
+      "count": 950,
+      "unit_mass_kg": 6.21,
+      "mass_kg": 5899.5,
+      "composition": {
+        "Al": 0.97,
+        "Mg": 0.02,
+        "Si": 0.01
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Blanket edge tensioners",
+      "subsystem": "structure",
+      "material": "Ti and steel",
+      "dims": "0.18 m adjuster \u00d7 OD 35 mm, four per 1 \u00d7 10 m strip",
+      "count": 2200,
+      "unit_mass_kg": 0.22,
+      "mass_kg": 484.0,
+      "composition": {
+        "Ti": 0.65,
+        "Fe": 0.35
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Roller deployment mandrel",
+      "subsystem": "structure",
+      "material": "Al hollow",
+      "dims": "1.05 m \u00d7 OD 100 mm, 1 mm wall + end bearings",
+      "count": 550,
+      "unit_mass_kg": 1.35,
+      "mass_kg": 742.5,
+      "composition": {
+        "Al": 0.8,
+        "Fe": 0.2
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Terminal / panel saddle",
+      "subsystem": "structure",
+      "material": "Al alloy",
+      "dims": "6 \u00d7 0.15 \u00d7 0.15 m, 2 mm hollow plus lugs",
+      "count": 100,
+      "unit_mass_kg": 22,
+      "mass_kg": 2200,
+      "composition": {
+        "Al": 0.97,
+        "Mg": 0.02,
+        "Si": 0.01
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Terminal primary reflector assembly",
+      "subsystem": "transmitter",
+      "material": "coated SiC sandwich",
+      "dims": "disc D5.0 x 0.08 (SI)",
+      "count": 50,
+      "unit_mass_kg": 80,
+      "mass_kg": 4000,
+      "composition": {
+        "Si": 0.7,
+        "C": 0.3
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal backplane sectors",
+      "subsystem": "transmitter",
+      "material": "CFRP and Al honeycomb",
+      "dims": "60 degree sector R2.6 x 0.18 (SI)",
+      "count": 300,
+      "unit_mass_kg": 7,
+      "mass_kg": 2100,
+      "composition": {
+        "C": 0.42,
+        "resin": 0.18,
+        "Al": 0.4
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal terminal support yoke",
+      "subsystem": "transmitter",
+      "material": "Al alloy box sections",
+      "dims": "5.4 x 0.35 x 0.25 hollow (SI)",
+      "count": 100,
+      "unit_mass_kg": 8,
+      "mass_kg": 800,
+      "composition": {
+        "Al": 0.97,
+        "Mg": 0.02,
+        "Si": 0.01
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal sealed conversion head",
+      "subsystem": "transmitter",
+      "material": "rare-earth glass silica and Al enclosure",
+      "dims": "0.8 x 0.6 x 0.45 (SI)",
+      "count": 50,
+      "unit_mass_kg": 82,
+      "mass_kg": 4100,
+      "composition": {
+        "Al": 0.5,
+        "Si": 0.15,
+        "O": 0.16,
+        "Cu": 0.12,
+        "rare_earth_glass_dopants": 0.01,
+        "other_electronics": 0.06
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal DC isolation and instrumentation box",
+      "subsystem": "transmitter",
+      "material": "SiC electronics Al and Cu",
+      "dims": "0.5 x 0.4 x 0.25 (SI)",
+      "count": 50,
+      "unit_mass_kg": 12,
+      "mass_kg": 600,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal liquid cold plate",
+      "subsystem": "transmitter",
+      "material": "Al with working fluid",
+      "dims": "0.8 x 0.6 x 0.06 (SI)",
+      "count": 50,
+      "unit_mass_kg": 12,
+      "mass_kg": 600,
+      "composition": {
+        "Al": 0.91,
+        "working_fluid_UNVERIFIED": 0.09
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal quick disconnect line set",
+      "subsystem": "transmitter",
+      "material": "steel and coolant",
+      "dims": "2.2 long x 0.035 OD (SI)",
+      "count": 100,
+      "unit_mass_kg": 2.5,
+      "mass_kg": 250.0,
+      "composition": {
+        "Fe": 0.59,
+        "Cr": 0.15,
+        "Ni": 0.1,
+        "working_fluid_UNVERIFIED": 0.16
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal instrument enclosure and passive cover",
+      "subsystem": "transmitter",
+      "material": "Al and silica",
+      "dims": "0.45 x 0.3 x 0.2 (SI)",
+      "count": 50,
+      "unit_mass_kg": 6,
+      "mass_kg": 300,
+      "composition": {
+        "Al": 0.8,
+        "Si": 0.0935,
+        "O": 0.1065
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal light baffle sectors",
+      "subsystem": "transmitter",
+      "material": "blackened Al foil and ribs",
+      "dims": "60 degree sector R2.65 x 0.45 (SI)",
+      "count": 300,
+      "unit_mass_kg": 2,
+      "mass_kg": 600,
+      "composition": {
+        "Al": 0.97,
+        "Mg": 0.02,
+        "Si": 0.01
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal power and data loom",
+      "subsystem": "transmitter",
+      "material": "Cu polyimide",
+      "dims": "2.2 x 0.05 x 0.03 (SI)",
+      "count": 100,
+      "unit_mass_kg": 2,
+      "mass_kg": 200,
+      "composition": {
+        "Cu": 0.68,
+        "polyimide": 0.32
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Terminal mounting feet",
+      "subsystem": "transmitter",
+      "material": "Ti alloy",
+      "dims": "0.16 x 0.14 x 0.10 (SI)",
+      "count": 200,
+      "unit_mass_kg": 1.5,
+      "mass_kg": 300.0,
+      "composition": {
+        "Ti": 0.9,
+        "Al": 0.06,
+        "V": 0.04
+      },
+      "basis": "BEAM unit mass; composition estimate"
+    },
+    {
+      "name": "Force trim strips",
+      "subsystem": "ADCS",
+      "material": "Al on polyimide with electrode laminate",
+      "dims": "1 \u00d7 1 m \u00d7 0.15 mm composite",
+      "count": 500,
+      "unit_mass_kg": 0.22,
+      "mass_kg": 110.0,
+      "composition": {
+        "Al": 0.18,
+        "polyimide": 0.42,
+        "liquid_crystal_laminate": 0.4
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Trim hinge and driver",
+      "subsystem": "ADCS",
+      "material": "Al Ti + electronics",
+      "dims": "1 \u00d7 0.08 \u00d7 0.06 m rail",
+      "count": 500,
+      "unit_mass_kg": 1.2,
+      "mass_kg": 600.0,
+      "composition": {
+        "Al": 0.8,
+        "Ti": 0.05,
+        "Cu": 0.1,
+        "Si": 0.05
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Hub and pallet shell",
+      "subsystem": "bus",
+      "material": "Al ribbed plate",
+      "dims": "3 \u00d7 3 \u00d7 1.6 m, 4 mm equivalent walls and ribs",
+      "count": 1,
+      "unit_mass_kg": 560,
+      "mass_kg": 560,
+      "composition": {
+        "Al": 0.97,
+        "Mg": 0.02,
+        "Si": 0.01
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Service grapple and docking ports",
+      "subsystem": "bus",
+      "material": "Ti alloy",
+      "dims": "0.45 m OD \u00d7 0.28 m",
+      "count": 4,
+      "unit_mass_kg": 9,
+      "mass_kg": 36,
+      "composition": {
+        "Ti": 0.9,
+        "Al": 0.06,
+        "V": 0.04
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Battery module",
+      "subsystem": "PMAD",
+      "material": "LiFePO4 pack",
+      "dims": "0.6 \u00d7 0.4 \u00d7 0.24 m, 4 kWh nameplate",
+      "count": 112,
+      "unit_mass_kg": 40,
+      "mass_kg": 4480,
+      "composition": {
+        "Al": 0.2,
+        "Cu": 0.12,
+        "Li": 0.025,
+        "Fe": 0.19,
+        "P": 0.09,
+        "O": 0.22,
+        "C": 0.095,
+        "electrolyte_separator": 0.06
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Reaction wheel incl drive",
+      "subsystem": "ADCS",
+      "material": "Fe rotor and Al case",
+      "dims": "OD 0.52 \u00d7 0.22 m; rotor 14 kg at mean R 0.20 m",
+      "count": 4,
+      "unit_mass_kg": 24,
+      "mass_kg": 96,
+      "composition": {
+        "Fe": 0.6,
+        "Al": 0.28,
+        "Cu": 0.1,
+        "Si": 0.02
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Star tracker with baffle",
+      "subsystem": "avionics",
+      "material": "optics and electronics",
+      "dims": "0.18 \u00d7 0.18 \u00d7 0.28 m",
+      "count": 3,
+      "unit_mass_kg": 3.0,
+      "mass_kg": 9.0,
+      "composition": {
+        "Al": 0.55,
+        "Si": 0.18,
+        "O": 0.17,
+        "Cu": 0.1
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Coarse sun heads",
+      "subsystem": "avionics",
+      "material": "Si and Al",
+      "dims": "45 \u00d7 45 \u00d7 25 mm",
+      "count": 8,
+      "unit_mass_kg": 0.12,
+      "mass_kg": 0.96,
+      "composition": {
+        "Si": 0.15,
+        "Al": 0.85
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "IMU package",
+      "subsystem": "avionics",
+      "material": "ceramic PCB",
+      "dims": "0.12 \u00d7 0.12 \u00d7 0.1 m",
+      "count": 2,
+      "unit_mass_kg": 1.5,
+      "mass_kg": 3.0,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Lockstep flight computer",
+      "subsystem": "avionics",
+      "material": "rad-tolerant PCB box",
+      "dims": "0.30 \u00d7 0.24 \u00d7 0.12 m",
+      "count": 3,
+      "unit_mass_kg": 4.5,
+      "mass_kg": 13.5,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Dose monitor and array witness",
+      "subsystem": "avionics",
+      "material": "Si detectors",
+      "dims": "0.12 \u00d7 0.10 \u00d7 0.05 m",
+      "count": 4,
+      "unit_mass_kg": 0.7,
+      "mass_kg": 2.8,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Optical data crosslink terminal",
+      "subsystem": "avionics",
+      "material": "optical glass Al and electronics",
+      "dims": "0.18 m aperture \u00d7 0.38 m barrel",
+      "count": 4,
+      "unit_mass_kg": 8.5,
+      "mass_kg": 34.0,
+      "composition": {
+        "Al": 0.6,
+        "Si": 0.18,
+        "O": 0.12,
+        "Cu": 0.1
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Backup radio and patch",
+      "subsystem": "avionics",
+      "material": "Al and RF electronics",
+      "dims": "0.30 \u00d7 0.22 \u00d7 0.08 m",
+      "count": 2,
+      "unit_mass_kg": 2.8,
+      "mass_kg": 5.6,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Clock, network switch and fibre",
+      "subsystem": "avionics",
+      "material": "PCB, silica fibre",
+      "dims": "0.22 \u00d7 0.16 \u00d7 0.08 m + 220 m jacketed fibre",
+      "count": 2,
+      "unit_mass_kg": 3.2,
+      "mass_kg": 6.4,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Avionics vault and MLI",
+      "subsystem": "avionics",
+      "material": "Al-equivalent shielding",
+      "dims": "0.9 \u00d7 0.65 \u00d7 0.4 m, 5 mm Al plus mounting",
+      "count": 1,
+      "unit_mass_kg": 38,
+      "mass_kg": 38,
+      "composition": {
+        "Al": 0.96,
+        "polyimide": 0.04
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Ion thruster with neutralizer",
+      "subsystem": "propulsion",
+      "material": "ceramic Mo grid assembly",
+      "dims": "0.40 m OD \u00d7 0.52 m",
+      "count": 12,
+      "unit_mass_kg": 15,
+      "mass_kg": 180,
+      "composition": {
+        "Al": 0.4,
+        "Mo": 0.25,
+        "ceramics": 0.22,
+        "Cu": 0.13
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Thruster gimbals",
+      "subsystem": "propulsion",
+      "material": "Ti alloy",
+      "dims": "0.50 \u00d7 0.50 \u00d7 0.19 m",
+      "count": 12,
+      "unit_mass_kg": 6,
+      "mass_kg": 72,
+      "composition": {
+        "Ti": 0.9,
+        "Al": 0.06,
+        "V": 0.04
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Propulsion processing unit",
+      "subsystem": "propulsion",
+      "material": "electronics and magnetics",
+      "dims": "0.55 \u00d7 0.32 \u00d7 0.18 m",
+      "count": 12,
+      "unit_mass_kg": 18,
+      "mass_kg": 216,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Flow regulator and isolation",
+      "subsystem": "propulsion",
+      "material": "steel manifold, metal bellows",
+      "dims": "0.27 \u00d7 0.18 \u00d7 0.12 m",
+      "count": 12,
+      "unit_mass_kg": 3,
+      "mass_kg": 36,
+      "composition": {
+        "Fe": 0.7,
+        "Cr": 0.18,
+        "Ni": 0.12
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Xenon tanks",
+      "subsystem": "propulsion",
+      "material": "CFRP overwrapped Al liner",
+      "dims": "sphere ID 1.18 m, 14 mm wrap, 2 mm liner + 9 kg bosses, 12 MPa",
+      "count": 8,
+      "unit_mass_kg": 127.54498285426338,
+      "mass_kg": 1020.359862834107,
+      "composition": {
+        "C": 0.496,
+        "resin": 0.244,
+        "Al": 0.26
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Hub thermal bus and insulation",
+      "subsystem": "thermal",
+      "material": "Al, ammonia and film",
+      "dims": "4 \u00d7 50 m lines OD 22 mm, saddles, isolation and MLI",
+      "count": 1,
+      "unit_mass_kg": 90,
+      "mass_kg": 90,
+      "composition": {
+        "Al": 0.6,
+        "NH3": 0.25,
+        "polyimide": 0.15
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Hub battery cold plates and trim heaters",
+      "subsystem": "thermal",
+      "material": "Al and harness",
+      "dims": "0.6 \u00d7 0.4 \u00d7 0.018 m hollow plate",
+      "count": 112,
+      "unit_mass_kg": 2.4,
+      "mass_kg": 268.8,
+      "composition": {
+        "Al": 0.85,
+        "Cu": 0.1,
+        "polyimide": 0.05
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Bay instrumentation and data drop",
+      "subsystem": "avionics",
+      "material": "sensor PCB and wires",
+      "dims": "0.12 \u00d7 0.1 \u00d7 0.05 m + 18 m cable",
+      "count": 50,
+      "unit_mass_kg": 1.6,
+      "mass_kg": 80.0,
+      "composition": {
+        "Al": 0.38,
+        "Cu": 0.22,
+        "Si": 0.12,
+        "O": 0.1,
+        "resin": 0.1,
+        "Fe": 0.04,
+        "Sn": 0.035,
+        "Au": 0.005
+      },
+      "basis": "allocated installed unit"
+    },
+    {
+      "name": "Loaded xenon",
+      "subsystem": "propulsion",
+      "material": "Xe",
+      "dims": "8 spherical tanks, ID 1.18 m each; inlet state to be qualified",
+      "count": 8,
+      "unit_mass_kg": 857.2037397775193,
+      "mass_kg": 6857.629918220155,
+      "composition": {
+        "Xe": 1
+      },
+      "basis": "rocket equation sized on grown dry mass"
+    }
+  ],
+  "dry_mass_kg": 62916.54330899795,
+  "propellant_kg": 6857.629918220155,
+  "dry_mass_growth_allowance_kg": 12583.30866179959,
+  "wet_with_growth_kg": 82357.48188901768,
+  "mass_boundary": "installed wet including propellant sized for dry growth. Unallocated dry growth separate.",
+  "mass_by_subsystem_kg": {
+    "PV": 2050.5984575999996,
+    "PMAD": 8364.664275466284,
+    "thermal": 17603.070546359755,
+    "structure": 17928.590166737802,
+    "transmitter": 13850.0,
+    "ADCS": 806.0,
+    "bus": 596,
+    "avionics": 193.26,
+    "propulsion": 8381.98978105426
+  },
+  "PV_blanket_area_m2": 5500,
+  "active_cell_area_m2": 5068.8,
+  "radiator_planform_m2": 4000,
+  "trim_planform_m2": 500,
+  "passive_film_planform_m2": 0,
+  "transmitter_count": 50,
+  "transmitter_type": "packaged near-IR optical terminal",
+  "transmitter_aperture_m": 5,
+  "transmitter_spec_sha256": "db512e8176641fbb9a2b28d574eae2c6cc5ed05c9f098b87507d6dfc157fe2b1",
+  "service_bay_m": [
+    20,
+    10
+  ],
+  "PV_width_per_bay_m": 11,
+  "P_electric_definition": "gross extracted cell DC at commissioned EOL service point, after dispatch curtailment, before losses",
+  "P_raw_MPP_W": 1599947.8020273752,
+  "P_PV_intercepted_W": 8472629.651139844,
+  "rated_beam_W": 700000.0,
+  "end_of_life_balance": {
+    "feasible": true,
+    "flux": 1540.4781183890627,
+    "loaded_front_K": 333.1861808102903,
+    "loaded_back_K": 332.93881805034573,
+    "open_K": 352.9311941405978,
+    "raw_MPP_W": 1599947.8020273752,
+    "P_electric_W": 1599947.8020273752,
+    "P_tx_input_W": 1425121.2842449166,
+    "P_beamed_W": 498792.4494857208,
+    "string_V": 107.56449123665566,
+    "PV_wiring_loss_W": 11176.232641310897,
+    "row_loss_W": 10512.497169511216,
+    "mutual_blanket_to_terminal_W": 26652.690900424812,
+    "feeder_loss_W": 6268.249551222175,
+    "spine_loss_W": 656.1706666666666,
+    "MPPT_loss_W": 55607.0049285123,
+    "terminal_heat_W": 926328.8347591958,
+    "pump_W": 42618.85999474651,
+    "hotel_W": 6500,
+    "EP_bus_W": 52000,
+    "exhaust_kinetic_W": 32240.0,
+    "thermal_capacity_W": 1851889.6382816979,
+    "available_radiator_fraction": 0.9,
+    "radiator_solar_W": 647000.8097234063,
+    "radiator_internal_heat_W": 1084391.8108007682,
+    "radiator_mean_K": 281.9920938512113,
+    "rad_IR_W": 1731392.6205241748,
+    "blanket_IR_W": 6009942.425739371,
+    "trim_IR_W": 154047.81183890626,
+    "reflected_W": 6978365.876302455,
+    "energy_residual_W": 5.820766091346741e-11,
+    "active_electrical_fraction": 1.0,
+    "feeder_A": 102.21097096383681,
+    "source_limited": true
+  },
+  "beginning_of_life_balance": {
+    "feasible": true,
+    "flux": 1540.4781183890627,
+    "loaded_front_K": 325.86312847638965,
+    "loaded_back_K": 325.6375071847365,
+    "open_K": 352.9311941405978,
+    "raw_MPP_W": 2129762.9260413484,
+    "P_electric_W": 2129762.9260413484,
+    "P_tx_input_W": 1924089.8353303885,
+    "P_beamed_W": 673431.4423656359,
+    "string_V": 109.94448324517336,
+    "PV_wiring_loss_W": 18955.589745829348,
+    "row_loss_W": 17829.852862303815,
+    "mutual_blanket_to_terminal_W": 15268.94917299468,
+    "feeder_loss_W": 11064.213533374079,
+    "spine_loss_W": 656.1706666666666,
+    "MPPT_loss_W": 73878.25677034323,
+    "terminal_heat_W": 1250658.3929647526,
+    "pump_W": 42618.85999474651,
+    "hotel_W": 6500,
+    "EP_bus_W": 52000,
+    "exhaust_kinetic_W": 32240.0,
+    "thermal_capacity_W": 2057655.153646331,
+    "available_radiator_fraction": 1.0,
+    "radiator_solar_W": 647000.8097234063,
+    "radiator_internal_heat_W": 1420404.8431028777,
+    "radiator_mean_K": 289.8612171316122,
+    "rad_IR_W": 2067405.6528262836,
+    "blanket_IR_W": 5499290.400557354,
+    "trim_IR_W": 154047.81183890626,
+    "reflected_W": 6978365.876302455,
+    "energy_residual_W": -6.752088665962219e-09,
+    "active_electrical_fraction": 1.0,
+    "feeder_A": 135.79527196834505,
+    "source_limited": true
+  },
+  "bright_cap_stress": {
+    "feasible": true,
+    "flux": 2510.979332974172,
+    "loaded_front_K": 378.80780652611895,
+    "loaded_back_K": 378.38923208315805,
+    "open_K": 398.3279785558947,
+    "raw_MPP_W": 2310171.2190297954,
+    "P_electric_W": 1842978.1686774862,
+    "P_tx_input_W": 1644359.1322476494,
+    "P_beamed_W": 575525.6962866773,
+    "string_V": 92.73746287901133,
+    "PV_wiring_loss_W": 25007.806433262303,
+    "row_loss_W": 23522.63976446031,
+    "mutual_blanket_to_terminal_W": 126331.49529412732,
+    "feeder_loss_W": 8207.23665661348,
+    "spine_loss_W": 656.1706666666666,
+    "MPPT_loss_W": 63628.9626785479,
+    "terminal_heat_W": 1068833.4359609722,
+    "pump_W": 42618.85999474651,
+    "hotel_W": 6500,
+    "EP_bus_W": 52000,
+    "exhaust_kinetic_W": 32240.0,
+    "thermal_capacity_W": 1485040.1791685268,
+    "available_radiator_fraction": 0.9,
+    "radiator_solar_W": 1054611.3198491521,
+    "radiator_internal_heat_W": 1336536.1612516742,
+    "radiator_mean_K": 305.1597269841655,
+    "rad_IR_W": 2391147.4811008265,
+    "blanket_IR_W": 10485045.84068383,
+    "trim_IR_W": 251097.93329741718,
+    "reflected_W": 11374736.378372999,
+    "energy_residual_W": -3.1548552215099335e-08,
+    "active_electrical_fraction": 0.7977669159307956,
+    "feeder_A": 116.9560933043784,
+    "source_limited": false
+  },
+  "crowded_belt_aperture_W": 477232.7271824013,
+  "industrial": {
+    "local_element_demand_kg": 43318.97805419783,
+    "other_finished_demand_kg": 26455.195173020264,
+    "common_ore_lower_bound_kg": 1143170.3703703703,
+    "limiting_element": "Ti",
+    "mass_basis": "common ore, max over recoverable peer grades; elemental availability only, purchased compounds left intact"
+  }
+}

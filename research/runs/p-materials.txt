@@ -1,0 +1,13 @@
+You are a research assistant. Write ONE markdown file: /workspace/dyson-swarm/research/codex-runs/materials_notes.md . Do not edit any other file. Do not create git repos or push anything.
+
+Topic: material sources and launch sites for building a huge solar-orbit swarm (Dyson swarm / stellar engine, total mass needs from ~1e16 kg up to ~1e23 kg). Use the web (curl) to VERIFY every number against a primary or reputable source (NASA fact sheets nssdc.gsfc.nasa.gov/planetary/factsheet/, JPL SSD, peer-reviewed papers/arXiv, NASA/ESA pages, SpaceX official pages). Give the URL or DOI next to every number. If you could not open a source, write "UNVERIFIED" next to the claim. Never invent numbers.
+
+For each body: Mercury, Moon, Mars, Phobos, Deimos, main asteroid belt (total mass, e.g. Pitjeva & Pitjev 2018 ~ 4e-4 Earth masses incl Ceres/Vesta etc.), near-Earth objects (total mass estimate), Kuiper belt (mass estimates), the Sun via star lifting (just total mass and composition), give a table with:
+- total mass (kg); bulk/surface composition (metals Fe/Ni/Al/Mg/Ti, Si, O, volatiles/water) with sources (e.g. MESSENGER XRS results for Mercury Nittler et al. 2011 Science; Apollo/LRO lunar regolith; Mars Curiosity/Odyssey; C-type/S-type/M-type asteroid fractions)
+- surface gravity (m/s^2), escape velocity (km/s), escape energy per kg = v_esc^2/2 (MJ/kg)
+- typical delta-v from surface to escape / to heliocentric transfer where available (cite a delta-v map source)
+- solar flux at the body's distance (W/m^2) = 1361 W/m^2 / r_AU^2
+- pros/cons for manufacturing thin-film solar collectors/mirrors (aluminium, silicon, iron).
+Also include a short section "Current real plans" with sourced facts: SpaceX Starship Moon (Artemis HLS) and Mars plans and stated payload capacities (from spacex.com), NASA Artemis lunar ISRU (e.g. LSIC, MOXIE on Perseverance results: grams of O2 produced, Hoffman et al. 2022 Science Advances), lunar mass drivers (O'Neill / Space Studies Institute mass driver, Kolm), Blue Origin Blue Alchemist (solar cells from lunar regolith simulant, 2025 announcement), asteroid mining status (e.g. OSIRIS-REx and Hayabusa2 returned sample masses). Also mention Elon Musk's stated goals for lunar factories / mass drivers on the Moon if there is a verifiable 2025-2026 source (X post or news); mark UNVERIFIED if not found.
+Finally a short "Plain answer: where do we get enough material?" paragraph comparing the masses to a swarm need of 1e20 kg-ish (state assumptions).
+Keep it factual and compact (<= 1500 words plus tables).

@@ -1,0 +1,45 @@
+{
+  "revision": "r3",
+  "cases": [
+    {
+      "site": "LEO",
+      "altitude_m": 400000.0,
+      "heliocentric_r_AU": 1.0,
+      "eclipse_fraction": 0.3900411992755893,
+      "mean_load_W": 60416.666666666664,
+      "peak_load_W": 100000.0,
+      "min_rack_capacity_W": 156719.83314476185,
+      "thermal_failure_daylight_fraction": 0.0,
+      "maximum_wing_K": 314.40840966546324,
+      "trial_open_survival_failed": false,
+      "net_user_energy_basis": "no compute in eclipse or failed daylight; 144 orbital phases, uncalibrated uniform apparent planetary disk with phase-dependent exitance"
+    },
+    {
+      "site": "Mercury_peri",
+      "altitude_m": 400000.0,
+      "heliocentric_r_AU": 0.3075,
+      "eclipse_fraction": 0.32900091356936356,
+      "mean_load_W": 20687.39911056572,
+      "peak_load_W": 100000.0,
+      "min_rack_capacity_W": 0.0,
+      "thermal_failure_daylight_fraction": 0.4652777777777778,
+      "maximum_wing_K": 527.6861581620764,
+      "trial_open_survival_failed": true,
+      "net_user_energy_basis": "no compute in eclipse or failed daylight; 144 orbital phases, uncalibrated uniform apparent planetary disk with phase-dependent exitance"
+    },
+    {
+      "site": "Mercury_apo",
+      "altitude_m": 400000.0,
+      "heliocentric_r_AU": 0.4667,
+      "eclipse_fraction": 0.32900091356936356,
+      "mean_load_W": 28603.628546280113,
+      "peak_load_W": 100000.0,
+      "min_rack_capacity_W": 0.0,
+      "thermal_failure_daylight_fraction": 0.2013888888888889,
+      "maximum_wing_K": 428.542373424604,
+      "trial_open_survival_failed": false,
+      "net_user_energy_basis": "no compute in eclipse or failed daylight; 144 orbital phases, uncalibrated uniform apparent planetary disk with phase-dependent exitance"
+    }
+  ],
+  "calculation_basis": "Frozen Round 2 sparse analyses carried forward, independent of the R3 dense design."
+}

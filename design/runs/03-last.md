@@ -1,0 +1,7 @@
+Ran [03_thermal.py](/workspace/dyson-swarm/design/calcs/03_thermal.py) and verified the [results JSON](/workspace/dyson-swarm/design/calcs/out/03_thermal.json) and [temperature plot](/workspace/dyson-swarm/design/calcs/out/03_temperature_vs_radius.png). The [thermal note](/workspace/dyson-swarm/design/notes/03_thermal.md) proposes moving the direct-PV demonstrator to 1 AU.
+
+- **PV:** 251 °C and 9.69% efficiency at 0.39 AU, versus 44.1 °C and 19.26% at 1 AU. The hotter result extrapolates beyond the cell’s measured range.
+- **Cooling and concentration:** At 0.39 AU, a 150 °C cap requires summed face emissivity of 3.77, above the physical maximum of 2. At 1 AU, the same cap permits 2.96 suns on the modeled receiver.
+- **Mirrors:** At 0.39 AU, a high-emittance back gives 345 K versus 630 K for a low-emittance back under the assumed coating properties.
+- **Radiators:** A shaded two-sided radiator at 350 K needs 653 km² of footprint and 3.26 billion kg per TW of waste heat at the assumed areal density.
+- **Infrared:** The 1 TW onboard compute case emits 9.39 TW of total waste heat. Full solar thermalization within a black spherical surface at 0.39 AU gives 630 K and a 4.60 µm wavelength-spectrum peak.

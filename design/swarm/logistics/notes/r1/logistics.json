@@ -1,0 +1,2424 @@
+{
+  "revision": "calculated v2; conditional feasibility; see notes/design.md",
+  "as_of": "2026-11-26",
+  "units": "t = metric tonne; suffixes name units; USD nominal source-year",
+  "upstream": {
+    "moon": {
+      "path": "moon/out/moon.json",
+      "sha256": "5b936d85c8b57915f32d18053de3d9ca697957f5a7dfbe3fc2e68a408b918f66",
+      "revision": "2.0 \u2014 sized seed, conditional scenario"
+    },
+    "mercury": {
+      "path": "mercury/out/mercury.json",
+      "sha256": "95355d4600505d59a7245ac4bf7631838e7bbe17f58d7391935dec23bef1fa82",
+      "revision": "Conditional engineering study; no qualified Mercury freight or self-copy service"
+    },
+    "collector": {
+      "path": "collector/out/element.json",
+      "sha256": "98718d49fea409486f62f6c46424bed259671707a0f5863b0f5ecccf40344be0",
+      "revision": "COL v5. Sizing assumptions, unqualified; continuous sun-normal EOL with EP allocation, unshaded, ordinary solar luminosity."
+    },
+    "architecture": {
+      "path": "architecture/out/architecture.json",
+      "sha256": "3f7f315accf57c9d3866cb18e35c3a9970bec926180ec861c1d14f4c1ff0481e",
+      "revision": "2 integrated"
+    }
+  },
+  "lunar_seed_t": 100.0,
+  "mercury_seed_t": 100.0,
+  "phase_windows_central_start_year": [
+    2026,
+    2033,
+    2040,
+    2052,
+    2070,
+    2100
+  ],
+  "earth_to_moon": {
+    "useful_cargo_per_one_way_flight_t": 75,
+    "fuel_tanker_net_t": 72.0,
+    "surface": [
+      957.6440506824194,
+      14
+    ],
+    "staging_orbit": [
+      417.89651276631116,
+      6
+    ],
+    "crew": [
+      1551.7295656612516,
+      22
+    ],
+    "tuple_definition": [
+      "LEO refill t",
+      "tankers per ship"
+    ],
+    "full_load_launches_per_landed_t_excluding_depot": 0.2,
+    "propellant_ground_load_per_full_stack_t": 5250,
+    "tanker_gross_offload_t": 80,
+    "post_refill_availability_fraction": 0.98,
+    "effective_dry_t": 120,
+    "offload_fraction_reaching_recipient": 0.9,
+    "vacuum_isp_s": 365,
+    "upper_ground_capacity_t": 1600,
+    "booster_ground_capacity_t": 3650
+  },
+  "moon_to_mercury": {
+    "design_dry_t": {
+      "ascent": 2.8261,
+      "bus": 19.116,
+      "lander": 6.619799999999999
+    },
+    "mercury_payload_capacity_t": 10,
+    "NRHO_departure_wet_t": 121.26100984947784,
+    "earth_to_NRHO_net_per_seed_t": 111.26100984947784,
+    "lunar_departure_gross_t": 25.21587620208536,
+    "mercury_capture_prop_t": 29.51351956856339,
+    "mercury_descent_prop_t": 38.283567901448485,
+    "mercury_landed_total_t": 16.619799999999998,
+    "sep_xenon_t": 17.728122379465972,
+    "tank_load_t": {
+      "xenon": 17.728122379465972,
+      "MMH": 25.58380659245731,
+      "MON3": 42.21328087755456,
+      "LH2": 1.7699680288693371,
+      "LOX": 10.619808173216022
+    },
+    "tank_usable_capacity_t": {
+      "xenon": 21.019726238736535,
+      "MMH": 30.77406983523811,
+      "MON3": 50.00786348226192,
+      "LH2": 1.9725494952764269,
+      "LOX": 11.443971459456039
+    },
+    "lunar_ascent_prop_t": 12.38977620208536,
+    "water_feed_t": 16.946502404068124,
+    "oxygen_surplus_t": 3.539936057738675,
+    "lost_water_equiv_t": 1.0167901442440883,
+    "LH2_t": 1.7699680288693371,
+    "LOX_t": 10.619808173216022,
+    "water_plant_MWh": 152.51852163661312,
+    "water_plant_calendar_years": 0.13383748542148258,
+    "solar_bus_kW_1AU": 469.8311065321472,
+    "SEP_input_kW": 272.0,
+    "thrust_N": 9.014291322724887,
+    "SEP_kg_per_second": 0.00022980047525722054,
+    "burn_year": 2.4446002477130135,
+    "thrust_calendar_year_at_duty": 3.7609234580200206,
+    "cruise_MWh": 5828.78748983502,
+    "thrusting_heat_rejection_kW": 125.32765957446807,
+    "radiator_net_kW": 166.70669005098952,
+    "array_loaded_K": 313.6829437887327,
+    "array_open_circuit_K": 342.5126959325897,
+    "perihelion_sun_angle_deg": 84.57422016015119,
+    "Mercury_flyby_arrival_vinf_ceiling_kms": 1.1989270071749898,
+    "descent_one_out_initial_TW": 2.461326878484078,
+    "descent_2D_profile": {
+      "duration_s": 430,
+      "ideal_commanded_dv_kms": 3.4384272186177047,
+      "peak_total_kN": 443.62383744396647,
+      "min_total_kN": 85.80792023404886,
+      "deorbit_kms": 0.07446636848965404,
+      "downrange_km": 607.2771535975003,
+      "maximum_sink_rate_ms": 104.65116279069768,
+      "reserve_kms": 0.31157278138229527
+    },
+    "xenon_throughput_per_active_head_kg": 443.2030594866493,
+    "transfer_years_allowance": 10,
+    "sorties_for_seed": 10,
+    "seed_payload_per_sortie_t": 10,
+    "flyby_assisted_SEP_allocation_km_s": 6.2
+  },
+  "mercury_to_ring": {
+    "orbit_AU": 0.94,
+    "plane_change_deg": 7,
+    "driver_release_kms": 3.090894939780345,
+    "apoapsis_circ_and_margin_kms": 0.1583519806331533,
+    "cold_gas_O2_t": 80.56471176601116,
+    "packaging_t": 34.79339746581033,
+    "assembled_wet_t": 231.9559831054022,
+    "driver_gross_t": 347.3140923372237,
+    "park_escape_spiral_kms": 2.8357907091735437,
+    "heliocentric_edelbaum_kms": 18.659387949280166,
+    "slot_trim_kms": 0.25,
+    "tug_total_kms": 21.74517865845371,
+    "tug_bus_count": 3,
+    "tug_power_kW": 816.0,
+    "tug_dry_t": 63.4722,
+    "SEP_propellant_t": 98.7096098781841,
+    "ring_useful_t": 69.7741732272181,
+    "driver_electric_MWh": 614.4649746176801,
+    "SEP_electric_MWh": 32454.4995160275,
+    "minimum_power_limited_years": 6.980233239531038,
+    "cap_intersection_review_required": true,
+    "arrivals_by_year": {
+      "2115": 1
+    },
+    "conditional_port_t_yr": 120,
+    "port_loading_years_per_kit": 2.8942841028101975,
+    "transport_batches": [
+      {
+        "ready_year": 2105,
+        "port_start_year": 2105,
+        "port_finish_year": 2107.89428410281,
+        "slot_arrival_year": 2115,
+        "accepted": true
+      }
+    ],
+    "tug_import_fraction_used": 0.6851845730027549,
+    "active_after_horizon_is_conditional_on_storage_life": true,
+    "caveat": "Circular mean Mercury orbit, ideal inclination steering and unverified assembly/slot service. First service year conditional."
+  },
+  "delta_v_kms": {
+    "cargo_surface_dv_kms": 6.3,
+    "freight_orbit_dv_kms": 4.05,
+    "crew_roundtrip_dv_kms": 9.2,
+    "mercury_capture_kms": 1.35,
+    "mercury_descent_kms": 3.75,
+    "lunar_ascent_kms": 2.95,
+    "sep_dv_kms": 6.2
+  },
+  "phases": [
+    {
+      "phase": 0,
+      "name": "Artemis and orbital refilling",
+      "years_half_open": {
+        "optimistic": [
+          2026,
+          2030
+        ],
+        "central": [
+          2026,
+          2033
+        ],
+        "pessimistic": [
+          2026,
+          2040
+        ]
+      },
+      "annualized_years": 7,
+      "project_extra_infrastructure_t": 15,
+      "lunar_seed_t": 0,
+      "moon_factory_expansion_import_t": 0,
+      "moon_factory_maintenance_import_t": 0,
+      "seed_departures": 0,
+      "support_departures": 0,
+      "support_arrivals": 0,
+      "landed_Mercury_seed_this_phase_t": 0,
+      "landed_Mercury_support_this_phase_t": 0,
+      "earth_to_LEO_manifest_cargo_t": 15.0,
+      "earth_to_lunar_surface_cargo_t": 15.0,
+      "earth_to_lunar_staging_orbit_cargo_t": 0.0,
+      "moon_surface_to_staging_useful_t": 0,
+      "moon_departure_gross_t": 0.0,
+      "lunar_staging_to_mercury_gross_t": 0.0,
+      "mercury_surface_useful_t": 0,
+      "mercury_surface_lander_hardware_t": 0.0,
+      "interplanetary_sorties": 0,
+      "earth_surface_cargo_ships": 1,
+      "earth_staging_freighters": 0,
+      "crew_HLS_sorties": 0,
+      "SLS_Orion_launches": 0,
+      "astronaut_surface_visits": 0,
+      "depots": 1,
+      "tanker_launches": 10,
+      "starship_stack_launches": 12,
+      "total_dedicated_earth_launches": 12,
+      "tanker_gross_offload_t": 800,
+      "refill_requirement_t": 662.9843427801364,
+      "ground_methalox_full_load_t": 63000,
+      "earth_methane_LHV_input_TJ": 684.7826086956522,
+      "lunar_water_feed_t": 0.0,
+      "lunar_ascent_hydrolox_t": 0.0,
+      "lunar_LH2_t": 0.0,
+      "lunar_LOX_t": 0.0,
+      "mercury_storable_t": 0.0,
+      "cruise_xenon_t": 0.0,
+      "lunar_propulsion_plant_MWh": 0.0,
+      "seed_SEP_MWh": 0.0,
+      "conditional_ring_attempts": 0,
+      "conditional_ring_kits": 0,
+      "mercury_surface_to_driver_gross_t": 0.0,
+      "ring_useful_delivery_t": 0.0,
+      "ring_SEP_gas_t": 0.0,
+      "ring_O2_t": 0.0,
+      "ring_driver_MWh": 0.0,
+      "ring_SEP_MWh": 0.0,
+      "annual_tankers": 1.4285714285714286,
+      "peak_year_tankers": 10,
+      "tanker_lane_years": 0.234672924611323,
+      "earth_to_surface_indicative_USD": 1500000000.0,
+      "SLS_Orion_historical_comparator_USD": 0,
+      "full_program_cost_USD": null,
+      "conditional_active_elements_at_phase_end": 0,
+      "ring_delivered_by_date_t": 0.0
+    },
+    {
+      "phase": 1,
+      "name": "Moon pilot",
+      "years_half_open": {
+        "optimistic": [
+          2030,
+          2035
+        ],
+        "central": [
+          2033,
+          2040
+        ],
+        "pessimistic": [
+          2040,
+          2055
+        ]
+      },
+      "annualized_years": 7,
+      "project_extra_infrastructure_t": 25,
+      "lunar_seed_t": 100.0,
+      "moon_factory_expansion_import_t": 0.0,
+      "moon_factory_maintenance_import_t": 15.128318460800001,
+      "seed_departures": 0,
+      "support_departures": 0,
+      "support_arrivals": 0,
+      "landed_Mercury_seed_this_phase_t": 0,
+      "landed_Mercury_support_this_phase_t": 0,
+      "earth_to_LEO_manifest_cargo_t": 140.1283184608,
+      "earth_to_lunar_surface_cargo_t": 140.1283184608,
+      "earth_to_lunar_staging_orbit_cargo_t": 0.0,
+      "moon_surface_to_staging_useful_t": 0,
+      "moon_departure_gross_t": 0.0,
+      "lunar_staging_to_mercury_gross_t": 0.0,
+      "mercury_surface_useful_t": 0,
+      "mercury_surface_lander_hardware_t": 0.0,
+      "interplanetary_sorties": 0,
+      "earth_surface_cargo_ships": 4,
+      "earth_staging_freighters": 0,
+      "crew_HLS_sorties": 1,
+      "SLS_Orion_launches": 1,
+      "astronaut_surface_visits": 2,
+      "depots": 1,
+      "tanker_launches": 66,
+      "starship_stack_launches": 72,
+      "total_dedicated_earth_launches": 73,
+      "tanker_gross_offload_t": 5280,
+      "refill_requirement_t": 4597.176718654471,
+      "ground_methalox_full_load_t": 378000,
+      "earth_methane_LHV_input_TJ": 4108.695652173914,
+      "lunar_water_feed_t": 0.0,
+      "lunar_ascent_hydrolox_t": 0.0,
+      "lunar_LH2_t": 0.0,
+      "lunar_LOX_t": 0.0,
+      "mercury_storable_t": 0.0,
+      "cruise_xenon_t": 0.0,
+      "lunar_propulsion_plant_MWh": 0.0,
+      "seed_SEP_MWh": 0.0,
+      "conditional_ring_attempts": 0,
+      "conditional_ring_kits": 0,
+      "mercury_surface_to_driver_gross_t": 0.0,
+      "ring_useful_delivery_t": 0.0,
+      "ring_SEP_gas_t": 0.0,
+      "ring_O2_t": 0.0,
+      "ring_driver_MWh": 0.0,
+      "ring_SEP_MWh": 0.0,
+      "annual_tankers": 9.428571428571429,
+      "peak_year_tankers": 26,
+      "tanker_lane_years": 1.5488413024347316,
+      "earth_to_surface_indicative_USD": 14012831846.079998,
+      "SLS_Orion_historical_comparator_USD": 4100000000,
+      "full_program_cost_USD": null,
+      "conditional_active_elements_at_phase_end": 0,
+      "ring_delivered_by_date_t": 0.0
+    },
+    {
+      "phase": 2,
+      "name": "Moon factory and driver qualification",
+      "years_half_open": {
+        "optimistic": [
+          2035,
+          2043
+        ],
+        "central": [
+          2040,
+          2052
+        ],
+        "pessimistic": [
+          2055,
+          2075
+        ]
+      },
+      "annualized_years": 12,
+      "project_extra_infrastructure_t": 100,
+      "lunar_seed_t": 0,
+      "moon_factory_expansion_import_t": 602.56,
+      "moon_factory_maintenance_import_t": 126.19927937664,
+      "seed_departures": 0,
+      "support_departures": 0,
+      "support_arrivals": 0,
+      "landed_Mercury_seed_this_phase_t": 0,
+      "landed_Mercury_support_this_phase_t": 0,
+      "earth_to_LEO_manifest_cargo_t": 828.7592793766399,
+      "earth_to_lunar_surface_cargo_t": 828.7592793766399,
+      "earth_to_lunar_staging_orbit_cargo_t": 0.0,
+      "moon_surface_to_staging_useful_t": 0,
+      "moon_departure_gross_t": 0.0,
+      "lunar_staging_to_mercury_gross_t": 0.0,
+      "mercury_surface_useful_t": 0,
+      "mercury_surface_lander_hardware_t": 0.0,
+      "interplanetary_sorties": 0,
+      "earth_surface_cargo_ships": 13,
+      "earth_staging_freighters": 0,
+      "crew_HLS_sorties": 2,
+      "SLS_Orion_launches": 2,
+      "astronaut_surface_visits": 4,
+      "depots": 2,
+      "tanker_launches": 215,
+      "starship_stack_launches": 232,
+      "total_dedicated_earth_launches": 234,
+      "tanker_gross_offload_t": 17200,
+      "refill_requirement_t": 14834.644323155646,
+      "ground_methalox_full_load_t": 1218000,
+      "earth_methane_LHV_input_TJ": 13239.130434782612,
+      "lunar_water_feed_t": 0.0,
+      "lunar_ascent_hydrolox_t": 0.0,
+      "lunar_LH2_t": 0.0,
+      "lunar_LOX_t": 0.0,
+      "mercury_storable_t": 0.0,
+      "cruise_xenon_t": 0.0,
+      "lunar_propulsion_plant_MWh": 0.0,
+      "seed_SEP_MWh": 0.0,
+      "conditional_ring_attempts": 0,
+      "conditional_ring_kits": 0,
+      "mercury_surface_to_driver_gross_t": 0.0,
+      "ring_useful_delivery_t": 0.0,
+      "ring_SEP_gas_t": 0.0,
+      "ring_O2_t": 0.0,
+      "ring_driver_MWh": 0.0,
+      "ring_SEP_MWh": 0.0,
+      "annual_tankers": 17.916666666666668,
+      "peak_year_tankers": 82,
+      "tanker_lane_years": 5.045467879143444,
+      "earth_to_surface_indicative_USD": 82875927937.66399,
+      "SLS_Orion_historical_comparator_USD": 8200000000,
+      "full_program_cost_USD": null,
+      "conditional_active_elements_at_phase_end": 0,
+      "ring_delivered_by_date_t": 0.0
+    },
+    {
+      "phase": 3,
+      "name": "Mercury seed",
+      "years_half_open": {
+        "optimistic": [
+          2043,
+          2056
+        ],
+        "central": [
+          2052,
+          2070
+        ],
+        "pessimistic": [
+          2075,
+          2105
+        ]
+      },
+      "annualized_years": 18,
+      "project_extra_infrastructure_t": 15,
+      "lunar_seed_t": 0,
+      "moon_factory_expansion_import_t": 0,
+      "moon_factory_maintenance_import_t": 336.53141167104,
+      "seed_departures": 10,
+      "support_departures": 10,
+      "support_arrivals": 0,
+      "landed_Mercury_seed_this_phase_t": 100,
+      "landed_Mercury_support_this_phase_t": 0,
+      "earth_to_LEO_manifest_cargo_t": 3341.4439914462146,
+      "earth_to_lunar_surface_cargo_t": 982.7105826372842,
+      "earth_to_lunar_staging_orbit_cargo_t": 2358.7334088089306,
+      "moon_surface_to_staging_useful_t": 200.0,
+      "moon_departure_gross_t": 504.3175240417072,
+      "lunar_staging_to_mercury_gross_t": 2425.220196989557,
+      "mercury_surface_useful_t": 200.0,
+      "mercury_surface_lander_hardware_t": 132.396,
+      "interplanetary_sorties": 20,
+      "earth_surface_cargo_ships": 14,
+      "earth_staging_freighters": 32,
+      "crew_HLS_sorties": 0,
+      "SLS_Orion_launches": 0,
+      "astronaut_surface_visits": 0,
+      "depots": 6,
+      "tanker_launches": 382,
+      "starship_stack_launches": 434,
+      "total_dedicated_earth_launches": 434,
+      "tanker_gross_offload_t": 30560,
+      "refill_requirement_t": 26360.81037569741,
+      "ground_methalox_full_load_t": 2278500,
+      "earth_methane_LHV_input_TJ": 24766.30434782609,
+      "lunar_water_feed_t": 338.9300480813625,
+      "lunar_ascent_hydrolox_t": 247.79552404170718,
+      "lunar_LH2_t": 35.399360577386744,
+      "lunar_LOX_t": 212.39616346432044,
+      "mercury_storable_t": 1355.9417494002375,
+      "cruise_xenon_t": 354.56244758931945,
+      "lunar_propulsion_plant_MWh": 3050.370432732262,
+      "seed_SEP_MWh": 116575.7497967004,
+      "conditional_ring_attempts": 0,
+      "conditional_ring_kits": 0,
+      "mercury_surface_to_driver_gross_t": 0.0,
+      "ring_useful_delivery_t": 0.0,
+      "ring_SEP_gas_t": 0.0,
+      "ring_O2_t": 0.0,
+      "ring_driver_MWh": 0.0,
+      "ring_SEP_MWh": 0.0,
+      "annual_tankers": 21.22222222222222,
+      "peak_year_tankers": 52,
+      "tanker_lane_years": 8.964505720152538,
+      "earth_to_surface_indicative_USD": 98271058263.72842,
+      "SLS_Orion_historical_comparator_USD": 0,
+      "full_program_cost_USD": null,
+      "conditional_active_elements_at_phase_end": 0,
+      "ring_delivered_by_date_t": 0.0
+    },
+    {
+      "phase": 4,
+      "name": "Conditional growth and first ring",
+      "years_half_open": {
+        "optimistic": [
+          2056,
+          2075
+        ],
+        "central": [
+          2070,
+          2100
+        ],
+        "pessimistic": [
+          2105,
+          2160
+        ]
+      },
+      "annualized_years": 30,
+      "project_extra_infrastructure_t": 5,
+      "lunar_seed_t": 0,
+      "moon_factory_expansion_import_t": 0,
+      "moon_factory_maintenance_import_t": 560.8856861184,
+      "seed_departures": 0,
+      "support_departures": 30,
+      "support_arrivals": 30,
+      "landed_Mercury_seed_this_phase_t": 0,
+      "landed_Mercury_support_this_phase_t": 300,
+      "earth_to_LEO_manifest_cargo_t": 5050.754555781162,
+      "earth_to_lunar_surface_cargo_t": 1512.6544425677664,
+      "earth_to_lunar_staging_orbit_cargo_t": 3538.1001132133956,
+      "moon_surface_to_staging_useful_t": 300,
+      "moon_departure_gross_t": 756.4762860625608,
+      "lunar_staging_to_mercury_gross_t": 3637.8302954843352,
+      "mercury_surface_useful_t": 300,
+      "mercury_surface_lander_hardware_t": 198.59399999999997,
+      "interplanetary_sorties": 30,
+      "earth_surface_cargo_ships": 21,
+      "earth_staging_freighters": 48,
+      "crew_HLS_sorties": 0,
+      "SLS_Orion_launches": 0,
+      "astronaut_surface_visits": 0,
+      "depots": 9,
+      "tanker_launches": 576,
+      "starship_stack_launches": 654,
+      "total_dedicated_earth_launches": 654,
+      "tanker_gross_offload_t": 46080,
+      "refill_requirement_t": 39730.72383613831,
+      "ground_methalox_full_load_t": 3433500,
+      "earth_methane_LHV_input_TJ": 37320.65217391305,
+      "lunar_water_feed_t": 508.3950721220437,
+      "lunar_ascent_hydrolox_t": 371.6932860625608,
+      "lunar_LH2_t": 53.09904086608012,
+      "lunar_LOX_t": 318.59424519648064,
+      "mercury_storable_t": 2033.9126241003562,
+      "cruise_xenon_t": 531.8436713839792,
+      "lunar_propulsion_plant_MWh": 4575.555649098394,
+      "seed_SEP_MWh": 174863.6246950506,
+      "conditional_ring_attempts": 0,
+      "conditional_ring_kits": 0,
+      "mercury_surface_to_driver_gross_t": 0.0,
+      "ring_useful_delivery_t": 0.0,
+      "ring_SEP_gas_t": 0.0,
+      "ring_O2_t": 0.0,
+      "ring_driver_MWh": 0.0,
+      "ring_SEP_MWh": 0.0,
+      "annual_tankers": 19.2,
+      "peak_year_tankers": 26,
+      "tanker_lane_years": 13.517160457612205,
+      "earth_to_surface_indicative_USD": 151265444256.77664,
+      "SLS_Orion_historical_comparator_USD": 0,
+      "full_program_cost_USD": null,
+      "conditional_active_elements_at_phase_end": 0,
+      "ring_delivered_by_date_t": 0.0
+    },
+    {
+      "phase": 5,
+      "name": "Engine support demonstration",
+      "years_half_open": {
+        "optimistic": [
+          2075,
+          2085
+        ],
+        "central": [
+          2100,
+          2110
+        ],
+        "pessimistic": [
+          2160,
+          2175
+        ]
+      },
+      "annualized_years": 10,
+      "project_extra_infrastructure_t": 5,
+      "lunar_seed_t": 0,
+      "moon_factory_expansion_import_t": 0,
+      "moon_factory_maintenance_import_t": 186.96189537280003,
+      "seed_departures": 0,
+      "support_departures": 0,
+      "support_arrivals": 10,
+      "landed_Mercury_seed_this_phase_t": 0,
+      "landed_Mercury_support_this_phase_t": 100,
+      "earth_to_LEO_manifest_cargo_t": 191.96189537280003,
+      "earth_to_lunar_surface_cargo_t": 191.96189537280003,
+      "earth_to_lunar_staging_orbit_cargo_t": 0.0,
+      "moon_surface_to_staging_useful_t": 0,
+      "moon_departure_gross_t": 0.0,
+      "lunar_staging_to_mercury_gross_t": 0.0,
+      "mercury_surface_useful_t": 0,
+      "mercury_surface_lander_hardware_t": 0.0,
+      "interplanetary_sorties": 0,
+      "earth_surface_cargo_ships": 4,
+      "earth_staging_freighters": 0,
+      "crew_HLS_sorties": 0,
+      "SLS_Orion_launches": 0,
+      "astronaut_surface_visits": 0,
+      "depots": 1,
+      "tanker_launches": 49,
+      "starship_stack_launches": 54,
+      "total_dedicated_earth_launches": 54,
+      "tanker_gross_offload_t": 3920,
+      "refill_requirement_t": 3300.0015968668936,
+      "ground_methalox_full_load_t": 283500,
+      "earth_methane_LHV_input_TJ": 3081.5217391304354,
+      "lunar_water_feed_t": 0.0,
+      "lunar_ascent_hydrolox_t": 0.0,
+      "lunar_LH2_t": 0.0,
+      "lunar_LOX_t": 0.0,
+      "mercury_storable_t": 0.0,
+      "cruise_xenon_t": 0.0,
+      "lunar_propulsion_plant_MWh": 0.0,
+      "seed_SEP_MWh": 0.0,
+      "conditional_ring_attempts": 1,
+      "conditional_ring_kits": 1,
+      "mercury_surface_to_driver_gross_t": 347.3140923372237,
+      "ring_useful_delivery_t": 69.7741732272181,
+      "ring_SEP_gas_t": 98.7096098781841,
+      "ring_O2_t": 80.56471176601116,
+      "ring_driver_MWh": 614.4649746176801,
+      "ring_SEP_MWh": 32454.4995160275,
+      "annual_tankers": 4.9,
+      "peak_year_tankers": 13,
+      "tanker_lane_years": 1.1498973305954827,
+      "earth_to_surface_indicative_USD": 19196189537.280003,
+      "SLS_Orion_historical_comparator_USD": 0,
+      "full_program_cost_USD": null,
+      "conditional_active_elements_at_phase_end": 0,
+      "ring_delivered_by_date_t": 0.0
+    }
+  ],
+  "totals": {
+    "project_extra_infrastructure_t": 165,
+    "lunar_seed_t": 100.0,
+    "moon_factory_expansion_import_t": 602.56,
+    "moon_factory_maintenance_import_t": 1225.70659099968,
+    "seed_departures": 10,
+    "support_departures": 40,
+    "support_arrivals": 40,
+    "landed_Mercury_seed_this_phase_t": 100,
+    "landed_Mercury_support_this_phase_t": 400,
+    "earth_to_LEO_manifest_cargo_t": 9568.048040437616,
+    "earth_to_lunar_surface_cargo_t": 3671.2145184152905,
+    "earth_to_lunar_staging_orbit_cargo_t": 5896.833522022326,
+    "moon_surface_to_staging_useful_t": 500.0,
+    "moon_departure_gross_t": 1260.793810104268,
+    "lunar_staging_to_mercury_gross_t": 6063.0504924738925,
+    "mercury_surface_useful_t": 500.0,
+    "mercury_surface_lander_hardware_t": 330.98999999999995,
+    "interplanetary_sorties": 50,
+    "earth_surface_cargo_ships": 57,
+    "earth_staging_freighters": 80,
+    "crew_HLS_sorties": 3,
+    "SLS_Orion_launches": 3,
+    "astronaut_surface_visits": 6,
+    "depots": 20,
+    "tanker_launches": 1298,
+    "starship_stack_launches": 1458,
+    "total_dedicated_earth_launches": 1461,
+    "tanker_gross_offload_t": 103840,
+    "refill_requirement_t": 89486.34119329287,
+    "ground_methalox_full_load_t": 7654500,
+    "earth_methane_LHV_input_TJ": 83201.08695652176,
+    "lunar_water_feed_t": 847.3251202034062,
+    "lunar_ascent_hydrolox_t": 619.4888101042679,
+    "lunar_LH2_t": 88.49840144346686,
+    "lunar_LOX_t": 530.9904086608011,
+    "mercury_storable_t": 3389.8543735005937,
+    "cruise_xenon_t": 886.4061189732986,
+    "lunar_propulsion_plant_MWh": 7625.926081830656,
+    "seed_SEP_MWh": 291439.37449175096,
+    "conditional_ring_attempts": 1,
+    "conditional_ring_kits": 1,
+    "mercury_surface_to_driver_gross_t": 347.3140923372237,
+    "ring_useful_delivery_t": 69.7741732272181,
+    "ring_SEP_gas_t": 98.7096098781841,
+    "ring_O2_t": 80.56471176601116,
+    "ring_driver_MWh": 614.4649746176801,
+    "ring_SEP_MWh": 32454.4995160275,
+    "tanker_lane_years": 30.460545614549723,
+    "earth_to_surface_indicative_USD": 367121451841.52905,
+    "SLS_Orion_historical_comparator_USD": 12300000000,
+    "ring_delivered_by_date_t": 0.0
+  },
+  "annual_freight": [
+    {
+      "year": 2026,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2027,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2028,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2029,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2030,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2031,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2032,
+      "lunar_surface_t": 15.0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 10,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2033,
+      "lunar_surface_t": 130.78022369216,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 2,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2034,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2035,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 22,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 1,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2036,
+      "lunar_surface_t": 7.01107107648,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 9,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2037,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2038,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2039,
+      "lunar_surface_t": 2.3370236921600003,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 9,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2040,
+      "lunar_surface_t": 150.0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 28,
+      "cargo_landers": 2,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2041,
+      "lunar_surface_t": 145.53023692159996,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 27,
+      "cargo_landers": 2,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2042,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 22,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 1,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2043,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2044,
+      "lunar_surface_t": 21.03321322944,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 10,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2045,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 22,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 1,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2046,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2047,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 14,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2048,
+      "lunar_surface_t": 418.49963968832,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 82,
+      "cargo_landers": 6,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 2
+    },
+    {
+      "year": 2049,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2050,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2051,
+      "lunar_surface_t": 18.696189537280002,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 10,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2052,
+      "lunar_surface_t": 71.08856861184002,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 14,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2053,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2054,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2055,
+      "lunar_surface_t": 150.0,
+      "lunar_staging_orbit_t": 300.0,
+      "tanker_frequency_days": 6,
+      "tankers": 52,
+      "cargo_landers": 2,
+      "orbital_freighters": 4,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 2
+    },
+    {
+      "year": 2056,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 225.0,
+      "tanker_frequency_days": 6,
+      "tankers": 32,
+      "cargo_landers": 1,
+      "orbital_freighters": 3,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2057,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 225.0,
+      "tanker_frequency_days": 6,
+      "tankers": 32,
+      "cargo_landers": 1,
+      "orbital_freighters": 3,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2058,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 225.0,
+      "tanker_frequency_days": 6,
+      "tankers": 32,
+      "cargo_landers": 1,
+      "orbital_freighters": 3,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2059,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 225.0,
+      "tanker_frequency_days": 6,
+      "tankers": 32,
+      "cargo_landers": 1,
+      "orbital_freighters": 3,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2060,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2061,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 6,
+      "cargo_landers": 0,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2062,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2063,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2064,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 6,
+      "cargo_landers": 0,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2065,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2066,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2067,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 12,
+      "cargo_landers": 0,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2068,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2069,
+      "lunar_surface_t": 11.622014025444258,
+      "lunar_staging_orbit_t": 108.73340880893039,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2070,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2071,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2072,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2073,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 12,
+      "cargo_landers": 0,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2074,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2075,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2076,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 12,
+      "cargo_landers": 0,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2077,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2078,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2079,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 6,
+      "cargo_landers": 0,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2080,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2081,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2082,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 12,
+      "cargo_landers": 0,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2083,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2084,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2085,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 12,
+      "cargo_landers": 0,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2086,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2087,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2088,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 6,
+      "cargo_landers": 0,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2089,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2090,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2091,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 6,
+      "cargo_landers": 0,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2092,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2093,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2094,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 12,
+      "cargo_landers": 0,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2095,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2096,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 26,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2097,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 150.0,
+      "tanker_frequency_days": 6,
+      "tankers": 12,
+      "cargo_landers": 0,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2098,
+      "lunar_surface_t": 75.0,
+      "lunar_staging_orbit_t": 75.0,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 1,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2099,
+      "lunar_surface_t": 12.654442567766324,
+      "lunar_staging_orbit_t": 88.10011321339559,
+      "tanker_frequency_days": 6,
+      "tankers": 20,
+      "cargo_landers": 1,
+      "orbital_freighters": 2,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2100,
+      "lunar_surface_t": 61.08856861184,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 13,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2101,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2102,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2103,
+      "lunar_surface_t": 56.08856861184,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 13,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2104,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2105,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2106,
+      "lunar_surface_t": 56.08856861184,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 13,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    },
+    {
+      "year": 2107,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2108,
+      "lunar_surface_t": 0,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 0,
+      "cargo_landers": 0,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 0
+    },
+    {
+      "year": 2109,
+      "lunar_surface_t": 18.696189537280002,
+      "lunar_staging_orbit_t": 0,
+      "tanker_frequency_days": 6,
+      "tankers": 10,
+      "cargo_landers": 1,
+      "orbital_freighters": 0,
+      "crew_sorties": 0,
+      "required_effective_tanker_lanes": 1
+    }
+  ],
+  "annual_ring_schedule": [
+    {
+      "year": 2026,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2027,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2028,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2029,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2030,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2031,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2032,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2033,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2034,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2035,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2036,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2037,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2038,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2039,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2040,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2041,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2042,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2043,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2044,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2045,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2046,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2047,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2048,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2049,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2050,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2051,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2052,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2053,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2054,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2055,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2056,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2057,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2058,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2059,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2060,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2061,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2062,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2063,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2064,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2065,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2066,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2067,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2068,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2069,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2070,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2071,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2072,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2073,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2074,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2075,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2076,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2077,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2078,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2079,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2080,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2081,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2082,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2083,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2084,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2085,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2086,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2087,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2088,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2089,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2090,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2091,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2092,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2093,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2094,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2095,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2096,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2097,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2098,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2099,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2100,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2101,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2102,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2103,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2104,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2105,
+      "released": 1,
+      "accepted_after_transit": 1,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2106,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2107,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2108,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    },
+    {
+      "year": 2109,
+      "released": 0,
+      "accepted_after_transit": 0,
+      "active_at_end_of_year": 0
+    }
+  ],
+  "support_arrival_years": [
+    2070,
+    2071,
+    2072,
+    2073,
+    2074,
+    2075,
+    2076,
+    2077,
+    2078,
+    2079,
+    2080,
+    2081,
+    2082,
+    2083,
+    2084,
+    2085,
+    2086,
+    2087,
+    2088,
+    2089,
+    2090,
+    2091,
+    2092,
+    2093,
+    2094,
+    2095,
+    2096,
+    2097,
+    2098,
+    2099,
+    2100,
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109
+  ],
+  "seed_departure_years": [
+    2055,
+    2055,
+    2056,
+    2056,
+    2057,
+    2057,
+    2058,
+    2058,
+    2059,
+    2059
+  ],
+  "seed_arrival_years": [
+    2065,
+    2065,
+    2066,
+    2066,
+    2067,
+    2067,
+    2068,
+    2068,
+    2069,
+    2069
+  ],
+  "ring_booked_transit_years": 10,
+  "funding_boundary": "Dedicated project flights only; NASA/industry-wide demonstrations and SLS propellant separate. Mercury gross and uses booked by dispatch; dated landings also tabulated.",
+  "cost_basis": "SpaceX advertised lunar cargo rate times manifested Earth-to-surface mass; excludes NRHO freight, crews, plants, development, financing and operations.",
+  "trade": {
+    "earth_mercury_hohmann_departure_arrival_kms_coast_days": [
+      7.532899414994241,
+      9.611496499076242,
+      105.48340882134771
+    ],
+    "direct_chemical_mass_ratio_heliocentric_only": 50.83745394126694,
+    "direct_SEP_ideal_xenon_t": 56.75151895707392,
+    "all_surface_pre_split_hydrolox_t": 131.19220861857985,
+    "ring_hohmann_kms_kms_days": [
+      9.106258475155364,
+      7.256504619485687,
+      98.71381348682036
+    ],
+    "ring_high_inclination": {
+      "orbit_AU": 0.94,
+      "plane_change_deg": 60,
+      "tug_total_kms": 61.85104975751428,
+      "feasible_with_these_buses": false,
+      "reason": "Asymptotic tank or head throughput capacity exceeded"
+    },
+    "tanker_sensitivity": [
+      {
+        "offload_t": 50,
+        "retention": 0.8,
+        "cargo_tankers": 24,
+        "crew_tankers": 39
+      },
+      {
+        "offload_t": 80,
+        "retention": 0.9,
+        "cargo_tankers": 14,
+        "crew_tankers": 22
+      },
+      {
+        "offload_t": 100,
+        "retention": 0.95,
+        "cargo_tankers": 11,
+        "crew_tankers": 17
+      }
+    ],
+    "sail_reference": {
+      "ideal_years": 8,
+      "required_1AU_transverse_accel_ms2": 2.9854536958146243e-05,
+      "reflective_area_m2": 1014298.2065915358,
+      "sail_system_t": 15.214473098873038,
+      "excludes_capture_and_earth_escape": true
+    },
+    "ring_sail": {
+      "ideal_spiral_yr": 7,
+      "fully_reflective_assumed": true,
+      "area_m2": 690965.6858576033,
+      "additional_sail_t": 10.364485287864051,
+      "ideal_years_if_existing_area_perfect_mirror": 421.121244686333,
+      "unsupported_maneuvers": [
+        "planetary escape",
+        "SRP handoff",
+        "plane change",
+        "slot insertion"
+      ]
+    },
+    "depot_chronology": {
+      "0.0005": {
+        "cargo": {
+          "tankers": 13,
+          "elapsed_days": 72,
+          "recipient_t": 971.0448012759331
+        },
+        "orbital_freight": {
+          "tankers": 6,
+          "elapsed_days": 30,
+          "recipient_t": 452.8837386644289
+        },
+        "crew": {
+          "tankers": 22,
+          "elapsed_days": 126,
+          "recipient_t": 1621.4571586973143
+        }
+      },
+      "0.002": {
+        "cargo": {
+          "tankers": 14,
+          "elapsed_days": 78,
+          "recipient_t": 985.8616319582893
+        },
+        "orbital_freight": {
+          "tankers": 6,
+          "elapsed_days": 30,
+          "recipient_t": 442.8825277276011
+        },
+        "crew": {
+          "tankers": 24,
+          "elapsed_days": 138,
+          "recipient_t": 1595.1688687082221
+        }
+      },
+      "0.005": {
+        "cargo": {
+          "tankers": 16,
+          "elapsed_days": 90,
+          "recipient_t": 980.4199923473782
+        },
+        "orbital_freight": {
+          "tankers": 6,
+          "elapsed_days": 30,
+          "recipient_t": 423.7970931365677
+        },
+        "crew": {
+          "tankers": 31,
+          "elapsed_days": 180,
+          "recipient_t": 1556.4224961646532
+        }
+      }
+    },
+    "unfeathered_perihelion_open_circuit_K": 617.6665948209909,
+    "no_flybys_low_thrust_coplanar_kms": 18.087426711062818,
+    "mercury_perihelion_velocity_departure_bias_kms": 11.104127654586717,
+    "prior_ring_shared_array_calendar_y": 10.18330275245954,
+    "eccentricity_allowance_ring": {
+      "orbit_AU": 0.94,
+      "plane_change_deg": 7,
+      "driver_release_kms": 3.090894939780345,
+      "apoapsis_circ_and_margin_kms": 0.1583519806331533,
+      "cold_gas_O2_t": 184.13085423872243,
+      "packaging_t": 79.52039865610074,
+      "assembled_wet_t": 530.1359910406716,
+      "driver_gross_t": 793.7872439354948,
+      "park_escape_spiral_kms": 2.8357907091735437,
+      "heliocentric_edelbaum_kms": 18.659387949280166,
+      "slot_trim_kms": 0.25,
+      "tug_total_kms": 31.24517865845371,
+      "tug_bus_count": 8,
+      "tug_power_kW": 2176.0,
+      "tug_dry_t": 169.2592,
+      "SEP_propellant_t": 291.10261781345355,
+      "ring_useful_t": 69.7741732272181,
+      "driver_electric_MWh": 1404.3612668128599,
+      "SEP_electric_MWh": 95710.94223348855,
+      "minimum_power_limited_years": 7.719477002354109,
+      "cap_intersection_review_required": true
+    },
+    "collector_with_growth_ring": {
+      "orbit_AU": 0.94,
+      "plane_change_deg": 7,
+      "driver_release_kms": 3.090894939780345,
+      "apoapsis_circ_and_margin_kms": 0.1583519806331533,
+      "cold_gas_O2_t": 88.17295363291663,
+      "packaging_t": 38.07916089111858,
+      "assembled_wet_t": 253.86107260745723,
+      "driver_gross_t": 380.11318713149245,
+      "park_escape_spiral_kms": 2.8357907091735437,
+      "heliocentric_edelbaum_kms": 18.659387949280166,
+      "slot_trim_kms": 0.25,
+      "tug_total_kms": 21.74517865845371,
+      "tug_bus_count": 3,
+      "tug_power_kW": 816.0,
+      "tug_dry_t": 63.4722,
+      "SEP_propellant_t": 108.03139071843957,
+      "ring_useful_t": 82.35748188901768,
+      "driver_electric_MWh": 672.492838717922,
+      "SEP_electric_MWh": 35519.385823874705,
+      "minimum_power_limited_years": 7.639421382945589,
+      "cap_intersection_review_required": true
+    },
+    "no_lunar_detour_avoided_surface_t_per_sortie": 31.558958548312212,
+    "no_lunar_detour_extra_orbit_t_per_sortie": 10.600000000000001,
+    "qualified_PSR_feed_per_sortie_t_at_2pct_and_60pct_recovery": 1412.2085336723435,
+    "crew_max_effective_dry_t": 123.91954555824327,
+    "lunar_driver_bulk_energy_MWh_per_10t": 15.357905982905981
+  },
+  "nonlocal_collector_mass_fraction_for_import_screen": 1.161883948800206,
+  "gates": {
+    "lunar_driver_qualified_kg_yr": 0,
+    "qualified_mercury_surface_to_ring_t": 0,
+    "full_engine_support_year": null,
+    "assisted_ephemeris_trajectory_verified": false,
+    "industry_growth_indefinite": false
+  },
+  "automated_checks": {
+    "water atom accounting": true,
+    "cruise mass continuity": true,
+    "storable integrated capture and descent": true,
+    "jet energy and power time": true,
+    "PV generation covers one disabled wing": true,
+    "one failed radiator panel": true,
+    "SEP throughput relative to ground demonstrated head": true,
+    "SEP time and duty": true,
+    "single Xe bottle isolated before loading": true,
+    "tank capacity xenon": true,
+    "tank capacity MMH": true,
+    "tank capacity MON3": true,
+    "tank capacity LH2": true,
+    "tank capacity LOX": true,
+    "one-engine-out initial descent thrust to weight": true,
+    "one-engine-out lunar ascent thrust to weight": true,
+    "LEO capacity 6.3": true,
+    "LEO capacity 4.05": true,
+    "LEO capacity 9.2": true,
+    "seed release lies inside phase 3": true,
+    "support flight capacity matches annual import contract": true,
+    "annual staging shipments 0": true,
+    "annual surface shipments 0": true,
+    "annual staging shipments 1": true,
+    "annual surface shipments 1": true,
+    "annual staging shipments 2": true,
+    "annual surface shipments 2": true,
+    "annual staging shipments 3": true,
+    "annual surface shipments 3": true,
+    "annual staging shipments 4": true,
+    "annual surface shipments 4": true,
+    "annual staging shipments 5": true,
+    "annual surface shipments 5": true,
+    "support cohorts arrive and depart once": true,
+    "lunar factory imported increment": true,
+    "2D one engine out commanded descent plus reserve": true,
+    "no premature project lunar cargo": true,
+    "ground stack inventory": true,
+    "refill and delivered inventory": true
+  },
+  "phase_scenario_assumptions": {
+    "optimistic": "two seed flights per year, 8 year cruise and early availability; unbooked",
+    "central": "two seed flights per year, 10 year cruise; funded manifest before 2110",
+    "pessimistic": "one seed flight per year, 12 year cruise, development holds; unbooked or never"
+  },
+  "external_firm_service_W": {
+    "engine": 0,
+    "Mercury": 0,
+    "Moon": 0,
+    "Earth": 0,
+    "compute": 0
+  },
+  "literature_and_assumption_register": "notes/sources.md",
+  "phase_booking": "Central years half-open. Cargo and energy by departure or commitment; landed_Mercury_* and ring_delivered_by_date_t by receipt. Qualified capacity is zero.",
+  "mercury_factory_interface": {
+    "early_doubling_yr": {
+      "optimistic": 2.916666666666667,
+      "central": 4.083333333333333,
+      "pessimistic": 14.333333333333332
+    },
+    "recurring_import_fraction": 0.135858,
+    "first_full_seed_operating_year": 2070,
+    "scope": "industrial production is capped by upstream whole-kit series"
+  }
+}

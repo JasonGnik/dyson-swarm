@@ -1,0 +1,23 @@
+{
+  "started": "2026-11-27T06:28:29+00:00",
+  "time": "2026-11-27T07:22:14.268553+00:00",
+  "elapsed_s": 3225,
+  "finished": [
+    "COL",
+    "BEAM",
+    "MOON",
+    "MERC",
+    "LOG",
+    "ARCH"
+  ],
+  "marker_bytes": {
+    "COL": 2300,
+    "BEAM": 2113,
+    "MOON": 2798,
+    "MERC": 2812,
+    "LOG": 2450,
+    "ARCH": 2533
+  },
+  "bom_present": true,
+  "closed": true
+}

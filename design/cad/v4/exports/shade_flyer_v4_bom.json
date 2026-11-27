@@ -1,0 +1,113 @@
+{
+  "basis": "params.yaml sunshade and calcs/out/01_mirrors.json earth_sunshade",
+  "configuration": "Case S Earth protection",
+  "mass_model": "All-up areal density times optical footprint. Subsystem fractions below are illustrative allocations within that allowance.",
+  "single_flyer_mass_kg": 0.0011875220230569419,
+  "mass_items_kg": {
+    "screen": 0.0009025167375232759,
+    "rim and flexures": 9.500176184455536e-05,
+    "three control ears": 0.00010687698207512477,
+    "sensors, traces and controller": 8.312654161398594e-05
+  },
+  "optical_diameter_m": 0.6,
+  "single_optical_area_m2": 0.2827433388230814,
+  "count_rule": "ceil(total optical area / (pi * D^2 / 4)); controls excluded from area",
+  "count": 175164207073956,
+  "earth_shade_ledger": {
+    "source": "https://doi.org/10.1073/pnas.0608163103",
+    "status": "Equatorial bolometric balance. The shade attenuates the photospheric disk. Extended cap IR bypasses the shade. Area extrapolation, spectral and climate equivalence UNVERIFIED.",
+    "earth_gain_uniform": 1.178616610557643,
+    "earth_gain_local_design": 1.19445480767543,
+    "blocking_fraction": 0.1896760062780808,
+    "penumbra_and_transmission_factor": 2.0476660262042765,
+    "earth_cap_ir_over_bare": {
+      "inner": 0.02274332488977745,
+      "outer": 0.009361285034321277
+    },
+    "unshaded_bolometric_ratio": 1.2265594175995287,
+    "net_flux_ratio": 1.0,
+    "max_residual_fraction": 0.001,
+    "allowed_blocking_fraction": [
+      0.18883880423948218,
+      0.19051320831667962
+    ],
+    "area": {
+      "value": 49526512750387.77,
+      "unit": "meter ** 2"
+    },
+    "mass": {
+      "value": 208011353551.62866,
+      "unit": "kilogram"
+    },
+    "areal_density": {
+      "value": 4.2,
+      "unit": "gram / meter ** 2"
+    },
+    "flyer_area": {
+      "value": 0.2827433388230814,
+      "unit": "meter ** 2"
+    },
+    "flyer_mass": {
+      "value": 0.0011875220230569419,
+      "unit": "kilogram"
+    },
+    "idealized_flyer_count": 175164207073956,
+    "earth_distance": {
+      "value": 1850000000.0,
+      "unit": "meter"
+    }
+  },
+  "modeled_carrier_thickness_m": 0.0012,
+  "caveats": [
+    "Thickness and relief for visibility only. No manufacturing film thickness or qualified MEMS pitch. Optical zones are a graphic sample.",
+    "Control ears extend outside the reference disk. Mutual shadowing, spectral response, attitude control and deployment remain open."
+  ],
+  "status": "UNVERIFIED concept CAD - v4",
+  "units": {
+    "STEP": "mm",
+    "STL": "mm",
+    "GLB": "m"
+  },
+  "step_solids": 53,
+  "modeled_parts": {
+    "01 Deflecting screen / Continuous optical carrier envelope": 1,
+    "01 Deflecting screen / Optical sector registration": 18,
+    "01 Deflecting screen / Representative deflection-zone boundary": 504,
+    "01 Deflecting screen / Radial registration line": 18,
+    "01 Deflecting screen / Rim witness mark": 18,
+    "02 Edge reinforcement / Bonded perimeter reinforcement": 1,
+    "02 Edge reinforcement / Perimeter conductive trace": 1,
+    "02 Edge reinforcement / Edge registration fiducial": 54,
+    "03 Ear 1 and flexible joint / Reinforced flexure landing": 1,
+    "03 Ear 1 and flexible joint / Flexible hinge strap": 2,
+    "03 Ear 1 and flexible joint / Captive clamp button": 2,
+    "03 Ear 1 and flexible joint / Hinge alignment sleeve": 1,
+    "03 Ear 1 and flexible joint / Reflectivity ear flex carrier": 1,
+    "03 Ear 1 and flexible joint / Variable-reflectance electrode tile": 8,
+    "03 Ear 1 and flexible joint / MEMS cell row / graphic pitch": 32,
+    "03 Ear 1 and flexible joint / Addressing trace": 2,
+    "04 Navigation and traces / Screen-side flexible circuit": 6,
+    "04 Navigation and traces / Limb tracker saddle": 3,
+    "04 Navigation and traces / Sensor light hood": 3,
+    "04 Navigation and traces / Sun limb sensing aperture": 3,
+    "03 Ear 2 and flexible joint / Reinforced flexure landing": 1,
+    "03 Ear 2 and flexible joint / Flexible hinge strap": 2,
+    "03 Ear 2 and flexible joint / Captive clamp button": 2,
+    "03 Ear 2 and flexible joint / Hinge alignment sleeve": 1,
+    "03 Ear 2 and flexible joint / Reflectivity ear flex carrier": 1,
+    "03 Ear 2 and flexible joint / Variable-reflectance electrode tile": 8,
+    "03 Ear 2 and flexible joint / MEMS cell row / graphic pitch": 32,
+    "03 Ear 2 and flexible joint / Addressing trace": 2,
+    "03 Ear 3 and flexible joint / Reinforced flexure landing": 1,
+    "03 Ear 3 and flexible joint / Flexible hinge strap": 2,
+    "03 Ear 3 and flexible joint / Captive clamp button": 2,
+    "03 Ear 3 and flexible joint / Hinge alignment sleeve": 1,
+    "03 Ear 3 and flexible joint / Reflectivity ear flex carrier": 1,
+    "03 Ear 3 and flexible joint / Variable-reflectance electrode tile": 8,
+    "03 Ear 3 and flexible joint / MEMS cell row / graphic pitch": 32,
+    "03 Ear 3 and flexible joint / Addressing trace": 2,
+    "04 Navigation and traces / Controller island basal spreader": 1,
+    "04 Navigation and traces / Central control package": 1,
+    "04 Navigation and traces / Controller perimeter land": 6
+  }
+}

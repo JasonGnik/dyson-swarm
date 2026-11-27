@@ -1,0 +1,34 @@
+# CAD v3 status (detailed parametric CAD)
+Owner: Dyson Swarm executor. Runs log to runs/. Blender 4.2.3 at /opt/blender-dl/blender-4.2.3-linux-x64/blender.
+Plan: run M (mirror) + run S (station) in parallel -> run X (exploded views, swarm scene, polish, README) -> visual review.
+- 2026-11-26 19:28 CST setup: Blender installed + Cycles verified; prompts written.
+- 2026-11-26 19:29 CST started codex runs M and S
+- 2026-11-26T19:31:56-06:00 Run M reference review complete; existing setup reused, no prior mirror deliverables.
+- 2026-11-26T19:32:47-06:00 Run S context and dimension layout complete. station_detail.py
+- 2026-11-26T20:05:21-06:00 Run M parametric assembly and export pass; mirror_detail.py, mirror_v3.py, exports/mirror_v3.{step,stl,glb}, mirror_stowed_v3.glb, mirror_hub_v3.step, mirror_v3_bom.json.
+- 2026-11-26T20:05:21-06:00 Run M Blender views and annotation compositor implemented; mirror_blender.py.
+- 2026-11-26T20:06:50-06:00 Run S parametric station CAD and exports complete. station_v3.py, exports/station_v3.{step,stl,glb}, exports/station_v3_bom.json
+- 2026-11-26T20:06:50-06:00 Run S camera, material and drawing scripts complete. station_blender.py
+- 2026-11-26T20:16:40-06:00 Run M visual review of all five draft plates; tightened hub framing and tip angle, adjusted lighting and callout margins, and refined joint/film geometry.
+- 2026-11-26T20:18:01-06:00 Run M export verification complete; reopened STEP (565 deployed and 397 hub valid solids), GLBs, STL and BOM. STL preserves component shells and coincident interfaces.
+- 2026-11-26T20:18:58-06:00 Run S rendered and visually reviewed. renders/station_hero.png
+- 2026-11-26T20:18:58-06:00 Run S rendered and visually reviewed. renders/station_side.png
+- 2026-11-26T20:18:58-06:00 Run S rendered and visually reviewed. renders/station_core_detail.png
+- 2026-11-26T20:18:58-06:00 Run S rendered and visually reviewed. renders/station_intake_detail.png
+- 2026-11-26T20:19:40-06:00 Run S export verification complete. STEP 9 assemblies / 1,670 solids valid after OCCT edge-parameter normalization on 129 solids; GLB and STL bounds and data verified. exports/station_v3.{step,stl,glb}, exports/station_v3_bom.json
+- 2026-11-26T20:19:44-06:00 Run M final visual verification complete; renders/mirror_hero.png, mirror_hub_detail.png, mirror_tip_detail.png, mirror_stowed.png, mirror_exploded.png (all 1920×1080). Reviewed reflective highlight, callout leaders, margins, insets and scale references.
+- 2026-11-26T20:20:56-06:00 Run S exploded layout refined and visually reviewed. renders/station_exploded.png
+- 2026-11-26T20:20:56-06:00 Run S complete. Visually reviewed all five 1920 × 1080 station PNGs and verified all four station exports.
+- 2026-11-26 20:25 CST Runs M and S finished (see runs/M-last.md, S-last.md). Next: executor visual review, then narrow run X1 (swarm scene) / X2 (polish+README).
+- 2026-11-26 20:25 CST started narrow runs X1 (polish mirror_hero + intake detail) and X2 (swarm scene + scale ladder)
+- 2026-11-26T20:29:21-06:00 Run X2 context review and swarm rendering pipeline implemented. swarm_scene.py, swarm_blender.py
+- 2026-11-26T20:29:28-06:00 Run X1 mirror hero rerendered and visually reviewed at 1920 × 1080. renders/mirror_hero.png, mirror_blender.py, mirror_v3.py, mirror_detail.py. Reused hub and tip inset renders.
+- 2026-11-26T20:31:03-06:00 Run X1 station intake rerendered and visually reviewed at 1920 × 1080. renders/station_intake_detail.png, station_blender.py, station_detail.py. Added axial half-section and verified projected feature callouts; existing station CAD geometry and exports reused.
+- 2026-11-26T20:31:21-06:00 Run X1 final mirror callout positions checked against visible Blender meshes and final PNG visually reviewed. renders/mirror_hero.png. Both requested plates verified at 1920 × 1080.
+- 2026-11-26T20:38:07-06:00 Run X2 context plate rendered and visually verified at 1920 × 1080. renders/swarm_context.png
+- 2026-11-26T20:38:07-06:00 Run X2 scale ladder rendered and visually verified at 1920 × 1080. renders/swarm_scale_ladder.png. Reused the mirror and station GLBs.
+- 2026-11-26 20:38 CST X1, X2 done; started narrow run X3 (overview sheet, README, export verification)
+- 2026-11-26T20:39:55-06:00 Run X3 overview sheet composed at 1920 × 1080 and visually reviewed after crop adjustments. overview_sheet.py, renders/overview_sheet.png
+- 2026-11-26T20:40:58-06:00 Run X3 documentation written with file inventory, regeneration commands, YAML inputs and scale caveats. README.md
+- 2026-11-26T20:40:58-06:00 Run X3 export verification complete. Reopened three STEP, three GLB and two STL files. Solid, mesh and triangle counts recorded in README.md.
+- 2026-11-26 20:41 CST DONE. Executor visually reviewed all 13 renders. Codex runs M,S,X1,X2,X3 complete; logs in runs/.

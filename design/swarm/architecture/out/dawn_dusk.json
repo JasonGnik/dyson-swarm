@@ -1,0 +1,116 @@
+{
+  "revision": "r3",
+  "drag_stress": [
+    {
+      "mean_density_kg_m3": 1e-14,
+      "drag_dv_m_s_yr": 1.2318774907249768,
+      "propellant_limited_service_yr": 117.69796880372256
+    },
+    {
+      "mean_density_kg_m3": 1e-13,
+      "drag_dv_m_s_yr": 12.31877490724977,
+      "propellant_limited_service_yr": 11.769796880372255
+    },
+    {
+      "mean_density_kg_m3": 1e-12,
+      "drag_dv_m_s_yr": 123.18774907249768,
+      "propellant_limited_service_yr": 1.1769796880372256
+    }
+  ],
+  "mean_density_ceiling_20yr_kg_m3": 5.884898440186127e-14,
+  "disposal_to_120km_dv_m_s": 122.45129693248046,
+  "installed_total_dv_m_s": 302.4407754058368,
+  "collision_maneuver_and_acquisition_reserve_m_s": 35.0,
+  "drag_assumptions": "Cd=2.2, 24 km/s effective jet, 75% vector efficiency, 95% usable Xe. Solar-active atmospheric density, ram accommodation and long EP life unverified.",
+  "altitude_km": 550,
+  "first_order_J2_sun_synchronous_inc_deg": 97.59276830361343,
+  "age_history": [
+    {
+      "age_yr": 0,
+      "mean_W": 95138.88888888889,
+      "mean_intercept_W": 809374.1569486758,
+      "mean_ram_area_m2": 123.08831584970088,
+      "mean_eclipse_fraction": 0.04861111111111111,
+      "failed_fraction": 0.0,
+      "beta_extremes_deg": [
+        58.967231696386584,
+        85.60732217254983
+      ]
+    },
+    {
+      "age_yr": 2.5,
+      "mean_W": 95138.88888888889,
+      "mean_intercept_W": 809374.1569486758,
+      "mean_ram_area_m2": 123.08831584970088,
+      "mean_eclipse_fraction": 0.04861111111111111,
+      "failed_fraction": 0.0,
+      "beta_extremes_deg": [
+        58.967231696386584,
+        85.60732217254983
+      ]
+    },
+    {
+      "age_yr": 5,
+      "mean_W": 95138.88888888889,
+      "mean_intercept_W": 809374.1569486758,
+      "mean_ram_area_m2": 123.08831584970088,
+      "mean_eclipse_fraction": 0.04861111111111111,
+      "failed_fraction": 0.0,
+      "beta_extremes_deg": [
+        58.967231696386584,
+        85.60732217254983
+      ]
+    },
+    {
+      "age_yr": 7.5,
+      "mean_W": 95138.88888888889,
+      "mean_intercept_W": 809374.1569486758,
+      "mean_ram_area_m2": 123.08831584970088,
+      "mean_eclipse_fraction": 0.04861111111111111,
+      "failed_fraction": 0.0,
+      "beta_extremes_deg": [
+        58.967231696386584,
+        85.60732217254983
+      ]
+    },
+    {
+      "age_yr": 10,
+      "mean_W": 95138.88888888889,
+      "mean_intercept_W": 809374.1569486758,
+      "mean_ram_area_m2": 123.08831584970088,
+      "mean_eclipse_fraction": 0.04861111111111111,
+      "failed_fraction": 0.0,
+      "beta_extremes_deg": [
+        58.967231696386584,
+        85.60732217254983
+      ]
+    },
+    {
+      "age_yr": 15,
+      "mean_W": 95138.88888888889,
+      "mean_intercept_W": 809374.1569486758,
+      "mean_ram_area_m2": 123.08831584970088,
+      "mean_eclipse_fraction": 0.04861111111111111,
+      "failed_fraction": 0.0,
+      "beta_extremes_deg": [
+        58.967231696386584,
+        85.60732217254983
+      ]
+    },
+    {
+      "age_yr": 19.99,
+      "mean_W": 95138.88888888889,
+      "mean_intercept_W": 809374.1569486758,
+      "mean_ram_area_m2": 123.08831584970088,
+      "mean_eclipse_fraction": 0.04861111111111111,
+      "failed_fraction": 0.0,
+      "beta_extremes_deg": [
+        58.967231696386584,
+        85.60732217254983
+      ]
+    }
+  ],
+  "qualified_access": false,
+  "sampling": "12 seasonal phases \u00d7 36 true anomalies, uniform atmospheric IR, illuminated planetary disk albedo, 1 AU constant Sun. Solar-aspect roll, access, drag and disposal require mission proof.",
+  "calculation_basis": "Frozen Round 2 sparse analyses carried forward, independent of the R3 dense design."
+}

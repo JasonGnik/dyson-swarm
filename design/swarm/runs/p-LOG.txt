@@ -1,0 +1,10 @@
+
+TASK LOG - LOGISTICS CHAIN EARTH -> MOON -> MERCURY + PHASED PROGRAM TIMELINE, dir swarm/logistics/. Publish logistics/out/logistics.json early and refine: phases with dates/years, launches per phase, tonnage per leg, propellant, delta-v, vehicles, cost estimates where sourced. Read moon/out/moon.json, mercury/out/mercury.json, collector/out/element.json when present.
+Design with SOTA primary sources (SpaceX Starship payload/propellant figures and HLS, NASA Artemis architecture/ Moon to Mars architecture documents, Artemis Base Camp, lunar gateway, ESA/NASA BepiColombo Mercury trajectory, SEP (NEXT-C, AEPS) and solar sails, lunar propellant ISRU (water ice -> LOX/LH2), NASA cost data):
+1 What America (NASA + industry) needs to build first: Starship + orbital refilling, HLS, Artemis base, lunar power (Fission Surface Power), ISRU pilot plants, comms/nav (LunaNet) - with current status and dates as of 2026 (cite).
+2 Earth->LEO->Moon: Starship flights per landed ton (tanker flights), propellant per flight, cadence; seed-factory manifest (100 t+), crew.
+3 Moon->Mercury: delta-v options (chemical, SEP, solar sail, mass-driver-launched + sail), transfer times (BepiColombo-like flybys), propellant from the Moon (LOX from regolith, water from PSR ice), vehicle design for seed delivery to Mercury, landing at Mercury (no atmosphere, ~3 km/s landing dv).
+4 Mercury->swarm rings: mass driver launch + sail/SEP spirals, insertion into ring slots.
+5 Total tonnage by leg & phase, number of launches, propellant budgets, energy; bottlenecks.
+6 Phased timeline from 2026: Phase 0 (Artemis/Starship), Phase 1 Moon pilot, Phase 2 Moon factory + mass driver, Phase 3 Mercury seed, Phase 4 exponential swarm growth, Phase 5 engine support. Years with optimistic/central/pessimistic.
+7 notes/cad_spec.md: vehicles (Starship cargo/tanker/HLS from public dims, Moon->Mercury seed transporter design with SEP/sail - design this one in full: parts, masses, dims), plus a build-sequence diagram spec (phases, arrows, tonnage) for the diagram worker.

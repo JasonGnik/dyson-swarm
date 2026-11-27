@@ -1,0 +1,10 @@
+1. **Helium nozzle plus fusion-powered return — 5.13×** baseline thrust at 25% jet efficiency. The return alone costs 0.410% of helium fusion power at the original exhaust speed.
+2. **Burn hydrogen too — 68.9×** baseline thrust, with sunlight still paying for lift.
+3. **Recycle fusion power into lift — about 1,380×** baseline thrust at the chosen thermal cap. The 0.1-solar-mass budget ends the burn at 3.74 million years.
+4. **Baseline:** 2.302 × 10⁻¹¹ m/s² · 1.21 ly in the first million years · 2.69 million years to cover 4.37 ly and brake. Caplan Eq. 7 reference is 1.21 × 10⁻¹⁰ m/s².
+5. **Fastest plausible:** 1.181 × 10⁻¹⁰ m/s² · 6.21 ly in the first million years · 1.19 million years with braking.
+6. **Stretch:** 1.586 × 10⁻⁹ m/s² · 83.3 ly in the first million years · 324,000 years with braking.
+7. **Fastest physically allowed in the model:** 3.175 × 10⁻⁸ m/s² · 1,632 ly in the first million years · 72,400 years with braking.
+8. **Earth limit:** For a 1 Myr push toward Alpha Cen, the Δe = 0.01 / 0.05 limits are 8.55 × 10⁻¹² / 4.27 × 10⁻¹¹ m/s² without precession and 3.60 × 10⁻¹⁰ / 1.80 × 10⁻⁹ m/s² under the one-mode assumption. The strict polar braking limit is about 1.28 × 10⁻⁸ m/s².
+9. **Fixed:** Relativistic jet momentum, evolving lift and return costs, signed eccentricity forcing during braking, and numerical tolerances that masked baseline discrepancies. Replaced the 10-year check with seven 500-year integrations. [Physics audit](/workspace/dyson-swarm/research/speedup/runs/review.md)
+10. **Verified:** The run finished in 11.7 seconds, the tables match the regenerated JSON, and Jason’s explanation is 417 words. [Technical report](/workspace/dyson-swarm/research/speedup/SPEEDUP.md) · [Jason’s explanation](/workspace/dyson-swarm/research/speedup/SPEEDUP_EXPLAINED.md) · [Results](/workspace/dyson-swarm/research/speedup/out/speedup.md)

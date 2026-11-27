@@ -1,0 +1,291 @@
+{
+  "revision": "r2",
+  "packaging_parts": [
+    {
+      "name": "Rack longeron",
+      "subsystem": "returnable stowage",
+      "material": "Al",
+      "dims": "3.40 m \u00d7 60 mm square \u00d7 3 mm wall",
+      "count": 12,
+      "unit_mass_kg": 6.279120000000002,
+      "mass_kg": 75.34944000000002,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Rack transverse tie",
+      "subsystem": "returnable stowage",
+      "material": "Al",
+      "dims": "1.70 m \u00d7 45 mm square \u00d7 2 mm wall",
+      "count": 30,
+      "unit_mass_kg": 1.5789599999999986,
+      "mass_kg": 47.36879999999996,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Pallet base honeycomb",
+      "subsystem": "returnable stowage",
+      "material": "Al",
+      "dims": "3.40 \u00d7 1.70 \u00d7 0.045 m, bonded 2.7 kg/m\u00b2",
+      "count": 3,
+      "unit_mass_kg": 15.606,
+      "mass_kg": 46.818,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Face-supported folded cassette tray",
+      "subsystem": "returnable stowage",
+      "material": "Al",
+      "dims": "0.65 \u00d7 0.65 \u00d7 0.055 m, 0.35 mm skins plus nesting posts",
+      "count": 100,
+      "unit_mass_kg": 0.6,
+      "mass_kg": 60.0,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Interleaf sheets",
+      "subsystem": "returnable stowage",
+      "material": "PI",
+      "dims": "0.625 \u00d7 0.625 \u00d7 0.03 mm; 16 per cassette",
+      "count": 1600,
+      "unit_mass_kg": 0.016640625,
+      "mass_kg": 26.625,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Bumper separator for faceplates",
+      "subsystem": "returnable stowage",
+      "material": "epoxy",
+      "dims": "1 \u00d7 1 m \u00d7 2 mm grid sheet, 5% filled",
+      "count": 156,
+      "unit_mass_kg": 0.115,
+      "mass_kg": 17.94,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Captive dual-shear restraint pins",
+      "subsystem": "returnable stowage",
+      "material": "Ti",
+      "dims": "\u00d820 mm \u00d7 70 mm including head and keeper",
+      "count": 24,
+      "unit_mass_kg": 0.108,
+      "mass_kg": 2.592,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Base clevis and webbing anchors",
+      "subsystem": "returnable stowage",
+      "material": "Ti",
+      "dims": "0.12 \u00d7 0.08 \u00d7 0.05 m pocketed",
+      "count": 24,
+      "unit_mass_kg": 0.48,
+      "mass_kg": 11.52,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Dry dust cover and grounding foil",
+      "subsystem": "returnable stowage",
+      "material": "PI",
+      "dims": "3.4 \u00d7 1.7 \u00d7 1.7 m cover net 26 m\u00b2, 0.1 mm",
+      "count": 3,
+      "unit_mass_kg": 3.8,
+      "mass_kg": 11.399999999999999,
+      "import_fraction": 0.12
+    },
+    {
+      "name": "Tray clamps instrumentation and safing straps",
+      "subsystem": "returnable stowage",
+      "material": "board",
+      "dims": "0.18 \u00d7 0.09 \u00d7 0.04 m equivalent fastening cluster",
+      "count": 12,
+      "unit_mass_kg": 0.82,
+      "mass_kg": 9.84,
+      "import_fraction": 0.12
+    }
+  ],
+  "packaging_materials_by_mass_kg": {
+    "Si": 1.3776000000000002,
+    "Al": 232.58663999999996,
+    "Fe": 0.0,
+    "Mg": 0.0,
+    "Ti": 14.112,
+    "Cu": 2.46,
+    "C": 0.0,
+    "O": 1.3776000000000002,
+    "polyimide": 38.025,
+    "Ga": 0.0,
+    "In": 0.0,
+    "Ge": 0.0,
+    "Ag": 0.0,
+    "resin": 19.120800000000003,
+    "other_electronics": 0.3936
+  },
+  "packaging_kg": 309.45324,
+  "rack_count": 3,
+  "external_envelope_each_m": [
+    3.4,
+    1.7,
+    1.7
+  ],
+  "gross_cargo_mass_kg": 2305.024629246187,
+  "design_gross_kg": 2664.2274793105007,
+  "shipping_mass_limit_kg_per_rack": 1100,
+  "interfaces": "proposed payload racks; accelerator/trajectory acceptance unknown",
+  "material_recipes": {
+    "graphite": {
+      "C": 1
+    },
+    "Al": {
+      "Al": 1
+    },
+    "Si": {
+      "Si": 1
+    },
+    "Cu": {
+      "Cu": 1
+    },
+    "Ag": {
+      "Ag": 1
+    },
+    "PI": {
+      "polyimide": 1
+    },
+    "glass": {
+      "Si": 0.467,
+      "O": 0.533
+    },
+    "epoxy": {
+      "resin": 1
+    },
+    "Ti": {
+      "Ti": 1
+    },
+    "steel": {
+      "Fe": 0.71,
+      "Cr": 0.18,
+      "Ni": 0.11
+    },
+    "CFRP": {
+      "C": 0.65,
+      "resin": 0.35
+    },
+    "board": {
+      "Si": 0.14,
+      "Cu": 0.25,
+      "Al": 0.31,
+      "O": 0.14,
+      "resin": 0.12,
+      "other_electronics": 0.04
+    },
+    "magnet": {
+      "Fe": 0.64,
+      "Cu": 0.2,
+      "rare_earths": 0.1,
+      "resin": 0.06
+    },
+    "cable": {
+      "Cu": 0.65,
+      "polyimide": 0.35
+    },
+    "silicon": {
+      "Si": 0.995,
+      "Ag": 0.005
+    },
+    "ELO": {
+      "Ga": 0.18,
+      "As": 0.23,
+      "In": 0.045,
+      "P": 0.025,
+      "Ni": 0.4,
+      "Cu": 0.1,
+      "Au": 0.02
+    },
+    "CIGS": {
+      "Cu": 0.16,
+      "In": 0.25,
+      "Ga": 0.06,
+      "Se": 0.38,
+      "Mo": 0.15
+    },
+    "perovskite": {
+      "Pb": 0.3,
+      "I": 0.55,
+      "other_electronics": 0.15
+    },
+    "LiFePO4": {
+      "Fe": 0.24,
+      "Li": 0.025,
+      "P": 0.13,
+      "O": 0.28,
+      "C": 0.09,
+      "Al": 0.1,
+      "Cu": 0.065,
+      "electrolyte_separator": 0.07
+    },
+    "Xe": {
+      "Xe": 1
+    },
+    "coating": {
+      "O": 0.34,
+      "Si": 0.28,
+      "Al": 0.25,
+      "resin": 0.13
+    },
+    "AlN": {
+      "Al": 0.658,
+      "N": 0.342
+    },
+    "ceramic": {
+      "Al": 0.529,
+      "O": 0.471
+    },
+    "spring": {
+      "Fe": 0.96,
+      "Cr": 0.04
+    }
+  },
+  "operating_point": {
+    "tech": "III-V",
+    "r_AU": 1.0,
+    "cosine": 1.0,
+    "cant_deg": 0.0,
+    "PV_K": 337.6716709623484,
+    "open_K": 350.53827062030507,
+    "PV_limit_K": 413,
+    "max_MPP_gross_W": 213892.58129880592,
+    "max_MPP_bus_W": 207412.2644408505,
+    "dispatched_gross_W": 113326.77508103757,
+    "bus_W": 110228.27827696457,
+    "root_loss_W": 40.95192758817738,
+    "endpoint_loss_W": 2194.1465269875334,
+    "leaf_loss_W": 2801.13793757208,
+    "POL_loss_W": 4712.041884816761,
+    "tap_loss_W": 156.086247449446,
+    "MPPT_loss_W": 2716.0965320061173,
+    "gen_trunk_loss_W": 226.31402461743633,
+    "rail_W": 100000.00000000003,
+    "hot_string_V": 173.8917115900013,
+    "PV_retention": 0.9988007197120864,
+    "plate_K": 312.68181958493403,
+    "junction_K": 332.50838572140526,
+    "mppt_fin_K": 284.1627453068759,
+    "endpoint_fin_K": 346.85710738191284,
+    "thermal_pass": true,
+    "eligible_load_W": 100000.00000000003,
+    "PV_direct_incident_W": 850729.0408803598,
+    "PV_direct_reflected_W": 119102.06572325039,
+    "PV_secondary_incident_W": 118750.0,
+    "PV_secondary_reflected_W": 18406.25,
+    "PV_emitted_W": 716382.2120426961,
+    "PV_transmitted_W": 0.0,
+    "rack_net_electrical_heat_W": 107513.17982238888,
+    "rack_external_absorbed_W": 21925.868389495776,
+    "rack_emitted_W": 129439.04821188464,
+    "rack_direct_incident_W": 8397.431963047591,
+    "rack_direct_reflected_W": 7515.701606927593,
+    "rack_secondary_incident_W": 21840.0,
+    "rack_secondary_reflected_W": 3057.6000000000004,
+    "PV_to_rack_net_IR_W": 2261.7380333757815,
+    "panel_residual_W": 3.774403012357652e-11,
+    "rack_residual_W": 1.4551915228366852e-11
+  }
+}

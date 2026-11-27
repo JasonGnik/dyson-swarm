@@ -1,0 +1,7 @@
+[Mission note](/workspace/dyson-swarm/design/notes/01_mission.md) · [Runnable calculator](/workspace/dyson-swarm/design/calcs/01_mission.py) · [Verified JSON](/workspace/dyson-swarm/design/calcs/out/01_mission.json) · [Orbit trade plot](/workspace/dyson-swarm/design/calcs/out/01_orbit_trade.png)
+
+- **Phase 1, local compute:** Deliver 1 TW at the proposed 0.25 AU orbit with 230 collectors totaling 2.30 million kg. The orbit recommendation depends on qualifying the collector against the 626 K thermal reference.
+- **Phase 1, Earth delivery:** Delivering 1 TW at 1 AU solar flux takes 7,347 collectors totaling 73.5 million kg at an assumed 50% net link efficiency.
+- **Phase 2:** Intercepting 1% of solar luminosity at 0.25 AU takes approximately \(1.76\times10^{14}\) collectors totaling \(1.76\times10^{18}\) kg.
+- **Phase 3:** The 99% interception benchmark takes at least \(1.74\times10^{16}\) collectors and \(1.74\times10^{20}\) kg at 0.25 AU. Coverage, waste heat, and planetary illumination remain unresolved.
+- **Reference scales:** The ideal reflector statite limit is 1.53 g/m² versus the baseline 10 g/m². Earth intercepts 173.6 PW of sunlight, and 2025 world energy demand averaged 21.1 TW.

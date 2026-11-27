@@ -1,0 +1,10 @@
+- Ranked 13 research questions by novelty, achievable rigor, and wow factor. [CANDIDATES.md](/workspace/dyson-swarm/research/novel/L_survey/CANDIDATES.md)
+- **First, 100/125 — Oort-cloud stripping and comet injection.** LIKELY NEW. The proposed study tests whether smooth starts, abrupt starts, and thrust reversals change how many comets escape or enter the planetary region.
+- Solar gravity equals the modeled thrust acceleration at **16,050 au** for the corrected baseline and **432 au** for the model ceiling. These radii are force-balance scales. Comet outcomes remain untested.
+- **Second, 80/125 — planet-safe rendezvous with a moving star.** LIKELY NEW. The study would match the target’s position and velocity while limiting peak planetary eccentricities.
+- The ideal surface-ejection bound is **\(a\le\epsilon L/(Mv_{\rm esc})\)** when the same luminosity budget pays for lifting and terminal kinetic energy.
+- The optimum terminal speed is **617.675 km/s** for the Sun. The ceiling is **\(3.12\times10^{-10}\) m/s²** at full luminosity and **\(3.12\times10^{-11}\) m/s²** at 10%.
+- The bound is **PARTLY KNOWN**. It follows from photon-tiring energy accounting, and the same ideal solar ceiling already appears in the project’s calculations.
+- Verified that **Forgan (2013)** proposed Shkadov-engine detection through transit light curves and that **Svoronos (2020)** identified Caplan’s return-jet speed ratio and energy cost.
+- The Python run completed. Numerical optimization matched the analytic peak, and all 500 sampled mixed jets respected the bound. [RESULT.md](/workspace/dyson-swarm/research/novel/L_survey/RESULT.md) · [Generated tables](/workspace/dyson-swarm/research/novel/L_survey/out/bounds.md)
+- Logged **42 exact search queries**. The novelty verdicts are provisional. Criswell’s original chapter and Svoronos’s full paper remain unverified. [prior_art.md](/workspace/dyson-swarm/research/novel/L_survey/prior_art.md)

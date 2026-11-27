@@ -1,0 +1,41 @@
+group,item,count,length_m,width_m,height_m,each_kg,material,import_share,local_mix_class
+mine,Opposed-drum digger,2,3.2,2.1,1.8,1050,Al frame Fe teeth imported drives,0.14,frame
+mine,Haul cart with covered hopper,3,3.5,2.2,1.9,760,Al-Mg chassis ceramic tracks,0.07,frame
+mine,Jaw mill and screen,2,2.5,1.8,2.2,1380,Fe inserts ceramic jaws Al shell,0.08,tool
+mine,Weigh feeder and dust enclosure,2,2.8,1.3,1.2,630,Al hopper and glass seals,0.05,frame
+refinery,Sealed de-volatilizer and condenser,2,2.4,1.8,2.2,1150,ceramic retort Al cold end imported hot seals,0.09,refractory
+refinery,Electrolysis vessel with replaceable liner,2,3.5,2.5,2.8,3200,MgO-alumina refractory imported electrodes,0.12,refractory
+refinery,Hot bus and regulated supply,2,1.6,1.3,1.8,780,Al bus ceramic breaks imported switch modules,0.22,conductor
+refinery,Settler and casting station,2,2.7,1.9,2.0,1180,ceramic tundish Al framing,0.05,refractory
+refinery,Zone refining and distillation bay,2,2.6,1.6,2.1,1040,silica liner Fe housing imported controls,0.12,clean
+refinery,Gas trap and oxygen manifold,2,2.2,1.3,1.7,400,Al heat exchanger ceramic filters,0.12,panel
+fab,Strip caster and finishing rollers,2,3.8,1.5,1.7,1050,Fe rolls Al bed ceramic bearings,0.06,tool
+fab,Si layer deposition and anneal chamber,2,4.8,1.8,2.0,1550,Al vessel silica tooling imported sources,0.14,clean
+fab,Mask aligner contact and bond station,2,2.2,1.5,1.8,620,Al stage quartz optics imported alignment head,0.26,clean
+fab,Extrusion and tube seam former,2,3.5,1.5,1.6,760,Fe dies and Al bed,0.06,tool
+fab,Glass draw and cut line,2,3,1.4,1.6,520,aluminosilicate tooling Al frame,0.05,refractory
+fab,Filtered load-lock and pump,2,1.6,1.2,1.6,250,Al can imported bearings filters,0.30,clean
+assembly,Tile packaging and inspection cell,2,2.4,1.6,1.9,680,Al stage silica optics imported metrology,0.35,clean
+assembly,Assembly arm on gantry,2,6,3.2,2.8,980,Al structure Fe joints imported drives,0.12,frame
+assembly,Vacuum thermal and electrical test chamber,1,4.5,3,3.1,1760,Al shell silica windows,0.12,clean
+assembly,Folding and cassette fixture,2,4.2,2.0,1.8,580,Al jig ceramic pads,0.06,frame
+assembly,Optical checkout and leak cart,2,1.2,0.9,1.5,380,Al frame imported optics sensors,0.35,clean
+power,Articulated PV wing,80,10,5,0.12,138,Si glass Al ribs imported drives,0.10,solar
+power,Field inverter and harness,8,2.1,1.4,1.6,280,Al conductors ceramic feedthroughs imported switches,0.18,conductor
+power,Survival battery drawer,8,1.4,0.9,0.8,240,imported storage chemistry Al case,0.75,clean
+power,Power trunks and disconnects,10,50,0.12,0.10,180,Al conductor ceramic standoffs,0.06,conductor
+thermal,Process radiator panels,40,6,4,0.09,118,Al channels emissive ceramic face,0.04,panel
+thermal,Clean-room radiator panels,20,6,6,0.09,174,Al channels emissive ceramic face,0.04,panel
+thermal,Drainback pumps and accumulators,4,1.8,1.1,1.5,420,Al shell imported working fluid seals,0.25,clean
+thermal,Shade baffle and piping cassettes,6,12,4,0.35,270,Al foil standoffs and piping,0.07,panel
+general,Machine tool and additive repair bed,2,3.8,2.0,2.1,1660,Fe ways Al frame ceramic tooling,0.12,tool
+general,Reference metrology and controllers,2,1.3,0.9,1.7,600,imported chips optics Al racks,0.54,clean
+general,Utility and consumables skids,3,2.4,1.8,1.7,660,Al frame silica vessels imported seals,0.18,frame
+civil,Unpressurized hall shell and sunshade,6,12,8,4.5,620,Al truss basalt glass cloth foil,0.04,frame
+civil,Service crane and leveling rover,2,4.2,2.2,2.6,1650,Al boom Fe joints imported drives,0.14,frame
+civil,Survey and power anchors,20,1.1,0.5,0.5,49,silicate foot Al mast,0.06,refractory
+port,Freight staging enclosure,2,12,8,4.5,1900,Al framing silicate deck,0.05,frame
+port,Handling lift and cradle,2,5.4,3.2,2.8,2250,Al frame Fe hoist imported drives,0.10,frame
+port,Weighing bay and service fixtures,3,3.6,2.5,2.2,900,Al frame ceramic load feet imported instrumentation,0.12,clean
+reserve,Rotating spares fixtures and stores,7,2.4,1.4,1.5,700,assorted Al Si ceramic and imported bearings catalysts,0.30,spare
+reserve,Thermal vault liner and charging loop,1,6.4,4.3,3.4,700,Al shell multilayer foil ceramic feet and thermal straps,0.30,panel

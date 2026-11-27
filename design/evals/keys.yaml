@@ -1,0 +1,34 @@
+files:
+  mirrors: calcs/out/01_mirrors.json
+  engine: calcs/out/02_engine.json
+  cases: calcs/out/03_cases.json
+  planets: calcs/out/04_planets.json
+  logistics: calcs/out/05_logistics.json
+  energy: calcs/out/06_energy.json
+  build: calcs/out/07_build.json
+  mission: sim/out/mission_profile.json
+  statite: sim/out/statite_cap_v3.json
+  station_fault: sim/out/station_fault.json
+  traffic: sim/out/traffic_lanes.json
+  light: sim/out/light_delivery.json
+  hotspot: sim/out/hotspot_lift.json
+  mirror_dynamics: sim/out/mirror_dynamics.json
+  lift: v3/out/lift_compare.json
+  station: engine/station/out/station_mass_budget.json
+pre_v8b_sim_sha256: 304dbeb27c69df5599044cf536deb2931c0036ad6706ddd9e4658ba95aae5b27
+v3_sim: sim/out/v3_checks.json
+calculation_aliases: [mirrors, engine, cases, planets, logistics, energy, build]
+criteria:
+  eccentricity: 0.01
+  plane_deg: 1.0
+  traffic_per_element_year: 0.001
+  nbody_ratio_deviation: 0.15
+interfaces:
+  mirrors.statite.thrust: [cases.cases.S.thrust]
+  mirrors.statite.radius: [cases.cases.S.radius]
+  mirrors.statite.mass: [cases.cases.S.mass, logistics.cap_film_mass, build.cap_finished_mass]
+  mirrors.earth_sunshade.mass: [logistics.earth_shade_mass, build.shade_finished_mass]
+  engine.energy_limited: [cases.cases.R_RF.energy_limited]
+  engine.supply_limited: [cases.cases.R_RF.supply_limited]
+  engine.published_ceiling.thrust: [cases.cases.C.thrust]
+  cases.cases.S.polar_screen: [planets.polar_screen]

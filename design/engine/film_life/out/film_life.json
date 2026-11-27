@@ -1,0 +1,1200 @@
+{
+  "sources": {
+    "wind": "https://nnp.ucsd.edu/the_mhd_muddle/pdf/mccomas_2000_ulysses_firstpolar.pdf",
+    "spectrum": "https://lasp.colorado.edu/lisird/latis/dap/whi_ref_spectra.csv",
+    "reflectance_reanalysis": "https://elib.dlr.de/221623/1/1-s2.0-S0273117725014887-main.pdf",
+    "MISSE": "https://ntrs.nasa.gov/citations/20250003725",
+    "oxide_yields": "https://pure.mpg.de/rest/items/item_3741483_2/component/file_3741515/content",
+    "evaluated_normal_incidence_fits": "https://amdis.iaea.org/media/db/ORNL/ORNL-Red_Book_-_3.pdf",
+    "oblique_Al_yield": "https://doi.org/10.1029/2023EA003004",
+    "beta_dust": "https://arxiv.org/abs/2104.08217",
+    "large_dust": "https://esabase2.net/wp-content/uploads/2024/05/ESABASE2-Debris-Technical-Description.pdf",
+    "Al_enthalpy": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7429905&Mask=205"
+  },
+  "schema_version": 1,
+  "tag": "FILM",
+  "status": "BLOCKING_OPEN",
+  "qualified_design": false,
+  "scope": "10 Myr continuous full-cap operation. Numerical assumptions and test gates in review1127/FILM.md.",
+  "baseline_inventory": {
+    "active_area_m2": 4.0770538711098686e+22,
+    "active_mass_kg": 7.886025538101513e+19,
+    "stock_with_reserve_kg": 8.301079513791067e+19,
+    "initial_ore_kg": 8.301079513791066e+20,
+    "mercury_mass_kg": 3.3011e+23,
+    "ore_yield": 0.1,
+    "availability": 0.95,
+    "horizon_yr": 10000000,
+    "initial_ore_Mercury": 0.002514640427067058,
+    "rows": [
+      {
+        "life_yr": 5,
+        "net_recovery": 0.99,
+        "gross_replacement_kg_s": 526090673168.49615,
+        "recovered_usable_kg_s": 520829766436.8112,
+        "virgin_finished_makeup_kg_s": 5260906731.684966,
+        "virgin_ore_kg_s": 52609067316.849655,
+        "gross_finished_Mercury_over_10Myr": 502.9280854134117,
+        "recovered_finished_Mercury_over_10Myr": 497.89880455927755,
+        "ore_Mercury_including_initial_10Myr": 50.295323181768275,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": false,
+        "min_net_recovery": 0.9998016644151513
+      },
+      {
+        "life_yr": 5,
+        "net_recovery": 0.998,
+        "gross_replacement_kg_s": 526090673168.49615,
+        "recovered_usable_kg_s": 525038491822.1592,
+        "virgin_finished_makeup_kg_s": 1052181346.3369932,
+        "virgin_ore_kg_s": 10521813463.369932,
+        "gross_finished_Mercury_over_10Myr": 502.9280854134117,
+        "recovered_finished_Mercury_over_10Myr": 501.92222924258493,
+        "ore_Mercury_including_initial_10Myr": 10.061076348695309,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": false,
+        "min_net_recovery": 0.9998016644151513
+      },
+      {
+        "life_yr": 5,
+        "net_recovery": 0.999,
+        "gross_replacement_kg_s": 526090673168.49615,
+        "recovered_usable_kg_s": 525564582495.32764,
+        "virgin_finished_makeup_kg_s": 526090673.1684966,
+        "virgin_ore_kg_s": 5260906731.684966,
+        "gross_finished_Mercury_over_10Myr": 502.9280854134117,
+        "recovered_finished_Mercury_over_10Myr": 502.42515732799825,
+        "ore_Mercury_including_initial_10Myr": 5.031795494561188,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": false,
+        "min_net_recovery": 0.9998016644151513
+      },
+      {
+        "life_yr": 10,
+        "net_recovery": 0.99,
+        "gross_replacement_kg_s": 263045336584.24808,
+        "recovered_usable_kg_s": 260414883218.4056,
+        "virgin_finished_makeup_kg_s": 2630453365.842483,
+        "virgin_ore_kg_s": 26304533658.424828,
+        "gross_finished_Mercury_over_10Myr": 251.46404270670584,
+        "recovered_finished_Mercury_over_10Myr": 248.94940227963878,
+        "ore_Mercury_including_initial_10Myr": 25.14891891109767,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9996033288303027
+      },
+      {
+        "life_yr": 10,
+        "net_recovery": 0.998,
+        "gross_replacement_kg_s": 263045336584.24808,
+        "recovered_usable_kg_s": 262519245911.0796,
+        "virgin_finished_makeup_kg_s": 526090673.1684966,
+        "virgin_ore_kg_s": 5260906731.684966,
+        "gross_finished_Mercury_over_10Myr": 251.46404270670584,
+        "recovered_finished_Mercury_over_10Myr": 250.96111462129247,
+        "ore_Mercury_including_initial_10Myr": 5.031795494561188,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9996033288303027
+      },
+      {
+        "life_yr": 10,
+        "net_recovery": 0.999,
+        "gross_replacement_kg_s": 263045336584.24808,
+        "recovered_usable_kg_s": 262782291247.66382,
+        "virgin_finished_makeup_kg_s": 263045336.5842483,
+        "virgin_ore_kg_s": 2630453365.842483,
+        "gross_finished_Mercury_over_10Myr": 251.46404270670584,
+        "recovered_finished_Mercury_over_10Myr": 251.21257866399912,
+        "ore_Mercury_including_initial_10Myr": 2.5171550674941274,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9996033288303027
+      },
+      {
+        "life_yr": 20,
+        "net_recovery": 0.99,
+        "gross_replacement_kg_s": 131522668292.12404,
+        "recovered_usable_kg_s": 130207441609.2028,
+        "virgin_finished_makeup_kg_s": 1315226682.9212415,
+        "virgin_ore_kg_s": 13152266829.212414,
+        "gross_finished_Mercury_over_10Myr": 125.73202135335292,
+        "recovered_finished_Mercury_over_10Myr": 124.47470113981939,
+        "ore_Mercury_including_initial_10Myr": 12.575716775762368,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9992066576606053
+      },
+      {
+        "life_yr": 20,
+        "net_recovery": 0.998,
+        "gross_replacement_kg_s": 131522668292.12404,
+        "recovered_usable_kg_s": 131259622955.5398,
+        "virgin_finished_makeup_kg_s": 263045336.5842483,
+        "virgin_ore_kg_s": 2630453365.842483,
+        "gross_finished_Mercury_over_10Myr": 125.73202135335292,
+        "recovered_finished_Mercury_over_10Myr": 125.48055731064623,
+        "ore_Mercury_including_initial_10Myr": 2.5171550674941274,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9992066576606053
+      },
+      {
+        "life_yr": 20,
+        "net_recovery": 0.999,
+        "gross_replacement_kg_s": 131522668292.12404,
+        "recovered_usable_kg_s": 131391145623.83191,
+        "virgin_finished_makeup_kg_s": 131522668.29212415,
+        "virgin_ore_kg_s": 1315226682.9212415,
+        "gross_finished_Mercury_over_10Myr": 125.73202135335292,
+        "recovered_finished_Mercury_over_10Myr": 125.60628933199956,
+        "ore_Mercury_including_initial_10Myr": 1.2598348539605975,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": false,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9992066576606053
+      },
+      {
+        "life_yr": 50,
+        "net_recovery": 0.99,
+        "gross_replacement_kg_s": 52609067316.84962,
+        "recovered_usable_kg_s": 52082976643.68112,
+        "virgin_finished_makeup_kg_s": 526090673.1684966,
+        "virgin_ore_kg_s": 5260906731.684966,
+        "gross_finished_Mercury_over_10Myr": 50.29280854134117,
+        "recovered_finished_Mercury_over_10Myr": 49.789880455927765,
+        "ore_Mercury_including_initial_10Myr": 5.031795494561188,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": true,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9980166441515133
+      },
+      {
+        "life_yr": 50,
+        "net_recovery": 0.998,
+        "gross_replacement_kg_s": 52609067316.84962,
+        "recovered_usable_kg_s": 52503849182.21592,
+        "virgin_finished_makeup_kg_s": 105218134.63369933,
+        "virgin_ore_kg_s": 1052181346.3369932,
+        "gross_finished_Mercury_over_10Myr": 50.29280854134117,
+        "recovered_finished_Mercury_over_10Myr": 50.19222292425849,
+        "ore_Mercury_including_initial_10Myr": 1.0083708112538914,
+        "within_ore_budget": false,
+        "tight_throughput_sufficient": true,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9980166441515133
+      },
+      {
+        "life_yr": 50,
+        "net_recovery": 0.999,
+        "gross_replacement_kg_s": 52609067316.84962,
+        "recovered_usable_kg_s": 52556458249.53277,
+        "virgin_finished_makeup_kg_s": 52609067.316849664,
+        "virgin_ore_kg_s": 526090673.1684966,
+        "gross_finished_Mercury_over_10Myr": 50.29280854134117,
+        "recovered_finished_Mercury_over_10Myr": 50.24251573279983,
+        "ore_Mercury_including_initial_10Myr": 0.5054427258404791,
+        "within_ore_budget": true,
+        "tight_throughput_sufficient": true,
+        "relaxed_throughput_sufficient": true,
+        "min_net_recovery": 0.9980166441515133
+      }
+    ],
+    "throughput_floors_yr": {
+      "tight": 26.304533658424806,
+      "relaxed": 8.768177886141602
+    },
+    "min_life_at_999_yr": 25.209797847496084
+  },
+  "solar": {
+    "source": "https://lasp.colorado.edu/lisird/latis/dap/whi_ref_spectra.csv",
+    "original_sha256": "68e6307aed96472c02f682da117500993d3a24546d0699022535e3c73feefcb9",
+    "epochs_2008": [
+      "Mar25-29",
+      "Mar30-Apr04",
+      "Apr10-16"
+    ],
+    "bands": {
+      "EUV_10_121": {
+        "epoch_1au_W_m2": [
+          0.0036035702810000014,
+          0.003600593381,
+          0.0027927076319999977
+        ],
+        "direct_W_m2": [
+          0.007613005089321935,
+          0.0076067160056956466,
+          0.005899953589778254
+        ],
+        "direct_J_m2": {
+          "5": [
+            1201240.8470339295,
+            1200248.5051067045,
+            930941.8770239311
+          ],
+          "10": [
+            2402481.694067859,
+            2400497.010213409,
+            1861883.7540478623
+          ],
+          "20": [
+            4804963.388135718,
+            4800994.020426818,
+            3723767.5080957245
+          ],
+          "50": [
+            12012408.470339295,
+            12002485.051067047,
+            9309418.770239312
+          ]
+        },
+        "gray_mean_cap_W_m2": [
+          0.010009592620876154,
+          0.010001323722547677,
+          0.007757269464930322
+        ],
+        "gray_peak_cap_W_m2": [
+          0.0105815616298276,
+          0.010572820229394275,
+          0.008200536028923327
+        ]
+      },
+      "VUV_10_200": {
+        "epoch_1au_W_m2": [
+          0.10242044036100002,
+          0.10217047698100001,
+          0.10001649354200003
+        ],
+        "direct_W_m2": [
+          0.21637633594383796,
+          0.2158482561963393,
+          0.21129768950699712
+        ],
+        "direct_J_m2": {
+          "5": [
+            34141589.2959063,
+            34058264.648707986,
+            33340239.831930064
+          ],
+          "10": [
+            68283178.5918126,
+            68116529.29741597,
+            66680479.66386013
+          ],
+          "20": [
+            136566357.1836252,
+            136233058.59483194,
+            133360959.32772025
+          ],
+          "50": [
+            341415892.95906305,
+            340582646.48707986,
+            333402398.31930065
+          ]
+        },
+        "gray_mean_cap_W_m2": [
+          0.2844919910316997,
+          0.28379767084121266,
+          0.27781457767103573
+        ],
+        "gray_peak_cap_W_m2": [
+          0.300748457036685,
+          0.3000144619417049,
+          0.293689482343116
+        ]
+      },
+      "FUV_121_200": {
+        "epoch_1au_W_m2": [
+          0.09881687008,
+          0.09856988360000002,
+          0.09722378591000003
+        ],
+        "direct_W_m2": [
+          0.20876333085451598,
+          0.20824154019064367,
+          0.20539773591721885
+        ],
+        "direct_J_m2": {
+          "5": [
+            32940348.44887237,
+            32858016.143601283,
+            32409297.95490613
+          ],
+          "10": [
+            65880696.89774474,
+            65716032.28720257,
+            64818595.90981226
+          ],
+          "20": [
+            131761393.79548948,
+            131432064.57440513,
+            129637191.81962451
+          ],
+          "50": [
+            329403484.4887237,
+            328580161.4360128,
+            324092979.5490613
+          ]
+        },
+        "gray_mean_cap_W_m2": [
+          0.2744823984108235,
+          0.273796347118665,
+          0.2700573082061054
+        ],
+        "gray_peak_cap_W_m2": [
+          0.29016689540685736,
+          0.2894416417123107,
+          0.28548894631419264
+        ]
+      },
+      "UV_200_400": {
+        "epoch_1au_W_m2": [
+          105.80023033000003,
+          105.87246426000002,
+          105.75968055000013
+        ],
+        "direct_W_m2": [
+          223.516576379969,
+          223.66917983538406,
+          223.4309097611888
+        ],
+        "direct_J_m2": {
+          "5": [
+            35268233553.84255,
+            35292312547.86558,
+            35254716389.39845
+          ],
+          "10": [
+            70536467107.6851,
+            70584625095.73116,
+            70509432778.7969
+          ],
+          "20": [
+            141072934215.3702,
+            141169250191.4623,
+            141018865557.5938
+          ],
+          "50": [
+            352682335538.4255,
+            352923125478.6558,
+            352547163893.98456
+          ]
+        },
+        "gray_mean_cap_W_m2": [
+          293.8799918463878,
+          294.0806351407664,
+          293.7673572237733
+        ],
+        "gray_peak_cap_W_m2": [
+          310.6729078074695,
+          310.88501627836285,
+          310.553837007489
+        ]
+      }
+    },
+    "equivalent_direct_sun_hours": {
+      "5": 92596.50486749595,
+      "10": 185193.0097349919,
+      "20": 370386.0194699838,
+      "50": 925965.0486749596
+    },
+    "direct_bolometric_W_m2": 2875.6389970266355,
+    "ring_bolometric_W_m2": [
+      3574.143639820293,
+      3780.895263726299,
+      3996.9435085302375
+    ]
+  },
+  "wind": {
+    "polar": {
+      "normal_incidence_room_temp_screen": {
+        "Al": {
+          "H_atoms_per_ion": 0.0105,
+          "He_atoms_per_ion": null,
+          "Al_equivalent_nm_yr": 0.02366651908116352,
+          "partial_H_only": true
+        },
+        "Al2O3": {
+          "H_atoms_per_ion": 0.014,
+          "He_atoms_per_ion": null,
+          "Al_equivalent_nm_yr": 0.023848801107097268,
+          "partial_H_only": true
+        },
+        "graphitic_C": {
+          "H_atoms_per_ion": 0.0038,
+          "He_atoms_per_ion": null,
+          "Al_equivalent_nm_yr": 0.0038127744644553606,
+          "partial_H_only": true
+        }
+      },
+      "ions": {
+        "proton": {
+          "flux_cm2_s": 430416661.6929631,
+          "energy_keV": 2.9991335657611886,
+          "fluence_cm2": {
+            "5": 6.791458421520927e+16,
+            "10": 1.3582916843041854e+17,
+            "20": 2.716583368608371e+17,
+            "50": 6.791458421520927e+17
+          },
+          "incident_J_m2_yr": 65267.84041955319
+        },
+        "alpha": {
+          "flux_cm2_s": 19153541.44533686,
+          "energy_keV": 12.230793692430296,
+          "fluence_cm2": {
+            "5": 3022198997576812.5,
+            "10": 6044397995153625.0,
+            "20": 1.208879599030725e+16,
+            "50": 3.0221989975768124e+16
+          },
+          "incident_J_m2_yr": 11844.536952796194
+        }
+      },
+      "electron_net_flux_cm2_s": 468723744.5836368,
+      "electron_core_assumed_eV": 15.0,
+      "neutral_plane_electron_front": {
+        "incident_cm2_s": 677532239.539887,
+        "incident_mean_eV": 35.16411265539213,
+        "incident_J_m2_yr": 1204.6031346359491,
+        "fluence_cm2": {
+          "5": 1.0690645701251968e+17,
+          "10": 2.1381291402503936e+17,
+          "20": 4.276258280500787e+17,
+          "50": 1.0690645701251968e+18
+        }
+      },
+      "neutral_plane_electron_back": {
+        "incident_cm2_s": 208808494.9562501,
+        "incident_mean_eV": 26.246269034795063,
+        "incident_J_m2_yr": 277.0959001607311,
+        "fluence_cm2": {
+          "5": 3.294747480215679e+16,
+          "10": 6.589494960431358e+16,
+          "20": 1.3178989920862717e+17,
+          "50": 3.294747480215679e+17
+        }
+      },
+      "front_incident_energy_per_100nm_Al_mass_Gy_yr": 290062890.76661235,
+      "absorbed_polymer_dose_Gy": null,
+      "al_proxy_yield_atoms_per_ion": 0.05,
+      "exposed_Al_erosion_proxy_nm_yr": 0.11771275800131098,
+      "cap_Al_ejecta_kg_s": 410610246.1398564,
+      "years_to_DLR_test_INCIDENT_fluence": 16.196815642930172
+    },
+    "slow_reference": {
+      "normal_incidence_room_temp_screen": {
+        "Al": {
+          "H_atoms_per_ion": 0.012,
+          "He_atoms_per_ion": 0.12,
+          "Al_equivalent_nm_yr": 0.05862588964434694,
+          "partial_H_only": false
+        },
+        "Al2O3": {
+          "H_atoms_per_ion": 0.02,
+          "He_atoms_per_ion": 0.16,
+          "Al_equivalent_nm_yr": 0.06977986584042935,
+          "partial_H_only": false
+        },
+        "graphitic_C": {
+          "H_atoms_per_ion": 0.0064,
+          "He_atoms_per_ion": 0.0745,
+          "Al_equivalent_nm_yr": 0.014547564713640142,
+          "partial_H_only": false
+        }
+      },
+      "ions": {
+        "proton": {
+          "flux_cm2_s": 676041103.2990807,
+          "energy_keV": 1.057018099057095,
+          "fluence_cm2": {
+            "5": 1.0667117360735536e+17,
+            "10": 2.1334234721471072e+17,
+            "20": 4.2668469442942144e+17,
+            "50": 1.0667117360735537e+18
+          },
+          "incident_J_m2_yr": 36130.16012810251
+        },
+        "alpha": {
+          "flux_cm2_s": 25689561.925365068,
+          "energy_keV": 4.199109772944361,
+          "fluence_cm2": {
+            "5": 4053504597079503.0,
+            "10": 8107009194159006.0,
+            "20": 1.6214018388318012e+16,
+            "50": 4.053504597079503e+16
+          },
+          "incident_J_m2_yr": 5454.165191530055
+        }
+      },
+      "electron_net_flux_cm2_s": 727420227.1498109,
+      "electron_core_assumed_eV": 15.0,
+      "neutral_plane_electron_front": {
+        "incident_cm2_s": 1451118890.6194482,
+        "incident_mean_eV": 32.86576070781424,
+        "incident_J_m2_yr": 2411.3544086408765,
+        "fluence_cm2": {
+          "5": 2.2896914751306147e+17,
+          "10": 4.5793829502612294e+17,
+          "20": 9.158765900522459e+17,
+          "50": 2.2896914751306148e+18
+        }
+      },
+      "neutral_plane_electron_back": {
+        "incident_cm2_s": 723698663.4696374,
+        "incident_mean_eV": 27.629059816232857,
+        "incident_J_m2_yr": 1010.9699294993808,
+        "fluence_cm2": {
+          "5": 1.1419096471154714e+17,
+          "10": 2.2838192942309427e+17,
+          "20": 4.5676385884618854e+17,
+          "50": 1.1419096471154714e+18
+        }
+      },
+      "front_incident_energy_per_100nm_Al_mass_Gy_yr": 162946961.95656827,
+      "absorbed_polymer_dose_Gy": null,
+      "al_proxy_yield_atoms_per_ion": 0.05,
+      "exposed_Al_erosion_proxy_nm_yr": 0.1837369367476815,
+      "cap_Al_ejecta_kg_s": 640918368.6113998,
+      "years_to_DLR_test_INCIDENT_fluence": 10.312064288792554
+    }
+  },
+  "dust": {
+    "beta_proxy_hits_m2_s": [
+      8.450513791238509e-05,
+      0.00016901027582477018
+    ],
+    "beta_proxy_hits_per_panel_yr": [
+      2666779340.1838837,
+      5333558680.367767
+    ],
+    "beta_effective_hole_diameter_for_1pct_loss_um": {
+      "5": [
+        979.6406631397497,
+        692.7105560322033
+      ],
+      "10": [
+        692.7105560322033,
+        489.82033156987484
+      ],
+      "20": [
+        489.82033156987484,
+        346.35527801610164
+      ],
+      "50": [
+        309.78957840393673,
+        219.0543116303453
+      ]
+    },
+    "large_projectiles": [
+      {
+        "assumed_combined_face_flux_relative_to_1au_plate": 0.1,
+        "ge_1microgram_hits_per_panel_yr": 148798.6837181395,
+        "direct_holes_area_fraction_50yr_1microgram_to_10g": 1.5778930024407838e-07,
+        "max_catastrophic_10m_bay_loss_probability_per_hit_for_1pct_in_50yr": 1.3508635429247753e-05
+      },
+      {
+        "assumed_combined_face_flux_relative_to_1au_plate": 1.0,
+        "ge_1microgram_hits_per_panel_yr": 1487986.8371813947,
+        "direct_holes_area_fraction_50yr_1microgram_to_10g": 1.5778918820554082e-06,
+        "max_catastrophic_10m_bay_loss_probability_per_hit_for_1pct_in_50yr": 1.3508635429247757e-06
+      },
+      {
+        "assumed_combined_face_flux_relative_to_1au_plate": 10.0,
+        "ge_1microgram_hits_per_panel_yr": 14879868.371813947,
+        "direct_holes_area_fraction_50yr_1microgram_to_10g": 1.5778806782599888e-05,
+        "max_catastrophic_10m_bay_loss_probability_per_hit_for_1pct_in_50yr": 1.3508635429247755e-07
+      }
+    ],
+    "high_latitude_combined_face_flux_measured": false
+  },
+  "optical_thermal_cases": {
+    "baseline": {
+      "R_spec": 0.9,
+      "absorptance": 0.09999999999999998,
+      "front_eps": 0.225,
+      "back_eps": 0.225,
+      "slope_mrad": 2.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.2429041487877652,
+        1.3148017771478562,
+        1.389932294235477
+      ],
+      "temperature_min_max_K": [
+        348.24902204678676,
+        357.66796943679054
+      ],
+      "thrust_N": 3.865261437611793e+17,
+      "earth_direct_ratio": 1.19445480767543,
+      "earth_IR_ratio": 0.03210460992409872,
+      "shade_block_fraction": 0.1896760062780808,
+      "loading_min_mean_max_g_m2": [
+        1.8318005313268724,
+        1.9342460971590631,
+        2.0414339707661426
+      ],
+      "full_cap_supported_mass_kg": 7.886025538101512e+19,
+      "trimmed_bare_loading_g_m2": 1.4256384659109582
+    },
+    "absorbing_87": {
+      "R_spec": 0.87,
+      "absorptance": 0.13,
+      "front_eps": 0.225,
+      "back_eps": 0.225,
+      "slope_mrad": 2.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.23232545107873,
+        1.3011601448734167,
+        1.3731033921324414
+      ],
+      "temperature_min_max_K": [
+        371.0547174280954,
+        380.7601086097054
+      ],
+      "thrust_N": 3.815494436879281e+17,
+      "earth_direct_ratio": 1.185954857086557,
+      "earth_IR_ratio": 0.04132267549645997,
+      "shade_block_fraction": 0.191640964430427,
+      "loading_min_mean_max_g_m2": [
+        1.7949086575351487,
+        1.8907042196518842,
+        1.9910016310993786
+      ],
+      "full_cap_supported_mass_kg": 7.708502957855477e+19,
+      "trimmed_bare_loading_g_m2": 1.403128384870259
+    },
+    "absorbing_85": {
+      "R_spec": 0.85,
+      "absorptance": 0.15000000000000002,
+      "front_eps": 0.225,
+      "back_eps": 0.225,
+      "slope_mrad": 2.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.2253957413426049,
+        1.2922215101942123,
+        1.3620737798024134
+      ],
+      "temperature_min_max_K": [
+        384.02207953866804,
+        393.83855456208056
+      ],
+      "thrust_N": 3.7829040812497715e+17,
+      "earth_direct_ratio": 1.1803880064216705,
+      "earth_IR_ratio": 0.04736754090075784,
+      "shade_block_fraction": 0.19294973015937877,
+      "loading_min_mean_max_g_m2": [
+        1.770680046736224,
+        1.8621745561619703,
+        1.958014967326528
+      ],
+      "full_cap_supported_mass_kg": 7.59218598288246e+19,
+      "trimmed_bare_loading_g_m2": 1.3881216641764595
+    },
+    "restore_area_times_R": {
+      "R_spec": 0.85,
+      "absorptance": 0.15000000000000002,
+      "front_eps": 0.225,
+      "back_eps": 0.225,
+      "slope_mrad": 2.0,
+      "fill": 0.8750607681088964,
+      "area_m2": 4.316880569410449e+22,
+      "ring_illum_min_mean_max": [
+        1.2429041487877652,
+        1.3148017771478562,
+        1.389932294235477
+      ],
+      "temperature_min_max_K": [
+        385.77968543244697,
+        396.17437199774474
+      ],
+      "thrust_N": 4.082592758384985e+17,
+      "earth_direct_ratio": 1.1944548076754302,
+      "earth_IR_ratio": 0.05083595380783009,
+      "shade_block_fraction": 0.20535792556323595,
+      "loading_min_mean_max_g_m2": [
+        1.7990322633544045,
+        1.8973884876905687,
+        2.0003882899928143
+      ],
+      "full_cap_supported_mass_kg": 8.190799495134495e+19,
+      "trimmed_bare_loading_g_m2": 1.3881216641764595
+    },
+    "bare_shiny_metal": {
+      "R_spec": 0.9,
+      "absorptance": 0.09999999999999998,
+      "front_eps": 0.02,
+      "back_eps": 0.02,
+      "slope_mrad": 2.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.2429041487877652,
+        1.3148017771478562,
+        1.389932294235477
+      ],
+      "temperature_min_max_K": [
+        630.7811970828935,
+        648.5815237392458
+      ],
+      "thrust_N": 3.876566329715394e+17,
+      "earth_direct_ratio": 1.19445480767543,
+      "earth_IR_ratio": 0.03273681083032312,
+      "shade_block_fraction": 0.19020528616557586,
+      "loading_min_mean_max_g_m2": [
+        1.8358938245423464,
+        1.9382440534680259,
+        2.0453389311476804
+      ],
+      "full_cap_supported_mass_kg": 7.902325421347498e+19,
+      "trimmed_bare_loading_g_m2": 1.4256384659109582
+    },
+    "protected_metal_target": {
+      "R_spec": 0.9,
+      "absorptance": 0.09999999999999998,
+      "front_eps": 0.03,
+      "back_eps": 0.42,
+      "slope_mrad": 2.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.2429041487877652,
+        1.3148017771478562,
+        1.389932294235477
+      ],
+      "temperature_min_max_K": [
+        344.10189734746024,
+        353.84697064508384
+      ],
+      "thrust_N": 3.647446203063881e+17,
+      "earth_direct_ratio": 1.19445480767543,
+      "earth_IR_ratio": 0.01981532766033036,
+      "shade_block_fraction": 0.179387394113938,
+      "loading_min_mean_max_g_m2": [
+        1.7566884391236652,
+        1.8578017038046655,
+        1.9634803689455673
+      ],
+      "full_cap_supported_mass_kg": 7.57435762825132e+19,
+      "trimmed_bare_loading_g_m2": 1.3822857172399818
+    },
+    "protected_metal_aged": {
+      "R_spec": 0.87,
+      "absorptance": 0.13,
+      "front_eps": 0.03,
+      "back_eps": 0.42,
+      "slope_mrad": 2.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.23232545107873,
+        1.3011601448734167,
+        1.3731033921324414
+      ],
+      "temperature_min_max_K": [
+        366.64406750500535,
+        376.6854762011726
+      ],
+      "thrust_N": 3.5353387186584544e+17,
+      "earth_direct_ratio": 1.185954857086557,
+      "earth_IR_ratio": 0.02552061808335512,
+      "shade_block_fraction": 0.17831663145208365,
+      "loading_min_mean_max_g_m2": [
+        1.6981427804761957,
+        1.7923565335215723,
+        1.890849310152406
+      ],
+      "full_cap_supported_mass_kg": 7.30753414340319e+19,
+      "trimmed_bare_loading_g_m2": 1.3467698115979894
+    },
+    "larger_slope": {
+      "R_spec": 0.9,
+      "absorptance": 0.09999999999999998,
+      "front_eps": 0.225,
+      "back_eps": 0.225,
+      "slope_mrad": 3.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.1502720412280927,
+        1.1946386538417628,
+        1.2410107121442457
+      ],
+      "temperature_min_max_K": [
+        341.49652437070927,
+        347.7423179777292
+      ],
+      "thrust_N": 4.189113728116995e+17,
+      "earth_direct_ratio": 1.120452468986324,
+      "earth_IR_ratio": 0.02930788518597571,
+      "shade_block_fraction": 0.13366060436975813,
+      "loading_min_mean_max_g_m2": [
+        1.694862677305591,
+        1.7574623166773227,
+        1.8230187441023888
+      ],
+      "full_cap_supported_mass_kg": 7.1652685415389946e+19,
+      "trimmed_bare_loading_g_m2": 1.4256384659109582
+    },
+    "protected_offset_fresh": {
+      "R_spec": 0.9,
+      "absorptance": 0.09999999999999998,
+      "front_eps": 0.03,
+      "back_eps": 0.42,
+      "slope_mrad": 3.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.1502720412280927,
+        1.1946386538417628,
+        1.2410107121442457
+      ],
+      "temperature_min_max_K": [
+        337.5017080786554,
+        343.9636366040033
+      ],
+      "thrust_N": 3.9916667789906246e+17,
+      "earth_direct_ratio": 1.120452468986324,
+      "earth_IR_ratio": 0.018199172998483816,
+      "shade_block_fraction": 0.12374611670073454,
+      "loading_min_mean_max_g_m2": [
+        1.6256878582079268,
+        1.6879969724571058,
+        1.7531401925605465
+      ],
+      "full_cap_supported_mass_kg": 6.88205459097798e+19,
+      "trimmed_bare_loading_g_m2": 1.3822857172399818
+    },
+    "protected_offset_aged": {
+      "R_spec": 0.87,
+      "absorptance": 0.13,
+      "front_eps": 0.03,
+      "back_eps": 0.42,
+      "slope_mrad": 3.0,
+      "fill": 0.8264462809917354,
+      "area_m2": 4.077053871109868e+22,
+      "ring_illum_min_mean_max": [
+        1.1443123249813314,
+        1.1869301864878372,
+        1.2314765742246072
+      ],
+      "temperature_min_max_K": [
+        359.9131300779177,
+        366.5735615639835
+      ],
+      "thrust_N": 3.8758984624304365e+17,
+      "earth_direct_ratio": 1.115670456036967,
+      "earth_IR_ratio": 0.023523939306579002,
+      "shade_block_fraction": 0.12476300200507773,
+      "loading_min_mean_max_g_m2": [
+        1.5767695055832203,
+        1.634989524505881,
+        1.695866913846382
+      ],
+      "full_cap_supported_mass_kg": 6.665940370110784e+19,
+      "trimmed_bare_loading_g_m2": 1.3467698115979894
+    }
+  },
+  "materials": {
+    "Al_CP1": {
+      "qualified_cap_life_yr": null,
+      "exposed_Al_time_to_20nm_loss_proxy_yr": [
+        169.9051176744772,
+        108.85127592752454
+      ],
+      "DLR_coupon_fluence_equivalent_polar_yr": 16.196815642930172,
+      "endpoint_is_failure": false,
+      "heritage_substrate_only_g_m2": 3.85,
+      "qualification_evidence": "MISSE-13 metallized CP1 LEO wake, 0.44 yr, no significant embrittlement.",
+      "specified_heritage_gauge_qualifying_service_yr": 0
+    },
+    "Al_Kapton": {
+      "qualified_cap_life_yr": null,
+      "exposed_Al_time_to_20nm_loss_proxy_yr": [
+        169.9051176744772,
+        108.85127592752454
+      ],
+      "DLR_coupon_fluence_equivalent_polar_yr": 16.196815642930172,
+      "endpoint_is_failure": false,
+      "concept_substrate_only_g_m2": 7.1,
+      "specified_heritage_gauge_qualifying_service_yr": 0
+    },
+    "Al_Mylar": {
+      "qualified_cap_life_yr": null,
+      "exposed_Al_time_to_20nm_loss_proxy_yr": [
+        169.9051176744772,
+        108.85127592752454
+      ],
+      "DLR_coupon_fluence_equivalent_polar_yr": 16.196815642930172,
+      "endpoint_is_failure": false,
+      "qualification_evidence": "Loaded 2 um coupons, 50 keV electrons. First metallized Mylar failure at 4.9 Grad, 5000 psi.",
+      "test_substrate_only_g_m2": 2.78,
+      "specified_heritage_gauge_qualifying_service_yr": 0
+    },
+    "Al_carbon_mesh_or_graphene": {
+      "qualified_cap_life_yr": null,
+      "exposed_Al_time_to_20nm_loss_proxy_yr": [
+        169.9051176744772,
+        108.85127592752454
+      ],
+      "DLR_coupon_fluence_equivalent_polar_yr": 16.196815642930172,
+      "endpoint_is_failure": false
+    },
+    "bare_graphene": {
+      "qualified_cap_life_yr": null,
+      "as_designed_qualifying_service_yr": 0
+    },
+    "all_metal_Al": {
+      "qualified_cap_life_yr": null,
+      "exposed_Al_time_to_20nm_loss_proxy_yr": [
+        169.9051176744772,
+        108.85127592752454
+      ],
+      "DLR_coupon_fluence_equivalent_polar_yr": 16.196815642930172,
+      "endpoint_is_failure": false,
+      "uncoated_shiny_case_qualifying_service_yr": 0
+    },
+    "dielectric_stack": {
+      "qualified_cap_life_yr": null,
+      "illustrative_design": {
+        "nH": 2.3,
+        "nL": 1.46,
+        "high_low_density_assumed_kg_m3": [
+          4000,
+          2200
+        ],
+        "pairs": 4,
+        "design_nm": 550.0,
+        "peak_design_wavelength_R": 0.8998945088566058,
+        "solar_R_over_WHI_0_2400nm": 0.4050542635576616,
+        "stack_only_g_m2": 1.7852888624181062
+      },
+      "as_designed_qualifying_service_yr": 0
+    },
+    "self_healing_polymer": {
+      "qualified_cap_life_yr": null,
+      "cap_spectral_repair_demonstrated": false
+    },
+    "UV_released_Al": {
+      "qualified_cap_life_yr": null,
+      "exposed_Al_time_to_20nm_loss_proxy_yr": [
+        169.9051176744772,
+        108.85127592752454
+      ],
+      "DLR_coupon_fluence_equivalent_polar_yr": 16.196815642930172,
+      "endpoint_is_failure": false,
+      "max_single_use_discarded_carrier_nm_at_50yr_using_entire_budget": 2.740199377012469
+    },
+    "protected_metal_target": {
+      "qualified_cap_life_yr": null,
+      "service_targets_only_yr": [
+        5,
+        50
+      ]
+    }
+  },
+  "maintenance": {
+    "recoat_Al_nm": 50,
+    "finished_processing_kg_s": 91096666438.34477,
+    "assumption": true,
+    "dry_allocations_g_m2": {
+      "Al_foil_including_refinishable_face": 0.675,
+      "protective_face": 0.03,
+      "IR_back_coating": 0.08,
+      "grid_controls_vanes_seams": 0.5
+    },
+    "dry_total_g_m2": 1.2850000000000001,
+    "panel_area_m2": 1000000,
+    "refurbishment_life_yr": 5,
+    "whole_stock_life_yr": 50,
+    "service_only_rate_m2_s": 232549273962461.16,
+    "all_5yr_events_area_rate_m2_s": 258388082180512.38,
+    "Al_surface_service_kg_s": 31394151984.93226,
+    "mixed_skin_service_kg_s": 38370630203.80609,
+    "skin_kg_per_panel": 165.0,
+    "width_m": 10.0,
+    "speed_m_s": 0.1,
+    "duty": 0.7,
+    "robots": 369125831686447,
+    "robot_kg": 100.0,
+    "robot_life_yr": 10,
+    "robot_recovery": 0.999,
+    "robots_stock_kg": 3.69125831686447e+16,
+    "robot_Mercury_ore": 0.0011193085865866949,
+    "full_panel_productive_days": 11.574074074074074,
+    "panel_replacements_s": 27198745.49268551,
+    "panel_service_events_s": 232549273.96246114,
+    "per_head_draw_Al_g_s": 0.14210526315789473,
+    "per_head_Al_evap_electrical_W": 3472.900931095004,
+    "head_radiator_m2_if_all_power_waste": 4.8016395463237505,
+    "aggregate_Al_evap_power_W": 8.076205900696986e+17,
+    "shroud_assumptions": {
+      "strip_usable": 0.99995,
+      "first_pass_deposit": 0.95,
+      "overspray_capture": 0.9995,
+      "end_to_end_loss_alloc": 0.0001,
+      "strip_plus_deposition_loss": 7.631578947353557e-05
+    },
+    "stock_retirement_Mercury_ore": 0.5054427258404791,
+    "extra_surface_Mercury_ore": 0.0366812577540708,
+    "extra_surface_Mercury_ore_at_999": 0.366812577540708,
+    "virgin_ore_Mercury_per_nm_yr_of_escaped_Al_equivalent": 33.34659795824618,
+    "max_net_loss_nm_yr_before_any_replacement": 0.029912657381778517,
+    "max_escaped_equivalent_after_processes_nm_yr": 0.013697250567832314,
+    "assumed_target_all_in_service_escape_Al_equiv_nm_yr": 0.01,
+    "escaped_target_kg_s": 34882391.09436917,
+    "conditional_10Myr_Mercury_ore": 0.8767092717635985,
+    "exposed_Al_proxy_cases": {
+      "polar": {
+        "erosion_only_Mercury": 3.9253200156260433,
+        "total_Mercury": 4.46856330780718,
+        "min_suppression_or_effective_recapture": 0.8836383515227826,
+        "years_to_lose_20nm": 169.9051176744772
+      },
+      "slow_reference": {
+        "erosion_only_Mercury": 6.127001759804643,
+        "total_Mercury": 6.67024505198578,
+        "min_suppression_or_effective_recapture": 0.9254518399496221,
+        "years_to_lose_20nm": 108.85127592752454
+      }
+    },
+    "normal_incidence_all_escape_cases": {
+      "polar": {
+        "Al": {
+          "partial_H_only": true,
+          "ejected_mass_as_Al_nm_yr": 0.02366651908116352,
+          "all_escape_10Myr_ore_Mercury": 1.3324411890518584,
+          "min_suppression_or_usable_recapture": 0.42123932459783975
+        },
+        "Al2O3": {
+          "partial_H_only": true,
+          "ejected_mass_as_Al_nm_yr": 0.023848801107097268,
+          "all_escape_10Myr_ore_Mercury": 1.3385196744856858,
+          "min_suppression_or_usable_recapture": 0.4256629292884626
+        },
+        "graphitic_C": {
+          "partial_H_only": true,
+          "ejected_mass_as_Al_nm_yr": 0.0038127744644553606,
+          "all_escape_10Myr_ore_Mercury": 0.670386349352797,
+          "min_suppression_or_usable_recapture": 0.0
+        }
+      },
+      "slow_reference": {
+        "Al": {
+          "partial_H_only": false,
+          "ejected_mass_as_Al_nm_yr": 0.05862588964434694,
+          "all_escape_10Myr_ore_Mercury": 2.498217264095682,
+          "min_suppression_or_usable_recapture": 0.7663617447696491
+        },
+        "Al2O3": {
+          "partial_H_only": false,
+          "ejected_mass_as_Al_nm_yr": 0.06977986584042935,
+          "all_escape_10Myr_ore_Mercury": 2.87016442394229,
+          "min_suppression_or_usable_recapture": 0.8037076970145686
+        },
+        "graphitic_C": {
+          "partial_H_only": false,
+          "ejected_mass_as_Al_nm_yr": 0.014547564713640142,
+          "all_escape_10Myr_ore_Mercury": 1.0283550839584632,
+          "min_suppression_or_usable_recapture": 0.05845061785568506
+        }
+      }
+    },
+    "qualification_gates": {
+      "aged_min_specular_R_assumed": 0.87,
+      "assumed_effective_facet_slope_mrad": 3.0,
+      "structural_target_yr": 50,
+      "optical_service_target_yr": 5,
+      "as_built_optical_performance_verified": false,
+      "protected_loss_rate_verified": false,
+      "recovery_process_verified": false,
+      "robot_fleet_verified": false,
+      "directional_dust_flux_verified": false
+    }
+  },
+  "previous_100nm_service": {
+    "recoat_Al_nm": 100,
+    "finished_processing_kg_s": 122490818423.27705,
+    "assumption": true,
+    "dry_allocations_g_m2": {
+      "Al_foil_including_refinishable_face": 0.675,
+      "protective_face": 0.03,
+      "IR_back_coating": 0.08,
+      "grid_controls_vanes_seams": 0.5
+    },
+    "dry_total_g_m2": 1.2850000000000001,
+    "panel_area_m2": 1000000,
+    "refurbishment_life_yr": 5,
+    "whole_stock_life_yr": 50,
+    "service_only_rate_m2_s": 232549273962461.16,
+    "all_5yr_events_area_rate_m2_s": 258388082180512.38,
+    "Al_surface_service_kg_s": 62788303969.86452,
+    "mixed_skin_service_kg_s": 69764782188.73836,
+    "skin_kg_per_panel": 300.0,
+    "width_m": 10.0,
+    "speed_m_s": 0.1,
+    "duty": 0.7,
+    "robots": 369125831686447,
+    "robot_kg": 100.0,
+    "robot_life_yr": 10,
+    "robot_recovery": 0.999,
+    "robots_stock_kg": 3.69125831686447e+16,
+    "robot_Mercury_ore": 0.0011193085865866949,
+    "full_panel_productive_days": 11.574074074074074,
+    "panel_replacements_s": 27198745.49268551,
+    "panel_service_events_s": 232549273.96246114,
+    "per_head_draw_Al_g_s": 0.28421052631578947,
+    "per_head_Al_evap_electrical_W": 6945.801862190008,
+    "head_radiator_m2_if_all_power_waste": 9.603279092647501,
+    "aggregate_Al_evap_power_W": 1.615241180139397e+18,
+    "shroud_assumptions": {
+      "strip_usable": 0.99995,
+      "first_pass_deposit": 0.95,
+      "overspray_capture": 0.9995,
+      "end_to_end_loss_alloc": 0.0001,
+      "strip_plus_deposition_loss": 7.631578947353557e-05
+    },
+    "stock_retirement_Mercury_ore": 0.5054427258404791,
+    "extra_surface_Mercury_ore": 0.06669319591649236,
+    "extra_surface_Mercury_ore_at_999": 0.6669319591649236,
+    "virgin_ore_Mercury_per_nm_yr_of_escaped_Al_equivalent": 33.34659795824618,
+    "max_net_loss_nm_yr_before_any_replacement": 0.029912657381778517,
+    "max_escaped_equivalent_after_processes_nm_yr": 0.012797250567832315,
+    "assumed_target_all_in_service_escape_Al_equiv_nm_yr": 0.01,
+    "escaped_target_kg_s": 34882391.09436917,
+    "conditional_10Myr_Mercury_ore": 0.90672120992602,
+    "exposed_Al_proxy_cases": {
+      "polar": {
+        "erosion_only_Mercury": 3.9253200156260433,
+        "total_Mercury": 4.498575245969602,
+        "min_suppression_or_effective_recapture": 0.891284081818134,
+        "years_to_lose_20nm": 169.9051176744772
+      },
+      "slow_reference": {
+        "erosion_only_Mercury": 6.127001759804643,
+        "total_Mercury": 6.700256990148201,
+        "min_suppression_or_effective_recapture": 0.9303501473663607,
+        "years_to_lose_20nm": 108.85127592752454
+      }
+    }
+  },
+  "aged_thrust_fraction_above_same_seed_baseline": {
+    "6": 0.002751954813492663,
+    "43": 0.00261646695846407,
+    "97": 0.0027763886398171067
+  },
+  "automated_checks": "PASS: spectrum checksum and bins, Pint units, species current, mass and thermal balances, baseline re-trace, budget grid, conditional gates"
+}

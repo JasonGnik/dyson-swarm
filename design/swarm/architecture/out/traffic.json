@@ -1,0 +1,1103 @@
+{
+  "revision": "r3",
+  "ephemeris": "JPL mean elements at J2000 integrated with REBOUND IAS15; epochs share the same massive initial system; 3 yr/day samples per epoch",
+  "mass_basis": "generator alone for conservative SRP response",
+  "area_mass_m2_kg": 0.6950559475263922,
+  "orbital_tracks": [
+    {
+      "epoch_J2000_plus_yr": 0,
+      "r_AU": 0.55,
+      "beta": 0.00043817338849551953,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 12128.998305311392,
+      "ideal_planet_dv_m_s_yr": [
+        3.047534151478774,
+        3.0890066209581595,
+        2.7781503153816125
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 0,
+      "r_AU": 0.65,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 43284.0045006057,
+      "ideal_planet_dv_m_s_yr": [
+        1.9484383720353387,
+        10.923450527818689,
+        1.7052018999651235
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 0,
+      "r_AU": 0.82,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 25918.535256869698,
+      "ideal_planet_dv_m_s_yr": [
+        5.006809886194665,
+        1.8978506462857356,
+        8.750647533245491
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 0,
+      "r_AU": 0.88,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 47884.18955229419,
+      "ideal_planet_dv_m_s_yr": [
+        4.394289926577563,
+        4.269754734935733,
+        1.9984105441417608
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 0,
+      "r_AU": 0.94,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 13243.19085416333,
+      "ideal_planet_dv_m_s_yr": [
+        2.2603360406849458,
+        2.9473621914108783,
+        1.9338772229224235
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 7,
+      "r_AU": 0.55,
+      "beta": 0.00043817338849551953,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 13058.19731039687,
+      "ideal_planet_dv_m_s_yr": [
+        2.0575029689139295,
+        1.8771486715178616,
+        3.2384012576266565
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 7,
+      "r_AU": 0.65,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 24013.052091831785,
+      "ideal_planet_dv_m_s_yr": [
+        1.6303082150208428,
+        1.6468102385791292,
+        9.980886771873498
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 7,
+      "r_AU": 0.82,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 53965.05728347189,
+      "ideal_planet_dv_m_s_yr": [
+        4.828433459527324,
+        8.517372517603707,
+        2.460829851217562
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 7,
+      "r_AU": 0.88,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 38738.85839954045,
+      "ideal_planet_dv_m_s_yr": [
+        5.470491568708306,
+        2.8528571768590028,
+        2.310354063091527
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 7,
+      "r_AU": 0.94,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 16335.977448222106,
+      "ideal_planet_dv_m_s_yr": [
+        2.82051042763042,
+        2.2315071894430516,
+        2.892965756833355
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 19,
+      "r_AU": 0.55,
+      "beta": 0.00043817338849551953,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 15506.33702986895,
+      "ideal_planet_dv_m_s_yr": [
+        2.4661677145915077,
+        2.9112087897851007,
+        2.987191573316045
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 19,
+      "r_AU": 0.65,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 29621.65485287268,
+      "ideal_planet_dv_m_s_yr": [
+        9.490997574587324,
+        2.1943246024162466,
+        1.8069878637046077
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 19,
+      "r_AU": 0.82,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 31033.551081032525,
+      "ideal_planet_dv_m_s_yr": [
+        4.398101517719908,
+        2.102818570397416,
+        4.891422363050645
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 19,
+      "r_AU": 0.88,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 40754.2777940951,
+      "ideal_planet_dv_m_s_yr": [
+        3.9548307788795696,
+        2.063940455091229,
+        4.2542796311582975
+      ]
+    },
+    {
+      "epoch_J2000_plus_yr": 19,
+      "r_AU": 0.94,
+      "beta": 0.0006119942368243206,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 16905.337304424367,
+      "ideal_planet_dv_m_s_yr": [
+        2.3816332607196133,
+        2.9615519633987675,
+        2.3949736688180003
+      ]
+    }
+  ],
+  "freight_crossings": [
+    {
+      "epoch": 0,
+      "target_AU": 0.55,
+      "departure_mercury_AU": 0.46647463540007594,
+      "transfer_days": 66.17108513873679,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 15.875962000989327,
+          "max_abs_latitude_deg": 3.0228065587984876
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.7226329674607889,
+        "Earth": 1.1646861618225528
+      },
+      "cap_crossing_lat_deg": null,
+      "ideal_arrival_circularization_m_s": 1685.440633200058,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 0,
+      "target_AU": 0.65,
+      "departure_mercury_AU": 0.46647463540007594,
+      "transfer_days": 76.17224038591746,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 4.88995561179874,
+          "max_abs_latitude_deg": 6.396578904309464
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 13.049183336071051,
+          "max_abs_latitude_deg": 3.022806558798488
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.7226329674607889,
+        "Earth": 1.3102453616863878
+      },
+      "cap_crossing_lat_deg": null,
+      "ideal_arrival_circularization_m_s": 3172.5892639810772,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 0,
+      "target_AU": 0.82,
+      "departure_mercury_AU": 0.46647463540007594,
+      "transfer_days": 94.21613398628982,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 3.231283892306122,
+          "max_abs_latitude_deg": 6.984478328948366
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 3.1028850110253035,
+          "max_abs_latitude_deg": 5.287590673302501
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.7226329674607889,
+        "Earth": 1.4155039425616267
+      },
+      "cap_crossing_lat_deg": -3.9915007734642947,
+      "ideal_arrival_circularization_m_s": 4881.594477035898,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 0,
+      "target_AU": 0.88,
+      "departure_mercury_AU": 0.46647463540007594,
+      "transfer_days": 100.8836304979212,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 2.889394607773962,
+          "max_abs_latitude_deg": 7.003936922439831
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 2.9279801751163936,
+          "max_abs_latitude_deg": 5.769800450155381
+        },
+        {
+          "radial_band_AU": [
+            0.82,
+            0.94
+          ],
+          "days_in_band": 31.963618850082685,
+          "max_abs_latitude_deg": 3.0228065587984876
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.7226329674607889,
+        "Earth": 1.415503942561627
+      },
+      "cap_crossing_lat_deg": -4.722647365107364,
+      "ideal_arrival_circularization_m_s": 5321.529117543487,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 0,
+      "target_AU": 0.94,
+      "departure_mercury_AU": 0.46647463540007594,
+      "transfer_days": 107.70138654410437,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 2.7405442802288267,
+          "max_abs_latitude_deg": 7.00497886892671
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 2.497112072121302,
+          "max_abs_latitude_deg": 6.038260637846424
+        },
+        {
+          "radial_band_AU": [
+            0.82,
+            0.94
+          ],
+          "days_in_band": 46.21122347351672,
+          "max_abs_latitude_deg": 3.022806558798488
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.7226329674607889,
+        "Earth": 1.415503942561627
+      },
+      "cap_crossing_lat_deg": -5.229097032861645,
+      "ideal_arrival_circularization_m_s": 5700.279286985267,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 7,
+      "target_AU": 0.55,
+      "departure_mercury_AU": 0.46405861593801784,
+      "transfer_days": 65.93530612069358,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 15.678293394048584,
+          "max_abs_latitude_deg": 4.606671223648147
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.20953321623741875,
+        "Earth": 1.0283332834083625
+      },
+      "cap_crossing_lat_deg": null,
+      "ideal_arrival_circularization_m_s": 1739.5210283635024,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 7,
+      "target_AU": 0.65,
+      "departure_mercury_AU": 0.46405861593801784,
+      "transfer_days": 75.92512234231354,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 4.885900265105184,
+          "max_abs_latitude_deg": 5.30933187339419
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 13.03419034190753,
+          "max_abs_latitude_deg": 4.6066712236481475
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.1303960452781326,
+        "Earth": 1.1672675527470282
+      },
+      "cap_crossing_lat_deg": null,
+      "ideal_arrival_circularization_m_s": 3223.653542466447,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 7,
+      "target_AU": 0.82,
+      "departure_mercury_AU": 0.46405861593801784,
+      "transfer_days": 93.95084957876182,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 3.2244267020755006,
+          "max_abs_latitude_deg": 6.55457553054776
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 3.1011088783514533,
+          "max_abs_latitude_deg": 3.801129634906373
+        },
+        {
+          "radial_band_AU": [
+            0.82,
+            0.94
+          ],
+          "days_in_band": 0.0,
+          "max_abs_latitude_deg": 4.606671223648147
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.04045065142940475,
+        "Earth": 1.4405480686101035
+      },
+      "cap_crossing_lat_deg": -2.2403452615003316,
+      "ideal_arrival_circularization_m_s": 4927.954702808114,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 7,
+      "target_AU": 0.88,
+      "departure_mercury_AU": 0.46405861593801784,
+      "transfer_days": 100.61222459151743,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 2.890514051541865,
+          "max_abs_latitude_deg": 6.669078674989273
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 2.9266190258348046,
+          "max_abs_latitude_deg": 4.434619605810068
+        },
+        {
+          "radial_band_AU": [
+            0.82,
+            0.94
+          ],
+          "days_in_band": 31.62264050830807,
+          "max_abs_latitude_deg": 4.606671223648147
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.05701555092016656,
+        "Earth": 1.4405480686101035
+      },
+      "cap_crossing_lat_deg": -3.146560330615609,
+      "ideal_arrival_circularization_m_s": 5366.378576989653,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 7,
+      "target_AU": 0.94,
+      "departure_mercury_AU": 0.46405861593801784,
+      "transfer_days": 107.42399419531931,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 2.7425230789861375,
+          "max_abs_latitude_deg": 6.7600927733636915
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 2.2435169794221714,
+          "max_abs_latitude_deg": 4.807945344817636
+        },
+        {
+          "radial_band_AU": [
+            0.82,
+            0.94
+          ],
+          "days_in_band": 45.84606958027188,
+          "max_abs_latitude_deg": 4.606671223648147
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.07024102433145286,
+        "Earth": 1.440548068610103
+      },
+      "cap_crossing_lat_deg": -3.726696456733636,
+      "ideal_arrival_circularization_m_s": 5743.695728846411,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 19,
+      "target_AU": 0.55,
+      "departure_mercury_AU": 0.4496180531169023,
+      "transfer_days": 64.53191812377302,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 14.328630694988362,
+          "max_abs_latitude_deg": 4.060636095326497
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.8192868236752107,
+        "Earth": 1.2988987862649233
+      },
+      "cap_crossing_lat_deg": null,
+      "ideal_arrival_circularization_m_s": 2069.862061320011,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 19,
+      "target_AU": 0.65,
+      "departure_mercury_AU": 0.4496180531169023,
+      "transfer_days": 74.45369052376249,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 4.481625522682426,
+          "max_abs_latitude_deg": 6.993573925311594
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 12.510055427128718,
+          "max_abs_latitude_deg": 2.815760447286941
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.8192868236752107,
+        "Earth": 1.2988987862649233
+      },
+      "cap_crossing_lat_deg": null,
+      "ideal_arrival_circularization_m_s": 3535.217822497376,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 19,
+      "target_AU": 0.82,
+      "departure_mercury_AU": 0.4496180531169023,
+      "transfer_days": 92.37045258497612,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 2.807730669886514,
+          "max_abs_latitude_deg": 6.898917366224222
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 2.844959017956,
+          "max_abs_latitude_deg": 6.709429694733569
+        },
+        {
+          "radial_band_AU": [
+            0.82,
+            0.94
+          ],
+          "days_in_band": 0.0,
+          "max_abs_latitude_deg": 0.2755959541103623
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.8192868236752108,
+        "Earth": 1.2988987862649233
+      },
+      "cap_crossing_lat_deg": -6.0477369797120515,
+      "ideal_arrival_circularization_m_s": 5210.388045584597,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 19,
+      "target_AU": 0.88,
+      "departure_mercury_AU": 0.4496180531169023,
+      "transfer_days": 98.99512139902116,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 2.6649837237066865,
+          "max_abs_latitude_deg": 6.797898097382212
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 2.6666598905248726,
+          "max_abs_latitude_deg": 6.89000483826833
+        },
+        {
+          "radial_band_AU": [
+            0.82,
+            0.94
+          ],
+          "days_in_band": 31.120976878580926,
+          "max_abs_latitude_deg": 3.939433800736928
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.8192868236752107,
+        "Earth": 1.2988987862649233
+      },
+      "cap_crossing_lat_deg": -6.478110987312027,
+      "ideal_arrival_circularization_m_s": 5639.486759684314,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    },
+    {
+      "epoch": 19,
+      "target_AU": 0.94,
+      "departure_mercury_AU": 0.4496180531169023,
+      "transfer_days": 105.77099970448353,
+      "crossed_bands": [
+        {
+          "radial_band_AU": [
+            0.54,
+            0.56
+          ],
+          "days_in_band": 2.516503589071279,
+          "max_abs_latitude_deg": 6.707085940299097
+        },
+        {
+          "radial_band_AU": [
+            0.64,
+            0.66
+          ],
+          "days_in_band": 2.4788404595532483,
+          "max_abs_latitude_deg": 6.966901806373308
+        },
+        {
+          "radial_band_AU": [
+            0.82,
+            0.94
+          ],
+          "days_in_band": 44.921313327491376,
+          "max_abs_latitude_deg": 4.953034661253006
+        }
+      ],
+      "min_planet_distance_AU": {
+        "Venus": 0.8192868236752107,
+        "Earth": 1.2988987862649233
+      },
+      "cap_crossing_lat_deg": -6.699281355787883,
+      "ideal_arrival_circularization_m_s": 6007.970288313551,
+      "status": "unpowered solar two-body leg, eight-planet positions sampled. Mercury escape, capture, thrust, avoidance and checkout external."
+    }
+  ],
+  "formation_faults": [
+    {
+      "case": "normal",
+      "outage_s": 0,
+      "max_excursion_m": 0.00494770643278052,
+      "end_excursion_m": 0.00494770643278052,
+      "minimum_neighbor_center_m": 1999.9950522935671,
+      "first_slot_boundary_s": null,
+      "collision_with_sampled_neighbor": false
+    },
+    {
+      "case": "sensor_dropout",
+      "outage_s": 3600,
+      "max_excursion_m": 2.8022164945729333,
+      "end_excursion_m": 0.004947706432780522,
+      "minimum_neighbor_center_m": 1997.197784692176,
+      "first_slot_boundary_s": null,
+      "collision_with_sampled_neighbor": false
+    },
+    {
+      "case": "power_and_attitude_loss",
+      "outage_s": 86400,
+      "max_excursion_m": 34823.901142263334,
+      "end_excursion_m": 4128.501865816586,
+      "minimum_neighbor_center_m": 12.451143735034792,
+      "first_slot_boundary_s": 14861.1111,
+      "collision_with_sampled_neighbor": true
+    },
+    {
+      "case": "one_wing_off",
+      "outage_s": 14400,
+      "max_excursion_m": 227.40808512956434,
+      "end_excursion_m": 0.00494770643278052,
+      "minimum_neighbor_center_m": 1772.5936995162103,
+      "first_slot_boundary_s": null,
+      "collision_with_sampled_neighbor": false
+    },
+    {
+      "case": "unresponsive_failed_disposal",
+      "outage_s": 864000,
+      "max_excursion_m": 3253158.191173141,
+      "end_excursion_m": 3253158.191173141,
+      "minimum_neighbor_center_m": 12.451143735034792,
+      "first_slot_boundary_s": 14861.1111,
+      "collision_with_sampled_neighbor": true
+    }
+  ],
+  "fragment_ballistic_retention": [
+    {
+      "speed_m_s": 1.0,
+      "draws": 8192,
+      "wholly_inside_external_belt_fraction": 1.0,
+      "bound_fraction": 1.0,
+      "min_perihelion_AU": 0.8798891492328108,
+      "max_aphelion_AU": 0.8801108212453134,
+      "max_inclination_deg": 8.001802625937083
+    },
+    {
+      "speed_m_s": 10.0,
+      "draws": 8192,
+      "wholly_inside_external_belt_fraction": 1.0,
+      "bound_fraction": 1.0,
+      "min_perihelion_AU": 0.8788922772589153,
+      "max_aphelion_AU": 0.8811089981124668,
+      "max_inclination_deg": 8.018026034080533
+    },
+    {
+      "speed_m_s": 100.0,
+      "draws": 8192,
+      "wholly_inside_external_belt_fraction": 1.0,
+      "bound_fraction": 1.0,
+      "min_perihelion_AU": 0.8690006827390124,
+      "max_aphelion_AU": 0.891169139292773,
+      "max_inclination_deg": 8.18023728516659
+    },
+    {
+      "speed_m_s": 1000.0,
+      "draws": 8192,
+      "wholly_inside_external_belt_fraction": 0.5018310546875,
+      "bound_fraction": 1.0,
+      "min_perihelion_AU": 0.777256103897734,
+      "max_aphelion_AU": 1.0002481624523327,
+      "max_inclination_deg": 9.803680417588494
+    }
+  ],
+  "lanes": [
+    {
+      "band_AU": [
+        0.54,
+        0.56
+      ],
+      "pitch_m": 2000,
+      "rings": 1495978,
+      "geometric_slots": 386690396344733.44,
+      "inner_slots_per_ring": 253786808,
+      "outer_slots_per_ring": 263186320,
+      "full_density_collision_rate_per_fragment_yr": 0.020945621443521866,
+      "thresholds": [
+        {
+          "residence_days": 1,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.0005734434190648377
+        },
+        {
+          "residence_days": 1,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.005734434190648377
+        },
+        {
+          "residence_days": 1,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.05734434190648378
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.0022935763813891064
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.022935763813891064
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.22935763813891064
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.017189005799972266
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.17189005799972268
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 0.5815578971588322,
+          "full_density_one_generation": 1.7189005799972266
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.2072778546895621
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 0.4798299196135737,
+          "full_density_one_generation": 2.0727785468956212
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 0.04776656239497595,
+          "full_density_one_generation": 20.727785468956213
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 0.5030192870711534,
+          "full_density_one_generation": 1.889748501500972
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 0.04798299196135737,
+          "full_density_one_generation": 18.89748501500972
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 0.004776656239497596,
+          "full_density_one_generation": 188.9748501500972
+        }
+      ],
+      "demonstrated_dense_admission": 0
+    },
+    {
+      "band_AU": [
+        0.64,
+        0.66
+      ],
+      "pitch_m": 2000,
+      "rings": 1495978,
+      "geometric_slots": 456997741134683.0,
+      "inner_slots_per_ring": 300784365,
+      "outer_slots_per_ring": 310183877,
+      "full_density_collision_rate_per_fragment_yr": 0.016303499721970063,
+      "thresholds": [
+        {
+          "residence_days": 1,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.0004463555335084831
+        },
+        {
+          "residence_days": 1,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.0044635553350848315
+        },
+        {
+          "residence_days": 1,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.04463555335084831
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.0017853025976336714
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.017853025976336714
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.17853025976336714
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.013382002967769247
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.13382002967769246
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 0.7471458134209479,
+          "full_density_one_generation": 1.3382002967769249
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.16171316992312007
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 0.6164526650653993,
+          "full_density_one_generation": 1.6171316992312008
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 0.06136721260130989,
+          "full_density_one_generation": 16.171316992312008
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 0.646244778449905,
+          "full_density_one_generation": 1.5043854439460056
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 0.06164526650653993,
+          "full_density_one_generation": 15.043854439460056
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 0.006136721260130988,
+          "full_density_one_generation": 150.43854439460054
+        }
+      ],
+      "demonstrated_dense_admission": 0
+    },
+    {
+      "band_AU": [
+        0.82,
+        0.94
+      ],
+      "pitch_m": 2000,
+      "rings": 8975872,
+      "geometric_slots": 3712227804909426.5,
+      "inner_slots_per_ring": 385379968,
+      "outer_slots_per_ring": 441777037,
+      "full_density_collision_rate_per_fragment_yr": 0.010334481057266566,
+      "thresholds": [
+        {
+          "residence_days": 1,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.0002829386681823898
+        },
+        {
+          "residence_days": 1,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.0028293866818238983
+        },
+        {
+          "residence_days": 1,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.02829386681823898
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.0011317066410615993
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.011317066410615993
+        },
+        {
+          "residence_days": 4,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.11317066410615993
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.008484678603291582
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.08484678603291583
+        },
+        {
+          "residence_days": 30,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.8484678603291583
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.10281263789956618
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 0.9725051309116939,
+          "full_density_one_generation": 1.0281263789956618
+        },
+        {
+          "residence_days": 365.25,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 0.09681186002852496,
+          "full_density_one_generation": 10.281263789956618
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 10,
+          "max_subcritical_fraction": 1,
+          "full_density_one_generation": 0.9818403581409874
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 100,
+          "max_subcritical_fraction": 0.09725051309116939,
+          "full_density_one_generation": 9.818403581409873
+        },
+        {
+          "residence_days": 3652.5,
+          "damaging_fragments": 1000,
+          "max_subcritical_fraction": 0.009681186002852497,
+          "full_density_one_generation": 98.18403581409873
+        }
+      ],
+      "demonstrated_dense_admission": 0
+    }
+  ],
+  "failure_assumptions": "2000 m center pitch, 60 m bounding radius. 1e-4 m/s\u00b2 independent restoration controller saturates. Actual SRP/attitude response, braking authority and fragment spectrum unverified.",
+  "provenance_inputs": {
+    "sim/nbody.py": "27bf3d26596c3e6e4a57df4033ba0f5505496dac671e3ae8448db95840c2ebb1",
+    "swarm/collector/out/element.json": "470996a4941db483be469ad4fb64a11c32ad30b32db0343310b863a5159c201f"
+  },
+  "calculation_basis": "Frozen Round 2 sparse analyses carried forward, independent of the R3 dense design."
+}

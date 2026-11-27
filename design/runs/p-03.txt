@@ -1,0 +1,17 @@
+PROJECT: A real, ground-up engineering + physics design of a Dyson swarm for Jason King (learner, wants something real, not a toy). Working dir: /workspace/dyson-swarm/design. You are ONE of 8 parallel subsystem sessions; an integrator runs later. Do NOT edit files owned by other subsystems. Do not create GitHub repos, push, or touch anything outside /workspace/dyson-swarm/design.
+
+RULES
+- Every number must come from a checked-in, runnable Python script with units (pint). Use the venv: /workspace/dyson-swarm/design/.venv-dyson/bin/python (has pint, numpy, scipy, matplotlib, pyyaml, build123d, trimesh, lamberthub, astropy 8). You may pip install extra pure-Python packages into that venv if truly needed.
+- Scripts live in calcs/, import calcs/common.py (`from common import ureg, Q_, P, save`), read shared constants and the PROVISIONAL baseline from params.yaml, and write results via save("<NN>_<name>", dict) -> calcs/out/<NN>_<name>.json. Scripts must run from the calcs/ dir: `cd calcs && ../.venv-dyson/bin/python NN_name.py`. Use only standard deterministic computation; no network at runtime.
+- You may read (not edit) params.yaml. If you think the baseline should change, say so explicitly in your note with numbers ("PROPOSED BASELINE CHANGE: ...").
+- Cite sources with verified links (use the web via curl to open them; you have network). Prefer primary: papers (arXiv, NTRS, NIAC reports), agency data. Mark anything you couldn't open as "unverified". Key refs: Armstrong & Sandberg 2013 "Eternity in six hours" (https://pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf), NASA SPS studies, Mankins SPS-ALPHA (NIAC), Freitas & Merkle Kinematic Self-Replicating Machines, NASA 1980 Advanced Automation for Space Missions, MESSENGER composition papers, O'Neill mass driver work, McInnes statites.
+- Write a concise note notes/<NN>_<name>.md (<= ~1 page): design choice + rationale, key numbers table (value, unit, which script), assumptions, sources, open problems, any proposed baseline changes, and interfaces (what you need from / give to other subsystems).
+- Be honest about TRL (technology readiness) and what is speculative. Separate "near-term physics/engineering" from "far-future".
+- Run your scripts at the end and confirm the JSON outputs exist. Finish with a 5-line summary of your key numbers.
+
+OTHER SUBSYSTEMS (for interfaces): 01 mission architecture, 02 collector element + CAD, 03 thermal, 04 power use & transmission, 05 Mercury materials, 06 manufacturing/self-replication, 07 logistics/transfers, 08 swarm operations. 09 integration comes later.
+
+YOUR SUBSYSTEM:
+
+03 Thermal (files: calcs/03_thermal.py, notes/03_thermal.md).
+Compute, with Stefan-Boltzmann: equilibrium temperature vs radius for thin films with given absorptivity/emissivity (both faces radiating), PV operating temperature at 0.39 AU and 1 AU and its efficiency penalty, required emissivity / selective coatings to keep PV below ~100–150 C, radiator sizing for a central converter or in-space compute (waste heat rejection area per TW at various radiator temperatures, mass at given radiator areal density), mirror temperatures for a concentrator design, thermal limits on concentration ratio. Also compute the swarm's waste-heat signature (Dyson-sphere IR, cite Wright et al. G-HAT / infrared searches). Provide a plot calcs/out/03_temperature_vs_radius.png.

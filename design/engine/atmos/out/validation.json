@@ -1,0 +1,31 @@
+{
+  "hydrostatic": {
+    "seconds": 100000.0,
+    "max_relative_density_change": 8.407882663731551e-05,
+    "max_speed_m_s": 2.1457234481146085e-07
+  },
+  "parker_48": {
+    "seconds": 80000.0,
+    "rms_relative_speed_error": 0.02632370447365766,
+    "max_T_rel": 5.73310621228605e-07,
+    "sonic_radius_analytic_R": 3.2097531747364347,
+    "sonic_radius_sim_R": 3.2925565918142645
+  },
+  "parker_96": {
+    "seconds": 80000.0,
+    "rms_relative_speed_error": 0.012846667573438227,
+    "max_T_rel": 3.2494532980678184e-07,
+    "sonic_radius_analytic_R": 3.2097531747364347,
+    "sonic_radius_sim_R": 3.250310576550545
+  },
+  "diffusion_24": {
+    "seconds": 10.49167431559575,
+    "max_error_K": 0.020848848904035933,
+    "relative_amplitude_error": 0.00571620766095217
+  },
+  "diffusion_48": {
+    "seconds": 10.49167431559575,
+    "max_error_K": 0.005247742327942895,
+    "relative_amplitude_error": 0.0014295450266781121
+  }
+}

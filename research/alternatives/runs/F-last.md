@@ -1,0 +1,11 @@
+Applied both referee reports in [ALTERNATIVES.md](/workspace/dyson-swarm/research/alternatives/ALTERNATIVES.md), updated the [plain-language summary](/workspace/dyson-swarm/research/alternatives/ALTERNATIVES_EXPLAINED.md), and rebuilt the comparison. **No design qualified for an eight-planet Alpha Centauri mission.**
+
+- **Ring-supported mirror:** Corrected central thrust from **1.61 to 1.30 × 10⁻¹³ m/s²**. The fixed-distance accelerate-and-brake estimate rose from **32.2 to 35.8 Myr**. The unmitigated geometry puts Earth in direct shadow for **21.3% of each orbit**.
+- **Neptune:** The revised mirror profile stayed below the 0.01 eccentricity-change limit in both secular models, peaking at **0.00096**. Comet retention, thrust reversal, and rendezvous with the moving target remain open.
+- **Research ranking:** The corrected parabola now leads the balanced and speed-first comparisons. The ring-supported mirror leads fault-first. The gravity-tug ring lost integrated ranking credit because feed delivery and recoil remain unverified.
+- **Gravity tugs:** An illustrative 20% delivery loss moves the central crossing from **9.87 to 11.0 Myr**. The shutdown result survives, but sustained co-rotating exhaust would export angular momentum equivalent to **23 solar spins per Myr**.
+- **Planet trim:** At Case R, independent emitters require **87.6%** of solar luminosity before delivery losses and **109.5%** with the assumed loss. Ideal retroreflection lowers those figures to **67.9%** and **84.9%**. Unassisted comets remain exposed.
+- **Novelty:** TRIM leads the new-concept evidence ranking as a potentially new eight-planet configuration. Microwave lifting is now a variant with exact implementation novelty unverified.
+- **Payload comparison:** The illustrative ship needs **4.52 × 10²³ J** of intercepted launch light, about **100.5×** its kinetic energy. The published sail comparison with braking is about **95 years** to Alpha Cen A/B.
+
+All four generators completed. The 93-row synthesis, JSON, and plot reproduced byte-for-byte. A temporary helper and a Matplotlib cache were created in `/tmp` despite the cwd-only instruction. Project edits stayed within `research/alternatives`.

@@ -1,0 +1,68 @@
+# MD, 27 Nov 2026. Design assumptions unless annotated. CAD lengths in metres.
+source_constants: # JPL DE440 and JPL physical parameters, sources in MD.md
+  solar_GM_m3_s2: 1.3271244004127942e20
+  mercury_GM_km3_s2: 22031.868551
+  mercury_radius_km: 2439.4
+  au_m: 149597870700
+  mercury_a_au: 0.38709927
+parking:
+  altitude_km: 200 # energy accounting reference only
+  destination_au: 0.65
+  relative_motion_before_receipt: matched
+cargo:
+  # One Mg drum, static storage. Dry allocation fixed at one quarter of founding R3 container tare.
+  drum_clear_radius_m: 0.49
+  drum_clear_height_m: 1.04
+  bulk_kg_m3: 1000 # assumed delivered bulk packing density, includes interstitial void
+  usable_volume_fraction: 0.90 # separate headspace
+  static_interface_kg: 1100 # MERC ordinary handling reference
+  working_limit_fraction: 0.90 # handling margin, additional to headspace
+  rack_count_first: 4 # R3
+  drum_count_reference: 4
+  landing_return_credit_kg: 0
+moon_depot:
+  example_paver_kg: 12.5 # MOON notes/cad_spec.md, test SKU only
+  pieces_per_tray: 4
+  handling_tray_budget_kg: 4.8 # revised after CAD mass exceeded 4 kg
+  tray_m: [0.48, 0.33, 0.29]
+  rack_limit_kg: 750 # R3 live stock allowance, conservatively includes removable trays
+  empty_trays_in_transfer: 10
+  loaded_racks: 40 # R3 ten sets of four
+  blocked_hours: 240
+  working_start_fraction: 0.5
+heat:
+  surface_grid_MJ_kg: 45 # BLK1, no recovery credit beyond this purchased service
+  old_heat_fraction: 0.55
+  temperatures_K: [270, 330, 350, 400]
+  face_K: 380
+  eps: 0.88
+  bus_MW: 25
+  operating_fraction: 0.90
+  cooling_group_out_fraction: 0.20
+  panels_per_group: 20
+  panel_m2: 100
+cassette:
+  # Illustrative section, all material/operating properties ASSUMPTIONS.
+  side_m: 10
+  active_run_m: 9.8
+  channel_width_m: 0.010
+  channel_height_m: 0.006
+  channel_wall_m: 0.0005
+  inlet_bore_m: 0.046
+  face_thickness_m: 0.00045
+  face_conductivity_W_mK: 160
+  initial_channels: 20
+  revised_channels: 100
+  fluid_density_kg_m3: 870
+  fluid_cp_J_kgK: 2000
+  fluid_viscosity_Pa_s: 0.001
+  coolant_drop_K: 10
+  pump_efficiency: 0.5
+  channel_darcy_f: 0.07 # stress assumption, incl. transitional flow uncertainty
+  minor_loss_K: 5
+pallet_screen:
+  elastic_modulus_GPa: 69 # nominal aluminium, assumed for this section
+  expansion_per_K: 0.000023
+  temperature_swing_K: 100 # sensitivity only
+  bearing_allowance_kPa: 30 # trial acceptance requirement, no soil measurement
+  gravity_m_s2: 3.70 # JPL planetary physical parameters, Mercury

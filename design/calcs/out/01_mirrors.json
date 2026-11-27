@@ -1,0 +1,496 @@
+{
+  "statite": {
+    "source": "sim/out/statite_cap_v3.json",
+    "deployment_status": "BLOCKING OPEN: static support assumes the dry ceiling includes film, structure, vanes and controls. Hardware mass, ballast transfer, force transients and unloading after loss of recycled light are UNVERIFIED.",
+    "status": "v3 neutral-vane comparison. All-up supported mass includes foil, hardware and ballast. Static radial balance by ring; lateral IR remains untrimmed.",
+    "radius": {
+      "value": 0.688,
+      "unit": "astronomical_unit"
+    },
+    "temperature_limit": {
+      "value": 400.0,
+      "unit": "kelvin"
+    },
+    "peak_temperature": {
+      "value": 357.6679694367906,
+      "unit": "kelvin"
+    },
+    "recycling_gain": 1.3148017771478913,
+    "return_probability": 0.553335921917198,
+    "rim": {
+      "value": 75.0,
+      "unit": "degree"
+    },
+    "axial_hole_half_angle_deg": 0,
+    "engine_hole_trade": {
+      "half_angle_deg": 5,
+      "removed_area_fraction": 0.005134106432592844,
+      "thrust": {
+        "value": 3.8236139867194566e+17,
+        "unit": "newton"
+      },
+      "closed_cap_thrust": {
+        "value": 3.865261437611793e+17,
+        "unit": "newton"
+      },
+      "thrust_loss": {
+        "value": 4164745089233664.0,
+        "unit": "newton"
+      },
+      "thrust_loss_fraction": 0.010774808267062294,
+      "status": "Local-reradiation and film-IR annular trace. Plume clearance UNVERIFIED."
+    },
+    "solar_angular_allowance": {
+      "value": 0.38728804632128455,
+      "unit": "degree"
+    },
+    "polar_clearance": {
+      "value": 7.512711953678716,
+      "unit": "degree"
+    },
+    "captured_sky_fraction": 0.37059047744873963,
+    "fill": 0.8264462809917354,
+    "active_sky_fraction": 0.30627312185846245,
+    "shell_area": {
+      "value": 4.933235184042941e+22,
+      "unit": "meter ** 2"
+    },
+    "area": {
+      "value": 4.0770538711098686e+22,
+      "unit": "meter ** 2"
+    },
+    "mass": {
+      "value": 7.886025538101513e+19,
+      "unit": "kilogram"
+    },
+    "ring_cos_colatitude_edges_rim_to_pole": [
+      0.25881904510252074,
+      0.27039999752279387,
+      0.281980949943067,
+      0.2935619023633401,
+      0.30514285478361325,
+      0.31672380720388627,
+      0.3283047596241594,
+      0.3398857120444325,
+      0.35146666446470565,
+      0.3630476168849788,
+      0.3746285693052519,
+      0.38620952172552503,
+      0.39779047414579805,
+      0.4093714265660712,
+      0.4209523789863443,
+      0.4325333314066174,
+      0.44411428382689055,
+      0.4556952362471637,
+      0.4672761886674368,
+      0.47885714108770994,
+      0.49043809350798306,
+      0.5020190459282561,
+      0.5135999983485292,
+      0.5251809507688023,
+      0.5367619031890755,
+      0.5483428556093486,
+      0.5599238080296217,
+      0.5715047604498948,
+      0.5830857128701679,
+      0.5946666652904411,
+      0.6062476177107141,
+      0.6178285701309872,
+      0.6294095225512604,
+      0.6409904749715335,
+      0.6525714273918066,
+      0.6641523798120796,
+      0.6757333322323529,
+      0.6873142846526259,
+      0.698895237072899,
+      0.7104761894931721,
+      0.7220571419134453,
+      0.7336380943337184,
+      0.7452190467539915,
+      0.7567999991742647,
+      0.7683809515945377,
+      0.7799619040148109,
+      0.7915428564350839,
+      0.8031238088553571,
+      0.8147047612756302,
+      0.8262857136959033,
+      0.8378666661161764,
+      0.8494476185364495,
+      0.8610285709567227,
+      0.8726095233769957,
+      0.8841904757972688,
+      0.895771428217542,
+      0.9073523806378151,
+      0.9189333330580882,
+      0.9305142854783613,
+      0.9420952378986345,
+      0.9536761903189075,
+      0.9652571427391806,
+      0.9768380951594537,
+      0.9884190475797269,
+      1.0
+    ],
+    "ring_loading_g_m2_rim_to_pole": [
+      1.8318005313268724,
+      1.8349075581375198,
+      1.8380144525289293,
+      1.8411762315457152,
+      1.8442924115971495,
+      1.8473421864950619,
+      1.850513623276743,
+      1.8537362504080084,
+      1.8568046042066453,
+      1.860075130389381,
+      1.8631836528635148,
+      1.86634082069091,
+      1.8695394189306809,
+      1.8727000110418144,
+      1.8759127953204986,
+      1.8791582283585277,
+      1.8823062937043038,
+      1.8855831680814477,
+      1.8887505350700045,
+      1.8920021662102862,
+      1.8952088468682953,
+      1.8985084221562178,
+      1.9017264267531855,
+      1.9050012831627465,
+      1.9082587869439076,
+      1.9114949185269754,
+      1.9147907598846816,
+      1.9181178592757804,
+      1.9214378612123895,
+      1.924719259843662,
+      1.9280789356383177,
+      1.9313098467923828,
+      1.9346552822748173,
+      1.937903703451657,
+      1.9413406902454269,
+      1.944712526059138,
+      1.948041666509495,
+      1.9513814125660025,
+      1.9548010973681773,
+      1.9581771222794988,
+      1.9615571491121697,
+      1.964981974741638,
+      1.968330644605318,
+      1.9717533662517666,
+      1.9751397808332756,
+      1.9785476626123046,
+      1.9819633298493793,
+      1.9853943773415075,
+      1.988930695113236,
+      1.9923477561571632,
+      1.9957733775108444,
+      1.9992019134654178,
+      2.002761079346512,
+      2.0061929493054267,
+      2.009686385288371,
+      2.0131275917183102,
+      2.0166969289828374,
+      2.0201323563899765,
+      2.02367797189783,
+      2.027230798795239,
+      2.0307375598840527,
+      2.034372856238586,
+      2.0379709639759636,
+      2.0414339707661426
+    ],
+    "areal_density": {
+      "value": 1.9342460971590631,
+      "unit": "gram / meter ** 2"
+    },
+    "areal_density_range": [
+      {
+        "value": 1.8318005313268724,
+        "unit": "gram / meter ** 2"
+      },
+      {
+        "value": 2.0414339707661426,
+        "unit": "gram / meter ** 2"
+      }
+    ],
+    "element_count": 40770538711098688,
+    "segment_area": {
+      "value": 1000000.0,
+      "unit": "meter ** 2"
+    },
+    "segment_mass": {
+      "value": 1934.2460971590633,
+      "unit": "kilogram"
+    },
+    "segment_mass_range": [
+      {
+        "value": 1831.8005313268723,
+        "unit": "kilogram"
+      },
+      {
+        "value": 2041.4339707661427,
+        "unit": "kilogram"
+      }
+    ],
+    "slot_gap": {
+      "value": 100.0,
+      "unit": "meter"
+    },
+    "vane_area": {
+      "value": 100000.0,
+      "unit": "meter ** 2"
+    },
+    "vane_max_tilt": {
+      "value": 5.0,
+      "unit": "degree"
+    },
+    "trim_equivalent_area_plus_minus": {
+      "value": 20000.0,
+      "unit": "meter ** 2"
+    },
+    "thrust": {
+      "value": 3.865261437611793e+17,
+      "unit": "newton"
+    },
+    "full_fill_local_thrust": {
+      "value": 4.0062e+17,
+      "unit": "newton"
+    },
+    "full_fill_uniform_thrust": {
+      "value": 4.5795e+17,
+      "unit": "newton"
+    },
+    "alpha_rim": {
+      "value": 35.102711953678714,
+      "unit": "degree"
+    },
+    "alpha_thrust": {
+      "value": 1.1200693102486222e+17,
+      "unit": "newton"
+    }
+  },
+  "rim_trade": {
+    "30": {
+      "covered_sky_fraction": 0.06698729810778065,
+      "full_fill_uniform_earth_gain": 1.0342824635943009,
+      "slotted_uniform_earth_gain": 1.0281650368230595,
+      "slotted_local_thrust": {
+        "value": 6.9867801776321816e+16,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 7.241538301979474e+16,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 8.277825533901203e+16,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "35": {
+      "covered_sky_fraction": 0.0904239778555041,
+      "full_fill_uniform_earth_gain": 1.046838581004263,
+      "slotted_uniform_earth_gain": 1.0383974379238734,
+      "slotted_local_thrust": {
+        "value": 9.431227619406048e+16,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 9.775117336489795e+16,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 1.1173967810507467e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "40": {
+      "covered_sky_fraction": 0.116977778440511,
+      "full_fill_uniform_earth_gain": 1.06143820006185,
+      "slotted_uniform_earth_gain": 1.0502396749338252,
+      "slotted_local_thrust": {
+        "value": 1.2200790996475214e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 1.2645666969497275e+17,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 1.4455302253210717e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "45": {
+      "covered_sky_fraction": 0.1464466094067262,
+      "full_fill_uniform_earth_gain": 1.0781247689549314,
+      "slotted_uniform_earth_gain": 1.0637021965973574,
+      "slotted_local_thrust": {
+        "value": 1.5274392259232093e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 1.5831340585009462e+17,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 1.809685592557806e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "50": {
+      "covered_sky_fraction": 0.17860619515673032,
+      "full_fill_uniform_earth_gain": 1.096944108177685,
+      "slotted_uniform_earth_gain": 1.078793397919382,
+      "slotted_local_thrust": {
+        "value": 1.862863944617592e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 1.930789328325e+17,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 2.2070914405332576e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "55": {
+      "covered_sky_fraction": 0.21321178182447692,
+      "full_fill_uniform_earth_gain": 1.1179427241423223,
+      "slotted_uniform_earth_gain": 1.0955181271381784,
+      "slotted_local_thrust": {
+        "value": 2.223800471086423e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 2.3048866398985354e+17,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 2.6347232707841203e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "60": {
+      "covered_sky_fraction": 0.24999999999999994,
+      "full_fill_uniform_earth_gain": 1.1411656752884907,
+      "slotted_uniform_earth_gain": 1.1138759072123467,
+      "slotted_local_thrust": {
+        "value": 2.6075018604238413e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 2.7025788867943456e+17,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 3.0893265468710266e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "65": {
+      "covered_sky_fraction": 0.28869086912965025,
+      "full_fill_uniform_earth_gain": 1.1666539022044409,
+      "slotted_uniform_earth_gain": 1.1338588441911923,
+      "slotted_local_thrust": {
+        "value": 3.0110479133717555e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 3.1208393908804096e+17,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 3.567441463365992e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "70": {
+      "covered_sky_fraction": 0.32898992833716556,
+      "full_fill_uniform_earth_gain": 1.19444092529299,
+      "slotted_uniform_earth_gain": 1.155449199339111,
+      "slotted_local_thrust": {
+        "value": 3.4313674007994624e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 3.5564849371680346e+17,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 4.065429277060809e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": null
+    },
+    "75": {
+      "covered_sky_fraction": 0.37059047744873963,
+      "full_fill_uniform_earth_gain": 1.2245488097066028,
+      "slotted_uniform_earth_gain": 1.178616610557643,
+      "slotted_local_thrust": {
+        "value": 3.865261437611793e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_thrust": {
+        "value": 4.0062e+17,
+        "unit": "newton"
+      },
+      "full_fill_uniform_thrust": {
+        "value": 4.5795e+17,
+        "unit": "newton"
+      },
+      "full_fill_local_earth_gain": 1.632
+    }
+  },
+  "rim_trade_status": "ASSUMPTION: normalized Eq. 34 angular scaling. Full-fill thrusts and local gain refer to the earlier 0.559 AU trace.",
+  "earth_sunshade": {
+    "source": "https://doi.org/10.1073/pnas.0608163103",
+    "status": "Equatorial bolometric balance. The shade attenuates the photospheric disk. Extended cap IR bypasses the shade. Area extrapolation, spectral and climate equivalence UNVERIFIED.",
+    "earth_gain_uniform": 1.178616610557643,
+    "earth_gain_local_design": 1.19445480767543,
+    "blocking_fraction": 0.1896760062780808,
+    "penumbra_and_transmission_factor": 2.0476660262042765,
+    "earth_cap_ir_over_bare": {
+      "inner": 0.02274332488977745,
+      "outer": 0.009361285034321277
+    },
+    "unshaded_bolometric_ratio": 1.2265594175995287,
+    "net_flux_ratio": 1.0,
+    "max_residual_fraction": 0.001,
+    "allowed_blocking_fraction": [
+      0.18883880423948218,
+      0.19051320831667962
+    ],
+    "area": {
+      "value": 49526512750387.77,
+      "unit": "meter ** 2"
+    },
+    "mass": {
+      "value": 208011353551.62866,
+      "unit": "kilogram"
+    },
+    "areal_density": {
+      "value": 4.2,
+      "unit": "gram / meter ** 2"
+    },
+    "flyer_area": {
+      "value": 0.2827433388230814,
+      "unit": "meter ** 2"
+    },
+    "flyer_mass": {
+      "value": 0.0011875220230569419,
+      "unit": "kilogram"
+    },
+    "idealized_flyer_count": 175164207073956,
+    "earth_distance": {
+      "value": 1850000000.0,
+      "unit": "meter"
+    }
+  }
+}

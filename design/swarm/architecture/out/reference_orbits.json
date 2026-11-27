@@ -1,0 +1,105 @@
+{
+  "trajectories": [
+    {
+      "epoch_J2000_plus_yr": 0,
+      "r_AU": 0.905,
+      "beta": 0.00022324681584046617,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 75752.17009270635,
+      "ideal_planet_dv_m_s_yr": [
+        3.0143620878183426,
+        10.830727898522621,
+        1.834622708589889
+      ],
+      "untrimmed_SRP_m_s2": 1.6023446541596065e-06,
+      "seconds_to_consume_half_4m_nominal_gap_from_rest": 1579.9815943794208,
+      "one_percent_SRP_residual_m_s_per_yr": 0.5056615165810721,
+      "planet_plus_1pct_SRP_peak_m_s_yr": 11.336389415103692
+    },
+    {
+      "epoch_J2000_plus_yr": 0,
+      "r_AU": 1.2000000000000002,
+      "beta": 0.00022324681584046617,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 15760.286391984197,
+      "ideal_planet_dv_m_s_yr": [
+        2.4345926418518578,
+        3.225289495680745,
+        2.423304795960502
+      ],
+      "untrimmed_SRP_m_s2": 9.113613405368548e-07,
+      "seconds_to_consume_half_4m_nominal_gap_from_rest": 2095.003219066636,
+      "one_percent_SRP_residual_m_s_per_yr": 0.2876037664012585,
+      "planet_plus_1pct_SRP_peak_m_s_yr": 3.5128932620820033
+    },
+    {
+      "epoch_J2000_plus_yr": 7,
+      "r_AU": 0.905,
+      "beta": 0.00022324681584046617,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 70146.6440705457,
+      "ideal_planet_dv_m_s_yr": [
+        4.453298243518023,
+        11.459163472397256,
+        3.936019309403627
+      ],
+      "untrimmed_SRP_m_s2": 1.6023446541596065e-06,
+      "seconds_to_consume_half_4m_nominal_gap_from_rest": 1579.9815943794208,
+      "one_percent_SRP_residual_m_s_per_yr": 0.5056615165810721,
+      "planet_plus_1pct_SRP_peak_m_s_yr": 11.964824988978329
+    },
+    {
+      "epoch_J2000_plus_yr": 7,
+      "r_AU": 1.2000000000000002,
+      "beta": 0.00022324681584046617,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 13889.813782803101,
+      "ideal_planet_dv_m_s_yr": [
+        2.8231129822533587,
+        1.600675593512715,
+        3.299396349990205
+      ],
+      "untrimmed_SRP_m_s2": 9.113613405368548e-07,
+      "seconds_to_consume_half_4m_nominal_gap_from_rest": 2095.003219066636,
+      "one_percent_SRP_residual_m_s_per_yr": 0.2876037664012585,
+      "planet_plus_1pct_SRP_peak_m_s_yr": 3.5870001163914633
+    },
+    {
+      "epoch_J2000_plus_yr": 19,
+      "r_AU": 0.905,
+      "beta": 0.00022324681584046617,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 79434.71388663539,
+      "ideal_planet_dv_m_s_yr": [
+        2.755799890512304,
+        11.573898829185046,
+        2.318843000569059
+      ],
+      "untrimmed_SRP_m_s2": 1.6023446541596065e-06,
+      "seconds_to_consume_half_4m_nominal_gap_from_rest": 1579.9815943794208,
+      "one_percent_SRP_residual_m_s_per_yr": 0.5056615165810721,
+      "planet_plus_1pct_SRP_peak_m_s_yr": 12.079560345766119
+    },
+    {
+      "epoch_J2000_plus_yr": 19,
+      "r_AU": 1.2000000000000002,
+      "beta": 0.00022324681584046617,
+      "years": 3.0006844626967832,
+      "free_radial_error_km": 13922.722630324024,
+      "ideal_planet_dv_m_s_yr": [
+        2.470455897683399,
+        2.3602989673106545,
+        3.289231554508155
+      ],
+      "untrimmed_SRP_m_s2": 9.113613405368548e-07,
+      "seconds_to_consume_half_4m_nominal_gap_from_rest": 2095.003219066636,
+      "one_percent_SRP_residual_m_s_per_yr": 0.2876037664012585,
+      "planet_plus_1pct_SRP_peak_m_s_yr": 3.5768353209094137
+    }
+  ],
+  "owner_20yr_available_dv_m_s": 229.48835233191474,
+  "equivalent_annual_dv_m_s": 11.474417616595737,
+  "definition": "Three epochs, three years each, eight perturbers and massless SRP-biased circular test particles at 8 degrees. Fixed ideal track upper-control comparison, no self-gravity or individual collision validation. One percent SRP residual is an assumption; full shadow tests time from rest.",
+  "source": "JPL J2000 mean elements and GM via inherited sim/nbody.py.",
+  "revision": "r3"
+}

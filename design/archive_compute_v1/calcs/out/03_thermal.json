@@ -1,0 +1,908 @@
+{
+  "inputs": {
+    "pv_reference_efficiency": 0.2,
+    "pv_reference_temperature": {
+      "value": 301.15,
+      "unit": "kelvin"
+    },
+    "pv_absorptance": 0.91,
+    "pv_face_emissivities": [
+      0.85,
+      0.85
+    ],
+    "pv_relative_temperature_derating": {
+      "value": 0.0023106540084388187,
+      "unit": "1 / kelvin"
+    },
+    "film_alpha_front_epsilon_back_epsilon": {
+      "absorbing_film": [
+        0.9,
+        0.85,
+        0.85
+      ],
+      "mirror_high_emittance_back": [
+        0.08,
+        0.04,
+        0.85
+      ],
+      "mirror_low_emittance_back": [
+        0.08,
+        0.04,
+        0.04
+      ]
+    },
+    "radiator_emissivity": 0.9,
+    "radiator_areal_density": {
+      "value": 5.0,
+      "unit": "kilogram / meter ** 2"
+    },
+    "converter_efficiency": 0.4,
+    "observer_distance": {
+      "value": 10.0,
+      "unit": "parsec"
+    }
+  },
+  "sites": {
+    "0.39_AU": {
+      "solar_flux": {
+        "value": 8949.154933652699,
+        "unit": "watt / meter ** 2"
+      },
+      "pv": {
+        "temperature": {
+          "value": 524.1562018045826,
+          "unit": "kelvin"
+        },
+        "temperature_C": {
+          "value": 251.0062018045826,
+          "unit": "degree_Celsius"
+        },
+        "efficiency": {
+          "value": 9.694196517870502,
+          "unit": "percent"
+        },
+        "loss_percentage_points": {
+          "value": 10.3058034821295,
+          "unit": "percent"
+        },
+        "relative_loss": {
+          "value": 51.52901741064749,
+          "unit": "percent"
+        },
+        "electric_output_per_area": {
+          "value": 867.548665956996,
+          "unit": "watt / meter ** 2"
+        },
+        "waste_heat_per_area": {
+          "value": 7276.18232366696,
+          "unit": "watt / meter ** 2"
+        }
+      },
+      "pv_temperature_limits": {
+        "100_C": {
+          "efficiency_at_limit": {
+            "value": 16.672658227848103,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 6.050414212465979,
+          "max_solar_absorptance_at_nominal_emissivity": 0.3755659717409735,
+          "max_solar_absorptance_with_two_black_faces": 0.41241998164611926,
+          "max_incident_concentration_same_area": 0.2809724987914716,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.7357541156232257,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 2.4168967847033214
+        },
+        "125_C": {
+          "efficiency_at_limit": {
+            "value": 15.517331223628695,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 4.740571015028451,
+          "max_solar_absorptance_at_nominal_emissivity": 0.42585913576478673,
+          "max_solar_absorptance_with_two_black_faces": 0.4736272222698161,
+          "max_incident_concentration_same_area": 0.35860658866003664,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.6512616043386719,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 1.6892061194602501
+        },
+        "150_C": {
+          "efficiency_at_limit": {
+            "value": 14.362004219409283,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 3.7725677524671037,
+          "max_solar_absorptance_at_nominal_emissivity": 0.48896730001816624,
+          "max_solar_absorptance_with_two_black_faces": 0.5499109337518263,
+          "max_incident_concentration_same_area": 0.45062146303092104,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.5809766397805795,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 1.1514265291483912
+        }
+      },
+      "film_temperatures": {
+        "absorbing_film": {
+          "value": 537.6392537231578,
+          "unit": "kelvin"
+        },
+        "mirror_high_emittance_back": {
+          "value": 345.1179655814282,
+          "unit": "kelvin"
+        },
+        "mirror_low_emittance_back": {
+          "value": 630.2931286974751,
+          "unit": "kelvin"
+        }
+      }
+    },
+    "0.55_AU": {
+      "solar_flux": {
+        "value": 4499.723852590334,
+        "unit": "watt / meter ** 2"
+      },
+      "pv": {
+        "temperature": {
+          "value": 435.7250449010906,
+          "unit": "kelvin"
+        },
+        "temperature_C": {
+          "value": 162.57504490109062,
+          "unit": "degree_Celsius"
+        },
+        "efficiency": {
+          "value": 13.78087266126922,
+          "unit": "percent"
+        },
+        "loss_percentage_points": {
+          "value": 6.2191273387307815,
+          "unit": "percent"
+        },
+        "relative_loss": {
+          "value": 31.095636693653905,
+          "unit": "percent"
+        },
+        "electric_output_per_area": {
+          "value": 620.1012142342314,
+          "unit": "watt / meter ** 2"
+        },
+        "waste_heat_per_area": {
+          "value": 3474.6474916229727,
+          "unit": "watt / meter ** 2"
+        }
+      },
+      "pv_temperature_limits": {
+        "100_C": {
+          "efficiency_at_limit": {
+            "value": 16.672658227848103,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 3.0422082701357875,
+          "max_solar_absorptance_at_nominal_emissivity": 0.5820711931424123,
+          "max_solar_absorptance_with_two_black_faces": 0.6553673009419296,
+          "max_incident_concentration_same_area": 0.5588046080500995,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.7357541156232256,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 0.7456712611865487
+        },
+        "125_C": {
+          "efficiency_at_limit": {
+            "value": 15.517331223628695,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 2.383606120283728,
+          "max_solar_absorptance_at_nominal_emissivity": 0.6935195424622642,
+          "max_solar_absorptance_with_two_black_faces": 0.7885218183844955,
+          "max_incident_concentration_same_area": 0.7132050826407693,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.6512616043386719,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 0.37978117793540456
+        },
+        "150_C": {
+          "efficiency_at_limit": {
+            "value": 14.362004219409283,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 1.8968844798355262,
+          "max_solar_absorptance_at_nominal_emissivity": 0.8304546608119902,
+          "max_solar_absorptance_with_two_black_faces": 0.9516607699798544,
+          "max_incident_concentration_same_area": 0.8962063942593923,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.5809766397805795,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 0.10938026657529236
+        }
+      },
+      "film_temperatures": {
+        "absorbing_film": {
+          "value": 452.7327672261936,
+          "unit": "kelvin"
+        },
+        "mirror_high_emittance_back": {
+          "value": 290.61533452988687,
+          "unit": "kelvin"
+        },
+        "mirror_low_emittance_back": {
+          "value": 530.7543121949917,
+          "unit": "kelvin"
+        }
+      }
+    },
+    "1_AU": {
+      "solar_flux": {
+        "value": 1361.1664654085762,
+        "unit": "watt / meter ** 2"
+      },
+      "pv": {
+        "temperature": {
+          "value": 317.2557413401075,
+          "unit": "kelvin"
+        },
+        "temperature_C": {
+          "value": 44.1057413401075,
+          "unit": "degree_Celsius"
+        },
+        "efficiency": {
+          "value": 19.255704084272036,
+          "unit": "percent"
+        },
+        "loss_percentage_points": {
+          "value": 0.7442959157279633,
+          "unit": "percent"
+        },
+        "relative_loss": {
+          "value": 3.721479578639819,
+          "unit": "percent"
+        },
+        "electric_output_per_area": {
+          "value": 262.10218667342053,
+          "unit": "watt / meter ** 2"
+        },
+        "waste_heat_per_area": {
+          "value": 976.5592968483838,
+          "unit": "watt / meter ** 2"
+        }
+      },
+      "pv_temperature_limits": {
+        "100_C": {
+          "efficiency_at_limit": {
+            "value": 16.672658227848103,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 0.9202680017160758,
+          "max_solar_absorptance_at_nominal_emissivity": 1.5397666181923033,
+          "max_solar_absorptance_with_two_black_faces": 1.782067801000625,
+          "max_incident_concentration_same_area": 1.8472879604961965,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.7357541156232256,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 0.0
+        },
+        "125_C": {
+          "efficiency_at_limit": {
+            "value": 15.517331223628695,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 0.7210408513858279,
+          "max_solar_absorptance_at_nominal_emissivity": 1.934830271661005,
+          "max_solar_absorptance_with_two_black_faces": 2.24888738214772,
+          "max_incident_concentration_same_area": 2.3577027525314684,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.6512616043386719,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 0.0
+        },
+        "150_C": {
+          "efficiency_at_limit": {
+            "value": 14.362004219409283,
+            "unit": "percent"
+          },
+          "required_emissivity_sum": 0.5738075551502467,
+          "max_solar_absorptance_at_nominal_emissivity": 2.4141477070466455,
+          "max_solar_absorptance_with_two_black_faces": 2.8148290596676846,
+          "max_incident_concentration_same_area": 2.9626657661467513,
+          "minimum_unconcentrated_orbit_radius": {
+            "value": 0.5809766397805795,
+            "unit": "astronomical_unit"
+          },
+          "additional_shaded_two_face_radiator_footprint_per_pv_area": 0.0
+        }
+      },
+      "film_temperatures": {
+        "absorbing_film": {
+          "value": 335.755606336153,
+          "unit": "kelvin"
+        },
+        "mirror_high_emittance_back": {
+          "value": 215.5261004267347,
+          "unit": "kelvin"
+        },
+        "mirror_low_emittance_back": {
+          "value": 393.6179327119997,
+          "unit": "kelvin"
+        }
+      }
+    }
+  },
+  "radiators_per_TW": {
+    "300_K": {
+      "two_faces": {
+        "temperature": {
+          "value": 300.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 826.7405902902,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 1209.5692551504976,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 2419.138510300995,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 6047846275.752488,
+          "unit": "kilogram"
+        }
+      },
+      "one_face": {
+        "temperature": {
+          "value": 300.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 413.3702951451,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 2419.138510300995,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 2419.138510300995,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 12095692551.504976,
+          "unit": "kilogram"
+        }
+      }
+    },
+    "350_K": {
+      "two_faces": {
+        "temperature": {
+          "value": 350.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 1531.6390102521375,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 652.8953580487484,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 1305.790716097497,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 3264476790.243742,
+          "unit": "kilogram"
+        }
+      },
+      "one_face": {
+        "temperature": {
+          "value": 350.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 765.8195051260687,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 1305.790716097497,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 1305.790716097497,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 6528953580.487484,
+          "unit": "kilogram"
+        }
+      }
+    },
+    "400_K": {
+      "two_faces": {
+        "temperature": {
+          "value": 400.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 2612.9085322752,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 382.7152721374622,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 765.4305442749244,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 1913576360.687311,
+          "unit": "kilogram"
+        }
+      },
+      "one_face": {
+        "temperature": {
+          "value": 400.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 1306.4542661376,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 765.4305442749244,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 765.4305442749244,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 3827152721.374622,
+          "unit": "kilogram"
+        }
+      }
+    },
+    "500_K": {
+      "two_faces": {
+        "temperature": {
+          "value": 500.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 6379.171221375,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 156.7601754675045,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 313.520350935009,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 783800877.3375225,
+          "unit": "kilogram"
+        }
+      },
+      "one_face": {
+        "temperature": {
+          "value": 500.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 3189.5856106875,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 313.520350935009,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 313.520350935009,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 1567601754.675045,
+          "unit": "kilogram"
+        }
+      }
+    },
+    "600_K": {
+      "two_faces": {
+        "temperature": {
+          "value": 600.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 13227.8494446432,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 75.5980784469061,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 151.1961568938122,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 377990392.2345305,
+          "unit": "kilogram"
+        }
+      },
+      "one_face": {
+        "temperature": {
+          "value": 600.0,
+          "unit": "kelvin"
+        },
+        "waste_power": {
+          "value": 1.0,
+          "unit": "terawatt"
+        },
+        "net_flux_per_footprint": {
+          "value": 6613.9247223216,
+          "unit": "watt / meter ** 2"
+        },
+        "footprint": {
+          "value": 151.1961568938122,
+          "unit": "kilometer ** 2"
+        },
+        "emitting_area": {
+          "value": 151.1961568938122,
+          "unit": "kilometer ** 2"
+        },
+        "mass": {
+          "value": 755980784.469061,
+          "unit": "kilogram"
+        }
+      }
+    }
+  },
+  "phase1": {
+    "collector": {
+      "temperature": {
+        "value": 280.35874558150914,
+        "unit": "kelvin"
+      },
+      "luminosity": {
+        "value": 6335005959646.68,
+        "unit": "watt"
+      },
+      "luminosity_fraction_solar": 1.654912737629749e-14,
+      "lambda_peak_B_lambda": {
+        "value": 10.335942790636787,
+        "unit": "micrometer"
+      },
+      "bolometric_flux": {
+        "value": 5.294635574365393e-24,
+        "unit": "watt / meter ** 2"
+      },
+      "flux_density_12_um": {
+        "value": 1.5376371480521372e-11,
+        "unit": "jansky"
+      },
+      "flux_density_22_um": {
+        "value": 1.903758243282253e-11,
+        "unit": "jansky"
+      }
+    },
+    "onboard_compute_and_distribution": {
+      "temperature": {
+        "value": 330.0,
+        "unit": "kelvin"
+      },
+      "luminosity": {
+        "value": 1035879332333.6458,
+        "unit": "watt"
+      },
+      "luminosity_fraction_solar": 2.7060588618956263e-15,
+      "lambda_peak_B_lambda": {
+        "value": 8.781127136924765,
+        "unit": "micrometer"
+      },
+      "bolometric_flux": {
+        "value": 8.657613897540015e-25,
+        "unit": "watt / meter ** 2"
+      },
+      "flux_density_12_um": {
+        "value": 2.5244391663437932e-12,
+        "unit": "jansky"
+      },
+      "flux_density_22_um": {
+        "value": 2.4123698022846034e-12,
+        "unit": "jansky"
+      }
+    },
+    "collector_hardware_temperatures": {
+      "phase1": {
+        "value": 280.35874558150914,
+        "unit": "kelvin"
+      },
+      "phase2": {
+        "value": 384.1576731720629,
+        "unit": "kelvin"
+      },
+      "phase3": {
+        "value": 384.1576731720629,
+        "unit": "kelvin"
+      }
+    },
+    "total_with_onboard_compute": {
+      "value": 7.370885291980325,
+      "unit": "terawatt"
+    },
+    "compute_radiator": {
+      "temperature": {
+        "value": 330.0,
+        "unit": "kelvin"
+      },
+      "waste_power": {
+        "value": 1.0309465736082475,
+        "unit": "terawatt"
+      },
+      "net_flux_per_footprint": {
+        "value": 1210.4308982438818,
+        "unit": "watt / meter ** 2"
+      },
+      "footprint": {
+        "value": 851.7186525095865,
+        "unit": "kilometer ** 2"
+      },
+      "emitting_area": {
+        "value": 1703.437305019173,
+        "unit": "kilometer ** 2"
+      },
+      "mass": {
+        "value": 4258593262.5479326,
+        "unit": "kilogram"
+      }
+    },
+    "installed_compute_radiator": {
+      "temperature": {
+        "value": 330.0,
+        "unit": "kelvin"
+      },
+      "waste_power": {
+        "value": 1.294849165417057,
+        "unit": "terawatt"
+      },
+      "net_flux_per_footprint": {
+        "value": 1210.4308982438818,
+        "unit": "watt / meter ** 2"
+      },
+      "footprint": {
+        "value": 1069.742326716586,
+        "unit": "kilometer ** 2"
+      },
+      "emitting_area": {
+        "value": 2139.484653433172,
+        "unit": "kilometer ** 2"
+      },
+      "mass": {
+        "value": 5348711633.58293,
+        "unit": "kilogram"
+      }
+    },
+    "heat_transport": {
+      "compute_hot_side_temperature": {
+        "value": 350.0,
+        "unit": "kelvin"
+      },
+      "aggregate_coolant_flow": {
+        "value": 29596552.35238988,
+        "unit": "kilogram / second"
+      },
+      "pump_power_from_bus_reserve": {
+        "value": 4.932758725398314,
+        "unit": "gigawatt"
+      },
+      "hardware_mass": {
+        "value": 647424582.7085285,
+        "unit": "kilogram"
+      },
+      "design_heat_load_including_pumps": {
+        "value": 1035879332333.6458,
+        "unit": "watt"
+      }
+    },
+    "converter_radiator_at_500_K": {
+      "temperature": {
+        "value": 500.0,
+        "unit": "kelvin"
+      },
+      "waste_power": {
+        "value": 1.5464198604123711,
+        "unit": "terawatt"
+      },
+      "net_flux_per_footprint": {
+        "value": 6379.171221375,
+        "unit": "watt / meter ** 2"
+      },
+      "footprint": {
+        "value": 242.4170486646771,
+        "unit": "kilometer ** 2"
+      },
+      "emitting_area": {
+        "value": 484.8340973293542,
+        "unit": "kilometer ** 2"
+      },
+      "mass": {
+        "value": 1212085243.3233855,
+        "unit": "kilogram"
+      }
+    }
+  },
+  "high_coverage_scenarios": {
+    "phase2": {
+      "assumed_thermalized_fraction": 0.01,
+      "350_K_signature": {
+        "temperature": {
+          "value": 350.0,
+          "unit": "kelvin"
+        },
+        "luminosity": {
+          "value": 3.828e+24,
+          "unit": "watt"
+        },
+        "luminosity_fraction_solar": 0.01,
+        "lambda_peak_B_lambda": {
+          "value": 8.279348443386208,
+          "unit": "micrometer"
+        },
+        "bolometric_flux": {
+          "value": 3.1993442638846575e-12,
+          "unit": "watt / meter ** 2"
+        },
+        "flux_density_12_um": {
+          "value": 9.130751870705199,
+          "unit": "jansky"
+        },
+        "flux_density_22_um": {
+          "value": 8.044092269373998,
+          "unit": "jansky"
+        }
+      },
+      "black_shell_signature_at_baseline_radius": {
+        "temperature": {
+          "value": 167.83925044922557,
+          "unit": "kelvin"
+        },
+        "luminosity": {
+          "value": 3.828e+24,
+          "unit": "watt"
+        },
+        "luminosity_fraction_solar": 0.01,
+        "lambda_peak_B_lambda": {
+          "value": 17.26516263287175,
+          "unit": "micrometer"
+        },
+        "bolometric_flux": {
+          "value": 3.1993442638846575e-12,
+          "unit": "watt / meter ** 2"
+        },
+        "flux_density_12_um": {
+          "value": 4.059701145998362,
+          "unit": "jansky"
+        },
+        "flux_density_22_um": {
+          "value": 17.279757963410198,
+          "unit": "jansky"
+        }
+      },
+      "350_K_required_emitting_area": {
+        "value": 4998566861221218.0,
+        "unit": "kilometer ** 2"
+      }
+    },
+    "phase3": {
+      "assumed_thermalized_fraction": 0.9900000000000001,
+      "350_K_signature": {
+        "temperature": {
+          "value": 350.0,
+          "unit": "kelvin"
+        },
+        "luminosity": {
+          "value": 3.78972e+26,
+          "unit": "watt"
+        },
+        "luminosity_fraction_solar": 0.9900000000000001,
+        "lambda_peak_B_lambda": {
+          "value": 8.279348443386208,
+          "unit": "micrometer"
+        },
+        "bolometric_flux": {
+          "value": 3.167350821245811e-10,
+          "unit": "watt / meter ** 2"
+        },
+        "flux_density_12_um": {
+          "value": 903.9444351998145,
+          "unit": "jansky"
+        },
+        "flux_density_22_um": {
+          "value": 796.3651346680257,
+          "unit": "jansky"
+        }
+      },
+      "black_shell_signature_at_baseline_radius": {
+        "temperature": {
+          "value": 529.4224213661411,
+          "unit": "kelvin"
+        },
+        "luminosity": {
+          "value": 3.78972e+26,
+          "unit": "watt"
+        },
+        "luminosity_fraction_solar": 0.9900000000000001,
+        "lambda_peak_B_lambda": {
+          "value": 5.4734590720726475,
+          "unit": "micrometer"
+        },
+        "bolometric_flux": {
+          "value": 3.167350821245811e-10,
+          "unit": "watt / meter ** 2"
+        },
+        "flux_density_12_um": {
+          "value": 595.20697660198,
+          "unit": "jansky"
+        },
+        "flux_density_22_um": {
+          "value": 341.65344848387576,
+          "unit": "jansky"
+        }
+      },
+      "350_K_required_emitting_area": {
+        "value": 4.948581192609006e+17,
+        "unit": "kilometer ** 2"
+      }
+    }
+  }
+}

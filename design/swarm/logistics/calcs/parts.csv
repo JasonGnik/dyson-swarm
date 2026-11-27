@@ -1,0 +1,38 @@
+stage,part,count,each_kg,envelope_m,material_and_function
+ascent,Load frame and rack,1,410,4.0 dia x 3.5,Al-Li truss and Ti latches supports detachable 10 t rack
+ascent,Hydrogen tank,1,470,3.1 dia x 5.2,Al-Li vacuum-jacketed capsule MLI and vent mast
+ascent,Oxygen tank,1,245,2.55 dia x 3.1,Al-Li insulated capsule
+ascent,Hydrolox engine and gimbal,3,130,0.85 dia x 1.3,Ni alloy chamber Cu liner actuators
+ascent,Manifolds coolers valves pressurant,1,220,1.2 x 1.0 x 1.0,Steel lines He COPV vacuum jacket and cryocouplers
+ascent,Flight power and nav box,1,140,0.85 x 0.6 x 0.55,Al chassis Li-ion IMU lidar computer UHF
+ascent,Leg and base hardpoints,4,85,1.7 x 0.4 x 0.3,Ti flexure Al tube unloaded at liftoff
+ascent,Docking and disposal kit,1,180,1.4 dia x 0.45,Al guide ring valves small thrusters cabling
+bus,Central spine and load rings,1,2100,4.8 dia x 6.2,Al-Li isogrid CFRP struts Ti docking fittings
+bus,Photovoltaic wing,12,290,4 x 30 x 0.03 deployed,III-V cells on polyimide with quartz cover and Al traces
+bus,Wing mast reel and drive,12,95,0.8 dia x 4.2 stowed,CFRP boom Ti root bearing and two axis motor
+bus,Gridded ion head and gimbal,48,32,0.55 dia x 0.8,Mo grids ceramic insulators Ti gimbal
+bus,Isolated power processor,48,31,0.6 x 0.45 x 0.3,SiC switches Al cold plate harness
+bus,Xenon tank,14,110,1.45 dia sphere OD,Ti liner CFRP overwrap isolation valve
+bus,Gas distribution and filters,4,65,0.8 x 0.45 x 0.4,SS regulators redundant feed strings
+bus,Shadowed radiator panel,10,104,4 x 8 x 0.045,Al honeycomb heat pipes optical solar reflectors one face
+bus,Cold plate and pumped loop,2,230,1.0 x 0.8 x 0.7,Al cold plates stainless tubes separate pumped loops
+bus,Electrical distribution and harness,2,225,1.1 x 0.8 x 0.5,Al/Cu trunk SiC breakers
+bus,Energy storage,4,150,0.8 x 0.6 x 0.45,Li-ion 20 kWh module with Al case
+bus,Sunshield quadrants,4,130,4 x 4 x 0.12,Titanium foil ceramic fabric and Al foil standoffs
+bus,Pointing and safing,4,95,0.6 x 0.55 x 0.5,Steel momentum wheel star tracker IMU and small gas jets
+bus,Guidance and clock,2,48,0.6 x 0.4 x 0.35,Rad-tolerant Si compute and memory on Al card cage
+bus,Deep space terminal,2,110,2 dia x 0.8 deployed,CFRP dish X/Ka feed amplifier and ranging transponder
+bus,Berthing robot and interface,2,170,3 reach x 0.45 stowed cross section,Al arm Ti soft-capture latch and load cell
+bus,Debris blankets and brackets,1,550,4.9 dia x 6.3 distributed,Nextel multilayer shield cabling brackets and spares
+lander,Primary deck and cargo rails,1,1050,5.6 dia x 1.1,Al-Li beams Ti locks robotic roll-off
+lander,Fuel tank,4,145,2.65 dia sphere OD,Ti bladder tank MMH standoff blanket
+lander,Oxidizer tank,4,150,2.65 dia sphere OD,Ti diaphragm tank MON-3 standoff blanket
+lander,Throttle engine including valve pack,6,120,0.8 dia x 1.4,Ni chamber and refractory nozzle 100 kN assumption
+lander,Helium bottles and manifolds,4,80,0.6 dia x 1.5,CFRP Ti-lined bottle regulators stainless tubing
+lander,Landing struts footpads,6,105,3.2 x 0.9 x 0.5,Al crush cartridge Ti foot joint deployed spread 9 m
+lander,Surface power pack,2,180,1.2 x 0.7 x 0.55,Li-ion 24 kWh module charge from bus before release
+lander,Short arc solar wings,2,100,2 x 6 x 0.03,III-V coverglass foldout Al hinge and drive
+lander,Navigation and communications,2,90,0.7 x 0.5 x 0.45,Si computers Ka relay radar lidar and IMU
+lander,Attitude jets feed and flight wiring,1,220,4.5 dia x 0.25 distributed,Ti brackets Cu wire valve clusters
+lander,Shield and thermal control,1,450,5.9 dia x 0.25 stowed,Nextel Ti sunshield Al radiator straps thermostats
+lander,Discharge winch and ramp,1,300,4 x 1.6 x 0.35 folded,Al telescoping rails brushless motor and bridles

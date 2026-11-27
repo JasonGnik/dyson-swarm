@@ -1,0 +1,35 @@
+{
+  "seed_transporter": {
+    "reopened_valid_solids": 505,
+    "step_subgroups": 22,
+    "authoritative_line_counts_matched": 29
+  },
+  "tank_to_frame_clearance_m": {
+    "Xe_to_nominal_spine_envelope": 0.15,
+    "lander_to_vertical_post_inner_face": 0.127
+  },
+  "radiator_centre_plane_outboard_of_wing_edge_m": 1.0,
+  "lunar_ascent": {
+    "reopened_valid_solids": 37,
+    "step_subgroups": 3,
+    "authoritative_line_counts_matched": 8
+  },
+  "plate_sha256": {
+    "logistics_seed_transporter_hero.png": "e963c812e35f78cfafcdbb2ebf4a682cb316fc713e2c1fd003c12bdfa9a720f2",
+    "logistics_seed_transporter_exploded.png": "b87bc73b1efb5414955e0139831c90b8a0bba1d2cb85236ebaad07cbef13af1a",
+    "logistics_seed_transporter_cutaway.png": "0509309fcaa404b64346847781ff99d94d7641fe0e0f94383690214e5b153b6c",
+    "logistics_fleet_lineup.png": "db2a16a1d00aac99a7a064803fbd90d4c2658426a10e89aedc91e113b3621e74",
+    "logistics_trajectory_map.png": "d10babfa08674ad007cb45e25013411111ccddefe15147fc56f7b694d898520c",
+    "logistics_build_sequence.png": "43a31fb4e43351ec3779b6030b61e9f1ae3b0ea27fc355cc3c969d3e5735750b",
+    "logistics_propulsion_detail.png": "277501fba03c82a7fbfa2a4fe22b110b63e3ff42e6b91f17a13b6ec39c86bbeb",
+    "logistics_clearance_detail.png": "e88e6d04a9bc33edad4f38e838fdaf8d36cfc599fb4239840481eba03b2d780a"
+  },
+  "render_seconds": {
+    "hero": 35.07,
+    "exploded": 27.45,
+    "section": 75.94,
+    "fleet": 17.86,
+    "service": 16.72
+  },
+  "scope": "Static geometry, input provenance and LOG ledger checks. Deployment, thermal ray tracing and mission trajectory remain open."
+}

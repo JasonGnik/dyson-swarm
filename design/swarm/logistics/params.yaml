@@ -1,0 +1,91 @@
+# ASSUMPTIONS unless specifically sourced in notes/sources.md. t means 1,000 kg.
+earth:
+  upper_capacity_t: 1600
+  booster_capacity_t: 3650
+  ship_dry_t: 120
+  cargo_capacity_t: 75
+  tanker_gross_offload_t: 80
+  depot_delivery_fraction: 0.90
+  engine_isp_s: 365
+  cargo_surface_dv_kms: 6.30
+  freight_orbit_dv_kms: 4.05
+  crew_roundtrip_dv_kms: 9.20
+  crew_hardware_and_stores_t: 6
+  tanker_spacing_days: 6
+  pad_usable_fraction: 0.70
+  depot_life_campaigns: 8
+  cargo_surface_price_USD_per_t: 100000000
+  crew_system_historical_USD: 4100000000
+mission:
+  kit_t: 10
+  mercury_capture_kms: 1.35
+  mercury_descent_kms: 3.75
+  mercury_isp_s: 320
+  mercury_engines_kN: 100
+  lunar_ascent_kms: 2.95
+  lunar_ascent_isp_s: 445
+  lunar_ascent_engine_kN: 55
+  lunar_OF: 6
+  prop_handling_yield: 0.94
+  water_kWh_per_kg: 9
+  water_plant_power_kW: 200
+  water_plant_duty: 0.65
+  sep_dv_kms: 6.2
+  sep_isp_s: 4000
+  sep_eff: 0.65
+  sep_head_kW: 6.8
+  sep_heads_on: 40
+  sep_duty: 0.65
+  sep_time_allowance_yr: 10
+  hotel_kW: 12
+  array_area_m2: 1440
+  array_EOL_eff: 0.255
+  array_bus_delivery: 0.94
+  solar_alpha: 0.86
+  solar_eps_sum: 1.50
+  radiator_area_m2: 320
+  radiator_K: 355
+  radiator_eps: 0.87
+  radiator_view: 0.86
+  radiator_sink_K: 245
+  xenon_density_kg_m3: 1100
+  storable_density_kg_m3: [880, 1430]
+  storable_OF: 1.65
+  cargo_packaging_fraction: 0.06
+  hardware_growth_fraction: 0.18
+  support_t_per_year: 10
+ring:
+  driver_eff: 0.75
+  standalone_port_gross_t_yr: 120
+  packaging_fraction: 0.15
+  low_inclination_deg: 7
+  arrival_trim_kms: 0.25
+  duty: 0.65
+  import_floor_fraction_of_kit: 0.04
+schedule:
+  optimistic: [2026, 2030, 2035, 2043, 2056, 2075, 2085]
+  central: [2026, 2033, 2040, 2052, 2070, 2100, 2110]
+  pessimistic: [2026, 2040, 2055, 2075, 2105, 2160, 2175]
+  names: [Artemis and orbital refilling, Moon pilot, Moon factory and driver qualification, Mercury seed, Conditional growth and first ring, Engine support demonstration]
+  # Incremental dedicated hardware, excludes already-funded background flights.
+  lunar_extra_t: [15, 25, 100, 15, 5, 5]
+  crew_sorties: [0, 1, 2, 0, 0, 0]
+
+r2:
+  # Project assumptions; vehicle capacity and numerical source provenance in notes/sources.md.
+  leo_altitude_km: 750
+  leo_insertion_delta_v_m_s: 60
+  leo_drag_density_kg_m3: 1.0e-13
+  leo_projected_area_m2: 300
+  leo_mass_per_kg_embodied_MJ: 400
+  launch_ops_multiplier: 1.25
+  expected_loss_fraction: 0.05
+  reserve_cryogen_vent_fraction: 0.01
+  trapped_fraction: 0.002
+  central_mercury_departures: [2056, 2060, 2068, 2074]
+  lane_radius_AU: 0.65
+  first_orbit_demo_years: [2035, 2040, 2048]
+  first_inner_departure_years: [2045, 2054, 2068]
+  unconstrained_doubling_years: [3, 5, 10]
+  processing_input_MJ_kg_range: [100, 400, 1200]
+  zero_boiloff_power_per_hydro_pod_kW: 2.0

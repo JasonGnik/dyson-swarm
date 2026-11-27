@@ -1,0 +1,313 @@
+{
+  "revision": "MDRIVE-1",
+  "scope": "terminal service feasibility and cargo custody",
+  "peer_sha256": {
+    "moon/out/moon.json": "3b5527b4697bc0074e399ec7175d2161b01839791497f0adcfaf9ae8486ae8b7",
+    "moon/out/industrial.json": "12288211de64dd040bba47883fd7b479de07645ede0ee85e7e52a5876dcf238c",
+    "mercury/out/mercury.json": "eced3364f7cae3651f723ac9579b99cadc7f1329ef781e50f6b210efb04ff74b",
+    "collector/out/assembly_details.json": "6ffce72e7621084fdd71d4159f8993be7192f3df89d3b267f022de6b885170fd",
+    "collector/out/verification.json": "bbfb537b3b81128d5d86e9b2d30a7ef2c8d5561771cb4ea74e4e6c9b57a14a64",
+    "collector/out/element.json": "470996a4941db483be469ad4fb64a11c32ad30b32db0343310b863a5159c201f",
+    "collector/out/industrial_generator.json": "a41c036f237dcba26636087b46074aca16f78edf9a2783ae08f6506f0aada6f5",
+    "collector/out/industrial_localization.json": "8ff96f1ba5a85c33e50caecebcb881d4d93d8b144e33bdbaee5867ce2b76dfa9",
+    "logistics/out/logistics.json": "d2fb3e6d80a174b7e347a68b589490d75f0fbaa6a49e4fd393e3ca705789f57c",
+    "architecture/out/traffic.json": "25e7660b0cc2760420b4462622df4be2903152550a5467a6b564cf0538671086"
+  },
+  "moon": {
+    "site": "Connecting Ridge, 89.4399 S 222.8524 E, local 2035 Sun/Earth and LOLA terrain",
+    "destination": "proposed Earth\u2013Moon L2 vicinity materials depot",
+    "surface_tender_kg_yr": 500000.0,
+    "received_reference_kg_yr": 450000.0,
+    "qualified_receipts_kg_yr": 0,
+    "departure_MJ_per_kg_tendered": 5.528846153846154,
+    "departure_bus_MWh_yr": 767.8952991452992,
+    "cargo_kinetic_MWh_yr": 434.02777777777777,
+    "ancillary_kinetic_MWh_yr": 65.10416666666667,
+    "conversion_heat_MWh_yr": 268.76335470085473,
+    "fully_dissipative_ground_return_heat_MWh_yr": 333.86752136752136,
+    "calendar_bus_kW": 87.59928121666657,
+    "productive_bus_kW": 255.96509971509974,
+    "ground_heat_kW_productive_with_dissipative_return": 111.2891737891738,
+    "depot_power_MWh_yr": 31.02,
+    "warehouse_capacity_kg": 30000,
+    "warehouse_mass_kg": 35700.0,
+    "inspection_utilization": 0.5625,
+    "fill_time_active_h": 200.0,
+    "blocked_offtake_case": {
+      "starting_stock_kg": 0,
+      "stock_kg": 30000.0,
+      "held_upstream_receivable_kg": 6000.0,
+      "potential_receipts_kg": 36000.0,
+      "outage_productive_h": 240
+    },
+    "stress_received_kg_yr": 375000.0,
+    "PW_comparison": {
+      "flight_generator": {
+        "W_per_kg": 237.8676972216119,
+        "received_kg_per_year": 4204017660575.1543,
+        "multiples_of_phase3": 9342261.467944788,
+        "mean_departure_GW": 818.3753895301238
+      },
+      "localized_generator": {
+        "W_per_kg": 131.4580225327949,
+        "received_kg_per_year": 7606991043475.719,
+        "multiples_of_phase3": 16904424.541057155,
+        "mean_departure_GW": 1480.8154391779851
+      },
+      "localized_named_load": {
+        "W_per_kg": 34.379193164850655,
+        "received_kg_per_year": 29087360928016.242,
+        "multiples_of_phase3": 64638579.840036094,
+        "mean_departure_GW": 5662.293132853276
+      }
+    },
+    "depot_bom_per_campus_existing": [
+      {
+        "system": "Depot",
+        "article": "Stowage and restraint rack",
+        "per_campus": 4,
+        "size_m": "2.4 x 1.6 x 1.6, 750 kg working stock each",
+        "materials": "Al struts, fabric nests and latches",
+        "kg_each": 350.0,
+        "conditional_local_kg_each": 0.0,
+        "mass_kg_per_campus": 1400.0
+      },
+      {
+        "system": "Depot",
+        "article": "Berth-side handling arm",
+        "per_campus": 2,
+        "size_m": "2.4 reach, 0.6 dia base",
+        "materials": "Ti links, electric joints, compatible handling fixture",
+        "kg_each": 240.0,
+        "conditional_local_kg_each": 0.0,
+        "mass_kg_per_campus": 480.0
+      },
+      {
+        "system": "Depot",
+        "article": "Receiving assay and inventory drawer",
+        "per_campus": 1,
+        "size_m": "1.3 x 0.8 x 1.5",
+        "materials": "scale surrogate via calibrated inertial measurement, optical inspection and ID reader",
+        "kg_each": 190.0,
+        "conditional_local_kg_each": 0.0,
+        "mass_kg_per_campus": 190.0
+      },
+      {
+        "system": "Depot",
+        "article": "Ordinary carrier docking truss",
+        "per_campus": 1,
+        "size_m": "4 x 3 x 2.4",
+        "materials": "Al truss, compliant connector and low-speed fixtures",
+        "kg_each": 580.0,
+        "conditional_local_kg_each": 0.0,
+        "mass_kg_per_campus": 580.0
+      },
+      {
+        "system": "Depot",
+        "article": "Local PV and power regulation",
+        "per_campus": 1,
+        "size_m": "4 x 4 wing plus 1.2 x 0.8 x 1.2 cabinet",
+        "materials": "Si cells, Al truss, converters and 30 kWh buffer",
+        "kg_each": 440.0,
+        "conditional_local_kg_each": 0.0,
+        "mass_kg_per_campus": 440.0
+      },
+      {
+        "system": "Depot",
+        "article": "Coldplate and rejection panel",
+        "per_campus": 2,
+        "size_m": "2 x 3 x 0.08 active face",
+        "materials": "Al tubes, pumped coolant and optical coating",
+        "kg_each": 85.0,
+        "conditional_local_kg_each": 0.0,
+        "mass_kg_per_campus": 170.0
+      },
+      {
+        "system": "Depot",
+        "article": "Radio and service enclosure",
+        "per_campus": 1,
+        "size_m": "1.8 x 1.4 x 1.4",
+        "materials": "Al shielding, radios, interlocks and wiring",
+        "kg_each": 310.0,
+        "conditional_local_kg_each": 0.0,
+        "mass_kg_per_campus": 310.0
+      }
+    ]
+  },
+  "mercury": {
+    "annual_gross_kg": 17761005.954668507,
+    "bus_GWh_yr": 222.01257443335632,
+    "mean_MW": 25.3265542360662,
+    "productive_h_yr": 2906.60951,
+    "productive_bus_MW": 76.38197482996482,
+    "productive_bus_MW_after_time_loss": 84.86886092218312,
+    "max_kg_at_original_bus_and_short_hours": 15984905.359201657,
+    "sun_only_circular_coplanar_comparison_km_s": {
+      "inner_velocity_difference": 5.725325931899977,
+      "outer_velocity_difference": 5.024130796993181,
+      "sum": 10.74945672889316
+    },
+    "ground_heat_GWh_yr": 122.10691593834598,
+    "surface_budget_MJ_per_kg": 45,
+    "escape_kinetic_comparator_MJ_per_kg": 9.03125,
+    "ground_heat_allocation_MJ_per_kg": 24.750000000000004,
+    "unassigned_in_escape_comparison_MJ_per_kg": 11.218749999999996,
+    "nominal_radiator_m2": 54186.78637462739,
+    "stress_allocation_m2": 134000.0,
+    "thermal_cases": {
+      "peer_nominal": {
+        "effective_sink_K": 270,
+        "productive_h": 2906.60951,
+        "dedicated_groups": 28,
+        "groups_offline": 0,
+        "signed_heat_rejection_MW": 43.415839583070195,
+        "required_heat_MW": 42.010086156480654,
+        "thermal_only_tonnes_yr": 18355.32977698709,
+        "thermal_contract_fraction": 1.0,
+        "served_tonnes_with_original_bus_yr": 17761.005954668508
+      },
+      "nominal_groups_under_stress": {
+        "effective_sink_K": 330,
+        "productive_h": 2615.948559,
+        "dedicated_groups": 28,
+        "groups_offline": 6,
+        "signed_heat_rejection_MW": 19.74288555887716,
+        "required_heat_MW": 46.67787350720072,
+        "thermal_only_tonnes_yr": 7512.199713199507,
+        "thermal_contract_fraction": 0.42296026094315414,
+        "served_tonnes_with_original_bus_yr": 7512.199713199507
+      },
+      "selected_warm": {
+        "effective_sink_K": 330,
+        "productive_h": 2615.948559,
+        "dedicated_groups": 67,
+        "groups_offline": 14,
+        "signed_heat_rejection_MW": 47.56240611911316,
+        "required_heat_MW": 46.67787350720072,
+        "thermal_only_tonnes_yr": 18097.572036344263,
+        "thermal_contract_fraction": 1.0,
+        "served_tonnes_with_original_bus_yr": 15984.905359201657
+      },
+      "selected_hotter": {
+        "effective_sink_K": 350,
+        "productive_h": 2615.948559,
+        "dedicated_groups": 67,
+        "groups_offline": 14,
+        "signed_heat_rejection_MW": 30.91668795904089,
+        "required_heat_MW": 46.67787350720072,
+        "thermal_only_tonnes_yr": 11763.849500437187,
+        "thermal_contract_fraction": 0.6623413972419193,
+        "served_tonnes_with_original_bus_yr": 11763.849500437187
+      },
+      "all_groups_hotter": {
+        "effective_sink_K": 350,
+        "productive_h": 2615.948559,
+        "dedicated_groups": 100,
+        "groups_offline": 20,
+        "signed_heat_rejection_MW": 46.666698806099454,
+        "required_heat_MW": 46.67787350720072,
+        "thermal_only_tonnes_yr": 17756.753962924056,
+        "thermal_contract_fraction": 0.9997605996104442,
+        "served_tonnes_with_original_bus_yr": 15984.905359201657
+      },
+      "sink_above_face": {
+        "effective_sink_K": 400,
+        "productive_h": 2615.948559,
+        "dedicated_groups": 100,
+        "groups_offline": 20,
+        "signed_heat_rejection_MW": -37.91260602770454,
+        "required_heat_MW": 46.67787350720072,
+        "thermal_only_tonnes_yr": 0.0,
+        "thermal_contract_fraction": 0.0,
+        "served_tonnes_with_original_bus_yr": 0.0
+      }
+    },
+    "conditional_grant_of_groups": 67,
+    "registry_limit_groups": 100,
+    "annual_thermal_shortfall_t_at_350K": 5997.156454231321,
+    "gross_racks": {
+      "rack_count": 4,
+      "external_envelope_each_m": [
+        3.4,
+        1.7,
+        1.7
+      ],
+      "packaging_kg": 412.60432,
+      "gross_cargo_mass_kg": 2877.63490712002,
+      "shipping_mass_limit_kg_per_rack": 1100,
+      "interfaces": "proposed payload racks; accelerator/trajectory acceptance unknown"
+    },
+    "certified_payload_g_limit": null,
+    "collector_static_analysis_g": 30,
+    "collector_static_analysis_racks": 3,
+    "initial_consignment_gross_kg": 6459.2438516254915,
+    "SEP_propellant_kg": 2701.3990821786697,
+    "stage_dry_kg": 880.2098623268005,
+    "initial_SEP_GWh": 0.5402798164357339,
+    "service_capital_allowance_kg": 10000000,
+    "qualified_surface_to_lane_t": 0,
+    "support_bom_per_group_existing": [
+      {
+        "function": "Electrical and heat services",
+        "part": "solar rack",
+        "count_per_group": 20,
+        "each_kg": 400,
+        "material": "Si, glass, Al and packaged drives",
+        "dimensions": "10 x 10 x 0.15",
+        "local_fraction": 0.82
+      },
+      {
+        "function": "Electrical and heat services",
+        "part": "shielded cooling panel",
+        "count_per_group": 20,
+        "each_kg": 400,
+        "material": "Al channels, ceramic face, fluid and manifold",
+        "dimensions": "10 x 10 x 0.12",
+        "local_fraction": 0.9
+      },
+      {
+        "function": "Electrical and heat services",
+        "part": "pump and shade station",
+        "count_per_group": 4,
+        "each_kg": 1000,
+        "material": "Al baffle, ceramic feet, imported pumps",
+        "dimensions": "6 x 4 x 3; folding shade",
+        "local_fraction": 0.7
+      },
+      {
+        "function": "Electrical and heat services",
+        "part": "bus isolation and power equipment",
+        "count_per_group": 4,
+        "each_kg": 1000,
+        "material": "Al conductors, ceramic bushings, purchased switches",
+        "dimensions": "3 x 2 x 2",
+        "local_fraction": 0.63
+      }
+    ],
+    "architecture_lane_bands_AU": [
+      [
+        0.54,
+        0.56
+      ],
+      [
+        0.64,
+        0.66
+      ],
+      [
+        0.82,
+        0.94
+      ]
+    ]
+  },
+  "launcher_installed_mass_kg": null,
+  "launcher_peak_electrical_MW": null,
+  "launcher_local_mass_fraction": null,
+  "orbital_capture_hardware_kg": null,
+  "unresolved": [
+    "surface accelerator hardware and site",
+    "dynamic pack rating",
+    "flight transfer and receipt",
+    "instantaneous power, storage and recovery",
+    "qualified source fractions and life"
+  ]
+}

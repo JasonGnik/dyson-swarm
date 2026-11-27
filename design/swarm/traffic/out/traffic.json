@@ -1,0 +1,509 @@
+{
+  "qualified_dense_pairs": 0,
+  "ten_percent_deployment_admitted": false,
+  "slower_recovery_trade": {
+    "seed": 1127,
+    "trials": 512,
+    "outage_h": 72,
+    "dt_s": 120,
+    "recovery_days": 14,
+    "controller_hours": 18,
+    "untrimmed_accel_m_s2": 3.838663186410835e-06,
+    "sunlit_authority_m_s2": 1.3104379452541567e-05,
+    "analytic_radial_case_end_m": [
+      128840.46886196538,
+      -8660.458255069552,
+      0.0
+    ],
+    "analytic_error_m": 0.001850120211797465,
+    "max_excursion_by_RTN_m": [
+      170483.1287788028,
+      169417.73095601625,
+      164740.37667758524
+    ],
+    "max_end_error_m": 161.8175638461044,
+    "q95_recovery_dv_m_s": 4.235721946147756,
+    "max_recovery_dv_m_s": 4.823754145609205,
+    "fraction_leaving_half_200km_lane": 0.306640625,
+    "fraction_leaving_half_500km_lane": 0.0
+  },
+  "conditions": "analyses are conditional, no admitted operational population",
+  "population_cases": {
+    "counterfactual_0p65AU_5e19": {
+      "band_AU": [
+        0.64,
+        0.66
+      ],
+      "radial_pitch_m": 16,
+      "along_pitch_m": 49.09,
+      "count": 5e+19,
+      "max_one_plane_per_radius_slots": 2.327346410341636e+18,
+      "radial_planes": 186997338,
+      "slots_per_mid_ring": 12445879874,
+      "period_days": 191.41169184255546,
+      "volume_m3": 7.391898279635601e+31,
+      "number_density_m3": 6.764162344840175e-13,
+      "unshadowed_sum_fraction": 0.26302491423383517,
+      "bare_first_capture_mixed": 0.14923553368127054,
+      "in_belt_direct_occultation": 0.7177832718030264,
+      "mean_relative_speed_assumed_m_s": 7388.672691830688,
+      "fragment_625m2_per_day": 0.26988218064232217,
+      "mixed_intact_2500m2_per_body_day": 1.0795287225692887,
+      "mixed_intact_70m_envelope_per_body_day": 6.647221428159188,
+      "mixed_envelope_pair_events_per_day": 1.661805357039797e+20,
+      "mixed_1km_conjunctions_per_body_day": 1356.5758016651405,
+      "debris": [
+        {
+          "damaging_daughters": 10,
+          "max_overlap_days_for_R_lt_1": 0.3903944877244851,
+          "R_at_1day": 2.3653055948286306,
+          "R_at_30days": 9.9969538608,
+          "R_at_20years": 10.0
+        },
+        {
+          "damaging_daughters": 100,
+          "max_overlap_days_for_R_lt_1": 0.03723971634430086,
+          "R_at_1day": 23.653055948286305,
+          "R_at_30days": 99.969538608,
+          "R_at_20years": 100.0
+        },
+        {
+          "damaging_daughters": 1000,
+          "max_overlap_days_for_R_lt_1": 0.003707174483333183,
+          "R_at_1day": 236.53055948286305,
+          "R_at_30days": 999.6953860799999,
+          "R_at_20years": 1000.0
+        }
+      ]
+    },
+    "R3_band_1": {
+      "band_AU": [
+        0.87,
+        0.94
+      ],
+      "radial_pitch_m": 16,
+      "along_pitch_m": 49.09037657542597,
+      "count": 1.134125108411017e+19,
+      "max_one_plane_per_radius_slots": 1.134125108411017e+19,
+      "radial_planes": 654490684,
+      "slots_per_mid_ring": 17328361359,
+      "period_days": 314.4642616641261,
+      "volume_m3": 5.0173763326679314e+32,
+      "number_density_m3": 2.2603947426203112e-14,
+      "unshadowed_sum_fraction": 0.030789298823494723,
+      "bare_first_capture_mixed": 0.028618020433601784,
+      "in_belt_direct_occultation": 0.13764507575808382,
+      "mean_relative_speed_assumed_m_s": 6261.79458995573,
+      "fragment_625m2_per_day": 0.0076432288880722895,
+      "mixed_intact_2500m2_per_body_day": 0.030572915552289158,
+      "mixed_intact_70m_envelope_per_body_day": 0.18825338791986976,
+      "mixed_envelope_pair_events_per_day": 1.0675144699168177e+18,
+      "mixed_1km_conjunctions_per_body_day": 38.419058759157096,
+      "debris": [
+        {
+          "damaging_daughters": 10,
+          "max_overlap_days_for_R_lt_1": 13.784817542524157,
+          "R_at_1day": 0.07614093690404376,
+          "R_at_30days": 2.049075379634628,
+          "R_at_20years": 10.0
+        },
+        {
+          "damaging_daughters": 100,
+          "max_overlap_days_for_R_lt_1": 1.3149332567006577,
+          "R_at_1day": 0.7614093690404377,
+          "R_at_30days": 20.49075379634628,
+          "R_at_20years": 100.0
+        },
+        {
+          "damaging_daughters": 1000,
+          "max_overlap_days_for_R_lt_1": 0.13090021877336075,
+          "R_at_1day": 7.614093690404377,
+          "R_at_30days": 204.9075379634628,
+          "R_at_20years": 1000.0
+        }
+      ]
+    },
+    "R3_band_2": {
+      "band_AU": [
+        1.08,
+        1.32
+      ],
+      "radial_pitch_m": 16,
+      "along_pitch_m": 49.09037657542597,
+      "count": 5.155927880384738e+19,
+      "max_one_plane_per_radius_slots": 5.155927880384739e+19,
+      "radial_planes": 2243968060,
+      "slots_per_mid_ring": 22976832741,
+      "period_days": 480.1426620703489,
+      "volume_m3": 3.03308083653385e+33,
+      "number_density_m3": 1.6998979447830474e-14,
+      "unshadowed_sum_fraction": 0.07983946741013827,
+      "bare_first_capture_mixed": 0.0662974428124565,
+      "in_belt_direct_occultation": 0.318873087663782,
+      "mean_relative_speed_assumed_m_s": 5437.915861151291,
+      "fragment_625m2_per_day": 0.004991707077988077,
+      "mixed_intact_2500m2_per_body_day": 0.019966828311952307,
+      "mixed_intact_70m_envelope_per_body_day": 0.1229461766350234,
+      "mixed_envelope_pair_events_per_day": 3.169508099496119e+18,
+      "mixed_1km_conjunctions_per_body_day": 25.091056456127223,
+      "debris": [
+        {
+          "damaging_daughters": 10,
+          "max_overlap_days_for_R_lt_1": 21.107111056743378,
+          "R_at_1day": 0.049792692122119814,
+          "R_at_30days": 1.390778634121379,
+          "R_at_20years": 9.999999999999998
+        },
+        {
+          "damaging_daughters": 100,
+          "max_overlap_days_for_R_lt_1": 2.013406575441975,
+          "R_at_1day": 0.49792692122119814,
+          "R_at_30days": 13.90778634121379,
+          "R_at_20years": 99.99999999999999
+        },
+        {
+          "damaging_daughters": 1000,
+          "max_overlap_days_for_R_lt_1": 0.20043250093649093,
+          "R_at_1day": 4.979269212211981,
+          "R_at_30days": 139.0778634121379,
+          "R_at_20years": 999.9999999999999
+        }
+      ]
+    },
+    "sparse_full_grid_200000": {
+      "band_AU": [
+        0.64,
+        0.66
+      ],
+      "radial_pitch_m": 200000.0,
+      "along_pitch_m": 200000.0,
+      "count": 45699774113.46837,
+      "max_one_plane_per_radius_slots": 45699774113.46837,
+      "radial_planes": 14959,
+      "slots_per_mid_ring": 3054841,
+      "period_days": 191.41169184255546,
+      "volume_m3": 7.391898279635601e+31,
+      "number_density_m3": 6.18241382452049e-22,
+      "unshadowed_sum_fraction": 2.404035833340132e-10,
+      "bare_first_capture_mixed": 2.4040358319502657e-10,
+      "in_belt_direct_occultation": 1.156277370692672e-09,
+      "mean_relative_speed_assumed_m_s": 7388.672691830688,
+      "fragment_625m2_per_day": 2.466710938520877e-10,
+      "mixed_intact_2500m2_per_body_day": 9.866843754083508e-10,
+      "mixed_intact_70m_envelope_per_body_day": 6.07553035498163e-09,
+      "mixed_envelope_pair_events_per_day": 138.8251824210904,
+      "mixed_1km_conjunctions_per_body_day": 1.2399041540778836e-06,
+      "debris": [
+        {
+          "damaging_daughters": 10,
+          "max_overlap_days_for_R_lt_1": 427129559.49757135,
+          "R_at_1day": 2.466710938216644e-09,
+          "R_at_30days": 7.400132788181648e-08,
+          "R_at_20years": 1.8019307171103957e-05
+        },
+        {
+          "damaging_daughters": 100,
+          "max_overlap_days_for_R_lt_1": 40743873.538453445,
+          "R_at_1day": 2.4667109382166443e-08,
+          "R_at_30days": 7.400132788181649e-07,
+          "R_at_20years": 0.00018019307171103957
+        },
+        {
+          "damaging_daughters": 1000,
+          "max_overlap_days_for_R_lt_1": 4056009.635987049,
+          "R_at_1day": 2.4667109382166444e-07,
+          "R_at_30days": 7.400132788181649e-06,
+          "R_at_20years": 0.0018019307171103958
+        }
+      ]
+    },
+    "sparse_full_grid_500000": {
+      "band_AU": [
+        0.64,
+        0.66
+      ],
+      "radial_pitch_m": 500000.0,
+      "along_pitch_m": 500000.0,
+      "count": 7311963858.15494,
+      "max_one_plane_per_radius_slots": 7311963858.15494,
+      "radial_planes": 5983,
+      "slots_per_mid_ring": 1221936,
+      "period_days": 191.41169184255546,
+      "volume_m3": 7.391898279635601e+31,
+      "number_density_m3": 9.891862119232786e-23,
+      "unshadowed_sum_fraction": 3.846457333344211e-11,
+      "bare_first_capture_mixed": 3.8464573329884054e-11,
+      "in_belt_direct_occultation": 1.8500437940067244e-10,
+      "mean_relative_speed_assumed_m_s": 7388.672691830688,
+      "fragment_625m2_per_day": 3.946737501633405e-11,
+      "mixed_intact_2500m2_per_body_day": 1.578695000653362e-10,
+      "mixed_intact_70m_envelope_per_body_day": 9.72084856797061e-10,
+      "mixed_envelope_pair_events_per_day": 3.5539246699799154,
+      "mixed_1km_conjunctions_per_body_day": 1.9838466465246142e-07,
+      "debris": [
+        {
+          "damaging_daughters": 10,
+          "max_overlap_days_for_R_lt_1": 2669559746.85982,
+          "R_at_1day": 3.9467375015555214e-10,
+          "R_at_30days": 1.1840212497890683e-08,
+          "R_at_20years": 2.8830913293323416e-06
+        },
+        {
+          "damaging_daughters": 100,
+          "max_overlap_days_for_R_lt_1": 254649209.6153339,
+          "R_at_1day": 3.946737501555521e-09,
+          "R_at_30days": 1.1840212497890684e-07,
+          "R_at_20years": 2.8830913293323414e-05
+        },
+        {
+          "damaging_daughters": 1000,
+          "max_overlap_days_for_R_lt_1": 25350060.224919047,
+          "R_at_1day": 3.946737501555521e-08,
+          "R_at_30days": 1.1840212497890683e-06,
+          "R_at_20years": 0.0002883091329332342
+        }
+      ]
+    },
+    "exterior_optical_trade": {
+      "band_AU": [
+        1.08,
+        1.32
+      ],
+      "radial_pitch_m": 16,
+      "along_pitch_m": 36.16354049906681,
+      "count": 6.998939753986641e+19,
+      "max_one_plane_per_radius_slots": 6.998939753986642e+19,
+      "radial_planes": 2243968060,
+      "slots_per_mid_ring": 31190015032,
+      "period_days": 480.1426620703489,
+      "volume_m3": 3.03308083653385e+33,
+      "number_density_m3": 2.307534856863526e-14,
+      "unshadowed_sum_fraction": 0.10837847917148141,
+      "bare_first_capture_mixed": 0.08446100975714174,
+      "in_belt_direct_occultation": 0.40623501942069373,
+      "mean_relative_speed_assumed_m_s": 5437.915861151291,
+      "fragment_625m2_per_day": 0.006776017415080726,
+      "mixed_intact_2500m2_per_body_day": 0.027104069660322905,
+      "mixed_intact_70m_envelope_per_body_day": 0.16689389440942262,
+      "mixed_envelope_pair_events_per_day": 5.840401561398784e+18,
+      "mixed_1km_conjunctions_per_body_day": 34.05997845090258,
+      "debris": [
+        {
+          "damaging_daughters": 10,
+          "max_overlap_days_for_R_lt_1": 15.549032595951658,
+          "R_at_1day": 0.06753111974165238,
+          "R_at_30days": 1.8395071083390724,
+          "R_at_20years": 10.0
+        },
+        {
+          "damaging_daughters": 100,
+          "max_overlap_days_for_R_lt_1": 1.4832216681045391,
+          "R_at_1day": 0.6753111974165238,
+          "R_at_30days": 18.395071083390725,
+          "R_at_20years": 100.0
+        },
+        {
+          "damaging_daughters": 1000,
+          "max_overlap_days_for_R_lt_1": 0.14765315262573214,
+          "R_at_1day": 6.753111974165238,
+          "R_at_30days": 183.95071083390724,
+          "R_at_20years": 1000.0
+        }
+      ]
+    }
+  },
+  "node_trials": [
+    {
+      "radius_AU": 0.905,
+      "radial_m": 16,
+      "along_m": 49.09037657542597,
+      "seed": 1927,
+      "trials": 250000,
+      "relative_speed_m_s_mean": 6823.357193417102,
+      "median_nearest_center_m": 20.14957538556463,
+      "cases": [
+        {
+          "center_gate_m": 12,
+          "mean_encounters_per_node": 0.0,
+          "sampling_se_per_node": 0.0,
+          "per_vehicle_per_day_one_neighbor_ring": 0.0,
+          "any_fraction": 0.0
+        },
+        {
+          "center_gate_m": 70,
+          "mean_encounters_per_node": 2.795832,
+          "sampling_se_per_node": 0.0008061846631535482,
+          "per_vehicle_per_day_one_neighbor_ring": 0.017781556385483194,
+          "any_fraction": 1.0
+        },
+        {
+          "center_gate_m": 1000,
+          "mean_encounters_per_node": 41.034304,
+          "sampling_se_per_node": 0.0008785242980908382,
+          "per_vehicle_per_day_one_neighbor_ring": 0.26097912546786023,
+          "any_fraction": 1.0
+        }
+      ],
+      "radial_error_exceeds_nominal_clearance_probability": 7.70862895014001e-09
+    },
+    {
+      "radius_AU": 0.65,
+      "radial_m": 500000.0,
+      "along_m": 500000.0,
+      "seed": 1928,
+      "trials": 250000,
+      "relative_speed_m_s_mean": 8052.999392719845,
+      "median_nearest_center_m": 515134.5558079479,
+      "cases": [
+        {
+          "center_gate_m": 12,
+          "mean_encounters_per_node": 0.0,
+          "sampling_se_per_node": 0.0,
+          "per_vehicle_per_day_one_neighbor_ring": 0.0,
+          "any_fraction": 0.0
+        },
+        {
+          "center_gate_m": 70,
+          "mean_encounters_per_node": 0.0,
+          "sampling_se_per_node": 0.0,
+          "per_vehicle_per_day_one_neighbor_ring": 0.0,
+          "any_fraction": 0.0
+        },
+        {
+          "center_gate_m": 1000,
+          "mean_encounters_per_node": 0.0,
+          "sampling_se_per_node": 0.0,
+          "per_vehicle_per_day_one_neighbor_ring": 0.0,
+          "any_fraction": 0.0
+        }
+      ],
+      "radial_error_exceeds_nominal_clearance_probability": 0.0
+    }
+  ],
+  "faults": [
+    {
+      "seed": 1127,
+      "trials": 512,
+      "outage_h": 24,
+      "dt_s": 120,
+      "recovery_days": 10,
+      "controller_hours": 6,
+      "untrimmed_accel_m_s2": 3.838663186410835e-06,
+      "sunlit_authority_m_s2": 1.3104379452541567e-05,
+      "analytic_radial_case_end_m": [
+        14326.385840092242,
+        -320.90257830999514,
+        0.0
+      ],
+      "analytic_error_m": 0.0006187985441444289,
+      "max_excursion_by_RTN_m": [
+        18678.34165228837,
+        18672.741687516544,
+        18346.1409340652
+      ],
+      "max_end_error_m": 18.952854166174774,
+      "q95_recovery_dv_m_s": 1.4535784447814553,
+      "max_recovery_dv_m_s": 1.6569943542124068,
+      "fraction_leaving_half_200km_lane": 0.0,
+      "fraction_leaving_half_500km_lane": 0.0
+    },
+    {
+      "seed": 1127,
+      "trials": 512,
+      "outage_h": 72,
+      "dt_s": 120,
+      "recovery_days": 10,
+      "controller_hours": 6,
+      "untrimmed_accel_m_s2": 3.838663186410835e-06,
+      "sunlit_authority_m_s2": 1.3104379452541567e-05,
+      "analytic_radial_case_end_m": [
+        128840.46886196538,
+        -8660.458255069552,
+        0.0
+      ],
+      "analytic_error_m": 0.001850120211797465,
+      "max_excursion_by_RTN_m": [
+        169837.81531168084,
+        170022.05695977315,
+        164781.21519939022
+      ],
+      "max_end_error_m": 29.859642561117823,
+      "q95_recovery_dv_m_s": 7.939688766482923,
+      "max_recovery_dv_m_s": 9.158595816074529,
+      "fraction_leaving_half_200km_lane": 0.3046875,
+      "fraction_leaving_half_500km_lane": 0.0
+    },
+    {
+      "seed": 1127,
+      "trials": 512,
+      "outage_h": 168,
+      "dt_s": 120,
+      "recovery_days": 10,
+      "controller_hours": 6,
+      "untrimmed_accel_m_s2": 3.838663186410835e-06,
+      "sunlit_authority_m_s2": 1.3104379452541567e-05,
+      "analytic_radial_case_end_m": [
+        698828.8840943293,
+        -109771.7721633526,
+        0.0
+      ],
+      "analytic_error_m": 0.004244290307313434,
+      "max_excursion_by_RTN_m": [
+        939326.7468782809,
+        928292.2109683681,
+        886595.9696234899
+      ],
+      "max_end_error_m": 557089.6017669108,
+      "q95_recovery_dv_m_s": 11.32218384699734,
+      "max_recovery_dv_m_s": 11.32218384699734,
+      "fraction_leaving_half_200km_lane": 0.958984375,
+      "fraction_leaving_half_500km_lane": 0.732421875
+    }
+  ],
+  "equivalent_one_hour_full_shadow_impulse_m_s": 0.011182241868267592,
+  "target_counterfactual_min_unshadowed_pairs": 1.9011106031202824e+19,
+  "target_bare_in_band_pairs": 2.592136375044831e+19,
+  "counterfactual_max_radial_pitch_at_28m_along": 1.305707831813382,
+  "rare_independent_sigma_m": 0.2878529253372787,
+  "stationkeeping": [
+    {
+      "r_AU": 0.65,
+      "a_srp_m_s2": 3.106178296740998e-06,
+      "seconds_to_2m_from_rest": 1134.793410327761,
+      "trim_1pct_m_s_yr": 0.9802353221723372,
+      "trim_10pct_m_s_yr": 9.802353221723372,
+      "three_year_planet_ideal_means_m_s_yr": []
+    },
+    {
+      "r_AU": 0.905,
+      "a_srp_m_s2": 1.6023446541596065e-06,
+      "seconds_to_2m_from_rest": 1579.9815943794208,
+      "trim_1pct_m_s_yr": 0.5056615165810721,
+      "trim_10pct_m_s_yr": 5.056615165810721,
+      "three_year_planet_ideal_means_m_s_yr": [
+        5.2265708983102845,
+        6.616160341772968,
+        5.549513906755469
+      ]
+    },
+    {
+      "r_AU": 1.2,
+      "a_srp_m_s2": 9.113613405368553e-07,
+      "seconds_to_2m_from_rest": 2095.0032190666357,
+      "trim_1pct_m_s_yr": 0.2876037664012587,
+      "trim_10pct_m_s_yr": 2.876037664012587,
+      "three_year_planet_ideal_means_m_s_yr": [
+        2.6943956444977015,
+        2.5743949752520927,
+        2.7066621398340693
+      ]
+    }
+  ],
+  "total_available_local_m_s": 229.48835233191474,
+  "reserve_above_owner_plan_m_s": 4.829883735273313,
+  "max_areal_mass_statite_kg_m2": 0.001531298029979547,
+  "local_pair_actual_kg_per_projected_m2": 3.944048939392033,
+  "sparse_33p4M_unshadowed_primary_fraction": 1.7568677984952987e-13,
+  "full_grid_500km_min_capacity": 7198368671,
+  "control_limits": "dark EP disabled; 10 day recovery assumes continuous clear power and hot working pods"
+}

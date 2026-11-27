@@ -1,0 +1,12 @@
+{
+  "started": "2026-11-27T08:09:10.844699+00:00",
+  "checked": "2026-11-27T08:52:16.079941+00:00",
+  "marker_bytes": {
+    "MOON": 2572,
+    "MERC": 2676,
+    "ARCH": 2751,
+    "COL": 2091
+  },
+  "complete": true,
+  "timed_out": false
+}

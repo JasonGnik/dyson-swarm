@@ -1,0 +1,3 @@
+# Production and payback
+
+Inherited processing and Mercury escape allowances total 101.3 MJ/kg. This gives 2.50 × 10¹¹ J per average segment and 1.019 × 10²⁸ J for the graded cap. At the 50-year film-life requirement, replacing the bare cap takes 6.46 × 10¹⁸ W of electricity. The commissioning calculation separately includes inventory for 95% availability. The passive baseline harvests zero electricity and has no electrical payback. Diverting the assumed 1% share of reflected power gives 0.401 day payback in the energy-only sensitivity, using the re-traced 1.67742 gain. Such a diversion changes the thrust, thermal balance and recycling. Placement energy and shade production energy remain **UNVERIFIED**. [Energy ledger](../calcs/out/06_energy.json)

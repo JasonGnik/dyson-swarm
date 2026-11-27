@@ -1,0 +1,10 @@
+**FILM remains blocking.** No candidate has demonstrated the optical, mechanical, and recovery performance required for fifty years at 0.688 AU. Five years is a useful maintenance scenario, but flight and coupon evidence does not establish it as a general film lifetime.
+
+- The re-trace confirmed **7.886 × 10¹⁹ kg** of deployed material, **357.67 K** peak temperature, and **3.865 × 10¹⁷ N** thrust.
+- At **99.9% net recovery**, whole-panel replacement consumes **5.032, 2.517, 1.260, and 0.505 Mercury masses of ore** over ten million years for 5-, 10-, 20-, and 50-year lives. Exactly 99.8% misses the fifty-year budget.
+- **Material lost before collection is decisive.** Across the cap, losing just **0.0299 nm of aluminum per year** consumes the mining allowance after first stock, before retirement losses.
+- The redesign retains a 250 nm aluminum foil and renews its outer 50 nm plus protective coating every five years. Modeled processing falls from **1.225 × 10¹¹ to 9.11 × 10¹⁰ kg/s**, below the project’s tight capacity ceiling.
+- The redesign costs **0.877 Mercury** only if the foil lasts fifty years, the surface-service loop recovers **99.99%**, and roughly **3.69 × 10¹⁴ maintenance robots** achieve their assumed throughput.
+- **The first qualification test is net mass loss from heated, tensioned foil.** The redesign permits **0.0137 nm Al-equivalent/year** across all in-service losses. Normal-incidence alumina screens already give **0.0238** from polar protons alone and **0.0698** in the slow-wind case if ejecta escape.
+
+The offline model reproduced byte-identical output twice. All twelve inventory cases passed independent mass-balance checks. [Review report and primary sources](/workspace/dyson-swarm/design/review1127/FILM.md) · [Evaluation JSON](/workspace/dyson-swarm/design/engine/film_life/out/film_life.json) · [Reproducible model](/workspace/dyson-swarm/design/engine/film_life/model.py)

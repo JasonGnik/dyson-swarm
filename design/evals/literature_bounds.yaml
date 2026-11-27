@@ -1,0 +1,37 @@
+angel_blocking:
+  {at: params.sunshade.reference_blocking_fraction, unit: dimensionless, min: 0.018, max: 0.018, source: 'https://doi.org/10.1073/pnas.0608163103', basis: 'Angel baseline attenuation.'}
+angel_area:
+  {at: params.sunshade.reference_area_m2, unit: m^2, min: 4.65e12, max: 4.75e12, source: 'https://doi.org/10.1073/pnas.0608163103', basis: 'Baseline total screen area at reported precision.'}
+angel_distance:
+  {at: params.sunshade.reference_earth_distance_m, unit: m, min: 1.845e9, max: 1.855e9, source: 'https://doi.org/10.1073/pnas.0608163103', basis: 'Baseline distance from Earth at reported precision.'}
+angel_flyer:
+  {at: params.sunshade.areal_density_g_m2, unit: g/m^2, min: 4.15, max: 4.25, source: 'https://doi.org/10.1073/pnas.0608163103', basis: 'Complete flyer loading at reported precision.'}
+angel_flyer_diameter:
+  {at: params.sunshade.flyer_optical_diameter_m, unit: m, min: 0.6, max: 0.6, source: 'https://doi.org/10.1073/pnas.0608163103', basis: 'Specific optical screen example.'}
+badescu_cathcart:
+  source: https://www.dynamical-systems.org/zwicky/stellarengines.pdf
+  basis: Eq. 34 gives the ideal cap force proportional to one minus cosine of rim angle. The v3 rim trade borrows the shape and normalizes it to the local ray-traced thrust.
+earth_radius:
+  {at: params.sunshade.earth_mean_radius_m, unit: m, min: 6371008.3, max: 6371008.5, source: 'https://ssd.jpl.nasa.gov/planets/phys_par.html', basis: 'JPL mean Earth radius and reported uncertainty.'}
+alpha_cen_distance:
+  {at: params.statite.alpha_present_distance_pc, unit: parsec, min: 1.3312, max: 1.3326, source: 'https://arxiv.org/pdf/2104.10086', basis: 'Akeson et al. present-distance parallax estimate and reported uncertainty.'}
+jpl_pv:
+  {at: params.rf_lift.pv_areal_density_kg_m2, unit: kg/m^2, min: 2.24, max: 2.27, source: 'https://science.nasa.gov/wp-content/uploads/2023/09/Solar_Power_Tech_Report_FINAL.pdf', basis: 'Table 3-3 flexible roll-out array. Areal power divided by specific power gives the mass benchmark.'}
+parker:
+  {source: 'https://svs.gsfc.nasa.gov/vis/a010000/a013000/a013008/PDF_of_Parkers_1958_paper_on_solar_winds.pdf', basis: 'Transonic solar wind theory.'}
+cranmer_saar:
+  {source: 'https://arxiv.org/html/1108.4369', basis: 'Open corona mass loss and conductive losses.'}
+hahn_savin:
+  {source: 'https://arxiv.org/abs/1302.5403', basis: 'Measured Alfvén-wave dissipation in a polar coronal hole.'}
+fleishman:
+  {source: 'https://arxiv.org/html/2104.07655', basis: 'Free-free and gyroresonance radio transfer. The v3 engineered deposition efficiency remains a screening estimate.'}
+caplan_comparator:
+  {source: 'https://www.sciencedirect.com/science/article/pii/S0094576519312457', basis: 'Caplan §3.1 gives a characteristic thermal speed. The project assumes directed conversion and an all-stream normalization.', unverified: true}
+iau_luminosity:
+  {at: params.constants.L_sun_W, unit: W, min: 3.828e26, max: 3.828e26, source: 'https://arxiv.org/html/1605.09788', basis: 'IAU nominal solar luminosity, Table 1.'}
+iau_radius:
+  {at: params.constants.R_sun_m, unit: m, min: 6.957e8, max: 6.957e8, source: 'https://arxiv.org/html/1605.09788', basis: 'IAU nominal solar radius, Table 1.'}
+iau_gm:
+  {at: params.constants.GM_sun_m3_s2, unit: m^3/s^2, min: 1.3271244e20, max: 1.3271244e20, source: 'https://arxiv.org/html/1605.09788', basis: 'IAU nominal solar mass parameter, Table 1.'}
+mercury_escape:
+  {at: params.constants.mercury_escape_km_s, unit: km/s, min: 4.245, max: 4.255, source: 'https://ssd.jpl.nasa.gov/planets/phys_par.html', basis: 'JPL Mercury escape speed at reported precision.'}

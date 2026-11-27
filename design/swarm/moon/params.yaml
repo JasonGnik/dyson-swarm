@@ -1,0 +1,99 @@
+revision: r3
+# Project targets and engineering assumptions unless a primary record is identified in notes/design.md.
+seed_kg: 28000  # max landed cargo, includes growth allowance
+site: Connecting Ridge, 89.4399 S 222.8524 E, local 2035 Sun/Earth and LOLA terrain
+year_h: 8760
+power:
+  pv_wings: 20
+  wing_area_m2: 15
+  pv_efficiency: 0.25
+  delivered_fraction_in_sun: 0.80
+  battery_racks: 9
+  rack_kWh: 140
+  eol: 0.85
+  swing: 0.80
+  eta_charge: 0.94
+  eta_discharge: 0.95
+  critical_kW: 1.5
+  lit_hotel_kW: 2.4
+  recharge_kW: 32
+  customer_kW: 8
+  customer_contract_h_yr: 3000
+  cold_area_m2: 100
+  warm_area_m2: 40
+thermal:
+  cold_in_K: 320
+  cold_out_K: 312
+  warm_in_K: 394
+  warm_out_K: 374
+  heat_exchanger_approach_K: 3
+  panel_bond_drop_K: 3
+  sink_stress_K: 250
+  dusty_emissivity: 0.78
+  sky_view: 0.80
+  dusty_absorptance: 0.23
+  horizon_max_deg: 2.10
+  cap_gain: 1.4433
+  diffuse_leak_W_m2: 3
+production:
+  process_h_goal: 760
+  glass_feed_kg_h: 2.5
+  first_pass: 0.82
+  receiving_pass: 0.92
+  cells: 2
+  cell_A: 25
+  FE: 0.45
+  gap_m: 0.008
+  overlap_m2: 0.008
+  measured_range_sensitivity_S_m: [10, 15, 30, 60]
+  fixed_polarization_and_decomposition_V: 2.8
+  lead_drop_V: 0.15
+  rectifier_eff: 0.90
+  gas_capture: 0.88
+  test_consumables_kg_per_active_h: 0.026
+  fab_cycle_min: [10, 20, 30, 100, 20, 30, 25, 15]
+  fab_acceptance: 0.4
+  fab_fraction_of_hot_hours: 0.1
+  glass_hot_hold_kW: 2.5
+  mre_hot_hold_kW: 1.1
+  warmup_inputs: # [component, mass kg, cp kJ/(kg K), temperature rise K, latent kJ/kg, heater]
+    - [glass charge, 4, 1.0, 1500, 400, glass]
+    - [glass hot face, 32, 0.95, 1500, 0, glass]
+    - [die assembly, 15, 0.65, 650, 0, glass]
+    - [anneal chamber, 22, 0.8, 600, 0, glass]
+    - [two bath heels, 10.8, 1.0, 1620, 400, mre]
+    - [two refractory cups, 20, 0.95, 1600, 0, mre]
+    - [electrodes and shields, 8, 0.4, 1450, 0, mre]
+  heater_kW: {glass: 8.0, mre: 4.0}
+  ramp_net_efficiency: {glass: 0.7, mre: 0.65}
+  first_article_soak_h: 2
+  allowable_standby_gap_h: 6
+procurement:
+  horizon_years: [5, 10, 20]
+  embodied_MJ_kg: 150  # screening assumption, sweep 50..400
+  freight_MJ_kg_low: 63  # optimistic gravitational work-only sensitivity
+  freight_MJ_kg_screen: null  # populated from R2 LOG dedicated pilot launch count, energy per launch and payload
+  local_receipt_kg_yr: {service_apron_pavers: 900, hopper_liners: 240, kiln_plinths: 200, fixture_ballast: 40}
+  commissioning_robot_h: 1250
+  commissioning_kWh: 3800
+  contract_booking: no signed purchase or flight; all positive service and growth are conditional
+
+mature: # Phase A hypotheses; one independent campus, Phase 2 ×1 and Phase 3 ×10.
+  feed_kg_h: {MRE: 120, Carbon: 80, Alumina: 70, FFC: 50, Glass: 80}
+  oxide_fractions: {SiO2: 0.45, Al2O3: 0.27, FeO: 0.042, TiO2: 0.0055}
+  oxygen_capture: {MRE: 0.90, Carbon: 0.88}
+  mre_FE: 0.45
+  mre_conductivity_S_m: 15
+  silicon_acceptance_fraction: 0.65
+  fab_yield: 0.70
+  operating_hours_target: 3000
+  emergency_kW: 15
+  awake_kW: 38
+  charging_kW: 350
+  storage_racks: 78
+  freight_offer_kg_year: 50000
+  freight_receipt_fraction: 0.90
+  reference_escape_speed_m_s: 2500
+  protected_bus_efficiency: 0.80
+  industrial_field_factor: 0.85 # spatial extrapolation beyond measured R2 footprint
+  planned_design_life_year: 20

@@ -1,0 +1,483 @@
+{
+  "hero": {
+    "direction": [
+      0.56,
+      -1.32,
+      0.9
+    ],
+    "assets": [
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/seed_transporter.glb",
+        "groups": null,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "moves": {}
+      }
+    ],
+    "anchors": {
+      "wing": [
+        -18,
+        -12.0,
+        3.48
+      ],
+      "thermal": [
+        1,
+        -15.0,
+        -3.1
+      ],
+      "payload": [
+        1,
+        -2.68,
+        22.36
+      ],
+      "shield": [
+        1.6,
+        -1.8,
+        29.65
+      ],
+      "dish": [
+        3.65,
+        -2.5,
+        6.2
+      ],
+      "sun": [
+        0,
+        0,
+        30.16
+      ],
+      "thrust": [
+        0,
+        0,
+        -0.8
+      ]
+    }
+  },
+  "exploded": {
+    "direction": [
+      0.31,
+      -1.8,
+      0.61
+    ],
+    "assets": [
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/lunar_ascent.glb",
+        "groups": null,
+        "base": [
+          -21,
+          0,
+          0.1
+        ],
+        "moves": {
+          "ascentengine": [
+            0,
+            0,
+            -1.2
+          ],
+          "ascenttank": [
+            0,
+            0,
+            1.25
+          ]
+        }
+      },
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/seed_transporter.glb",
+        "groups": [
+          "spine",
+          "drives",
+          "ion",
+          "processors",
+          "xenon",
+          "utility",
+          "dish",
+          "blankets"
+        ],
+        "base": [
+          -7,
+          0,
+          0
+        ],
+        "moves": {
+          "ion": [
+            0,
+            0,
+            -2.1
+          ],
+          "processors": [
+            0,
+            0,
+            -1.35
+          ],
+          "xenon": [
+            0,
+            0,
+            2.1
+          ],
+          "dish": [
+            0,
+            0,
+            2.85
+          ],
+          "blankets": [
+            0,
+            0,
+            3
+          ]
+        }
+      },
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/seed_transporter.glb",
+        "groups": [
+          "deck",
+          "fuel",
+          "oxid",
+          "descent",
+          "helium",
+          "legs",
+          "landerav",
+          "landwings",
+          "hoist"
+        ],
+        "base": [
+          7,
+          0,
+          -6.699999999999999
+        ],
+        "moves": {
+          "descent": [
+            0,
+            0,
+            -1.7
+          ],
+          "helium": [
+            0,
+            0,
+            0.8
+          ],
+          "oxid": [
+            0,
+            0,
+            1.1
+          ],
+          "deck": [
+            0,
+            0,
+            2.0
+          ],
+          "landwings": [
+            0,
+            0,
+            2
+          ],
+          "landerav": [
+            0,
+            0,
+            2
+          ],
+          "hoist": [
+            0,
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/seed_transporter.glb",
+        "groups": [
+          "rack",
+          "payload",
+          "shield"
+        ],
+        "base": [
+          20,
+          0,
+          -16.66
+        ],
+        "moves": {
+          "shield": [
+            0,
+            0,
+            1.6
+          ]
+        }
+      }
+    ],
+    "anchors": {
+      "ascent": [
+        -21,
+        0,
+        5
+      ],
+      "ion": [
+        -7,
+        -2.9,
+        -2.8
+      ],
+      "xenon": [
+        -4.4455,
+        -2.06325,
+        6.77
+      ],
+      "descent": [
+        8,
+        -2.1,
+        0.05
+      ],
+      "oxid": [
+        8.36,
+        -1.36,
+        8.535
+      ],
+      "rack": [
+        20,
+        -2.68,
+        9
+      ],
+      "ascentbase": [
+        -21,
+        0,
+        -1.25
+      ],
+      "busbase": [
+        -7,
+        0,
+        -3
+      ],
+      "landbase": [
+        7,
+        0,
+        -0.3
+      ],
+      "rackbase": [
+        20,
+        0,
+        -0.1
+      ]
+    }
+  },
+  "section": {
+    "direction": [
+      0.45,
+      -1.7,
+      0.46
+    ],
+    "assets": [
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/seed_transporter.glb",
+        "groups": [
+          "deck",
+          "fuel",
+          "oxid",
+          "descent",
+          "helium",
+          "legs",
+          "landerav",
+          "landwings",
+          "hoist"
+        ],
+        "base": [
+          -4.9,
+          0,
+          -8.2
+        ],
+        "moves": {}
+      },
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/seed_transporter.glb",
+        "groups": [
+          "rack",
+          "payload"
+        ],
+        "base": [
+          6.9,
+          0,
+          -16.66
+        ],
+        "moves": {}
+      }
+    ],
+    "anchors": {
+      "fuel": [
+        -6.260000000000001,
+        -1.36,
+        3.125
+      ],
+      "oxid": [
+        -3.54,
+        -1.36,
+        5.9350000000000005
+      ],
+      "helium": [
+        -4.9,
+        -2.64,
+        4.530000000000001
+      ],
+      "descent": [
+        -7.2,
+        0,
+        0.34
+      ],
+      "vessel": [
+        5.9,
+        -2.55,
+        1.1
+      ],
+      "hold": [
+        9.56,
+        -2.66,
+        9.6
+      ]
+    },
+    "cut": {
+      "plane_y": -1.3599999999999999,
+      "xmid": -4.9,
+      "d": 2.65,
+      "id": 2.6,
+      "lo": 3.125,
+      "hi": 5.9350000000000005
+    }
+  },
+  "fleet": {
+    "direction": [
+      0.015,
+      -1,
+      0.092
+    ],
+    "assets": [
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/.work/fleet.glb",
+        "groups": null,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "moves": {
+          "cargo": [
+            -66,
+            0,
+            0
+          ],
+          "tanker": [
+            -51,
+            0,
+            0
+          ],
+          "hls": [
+            -36,
+            0,
+            0
+          ],
+          "package": [
+            57,
+            0,
+            0
+          ],
+          "human": [
+            68,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/seed_transporter.glb",
+        "groups": null,
+        "base": [
+          8,
+          0,
+          6.96
+        ],
+        "moves": {}
+      }
+    ],
+    "anchors": {
+      "cargo": [
+        -66,
+        0,
+        0
+      ],
+      "tanker": [
+        -51,
+        0,
+        0
+      ],
+      "hls": [
+        -36,
+        0,
+        0
+      ],
+      "package": [
+        57,
+        0,
+        0
+      ],
+      "human": [
+        68,
+        0,
+        0
+      ],
+      "shipref": [
+        -66,
+        0,
+        52.0
+      ],
+      "bus": [
+        8,
+        0,
+        0.1
+      ]
+    }
+  },
+  "service": {
+    "direction": [
+      0.57,
+      -1,
+      -1.1
+    ],
+    "assets": [
+      {
+        "file": "/workspace/dyson-swarm/design/swarm/logistics/cad/exports/seed_transporter.glb",
+        "groups": [
+          "ion",
+          "processors",
+          "xenon",
+          "utility",
+          "dish",
+          "blankets"
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "moves": {}
+      }
+    ],
+    "anchors": {
+      "ion": [
+        2.56,
+        -2.39,
+        -0.8
+      ],
+      "ppu": [
+        1.62,
+        -0.94,
+        1.05
+      ],
+      "bottle": [
+        2.560498105082797,
+        -2.041929101087353,
+        2.55
+      ],
+      "dish": [
+        -3.65,
+        -2.5,
+        6.2
+      ]
+    }
+  }
+}

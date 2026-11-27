@@ -1,0 +1,194 @@
+# All industrial values are UNVERIFIED sizing assumptions. Sources and rationale in notes/design.md.
+collector_proxy:
+  side_m: 100
+  orbit_AU: 0.55
+  sun_facing_area_m2: 10000
+  installed_mass_kg: 20000
+  bus_efficiency: 0.18
+  life_yr: 5
+  elemental_mass_fractions: {Al: 0.46, Si: 0.22, O: 0.18, Mg: 0.05, Fe: 0.025, Ca: 0.02, Ti: 0.005, imported: 0.04}
+targets: [1.0e-6, 1.0e-3, 1.0e-2, 0.1, 1.0]
+feed_mass_fractions: {Si: 0.25, Mg: 0.13, Al: 0.06, Fe: 0.018, S: 0.024, Ca: 0.042, Ti: 0.0015, Na: 0.028, K: 0.00115, O: 0.42, other: 0.02535}
+recovery: {Si: 0.60, Mg: 0.60, Al: 0.65, Fe: 0.70, S: 0.60, Ca: 0.50, Ti: 0.45, Na: 0.60, K: 0.60, O: 0.55}
+factory:
+  commissioned_yr: 3
+  commission_copy_delay_yr: 0.5
+  reserve_for_repair_per_yr: 0.025
+  max_import_share_for_steady_repairs: 0.35
+  site_per_cell_m2: 1000000
+  developed_area_limit_m2: 2.0e+8
+  cap_radius_m: 2439700
+  crust_density_kg_m3: 2900
+  accessible_area_fraction: 0.01
+  accessible_depth_m: 100
+  horizon_yr: 300
+  steps_per_yr: 12
+  mine_kg_h_per_digger: 85
+  mre_feed_kg_h_per_vessel: 65
+  accepted_shop_kg_h: 16
+  film_web_width_m: 1
+  film_speed_m_per_min: 0.20
+  film_passes: 4
+  film_yield: 0.8
+  proportional_hours_yr: 4800
+  electric_MJ_kg_ore: 2.6
+  extract_and_purify_MJ_kg: {Al: 95, Si: 180, O: 6, Fe: 25, Mg: 75, Ca: 55, Ti: 160, S: 15, Na: 30, K: 35}
+  factory_fabricate_MJ_kg: 75
+  kit_fabricate_MJ_kg: 68
+  array_flux_limit_W_m2: 2800
+  array_efficiency: 0.20
+  distribution_efficiency: 0.90
+  average_hotel_W: 55000
+  radiator_emissivity: 0.88
+  sky_factor: 0.80
+  shield_effective_K: 200
+  process_loop_K: 390
+  cold_loop_K: 310
+  process_heat_fraction: 0.82
+  cold_heat_fraction: 0.18
+  battery_usable_Wh_per_kg: 95
+  survival_W: 2000
+  # Local metal of precision subassemblies purchased abroad, in addition to minor elements.
+  precision_import_fractions: {Al: 0.02, Si: 0.12, Fe: 0.10, Mg: 0.02, Ti: 0.15, O: 0.03}
+delivery:
+  mercury_orbit_AU: 0.387098
+  escape_speed_m_s: 4250
+  surface_service_MJ_kg: 18
+  service_kg_per_cell_yr: 120000
+  shared_port_limit_kg_yr: 1.0e+7
+  tug_dry_per_installed_kg: 0.10
+  packaging_Al_per_installed_kg: 0.04
+  tug_import_fraction: 0.30
+  tug_exhaust_m_s: 30000
+  tug_efficiency: 0.60
+  placement_dv_margin: 1.25
+  transit_yr: 1
+  landed_fraction: 0.96
+cases:
+  optimistic: {production_factor: 1.35, sun_availability: 0.72, import_kg_yr: 100000, replication_share: 0.62}
+  central: {production_factor: 1.0, sun_availability: 0.55, import_kg_yr: 10000, replication_share: 0.55}
+  pessimistic: {production_factor: 0.56, sun_availability: 0.32, import_kg_yr: 3000, replication_share: 0.40}
+operations:
+  purchased_wear_kg_per_kg_feed: 0.0008
+  # Pilot design avoids refining extra rock solely for Ti; buy Ti above recovery at Al-limited throughput.
+  buy_marginal_titanium: true
+  # Oxygen in excess of redox co-production must be electrolyzed out of further oxide.
+  extra_oxygen_MJ_per_kg: 35
+  ring_checkout_yr: 0.25
+  transit_collector_output_share: 0.20
+  transit_thrust_duty: 0.65
+civil:
+  local_thermal_store_kg_per_cell: 180000
+  local_cut_and_fill_kg_per_cell: 100000
+  move_and_screen_MJ_kg: 0.16
+  storage_heat_capacity_J_kg_K: 750
+  startup_K: 315
+  cold_floor_K: 270
+  ground_K: 100
+  vault_external_area_m2: 115
+  blanket_effective_emissivity: 0.004
+  effective_conductance_W_K: 0.28
+  temperature_hold_test_days: 88
+# Local element equivalents by line, normalized only across locally made material.
+local_material_classes:
+  frame: {Al: 0.70, Mg: 0.03, Si: 0.07, O: 0.08, Fe: 0.10, Ca: 0.02}
+  tool: {Al: 0.27, Fe: 0.31, Si: 0.16, O: 0.19, Mg: 0.04, Ca: 0.03}
+  refractory: {Al: 0.24, Mg: 0.13, Si: 0.18, O: 0.36, Fe: 0.04, Ca: 0.05}
+  conductor: {Al: 0.77, Si: 0.08, O: 0.12, Mg: 0.02, Fe: 0.01}
+  clean: {Al: 0.48, Si: 0.19, O: 0.23, Fe: 0.07, Mg: 0.02, Ca: 0.01}
+  solar: {Al: 0.34, Si: 0.34, O: 0.27, Mg: 0.02, Fe: 0.02, Ti: 0.01}
+  panel: {Al: 0.83, Si: 0.05, O: 0.08, Mg: 0.03, Fe: 0.01}
+  spare: {Al: 0.32, Si: 0.20, O: 0.20, Fe: 0.19, Mg: 0.05, Ca: 0.03, Ti: 0.01}
+# Buy complete sealed/refurbishable collector units as finished goods, including their common elements.
+buy_whole_flight_units:
+  - Terminal primary reflector assembly
+  - Terminal sealed conversion head
+  - Terminal DC isolation and instrumentation box
+  - String protection package
+  - MPPT module
+  - Switchgear and isolated hotel converter
+  - Battery module
+  - Star tracker with baffle
+  - Coarse sun heads
+  - IMU package
+  - Lockstep flight computer
+  - Dose monitor and array witness
+  - Optical data crosslink terminal
+  - Backup radio and patch
+  - Clock, network switch and fibre
+  - Ion thruster with neutralizer
+  - Propulsion processing unit
+  - Flow regulator and isolation
+  - Bay instrumentation and data drop
+# Tug BOM allocations: [imported fraction of finished item, local-material class].
+tug_parts:
+  Central spine and load rings: [0.25, frame]
+  Photovoltaic wing: [0.65, solar]
+  Wing mast reel and drive: [0.75, frame]
+  Gridded ion head and gimbal: [1.0, clean]
+  Isolated power processor: [0.85, panel]
+  Xenon tank: [0.95, frame]
+  Gas distribution and filters: [0.80, tool]
+  Shadowed radiator panel: [0.15, panel]
+  Cold plate and pumped loop: [0.38, panel]
+  Electrical distribution and harness: [0.60, conductor]
+  Energy storage: [1.0, clean]
+  Sunshield quadrants: [0.45, refractory]
+  Pointing and safing: [1.0, clean]
+  Guidance and clock: [1.0, clean]
+  Deep space terminal: [1.0, clean]
+  Berthing robot and interface: [0.45, frame]
+  Debris blankets and brackets: [0.60, refractory]
+round2:
+  # Engineering trials. Earth-embedded energy allowance is an explicit sensitivity.
+  surface_load: polar strip caster and electrode preheater
+  marginal_import_embodied_MJ_kg: 300
+  grid_efficiency: 0.96
+  surface_customer_kW: 150
+  lifetime_yr: [5, 10, 20]
+  shipments_kg_yr: [3000, 10000, 100000]
+  calendar_end_year: 2140
+
+round3:
+  # All figures below are Phase-A assumptions. Rates per copied workcell come from R2.
+  plant_start_year: 2150
+  productive_cells: 900
+  module_count: 100
+  mature_plant_kg: 100000000
+  usable_equipment_fraction: 0.85
+  annual_overhaul_mass_fraction: 0.015
+  machine_MJ_kg: 250
+  complex_land_km2: 1000
+  surface_development_fraction: 0.01
+  minimum_acceptance: 0.96
+  commodity_feed_yield: 0.85
+  bulk_fabrication_MJ_kg: 75
+  precision_embodied_MJ_kg: 3000
+  compute_embodied_MJ_kg: 30000
+  terminal_surface_service_MJ_kg: 45
+  terminal_to_heat_fraction: 0.55
+  # Offworld inventory and conditioning allowance; mixture is unconstrained by the Mercury assay.
+  regional_propellant_MJ_kg: 250
+  regional_precision_MJ_kg: 1000
+  terminal_capacity_kg_yr: 40000000  # Historical R3 expanded-port sensitivity only
+  buyer_duty: 0.85
+  annual_efficiency_retention: 0.992
+  transfer_years_minimum: 3
+  checkout_years: 0.25
+  electric_transfer_dv_km_s: 13
+  exhaust_km_s: 32
+  propulsion_efficiency: 0.60
+  transit_electric_kW: 90
+  transit_power_duty: 0.65
+  transfer_survival: 0.95
+  seed_doubling_years: [3, 5, 10]
+  transport_capital_kg_per_district: 10000000  # Unallocated port and berth procurement envelope, separate from factory.
+
+
+# Integration scenarios read the dated terminal rather than assigning all sites the expanded capacity.
+review_terminal:
+  source: massdriver/out/massdriver.json
+  nominal_kg_yr_field: annual_gross_kg
+  hotter_outage_case: selected_hotter
+  supplier_contracted_t_yr: 0
+  workshop_only_district_commissioned_year: null

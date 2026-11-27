@@ -1,0 +1,8 @@
+Completed Run X1. Both 1920 × 1080 plates were visually reviewed, and the callout endpoints were checked against the rendered geometry.
+
+- **Mirror hero** — The darker film shows the 40 m ripstop grid, bronze seams, scalloped edge cords, and carbon boom rigging. A localized warm reflection reveals subtle film wrinkles. Both original insets are retained. The plate labels the exaggerated film thickness and enlarged rigging details. [mirror_hero.png](/workspace/dyson-swarm/design/cad/v3/renders/mirror_hero.png)
+- **Station intake** — The sunward three-quarter view shows seven stepped, jacketed coil rings, liner petals, and the space frame leading to the H/He separator. An axial half-section shows the taper at equal axial and radial scale within the 24/20 km × 3 km collector envelope. [station_intake_detail.png](/workspace/dyson-swarm/design/cad/v3/renders/station_intake_detail.png)
+
+Updated scripts: [mirror_blender.py](/workspace/dyson-swarm/design/cad/v3/mirror_blender.py), [mirror_v3.py](/workspace/dyson-swarm/design/cad/v3/mirror_v3.py), [mirror_detail.py](/workspace/dyson-swarm/design/cad/v3/mirror_detail.py), [station_blender.py](/workspace/dyson-swarm/design/cad/v3/station_blender.py), and [station_detail.py](/workspace/dyson-swarm/design/cad/v3/station_detail.py).
+
+Both plates reuse the existing STEP, STL, and GLB exports. The station geometry is identical, and the mirror detail changes are render-only. Both plates remain **unverified concept CAD**. Run X1 is complete. [STATUS.md](/workspace/dyson-swarm/design/cad/v3/STATUS.md)

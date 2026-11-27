@@ -1,0 +1,75 @@
+{
+  "revision": "r2",
+  "checks": {
+    "current_public_contract": true,
+    "units_and_closed_feeder": true,
+    "inventory": true,
+    "destination_plane": true,
+    "optical_grid_convergence": true,
+    "cold_sleep": true,
+    "historical_absolute_peaks": true,
+    "both_aperture_models_rank_connected_first": true,
+    "both_long_range_fields_consume_power": true,
+    "stored_and_delivered_energy": true,
+    "bounded_factory_growth": true,
+    "cheap_capture_trade_survives": true,
+    "submodule_indium_subset": true,
+    "documents_linked": true,
+    "demand_meter_independent_of_installed_wings": true
+  },
+  "integrated_checks": {
+    "current_topology": true,
+    "zero_booked_purchase": true,
+    "cable_energy": true,
+    "cable_skin": true,
+    "thermal_local_residual": true,
+    "regional_absolute_bounds": true,
+    "fixed_mask_grid_converged": true,
+    "pass_energy": true,
+    "manufactured_mass": true,
+    "source_heat_capacity": true,
+    "historical_two_rejections": true,
+    "mass_dimensions": true
+  },
+  "optical_refinement": [
+    {
+      "receiver_side_m": 169686.41057769879,
+      "source_W_grid401": 23977608962.770233,
+      "relative_source_delta": 1.4533374406155986e-06
+    },
+    {
+      "receiver_side_m": 16968.64105776988,
+      "source_W_grid401": 2366415953.5404906,
+      "relative_source_delta": 1.952240503255709e-06
+    }
+  ],
+  "peer_raw_sha256_at_audit": {
+    "collector/out/element.json": "198718267d6f92c4e07ec8cb4c5a6d33bec2c25528606dc292ccc7f3e2cb7de0",
+    "architecture/out/architecture.json": "ea06b81a52e81ddf144146ea47ee79fb650e090293f78a6b16f91f063bd903c0",
+    "collector/out/hosts.json": "85c7a0b62ead8021b14b2dc7ff822c8255d899eae65f3c0ea007b5e14ca832a8",
+    "architecture/out/service_host.json": "50d17d248d24d1722274c7bf70a8baf9038c41f964e7870ab2de94264d7646d6",
+    "architecture/out/engine_interface.json": "9f51a2342c45254724e7fce72e2962316fb6d84364ec5fbe06c67862d580f1d8",
+    "architecture/out/local_orbits.json": "a18605604125cf67f7fe5f72805d44a941be1556eb335ada6b4c0657b048c09c",
+    "architecture/out/surface_contacts.json": "7f0818ee9ac742e8abf96290e8ae0053c0121bdf48fe614170f4bf2816a43d2d",
+    "moon/out/moon.json": "eae1b82b9c5ad13eb2a7e5ded472cf0af8bce741be5d7642a4b5f34e3d8ffe22",
+    "moon/out/balances.json": "242c5b9f52933ec132a2805c07de95e81c39bca3d7e3e0a9198aba3635bd9a08",
+    "mercury/out/mercury.json": "e42033ebeffd6185d254684847185d7410eff4f0073a61f24dd8ac18deecccf5",
+    "logistics/out/logistics.json": "e4b0d6102828c67445f6f2f3a2c522c2e7a7b25ffe86db1d7ba3647d2ec2b74c"
+  },
+  "peer_consumed_inputs_match_last_solver_run": {
+    "collector/out/element.json": true,
+    "architecture/out/architecture.json": true,
+    "collector/out/hosts.json": true,
+    "architecture/out/service_host.json": true,
+    "architecture/out/engine_interface.json": true,
+    "architecture/out/local_orbits.json": true,
+    "architecture/out/surface_contacts.json": true,
+    "moon/out/moon.json": true,
+    "moon/out/balances.json": true,
+    "mercury/out/mercury.json": true,
+    "logistics/out/logistics.json": true
+  },
+  "all_peers_match_at_check": true,
+  "firm_capacity_W": 0,
+  "scope": "numerical and interface validation; physical measurement and shipment qualification remain open"
+}

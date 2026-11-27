@@ -1,0 +1,118 @@
+{
+  "revision": "r3",
+  "sparse_differential": [
+    {
+      "radius_AU": 0.55,
+      "front_thermal_probability": 0.5,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.0008791172037224154,
+      "statistical_1sigma_N": 9.105125965983583e-06,
+      "phase_min_N": -1.049140459031971e-05,
+      "phase_max_N": 0.0018632244839166287,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.55,
+      "front_thermal_probability": 0.65,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.0009607718810132293,
+      "statistical_1sigma_N": 9.09336763448272e-06,
+      "phase_min_N": -1.3614595693034436e-05,
+      "phase_max_N": 0.001987391159880348,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.65,
+      "front_thermal_probability": 0.5,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.0006344733132435221,
+      "statistical_1sigma_N": 9.39502526805569e-06,
+      "phase_min_N": -0.0002901510344042533,
+      "phase_max_N": 0.0015778710328828683,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.65,
+      "front_thermal_probability": 0.65,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.0007473658471760647,
+      "statistical_1sigma_N": 9.32841699422277e-06,
+      "phase_min_N": -0.00022100196537291436,
+      "phase_max_N": 0.0017388810344041489,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.82,
+      "front_thermal_probability": 0.5,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.00047460741026569803,
+      "statistical_1sigma_N": 9.69949866522571e-06,
+      "phase_min_N": -0.00019503187443616423,
+      "phase_max_N": 0.0012356927956348337,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.82,
+      "front_thermal_probability": 0.65,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.0006058052509603963,
+      "statistical_1sigma_N": 9.728055686041564e-06,
+      "phase_min_N": -0.00022100857813429944,
+      "phase_max_N": 0.0014696644498634222,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.88,
+      "front_thermal_probability": 0.5,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.0003883104228454067,
+      "statistical_1sigma_N": 8.896928579545534e-06,
+      "phase_min_N": -0.0002512798910332847,
+      "phase_max_N": 0.0010709269593843016,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.88,
+      "front_thermal_probability": 0.65,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.0004879895862523041,
+      "statistical_1sigma_N": 8.896185232893022e-06,
+      "phase_min_N": -0.0002678348323026076,
+      "phase_max_N": 0.0012037020395367051,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.94,
+      "front_thermal_probability": 0.5,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.00028038552074412053,
+      "statistical_1sigma_N": 7.78261151132993e-06,
+      "phase_min_N": -0.00027744214471431917,
+      "phase_max_N": 0.0008514188025495898,
+      "cap_only_north_N": 2.8215374150034374e+17
+    },
+    {
+      "radius_AU": 0.94,
+      "front_thermal_probability": 0.65,
+      "phase_count": 24,
+      "packets_per_phase": 4096,
+      "north_photon_delta_N_per_asset": 0.00034809089621271955,
+      "statistical_1sigma_N": 7.808326328876334e-06,
+      "phase_min_N": -0.00029854808422032883,
+      "phase_max_N": 0.0009770078183645567,
+      "cap_only_north_N": 2.8215374150034374e+17
+    }
+  ],
+  "scope": "First interaction with one wired assembly sampled conditional on incident energy, propagated to escape with and without the vehicle through the solar photosphere and closed gray cap. Nominal cap-on operating intervals; detached fragments, other vehicles and L1 shade diffraction excluded. Linear superposition only at dilute optical depth.",
+  "unoccupied_increment_N": 0.0,
+  "calculation_basis": "Frozen Round 2 sparse analyses carried forward, independent of the R3 dense design."
+}

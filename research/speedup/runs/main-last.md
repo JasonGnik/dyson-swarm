@@ -1,0 +1,10 @@
+1. At 10% sunlight capture, Caplan’s all-exhaust headline is **1.21 × 10⁻¹⁰ m/s²**. The corrected helium-only baseline is **2.30 × 10⁻¹¹ m/s²**.
+2. The hydrogen return jet needs **400 km/s** to balance the primary jet. The published **30 km/s** supplies just **7.5%** of the required momentum.
+3. Fusion could fund that return jet with **0.41%** of gross helium fusion energy at perfect conversion, raising thrust **31%** at the same sunlight budget.
+4. Directing 25% of helium fusion energy into both jets gives **5.13×** the corrected baseline. Burning hydrogen too raises the modeled gain to **68.9×** with sunlight still funding lift.
+5. Hot CNO hydrogen burning at the upper-case throughput requires roughly **1.5 × 10¹⁸ kg** of circulating catalyst and sustained recycling.
+6. **Fastest plausible scenario:** a sunlight-driven polar outflow at **3.12 × 10⁻¹² m/s²**, taking **7.30 million years** to cover 4.37 ly and brake. Its assumed 10% useful conversion is unverified.
+7. **Physical upper case within the model:** fusion-fed polar thrust at **3.17 × 10⁻⁸ m/s²**, taking **72,400 years** with braking and spending **0.00230 solar masses**. The chosen solar thermal limit sets the rate.
+8. **Earth sets a tighter steering limit.** The upper case passes the eight-planet binding screen but exceeds the **0.01** Earth eccentricity allowance even with polar thrust.
+9. Alpha Centauri AB is **42.6° off the ecliptic** and passes within **3.16 ly in about 28,000 years** on its current straight-line trajectory. The 4.37 ly times measure fixed-distance displacement.
+10. Ran the calculator in **1.3 seconds** and verified all **22 cases**. [Technical report](/workspace/dyson-swarm/research/speedup/SPEEDUP.md) · [Jason’s short version](/workspace/dyson-swarm/research/speedup/SPEEDUP_EXPLAINED.md) · [Calculator](/workspace/dyson-swarm/research/speedup/speedup.py) · [Tables](/workspace/dyson-swarm/research/speedup/out/speedup.md) · [JSON](/workspace/dyson-swarm/research/speedup/out/speedup.json) · [Sources](/workspace/dyson-swarm/research/speedup/sources.md)
