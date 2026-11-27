@@ -7,4 +7,6 @@ Build parametric CAD driven by design/params.yaml, never by hard-coded numbers t
 Export STEP plus a mass-properties JSON; check mass and dimensions against the physicist's numbers and fail
 loudly on mismatch. Blender: headless, -t 2, Cycles CPU <= 96 samples + denoise, <= 6 min per render.
 Write only in assigned paths. Return ONLY: file paths, what each part is, mass/dimension check results, open issues.
+
+QUALITY BAR (binding): read harness/state/QUALITY_BAR.md first. NASA/JPL-grade detail: real cell strings and interconnects, hinges/latches/booms, truss members with joints and fasteners, radiators with heat pipes, harnesses and connectors, thruster/vane mechanisms, star trackers, antennas. Every part has dimensions, material and mass. Photoreal Cycles renders with PBR materials, exploded and sectioned views, dimensioned drawings. No boxes or placeholders.
 """

@@ -1,0 +1,1141 @@
+{
+  "units": "path coordinates mm; one signed pole per record; length m, mass kg, resistance ohm",
+  "routes": [
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": -1,
+      "half": -1,
+      "station": 0,
+      "pole": -1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          167,
+          -26,
+          0
+        ],
+        [
+          167,
+          -26,
+          -3197
+        ],
+        [
+          167,
+          -1540,
+          -3197
+        ],
+        [
+          163,
+          -1540,
+          -3197
+        ]
+      ],
+      "length_m": 4.715,
+      "conductor_kg": 0.03182624999999999,
+      "insulation_kg": 0.043483377540810275,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.079512
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": -1,
+      "half": -1,
+      "station": 0,
+      "pole": -1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          91,
+          -1556,
+          -3057
+        ],
+        [
+          -12,
+          -1556,
+          -3057
+        ],
+        [
+          -12,
+          -1556,
+          -1480
+        ]
+      ],
+      "length_m": 1.68,
+      "conductor_kg": 0.4762799999999999,
+      "insulation_kg": 0.09415029796765179,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.000696
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": -1,
+      "half": -1,
+      "station": 0,
+      "pole": 1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          183,
+          -34,
+          0
+        ],
+        [
+          183,
+          -34,
+          -3197
+        ],
+        [
+          183,
+          -1540,
+          -3197
+        ],
+        [
+          163,
+          -1540,
+          -3197
+        ]
+      ],
+      "length_m": 4.723,
+      "conductor_kg": 0.03188025,
+      "insulation_kg": 0.043557156336213564,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.07964639999999999
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": -1,
+      "half": -1,
+      "station": 0,
+      "pole": 1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          125,
+          -1524,
+          -3057
+        ],
+        [
+          -12,
+          -1524,
+          -3057
+        ],
+        [
+          -12,
+          -1524,
+          -1520
+        ]
+      ],
+      "length_m": 1.674,
+      "conductor_kg": 0.4745789999999999,
+      "insulation_kg": 0.09381404690348161,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0006936
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": -1,
+      "half": -1,
+      "station": 1,
+      "pole": -1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          167,
+          -38,
+          0
+        ],
+        [
+          167,
+          -38,
+          -3197
+        ],
+        [
+          167,
+          -2560,
+          -3197
+        ],
+        [
+          163,
+          -2560,
+          -3197
+        ]
+      ],
+      "length_m": 5.723,
+      "conductor_kg": 0.03863025,
+      "insulation_kg": 0.05277950576162402,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.09644639999999999
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": -1,
+      "half": -1,
+      "station": 1,
+      "pole": -1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          91,
+          -2576,
+          -3057
+        ],
+        [
+          -12,
+          -2576,
+          -3057
+        ],
+        [
+          -12,
+          -2576,
+          -1480
+        ]
+      ],
+      "length_m": 1.68,
+      "conductor_kg": 0.4762799999999999,
+      "insulation_kg": 0.09415029796765179,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.000696
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": -1,
+      "half": -1,
+      "station": 1,
+      "pole": 1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          183,
+          -46,
+          0
+        ],
+        [
+          183,
+          -46,
+          -3197
+        ],
+        [
+          183,
+          -2560,
+          -3197
+        ],
+        [
+          163,
+          -2560,
+          -3197
+        ]
+      ],
+      "length_m": 5.731,
+      "conductor_kg": 0.038684249999999996,
+      "insulation_kg": 0.0528532845570273,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0965808
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": -1,
+      "half": -1,
+      "station": 1,
+      "pole": 1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          125,
+          -2544,
+          -3057
+        ],
+        [
+          -12,
+          -2544,
+          -3057
+        ],
+        [
+          -12,
+          -2544,
+          -1520
+        ]
+      ],
+      "length_m": 1.674,
+      "conductor_kg": 0.4745789999999999,
+      "insulation_kg": 0.09381404690348161,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0006936
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": -1,
+      "half": 1,
+      "station": 0,
+      "pole": -1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          167,
+          -26,
+          0
+        ],
+        [
+          167,
+          -26,
+          3197
+        ],
+        [
+          167,
+          -1540,
+          3197
+        ],
+        [
+          163,
+          -1540,
+          3197
+        ]
+      ],
+      "length_m": 4.715,
+      "conductor_kg": 0.03182624999999999,
+      "insulation_kg": 0.043483377540810275,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.079512
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": -1,
+      "half": 1,
+      "station": 0,
+      "pole": -1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          91,
+          -1556,
+          3057
+        ],
+        [
+          -12,
+          -1556,
+          3057
+        ],
+        [
+          -12,
+          -1556,
+          1480
+        ]
+      ],
+      "length_m": 1.68,
+      "conductor_kg": 0.4762799999999999,
+      "insulation_kg": 0.09415029796765179,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.000696
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": -1,
+      "half": 1,
+      "station": 0,
+      "pole": 1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          183,
+          -34,
+          0
+        ],
+        [
+          183,
+          -34,
+          3197
+        ],
+        [
+          183,
+          -1540,
+          3197
+        ],
+        [
+          163,
+          -1540,
+          3197
+        ]
+      ],
+      "length_m": 4.723,
+      "conductor_kg": 0.03188025,
+      "insulation_kg": 0.043557156336213564,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.07964639999999999
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": -1,
+      "half": 1,
+      "station": 0,
+      "pole": 1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          125,
+          -1524,
+          3057
+        ],
+        [
+          -12,
+          -1524,
+          3057
+        ],
+        [
+          -12,
+          -1524,
+          1520
+        ]
+      ],
+      "length_m": 1.674,
+      "conductor_kg": 0.4745789999999999,
+      "insulation_kg": 0.09381404690348161,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0006936
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": -1,
+      "half": 1,
+      "station": 1,
+      "pole": -1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          167,
+          -38,
+          0
+        ],
+        [
+          167,
+          -38,
+          3197
+        ],
+        [
+          167,
+          -2560,
+          3197
+        ],
+        [
+          163,
+          -2560,
+          3197
+        ]
+      ],
+      "length_m": 5.723,
+      "conductor_kg": 0.03863025,
+      "insulation_kg": 0.05277950576162402,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.09644639999999999
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": -1,
+      "half": 1,
+      "station": 1,
+      "pole": -1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          91,
+          -2576,
+          3057
+        ],
+        [
+          -12,
+          -2576,
+          3057
+        ],
+        [
+          -12,
+          -2576,
+          1480
+        ]
+      ],
+      "length_m": 1.68,
+      "conductor_kg": 0.4762799999999999,
+      "insulation_kg": 0.09415029796765179,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.000696
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": -1,
+      "half": 1,
+      "station": 1,
+      "pole": 1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          183,
+          -46,
+          0
+        ],
+        [
+          183,
+          -46,
+          3197
+        ],
+        [
+          183,
+          -2560,
+          3197
+        ],
+        [
+          163,
+          -2560,
+          3197
+        ]
+      ],
+      "length_m": 5.731,
+      "conductor_kg": 0.038684249999999996,
+      "insulation_kg": 0.0528532845570273,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0965808
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": -1,
+      "half": 1,
+      "station": 1,
+      "pole": 1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          125,
+          -2544,
+          3057
+        ],
+        [
+          -12,
+          -2544,
+          3057
+        ],
+        [
+          -12,
+          -2544,
+          1520
+        ]
+      ],
+      "length_m": 1.674,
+      "conductor_kg": 0.4745789999999999,
+      "insulation_kg": 0.09381404690348161,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0006936
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": 1,
+      "half": -1,
+      "station": 0,
+      "pole": -1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          167,
+          26,
+          0
+        ],
+        [
+          167,
+          26,
+          -3197
+        ],
+        [
+          167,
+          1540,
+          -3197
+        ],
+        [
+          163,
+          1540,
+          -3197
+        ]
+      ],
+      "length_m": 4.715,
+      "conductor_kg": 0.03182624999999999,
+      "insulation_kg": 0.043483377540810275,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.079512
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": 1,
+      "half": -1,
+      "station": 0,
+      "pole": -1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          91,
+          1524,
+          -3057
+        ],
+        [
+          -12,
+          1524,
+          -3057
+        ],
+        [
+          -12,
+          1524,
+          -1480
+        ]
+      ],
+      "length_m": 1.68,
+      "conductor_kg": 0.4762799999999999,
+      "insulation_kg": 0.09415029796765179,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.000696
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": 1,
+      "half": -1,
+      "station": 0,
+      "pole": 1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          183,
+          34,
+          0
+        ],
+        [
+          183,
+          34,
+          -3197
+        ],
+        [
+          183,
+          1540,
+          -3197
+        ],
+        [
+          163,
+          1540,
+          -3197
+        ]
+      ],
+      "length_m": 4.723,
+      "conductor_kg": 0.03188025,
+      "insulation_kg": 0.043557156336213564,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.07964639999999999
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": 1,
+      "half": -1,
+      "station": 0,
+      "pole": 1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          125,
+          1556,
+          -3057
+        ],
+        [
+          -12,
+          1556,
+          -3057
+        ],
+        [
+          -12,
+          1556,
+          -1520
+        ]
+      ],
+      "length_m": 1.674,
+      "conductor_kg": 0.4745789999999999,
+      "insulation_kg": 0.09381404690348161,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0006936
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": 1,
+      "half": -1,
+      "station": 1,
+      "pole": -1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          167,
+          38,
+          0
+        ],
+        [
+          167,
+          38,
+          -3197
+        ],
+        [
+          167,
+          2560,
+          -3197
+        ],
+        [
+          163,
+          2560,
+          -3197
+        ]
+      ],
+      "length_m": 5.723,
+      "conductor_kg": 0.03863025,
+      "insulation_kg": 0.05277950576162402,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.09644639999999999
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": 1,
+      "half": -1,
+      "station": 1,
+      "pole": -1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          91,
+          2544,
+          -3057
+        ],
+        [
+          -12,
+          2544,
+          -3057
+        ],
+        [
+          -12,
+          2544,
+          -1480
+        ]
+      ],
+      "length_m": 1.68,
+      "conductor_kg": 0.4762799999999999,
+      "insulation_kg": 0.09415029796765179,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.000696
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": 1,
+      "half": -1,
+      "station": 1,
+      "pole": 1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          183,
+          46,
+          0
+        ],
+        [
+          183,
+          46,
+          -3197
+        ],
+        [
+          183,
+          2560,
+          -3197
+        ],
+        [
+          163,
+          2560,
+          -3197
+        ]
+      ],
+      "length_m": 5.731,
+      "conductor_kg": 0.038684249999999996,
+      "insulation_kg": 0.0528532845570273,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0965808
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": 1,
+      "half": -1,
+      "station": 1,
+      "pole": 1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          125,
+          2576,
+          -3057
+        ],
+        [
+          -12,
+          2576,
+          -3057
+        ],
+        [
+          -12,
+          2576,
+          -1520
+        ]
+      ],
+      "length_m": 1.674,
+      "conductor_kg": 0.4745789999999999,
+      "insulation_kg": 0.09381404690348161,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0006936
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": 1,
+      "half": 1,
+      "station": 0,
+      "pole": -1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          167,
+          26,
+          0
+        ],
+        [
+          167,
+          26,
+          3197
+        ],
+        [
+          167,
+          1540,
+          3197
+        ],
+        [
+          163,
+          1540,
+          3197
+        ]
+      ],
+      "length_m": 4.715,
+      "conductor_kg": 0.03182624999999999,
+      "insulation_kg": 0.043483377540810275,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.079512
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": 1,
+      "half": 1,
+      "station": 0,
+      "pole": -1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          91,
+          1524,
+          3057
+        ],
+        [
+          -12,
+          1524,
+          3057
+        ],
+        [
+          -12,
+          1524,
+          1480
+        ]
+      ],
+      "length_m": 1.68,
+      "conductor_kg": 0.4762799999999999,
+      "insulation_kg": 0.09415029796765179,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.000696
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": 1,
+      "half": 1,
+      "station": 0,
+      "pole": 1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          183,
+          34,
+          0
+        ],
+        [
+          183,
+          34,
+          3197
+        ],
+        [
+          183,
+          1540,
+          3197
+        ],
+        [
+          163,
+          1540,
+          3197
+        ]
+      ],
+      "length_m": 4.723,
+      "conductor_kg": 0.03188025,
+      "insulation_kg": 0.043557156336213564,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.07964639999999999
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": 1,
+      "half": 1,
+      "station": 0,
+      "pole": 1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          125,
+          1556,
+          3057
+        ],
+        [
+          -12,
+          1556,
+          3057
+        ],
+        [
+          -12,
+          1556,
+          1520
+        ]
+      ],
+      "length_m": 1.674,
+      "conductor_kg": 0.4745789999999999,
+      "insulation_kg": 0.09381404690348161,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0006936
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": 1,
+      "half": 1,
+      "station": 1,
+      "pole": -1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          167,
+          38,
+          0
+        ],
+        [
+          167,
+          38,
+          3197
+        ],
+        [
+          167,
+          2560,
+          3197
+        ],
+        [
+          163,
+          2560,
+          3197
+        ]
+      ],
+      "length_m": 5.723,
+      "conductor_kg": 0.03863025,
+      "insulation_kg": 0.05277950576162402,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.09644639999999999
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": 1,
+      "half": 1,
+      "station": 1,
+      "pole": -1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          91,
+          2544,
+          3057
+        ],
+        [
+          -12,
+          2544,
+          3057
+        ],
+        [
+          -12,
+          2544,
+          1480
+        ]
+      ],
+      "length_m": 1.68,
+      "conductor_kg": 0.4762799999999999,
+      "insulation_kg": 0.09415029796765179,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.000696
+    },
+    {
+      "family": "Endpoint high-voltage branches",
+      "leaf": 1,
+      "half": 1,
+      "station": 1,
+      "pole": 1,
+      "section_mm2": 2.5,
+      "wall_mm": 0.8,
+      "path": [
+        [
+          183,
+          46,
+          0
+        ],
+        [
+          183,
+          46,
+          3197
+        ],
+        [
+          183,
+          2560,
+          3197
+        ],
+        [
+          163,
+          2560,
+          3197
+        ]
+      ],
+      "length_m": 5.731,
+      "conductor_kg": 0.038684249999999996,
+      "insulation_kg": 0.0528532845570273,
+      "termination_each_kg": 0.0014462019823701239,
+      "contact_each_ohm": 0.00015,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0965808
+    },
+    {
+      "family": "Endpoint low-voltage downleads",
+      "leaf": 1,
+      "half": 1,
+      "station": 1,
+      "pole": 1,
+      "section_mm2": 105.0,
+      "wall_mm": 1.0,
+      "path": [
+        [
+          125,
+          2576,
+          3057
+        ],
+        [
+          -12,
+          2576,
+          3057
+        ],
+        [
+          -12,
+          2576,
+          1520
+        ]
+      ],
+      "length_m": 1.674,
+      "conductor_kg": 0.4745789999999999,
+      "insulation_kg": 0.09381404690348161,
+      "termination_each_kg": 0.0107736547236548,
+      "contact_each_ohm": 1.2e-05,
+      "hot_bulk_resistivity_ohm_m": 4.2e-08,
+      "resistance_ohm": 0.0006936
+    }
+  ]
+}

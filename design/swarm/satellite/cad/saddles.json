@@ -1,0 +1,4528 @@
+{
+  "row": "Leaf harness thermal saddles",
+  "leaf_count": 2,
+  "half_leaf_kits": 4,
+  "mass_kg": 16.42683260554826,
+  "aluminium_kg": 12.976830302549363,
+  "adhesive_kg": 3.4500023029988958,
+  "cuts_per_leaf": [
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Downlead cradle",
+      "length_m": 1.51,
+      "section_mm2": 105.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 15.598144837902888,
+      "adhesive_section_mm2": 6.323599852822161
+    },
+    {
+      "kind": "Downlead cradle",
+      "length_m": 1.51,
+      "section_mm2": 105.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 15.598144837902888,
+      "adhesive_section_mm2": 6.323599852822161
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 1.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016749,
+      "adhesive_section_mm2": 3.2744682180083298
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.123,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.024,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016748,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.623,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.956,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016746,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.157,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Downlead cradle",
+      "length_m": 1.47,
+      "section_mm2": 105.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 15.598144837902932,
+      "adhesive_section_mm2": 6.323599852822155
+    },
+    {
+      "kind": "Downlead cradle",
+      "length_m": 1.47,
+      "section_mm2": 105.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 15.598144837902932,
+      "adhesive_section_mm2": 6.323599852822155
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Downlead cradle",
+      "length_m": 1.51,
+      "section_mm2": 105.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 15.598144837902888,
+      "adhesive_section_mm2": 6.323599852822161
+    },
+    {
+      "kind": "Downlead cradle",
+      "length_m": 1.51,
+      "section_mm2": 105.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 15.598144837902888,
+      "adhesive_section_mm2": 6.323599852822161
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Trunk cradle",
+      "length_m": 0.99,
+      "section_mm2": 210.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 17.7266420613816,
+      "adhesive_section_mm2": 7.828209687530142
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.996,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016744,
+      "adhesive_section_mm2": 3.2744682180083324
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.137,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016743,
+      "adhesive_section_mm2": 3.27446821800833
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.637,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016742,
+      "adhesive_section_mm2": 3.2744682180083315
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.984,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.5815405950167465,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Tile cradle",
+      "length_m": 0.143,
+      "section_mm2": 4.0,
+      "jacket_mm": 0.8,
+      "core_center_offset_mm": 4.0,
+      "formed_Al_section_mm2": 6.581540595016747,
+      "adhesive_section_mm2": 3.2744682180083307
+    },
+    {
+      "kind": "Downlead cradle",
+      "length_m": 1.47,
+      "section_mm2": 105.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 15.598144837902932,
+      "adhesive_section_mm2": 6.323599852822155
+    },
+    {
+      "kind": "Downlead cradle",
+      "length_m": 1.47,
+      "section_mm2": 105.0,
+      "jacket_mm": 1.0,
+      "core_center_offset_mm": 12.0,
+      "formed_Al_section_mm2": 15.598144837902932,
+      "adhesive_section_mm2": 6.323599852822155
+    }
+  ]
+}

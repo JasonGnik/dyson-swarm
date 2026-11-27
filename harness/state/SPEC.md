@@ -22,3 +22,6 @@ archive; do not extend them.
 ## Session budget
 - At most 5 subagents open at once; at most 2 heavy CPU jobs at once.
 - Stop after 3 accepted rounds (order in ORCHESTRATOR.md) or when no actionable requirement remains, whichever comes first.
+
+## Quality bar (binding)
+See harness/state/QUALITY_BAR.md. The CAD and render gate is part of acceptance for SAT-2.

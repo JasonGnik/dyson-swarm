@@ -1,0 +1,162 @@
+{
+  "parts": [
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Transverse tubes",
+      "qty": 28,
+      "volume_mm3_each": 360215.01366060536,
+      "material": "CFRP",
+      "density_kg_m3": 1600,
+      "mass_kg": 16.13763261199512
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Backbone clamp band 25",
+      "qty": 48,
+      "volume_mm3_each": 13960.256004848816,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 1.8092491782284068
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Backbone clamp band 95",
+      "qty": 36,
+      "volume_mm3_each": 53048.9728184255,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 5.156360157950958
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Crossover collar",
+      "qty": 84,
+      "volume_mm3_each": 6839.090127232301,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 1.551105640856286
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Crossover webs and clamp ears",
+      "qty": 84,
+      "volume_mm3_each": 5440,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 1.2337920000000002
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Crossover clamp bolts",
+      "qty": 168,
+      "volume_mm3_each": 363.4757355076196,
+      "material": "Ti",
+      "density_kg_m3": 4430,
+      "mass_kg": 0.27051318139419084
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Root and endpoint brackets",
+      "qty": 20,
+      "volume_mm3_each": 14000,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 0.756
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Root crosshead struts",
+      "qty": 8,
+      "volume_mm3_each": 13930.575808253992,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 0.30090043745828626
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Fixed hinge diagonal webs",
+      "qty": 8,
+      "volume_mm3_each": 18330,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 0.395928
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Hinge mount plate and hub shoe",
+      "qty": 8,
+      "volume_mm3_each": 27200,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 0.58752
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Root and fin mounting bolts",
+      "qty": 96,
+      "volume_mm3_each": 313.2102530501829,
+      "material": "Ti",
+      "density_kg_m3": 4430,
+      "mass_kg": 0.1332020564171818
+    },
+    {
+      "family": "Leaf transverse truss and root bridges",
+      "item": "Endpoint fin standoffs",
+      "qty": 16,
+      "volume_mm3_each": 13220.607284469253,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 0.5711302346890718
+    },
+    {
+      "family": "Leaf tile mounting assemblies",
+      "item": "Keyed tile collar and integral tab",
+      "qty": 624,
+      "volume_mm3_each": 6263.45407633938,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 10.552667427816589
+    },
+    {
+      "family": "Leaf tile mounting assemblies",
+      "item": "Hollow spacer",
+      "qty": 624,
+      "volume_mm3_each": 4585.495340717218,
+      "material": "Al",
+      "density_kg_m3": 2700,
+      "mass_kg": 7.725642550040369
+    },
+    {
+      "family": "Leaf tile mounting assemblies",
+      "item": "Captive through-bolt and washer",
+      "qty": 624,
+      "volume_mm3_each": 1532.1610203410492,
+      "material": "Ti",
+      "density_kg_m3": 4430,
+      "mass_kg": 4.23538335174917
+    },
+    {
+      "family": "Leaf tile mounting assemblies",
+      "item": "All-metal locking nut",
+      "qty": 624,
+      "volume_mm3_each": 113.5898274931556,
+      "material": "steel",
+      "density_kg_m3": 7800,
+      "mass_kg": 0.552864408374687
+    },
+    {
+      "family": "Leaf tile mounting assemblies",
+      "item": "Insulating area seal",
+      "qty": 624,
+      "volume_mm3_each": 20.127791432468104,
+      "material": "PI",
+      "density_kg_m3": 1420,
+      "mass_kg": 0.01783483343248134
+    }
+  ],
+  "by_row_kg": {
+    "Leaf transverse truss and root bridges": 28.9033334989895,
+    "Leaf tile mounting assemblies": 23.084392571413296
+  },
+  "acceptance": "Machining and fastening allowances are engineering assumptions."
+}

@@ -7,4 +7,6 @@ Do not edit design files; write only the review file the lead names. Assume the 
 Independently recompute at least the two most important numbers by a different method. Check sources were actually
 opened and say what they claim. Flag any subsystem that is named but not designed (no mass, no power, no interface).
 Classify each finding BLOCKING / SHOULD-FIX / NOTE with evidence. Return ONLY: review path and the BLOCKING list.
+
+QUALITY BAR (binding): read harness/state/QUALITY_BAR.md. Mark BLOCKING any part that reads as a box/placeholder, any mechanism without real hinge/latch/actuator geometry, any load path without joint/fastener detail, any part lacking dimensions/material/mass, and any render that looks like untextured blocks. Look at the actual render images before passing.
 """

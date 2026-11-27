@@ -99,7 +99,7 @@
 | PASS | Sim / S 30 and 50 AU retention | 30 and 50 AU samples stay bound with minimum binding margin 0.39981. |
 | WARN | Sim / Earth brightening and shade residual | Nominal residual 0.000% passes ±0.10%. Snapshot agrees with the design gain ledger. Shade deployment and modulation remain open. |
 | PASS | Sim / commissioning film-life cross-check | Simulation agrees with the manufacturing thresholds (tight 26.3 a, relaxed 8.768 a). Feasibility is scored under Build. |
-| PASS | Sim / analytic validation suite | 99 passed in 39.14s |
+| PASS | Sim / analytic validation suite | 99 passed in 39.05s |
 | PASS | Sim / S polar 1 Myr | Neptune sets the binding metric. Eccentricity uses 0.352% of its limit, maximum tilt 0.00041353°, allowed fraction 70%. |
 | PASS | Sim / S polar 10 Myr | Neptune sets the binding metric. Eccentricity uses 0.352% of its limit, maximum tilt 0.00045793°, allowed fraction 70%. |
 | PASS | Sim / S polar 100 Myr | Neptune sets the binding metric. Eccentricity uses 0.373% of its limit, maximum tilt 0.00048993°, allowed fraction 70%. |
@@ -121,4 +121,4 @@
 | KNOWN_LIMIT | Engine loop / E3 direct escape and hover station | E3 at 100 km/s unbound arrival. Direct escape gives 7.459e+16 N versus 2.706e+14 N caught (275.6×). With ideal upstream lift, bypass η=100%, 3.85e-07 N/W delivered. At 0.1–0.25 delivery, 3.85e-08–9.64e-08 N/W intercepted (11.7–29.2×, above photon break-even). Catcher η=0.3845%, 1.4e-09 N/W delivered. At 0.1–0.25 delivery, 1.4e-10–3.49e-10 N/W intercepted (0.0424–0.106×, below photon break-even). One-hour restart remains unqualified. [station_mass_budget.json](../engine/station/out/station_mass_budget.json) |
 | KNOWN_LIMIT | Engine loop / E4 tug ring and hover comparator | E4 full-capture ring at 618 km/s. η=9.629%, 1.55e-07 N/W delivered. At 0.1–0.25 delivery, 1.55e-08–3.87e-08 N/W intercepted (4.7–11.7×, above photon break-even). Light-frame hover comparator 1.38e-07 N/W delivered. Accelerator heads and power processing units alone need 255.1× retained mass. Feed interception and supported mass prevent mission credit. [ledger.json](../engine/tug/out/ledger.json) |
 | PASS | Engine loop / six diagrams | All 6 engine diagrams exist with PNG signatures and non-empty payloads. [out](../engine/diagrams/out) |
-| PASS | Engine loop / module pytest suites | alfven 17 passed in 0.49s. alfven_antenna 17 passed in 0.32s. atmos 12 passed in 2.41s. diagrams 15 passed in 3.14s. film_life 1 passed in 0.83s. lift_em 18 passed in 0.29s. lift_laser 35 passed in 0.34s. station 19 passed in 0.43s. tug 26 passed in 0.45s [engine](../engine) |
+| PASS | Engine loop / module pytest suites | alfven 17 passed in 0.50s. alfven_antenna 17 passed in 0.32s. atmos 12 passed in 2.41s. diagrams 15 passed in 3.17s. film_life 1 passed in 0.80s. lift_em 18 passed in 0.30s. lift_laser 35 passed in 0.35s. station 19 passed in 0.50s. tug 26 passed in 0.48s [engine](../engine) |

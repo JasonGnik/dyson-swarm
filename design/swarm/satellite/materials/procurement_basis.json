@@ -1,0 +1,770 @@
+{
+  "basis": "Current purchase and routing design targets before STEP stock readback. All unsourced amounts are design ASSUMPTIONS.",
+  "parts": [
+    {
+      "id": "generator/Diced active cells",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 160000,
+      "unit_mass_kg": 0.00050328,
+      "mass_kg": 80.52480000000001
+    },
+    {
+      "id": "generator/Segmented cover slips",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 160000,
+      "unit_mass_kg": 0.0004558225,
+      "mass_kg": 72.9316
+    },
+    {
+      "id": "generator/Blanket carrier",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 100,
+      "unit_mass_kg": 0.22187500000000002,
+      "mass_kg": 22.1875
+    },
+    {
+      "id": "generator/Cell bond pads",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 160000,
+      "unit_mass_kg": 8.280000000000001e-05,
+      "mass_kg": 13.248000000000001
+    },
+    {
+      "id": "generator/Rear dielectric emitter",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 100,
+      "unit_mass_kg": 0.11625,
+      "mass_kg": 11.625
+    },
+    {
+      "id": "generator/Serpentine traces",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 320000,
+      "unit_mass_kg": 5.5848000000000005e-05,
+      "mass_kg": 17.871360000000003
+    },
+    {
+      "id": "generator/Bypass dies with bonds",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 80000,
+      "unit_mass_kg": 4.5e-05,
+      "mass_kg": 3.6
+    },
+    {
+      "id": "generator/String blocking and fuse",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 500,
+      "unit_mass_kg": 0.0009,
+      "mass_kg": 0.45
+    },
+    {
+      "id": "generator/Cassette strain relief and latch",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 100,
+      "unit_mass_kg": 0.095,
+      "mass_kg": 9.5
+    },
+    {
+      "id": "generator/Fold hinge tapes",
+      "assembly": "generator",
+      "subsystem": "PV cassette",
+      "count": 800,
+      "unit_mass_kg": 0.0032,
+      "mass_kg": 2.56
+    },
+    {
+      "id": "generator/Wing longitudinal tube segments",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 80,
+      "unit_mass_kg": 0.997267171955544,
+      "mass_kg": 79.78137375644353
+    },
+    {
+      "id": "generator/Deployable battens",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 24,
+      "unit_mass_kg": 0.5952532680389261,
+      "mass_kg": 14.286078432934225
+    },
+    {
+      "id": "generator/Keyed sleeve and captive pin",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 80,
+      "unit_mass_kg": 0.088,
+      "mass_kg": 7.039999999999999
+    },
+    {
+      "id": "generator/Perimeter tension cable",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 8,
+      "unit_mass_kg": 1.3783737767625217,
+      "mass_kg": 11.026990214100174
+    },
+    {
+      "id": "generator/Cross ties",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 24,
+      "unit_mass_kg": 0.032,
+      "mass_kg": 0.768
+    },
+    {
+      "id": "generator/Spring takeup and load cell",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 16,
+      "unit_mass_kg": 0.35,
+      "mass_kg": 5.6
+    },
+    {
+      "id": "generator/Wing root gimbal and bearing",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 4,
+      "unit_mass_kg": 5.789751924963921,
+      "mass_kg": 23.159007699855685
+    },
+    {
+      "id": "generator/Cant motor encoder and fail-feather spring",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 4,
+      "unit_mass_kg": 4.670545287824001,
+      "mass_kg": 18.682181151296003
+    },
+    {
+      "id": "generator/Deployment drums brakes and ratchets",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 8,
+      "unit_mass_kg": 1.8,
+      "mass_kg": 14.4
+    },
+    {
+      "id": "generator/Hub yoke and panel frames",
+      "assembly": "generator",
+      "subsystem": "structure",
+      "count": 1,
+      "unit_mass_kg": 52.0871032874781,
+      "mass_kg": 52.0871032874781
+    },
+    {
+      "id": "generator/Grapple sockets and mating guides",
+      "assembly": "generator",
+      "subsystem": "repair",
+      "count": 8,
+      "unit_mass_kg": 0.592318392181943,
+      "mass_kg": 4.738547137455544
+    },
+    {
+      "id": "generator/Cassette edge jumper plug",
+      "assembly": "generator",
+      "subsystem": "repair",
+      "count": 100,
+      "unit_mass_kg": 0.037,
+      "mass_kg": 3.6999999999999997
+    },
+    {
+      "id": "generator/Tether points guide saddles fasteners",
+      "assembly": "generator",
+      "subsystem": "repair",
+      "count": 400,
+      "unit_mass_kg": 0.018,
+      "mass_kg": 7.199999999999999
+    },
+    {
+      "id": "generator/Wing quadrant MPPT power stages",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 20,
+      "unit_mass_kg": 2.5,
+      "mass_kg": 50.0
+    },
+    {
+      "id": "generator/MPPT cold spreaders",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 20,
+      "unit_mass_kg": 2.376,
+      "mass_kg": 47.519999999999996
+    },
+    {
+      "id": "generator/MPPT radiating fins",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 40,
+      "unit_mass_kg": 1.89,
+      "mass_kg": 75.6
+    },
+    {
+      "id": "generator/MPPT laminated graphite spreader",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 40,
+      "unit_mass_kg": 1.6,
+      "mass_kg": 64.0
+    },
+    {
+      "id": "generator/Local cassette tap pair",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 100,
+      "unit_mass_kg": 0.3132,
+      "mass_kg": 31.319999999999997
+    },
+    {
+      "id": "generator/Wing HV trunk pair",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 4,
+      "unit_mass_kg": 4.45332829608,
+      "mass_kg": 17.81331318432
+    },
+    {
+      "id": "generator/Trunk and tap insulation",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 1,
+      "unit_mass_kg": 26.13410989736583,
+      "mass_kg": 26.13410989736583
+    },
+    {
+      "id": "generator/1 kV rail isolators and bus bars",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 6,
+      "unit_mass_kg": 1.55,
+      "mass_kg": 9.3
+    },
+    {
+      "id": "generator/Flight and power supervision computer",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 3,
+      "unit_mass_kg": 0.95,
+      "mass_kg": 2.8499999999999996
+    },
+    {
+      "id": "generator/Star tracker and baffle",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 2,
+      "unit_mass_kg": 0.85,
+      "mass_kg": 1.7
+    },
+    {
+      "id": "generator/Sun head",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 8,
+      "unit_mass_kg": 0.038,
+      "mass_kg": 0.304
+    },
+    {
+      "id": "generator/IMU and holdover clock",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 2,
+      "unit_mass_kg": 0.29,
+      "mass_kg": 0.58
+    },
+    {
+      "id": "generator/Crosslink transceiver with shutter",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 2,
+      "unit_mass_kg": 1.4,
+      "mass_kg": 2.8
+    },
+    {
+      "id": "generator/Wheel motor and rotor",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 4,
+      "unit_mass_kg": 1.65,
+      "mass_kg": 6.6
+    },
+    {
+      "id": "generator/Variable reflectance trim patches",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 16,
+      "unit_mass_kg": 0.081,
+      "mass_kg": 1.296
+    },
+    {
+      "id": "generator/Battery modules",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 4,
+      "unit_mass_kg": 5.0,
+      "mass_kg": 20.0
+    },
+    {
+      "id": "generator/Isolated battery boost and 48 V rails",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 2,
+      "unit_mass_kg": 1.8,
+      "mass_kg": 3.6
+    },
+    {
+      "id": "generator/Local harness telemetry and heater straps",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 8,
+      "unit_mass_kg": 0.27,
+      "mass_kg": 2.16
+    },
+    {
+      "id": "generator/Bus thermal shield and emitter",
+      "assembly": "generator",
+      "subsystem": "flight services",
+      "count": 2,
+      "unit_mass_kg": 7,
+      "mass_kg": 14
+    },
+    {
+      "id": "generator/Vane reflective foil",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 8,
+      "unit_mass_kg": 0.29159999999999997,
+      "mass_kg": 2.3327999999999998
+    },
+    {
+      "id": "generator/Vane rear oxide emitter and optical overcoat",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 8,
+      "unit_mass_kg": 0.13176,
+      "mass_kg": 1.05408
+    },
+    {
+      "id": "generator/Vane edge rails",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 32,
+      "unit_mass_kg": 0.15039118191999698,
+      "mass_kg": 4.812517821439903
+    },
+    {
+      "id": "generator/Vane radial battens",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 32,
+      "unit_mass_kg": 0.09849901420245803,
+      "mass_kg": 3.151968454478657
+    },
+    {
+      "id": "generator/Vane outrigger and telescoping sleeve",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 8,
+      "unit_mass_kg": 1.7261252214815679,
+      "mass_kg": 13.809001771852543
+    },
+    {
+      "id": "generator/Vane root azimuth and elevation set",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 8,
+      "unit_mass_kg": 1.318537259333148,
+      "mass_kg": 10.548298074665183
+    },
+    {
+      "id": "generator/Vane tip driver and sun-angle resolver",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 8,
+      "unit_mass_kg": 0.2,
+      "mass_kg": 1.6
+    },
+    {
+      "id": "generator/Vane feed and telemetry loom",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 8,
+      "unit_mass_kg": 0.27,
+      "mass_kg": 2.16
+    },
+    {
+      "id": "generator/Vane folding latches and cleats",
+      "assembly": "generator",
+      "subsystem": "photon control",
+      "count": 8,
+      "unit_mass_kg": 0.21,
+      "mass_kg": 1.68
+    },
+    {
+      "id": "generator/Mg propulsion head",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 4.5,
+      "mass_kg": 9.0
+    },
+    {
+      "id": "generator/Dry electron emitter insert",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 8,
+      "unit_mass_kg": 0.074,
+      "mass_kg": 0.592
+    },
+    {
+      "id": "generator/Solid feed cartridge housing",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 2.6,
+      "mass_kg": 5.2
+    },
+    {
+      "id": "generator/Magnesium feedstock",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 32.0,
+      "mass_kg": 64.0
+    },
+    {
+      "id": "generator/Heater shutter and feed drive",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 1.7574352878901474,
+      "mass_kg": 3.5148705757802947
+    },
+    {
+      "id": "generator/Power processor and isolation",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 2.8,
+      "mass_kg": 5.6
+    },
+    {
+      "id": "generator/Pod balancing gimbal",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 2.2,
+      "mass_kg": 4.4
+    },
+    {
+      "id": "generator/Axial telescoping pod mast",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 4.2,
+      "mass_kg": 8.4
+    },
+    {
+      "id": "generator/Propulsion HV feeder pair",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 0.06696,
+      "mass_kg": 0.13392
+    },
+    {
+      "id": "generator/Propulsion isolation jacket and shield",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 2,
+      "unit_mass_kg": 0.18,
+      "mass_kg": 0.36
+    },
+    {
+      "id": "generator/Pod radiator petals",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 8,
+      "unit_mass_kg": 3.375,
+      "mass_kg": 27.0
+    },
+    {
+      "id": "generator/Pod solid spreader straps",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 8,
+      "unit_mass_kg": 0.7248289998197153,
+      "mass_kg": 5.798631998557722
+    },
+    {
+      "id": "generator/Pod radiator coating and root clamps",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 8,
+      "unit_mass_kg": 0.16,
+      "mass_kg": 1.28
+    },
+    {
+      "id": "generator/Sealed Ti water heat pipe and wick",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 16,
+      "unit_mass_kg": 0.135,
+      "mass_kg": 2.16
+    },
+    {
+      "id": "generator/Water charge in heat pipes",
+      "assembly": "generator",
+      "subsystem": "metal propulsion",
+      "count": 16,
+      "unit_mass_kg": 0.02,
+      "mass_kg": 0.32
+    },
+    {
+      "id": "host/Radiating tile faceplate",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 156,
+      "unit_mass_kg": 3.24,
+      "mass_kg": 505.44000000000005
+    },
+    {
+      "id": "host/Emitter finish and dielectric",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 156,
+      "unit_mass_kg": 1.27,
+      "mass_kg": 198.12
+    },
+    {
+      "id": "host/Tile ribs and keyed clips",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 624,
+      "unit_mass_kg": 0.055,
+      "mass_kg": 34.32
+    },
+    {
+      "id": "host/Solid TIM and copper spreader",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 9984,
+      "unit_mass_kg": 0.0092,
+      "mass_kg": 91.8528
+    },
+    {
+      "id": "host/Compute package",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 9984,
+      "unit_mass_kg": 0.0048,
+      "mass_kg": 47.923199999999994
+    },
+    {
+      "id": "host/Card SRAM local POL and board",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 2496,
+      "unit_mass_kg": 0.058,
+      "mass_kg": 144.768
+    },
+    {
+      "id": "host/Leaf backbone segments",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 42,
+      "unit_mass_kg": 0.7,
+      "mass_kg": 29.4
+    },
+    {
+      "id": "host/Leaf root hinge and service actuator",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 4,
+      "unit_mass_kg": 2.8,
+      "mass_kg": 11.2
+    },
+    {
+      "id": "host/Regulated 1 kV to 48 V converter",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 8,
+      "unit_mass_kg": 6.5,
+      "mass_kg": 52.0
+    },
+    {
+      "id": "host/Converter dry radiator fins",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 8,
+      "unit_mass_kg": 3.24,
+      "mass_kg": 25.92
+    },
+    {
+      "id": "host/Endpoint graphite spreader",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 8,
+      "unit_mass_kg": 3.6,
+      "mass_kg": 28.8
+    },
+    {
+      "id": "host/Root to endpoint conductor",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 2,
+      "unit_mass_kg": 1.296,
+      "mass_kg": 2.592
+    },
+    {
+      "id": "host/Leaf distribution trunk conductors",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 8,
+      "unit_mass_kg": 7.938,
+      "mass_kg": 63.504
+    },
+    {
+      "id": "host/Tile 48 V feeds and fuses",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 156,
+      "unit_mass_kg": 0.14320000000000002,
+      "mass_kg": 22.3392
+    },
+    {
+      "id": "host/Rack protected disconnect",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 2,
+      "unit_mass_kg": 4.8,
+      "mass_kg": 9.6
+    },
+    {
+      "id": "host/Hub to leaf harness insulation",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 8,
+      "unit_mass_kg": 1.0837022515371204,
+      "mass_kg": 8.669618012296963
+    },
+    {
+      "id": "host/Data switch and optical connector",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 8,
+      "unit_mass_kg": 0.45,
+      "mass_kg": 3.6
+    },
+    {
+      "id": "host/Leaf shielding and service ties",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 156,
+      "unit_mass_kg": 0.059,
+      "mass_kg": 9.203999999999999
+    },
+    {
+      "id": "host/Endpoint high-voltage branches",
+      "assembly": "host",
+      "subsystem": "endpoint distribution",
+      "count": 8,
+      "unit_mass_kg": 0.172631970027318,
+      "mass_kg": 1.381055760218544
+    },
+    {
+      "id": "host/Endpoint low-voltage downleads",
+      "assembly": "host",
+      "subsystem": "endpoint distribution",
+      "count": 8,
+      "unit_mass_kg": 1.181917963765753,
+      "mass_kg": 9.455343710126025
+    },
+    {
+      "id": "generator/Wing station split power leads",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 20,
+      "unit_mass_kg": 0.34953148984349874,
+      "mass_kg": 6.990629796869975
+    },
+    {
+      "id": "generator/MPPT fin selective finish",
+      "assembly": "generator",
+      "subsystem": "generator PMAD",
+      "count": 40,
+      "unit_mass_kg": 1.27,
+      "mass_kg": 50.8
+    },
+    {
+      "id": "host/Endpoint fin selective finish",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 8,
+      "unit_mass_kg": 1.27,
+      "mass_kg": 10.16
+    },
+    {
+      "id": "host/Leaf harness thermal saddles",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 4,
+      "unit_mass_kg": 4.317770741773178,
+      "mass_kg": 17.271082967092713
+    },
+    {
+      "id": "host/Leaf transverse truss and root bridges",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 2,
+      "unit_mass_kg": 14.711390395659686,
+      "mass_kg": 29.422780791319372
+    },
+    {
+      "id": "host/Leaf tile mounting assemblies",
+      "assembly": "host",
+      "subsystem": "local compute host",
+      "count": 624,
+      "unit_mass_kg": 0.0371398891298449,
+      "mass_kg": 23.175290817023217
+    }
+  ],
+  "mass_balance_kg": {
+    "pair_wet": 2471.3620553129704
+  },
+  "coating": {
+    "lot_basis": "ASSUMPTION: cured apparent density at or below 2500 kg/m³ with 0.254 mm mean dry gauge. Weigh each batch on coupons and weigh the finished panel. Reject or re-budget an overweight batch.",
+    "vendor_product": "https://www.aztechnology.com/product/38/az-410",
+    "vendor_ingredients": "https://www.aztechnology.com/uploadimage/176063322799353.pdf",
+    "optical_measurement_basis": "Manufacturer specifies 8–12 mil dry for low solar absorptance, ASTM E903, and quotes thermal emittance by ASTM E408. Verify hemispherical response and angular dependence for the deployed radiator.",
+    "vendor_thick_coat_mil_range": [
+      8.0,
+      12.0
+    ],
+    "vendor_solar_absorptance_range": [
+      0.06,
+      0.1
+    ],
+    "vendor_thermal_emittance_range": [
+      0.88,
+      0.94
+    ],
+    "gross_area_m2": 408.0,
+    "density_cap_kg_m3": 2500.0,
+    "gauge_m": 0.000254,
+    "allocated_areal_mass_kg_m2": 0.635,
+    "gross_finish_mass_kg": 259.08,
+    "mass_change_per_100kg_m3_density_increase_kg": 10.3632,
+    "optical_area_basis": "Gross two-sided coated stock mass is a provisioning ceiling. Face-to-space view includes opaque hardware, ground and contact masks, incidence and shadows. Covered area cannot be credited with emission to space.",
+    "end_of_life": "0.65 AU ageing under ultraviolet, particles, Mg plume deposition, and cyclic strain remains a qualification test."
+  }
+}

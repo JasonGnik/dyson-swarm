@@ -1,0 +1,73 @@
+# Project design assumptions; dimensions in millimetres. Optical positions follow collector/notes/cad_spec.md.
+densities_kg_m3:
+  CFRP: 1600
+  Ti: 4430
+  steel: 7800
+  Cu: 8950
+  PI: 1420
+  silicon: 2330
+  glass: 2450
+  epoxy: 1150
+  coating: 1550
+  graphite: 2000
+  Mg: 1740
+  water: 1000
+  tungsten: 19300
+  FR4: 1850
+  ceramic: 3000
+  AZ410: 2500
+  CV2946: 1530
+joint:
+  pin_d_mm: 12.0
+  bore_d_mm: 12.25
+  lug_t_mm: 6
+  tongue_t_mm: 8
+  side_clearance_mm: 0.4
+  lug_width_mm: 32
+  lug_length_mm: 52
+  bolt_shank_d_mm: 6
+  bolt_hole_d_mm: 6.6
+  bolt_spacing_mm: 44
+  strut_od_mm: 35
+  strut_wall_mm: 0.8
+  bearing_lug_offset_mm: 220
+hub:
+  strut_anchor_z_mm: 400
+  panel_t_mm: 2
+  lightening_edge_mm: 70
+  optical_aperture_x_mm: 1060
+  optical_aperture_z_mm: 200
+  optical_check_half_angle_deg: 0.35
+render:
+  resolution: [1600, 960]
+  samples: 24
+thermal_install:
+  wing_cant_deg: 32
+  mppt_fin_centres_along_station_mm: 1005
+  mppt_fin_edge_gap_mm: 10
+  cassette_one_way_mm: 7250
+  endpoint_pad_mm: [180, 120]
+selective_finish:
+  dry_gauge_mm: 0.254
+  budget_density_kg_m3: 2500
+mg_feed:
+  vapor_bore_mm: 44
+  vapor_wall_mm: 0.45
+  vapor_line_length_limit_mm: 950
+  throat_id_mm: 18
+  throat_length_mm: 3
+  evaporator_temperature_K: 851
+  hot_surface_area_limit_m2: 0.205
+  radiation_shields: 6
+  foil_mm: 0.025
+  hot_strap_d_mm: 16
+  hot_strap_length_limit_mm: 220
+  hot_strap_count: 4
+  ppu_strap_section_mm: [76, 32]
+  ppu_strap_length_limit_mm: 210
+  ceramic_break_od_mm: 21
+  ceramic_break_id_mm: 13
+  ceramic_break_length_mm: 18
+  pipe_header_contact_mm: [95, 12.7]
+  bellows_free_length_mm: 120
+  bellows_convolutions: 24

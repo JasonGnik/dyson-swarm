@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-11-27T16:39:05.427301+00:00",
+  "generated_utc": "2026-11-27T17:56:04.825606+00:00",
   "inputs_sha256": {
     "archive_v2/calcs/out/01_mirrors.json": "3a0c9de9ee2823cf76eab68ea8993bf67bce369c8a2f57926212d9171e2c0c69",
     "archive_v2/calcs/out/02_engine.json": "abb368957c0d470e90edb10f2825cfbcc257aad629f5539759ccba3fe5f29134",
@@ -396,7 +396,46 @@
     "swarm/traffic/out/verification.json": "3964345d3118f6dabbac76af1054b9270236d2078b4ff92d4b8d12e4f1882c1f",
     "v3/lift_research.md": "98f01ff5215d7a0be2ae2cd322c6f6a0834c44eb641a1aa448deb17652df80c5",
     "v3/out/lift_compare.json": "64b46f7c217cf7537e6593d6d20200227342735592b4bf958decb612aea0e950",
-    "v3_STATUS.md": "786749bc1cc31021be39c530434a548f6dc0784d55bff013f5ea3df0f29699c4"
+    "v3_STATUS.md": "786749bc1cc31021be39c530434a548f6dc0784d55bff013f5ea3df0f29699c4",
+    "swarm/satellite/cad/build.py": "cb3d960bb05cc647e5547f79748a154d6af91205edb41067c6f87da68fb74377",
+    "swarm/satellite/cad/photonics.py": "c066c42dda62bc00e95758aa3c11603498b5411ee33b336a454a9fadfbcb50ad",
+    "review1127/swx/collector.json": "4af3467f85b6fa2bdf24a5deef260a9afd7be7e50d409fa53a96eb041eac7027",
+    "swarm/satellite/materials/build_installed.py": "839410a040cc102ebda53d8e1dd0f0eb94487dfdfb6c2c341be69626ed3579b2",
+    "swarm/satellite/materials/installed_register.json": "fefd920d495ac8399516a7df0d43663b1dcd55a53ee4021a07ad9605264123d1",
+    "cad/v4/exports/station4_v4.bom.json": "9bb21835c1cd81d0685cdeca337ad48f6bbdd4aaaf9df39f44195395113bf372",
+    "swarm/evals/satellite_pair.py": "9f4d38e93cf759e52fee2092e52c19ef9f997f8a54f8506e36b34428bb1a6e0a",
+    "swarm/satellite/cad/pair.step": "64fceaae1c6b31a364b1d4b0e36d61ea5a462d260bbffb08e5de16dfdb4c5344",
+    "swarm/satellite/cad/saddles.py": "76fe30124dd54ee9abe868cbeb614b780986ac8251bc694c3ab06f12a7920c2b",
+    "review1127/swx/common.py": "306bb9288befe5aa15be15762f86b862feca2cf9083f973517c9208dcb36cd1b",
+    "swarm/satellite/cad/saddles.json": "d88e609362bb37dc8f2048743dd45d3395fa743a35ac69443436f2432879a762",
+    "swarm/satellite/cad/station.py": "8722c65c7e532707f79be59b9ee707164cbe2a9ca47f3a9bd7853d7f1d3d5c71",
+    "swarm/satellite/materials/build.py": "27c860d6d9a87caad3a83cfc5c7a49ee41a34058966bc51e76547226dd5a37d2",
+    "swarm/satellite/analysis/results.json": "e109ab6ac85756947ffbd7d71b218e7c258d30c4929cddec1bbf6542f00c7bb9",
+    "swarm/satellite/cad/publication.py": "33e84652c5329c78631075cc3ed6ad39df4e15251560c46d6d916b676e75ef95",
+    "swarm/satellite/analysis/README.md": "e0bb2a86be7b492b803c8387ff9608fd18a8639f99fb554dcfabaf1a8078d086",
+    "swarm/satellite/analysis/operations.py": "25873413b7224f9d3353483686ca38e7045909634eb93c138bec292f555f72a2",
+    "swarm/satellite/materials/cad_balance.py": "34f8e30608d305a2bfaba4fc6ff1916154725d5a725d3bdd0e5c992b71b661e2",
+    "swarm/satellite/materials/component_notes.tsv": "3609532a5ac120af45831e425848e5dc9b8a6fd7e1b47a9b68c599e15aebf450",
+    "swarm/satellite/materials/finish_and_station.py": "58cb38727ebb7c6c4d2e656eeaf6393c4946122ac1bba2e09c2c050c4156b1ac",
+    "cad/v4/exports/station4_v4.step": "cbc4f27a40c8fc9a2c1fa8421942e5a73117a4639e65823fc260fcbfe9a4f326",
+    "calcs/satellite_pair.py": "9ea6f90d292ba28c6e4fcab9e3e4ec579d6bd67aefcf977765277bc8d21f1006",
+    "swarm/satellite/materials/procurement_basis.json": "a278bddf05b54d0596e224fa702be780730183514ab58e22fd9850a3da1802df",
+    "swarm/satellite/cad/mesh.py": "5cd871b445f7ac7714ba2ecc7a56ef786bf0846bb62fd25bfbf05e056823d3c5",
+    "swarm/satellite/cad/params.yaml": "a46b6c5991f01241eecaa64b47e3c5362e8b68afd584fcc637993d14d8cffed6",
+    "swarm/satellite/materials/register.json": "9f6a1060740641fbfb2412e5d497633da9e9cb69a20f8f62b40c3672e5606a50",
+    "swarm/satellite/cad/mppt_wiring.json": "00ca19da525ebeb20b55e7fb392854a6fcae9f95fff8d6ee381e8e145b1be07a",
+    "swarm/satellite/cad/mass_properties.json": "f56be02aee795964350d831ef2c5f07084b1eda1983a1aee9bd443b98674d10c",
+    "swarm/satellite/analysis/service.py": "b6814256300d804ce05dd6e94f9a8e980ca4f590c798a1601f2a6ca2328a9abd",
+    "swarm/satellite/cad/equipment.py": "00ac49a916a444fab053b4dcf80856983fac0b42dbba39227bbd8d3eb1ecfd6d",
+    "swarm/satellite/materials/saddle_budget.py": "ad6e306bbdca040a76b668f06f2a79c14d8d635b4c1b23a82b6d94d71dcbc5d1",
+    "swarm/satellite/cad/routes.py": "a2fc3207c5737f3e86d2718b8adc910ed7c9198581586bf7f0d4d3e2038f8de5",
+    "swarm/satellite/analysis/radiation.py": "f447b297b9238f15067b270a3988ec39134a914bc28e8040bf68aef058e45c94",
+    "swarm/satellite/cad/render.py": "e77d139430ba7611990fd22efb71c212d6c22e325d4eef3cfc661c1882e09d42",
+    "swarm/satellite/cad/geometry.py": "fa6beeb94429e61a2df961671617e8408a823b7f94db87890f02117e2882d4ae",
+    "swarm/satellite/materials/README.md": "a674e956e66dea9d66590859988f54049c3fe684b95ee5c284dc33f3094a8f3f",
+    "swarm/satellite/cad/routing.json": "41e93a84a797f9e04c9b51c5b7747b7237e52118b7c1360493fedb94017a62b6",
+    "swarm/satellite/cad/components.py": "0e49b109c870f2b94357e70772419966840408a9cbc728cf12a9bf89844b98bc",
+    "review1127/swx/collector.py": "1b9c01bf28ab628785c5da55e060cf5248c1ce387280750f35ec821bf6ef435e"
   },
   "counts": {
     "massdriver": {
@@ -476,13 +515,19 @@
       "FAIL": 0,
       "WARN": 4,
       "KNOWN_LIMIT": 0
+    },
+    "satellite": {
+      "PASS": 27,
+      "FAIL": 1,
+      "WARN": 0,
+      "KNOWN_LIMIT": 2
     }
   },
   "totals": {
-    "PASS": 139,
-    "FAIL": 0,
+    "PASS": 166,
+    "FAIL": 1,
     "WARN": 101,
-    "KNOWN_LIMIT": 17
+    "KNOWN_LIMIT": 19
   },
   "execution_errors": [],
   "checks": [
@@ -14667,6 +14712,622 @@
       "metrics": {
         "hashed_files": 395,
         "changed_during_run": []
+      },
+      "sources": [],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Reference configuration before installation allowances",
+      "status": "PASS",
+      "detail": "Independently sum physical article counts and unit masses. The 48 V host is charged once.",
+      "metrics": {
+        "comparisons": 5,
+        "mismatches": 0,
+        "worst": "wet generator kg",
+        "published": 961.1159886793965,
+        "independent": 961.1159886793965,
+        "examples": []
+      },
+      "sources": [
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json",
+        "collector/params.yaml"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Recompute satellite/analysis/results.json",
+      "status": "FAIL",
+      "detail": "Reran the producer in the project interpreter and compared every numeric and categorical field.",
+      "metrics": {
+        "changed_fields": 2,
+        "first_differences": [
+          "/input_sha256/cad/routing.json",
+          "/input_sha256/materials/installed_register.json"
+        ]
+      },
+      "sources": [
+        "satellite/analysis/results.json",
+        "../calcs/satellite_pair.py",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json",
+        "collector/out/industrial_control.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Reference propulsion and thermal boundary",
+      "status": "PASS",
+      "detail": "Use the full grown wet pair for the rocket equation. Integrate the projected PV aperture and independently sum regulated and radiated heat paths.",
+      "metrics": {
+        "comparisons": 5,
+        "mismatches": 0,
+        "worst": "usable propulsion delta-v m/s",
+        "published": 258.08218236643614,
+        "independent": 258.0821823664353,
+        "examples": []
+      },
+      "sources": [
+        "satellite/analysis/results.json",
+        "../calcs/satellite_pair.py",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json",
+        "collector/out/industrial_control.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Candidate power balance at the compute rails",
+      "status": "PASS",
+      "detail": "Sum every tile and endpoint loss for each operating mode. Check customer and spacecraft meters.",
+      "metrics": {
+        "comparisons": 30,
+        "mismatches": 0,
+        "worst": "cases/partial_service net power sinks W",
+        "published": 56842.64315243685,
+        "independent": 56842.64315250094,
+        "examples": []
+      },
+      "sources": [
+        "satellite/analysis/results.json",
+        "satellite/analysis/service.py",
+        "satellite/cad/routing.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Candidate component operating budgets",
+      "status": "PASS",
+      "detail": "Check finite rail power, input-voltage and solar ceilings and electrical and radiative conservation.",
+      "metrics": {
+        "cases": [
+          "aged_combined_screen",
+          "blocked_board_screen",
+          "cases/full_burn",
+          "cases/nominal",
+          "cases/partial_service"
+        ],
+        "violations": []
+      },
+      "sources": [
+        "satellite/analysis/results.json",
+        "satellite/analysis/service.py",
+        "satellite/cad/routing.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Installed spacecraft mass and controlled-orbit impulse budget",
+      "status": "PASS",
+      "detail": "Recompute the rocket equation, reserves and each worst-window requirement on the installed pair.",
+      "metrics": {
+        "comparisons": 17,
+        "mismatches": 0,
+        "worst": "generator installed kg",
+        "published": 1080.321076984332,
+        "independent": 1080.321076984332,
+        "examples": []
+      },
+      "sources": [
+        "satellite/analysis/results.json",
+        "../calcs/satellite_pair.py",
+        "satellite/materials/installed_register.json",
+        "satellite/cad/params.yaml",
+        "satellite/cad/routing.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Installed hinge loads, wheel momentum, deployment reserve and optical link",
+      "status": "PASS",
+      "detail": "Use actual pin and tongue sizes, battery draw and the Gaussian irradiance at the far edge of each receiver.",
+      "metrics": {
+        "comparisons": 12,
+        "mismatches": 0,
+        "worst": "500000.0 m link margin dB",
+        "published": 3.686631978792297,
+        "independent": 3.6866319787922963,
+        "examples": []
+      },
+      "sources": [
+        "satellite/analysis/results.json",
+        "../calcs/satellite_pair.py",
+        "satellite/materials/installed_register.json",
+        "satellite/cad/params.yaml",
+        "satellite/cad/routing.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Fitted cable paths under load",
+      "status": "PASS",
+      "detail": "Independently solve the 48 V tile network and 1 kV feeder using the hottest fitted path in each voltage family. Include both poles and bolted contacts.",
+      "metrics": {
+        "comparisons": 35,
+        "mismatches": 0,
+        "worst": "cases/partial_service leaf_trunk_loss_W",
+        "published": 646.9431578581799,
+        "independent": 646.9431578599994,
+        "examples": []
+      },
+      "sources": [
+        "satellite/analysis/results.json",
+        "satellite/cad/routing.json",
+        "satellite/analysis/service.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Material register covers every released part exactly once",
+      "status": "PASS",
+      "detail": "Pair article and part name must identify a unique physical procurement row.",
+      "metrics": {
+        "published": 84,
+        "source": 84,
+        "missing": [],
+        "extra": []
+      },
+      "sources": [
+        "satellite/materials/register.json",
+        "satellite/materials/build.py",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Material register quantities, component masses and composition fractions",
+      "status": "PASS",
+      "detail": "Trace quantity and unit mass to the released industrial generator and compute host. Verify conservation for each material recipe.",
+      "metrics": {
+        "comparisons": 357,
+        "mismatches": 0,
+        "worst": "Si material inventory kg",
+        "published": 170.82541656,
+        "independent": 170.82541655999998,
+        "examples": []
+      },
+      "sources": [
+        "satellite/materials/register.json",
+        "satellite/materials/build.py",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Component construction, geometry, energy path and failure information",
+      "status": "PASS",
+      "detail": "Every installed part has manufacturing, interface, geometry and fault information for review.",
+      "metrics": {
+        "incomplete": []
+      },
+      "sources": [
+        "satellite/materials/register.json",
+        "satellite/materials/build.py",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Recompute satellite/materials/register.json",
+      "status": "PASS",
+      "detail": "Reran the producer in the project interpreter and compared every numeric and categorical field.",
+      "metrics": {
+        "changed_fields": 0,
+        "first_differences": []
+      },
+      "sources": [
+        "satellite/materials/register.json",
+        "satellite/materials/build.py",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Installed configuration change ledger",
+      "status": "PASS",
+      "detail": "Detect every added or changed procurement row and retain the source article identity.",
+      "metrics": {
+        "changed_parts": 21,
+        "missed_changes": [],
+        "extra_changes": []
+      },
+      "sources": [
+        "satellite/materials/installed_register.json",
+        "satellite/materials/build_installed.py",
+        "satellite/materials/register.json",
+        "satellite/cad/routing.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Installed wet, dry, harness and component mass",
+      "status": "PASS",
+      "detail": "Rebuild mass balances and actual route resistance by physical variant; the eight endpoints have 16 round-trip circuits.",
+      "metrics": {
+        "comparisons": 198,
+        "mismatches": 0,
+        "worst": "host/Endpoint low-voltage downleads circuit mass sum kg",
+        "published": 9.455343710126025,
+        "independent": 9.45534371012602,
+        "examples": []
+      },
+      "sources": [
+        "satellite/materials/installed_register.json",
+        "satellite/materials/build_installed.py",
+        "satellite/materials/register.json",
+        "satellite/cad/routing.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Recompute satellite/materials/installed_register.json",
+      "status": "PASS",
+      "detail": "Reran the producer in the project interpreter and compared every numeric and categorical field.",
+      "metrics": {
+        "changed_fields": 0,
+        "first_differences": []
+      },
+      "sources": [
+        "satellite/materials/installed_register.json",
+        "satellite/materials/build_installed.py",
+        "satellite/materials/register.json",
+        "satellite/cad/routing.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Individual power circuits and return conductors",
+      "status": "PASS",
+      "detail": "Each voltage family has one positive and one negative pole for each of eight endpoints.",
+      "metrics": {
+        "poles": 32,
+        "missing": [],
+        "extra": []
+      },
+      "sources": [
+        "satellite/cad/routing.json",
+        "satellite/cad/params.yaml",
+        "../params.yaml"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Routed conductor lengths, sleeve masses and hot resistances",
+      "status": "PASS",
+      "detail": "Reintegrate every centreline in SI units. Use the annular jacket and both connector interfaces.",
+      "metrics": {
+        "comparisons": 128,
+        "mismatches": 0,
+        "worst": "('Endpoint low-voltage downleads', -1, -1, 0, 1) sleeve kg",
+        "published": 0.09381404690348161,
+        "independent": 0.09381404690348158,
+        "examples": []
+      },
+      "sources": [
+        "satellite/cad/routing.json",
+        "satellite/cad/params.yaml",
+        "../params.yaml"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Split power station circuit completeness",
+      "status": "PASS",
+      "detail": "Verify both poles of each input and output path for each half of the converter.",
+      "metrics": {
+        "distinct_paths": 8
+      },
+      "sources": [
+        "satellite/cad/mppt_wiring.json",
+        "satellite/materials/installed_register.json",
+        "satellite/cad/station.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Split power station material and resistance",
+      "status": "PASS",
+      "detail": "Recalculate installed branch lengths, aluminium, insulating stock, terminations and actual round-trip contact paths.",
+      "metrics": {
+        "comparisons": 36,
+        "mismatches": 0,
+        "worst": "installed mass kg",
+        "published": 6.990629796869975,
+        "independent": 6.990629796869976,
+        "examples": []
+      },
+      "sources": [
+        "satellite/cad/mppt_wiring.json",
+        "satellite/materials/installed_register.json",
+        "satellite/cad/station.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Selective coating coverage and carried dry mass",
+      "status": "PASS",
+      "detail": "Multiply the two-face gross areas by the project dry gauge and density allowance.",
+      "metrics": {
+        "comparisons": 3,
+        "mismatches": 0,
+        "worst": "MPPT fin selective finish full-face kg",
+        "published": 50.8,
+        "independent": 50.8,
+        "examples": []
+      },
+      "sources": [
+        "satellite/materials/installed_register.json",
+        "satellite/cad/params.yaml",
+        "satellite/cad/mppt_wiring.json",
+        "satellite/analysis/results.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Split converter cable power and dissipation",
+      "status": "PASS",
+      "detail": "Recalculate worst hot-loop drops for every installed channel at each solar-dispatch point.",
+      "metrics": {
+        "comparisons": 7,
+        "mismatches": 0,
+        "worst": "cases/nominal split station leads W",
+        "published": 279.53763724307646,
+        "independent": 279.53763724307663,
+        "examples": []
+      },
+      "sources": [
+        "satellite/materials/installed_register.json",
+        "satellite/cad/params.yaml",
+        "satellite/cad/mppt_wiring.json",
+        "satellite/analysis/results.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Leaf conductor saddle and bond stock",
+      "status": "PASS",
+      "detail": "Weight fitted stock by actual developed length and repeated leaf count.",
+      "metrics": {
+        "comparisons": 6,
+        "mismatches": 0,
+        "worst": "carried kg including the blank allowance",
+        "published": 17.271082967092713,
+        "independent": 17.271082967092553,
+        "examples": []
+      },
+      "sources": [
+        "satellite/cad/saddles.json",
+        "satellite/materials/installed_register.json",
+        "satellite/cad/params.yaml"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Nominal installed satellite design margins",
+      "status": "PASS",
+      "detail": "Report the nominal operating target, simultaneous propulsion duty, installation screens and clear-lane reserve. Environmental fault, endurance and hardware qualification remain separate.",
+      "metrics": {
+        "unmet_design_targets": [],
+        "nominal_rail_W": 100000.0,
+        "burn_rail_W": 99999.99999999999,
+        "clear_reserve_m_s": 10.070827365510695
+      },
+      "sources": [
+        "satellite/analysis/results.json",
+        "satellite/analysis/operations.py",
+        "satellite/analysis/service.py"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Comparable STEP counts against the station reference",
+      "status": "PASS",
+      "detail": "Count leaf placements and the solid bodies inside them. The geometric signature groups equal solid count, face count and volume to seven significant digits; it screens repetitions. The critic separately reviews mechanical detail and rendered appearance.",
+      "metrics": {
+        "satellite": {
+          "named_leaf_definitions": 480,
+          "physical_placements": 934131,
+          "placed_solid_bodies": 936820,
+          "distinct_solid_face_volume_signatures": 428
+        },
+        "station": {
+          "named_leaf_definitions": 626,
+          "physical_placements": 626,
+          "placed_solid_bodies": 626,
+          "distinct_solid_face_volume_signatures": 58
+        }
+      },
+      "sources": [
+        "satellite/cad/pair.step",
+        "satellite/cad/mass_properties.json",
+        "../cad/v4/exports/station4_v4.step",
+        "../cad/v4/exports/station4_v4.bom.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Released STEP masters match material declarations",
+      "status": "PASS",
+      "detail": "Walk the full XCAF assembly tree and match every distinct master to a mass assignment.",
+      "metrics": {
+        "missing": [],
+        "extra": [],
+        "distinct_masters": 480
+      },
+      "sources": [
+        "satellite/cad/pair.step",
+        "satellite/cad/mass_properties.json",
+        "satellite/cad/params.yaml",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "STEP quantities and physical volumes",
+      "status": "PASS",
+      "detail": "Measure OpenCascade volume directly on each reopened STEP master in mm\u00b3 and count physical placements.",
+      "metrics": {
+        "comparisons": 1862,
+        "mismatches": 0,
+        "worst": "1 kV rail isolators and bus bars / card edge connector geometry mass kg",
+        "published": 0.19021547520000004,
+        "independent": 0.19021547519999998,
+        "examples": []
+      },
+      "sources": [
+        "satellite/cad/pair.step",
+        "satellite/cad/mass_properties.json",
+        "satellite/cad/params.yaml",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "CAD material volumes and separate equipment allowances",
+      "status": "PASS",
+      "detail": "Density times actual repeated B-rep volume for stock, separate allocated masses for packaged equipment.",
+      "metrics": {
+        "comparisons": 102,
+        "mismatches": 0,
+        "worst": "combined kg",
+        "published": 2365.46492098576,
+        "independent": 2365.464920985716,
+        "examples": []
+      },
+      "sources": [
+        "satellite/cad/pair.step",
+        "satellite/cad/mass_properties.json",
+        "satellite/cad/params.yaml",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Installed CAD mass against the per-subsystem design targets",
+      "status": "KNOWN_LIMIT",
+      "detail": "Compare against the independent installed bill and report every subsystem exceeding its target.",
+      "metrics": {
+        "published_kg": 2407.841377434066,
+        "material_volume_kg": 2019.3092772312784,
+        "equipment_allowance_kg": 346.1556437544376,
+        "difference_pct": -1.7599355524618776,
+        "outside_5pct": [
+          "structure"
+        ],
+        "subsystem_differences_pct": {
+          "PV cassette": -1.4091365007946832,
+          "structure": -7.1533059568840045,
+          "repair": -0.6470584256305645,
+          "generator PMAD": -0.7362744642331887,
+          "flight services": -3.489711934156181,
+          "photon control": -1.699526732954304,
+          "metal propulsion": -2.1695092330037746,
+          "local compute host": -1.1381651203258847,
+          "endpoint wiring addition": -9.08162434143378e-12
+        }
+      },
+      "sources": [
+        "satellite/cad/pair.step",
+        "satellite/cad/mass_properties.json",
+        "satellite/cad/params.yaml",
+        "collector/out/industrial_generator.json",
+        "collector/out/hosts.json"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Satellite render and drawing delivery",
+      "status": "KNOWN_LIMIT",
+      "detail": "The professional visual review requires the complete drawing and render set.",
+      "metrics": {
+        "missing": [
+          "renders/deployed.png",
+          "renders/exploded.png",
+          "renders/section.png",
+          "renders/mechanisms.png",
+          "renders/optics.png",
+          "renders/pv_detail.png",
+          "drawings/assembly.pdf",
+          "drawings/root_joint.pdf"
+        ]
+      },
+      "sources": [
+        "satellite/cad/pair.step",
+        "satellite/cad/renders/deployed.png",
+        "satellite/cad/renders/exploded.png",
+        "satellite/cad/renders/section.png",
+        "satellite/cad/renders/mechanisms.png",
+        "satellite/cad/renders/optics.png",
+        "satellite/cad/renders/pv_detail.png",
+        "satellite/cad/drawings/assembly.pdf",
+        "satellite/cad/drawings/root_joint.pdf"
+      ],
+      "suggested_fix": null
+    },
+    {
+      "subsystem": "satellite",
+      "check": "Candidate input stability",
+      "status": "PASS",
+      "detail": "Compared candidate source, outputs and drawings before and after the audit.",
+      "metrics": {
+        "files": 40,
+        "changed": []
       },
       "sources": [],
       "suggested_fix": null

@@ -1,0 +1,36 @@
+{
+  "step_sha256": "edbbac33c3bb9766fa5bbca69c13e578890334d7020b8d34eeca9d3321df1b36",
+  "cad_mass_report_sha256": "320a1c9e5c8c5eea74c73627e2131c3e2a4a9a6c3d275ea88b93fa0513474e33",
+  "source_sha256": {
+    "render.py": "e77d139430ba7611990fd22efb71c212d6c22e325d4eef3cfc661c1882e09d42",
+    "geometry.py": "fa6beeb94429e61a2df961671617e8408a823b7f94db87890f02117e2882d4ae",
+    "inspect_native.py": "0a82da400f78482129acec1bfbc81fb7e0d488e9a7f9b850962262cd08c1d579",
+    "photonics.py": "5baf80ab80480d76abd136cd53eee2edd7e44691bef4b7d62701fd6ff76a347d",
+    "publication.py": "33e84652c5329c78631075cc3ed6ad39df4e15251560c46d6d916b676e75ef95",
+    "build.py": "cb3d960bb05cc647e5547f79748a154d6af91205edb41067c6f87da68fb74377",
+    "components.py": "a336140583fcb57b27ad4665ccab8cbfdb19804918230594a23df89b51f123df",
+    "equipment.py": "c3e63b6c797317b0e4e227729c0d9ab5128eb4ce04a6a0cc89b0ba2f27c80b4e",
+    "mesh.py": "5cd871b445f7ac7714ba2ecc7a56ef786bf0846bb62fd25bfbf05e056823d3c5",
+    "routes.py": "a2fc3207c5737f3e86d2718b8adc910ed7c9198581586bf7f0d4d3e2038f8de5",
+    "saddles.py": "76fe30124dd54ee9abe868cbeb614b780986ac8251bc694c3ab06f12a7920c2b",
+    "station.py": "8722c65c7e532707f79be59b9ee707164cbe2a9ca47f3a9bd7853d7f1d3d5c71"
+  },
+  "width_px": 1920,
+  "height_px": 1080,
+  "parts_comparison": {
+    "named_component_definitions": 544,
+    "placed_solids": 2053934,
+    "placed_components": 2051545,
+    "station_v4_solids": 626
+  },
+  "plates": {
+    "deployed.png": "fe0f1e23c04097a268031b771556fc282025f1e4dbb127bd3d7cba2ac647811e",
+    "exploded.png": "17680293e872383e81994fdfc1a4fee0679ac4f09f51c5bcb669d499d3c5c7d1",
+    "section.png": "9b0cb72b4313bc32d27891fed8344857b3b09241de2911263ac9582251ecd670",
+    "mechanisms.png": "48919c233b297d9c23da09c50007a7c57ccab30a0ae754acadeac459c6e5ebcb",
+    "optics.png": "aef4ef9e6ce7505ebb76d2815d96f5017efc4df2be44db084567b390a38d1881",
+    "pv_detail.png": "79af1f0a23d211fcd518abce4b6c1c1276e33cca27dce5d0f602868584504290",
+    "drawing.png": "0c5aac769aeeab80c16749c57dfee70122f11e094a2e73e60966758f1b1b0780",
+    "joint_drawing.png": "ad875b4ca4a269b354b5c578f9c76ad499815c0da0b4b626f8d4ca6295bc1d4b"
+  }
+}

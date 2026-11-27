@@ -21,6 +21,7 @@ import wired
 import current_physics
 import round3
 import review1127
+import satellite_pair
 import windows
 from ledger import Audit
 from reproduce import HERE, ROOT, JOBS, digest, replay, snapshot, entrypoints
@@ -100,7 +101,9 @@ def main():
                 a.context(owner)
                 a.row("WARN","Incomplete evaluation "+fn.__name__,repr(exc))
                 errors.append(repr(exc))
-        with ThreadPoolExecutor(max_workers=3) as pool:
+        # Reserve a CPU slot for a concurrent render or the engine suite when requested.
+        replay_workers = max(1, min(2, int(os.getenv("SWARM_EVAL_WORKERS", "2"))))
+        with ThreadPoolExecutor(max_workers=replay_workers) as pool:
             workers={o:pool.submit(replay,frozen,o) for o in subs}
             baseline=[("collector",collector.evaluate),("collector",orbit.evaluate),("beaming",links.evaluate),
                       ("moon",industry.moon),("mercury",industry.mercury),("logistics",transport.evaluate),
@@ -150,6 +153,9 @@ def main():
         a.context("cross-subsystem")
         a.row("WARN" if changes else "PASS","Snapshot stability","Compare frozen and final source inventory.",
               {"hashed_files":len(manifest),"changed_during_run":changes})
+        candidate_inputs = satellite_pair.run_gate(a, ROOT)
+        for path, fingerprint in candidate_inputs.items():
+            manifest.setdefault(path, fingerprint)
         d=report(a.rows,manifest,errors)
     body=md(d)
     publish("results.json",json.dumps(d,indent=2,allow_nan=False)+"\n")

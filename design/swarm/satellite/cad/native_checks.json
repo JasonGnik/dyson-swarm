@@ -1,0 +1,243 @@
+{
+  "apertures": {
+    "-1": {
+      "start_mm": [
+        -1060,
+        0,
+        200
+      ],
+      "half_angle_deg": 0.35,
+      "aperture_radius_mm": 70,
+      "range_mm": 33000.0,
+      "narrowed_candidates": [],
+      "intersecting_solids_mm3": []
+    },
+    "1": {
+      "start_mm": [
+        1060,
+        0,
+        200
+      ],
+      "half_angle_deg": 0.35,
+      "aperture_radius_mm": 70,
+      "range_mm": 33000.0,
+      "narrowed_candidates": [],
+      "intersecting_solids_mm3": []
+    }
+  },
+  "root_rotor": {
+    "sweep_deg_volume_mm3_gap_mm": [
+      [
+        0,
+        0.0,
+        4.499999999998819
+      ],
+      [
+        8,
+        0.0,
+        4.500000000000028
+      ],
+      [
+        16,
+        0.0,
+        4.499999999999515
+      ],
+      [
+        24,
+        0.0,
+        4.499999999999915
+      ],
+      [
+        32,
+        0.0,
+        4.49999999999924
+      ],
+      [
+        38,
+        0.0,
+        4.499999999999972
+      ],
+      [
+        45,
+        0.0,
+        4.5
+      ],
+      [
+        60,
+        0.0,
+        4.5
+      ],
+      [
+        75,
+        0.0,
+        4.499999999999136
+      ],
+      [
+        90,
+        0.0,
+        4.49999999999911
+      ]
+    ],
+    "minimum_clearance_mm": 4.499999999998819,
+    "worst_overlap_mm3": 0.0,
+    "key_max_radius_mm": 216.20592036297248,
+    "retainer_bore_radius_mm": 228
+  },
+  "fit": {
+    "clevis_diametral_clearance_mm": 0.25,
+    "leaf_side_clearance_mm": 0.4,
+    "sleeve_radial_clearance_mm": 0.29999999999999716,
+    "Mg_can_to_petal_mm": 42.17960838455725,
+    "Mg_to_fork_mm": 37.66124500264052
+  },
+  "socket": {
+    "per_end_load_N": 332.09090909090907,
+    "socket_nominal_axial_stress_MPa": 1.4132061427192355,
+    "bond_average_shear_MPa": 0.03179182540613499,
+    "socket_wall_mm": 2.0,
+    "assumed_Al_allowable_MPa": 100,
+    "assumed_bond_shear_allowable_MPa": 1,
+    "condition": "Static, nominal axial section. Proof, fatigue, laminate peel and thermal cycling remain unqualified."
+  },
+  "upper_root_torque_Nm": 125,
+  "part_count": {
+    "assembly_masters": 43,
+    "part_masters": 653,
+    "geometric_signatures": 596,
+    "solid_placements": 2059364,
+    "masters_by_subsystem": {
+      "generator PMAD": 75,
+      "local compute host": 164,
+      "structure": 117,
+      "flight services": 96,
+      "metal propulsion": 92,
+      "PV cassette": 20,
+      "repair": 8,
+      "photon control": 51,
+      "endpoint distribution": 30
+    },
+    "supplier_residual_definitions": 28,
+    "supplier_residual_mass_kg": 341.3389679929653,
+    "older_station": {
+      "released_solid_placements": 626,
+      "unique_leaf_labels": 626,
+      "geometric_signatures": 58
+    }
+  },
+  "drive_and_pod": {
+    "cant_radial_pads": 8,
+    "cant_crowns": 4,
+    "wheel_cartridges": 4,
+    "cant_stationary_seat_gaps_mm": [
+      2.842170943040401e-14,
+      0.0,
+      2.842170943040401e-14,
+      0.0,
+      2.842170943040401e-14,
+      0.0,
+      2.842170943040401e-14,
+      0.0
+    ],
+    "cant_crown_to_nearest_torque_column_mm": 0.0,
+    "wheel_key_to_shaft_mm": 0.0,
+    "wheel_key_to_hub_mm": 0.02499999999999991,
+    "PPU_strap_to_shoe_mm": 0.0,
+    "PPU_strap_to_hoop_landing_mm": 0.0,
+    "landing_to_hoop_mm": 0.0,
+    "collector_to_hoop_mm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_station_moment_Nm": 125,
+    "crown_bending_stress_MPa_at_125_Nm": 78.91414141414141,
+    "pinion_bending_stress_MPa_at_125_Nm": 91.05477855477855,
+    "canted_tip_slipfit_radial_gap_mm": {
+      "Drilled composite longeron": [
+        0.07499999972600475,
+        0.07499999973108529,
+        0.074999999728612,
+        0.07499999972855902
+      ],
+      "Hollow batten": [
+        0.0750000000007276,
+        0.0750000000007276,
+        0.0750000000007276,
+        0.0750000000007276
+      ]
+    },
+    "vane_tips": 8,
+    "limitations": [
+      "Vane deployment locking and the full articulated interference envelope remain open.",
+      "The native contact measurements do not establish thermal contact conductance, drive life, or strength after cycling.",
+      "The petal hoop cannot redistribute the modeled full burn heat and the equipment decks have no measured heat path to the shield."
+    ]
+  },
+  "leaf_mounts": {
+    "tile_count": 156,
+    "mounts": 624,
+    "transverse_rails": 28,
+    "crossed_rail_nodes": 84,
+    "hinge_sets": 4,
+    "endpoint_fins": 8,
+    "endpoint_feet": 16,
+    "maximum_mount_coaxial_error_mm": 0,
+    "native_distance_mm": {
+      "collar/spacer Panel mounting joint +1": 0.0,
+      "spacer/seal Panel mounting joint +1": 0.0,
+      "seal/plate Panel mounting joint +1": 2.057243264630415e-13,
+      "rail/bond Panel mounting joint +1": 2.6981893699817417e-15,
+      "bond/collar Panel mounting joint +1": 0.0,
+      "collar/spacer Panel mounting joint -1": 0.0,
+      "spacer/seal Panel mounting joint -1": 0.0,
+      "seal/plate Panel mounting joint -1": 9.2148511043888e-15,
+      "rail/bond Panel mounting joint -1": 0.0,
+      "bond/collar Panel mounting joint -1": 0.0,
+      "cross/backbone 25": 0.0,
+      "cross/transverse 25": 2.6981893699817417e-15,
+      "cross/backbone 95": 0.0,
+      "cross/transverse 95": 0.0,
+      "hinge/output -440.0": 0.0,
+      "hinge/reaction -440.0": 5.684341886080802e-14,
+      "hinge/output 440.0": 0.0,
+      "hinge/reaction 440.0": 5.684341886080802e-14,
+      "endpoint 0 foot 0": 1.6342482922482304e-13,
+      "endpoint 0 foot 1": 4.263256414560601e-14,
+      "endpoint 1 foot 0": 1.6342482922482304e-13,
+      "endpoint 1 foot 1": 4.263256414560601e-14,
+      "endpoint 2 foot 0": 4.263256414560601e-14,
+      "endpoint 2 foot 1": 1.6342482922482304e-13,
+      "endpoint 3 foot 0": 4.263256414560601e-14,
+      "endpoint 3 foot 1": 1.6342482922482304e-13
+    },
+    "per_tile_mounting_bore_mm": 4.4,
+    "tile_spacer_bore_mm": 4.3,
+    "primary_fastener_mm": 4.0,
+    "passes": true,
+    "free_flight": {
+      "commanded_acceleration_limit_m_s2": 0.0002,
+      "factored_acceleration_m_s2": 0.0004,
+      "tile_bound_kg": 15.0,
+      "leaf_bound_kg": 750.0,
+      "transverse_moment_Nm": 0.006482699999999999,
+      "transverse_stress_MPa": 0.016216333027052488,
+      "transverse_deflection_mm": 0.013905505570697512,
+      "leaf_root_moment_Nm": 1.9649999999999999,
+      "longitudinal_tip_deflection_mm": 2.9171038283868596,
+      "one_mount_shear_bound_N": 0.006,
+      "worst_case_clamped_ring_bond_shear_MPa": 0.00029916342686446497,
+      "assumed_bond_allowable_MPa": 1.0
+    }
+  },
+  "step_sha256": "ad07304be5ff73b3c3b335f744c6011d19c6dfda12728c7200bf71a46daef0a1",
+  "checks": {
+    "leaf_mounts": true,
+    "optical_clear": true,
+    "root_rotor_clear": true,
+    "key_inside_retainer": true,
+    "can_clear_of_petals": true,
+    "loaded_Mg_clear_of_fork": true
+  },
+  "passes": true
+}
