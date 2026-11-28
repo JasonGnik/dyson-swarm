@@ -21,6 +21,7 @@ async function check() {
     let normError=0,fieldBanks=0;
     for(const scene of gltf.scenes){
         const group=gltf.nodes[scene.nodes[0]];
+        if (group.extras.profile === 'active') continue;
         for(const id of group.children){
             const n=gltf.nodes[id], a=n.extensions.EXT_mesh_gpu_instancing.attributes;
             const tr=floats(a.TRANSLATION),sc=floats(a.SCALE),qr=floats(a.ROTATION),count=tr.length/3;

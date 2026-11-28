@@ -1163,6 +1163,445 @@
         "technology": "analysis/future_assumptions.json",
         "audit": "ASSUMPTIONS.md"
       }
+    },
+    "active": {
+      "parameter_source": "active",
+      "readiness": "FUTURE-TECH",
+      "working_design_profile": true,
+      "flight_admitted": false,
+      "mission": {
+        "clock_Myr": 1.19,
+        "arrival_s": 37553544000000.0,
+        "turn_s": 18776772000000.0,
+        "ramp_s": 631152000.0,
+        "thrust_N": 2.3348936778068748e+20,
+        "sun_peak_reference_force_N": 2.3317648436581115e+20,
+        "solar_material_peak_force_N": 2.3317787806133866e+20,
+        "acceleration_m_s2": 1.1726781676252304e-10,
+        "peak_m_s": 2201.837044470588,
+        "distance_m": 4.13433921651781e+16,
+        "absolute_delta_v_m_s": 4403.674088941176,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "mass_flow_export_kg_s": 261980660091896.88,
+        "mission_loss_kg": 9.813706021870125e+27,
+        "solar_loss_fraction": 0.004928870036935484,
+        "solar_engine_loss_kg": 9.800613832830384e+27,
+        "natural_solar_loss_kg": 2.0900287673667184e+23,
+        "initial_sun_kg": 1.988409870698051e+30,
+        "end_sun_kg": 1.9786090478623438e+30,
+        "end_system_kg": 1.9812640655052623e+30,
+        "acceleration_events_SI": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            631152000.0,
+            1.1726781676252304e-10
+          ],
+          [
+            18776140848000.0,
+            1.1726781676252304e-10
+          ],
+          [
+            18776772000000.0,
+            0.0
+          ],
+          [
+            18777403152000.0,
+            -1.1726781676252304e-10
+          ],
+          [
+            37552912848000.0,
+            -1.1726781676252304e-10
+          ],
+          [
+            37553544000000.0,
+            0.0
+          ]
+        ]
+      },
+      "actuator": "solar-rooted laser-driven outflow",
+      "engine_type": "laser-driven solar outflow",
+      "first_leg_sun_direction": [
+        -0.12235349347232781,
+        0.0310378702469909,
+        -0.9920011457884753
+      ],
+      "second_leg_sun_direction": [
+        0.12235349347232781,
+        -0.0310378702469909,
+        0.9920011457884753
+      ],
+      "time_unit": "s",
+      "hardware_model": "caplan_overall.glb",
+      "module_model": "caplan_modules.glb",
+      "active_hardware_model": "active_control.glb",
+      "hardware_scene": "polar_relay",
+      "station_count": 0,
+      "reactor_count": 0,
+      "return_H_kg_s": 0.0,
+      "standoff_m": null,
+      "escaping_material_kg_s": 261631159083947.3,
+      "primary_infinity_m_s": 900005.4059445328,
+      "acceleration_cap_m_s2": 1.1726781676252304e-10,
+      "events": [
+        {
+          "t_s": 0.0,
+          "act": "start",
+          "signed_acceleration_m_s2": 0.0,
+          "signed_force_N": 0.0,
+          "solar_common_net_force_N": 0.0,
+          "system_force_N": 0.0,
+          "primary_export_kg_s": 0.0,
+          "planet_main_common_force_N": {
+            "Mercury": 0.0,
+            "Venus": 0.0,
+            "EMB": 0.0,
+            "Mars": 0.0,
+            "Jupiter": 0.0,
+            "Saturn": 0.0,
+            "Uranus": 0.0,
+            "Neptune": 0.0
+          },
+          "primary_infinity_m_s": 900005.3792987664,
+          "mass_ratio": 1.0,
+          "beam_power_upper_W": 4.17932879042329e+25
+        },
+        {
+          "t_s": 631152000.0,
+          "act": "departure plateau",
+          "signed_acceleration_m_s2": 1.1726781676252304e-10,
+          "signed_force_N": 2.3317786837876556e+20,
+          "solar_common_net_force_N": 2.331764746832381e+20,
+          "system_force_N": 2.3348935808518046e+20,
+          "primary_export_kg_s": 261631148219803.7,
+          "planet_main_common_force_N": {
+            "Mercury": 38710113782339.16,
+            "Venus": 570778326422055.2,
+            "EMB": 708957396256651.1,
+            "Mars": 75249691015195.03,
+            "Jupiter": 2.2263501168586074e+17,
+            "Saturn": 6.666181271964323e+16,
+            "Uranus": 1.0181066927166644e+16,
+            "Neptune": 1.20118150822371e+16
+          },
+          "primary_infinity_m_s": 900005.3792989899,
+          "mass_ratio": 0.9999999584771158,
+          "beam_power_upper_W": 2.2077411344198576e+26
+        },
+        {
+          "t_s": 18776140848000.0,
+          "act": "begin handover",
+          "signed_acceleration_m_s2": 1.1726781676252304e-10,
+          "signed_force_N": 2.3260251729936817e+20,
+          "solar_common_net_force_N": 2.326011236038407e+20,
+          "system_force_N": 2.329132384371609e+20,
+          "primary_export_kg_s": 260985586682188.3,
+          "planet_main_common_force_N": {
+            "Mercury": 38710113782339.16,
+            "Venus": 570778326422055.2,
+            "EMB": 708957396256651.1,
+            "Mars": 75249691015195.03,
+            "Jupiter": 2.2208568282955213e+17,
+            "Saturn": 6.649733159395035e+16,
+            "Uranus": 1.0155946197912286e+16,
+            "Neptune": 1.1982177171329242e+16
+          },
+          "primary_infinity_m_s": 900005.3926049682,
+          "mass_ratio": 0.997532562044995,
+          "beam_power_upper_W": 2.2077411344198576e+26
+        },
+        {
+          "t_s": 18776772000000.0,
+          "act": "zero crossing",
+          "signed_acceleration_m_s2": 0.0,
+          "signed_force_N": 0.0,
+          "solar_common_net_force_N": 0.0,
+          "system_force_N": 0.0,
+          "primary_export_kg_s": 0.0,
+          "planet_main_common_force_N": {
+            "Mercury": 0.0,
+            "Venus": 0.0,
+            "EMB": 0.0,
+            "Mars": 0.0,
+            "Jupiter": 0.0,
+            "Saturn": 0.0,
+            "Uranus": 0.0,
+            "Neptune": 0.0
+          },
+          "primary_infinity_m_s": 900005.392605192,
+          "mass_ratio": 0.9975325206245658,
+          "beam_power_upper_W": 4.17932879042329e+25
+        },
+        {
+          "t_s": 18777403152000.0,
+          "act": "braking plateau",
+          "signed_acceleration_m_s2": -1.1726781676252304e-10,
+          "signed_force_N": -2.3260249798200564e+20,
+          "solar_common_net_force_N": -2.3260110428647814e+20,
+          "system_force_N": -2.329132190939943e+20,
+          "primary_export_kg_s": 260985565007515.72,
+          "planet_main_common_force_N": {
+            "Mercury": -38710113782339.16,
+            "Venus": -570778326422055.2,
+            "EMB": -708957396256651.1,
+            "Mars": -75249691015195.03,
+            "Jupiter": -2.220856643862763e+17,
+            "Saturn": -6.649732607162845e+16,
+            "Uranus": -1.0155945354503946e+16,
+            "Neptune": -1.198217617626015e+16
+          },
+          "primary_infinity_m_s": 900005.392605416,
+          "mass_ratio": 0.9975324792041383,
+          "beam_power_upper_W": 2.2077411344198576e+26
+        },
+        {
+          "t_s": 37552912848000.0,
+          "act": "begin cutoff",
+          "signed_acceleration_m_s2": -1.1726781676252304e-10,
+          "signed_force_N": -2.3202856659976736e+20,
+          "solar_common_net_force_N": -2.320271729042399e+20,
+          "system_force_N": -2.323385210395611e+20,
+          "primary_export_kg_s": 260341596413606.94,
+          "planet_main_common_force_N": {
+            "Mercury": -38710113782339.16,
+            "Venus": -570778326422055.2,
+            "EMB": -708957396256651.1,
+            "Mars": -75249691015195.03,
+            "Jupiter": -2.2153769098759098e+17,
+            "Saturn": -6.633325079972086e+16,
+            "Uranus": -1.0130886610130918e+16,
+            "Neptune": -1.1952611396286188e+16
+          },
+          "primary_infinity_m_s": 900005.4059443081,
+          "mass_ratio": 0.9950711710218249,
+          "beam_power_upper_W": 2.2077411344198576e+26
+        },
+        {
+          "t_s": 37553544000000.0,
+          "act": "coast",
+          "signed_acceleration_m_s2": 0.0,
+          "signed_force_N": 0.0,
+          "solar_common_net_force_N": 0.0,
+          "system_force_N": 0.0,
+          "primary_export_kg_s": 0.0,
+          "planet_main_common_force_N": {
+            "Mercury": 0.0,
+            "Venus": 0.0,
+            "EMB": 0.0,
+            "Mars": 0.0,
+            "Jupiter": 0.0,
+            "Saturn": 0.0,
+            "Uranus": 0.0,
+            "Neptune": 0.0
+          },
+          "primary_infinity_m_s": 900005.4059445328,
+          "mass_ratio": 0.9950711297035998,
+          "beam_power_upper_W": 4.17932879042329e+25
+        }
+      ],
+      "planetary_control": {
+        "frame": "Ecliptic inertial axes, origin translated by signed mission displacement. Reference is the untouched twin at the same age.",
+        "body_order": [
+          "Sun",
+          "Mercury",
+          "Venus",
+          "EMB",
+          "Mars",
+          "Jupiter",
+          "Saturn",
+          "Uranus",
+          "Neptune"
+        ],
+        "planet_system_GM_m3_s2": [
+          22031868551000.0,
+          324858592000000.0,
+          403503235625000.0,
+          42828375816000.0,
+          1.267127641e+17,
+          3.79405848418e+16,
+          5794556399999999.0,
+          6836527100580000.0
+        ],
+        "hold_rock_mass": true,
+        "giant_and_solar_engine_mass_factor": "x=exp(-integral(abs(acceleration),dt)/projected_flow_speed)",
+        "projected_flow_speed_m_s": 891241.2618674133,
+        "natural_solar_loss_kg_s": 5579224414.573252,
+        "scale": "k=x^(1/3)",
+        "reference_positions": "Planets k*r0. Sun k*r0_s+(k-k^-2)*sum(m_rock*r0_rock)/M_s_free. With Moon resolved, preserve the unscaled Earth-Moon separation about k*r0_EMB.",
+        "feedback": "u_i = a*axis + clip_norm(target_acc_i - actual_gravity_i - 2*w_i*(v_i-target_v_i) - w_i^2*(r_i-target_r_i), trim_rating_i). Differentiate target at the same physical time. Apply u_i to each body once.",
+        "trim_rating_m_s2": [
+          5.8633908381261525e-12,
+          2.564163819772881e-08,
+          6.468441941217897e-09,
+          4.694543810535559e-09,
+          2.9168589201836965e-09,
+          2.0217498090802193e-11,
+          6.225338163155188e-12,
+          2.7150425019397498e-12,
+          2.1268307209327983e-12
+        ],
+        "omega_rad_s_for_eight_systems": [
+          1.991021277657232e-07,
+          8.266714555372733e-07,
+          3.2366072401741553e-07,
+          1.9909836744539262e-07,
+          1.058567357191218e-07,
+          1.6776427358971482e-08,
+          6.7603708016201835e-09,
+          2.368549115682614e-09,
+          1.2074515774298152e-09
+        ],
+        "optional_resolved_moon": {
+          "index": 9,
+          "GM_m3_s2": 4902800118000.0,
+          "earth_and_moon_feedback_rad_s": 2.6618613530904243e-06
+        },
+        "reference_implementation": "../analysis/active_profile.py#command_SI",
+        "coast": "Translation and incremental solar lift off; continue orbital trim, Earth photometry and cloud service."
+      },
+      "swarm_emitted_beam_W": 2.2077411344198576e+26,
+      "thrust_interpolation": "Piecewise linear signed acceleration, piecewise quadratic integrated velocity. Scale material mass flow with instantaneous solar mass. signed_force_N is material recoil including counterimpulse of planetary photon tugs; use solar_common_net_force_N for the common acceleration of the Sun.",
+      "visuals": {
+        "local_article_scenes": [
+          "polar_relay",
+          "planet_trim",
+          "comet_shepherd"
+        ],
+        "plume_source": "solar polar patch",
+        "plume_direction": "opposite instantaneous signed common acceleration",
+        "footprint_m2": 1e+16,
+        "source_half_angle_deg": 4.648,
+        "local_plume_half_angle_deg": 3.0,
+        "plume_envelope_half_angle_deg": 8.0,
+        "plume_terminal_m_s": 900005.4059445328,
+        "emission_strength": "abs(signed_acceleration_m_s2)/acceleration_cap_m_s2",
+        "beam_wavelength_m": 1e-06,
+        "collector_shell_AU": 0.2,
+        "occupied_equatorial_exclusion_deg": 8.0,
+        "ring_radii_m": {
+          "Mercury": [
+            44508396.92800862,
+            48069068.682249315,
+            51629740.43649
+          ],
+          "Venus": [
+            96341445.1684365,
+            104048760.78191142,
+            111756076.39538632
+          ],
+          "EMB": [
+            107371615.77903165,
+            115961345.0413542,
+            124551074.30367671
+          ],
+          "Mars": [
+            40674000.0,
+            43927920.0,
+            47181840.0
+          ],
+          "Jupiter": [
+            2850000000.0,
+            3078000000.0,
+            3306000000.0
+          ],
+          "Saturn": [
+            2000000000.0,
+            2160000000.0,
+            2320000000.0
+          ],
+          "Uranus": [
+            900000000.0,
+            972000000.0000001,
+            1043999999.9999999
+          ],
+          "Neptune": [
+            720000000.0,
+            777600000.0,
+            835200000.0
+          ]
+        },
+        "inner_beams": [
+          "collector to solar pole",
+          "paired relay to planet ring",
+          "giant mass-driver power"
+        ],
+        "cloud_beams": "outbound power to local receiver films"
+      },
+      "comet_defense": {
+        "goal": "At most 0.001 additional km-class direct first entries per year into either 1 or 5 AU in each quarter-trip interval and in the two Myr coast. Also evaluate strict nonincrease against both natural twins.",
+        "reference_inventory": 40000000000,
+        "additional_Kuiper_inventory": 10000000000,
+        "available_fleet": 150000000000,
+        "mass_scaled_upper_installed_heads": 138398359442007,
+        "guard_observatories": 614400,
+        "fleet_peak_electric_W": 5.529934377680256e+19,
+        "rate_rows": {
+          "q15_1AU": {
+            "natural_per_yr": 0.00021411178231280819,
+            "natural_lower95_per_yr": 0.0001875574259967052,
+            "unprotected_per_yr": 2.1728800539352537,
+            "excess_per_yr": 2.172665942152941,
+            "drive_upper95_per_yr": 2.9055623814383917,
+            "worst_missed_per_yr": 6.269592476489028e-05,
+            "allowable_missed_fraction": 1.4957704723237238e-08,
+            "strict_natural_with_misses": true
+          },
+          "q15_5AU": {
+            "natural_per_yr": 0.004368124847970479,
+            "natural_lower95_per_yr": 0.0040445564416631335,
+            "unprotected_per_yr": 10.523870621529497,
+            "excess_per_yr": 10.519502496681527,
+            "drive_upper95_per_yr": 11.960844941381378,
+            "worst_missed_per_yr": 6.269592476489028e-05,
+            "allowable_missed_fraction": 3.2255337622263494e-07,
+            "strict_natural_with_misses": true
+          },
+          "q32_1AU": {
+            "natural_per_yr": 0.0,
+            "natural_lower95_per_yr": 0.0,
+            "unprotected_per_yr": 2.113676535630355,
+            "excess_per_yr": 2.113676535630355,
+            "drive_upper95_per_yr": 2.912093862247508,
+            "worst_missed_per_yr": 6.269592476489028e-05,
+            "allowable_missed_fraction": 0.0,
+            "strict_natural_with_misses": false
+          },
+          "q32_5AU": {
+            "natural_per_yr": 0.00013290957377834947,
+            "natural_lower95_per_yr": 8.217398996578265e-05,
+            "unprotected_per_yr": 9.989671730942781,
+            "excess_per_yr": 9.989538821369003,
+            "drive_upper95_per_yr": 11.54868985522724,
+            "worst_missed_per_yr": 6.269592476489028e-05,
+            "allowable_missed_fraction": 6.553375699771166e-09,
+            "strict_natural_with_misses": true
+          }
+        },
+        "conditional_proxy_pass": true,
+        "measured_coverage": false
+      },
+      "safety_evidence": {
+        "orbits": [
+          "active_orbits_departure.json",
+          "active_orbits_refinement.json",
+          "active_orbits_brake.json",
+          "active_orbits_arrival.json",
+          "active_orbits_outage.json",
+          "active_orbits_passive.json"
+        ],
+        "secular": "active_secular.json",
+        "cloud": [
+          "active_cloud_fine.json",
+          "active_cloud_coarse.json",
+          "active_cloud_belt.json",
+          "active_cloud_background.json"
+        ],
+        "belt_nbody": "active_belt_nbody.json",
+        "hardware": "active_hardware.json",
+        "gate": "gate_D.json"
+      }
     }
   },
   "hardware": {

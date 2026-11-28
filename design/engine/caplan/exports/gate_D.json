@@ -1,0 +1,329 @@
+{
+  "run": "D",
+  "passed": false,
+  "conditional_engineering_passed": true,
+  "passed_checks": 26,
+  "failed_checks": [],
+  "open_checks": [
+    "solar_plasma_and_biosphere_dose",
+    "planet_force_transfer",
+    "actual_comet_risk",
+    "stellar_and_climate_response"
+  ],
+  "flight_admitted": false,
+  "fastest_in_dispatch_model_Myr": 1.19,
+  "fastest_all_hard_limits_established_Myr": null,
+  "global_binding_limit": null,
+  "model_binding_limit": "The dispatch acceleration ceiling and 20 yr rise-time limit. One of 21 installed solar sectors can be out at the design rating.",
+  "checks": {
+    "rest_to_rest_trajectory": {
+      "status": "PASS",
+      "observed": {
+        "distance_ly": 4.369999999999998,
+        "arrival_m_s": -1.6973922267737862e-13,
+        "peak_jerk_m_s3": 1.857996437665143e-19
+      }
+    },
+    "solar_work_and_material_momentum": {
+      "status": "PASS",
+      "observed": {
+        "useful_W": 1.5625026069445828e+26,
+        "mass_kg_s": 261631159083947.3,
+        "material_force_N": 2.3317787806133866e+20
+      }
+    },
+    "all_body_mass_ledger": {
+      "status": "PASS",
+      "observed": {
+        "residual_kg": -261683767410688.0,
+        "relative_to_start": -1.3142818612309193e-16,
+        "native_rock_loss_kg": 0.0
+      }
+    },
+    "sunlight_with_one_sector_out_at_end": {
+      "status": "PASS",
+      "observed": {
+        "required_fraction": 0.8403940908505751,
+        "geometrically_available_fraction": 0.8608268990399346,
+        "capture_W": 3.011307192453204e+26
+      }
+    },
+    "thermodynamic_and_exit_radiance_bounds": {
+      "status": "PASS",
+      "observed": {
+        "exergy_bound": 0.8141709262085558,
+        "rejected_upper_W": 1.5212448147840525e+26,
+        "angular_radiance_capacity_W": 1.9707963988497353e+26
+      }
+    },
+    "plasma_pressure_and_free_free_column": {
+      "status": "PASS",
+      "observed": {
+        "ram_T": 0.2745274133070112,
+        "free_free_W": 2.8806715712605295e+23,
+        "loss_allowance_W": 1.736114007716204e+25
+      }
+    },
+    "planet_forces_photon_stock_and_gravity": {
+      "status": "PASS",
+      "observed": {
+        "minimum_ray_clearance_planet_radii": 1.9994911045197212,
+        "maximum_ring_stock_fraction": 4.067096707626999e-05
+      }
+    },
+    "satellite_force_allocation": {
+      "status": "PASS",
+      "observed": {
+        "satellites": 18,
+        "additional_received_W": 2.1573659263487635e+24
+      }
+    },
+    "ten_body_departure": {
+      "status": "PASS",
+      "observed": {
+        "years": 200.0,
+        "epoch_yr": 0.0,
+        "Neptune_delta_e": 3.6775359276632446e-08,
+        "Moon_delta_e": 8.238258784918905e-13,
+        "max_delta_plane_deg": 2.739734931553025e-09,
+        "Earth_delta_a_fraction": 2.629722826164027e-07,
+        "max_actuator_fraction": 0.26655645114575477
+      }
+    },
+    "ten_body_refinement": {
+      "status": "PASS",
+      "observed": {
+        "years": 200.0,
+        "epoch_yr": 0.0,
+        "Neptune_delta_e": 3.6775235549632733e-08,
+        "Moon_delta_e": 7.416150738114156e-13,
+        "max_delta_plane_deg": 2.739735788941148e-09,
+        "Earth_delta_a_fraction": 2.629722821723135e-07,
+        "max_actuator_fraction": 0.2665564466656709
+      }
+    },
+    "ten_body_brake": {
+      "status": "PASS",
+      "observed": {
+        "years": 180.0,
+        "epoch_yr": 594960.0,
+        "Neptune_delta_e": 1.805872632067761e-07,
+        "Moon_delta_e": 7.743137614852106e-13,
+        "max_delta_plane_deg": 2.389025193354768e-07,
+        "Earth_delta_a_fraction": 0.0008233513485351729,
+        "max_actuator_fraction": 0.2969294293766559
+      }
+    },
+    "ten_body_arrival": {
+      "status": "PASS",
+      "observed": {
+        "years": 80.0,
+        "epoch_yr": 1189960.0,
+        "Neptune_delta_e": 3.519465084172985e-07,
+        "Moon_delta_e": 7.823132188553216e-13,
+        "max_delta_plane_deg": 4.717015696769963e-07,
+        "Earth_delta_a_fraction": 0.0016456744441902815,
+        "max_actuator_fraction": 0.40111794691821806
+      }
+    },
+    "ten_body_outage": {
+      "status": "PASS",
+      "observed": {
+        "years": 2.0,
+        "epoch_yr": 1189800.0,
+        "Neptune_delta_e": 3.310213938463256e-07,
+        "Moon_delta_e": 1.4827977803067274e-11,
+        "max_delta_plane_deg": 4.197568591792051e-07,
+        "Earth_delta_a_fraction": 0.0016454098444633747,
+        "max_actuator_fraction": 0.3844909587242796
+      }
+    },
+    "secular_error_and_unforced_envelope": {
+      "status": "PASS",
+      "observed": {
+        "window_Myr": 3.19,
+        "Neptune": {
+          "bound_delta_e": 5.719604885901772e-07,
+          "bound_plane_deg": 1.5551318944837816e-05,
+          "bound_fractional_a_change": 0.0016462342803608408,
+          "tracking_position_plus_reflex_m": 5297.756950659835,
+          "tracking_velocity_plus_scale_m_s": 0.0012560833238582758
+        },
+        "Earth": {
+          "bound_delta_e": 2.1883605457879167e-07,
+          "bound_plane_deg": 4.6864368819170936e-06,
+          "bound_fractional_a_change": 0.0016458844577084668,
+          "tracking_position_plus_reflex_m": 4412.9836898731355,
+          "tracking_velocity_plus_scale_m_s": 0.001053839537674973
+        }
+      }
+    },
+    "annual_broadband_irradiance": {
+      "status": "PASS",
+      "observed": {
+        "untrimmed": [
+          0.9850978773882574,
+          1.1058688879079346
+        ],
+        "regulated": [
+          -0.002014492660904577,
+          0.002014492660904577
+        ],
+        "limit": 0.01
+      }
+    },
+    "paired_cloud_replay": {
+      "status": "PASS",
+      "observed": {
+        "samples": 131072,
+        "step_years": 1000.0,
+        "unprotected_extra_per_yr": {
+          "q15_1AU": 2.172665942152941,
+          "q15_5AU": 10.519502496681527,
+          "q32_1AU": 2.113676535630355,
+          "q32_5AU": 9.989538821369003
+        }
+      }
+    },
+    "finite_fault_comet_passage_goal": {
+      "status": "PASS",
+      "observed": {
+        "unavailable": 200,
+        "upper_per_year": 0.0006722689075630252,
+        "limit": 0.001
+      }
+    },
+    "cloud_power_and_survey_geometry": {
+      "status": "PASS",
+      "observed": {
+        "power_W": 5.529934377680256e+19,
+        "solar_allocation_W": 4.072533737894763e+23,
+        "observatories": 614400
+      }
+    },
+    "Kuiper_and_inner_Oort_examples": {
+      "status": "PASS",
+      "observed": {
+        "restricted_years": 3190000.0,
+        "nbody_years": 180.0,
+        "maximum_achieved_fraction": 0.9356128973840088
+      }
+    },
+    "reopened_STEP_polar_relay": {
+      "status": "PASS",
+      "observed": {
+        "parts": 72,
+        "masters": 16,
+        "mass_kg": 475.74325715382287,
+        "bytes": 418508,
+        "largest_gap_mm": 0.0
+      }
+    },
+    "reopened_STEP_planet_trim": {
+      "status": "PASS",
+      "observed": {
+        "parts": 72,
+        "masters": 16,
+        "mass_kg": 796.6489819594991,
+        "bytes": 409875,
+        "largest_gap_mm": 8.01136934569513e-13
+      }
+    },
+    "reopened_STEP_comet_shepherd": {
+      "status": "PASS",
+      "observed": {
+        "parts": 84,
+        "masters": 27,
+        "mass_kg": 17763.251752521603,
+        "bytes": 476160,
+        "largest_gap_mm": 6.437376017007708e-13
+      }
+    },
+    "decoded_meshopt_active_control": {
+      "status": "PASS",
+      "observed": {
+        "bytes": 265024,
+        "decoded_views": 177,
+        "errors": 0
+      }
+    },
+    "decoded_meshopt_caplan_modules": {
+      "status": "PASS",
+      "observed": {
+        "bytes": 1400592,
+        "decoded_views": 879,
+        "errors": 0
+      }
+    },
+    "decoded_meshopt_caplan_overall": {
+      "status": "PASS",
+      "observed": {
+        "bytes": 1506208,
+        "decoded_views": 1725,
+        "errors": 0
+      }
+    },
+    "profile_matches_physics": {
+      "status": "PASS",
+      "observed": {
+        "events": 7,
+        "engine": "laser-driven solar outflow",
+        "source": "active"
+      }
+    },
+    "solar_plasma_and_biosphere_dose": {
+      "status": "OPEN",
+      "observed": "No spectral or particle transport from these driven columns to the terrestrial atmosphere. Line losses, transients, scatter, precipitation, magnetospheric response and biological dose have no demonstrated upper bound."
+    },
+    "planet_force_transfer": {
+      "status": "OPEN",
+      "observed": "No closed spatial replay of the illuminated rings, relay recoil/torque, moved ballast, exhaust gaps, actual moon trajectories and source mass multipoles. Point-force tracking and satellite allocations are conditional."
+    },
+    "actual_comet_risk": {
+      "status": "OPEN",
+      "observed": "The 200-body union bound and replenishment are unmeasured. A depleted natural comparison has zero sampled 1 AU arrivals. Stellar flybys, scattering, fragmentation and later returns can change the relation between passages and impacts."
+    },
+    "stellar_and_climate_response": {
+      "status": "OPEN",
+      "observed": "The equilibrium mass-luminosity and frozen-luminosity sensitivities and irradiance servo bracket specified bolometric inputs. Complete spectral, seasonal and biosphere forcing histories are unresolved."
+    }
+  },
+  "evidence_sha256": {
+    "caplan_design.json": "d14ed9eccbaa3a867c1a4210cc04a2efc7587de25975dee8a2547a62c8f7eb4c",
+    "sim_params.json": "b9233caf78c6a7a40d0b6ae47f29f685232379a09c5313f55b1988842797eff4",
+    "active_hardware.json": "65e25e02c8f3b3057fbac03adc80c59c0057bbb776481419b52151666ece9058",
+    "active_belt_nbody.json": "fa7d20979493b4ccc4fecb47f4210fb71e538619f1233af0c55e559f606b1d4b",
+    "active_cloud_background.json": "1c65d8c2f5a10a34438c5b2c6bce81083f11795be1a1c949cea1efaae35f5609",
+    "active_cloud_belt.json": "b559c8a2fd596a7a107b3fbf5504907d1a9dcff04ba9a56f2ba4a451ffd74cb1",
+    "active_cloud_coarse.json": "69cc2445e308f9b30a88af9dc2d33b5bd56aef37f398726954c326ddfde89a3e",
+    "active_cloud_fine.json": "7bbae0f9722fa61e3e3a330b38a82605e8de8d8d965fb795b63323b7ca6748f2",
+    "active_control_validation.json": "dce3892d21a3893b16b52f73f15575495d545a90dd926a1301912784b9e30e89",
+    "active_orbits_arrival.json": "50ce341b32ceb583ab8acf7491c6da426721aa23c705e290dd95f19c0266b630",
+    "active_orbits_brake.json": "7cf3f64f4db01831d5cd6b284c6462d60989d2ec7f0cca3519da5386ad568e97",
+    "active_orbits_departure.json": "bbdfa4cc78bd711f84e31023130fc8c1a9d0f5c57690757ad0674e0c5cb0e4e6",
+    "active_orbits_outage.json": "4dd1aea1b86c168ed228ba08bacb913433ff4e2a28b40689ab32b75304063c67",
+    "active_orbits_passive.json": "da9547e56089fb3472156ee0058118e1841cbe57fee93fe26c519ffc9ec4c846",
+    "active_orbits_refinement.json": "1163061f81204898fbcdc44f7ea5c159c349467c1579391e7f9c26b2fb01441f",
+    "active_secular.json": "2fffc948e4768d7af5e5981b60e831f81b6a97b032ed45c58eb13846c4d07806",
+    "active_control.glb": "644c54755105cd023b59ce990a501e30688da7431a93762c3a1c26b4740fbab2",
+    "caplan_overall.glb": "206051bd5f08ee57f46cdca7366dc9e54d02999da0dc9e4e5691860af3b10f12",
+    "caplan_modules.glb": "d5f4edd52a42f736c3129528aabccfcc7e837563065996859e336cb88c1ef689",
+    "caplan_overall_validation.json": "57fa3916c94767e88e1665363d7457ee4389f5f0bedfe7945e986001f6701e80",
+    "caplan_modules_validation.json": "9d217abb014e46e27603f7e1ce18902794c57bd79760cd4224534b92aef72b37",
+    "polar_relay.step": "4ca456f28c2d3e14b0942868ed877df3e059b3f619c5c7ee0319efc4b504c671",
+    "planet_trim.step": "9eb64fe8b8fad812663f886ce484d813b0c8a8a78b7c2b420a5950afa96cb193",
+    "comet_shepherd.step": "ba2aae1e95b4d8f851965dfe36bc68400379faa8d8313d8e5062c3d656edc764"
+  },
+  "source_sha256": {
+    "analysis/active_assumptions.json": "6f4ec9ca150ea992252d96b40722820929a9aa58b68c63775e0fd6a63c721c92",
+    "analysis/active_belt.py": "211f9c2fb1f6ae542faeb6cb34ab339959428177f31c9e3815066cd0648f957a",
+    "analysis/active_cloud.py": "dcddfeed012f8b4f8af95346a8e36d912790338745ec14babd26d653fc1126b2",
+    "analysis/active_control.py": "ae570b5edb1093265c56728ec78755f0e3a400d1b8003916d9aba309f4587cc5",
+    "analysis/active_planets.py": "8c03a1df476435a23596a499174202936d15d3927a9406b03c8b272057a6c62e",
+    "analysis/active_profile.py": "999138a533a77d926559666da581024a17300a371d74b2e53ecc637f79b8c62d",
+    "analysis/active_secular.py": "d8f9cc12659a19f5aa1fff295975f8d33d494d942f1e3b1c1f768a407bb861c6",
+    "analysis/gate_D.py": "e57e2f82939c1388e80b8726b9d58f4fd4a007d1df3bc976fe9ec5ecc3864b55",
+    "cad/active_exchange.cjs": "68147d826625f4bc3c91c4fb6d15197c765000ea76690b165edb80a50cc20d5d",
+    "cad/active_hardware.py": "28d6212e8925ecddbb16bf3e17215673c36fb71934fbf25c14459a746c46a093"
+  }
+}

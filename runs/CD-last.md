@@ -1,0 +1,11 @@
+Jason, the **laser-driven solar outflow** completes the modeled 4.37-light-year trip, including braking, in **1.190 million years**. That is the fastest trip the sized engine can fly under its thrust ceiling and 20-year ramp limit. **Gate D does not establish a biosphere-safe trip time.** Four physical questions remain open, and none yet defines a binding safe speed. [Design and red-team findings](/workspace/dyson-swarm/design/engine/caplan/DESIGN.md)
+
+| System | Run D result |
+|---|---|
+| Engine | Expels solar gas at 900 km/s and consumes 0.493% of the Sun’s mass. The engine and control systems together collect 78.7% of present solar luminosity. |
+| Planet control | Eight planetary systems use orbiting gravity tractors, optical trim, and giant-planet atmospheric thrusters. The design requires 3.55 × 10¹⁴ illuminated six-metre receivers. Neptune’s largest measured eccentricity change was 3.52 × 10⁻⁷ against its 0.007 limit. Modeled annual Earth irradiance stayed within ±0.202%. |
+| Comet defense | Without control, the model sends about 2.1 extra kilometre-class bodies per year inside 1 AU. The design assigns 150 billion shepherd stations to 50 billion bodies, backed by 614,400 survey telescopes. It meets the modeled passage goal if at most 200 bodies lack working protection. Actual survey completeness remains unverified. |
+
+**Gate D passed 26 engineering checks, and all 33 tests passed.** Flight admission remains open on solar plasma and radiation dose, transfer of commanded forces to the planets, actual comet impact risk, and the response of the Sun and Earth’s climate. [Gate D](/workspace/dyson-swarm/design/engine/caplan/exports/gate_D.json) · [Active design export](/workspace/dyson-swarm/design/engine/caplan/exports/caplan_design.json)
+
+For the next run, render the three validated hardware assemblies, add their named scenes to `web/caplan`, and connect the live simulator to the `active` profile’s signed thrust history, evolving masses, and per-planet control law. [CAD assembly](/workspace/dyson-swarm/design/engine/caplan/exports/active_control.glb) · [Simulation profile](/workspace/dyson-swarm/design/engine/caplan/exports/sim_params.json) · [Replay and integration instructions](/workspace/dyson-swarm/design/engine/caplan/analysis/README.md)

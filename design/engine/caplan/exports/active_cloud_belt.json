@@ -1,0 +1,119 @@
+{
+  "window_Myr": 3.19,
+  "step_yr": 25.0,
+  "orientations_per_family": 64,
+  "arms": {
+    "natural": {
+      "45": {
+        "start_q_AU": 42,
+        "inc_deg": 2,
+        "min_observed_q_AU": 41.999999999358025,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "60": {
+        "start_q_AU": 35,
+        "inc_deg": 15,
+        "min_observed_q_AU": 34.99997707483379,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "100": {
+        "start_q_AU": 35,
+        "inc_deg": 15,
+        "min_observed_q_AU": 34.99985646897499,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "480": {
+        "start_q_AU": 76,
+        "inc_deg": 12,
+        "min_observed_q_AU": 75.9930946755117,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "1500": {
+        "start_q_AU": 76,
+        "inc_deg": 45,
+        "min_observed_q_AU": 75.90889780210097,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      }
+    },
+    "unprotected": {
+      "45": {
+        "start_q_AU": 42,
+        "inc_deg": 2,
+        "min_observed_q_AU": 38.07419968811649,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "60": {
+        "start_q_AU": 35,
+        "inc_deg": 15,
+        "min_observed_q_AU": 27.799756003719835,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "100": {
+        "start_q_AU": 35,
+        "inc_deg": 15,
+        "min_observed_q_AU": 29.09601798136682,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "480": {
+        "start_q_AU": 76,
+        "inc_deg": 12,
+        "min_observed_q_AU": 67.33208823111895,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "1500": {
+        "start_q_AU": 76,
+        "inc_deg": 45,
+        "min_observed_q_AU": 29.158322656565556,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      }
+    },
+    "shepherded": {
+      "45": {
+        "start_q_AU": 42,
+        "inc_deg": 2,
+        "min_observed_q_AU": 42.00000004672908,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "60": {
+        "start_q_AU": 35,
+        "inc_deg": 15,
+        "min_observed_q_AU": 35.000000142567494,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "100": {
+        "start_q_AU": 35,
+        "inc_deg": 15,
+        "min_observed_q_AU": 35.0000010034758,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "480": {
+        "start_q_AU": 76,
+        "inc_deg": 12,
+        "min_observed_q_AU": 76.00008356572253,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      },
+      "1500": {
+        "start_q_AU": 76,
+        "inc_deg": 45,
+        "min_observed_q_AU": 76.0007282642524,
+        "no_turning_point": 0,
+        "below_5AU_count": 0
+      }
+    }
+  },
+  "scope": "Sampled restricted solar gravity, variable mass, common thrust and Galactic tide; perturbations from discrete planets and stellar encounters excluded."
+}

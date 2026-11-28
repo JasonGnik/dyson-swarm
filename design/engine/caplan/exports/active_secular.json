@@ -1,0 +1,108 @@
+{
+  "duration_Myr": 3.19,
+  "literature_secular_matrices_sha256": "b417e1c21f02b3b370bed5c1a377b7380682ab96e0709e427d3f188d2175bff4",
+  "reference_e_envelope": [
+    0.32,
+    0.08,
+    0.075,
+    0.16,
+    0.085,
+    0.1,
+    0.09,
+    0.05
+  ],
+  "modes": {
+    "nominal": {
+      "peak_twin_e": [
+        0.2328294162266044,
+        0.06395491232370405,
+        0.05582830329579792,
+        0.13202195073030154,
+        0.06039178803100547,
+        0.08284380439357038,
+        0.07499693534127175,
+        0.014082467763066622
+      ],
+      "fits_orbit_envelope": true,
+      "sample_refinement_delta": 7.378715494166244e-08
+    },
+    "tuned": {
+      "peak_twin_e": [
+        0.23066414406140667,
+        0.0620856732599693,
+        0.05717010873951528,
+        0.13692193745553502,
+        0.06042580269367161,
+        0.08288746637607715,
+        0.0762480617144802,
+        0.014115711624006995
+      ],
+      "fits_orbit_envelope": true,
+      "sample_refinement_delta": 1.46564508890501e-07
+    }
+  },
+  "planets": {
+    "Mercury": {
+      "bound_delta_e": 6.733335752234421e-07,
+      "bound_plane_deg": 1.5942000249500965e-05,
+      "bound_fractional_a_change": 0.0016462638656978684,
+      "tracking_position_plus_reflex_m": 4412.985395400142,
+      "tracking_velocity_plus_scale_m_s": 0.0010501409509744192
+    },
+    "Venus": {
+      "bound_delta_e": 2.4389487890007405e-07,
+      "bound_plane_deg": 5.1961811260199636e-06,
+      "bound_fractional_a_change": 0.0016458922738185689,
+      "tracking_position_plus_reflex_m": 4412.995821602699,
+      "tracking_velocity_plus_scale_m_s": 0.0010519186029898518
+    },
+    "EMB": {
+      "bound_delta_e": 2.1883605457879167e-07,
+      "bound_plane_deg": 4.6864368819170936e-06,
+      "bound_fractional_a_change": 0.0016458844577084668,
+      "tracking_position_plus_reflex_m": 4412.9836898731355,
+      "tracking_velocity_plus_scale_m_s": 0.001053839537674973
+    },
+    "Mars": {
+      "bound_delta_e": 2.5214774596082014e-07,
+      "bound_plane_deg": 5.931376257051724e-06,
+      "bound_fractional_a_change": 0.0016458999510075827,
+      "tracking_position_plus_reflex_m": 4413.09862351125,
+      "tracking_velocity_plus_scale_m_s": 0.0010584065649315404
+    },
+    "Jupiter": {
+      "bound_delta_e": 2.5460396162805713e-07,
+      "bound_plane_deg": 6.595596569933267e-06,
+      "bound_fractional_a_change": 0.0016459124650437995,
+      "tracking_position_plus_reflex_m": 4417.566747438123,
+      "tracking_velocity_plus_scale_m_s": 0.0010839783007392516
+    },
+    "Saturn": {
+      "bound_delta_e": 3.5785084371679573e-07,
+      "bound_plane_deg": 9.245910249858927e-06,
+      "bound_fractional_a_change": 0.0016460182539373685,
+      "tracking_position_plus_reflex_m": 4441.208282927373,
+      "tracking_velocity_plus_scale_m_s": 0.0011159969450018812
+    },
+    "Uranus": {
+      "bound_delta_e": 5.073027195494091e-07,
+      "bound_plane_deg": 1.3279089259644861e-05,
+      "bound_fractional_a_change": 0.0016461691878000367,
+      "tracking_position_plus_reflex_m": 4642.919382311489,
+      "tracking_velocity_plus_scale_m_s": 0.001185111392163397
+    },
+    "Neptune": {
+      "bound_delta_e": 5.719604885901772e-07,
+      "bound_plane_deg": 1.5551318944837816e-05,
+      "bound_fractional_a_change": 0.0016462342803608408,
+      "tracking_position_plus_reflex_m": 5297.756950659835,
+      "tracking_velocity_plus_scale_m_s": 0.0012560833238582758
+    }
+  },
+  "stellar_reflex_shift_bound_m": 4412.950967656081,
+  "stellar_reflex_speed_bound_m_s": 0.0010467722487934638,
+  "persistent_error_m_s2": 1.2899459843877533e-15,
+  "e_limit": 0.007,
+  "plane_limit_deg": 0.7,
+  "scope": "Cartesian inverse dynamics about an evolving untouched twin. Bounds assume the radial shells, specified non-saturation and bounded navigation/force error. Linear secular replay checks the unforced eccentricity envelope. Full nonlinear long-term ephemeris, close-encounter and multipole uncertainty remain separate."
+}

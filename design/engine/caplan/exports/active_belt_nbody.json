@@ -1,0 +1,48 @@
+{
+  "heliocentric_families_a_q_i": [
+    [
+      45.0,
+      42.0,
+      2.0
+    ],
+    [
+      60.0,
+      35.0,
+      15.0
+    ],
+    [
+      100.0,
+      35.0,
+      15.0
+    ],
+    [
+      480.0,
+      76.0,
+      12.0
+    ],
+    [
+      1500.0,
+      76.0,
+      45.0
+    ]
+  ],
+  "epoch_yr": 594960.0,
+  "duration_yr": 180.0,
+  "thrust_capacity_in_A": 1.25,
+  "peak_thrust_in_A": [
+    1.0014115267635149,
+    1.001457817248616,
+    1.0008362664156387,
+    1.011083861073116,
+    1.169516121730011
+  ],
+  "peak_tracking_error_m": [
+    1051.0820850450896,
+    1051.0708373587925,
+    1051.0818078458017,
+    1051.147474369112,
+    1051.8007363013737
+  ],
+  "bias_in_A": 0.001,
+  "scope": "Restricted tracers with all ten moving masses. Full nonlinear gravity, coaccelerating frame, fixed original twin and active feedback during reversal. Five initial conditions; close encounters and population-weighted impact rates are unresolved."
+}

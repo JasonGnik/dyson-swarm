@@ -1,3 +1,44 @@
+# Reproduce Run D
+
+The active case has independent orbit, cloud and CAD evidence. The controlling results are the conditional engineering verdict and the flight-admission verdict in the gate. The physical equations and open questions are in the design. [Run D design](../DESIGN.md) · [Run D gate](../exports/gate_D.json) · [Assumption register](active_assumptions.json)
+
+Run these commands from the repository root. The first block uses the shipped numerical and STEP evidence. Each generating stage publishes complete files by atomic rename. A process that stops between publication of the design and the playback profile can repeat the publication step. Gate D checks consistency between both branches. It returns a nonzero code for a failed engineering check and records physical unknowns separately in the JSON.
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+p=design/.venv-dyson/bin/python
+c=design/engine/caplan
+"$p" -B "$c/analysis/active_profile.py"
+"$p" -B "$c/analysis/gate_D.py"
+"$p" -B -m pytest -q -p no:cacheprovider "$c/analysis/test_active.py" "$c/analysis/test_future.py" "$c/analysis/test_ladder.py"
+```
+
+To repeat the underlying calculations, run the blocks below and then repeat publication, gating and tests. Each orbit or cloud file is a restart point. The belt replay uses REBOUND 5.2.3's native drift. The planet integrator uses DOP853 with a compiled Newtonian and leading solar 1PN right-hand side. The individual epochs are independent local initializations of the same original-mass reference model.
+
+```bash
+for stage in departure refinement brake arrival outage passive
+do
+  "$p" -B "$c/analysis/active_planets.py" "$stage" || break
+done
+"$p" -B "$c/analysis/active_secular.py"
+"$p" -B "$c/analysis/active_belt.py"
+for stage in coarse fine background belt
+do
+  OMP_NUM_THREADS=4 "$p" -B "$c/analysis/active_cloud.py" "$stage" || break
+done
+```
+
+For the CAD exchange, the three STEP products are in millimetres. Each is reopened as an assembly. The contact audit traverses the actual mating pairs and compares solid volume against the stock recipes. The mesh stage tessellates reopened solids into true metres. The packer decodes the compressed views and runs Khronos validation. The historical GLBs supply the original scene indices when appending the new scenes. The final three scene names are `polar_relay`, `planet_trim` and `comet_shepherd`. The CAD file contains representative articles for a distributed installation. The cloud receiver films and the planet rings are dimensioned separately in the engineering case.
+
+```bash
+"$p" -B "$c/cad/active_hardware.py"
+node "$c/cad/active_exchange.cjs"
+```
+
+**Handoff to the live simulator.** Read `profiles.active` from the shared simulation export. Integrate its signed acceleration linearly in time and separately evolve the source masses. Use the supplied first-leg axis once. The convention for `signed_force_N` includes the solar counterimpulse of the rocky planets' optical drives. Applying both that force and the rocky forces as external material recoil would overcount momentum. The reference evaluator accepts SI positions and velocities in translating axes, and inertial-axis gravity from the driven and unforced models. It returns one net external acceleration vector per body. It supports the eight-system representation and the separate Earth and Moon. The coast requires continued trim and cloud power. Show the stated geological and biosphere uncertainties beside the flight clock. [SI evaluator and export builder](active_profile.py) · [Simulation contract](../exports/sim_params.json)
+
+**Historical replays.** Four original C exports referenced by the Run C evidence manifest are preserved under the Run C snapshot, along with the two original Python sources that subsequently needed a profile-aware reader or writer. Existing station scenes keep their former indices. After regenerating the older station CAD, run the D exchange stage again to append the D scenes. [Run C snapshot](../exports/run_C/) · [Historical gate](../exports/gate_C.json)
+
 # Reproduce Run C
 
 Start with [the design](../DESIGN.md). The current geometry and the `future` branches in the engineering, swarm and simulator exports describe the same bank. The top-level Run A fields retain their original values. Its CAD, original exports and byte-exact source evidence are under [run_A](../exports/run_A/). The simulator’s existing six profiles retain their own geometry selection. The [conditional gate](../exports/gate_C.json) evaluates the future case. Flight admission and a demonstrated globally fastest safe time are separate fields.

@@ -1,0 +1,2082 @@
+{
+  "polar_relay": {
+    "source_step": "polar_relay.step",
+    "sha256": "4ca456f28c2d3e14b0942868ed877df3e059b3f619c5c7ee0319efc4b504c671",
+    "bytes": 418508,
+    "occurrences": 72,
+    "masters": 16,
+    "connected_components": 1,
+    "interfaces": [
+      {
+        "a": "flange",
+        "b": "hub",
+        "role": "bearing",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "bearing",
+        "b": "flange",
+        "role": "bearing",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "motor",
+        "b": "bearing",
+        "role": "power",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial0",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rim",
+        "b": "radial0",
+        "role": "perimeter seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace0",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace0",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic0",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud0",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial1",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace1",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace1",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic1",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud1",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial2",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace2",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace2",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic2",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud2",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial3",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace3",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace3",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic3",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud3",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial4",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace4",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace4",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic4",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud4",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial5",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace5",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace5",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic5",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud5",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial6",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace6",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace6",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic6",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud6",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial7",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace7",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace7",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic7",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud7",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial8",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace8",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace8",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic8",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud8",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial9",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace9",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace9",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic9",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud9",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial10",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace10",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace10",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic10",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud10",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial11",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace11",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace11",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic11",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud11",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "glass",
+        "b": "throat",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "shroud",
+        "b": "throat",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider0",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider0",
+        "b": "throat",
+        "role": "metrology",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider1",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider1",
+        "b": "throat",
+        "role": "metrology",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider2",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider2",
+        "b": "throat",
+        "role": "metrology",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "header",
+        "b": "hub",
+        "role": "heat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube0",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf0",
+        "b": "tube0",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube1",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf1",
+        "b": "tube1",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube2",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf2",
+        "b": "tube2",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube3",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf3",
+        "b": "tube3",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube4",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf4",
+        "b": "tube4",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube5",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf5",
+        "b": "tube5",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      }
+    ],
+    "cad_dry_kg": 475.74325715382287,
+    "drawing_stock_kg": 475.74325715373465,
+    "parts": {
+      "Polar vacuum load collar": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 14765988.126696914,
+        "stock_mm3": 14765988.126696603,
+        "faces": 4,
+        "count": 1
+      },
+      "Polar drilled azimuth flange": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 6879710.920243516,
+        "stock_mm3": 6879710.920243217,
+        "faces": 16,
+        "count": 1
+      },
+      "Polar bearing shield race": {
+        "material": "steel",
+        "density_kg_m3": 7800,
+        "geometric_volume_mm3": 6079333.6430735905,
+        "stock_mm3": 6079333.643073452,
+        "faces": 4,
+        "count": 1
+      },
+      "Polar annular torque winding": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 6664543.239398997,
+        "stock_mm3": 6664543.239398851,
+        "faces": 4,
+        "count": 1
+      },
+      "Polar box-section perimeter hoop": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 22461130.836106062,
+        "stock_mm3": 22461130.836105585,
+        "faces": 4,
+        "count": 1
+      },
+      "Polar tapered-dish radial spar": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 714245.1375498067,
+        "stock_mm3": 714245.1375497913,
+        "faces": 4,
+        "count": 12
+      },
+      "Polar alternating diagonal tie": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 274181.7434624381,
+        "stock_mm3": 274181.74346243194,
+        "faces": 4,
+        "count": 12
+      },
+      "Polar replaceable figured sector": {
+        "material": "optic",
+        "density_kg_m3": 2200,
+        "geometric_volume_mm3": 4938346.2866679225,
+        "stock_mm3": 4938346.286664884,
+        "faces": 28,
+        "count": 12
+      },
+      "Polar captive flange stud": {
+        "material": "steel",
+        "density_kg_m3": 7800,
+        "geometric_volume_mm3": 5259.917660270731,
+        "stock_mm3": 5259.917660270538,
+        "faces": 12,
+        "count": 12
+      },
+      "Polar metrology barrel": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 3015928.947446269,
+        "stock_mm3": 3015928.947446201,
+        "faces": 4,
+        "count": 1
+      },
+      "Polar protected pickoff lens": {
+        "material": "optic",
+        "density_kg_m3": 2200,
+        "geometric_volume_mm3": 510351.7265756618,
+        "stock_mm3": 510351.7265756619,
+        "faces": 3,
+        "count": 1
+      },
+      "Polar stray light baffle": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 672740.6508397991,
+        "stock_mm3": 672740.6508397184,
+        "faces": 4,
+        "count": 1
+      },
+      "Polar triangulated pickoff strut": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 345371.7858651865,
+        "stock_mm3": 345371.7858651785,
+        "faces": 4,
+        "count": 3
+      },
+      "Polar thermal distribution sleeve": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 2415727.6709779203,
+        "stock_mm3": 2415727.6709778714,
+        "faces": 4,
+        "count": 1
+      },
+      "Polar bent coolant branch": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 180945.01708838122,
+        "stock_mm3": 180945.017088378,
+        "faces": 12,
+        "count": 6
+      },
+      "Polar rounded heat exchanger leaf": {
+        "material": "Al",
+        "density_kg_m3": 2700,
+        "geometric_volume_mm3": 1798755.526111701,
+        "stock_mm3": 1798755.526111674,
+        "faces": 10,
+        "count": 6
+      }
+    }
+  },
+  "planet_trim": {
+    "source_step": "planet_trim.step",
+    "sha256": "9eb64fe8b8fad812663f886ce484d813b0c8a8a78b7c2b420a5950afa96cb193",
+    "bytes": 409875,
+    "occurrences": 72,
+    "masters": 16,
+    "connected_components": 1,
+    "interfaces": [
+      {
+        "a": "flange",
+        "b": "hub",
+        "role": "bearing",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "bearing",
+        "b": "flange",
+        "role": "bearing",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "motor",
+        "b": "bearing",
+        "role": "power",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial0",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rim",
+        "b": "radial0",
+        "role": "perimeter seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace0",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace0",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic0",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud0",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial1",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace1",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace1",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic1",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 4.547473508864641e-13
+      },
+      {
+        "a": "stud1",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial2",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace2",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace2",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic2",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 3.552713678800501e-15
+      },
+      {
+        "a": "stud2",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial3",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace3",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace3",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic3",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "stud3",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial4",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace4",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace4",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic4",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 4.547473508864641e-13
+      },
+      {
+        "a": "stud4",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial5",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace5",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace5",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic5",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 1.794120407794253e-13
+      },
+      {
+        "a": "stud5",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial6",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace6",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace6",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic6",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 2.2737367544323206e-13
+      },
+      {
+        "a": "stud6",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial7",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace7",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace7",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic7",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 5.084229945850415e-13
+      },
+      {
+        "a": "stud7",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial8",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace8",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace8",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic8",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 6.181721801112872e-13
+      },
+      {
+        "a": "stud8",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial9",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace9",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace9",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic9",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 4.547473508864641e-13
+      },
+      {
+        "a": "stud9",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial10",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace10",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace10",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic10",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 4.547473508864641e-13
+      },
+      {
+        "a": "stud10",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "radial11",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace11",
+        "b": "hub",
+        "role": "preload",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lace11",
+        "b": "rim",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "optic11",
+        "b": "rim",
+        "role": "optical seat",
+        "gap_mm": 8.01136934569513e-13
+      },
+      {
+        "a": "stud11",
+        "b": "flange",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "glass",
+        "b": "throat",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "shroud",
+        "b": "throat",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider0",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider0",
+        "b": "throat",
+        "role": "metrology",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider1",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider1",
+        "b": "throat",
+        "role": "metrology",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider2",
+        "b": "hub",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "spider2",
+        "b": "throat",
+        "role": "metrology",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "header",
+        "b": "hub",
+        "role": "heat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube0",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf0",
+        "b": "tube0",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube1",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf1",
+        "b": "tube1",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube2",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf2",
+        "b": "tube2",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube3",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf3",
+        "b": "tube3",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube4",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf4",
+        "b": "tube4",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "tube5",
+        "b": "header",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leaf5",
+        "b": "tube5",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      }
+    ],
+    "cad_dry_kg": 796.6489819594991,
+    "drawing_stock_kg": 796.6489819595417,
+    "parts": {
+      "Tractor vacuum load collar": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 22366129.07426156,
+        "stock_mm3": 22366129.07426103,
+        "faces": 4,
+        "count": 1
+      },
+      "Tractor drilled azimuth flange": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 10204772.584803088,
+        "stock_mm3": 10204772.584802654,
+        "faces": 16,
+        "count": 1
+      },
+      "Tractor bearing shield race": {
+        "material": "steel",
+        "density_kg_m3": 7800,
+        "geometric_volume_mm3": 8987443.130648652,
+        "stock_mm3": 8987443.13064845,
+        "faces": 4,
+        "count": 1
+      },
+      "Tractor annular torque winding": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 9870852.701652799,
+        "stock_mm3": 9870852.701652594,
+        "faces": 4,
+        "count": 1
+      },
+      "Tractor box-section perimeter hoop": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 33770864.38902938,
+        "stock_mm3": 33770864.38902884,
+        "faces": 4,
+        "count": 1
+      },
+      "Tractor tapered-dish radial spar": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 1001344.5160824173,
+        "stock_mm3": 1001344.5160823945,
+        "faces": 4,
+        "count": 12
+      },
+      "Tractor alternating diagonal tie": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 372578.3637631866,
+        "stock_mm3": 372578.36376317753,
+        "faces": 4,
+        "count": 12
+      },
+      "Tractor replaceable figured sector": {
+        "material": "optic",
+        "density_kg_m3": 2200,
+        "geometric_volume_mm3": 11111279.144993925,
+        "stock_mm3": 11111279.144995991,
+        "faces": 28,
+        "count": 12
+      },
+      "Tractor captive flange stud": {
+        "material": "steel",
+        "density_kg_m3": 7800,
+        "geometric_volume_mm3": 5259.917660270731,
+        "stock_mm3": 5259.917660270538,
+        "faces": 12,
+        "count": 12
+      },
+      "Tractor metrology barrel": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 3015928.947446269,
+        "stock_mm3": 3015928.947446201,
+        "faces": 4,
+        "count": 1
+      },
+      "Tractor protected pickoff lens": {
+        "material": "optic",
+        "density_kg_m3": 2200,
+        "geometric_volume_mm3": 510351.7265756618,
+        "stock_mm3": 510351.7265756619,
+        "faces": 3,
+        "count": 1
+      },
+      "Tractor stray light baffle": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 672740.6508397991,
+        "stock_mm3": 672740.6508397184,
+        "faces": 4,
+        "count": 1
+      },
+      "Tractor triangulated pickoff strut": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 167890.85498806788,
+        "stock_mm3": 167890.85498806415,
+        "faces": 4,
+        "count": 3
+      },
+      "Tractor thermal distribution sleeve": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 3616444.3831799366,
+        "stock_mm3": 3616444.3831798905,
+        "faces": 4,
+        "count": 1
+      },
+      "Tractor bent coolant branch": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 269066.6910215847,
+        "stock_mm3": 269066.6910215717,
+        "faces": 12,
+        "count": 6
+      },
+      "Tractor rounded heat exchanger leaf": {
+        "material": "Al",
+        "density_kg_m3": 2700,
+        "geometric_volume_mm3": 2705955.5261117145,
+        "stock_mm3": 2705955.5261116736,
+        "faces": 10,
+        "count": 6
+      }
+    }
+  },
+  "comet_shepherd": {
+    "source_step": "comet_shepherd.step",
+    "sha256": "ba2aae1e95b4d8f851965dfe36bc68400379faa8d8313d8e5062c3d656edc764",
+    "bytes": 476160,
+    "occurrences": 84,
+    "masters": 27,
+    "connected_components": 1,
+    "interfaces": [
+      {
+        "a": "deck",
+        "b": "vessel",
+        "role": "heat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "lower",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "bowl",
+        "b": "lower",
+        "role": "feed",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "foot",
+        "b": "bowl",
+        "role": "anchor",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "feed",
+        "b": "lower",
+        "role": "feed",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "nozzle",
+        "b": "deck",
+        "role": "ion path",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "exit",
+        "b": "nozzle",
+        "role": "power",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "bus",
+        "b": "vessel",
+        "role": "power",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "manifold",
+        "b": "vessel",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "liner",
+        "b": "vessel",
+        "role": "heat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "shield",
+        "b": "liner",
+        "role": "shielding",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "meter",
+        "b": "shield",
+        "role": "feed",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "plenum",
+        "b": "feed",
+        "role": "feed",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "drumcap",
+        "b": "drum",
+        "role": "bearing",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "gland",
+        "b": "drumcap",
+        "role": "power",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "gland",
+        "b": "vessel",
+        "role": "mount",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "camera-seat",
+        "b": "vessel",
+        "role": "metrology",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "camera",
+        "b": "camera-seat",
+        "role": "metrology",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "objective",
+        "b": "camera",
+        "role": "optical seat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "port0",
+        "b": "deck",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pipe0",
+        "b": "manifold",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "blade0",
+        "b": "pipe0",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail0",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail0",
+        "b": "blade0",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk0_0",
+        "b": "blade0",
+        "role": "heat",
+        "gap_mm": 8.881784197001252e-16
+      },
+      {
+        "a": "trunk0_1",
+        "b": "blade0",
+        "role": "heat",
+        "gap_mm": 8.881784197001252e-16
+      },
+      {
+        "a": "leg0",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pad0",
+        "b": "leg0",
+        "role": "anchor",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "port1",
+        "b": "deck",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pipe1",
+        "b": "manifold",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "blade1",
+        "b": "pipe1",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail1",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail1",
+        "b": "blade1",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk1_0",
+        "b": "blade1",
+        "role": "heat",
+        "gap_mm": 6.431098710768743e-13
+      },
+      {
+        "a": "trunk1_1",
+        "b": "blade1",
+        "role": "heat",
+        "gap_mm": 6.437376017007708e-13
+      },
+      {
+        "a": "leg1",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pad1",
+        "b": "leg1",
+        "role": "anchor",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "port2",
+        "b": "deck",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pipe2",
+        "b": "manifold",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "blade2",
+        "b": "pipe2",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail2",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail2",
+        "b": "blade2",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk2_0",
+        "b": "blade2",
+        "role": "heat",
+        "gap_mm": 2.6645352591003757e-15
+      },
+      {
+        "a": "trunk2_1",
+        "b": "blade2",
+        "role": "heat",
+        "gap_mm": 1.7763568394002505e-15
+      },
+      {
+        "a": "leg2",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pad2",
+        "b": "leg2",
+        "role": "anchor",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "port3",
+        "b": "deck",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pipe3",
+        "b": "manifold",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "blade3",
+        "b": "pipe3",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail3",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail3",
+        "b": "blade3",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk3_0",
+        "b": "blade3",
+        "role": "heat",
+        "gap_mm": 6.431098710768743e-13
+      },
+      {
+        "a": "trunk3_1",
+        "b": "blade3",
+        "role": "heat",
+        "gap_mm": 6.437376017007708e-13
+      },
+      {
+        "a": "leg3",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pad3",
+        "b": "leg3",
+        "role": "anchor",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "port4",
+        "b": "deck",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pipe4",
+        "b": "manifold",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "blade4",
+        "b": "pipe4",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail4",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail4",
+        "b": "blade4",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk4_0",
+        "b": "blade4",
+        "role": "heat",
+        "gap_mm": 4.440892098500626e-15
+      },
+      {
+        "a": "trunk4_1",
+        "b": "blade4",
+        "role": "heat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "leg4",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pad4",
+        "b": "leg4",
+        "role": "anchor",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "port5",
+        "b": "deck",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pipe5",
+        "b": "manifold",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "blade5",
+        "b": "pipe5",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail5",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail5",
+        "b": "blade5",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk5_0",
+        "b": "blade5",
+        "role": "heat",
+        "gap_mm": 6.431098710768743e-13
+      },
+      {
+        "a": "trunk5_1",
+        "b": "blade5",
+        "role": "heat",
+        "gap_mm": 6.437376017007708e-13
+      },
+      {
+        "a": "leg5",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pad5",
+        "b": "leg5",
+        "role": "anchor",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "port6",
+        "b": "deck",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pipe6",
+        "b": "manifold",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "blade6",
+        "b": "pipe6",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail6",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail6",
+        "b": "blade6",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk6_0",
+        "b": "blade6",
+        "role": "heat",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk6_1",
+        "b": "blade6",
+        "role": "heat",
+        "gap_mm": 1.7763568394002505e-15
+      },
+      {
+        "a": "leg6",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pad6",
+        "b": "leg6",
+        "role": "anchor",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "port7",
+        "b": "deck",
+        "role": "fastener",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pipe7",
+        "b": "manifold",
+        "role": "coolant",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "blade7",
+        "b": "pipe7",
+        "role": "thermal saddle",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail7",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "rail7",
+        "b": "blade7",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "trunk7_0",
+        "b": "blade7",
+        "role": "heat",
+        "gap_mm": 6.431098710768743e-13
+      },
+      {
+        "a": "trunk7_1",
+        "b": "blade7",
+        "role": "heat",
+        "gap_mm": 6.437376017007708e-13
+      },
+      {
+        "a": "leg7",
+        "b": "vessel",
+        "role": "load",
+        "gap_mm": 0.0
+      },
+      {
+        "a": "pad7",
+        "b": "leg7",
+        "role": "anchor",
+        "gap_mm": 0.0
+      }
+    ],
+    "cad_dry_kg": 17763.251752521603,
+    "drawing_stock_kg": 17763.251752521406,
+    "parts": {
+      "Shepherd refractory converter jacket": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 116173583.05563009,
+        "stock_mm3": 116173583.05562767,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd bolted thermal bulkhead": {
+        "material": "Al",
+        "density_kg_m3": 2700,
+        "geometric_volume_mm3": 84407708.23086469,
+        "stock_mm3": 84407708.23086107,
+        "faces": 20,
+        "count": 1
+      },
+      "Shepherd feed isolation flange": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 82359993.00651182,
+        "stock_mm3": 82359993.00651002,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd conical volatile feed hopper": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 13090388.268980265,
+        "stock_mm3": 13090388.268977951,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd annular ice anchor shoe": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 41887169.00957901,
+        "stock_mm3": 41887169.00957807,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd metering capillary cluster housing": {
+        "material": "steel",
+        "density_kg_m3": 7800,
+        "geometric_volume_mm3": 8746193.94759417,
+        "stock_mm3": 8746193.947593983,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd neutral plasma discharge bell": {
+        "material": "ceramic",
+        "density_kg_m3": 3900,
+        "geometric_volume_mm3": 59679202.0120672,
+        "stock_mm3": 59679202.01206543,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd cooled exit electrode": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 6316561.587531451,
+        "stock_mm3": 6316561.587531324,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd induction power toroid": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 17724614.424141735,
+        "stock_mm3": 17724614.424141325,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd radiator distribution manifold": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 45031966.08767548,
+        "stock_mm3": 45031966.08767452,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd removable power converter cartridge": {
+        "material": "steel",
+        "density_kg_m3": 7800,
+        "geometric_volume_mm3": 60669180.689065754,
+        "stock_mm3": 60669180.68906465,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd converter shadow shield": {
+        "material": "tungsten",
+        "density_kg_m3": 19300,
+        "geometric_volume_mm3": 118235724.4734466,
+        "stock_mm3": 118235724.47344403,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd ice feed screw casing": {
+        "material": "steel",
+        "density_kg_m3": 7800,
+        "geometric_volume_mm3": 11209076.924302492,
+        "stock_mm3": 11209076.924302239,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd annular propellant plenum": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 63334507.89637162,
+        "stock_mm3": 63334507.896370225,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd receiver film payout drum": {
+        "material": "Al",
+        "density_kg_m3": 2700,
+        "geometric_volume_mm3": 25876670.36908898,
+        "stock_mm3": 25876670.369088408,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd film spool bearing end plate": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 7749523.678242792,
+        "stock_mm3": 7749523.678242622,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd deployable bus feedthrough": {
+        "material": "ceramic",
+        "density_kg_m3": 3900,
+        "geometric_volume_mm3": 7032769.314326275,
+        "stock_mm3": 7032769.31432611,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd star camera interface boss": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 2357372.587437493,
+        "stock_mm3": 2357372.587437441,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd navigation telescope sunshield": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 965097.2631832287,
+        "stock_mm3": 965097.2631827844,
+        "faces": 4,
+        "count": 1
+      },
+      "Shepherd recessed telescope objective": {
+        "material": "optic",
+        "density_kg_m3": 2200,
+        "geometric_volume_mm3": 229361.39645328364,
+        "stock_mm3": 229361.3964532836,
+        "faces": 3,
+        "count": 1
+      },
+      "Shepherd socket-head flange screw": {
+        "material": "steel",
+        "density_kg_m3": 7800,
+        "geometric_volume_mm3": 30529.93620146164,
+        "stock_mm3": 30529.936201460565,
+        "faces": 12,
+        "count": 8
+      },
+      "Shepherd hot fluid elbow": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 1027001.1630864406,
+        "stock_mm3": 1027001.1630869613,
+        "faces": 12,
+        "count": 8
+      },
+      "Shepherd taper-ended radiator blade": {
+        "material": "Al",
+        "density_kg_m3": 2700,
+        "geometric_volume_mm3": 500678406.74352646,
+        "stock_mm3": 500678406.7435231,
+        "faces": 10,
+        "count": 8
+      },
+      "Shepherd tubular blade root": {
+        "material": "CFRP",
+        "density_kg_m3": 1600,
+        "geometric_volume_mm3": 2046002.7303380026,
+        "stock_mm3": 2046002.7303379567,
+        "faces": 4,
+        "count": 8
+      },
+      "Shepherd parallel heat transport line": {
+        "material": "Cu",
+        "density_kg_m3": 8950,
+        "geometric_volume_mm3": 7092145.415479115,
+        "stock_mm3": 7092145.415478958,
+        "faces": 4,
+        "count": 16
+      },
+      "Shepherd anchor reaction pad": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 7248159.253301325,
+        "stock_mm3": 7248159.253301239,
+        "faces": 10,
+        "count": 8
+      },
+      "Shepherd splayed anchor spar": {
+        "material": "Ti",
+        "density_kg_m3": 4430,
+        "geometric_volume_mm3": 1046364.69125403,
+        "stock_mm3": 1046364.6912540062,
+        "faces": 4,
+        "count": 8
+      }
+    }
+  }
+}

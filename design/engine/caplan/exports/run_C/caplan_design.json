@@ -1,0 +1,2199 @@
+{
+  "provenance_by_section": {
+    "mirror": "design/engine/exhibit/exports/mission_trace.json, fresh_brake and aged_brake",
+    "electric and helium_ideal": "design/research/BREAKTHROUGHS.md \u00a7\u00a71\u20137 and calcs/breakthroughs.py",
+    "train and loaded cases": "Signed inlet, two local kinetic terms, stellar weight and escaping ash in analysis/ladder.py flow_balance; CAD mass and 20% design allowance.",
+    "fuel": "Caplan rounded H/He split; NIST Handbook H I and He I/II ionization energies; adopted 1 TW requirement and CAD inner bore. Ground-state nuclei approximated by multiples of proton mass.",
+    "field_arrays": "build123d ring bores and pancake dimensions; SI vacuum loop fields and momentum-flux balance.",
+    "thermal_per_train": "STEP lamina and receiver volumes divided by drawing gauge; Stefan-Boltzmann exchange, assumed optical properties, conductivity and view factors.",
+    "layout and control": "0.4 AU from Caplan; 5 degree half-angle and 65 percent packing are Run A assumptions. Native cell dimensions, radial ballistic H flight, two-body free fall.",
+    "climate and environment": "BREAKTHROUGHS sections 2 and 3; live solar axis and planetary masses; research/novel/B_planets and C_oort case studies. Directional and isotropic sensitivities only.",
+    "swarm": "0.65 AU project reference, dedicated 100 kW equivalent power feeds and hypothesized laser conversion chains; circular Airy pupil and finite projected receiver.",
+    "structure": "Net annular chord density and dimensions from CAD, 32 m offset and two-chord force couple. All allowable stresses and service allowances are assumptions."
+  },
+  "schema": "caplan.design.v1",
+  "unit_convention": "SI; key suffixes give units. Ratios, cosines, efficiencies and counts are dimensionless.",
+  "provenance": {
+    "reference": "design/research/BREAKTHROUGHS.md \u00a7\u00a71\u20137 and calcs/breakthroughs.py",
+    "inputs": "analysis/ladder.py and cad/hardware.py; design choices and milestones in DESIGN.md",
+    "mass": "exports/assembly.json from reopened caplan_station.step",
+    "solar_constants": "IAU 2015 B3 and CODATA, project report convention M=GM/G",
+    "comparison": "research/papers/caplan2019.pdf \u00a7\u00a73.1\u20133.3; research/caplan_jet_error.md; Svoronos 2020 doi:10.1016/j.actaastro.2020.07.005"
+  },
+  "constants": {
+    "L_sun_W": 3.828e+26,
+    "R_sun_m": 695700000.0,
+    "GM_sun_m3_s2": 1.3271244e+20,
+    "M_sun_kg": 1.988409870698051e+30,
+    "planet_mass_kg": 2.668109831957988e+27,
+    "AU_m": 149597870700.0,
+    "c_m_s": 299792458.0,
+    "year_s": 31557600.0
+  },
+  "mirror": {
+    "fresh": {
+      "force_N": 1.5201729887139523e+17,
+      "readiness": "CONDITIONAL",
+      "sun": {
+        "thrust_N": 1.5201729887139523e+17,
+        "acceleration_m_s2": 7.645169193312647e-14,
+        "inertial_mass_kg": 1.988409870698051e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 46.605323997630926,
+        "turn_s": 735376086293818.9,
+        "arrival_s": 1470752172587637.8,
+        "peak_m_s": 56.22074600432327,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 46.605323997630926,
+        "variable_mass_turn_s": 735376086293818.9,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      },
+      "live": {
+        "thrust_N": 1.5201729887139523e+17,
+        "acceleration_m_s2": 7.634924415714219e-14,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 46.636581747714395,
+        "turn_s": 735869296080835.9,
+        "arrival_s": 1471738592161671.8,
+        "peak_m_s": 56.18306455422009,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 46.636581747714395,
+        "variable_mass_turn_s": 735869296080835.9,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      }
+    },
+    "aged": {
+      "force_N": 1.4812405102737475e+17,
+      "readiness": "CONDITIONAL",
+      "sun": {
+        "thrust_N": 1.4812405102737475e+17,
+        "acceleration_m_s2": 7.449372144555606e-14,
+        "inertial_mass_kg": 1.988409870698051e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 47.21383160765991,
+        "turn_s": 744977606170944.2,
+        "arrival_s": 1489955212341888.5,
+        "peak_m_s": 55.49615427727549,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 47.21383160765991,
+        "variable_mass_turn_s": 744977606170944.2,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      },
+      "live": {
+        "thrust_N": 1.4812405102737475e+17,
+        "acceleration_m_s2": 7.439389741427673e-14,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 47.24549747804309,
+        "turn_s": 745477255606546.4,
+        "arrival_s": 1490954511213092.8,
+        "peak_m_s": 55.45895847826996,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 47.24549747804309,
+        "variable_mass_turn_s": 745477255606546.4,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      }
+    }
+  },
+  "electric": {
+    "provenance": "design/research/BREAKTHROUGHS.md \u00a7\u00a71\u20137 and calcs/breakthroughs.py",
+    "readiness": "BREAKTHROUGH-NEEDED",
+    "intercept_W": 3.8280000000000003e+25,
+    "useful_W": 3.828e+24,
+    "binding_J_kg": 190761017680.0345,
+    "lift_W": 1.914e+24,
+    "terminal_kinetic_W": 1.9140000000000007e+24,
+    "terminal_m_s": 617674.7002752088,
+    "surface_m_s": 873523.9382639368,
+    "gross_kg_s": 10033496483072.727,
+    "cone_half_deg": 8,
+    "axial_fraction": 0.9902680687415704,
+    "footprint_m2": 1e+17,
+    "launch_field_T": 0.014841694452590214,
+    "axial_N_per_intercept_W": 1.603219410314767e-07,
+    "sun": {
+      "thrust_N": 6.137123902684928e+18,
+      "acceleration_m_s2": 3.086448117726568e-12,
+      "inertial_mass_kg": 1.988409870698051e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 7.334991105836388,
+      "turn_s": 115737357660771.2,
+      "arrival_s": 231474715321542.4,
+      "peak_m_s": 357.2173497027339,
+      "mass_flow_export_kg_s": 10033496483072.727,
+      "mission_loss_kg": 2.3225007420989563e+27,
+      "solar_loss_fraction": 0.0011680191173480845,
+      "frozen_rate_variable_mass_Myr": 7.3328492533770895,
+      "variable_mass_turn_s": 115737357660771.22,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+      "additional_natural_loss_fraction_at_current_rate": 6.49488519499738e-07
+    },
+    "live": {
+      "thrust_N": 6.137123902684928e+18,
+      "acceleration_m_s2": 3.0823121759657427e-12,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 7.339910615007965,
+      "turn_s": 115814981612087.69,
+      "arrival_s": 231629963224175.38,
+      "peak_m_s": 356.9779279821865,
+      "mass_flow_export_kg_s": 10033496483072.727,
+      "mission_loss_kg": 2.3240584213840286e+27,
+      "solar_loss_fraction": 0.0011688024967247547,
+      "frozen_rate_variable_mass_Myr": 7.337768762548667,
+      "variable_mass_turn_s": 115814981612087.69,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+    },
+    "environment": {
+      "adiabatic_orbit_ratio": 1.0011693849813619,
+      "relaxed_luminosity_ratio": 0.995917898279408,
+      "relaxed_earth_flux_ratio": 0.9935927546899842,
+      "stark_saddle_AU": 43832.97163766978,
+      "neptune_gravity_m_s2": 6.545273802886061e-06,
+      "alpha_direction_screen_ratio": 1.3419339642289427,
+      "pole_screen_ratio": 0.06858773594947928,
+      "outer_cloud_sensitivity_ratio": 154.3224058863284,
+      "provenance": "Equilibrium sensitivity from Caplan Eq 7 and report \u00a72. One-Myr directional delta-e screens in research/novel/B_planets; cloud in C_oort."
+    },
+    "polar_cap_half_angle_deg": 14.734079924232926,
+    "incident_beam_flux_W_m2": 57420000.000000015,
+    "native_solar_flux_W_m2": 62938742.03572158,
+    "if_one_percent_captured_useful_Myr": 23.19527851152017
+  },
+  "helium_ideal": {
+    "provenance": "design/research/BREAKTHROUGHS.md \u00a7\u00a71\u20137 and calcs/breakthroughs.py",
+    "readiness": "BREAKTHROUGH-NEEDED",
+    "lift_work_W": 3.8280000000000003e+25,
+    "gross_kg_s": 200669929661454.53,
+    "helium_kg_s": 50167482415363.63,
+    "hydrogen_kg_s": 150502447246090.9,
+    "primary_m_s": 4683748.498798799,
+    "return_m_s": 1561249.4995995995,
+    "nuclear_W": 2.9347977212987725e+27,
+    "main_W": 5.502745727435199e+26,
+    "return_W": 1.834248575811733e+26,
+    "residual_W": 2.2010982909740795e+27,
+    "emitter_m2_at_1000K": 4.3130569289290125e+22,
+    "impact_W": 2.1180107029351775e+26,
+    "sun": {
+      "thrust_N": 2.3497187045147456e+20,
+      "acceleration_m_s2": 1.181707423173198e-10,
+      "inertial_mass_kg": 1.988409870698051e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 1.185425049663583,
+      "turn_s": 18704584773631.742,
+      "arrival_s": 37409169547263.484,
+      "peak_m_s": 2210.3346674372997,
+      "mass_flow_export_kg_s": 50167482415363.63,
+      "mission_loss_kg": 1.8767238554356975e+27,
+      "solar_loss_fraction": 0.0009438314922349762,
+      "frozen_rate_variable_mass_Myr": 1.1851453392901938,
+      "variable_mass_turn_s": 18704584773631.742,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+      "additional_natural_loss_fraction_at_current_rate": 1.0496535706379865e-07
+    },
+    "live": {
+      "thrust_N": 2.3497187045147456e+20,
+      "acceleration_m_s2": 1.1801238964479278e-10,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 1.1862201030344586,
+      "turn_s": 18717129761760.113,
+      "arrival_s": 37434259523520.23,
+      "peak_m_s": 2208.853210476982,
+      "mass_flow_export_kg_s": 50167482415363.63,
+      "mission_loss_kg": 1.8779825563783595e+27,
+      "solar_loss_fraction": 0.0009444645110915061,
+      "frozen_rate_variable_mass_Myr": 1.1859403926610692,
+      "variable_mass_turn_s": 18717129761760.113,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+    },
+    "environment": {
+      "adiabatic_orbit_ratio": 1.000944723151697,
+      "relaxed_luminosity_ratio": 0.9967004852664341,
+      "relaxed_earth_flux_ratio": 0.9948199385324124,
+      "stark_saddle_AU": 7083.9489551858405,
+      "neptune_gravity_m_s2": 6.545273802886061e-06,
+      "alpha_direction_screen_ratio": 51.378583616225995,
+      "pole_screen_ratio": 2.6260164959404397,
+      "outer_cloud_sensitivity_ratio": 5908.537115865989,
+      "provenance": "Equilibrium sensitivity from Caplan Eq 7 and report \u00a72. One-Myr directional delta-e screens in research/novel/B_planets; cloud in C_oort."
+    }
+  },
+  "train": {
+    "gross_kg_s": 0.06837606837606838,
+    "helium_kg_s": 0.017094017094017096,
+    "ash_kg_s": 0.017082890593456558,
+    "hydrogen_kg_s": 0.05128205128205129,
+    "mass_defect_kg_s": 1.1126500560537655e-05,
+    "inlet_m_s": 66600.5956200402,
+    "inlet_N": 4553.886880002749,
+    "primary_local_m_s": 2452489.694485436,
+    "primary_infinity_m_s": 2451585.2141462113,
+    "return_local_m_s": 2783236.0824577794,
+    "primary_cosine": 0.99,
+    "return_cosine": 0.9999904807207345,
+    "external_axial_N": 41461.36037385754,
+    "main_recoil_N": -41476.65700114966,
+    "return_recoil_N": 142728.6968233974,
+    "weight_N": 105834.8409770158,
+    "sunlight_N": 28.914271816503597,
+    "station_acceleration_m_s2": -1.0326741552221443e-12,
+    "station_residual_N": 1.2697501244241145e-11,
+    "main_W": 51374279725.771095,
+    "return_W": 198625720274.2289,
+    "inlet_thermal_W": 151645789.2972348,
+    "solar_impact_W": 208294602223.5398,
+    "nuclear_W": 1000000000000.0,
+    "hardware_residual_W": 750000000000.0,
+    "loaded_mass_kg": 2855537.2794475034,
+    "light_delay_s": 199.60191353446257,
+    "return_flight_upper_s": 21249.885574842243,
+    "disk_half_angle_deg": 0.666145374516234
+  },
+  "full_loaded_per_train": {
+    "gross_kg_s": 0.06837606837606838,
+    "helium_kg_s": 0.017094017094017096,
+    "ash_kg_s": 0.017082890593456558,
+    "hydrogen_kg_s": 0.05128205128205129,
+    "mass_defect_kg_s": 1.1126500560537655e-05,
+    "inlet_m_s": 66600.5956200402,
+    "inlet_N": 4553.886880002749,
+    "primary_local_m_s": 2452489.699811462,
+    "primary_infinity_m_s": 2451585.2194742016,
+    "return_local_m_s": 2783236.080894429,
+    "primary_cosine": 0.99,
+    "return_cosine": 0.9999904807207345,
+    "external_axial_N": 41461.36046396484,
+    "main_recoil_N": -41476.65709122374,
+    "return_recoil_N": 142728.69674322632,
+    "weight_N": 105834.8409770158,
+    "sunlight_N": 28.914271816503597,
+    "station_acceleration_m_s2": -6.065198283085055e-11,
+    "station_residual_N": 3.028829148750932e-11,
+    "main_W": 51374279948.9082,
+    "return_W": 198625720051.0918,
+    "inlet_thermal_W": 151645789.2972348,
+    "solar_impact_W": 208294602000.40268,
+    "nuclear_W": 1000000000000.0,
+    "hardware_residual_W": 750000000000.0,
+    "loaded_mass_kg": 2855537.2794475034,
+    "light_delay_s": 199.60191353446257,
+    "return_flight_upper_s": 21249.885586778357,
+    "disk_half_angle_deg": 0.666145374516234
+  },
+  "working_bank": {
+    "trains": 12,
+    "standoff_m": 59839148280.0,
+    "dry_kg": 28555372.794475034,
+    "carried_allowance_fraction": 0.2,
+    "loaded_kg": 34266447.35337004,
+    "nuclear_W": 12000000000000.0,
+    "external_N": 497536.32448629045,
+    "component_budget": {
+      "structure": {
+        "cad_kg": 666382.6614612619,
+        "stock_kg": 666382.6614612495
+      },
+      "reactor": {
+        "cad_kg": 4616551.553321942,
+        "stock_kg": 4616551.553321837
+      },
+      "primary nozzle": {
+        "cad_kg": 209410.7492720809,
+        "stock_kg": 209410.74927207755
+      },
+      "separator": {
+        "cad_kg": 235178.19961387667,
+        "stock_kg": 235178.19961387076
+      },
+      "collector": {
+        "cad_kg": 441346.0176294705,
+        "stock_kg": 441346.0176295141
+      },
+      "return nozzle": {
+        "cad_kg": 117254.71710937981,
+        "stock_kg": 117254.71710937523
+      },
+      "station": {
+        "cad_kg": 776605.3576953433,
+        "stock_kg": 776605.3576939248
+      },
+      "hot radiator": {
+        "cad_kg": 20611646.464331143,
+        "stock_kg": 20611646.464331012
+      },
+      "receiver": {
+        "cad_kg": 880997.074040537,
+        "stock_kg": 880997.0740405358
+      }
+    },
+    "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52"
+  },
+  "fuel": {
+    "helium_mass_fraction": 0.25,
+    "hydrogen_mass_fraction": 0.75,
+    "ionization_J_kg": 1449912052.231773,
+    "specific_lift_to_station_J_kg": 188543198011.56244,
+    "arrival_kinetic_J_kg": 2217819668.4720592,
+    "total_feed_work_J_kg": 192210929732.26627,
+    "assumed_capture_fraction": 1.0,
+    "mouth_area_per_train_m2": 1520.53084433746,
+    "mouth_flux_kg_m2_s": 4.4968550707606233e-05,
+    "aperture_fill_fraction": 0.0013576168253013035,
+    "gas_density_at_mouth_kg_m3": 6.751974256229495e-10,
+    "natural_wind_all_sky_kg_s": 1320000000.0,
+    "natural_wind_mass_flux_kg_m2_s": 2.933548416828827e-14,
+    "required_wind_enhancement_full": 150875.91553921814,
+    "separator_T": 0.01,
+    "separator_proton_Hz": 152451.86437610828,
+    "separator_alpha_Hz": 76225.93218805414,
+    "assumed_helium_burn_fraction": 1.0,
+    "net_nuclear_to_jets": 0.25,
+    "helium_release_J_kg": 58500000000000.0,
+    "chamber_clear_volume_m3": 570.0332025981537,
+    "required_nuclear_W_m3": 1754283777.58015,
+    "receiver_W_m2": 26246.1387985998,
+    "aux_dc_J_per_kg": 292500000.0,
+    "return_divergence_deg": 0.25,
+    "return_pointing_allowance_deg": 0.1,
+    "inlet_half_angle_if_single_mouth_deg": 2.1312709791966346e-08,
+    "packed_diffuse_capture_fraction": 0.0008824509364458472,
+    "separator_reference": "Closed-charge interpretation (fully stripped H+ and He++). Real heavy ions can overlap; product recovery is a target.",
+    "local_plume_overlap_distance_m": 14667.626471004154,
+    "maximum_loaded_mass_for_escape_kg": 4413319.116292155,
+    "thermal_screen_temperature_K": 1000000000.0,
+    "thermal_screen_density_kg_m3": 14110.183517459423,
+    "thermal_helium_inventory_kg": 8043273.099705077,
+    "thermal_residence_s": 470531476.3327469,
+    "ideal_gas_pressure_Pa": 8.735332142736955e+16,
+    "magnetic_pressure_equivalent_T": 468553.9905277185,
+    "minimum_loaded_mass_full_bore_kg": 10422887.499244664,
+    "thermal_bore_hover_margin_kg": -6009568.382952508,
+    "reaction_rate_source": "Schleicher et al. 2013 (doi:10.1051/0004-6361/201321949), triple-alpha rate. Homogeneous pure He at 1 GK; gas pressure only. A gamma-coupled plant and confinement remain unqualified."
+  },
+  "field_arrays": {
+    "intake": {
+      "ring_bore_radii_m": [
+        3.14,
+        7.2,
+        13.8,
+        22
+      ],
+      "length_m": 26,
+      "turns_per_ring": 8,
+      "series_current_A": 10141.552068421635,
+      "required_pressure_field_T": [
+        0.01922234928147431,
+        0.008383080103309628,
+        0.004373780923465893,
+        0.0027435534883558784
+      ],
+      "vacuum_axis_field_T": [
+        0.01922234928147431,
+        0.011036768651691255,
+        0.007494653212630097,
+        0.004986161322258077
+      ],
+      "engineering_current_A_mm2": 9.390325989279292,
+      "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open.",
+      "full_transverse_speed_gyroradius_at_throat_m": 0.07234175429579927
+    },
+    "main": {
+      "ring_bore_radii_m": [
+        3.12,
+        4.15,
+        5.9,
+        8.4
+      ],
+      "length_m": 18,
+      "turns_per_ring": 8,
+      "series_current_A": 30577.30448131019,
+      "required_pressure_field_T": [
+        0.05867791511524306,
+        0.04411448076133936,
+        0.031029677145687853,
+        0.02179465418566171
+      ],
+      "vacuum_axis_field_T": [
+        0.05867791511524306,
+        0.0538714159948092,
+        0.043336696605583716,
+        0.028759713103483426
+      ],
+      "engineering_current_A_mm2": 28.312318964176104,
+      "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open.",
+      "full_transverse_speed_gyroradius_at_throat_m": 0.8726697140367791
+    },
+    "hydrogen": {
+      "ring_bore_radii_m": [
+        1.75,
+        2.3,
+        3.2,
+        4.55
+      ],
+      "length_m": 13.2,
+      "turns_per_ring": 8,
+      "series_current_A": 62688.69041478881,
+      "required_pressure_field_T": [
+        0.1930921694080581,
+        0.14691795498439203,
+        0.10559728014503177,
+        0.07426621900309927
+      ],
+      "vacuum_axis_field_T": [
+        0.1930921694080581,
+        0.1695691799595753,
+        0.13772117218250848,
+        0.09137605908128683
+      ],
+      "engineering_current_A_mm2": 58.04508371739705,
+      "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open.",
+      "full_transverse_speed_gyroradius_at_throat_m": 0.15047791877238448
+    }
+  },
+  "thermal_per_train": {
+    "temperature_K": 1800,
+    "emissivity": 0.85,
+    "view_factor": 0.82,
+    "absorptance": 0.3,
+    "hot_planform_m2": 1005403.6230342643,
+    "cold_planform_m2": 11996.137166941166,
+    "receiver_active_m2": 1524.0336990877283,
+    "cold_temperature_K": 500,
+    "cold_view_factor": 0.82,
+    "cold_emissivity": 0.9,
+    "cold_absorptance": 0.1,
+    "service_received_W": 40000000.0,
+    "service_dc_W": 20000000.0,
+    "hot_net_capacity_W": 831700851991.5055,
+    "cold_net_capacity_W": 51248836.6526795,
+    "hot_area_all_thermalized_ref_emitting_m2": 5.321606178714048e+21,
+    "required_hot_planform_m2": 906822.664297786,
+    "hot_headroom_W": 81549206202.20825,
+    "cold_headroom_W": 11248836.652679503,
+    "trunk_flow_area_m2": 0.5883323394230677,
+    "trunk_heat_flux_W_m2": 1275047444315.0842,
+    "wing_root_latent_J_kg_assumption": 20000000.0,
+    "required_circulation_kg_s": 37507.58228946486,
+    "fin_half_span_m": 9.975,
+    "fin_gauge_m": 0.00064,
+    "assumed_inplane_k_W_mK": 650,
+    "one_dimensional_solid_fin_drop_K": 89212004.97182825,
+    "local_thermal_path_qualified": false,
+    "allowable_spreading_drop_K": 150.0,
+    "maximum_solid_fin_channel_pitch_m": 0.025868835526393654,
+    "solid_fin_heat_limit_W": 1261041.045266562,
+    "max_hot_to_cold_coupling_fraction": 1.4998448870239337e-05,
+    "local_cold_geometry": "Receiver and hot lamina midplanes are coplanar. Edge view, warping, thermal plume and mutual illumination remain unqualified."
+  },
+  "structure": {
+    "assumed_chord_allowable_Pa": 150000000.0,
+    "chord_area_m2": 0.013081591809547901,
+    "truss_depth_m": 6,
+    "return_lever_m": 32,
+    "return_moment_Nm": 4567318.298348716,
+    "two_chord_couple_stress_Pa": 29095072.200458776,
+    "reaction_foot_area_m2": 0.010367255756846331
+  },
+  "control": {
+    "reference_axis": "solar north J2000 ecliptic",
+    "outward_axis_ecliptic": [
+      0.12235349347232781,
+      -0.0310378702469909,
+      0.9920011457884753
+    ],
+    "first_leg_Sun_unit_vector": [
+      -0.12235349347232781,
+      0.0310378702469909,
+      -0.9920011457884753
+    ],
+    "second_leg_Sun_unit_vector": [
+      0.12235349347232781,
+      -0.0310378702469909,
+      0.9920011457884753
+    ],
+    "free_fall_s": 1411325.430976715,
+    "both_off_initial_gravity_m_s2": 0.03706302198845501,
+    "return_only_loss_initial_inward_m_s2": 0.049983132018858775,
+    "return_trip_slip_m_at_1s": 0.024991566009429388,
+    "maximum_matched_trip_s_for_10m": 20.00337445005465,
+    "local_normal_control": "Neighbouring trains reverse x offsets; opposing pitch moments cancel over each pair. Shut both jets locally; reserve orbital recovery before shutdown.",
+    "direct_return_hit_clearance_deg": 0.31614537451623403,
+    "in_flight_return_kg_per_train": 1088.6538205055072,
+    "circular_recovery_delta_v_m_s": 47093.732793993506,
+    "predicted_vacuum_impact_after_full_shutdown": "radial free fall; reserve must supply orbital insertion or replacement support",
+    "return_flight_ballistic_s": 21228.74949985739
+  },
+  "layout": {
+    "per_train_cell_m2": 1120000,
+    "cell_pack_fraction": 0.65,
+    "cap_half_angle_deg": 5.0,
+    "max_one_pole_banks": 4140510420018,
+    "active_fraction_of_full_feed": 0.017058679257247193,
+    "full_footprint_m2": 5.018736454496552e+21,
+    "polar_cap_area_m2": 8.561301545392176e+19,
+    "full_required_spherical_half_angle_deg": 39.01977691552794,
+    "active_pole_loaded_mass_kg": 1.4188058232362687e+20,
+    "two_pole_installed_mass_kg": 2.8376116464725374e+20,
+    "return_strategy": "Radial local axes converge on Sun. Antipodal reserve bank for braking; inactive loaded statites require separate support or orbital staging."
+  },
+  "loaded_parallel_ceiling": {
+    "trains": 2912659549484606.0,
+    "banks": 242721629123717.16,
+    "mean_axial_cosine": 1.0,
+    "mission": {
+      "thrust_N": 1.2076282748999069e+20,
+      "acceleration_m_s2": 6.065198283085055e-11,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 1.65465166398687,
+      "turn_s": 26108417675716.023,
+      "arrival_s": 52216835351432.05,
+      "peak_m_s": 1583.5273006082034,
+      "mass_flow_export_kg_s": 49789052127941.984,
+      "mission_loss_kg": 2.599826737268614e+27,
+      "solar_loss_fraction": 0.0013074903597998732,
+      "frozen_rate_variable_mass_Myr": 1.6541115284825143,
+      "variable_mass_turn_s": 26108417675716.023,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+      "additional_natural_loss_fraction_at_current_rate": 1.4651377813880358e-07
+    },
+    "environment": {
+      "adiabatic_orbit_ratio": 1.0013092021289625,
+      "relaxed_luminosity_ratio": 0.9954312580503143,
+      "relaxed_earth_flux_ratio": 0.9928299262234607,
+      "stark_saddle_AU": 9887.987376024143,
+      "neptune_gravity_m_s2": 6.545273802886061e-06,
+      "alpha_direction_screen_ratio": 26.370427317761113,
+      "pole_screen_ratio": 1.3478218406855678,
+      "outer_cloud_sensitivity_ratio": 3032.599141542528,
+      "provenance": "Equilibrium sensitivity from Caplan Eq 7 and report \u00a72. One-Myr directional delta-e screens in research/novel/B_planets; cloud in C_oort."
+    },
+    "gross_lift_kg_s": 199156208511767.94,
+    "returned_H_kg_s": 149367156383825.97,
+    "loaded_station_mass_kg": 8.317207925892062e+21,
+    "nuclear_W": 2.912659549484606e+27,
+    "main_W": 1.4963578709108299e+26,
+    "return_W": 5.785291002800685e+26
+  },
+  "packed_polar_case": {
+    "trains": 49686125040216,
+    "banks": 4140510420018.0,
+    "mean_axial_cosine": 0.9980973490458728,
+    "mission": {
+      "thrust_N": 2.05613477152524e+18,
+      "acceleration_m_s2": 1.0326741552221443e-12,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 12.680822631307981,
+      "turn_s": 200088164134882.38,
+      "arrival_s": 400176328269764.75,
+      "peak_m_s": 206.6258758679394,
+      "mass_flow_export_kg_s": 849335470772.9232,
+      "mission_loss_kg": 3.3988395016318054e+26,
+      "solar_loss_fraction": 0.0001709325402030221,
+      "frozen_rate_variable_mass_Myr": 12.680281466154057,
+      "variable_mass_turn_s": 200088164134882.4,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+      "additional_natural_loss_fraction_at_current_rate": 1.1228437223725656e-06
+    },
+    "environment": {
+      "adiabatic_orbit_ratio": 1.0001709617631316,
+      "relaxed_luminosity_ratio": 0.9994018639268227,
+      "relaxed_earth_flux_ratio": 0.9990602325287103,
+      "stark_saddle_AU": 75778.97924077485,
+      "neptune_gravity_m_s2": 6.545273802886061e-06,
+      "alpha_direction_screen_ratio": 0.44898876314006275,
+      "pole_screen_ratio": 0.022948314560492098,
+      "outer_cloud_sensitivity_ratio": 51.63370776110722,
+      "provenance": "Equilibrium sensitivity from Caplan Eq 7 and report \u00a72. One-Myr directional delta-e screens in research/novel/B_planets; cloud in C_oort."
+    },
+    "gross_lift_kg_s": 3397341883091.693,
+    "returned_H_kg_s": 2548006412318.7695,
+    "loaded_station_mass_kg": 1.4188058232362687e+20,
+    "nuclear_W": 4.9686125040216e+25,
+    "main_W": 2.552588886305696e+24,
+    "return_W": 9.868942373748303e+24
+  },
+  "climate": {
+    "earth_reference_W_m2": 1361.1664654085753,
+    "full_reference_residual_isotropic_flux_ratio": 5.749995535459978,
+    "packed_residual_isotropic_flux_ratio_at_1AU": 0.09734742366813479,
+    "packed_solar_impact_Lsun": 0.02703592385392072,
+    "full_loaded_impact_Lsun": 1.5848779039252043,
+    "electric_intercept_isotropic_screen_fraction": 0.1,
+    "full_fusion_intercept_screen_fraction": 0.3976708222141942,
+    "cap_travel_existing_direct_shade_fraction_range": [
+      0.00068,
+      0.02628
+    ],
+    "pole_ecliptic_latitude_deg": 82.74827319429224,
+    "outward_core_half_angle_deg": 8.109614455994183,
+    "axis_to_ecliptic_plane_clearance_deg": 69.63865873829806,
+    "hypothesis": "Far-field isotropic-equivalent residual at 1 AU; evaluator must integrate finite distance, emitting normals, shadows, spectra and Earth atmosphere. Main cone is a design envelope; mean cosine alone cannot bound the tails.",
+    "earth_flux_equivalent_packed_residual_W_m2": 132.5060485909861,
+    "packed_received_lift_W_m2": 9328660.599534608,
+    "full_received_lift_W_m2": 546857142.8571429,
+    "solar_thermal_relaxation_yr": 31399276.76222473,
+    "cloud_gentle_comparison_Myr": 91.12007829488817,
+    "neptune_closed_lobe_m_s2": 3.306034633383007e-07,
+    "packed_two_face_residual_earth_flux_range_W_m2": [
+      66.23047291795642,
+      98.26932568141463
+    ],
+    "packed_lambertian_basis": "Equal heat on both radial faces, 24 by 48 equal-solid-angle patches, Earth at 1 AU and 65 solar latitude samples. Fusion residual only; unclipped line of sight."
+  },
+  "readiness": {
+    "basis": "Readiness applies to the delivered function at the stated scale. Milestones are proposed acceptance measurements.",
+    "momentum and binding": [
+      "GROUNDED",
+      "Newtonian recoil, surface binding and photon momentum are established. Independently integrate the rest-to-rest displacement and measure accelerator plus anchor impulse on independent balances."
+    ],
+    "mirror": [
+      "CONDITIONAL",
+      "Optical thrust uses the reviewed travel cap. Weigh a loaded 1 km\u00b2 bay below the 1329.59 kg aged dry ceiling and hold trim through a service cycle."
+    ],
+    "solar conversion": [
+      "CONDITIONAL",
+      "Demonstrate 100 kW available to the propulsion outlet and weigh the complete collector with converters and cooling. Meter simultaneous compute consumption separately."
+    ],
+    "beam and receiver": [
+      "BREAKTHROUGH-NEEDED",
+      "Deliver useful power on the link over the allowed incidence range. Demonstrate 90% service capture and 50% optical-to-DC conversion including phase loss and cooling; then demonstrate 384 simultaneous destinations per service pupil."
+    ],
+    "receiver hardware": [
+      "CONDITIONAL",
+      "Thermal-cycle a coplanar cold deck at 500 K with 40 MW optical input per train. Verify rejection of at least 40 MW after useful work thermalizes and measured hot-to-cold contamination below the modeled headroom."
+    ],
+    "rung 2 lift and anchoring": [
+      "BREAKTHROUGH-NEEDED",
+      "Drive open polar flux while measuring the reaction on both source and retained equipment. Per 100 kW captured aim for 2.62e-8 kg/s incremental escape and 0.016 N axial recoil, then verify fallback with solar observations."
+    ],
+    "rung 3 lift and collection": [
+      "BREAKTHROUGH-NEEDED",
+      "Create field-aligned streams intercepting 44 m intake mouths. Demonstrate at least 90% actual capture in a first scaled experiment, including electrons and lost ions. The projected clocks assume complete capture."
+    ],
+    "ion separator": [
+      "BREAKTHROUGH-NEEDED",
+      "At fully stripped charge states, measure both product flows and charge neutrality. First recover >=90% of helium. Full-scale per train needs 0.0171 kg/s He and 0.0513 kg/s returned H within the total auxiliary budget."
+    ],
+    "nuclear reaction": [
+      "GROUNDED",
+      "The triple-alpha reaction and its energy release are measured. Recover the released nuclear energy in a calibrated detector and identify carbon ash."
+    ],
+    "fusion plant": [
+      "BREAKTHROUGH-NEEDED",
+      "Demonstrate sustained net plant gain on helium, measure burn fraction, gamma conversion and auxiliaries. Target 1 TW thermal per 570 m\u00b3 bore and 250 GW total directed kinetics per train."
+    ],
+    "cryostat and current supply": [
+      "BREAKTHROUGH-NEEDED",
+      "Qualify each loaded graded coil at its computed current and local radiation field. Measure cold-end heat leak, lead power, quench energy and recovery within the 20 MW shared service allocation."
+    ],
+    "primary nozzle": [
+      "BREAKTHROUGH-NEEDED",
+      "Measure detachment, ash charge balance, axial momentum fraction >=0.99 and total tail flux. Match the independently weighed reaction at the train."
+    ],
+    "return nozzle": [
+      "BREAKTHROUGH-NEEDED",
+      "Keep core divergence <=0.25 degrees and total pointing error <=0.10 degrees. Measure missed H, interference with incoming gas, impact energy and retention by the Sun."
+    ],
+    "thermal emission": [
+      "GROUNDED",
+      "Verify a coupon's spectral emittance and net heat flux calorimetrically. The Stefan\u2013Boltzmann calculation sizes surface area."
+    ],
+    "radiator transport": [
+      "BREAKTHROUGH-NEEDED",
+      "Deliver 750 GW per train from mantle to emitting skins at <=150 K spreading drop. The drawn trunk and solid fins fail this screen. Demonstrate distributed conversion, circulation, start-up and heat isolation before resizing."
+    ],
+    "load frame and service": [
+      "CONDITIONAL",
+      "Load the paired pitch-moment truss to the calculated couple and thermally cycle it. Measure buckling, splice preload, strain, leak rate and clearance under load."
+    ],
+    "station control and braking": [
+      "BREAKTHROUGH-NEEDED",
+      "Keep excursion <10 m after either jet trips. Prove independent loaded support and transfer to the opposite pole, including mass in flight and orbital recovery delta-v."
+    ],
+    "stellar and planetary environment": [
+      "BREAKTHROUGH-NEEDED",
+      "Bound net irradiance and spectrum across an Earth year, integrate the entire thrust and braking history with interacting planets and a comet population. Project example limits are delta eccentricity <=0.01 and plane change <=1 degree with 30% operating margin."
+    ]
+  },
+  "planetary_screen": {
+    "source": "design/engine/cap_v5/calcs/planet_screen.py, matrices, generator and propagate; J2000, present solar mass and both force legs",
+    "source_sha256": "b417e1c21f02b3b370bed5c1a377b7380682ab96e0709e427d3f188d2175bff4",
+    "planets": [
+      "Mercury",
+      "Venus",
+      "EMB",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "maximum_peak_sample_spacing_yr": 250,
+    "scope": "Linear secular differences from an unforced twin. Initial epoch and bearing fixed. Omits nonlinear dynamics, evolving mass, local hardware gravity, plume drag and climate.",
+    "cases": {
+      "electric": {
+        "nominal": {
+          "peak_delta_e": [
+            0.00019634455661032612,
+            0.00011267186037003802,
+            0.00011316540959868252,
+            0.00013653473879652605,
+            0.0003117527765606618,
+            0.0002678803718240635,
+            0.0013614422771336026,
+            0.003056667741517234
+          ],
+          "peak_plane_change_deg": [
+            0.011803086120724495,
+            0.004730707261469643,
+            0.004609182127744891,
+            0.004571627946626575,
+            0.004528953035501667,
+            0.004780296694867973,
+            0.010503735714741924,
+            0.0120513011098461
+          ],
+          "endpoint_delta_e": [
+            9.49221716994268e-05,
+            9.973542950675241e-05,
+            0.00010040633183890633,
+            0.00011799052276831186,
+            0.0002708615222435654,
+            0.00022639899560202847,
+            0.000699426723353014,
+            0.0014794090006437991
+          ],
+          "largest_e_peak_refinement": 1.3441225605952643e-09,
+          "largest_plane_peak_refinement_deg": 8.742801286464426e-08,
+          "within_nominal_tolerances": true,
+          "within_30pct_margin": true
+        },
+        "tuned": {
+          "peak_delta_e": [
+            0.00010537763808292411,
+            5.6162316704357145e-05,
+            5.72479534352007e-05,
+            6.988578232853781e-05,
+            0.00015940410755237473,
+            0.00014249671176244506,
+            0.0008993466759643262,
+            0.0022021972633911127
+          ],
+          "peak_plane_change_deg": [
+            0.00778308423819173,
+            0.004368256984855636,
+            0.004193059771070038,
+            0.004741438706355264,
+            0.004553336616106792,
+            0.004768037615191733,
+            0.009137580907986153,
+            0.007082943176851361
+          ],
+          "endpoint_delta_e": [
+            3.463748383379592e-05,
+            3.880665261133338e-06,
+            6.567233961048109e-06,
+            1.0827455342774297e-05,
+            2.2016207785358432e-05,
+            2.1102751213630535e-05,
+            0.0004248510982816666,
+            0.0003210540075752045
+          ],
+          "largest_e_peak_refinement": 2.0394740832133454e-09,
+          "largest_plane_peak_refinement_deg": 6.071886194707019e-08,
+          "within_nominal_tolerances": true,
+          "within_30pct_margin": true
+        }
+      },
+      "helium_ideal": {
+        "nominal": {
+          "peak_delta_e": [
+            0.0056781317962453295,
+            0.0031016202861612052,
+            0.0031873256537713127,
+            0.003976668529896791,
+            0.008610629830084163,
+            0.007480069299740635,
+            0.036440447447879075,
+            0.08296459657728633
+          ],
+          "peak_plane_change_deg": [
+            0.37724817517665876,
+            0.23947267311810486,
+            0.24695690264785647,
+            0.26691233921272467,
+            0.2544381152110507,
+            0.25466114830234493,
+            0.484503676641551,
+            1.2490247930881857
+          ],
+          "endpoint_delta_e": [
+            0.0033497770966181856,
+            0.0019793027482196963,
+            0.0018866879345425585,
+            0.0018034701785942968,
+            0.004728354066763445,
+            0.0028345905704304122,
+            0.036440447447879075,
+            0.08296459657728633
+          ],
+          "largest_e_peak_refinement": 2.9375791057002776e-05,
+          "largest_plane_peak_refinement_deg": 0.0005402963426594775,
+          "within_nominal_tolerances": false,
+          "within_30pct_margin": false
+        },
+        "tuned": {
+          "peak_delta_e": [
+            0.003482504450221033,
+            0.0017571298029466407,
+            0.0018722071886959077,
+            0.002286916540907533,
+            0.005017177465385566,
+            0.00434868127719277,
+            0.04043096709440495,
+            0.08573229390906767
+          ],
+          "peak_plane_change_deg": [
+            0.6081137155089623,
+            0.308244991941696,
+            0.3001665468437884,
+            0.2938572362146122,
+            0.29251178810336953,
+            0.2914912970083105,
+            0.5044905422431841,
+            1.1019780043458074
+          ],
+          "endpoint_delta_e": [
+            0.002055124864913402,
+            0.0007513045703173283,
+            0.0008482912571363707,
+            0.0011872204597746998,
+            0.0027205589047974697,
+            0.002569840760485108,
+            0.040358375994583355,
+            0.08573229390906767
+          ],
+          "largest_e_peak_refinement": 3.3248603794847065e-05,
+          "largest_plane_peak_refinement_deg": 1.6784098760070665e-05,
+          "within_nominal_tolerances": false,
+          "within_30pct_margin": false
+        }
+      },
+      "loaded_parallel_ceiling": {
+        "nominal": {
+          "peak_delta_e": [
+            0.0030610790486223977,
+            0.0019902157873487292,
+            0.002058063615752148,
+            0.002601627890023116,
+            0.0055448998325106766,
+            0.0047380433928499175,
+            0.02436589579897328,
+            0.0711654002836827
+          ],
+          "peak_plane_change_deg": [
+            0.2987793471479007,
+            0.11338101803894668,
+            0.10997588588887786,
+            0.11344781664234155,
+            0.09679307642228129,
+            0.09830499202922842,
+            0.2484624297592851,
+            0.5523775561298623
+          ],
+          "endpoint_delta_e": [
+            0.0016247482260845724,
+            0.0015480175154142552,
+            0.0015910030397421784,
+            0.0017991761824401261,
+            0.00420074357508816,
+            0.0038349287377811986,
+            0.009074731585130032,
+            0.0711654002836827
+          ],
+          "largest_e_peak_refinement": 4.278311471761498e-08,
+          "largest_plane_peak_refinement_deg": 2.2873417290292974e-06,
+          "within_nominal_tolerances": false,
+          "within_30pct_margin": false
+        },
+        "tuned": {
+          "peak_delta_e": [
+            0.002898898251345217,
+            0.001540385560704725,
+            0.0015408108564318103,
+            0.0020849808289312133,
+            0.004284486704715915,
+            0.0036268522140834075,
+            0.016563538234233458,
+            0.06909487466688789
+          ],
+          "peak_plane_change_deg": [
+            0.2183966986915196,
+            0.16139818899428995,
+            0.15716435527810146,
+            0.15098370941776165,
+            0.1392198812873037,
+            0.1377211963971718,
+            0.25245225336268196,
+            0.4974354588921859
+          ],
+          "endpoint_delta_e": [
+            0.0011896698340065246,
+            0.0009802230341461986,
+            0.001003991443873497,
+            0.001210479531269668,
+            0.0026136990799654077,
+            0.0020908796100046526,
+            0.011363896549485742,
+            0.06909487466688789
+          ],
+          "largest_e_peak_refinement": 2.8440735898305203e-08,
+          "largest_plane_peak_refinement_deg": 1.8948750244886301e-06,
+          "within_nominal_tolerances": false,
+          "within_30pct_margin": false
+        }
+      },
+      "packed_polar_case": {
+        "nominal": {
+          "peak_delta_e": [
+            5.1231191408961954e-05,
+            3.004394657552214e-05,
+            3.1333031385324664e-05,
+            3.8178478147547414e-05,
+            8.733547530313697e-05,
+            7.608970880729036e-05,
+            0.0003944573028396795,
+            0.0007622432590287742
+          ],
+          "peak_plane_change_deg": [
+            0.005177014803150357,
+            0.0022932287527421573,
+            0.0020874553634960516,
+            0.0021787252603930806,
+            0.0018718303202163791,
+            0.0019420704982113838,
+            0.0043973771456075755,
+            0.002645775296552774
+          ],
+          "endpoint_delta_e": [
+            3.70083202662668e-05,
+            1.844339405221429e-05,
+            1.9350590872829844e-05,
+            2.2183989869922986e-05,
+            5.304517421133445e-05,
+            4.347861951022896e-05,
+            0.000128007059645179,
+            7.508122747358043e-05
+          ],
+          "largest_e_peak_refinement": 8.867474400706295e-11,
+          "largest_plane_peak_refinement_deg": 2.698506111421172e-08,
+          "within_nominal_tolerances": true,
+          "within_30pct_margin": true
+        },
+        "tuned": {
+          "peak_delta_e": [
+            3.8645665680557315e-05,
+            2.3242791283087894e-05,
+            2.3595414501668784e-05,
+            3.051851079817217e-05,
+            6.789411990690406e-05,
+            5.957913652274826e-05,
+            0.00032434316310057276,
+            0.001075683600656922
+          ],
+          "peak_plane_change_deg": [
+            0.00415056058538377,
+            0.0015320431064951249,
+            0.0014581638788659953,
+            0.0013711847537840422,
+            0.001221113355832129,
+            0.0012207945376883887,
+            0.004455069619419158,
+            0.0037599242620065133
+          ],
+          "endpoint_delta_e": [
+            1.910417750361793e-05,
+            7.410956384018301e-06,
+            6.75276082186218e-06,
+            8.807202410711163e-06,
+            1.631676238165389e-05,
+            1.1000567778392393e-05,
+            0.00014151598440639515,
+            0.0007513679671995831
+          ],
+          "largest_e_peak_refinement": 4.637644750242172e-10,
+          "largest_plane_peak_refinement_deg": 1.1545368369593023e-08,
+          "within_nominal_tolerances": true,
+          "within_30pct_margin": true
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "design/research/BREAKTHROUGHS.md": "70296222e9e5433ed4c2b51a5fe1457aabdc5226e7ef43af48893ba935ca7eba",
+    "design/research/BREAKTHROUGHS_SOURCES.md": "55b8e146e62d1f3fb06ef1f9fd1a27cfb4bfd3f7a4e60e892d7ad85975fbe461",
+    "design/research/calcs/breakthroughs.py": "c955f7ed80dee32083a81eb47768a3f78f0c92aff0b5b34072af5b9996b32730",
+    "research/papers/caplan2019.pdf": "6610a711aaa87a8bfafa9b5b6eb0f465f2b4583fd4a582a96420a0f5db2ebd6f",
+    "design/engine/cap_v5/calcs/planet_screen.py": "b417e1c21f02b3b370bed5c1a377b7380682ab96e0709e427d3f188d2175bff4",
+    "design/engine/caplan/analysis/planetary.py": "9792e6a1edea0f3e324fbcb33844755c3ae3de41dbc75ddf43e8d7808b4e0bf0",
+    "research/caplan_jet_error.md": "d90d5eff4183b0f3cd046ef755cfeb694b396e369faeb3a2a5899afee16b7bc4",
+    "research/RESEARCH.md": "503dd6bb0f1852b32b59bc13b93999b61901c38e4313723b69c99c0a18da8db4",
+    "design/engine/exhibit/exports/mission_trace.json": "d3ea3a1c8fc4dee696df875532926de29595b7cbd15649280e643c83158e2129",
+    "web/sim/data/parameters.json": "8254e15e770a50e10bfe4faa02ec9c0b78886ad4cc985a3276f78b07bf2759da",
+    "design/engine/caplan/analysis/ladder.py": "55795f9283592809544c01199bae027af372077a593ba9f65b149f85058cfe1b",
+    "design/engine/caplan/analysis/readiness.json": "9d596e9349b27e503764550166b84cde4fa86cc17448903cd1efcd090db74e44",
+    "design/engine/caplan/cad/hardware.py": "244382d98c45246cb89cedb59bdcc7a78a017bb817af78d0306a2008651d2d96",
+    "design/engine/caplan/exports/assembly.json": "c4b3a768407cffdbaf78d096a0798627b5b943ee0d2f994836385848e2a285fd",
+    "design/engine/caplan/exports/mass_budget.json": "1299225c3d0a1fede13d20a0937f9501867e9c5d05c12a72ded28b2d5d320762"
+  },
+  "future": {
+    "evidence": {
+      "planet_screen": "planetary_screen.json#future",
+      "gate": "gate_C.json",
+      "startup_flux": "startup_cloud_flux_1.8e-14_15_1000.json",
+      "mission_flux": "working_cloud_flux_2e-14_14_2000.json",
+      "stripping": "working_cloud_forward.json"
+    },
+    "manufacturing": {
+      "installed_stock_sensitivity_kg": 3.8827035224874274e+20,
+      "collector_areal_kg_m2": 0.1,
+      "all_swarm_to_collector_mass_factor": 5.0,
+      "replacement_interval_yr": 100.0,
+      "assumed_mass_recovery": 0.9999999,
+      "cycles": 915953.8225654771,
+      "installed_tug_mass_allowance_kg": 3554786480880929.0,
+      "neutron_heavy_target_turnover_upper_kg": 2.3718915270697315e+23,
+      "net_stock_including_replacement_kg": 4.238341235818507e+20,
+      "installed_lithium_kg": 1.4292437271022036e+18,
+      "scope": "Sensitivity at assigned efficiencies. Requires elemental inventories, suitable ore yields, clearance, maintenance capacity and closed recycling."
+    },
+    "readiness": "FUTURE-TECH",
+    "assumptions": {
+      "conservation": [
+        "GROUNDED",
+        "F=ma, ion kinetic energy, solar binding, adiabatic gravity and Stefan\u2013Boltzmann emission. Emissivity, angular distribution and accessible sky require measurement.",
+        "https://doi.org/10.1016/j.actaastro.2019.08.027"
+      ],
+      "fusion_rates": [
+        "GROUNDED",
+        "100 keV Maxwellian D\u2013He3 and competing D\u2013D and D\u2013T rates from the NRL Plasma Formulary. Bulk solar He4 remains reaction mass.",
+        "https://www.nrl.navy.mil/News-Media/Publications/NRL-PlasmaFormulary/"
+      ],
+      "fusion_plant": [
+        "FUTURE-TECH",
+        "300 m3 at 100 keV, 15 s energy confinement, beta 0.85, density-weighted 2 T core, 85% cyclotron recycling. W7-X reported about 0.2 s confinement in its first divertor campaign. Qualification needs simultaneous particle, charged-product and energy confinement measurements.",
+        "https://www.ipp.mpg.de/4555488/op_1_2"
+      ],
+      "conversion": [
+        "FUTURE-TECH",
+        "80% of available charged energy to DC and 94% DC to directed kinetics. The TMX single-stage end-loss converter measured 48% net on a much lower-energy plasma.",
+        "https://doi.org/10.13182/FST83-A20820"
+      ],
+      "magnets": [
+        "FUTURE-TECH",
+        "Assume 300 K superconducting windings survive 13.6 T peak, engineering current density over 100 A/mm2 in intake service and cyclic loads. The SPARC TF model coil reached 20 T under cryogenic conditions.",
+        "https://doi.org/10.1109/TASC.2024.3356571"
+      ],
+      "cooling": [
+        "FUTURE-TECH",
+        "Closed forced-liquid lithium at 1620\u20131890 K, coated refractory U tubes, 0.85 maximum emissivity, 0.78 sky factor, 600 MPa membrane design allowable. NASA reports a Mo/Li heat pipe ran 25,216 hours at 1700 K. Wetting, film coefficients, stress rupture, coating life and cold-loop isolation require tests.",
+        "https://ntrs.nasa.gov/citations/20050245191"
+      ],
+      "lithium": [
+        "GROUNDED",
+        "NIST assessed lithium vapor pressure through 1970 K. Pressurize the loop above 1 MPa throughout the hot side. Heat capacity, density and stress allowables in this model are engineering inputs.",
+        "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2273.pdf"
+      ],
+      "structure": [
+        "FUTURE-TECH",
+        "Sustained roughly 0.8 GPa composite magnet hoop stress, cool load-bearing fibers, 180 GPa chord modulus, hot ceramic sliding contact shoes and scheduled replacement. Toray reports 7 GPa ultimate fiber strength in T1100G.",
+        "https://www.cf-composites.toray/t1100g_m40x.html"
+      ],
+      "feed": [
+        "FUTURE-TECH",
+        "70% received optical lift efficiency, 3.5 times the farm-average mass flux in the magnetic acceptance disks, 96% transmission and 5 degree pitch. Solar Orbiter observes natural jets. Station delivery, shock losses, guide forces and the counterflow geometry are untested.",
+        "https://doi.org/10.1126/science.ade5801"
+      ],
+      "separation_nozzles": [
+        "FUTURE-TECH",
+        "80% recovery of trace He3, 99% axial primary momentum and 0.25 degree neutralized H return core. Bench devices measure species selectivity and nozzle reaction at much smaller flux.",
+        "https://doi.org/10.1007/s44205-022-00034-7"
+      ],
+      "solar_isotopes": [
+        "GROUNDED",
+        "Genesis measured 3He/4He = 4.64e-4 by number in bulk wind. Applying this composition to a lifted solar column is an explicit design assumption.",
+        "https://www.sciencedirect.com/science/article/pii/S0016703709005833"
+      ],
+      "jovian_supply": [
+        "FUTURE-TECH",
+        "2.1e-5 D/H by number, 73% planetary hydrogen mass, access to a well-mixed reservoir, 80% D recovery, 0.5 MJ per kg raw gas processed and 4 GJ per kg delivered isotope. Galileo measured the abundance in the atmosphere; industrial deep mixing is assumed.",
+        "https://websites.umich.edu/~atreya/Articles/1998_Galileo_Probe_Measurements.pdf"
+      ],
+      "collection": [
+        "FUTURE-TECH",
+        "50% sunlight to DC over installed aperture, 0.10 kg/m2 collector mass sensitivity. Fraunhofer measured 47.6% on a four-junction laboratory cell at 665 suns.",
+        "https://www.ise.fraunhofer.de/en/press-media/press-releases/2022/fraunhofer-ise-develops-the-worlds-most-efficient-solar-cell-with-47-comma-6-percent-efficiency.html"
+      ],
+      "beam": [
+        "FUTURE-TECH",
+        "80% DC to laser, 90% delivery to lift/service, 50% service junction efficiency, 20 km filled-equivalent service pupils. DSOC demonstrated 267 Mbit/s over 31 million km. Fraunhofer separately demonstrated 68.9% monochromatic cell conversion.",
+        "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+        "https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html"
+      ],
+      "factory": [
+        "FUTURE-TECH",
+        "Millions of years of component replacement and closed materials recycling, with two simultaneously supported polar fields. NASA's self-replicating lunar factory is a concept study.",
+        "https://ntrs.nasa.gov/citations/19820045716"
+      ],
+      "trim_climate": [
+        "FUTURE-TECH",
+        "Eight planetary gravity-tug fleets, 98% differential secular-rate correction. Require Earth-facing sender leakage <=4% of isotropic, monitored UV and particle tails. Published gravity-tractor work is an asteroid-scale proposal.",
+        "https://doi.org/10.1038/438177A"
+      ],
+      "as_drawn_fin": [
+        "BLOCKED",
+        "Run A solid fins carry 1.26 MW against 750 GW per reactor at their allowed temperature drop.",
+        "run_A/gate_A.json"
+      ],
+      "as_drawn_inventory": [
+        "BLOCKED",
+        "Run A steady full-bore triple-alpha helium inventory alone exceeds the maximum supportable loaded train mass.",
+        "run_A/gate_A.json"
+      ],
+      "unconstrained_profile": [
+        "BLOCKED",
+        "The 1.186 Myr bound requires almost 5900 times the chosen gentle acceleration and exceeds the Run A Neptune tolerance on both secular models.",
+        "run_A/planetary_screen.json"
+      ],
+      "rooted_outflow": [
+        "FUTURE-TECH",
+        "In the standalone case, 2/3 of the 80% delivered beam supplies incremental escape, complete ionization and terminal kinetics. Assume two rooted sources of 1e16 m2, local divergence <=3 degrees and bounded particle/optical tails. Solar Orbiter observed small coronal jets. Sustained optically driven escape at 6.49e10 kg/s has no demonstration.",
+        "https://doi.org/10.1126/science.ade5801",
+        "https://doi.org/10.1126/science.adr5854"
+      ],
+      "trim_optics": [
+        "FUTURE-TECH",
+        "Paired 45-degree beams, specular fraction 0.99998, at most 20 ppm locally thermalized at 100 MW/m2 of film, 0.10 kg/m2 optics, thermal emissivity 0.5, solar absorptance <=5%. Six arrays per planet, local laser spill at Earth <=1e-8 of the received rating and annual solar glint/occultation each <=0.05%. LIGO inferred 1.5\u20132 ppm absorption on test masses at laboratory scale. IKAROS demonstrated photon acceleration. Relay pointing, transfer of recoil, thermal figure and optical lifetime at planetary scale are assumed.",
+        "https://authors.library.caltech.edu/records/k009q-59325",
+        "https://www.jaxa.jp/press/2010/07/20100709_ikaros_e.html"
+      ]
+    },
+    "fusion": {
+      "reaction": "D + He3 -> He4 + p; D-D -> He3+n / T+p; D-T -> He4+n",
+      "temperature_keV": 100.0,
+      "volume_m3": 300.0,
+      "n_D_m3": 4.908463983752818e+20,
+      "n_He3_m3": 4.908463983752818e+20,
+      "n_T_m3": 6.496496449084612e+18,
+      "n_e_m3": 1.4790356915749302e+21,
+      "He3_hot_kg": 0.000733562658181856,
+      "D_hot_kg": 0.0004890417721212373,
+      "T_hot_kg": 9.708917534759856e-06,
+      "D_kg_s": 5.190959987829251e-05,
+      "He3_kg_s": 5.355990507673533e-05,
+      "rates_m3_s": {
+        "DHe3": 1.6e-22,
+        "DD": 4.5e-23,
+        "DT": 8.5e-22
+      },
+      "main_reaction_W": 34000000000.0,
+      "nuclear_W": 37242912125.3406,
+      "neutron_W": 2150911103.542234,
+      "neutron_kg_s": 2.7004994156337144e-06,
+      "capture_gamma_upper_W": 2084468664.850136,
+      "bremsstrahlung_W": 9336203159.271593,
+      "synchrotron_thin_W": 19654390661.74421,
+      "net_synchrotron_W": 2948158599.2616315,
+      "core_rms_B_T": 2.0,
+      "cyclotron_reabsorption": 0.85,
+      "beta": 0.85,
+      "stored_plasma_J": 17788185996.42076,
+      "energy_confinement_s": 15.0,
+      "end_loss_W": 1185879066.4280508,
+      "charged_converter_input_W": 21621760196.83709,
+      "direct_conversion": 0.8,
+      "dc_W": 17297408157.469673,
+      "auxiliary_W": 1600000000.0,
+      "accelerator_efficiency": 0.94,
+      "fusion_to_jets_W": 14755563668.021492,
+      "net_jet_fraction": 0.396197902526038,
+      "waste_fraction": 0.6038020974739621,
+      "thermal_upper_W": 24571817122.169243,
+      "pressure_Pa": 39529302.21426836,
+      "confining_field_T": 10.811103890786892,
+      "coil_peak_design_T": 13.513879863483616,
+      "magnet_hoop_stress_Pa": 785464951.2113899,
+      "winding_current_density_A_mm2": 46.32373876125207,
+      "ash_proton_gyroradius_m": 0.051244507116485656,
+      "blanket_basis": "All prompt fusion energy charged to jet or heat. Additional capture gamma is an upper bound. Neutron retention, transmutation and spent absorber discharge to primary require transport analysis."
+    },
+    "station": {
+      "outer_guide_spar_euler_N": 1995431.14562014,
+      "outer_guide_spar_load_N": 77882.19403331881,
+      "mass": {
+        "dry_reopened_kg": 6531505.313073815,
+        "liquid_charge_kg": 4097778.74927131,
+        "engineering_reserve_kg": 1306301.0626147632,
+        "blanket_and_heat_exchanger_kg": 500000.0,
+        "H_buffer_kg": 1800.0,
+        "He_buffer_kg": 600.0,
+        "D_buffer_kg": 4.4849894294844725,
+        "hot_plasma_kg": 0.0012323133478378532
+      },
+      "loaded_kg": 12437989.611181632,
+      "max_loaded_for_escape_kg": 22632457.4210661,
+      "hover_margin_kg": 10194467.80988447,
+      "standoff_m": 59839148280.0,
+      "gravity_m_s2": 0.03706302198845501,
+      "weight_N": 460989.48245139973,
+      "gross_solar_kg_s": 8.0,
+      "primary_kg_s": 2.0000514952165953,
+      "return_H_kg_s": 6.0,
+      "mass_defect_kg_s": 4.1438328263860204e-07,
+      "captured_inlet_m_s": 60000.0,
+      "primary_local_m_s": 138196.11202641812,
+      "primary_infinity_m_s": 121088.91791685228,
+      "return_local_m_s": 42437.509182018766,
+      "primary_cosine": 0.99,
+      "return_cosine": 0.9999904807207345,
+      "incident_light_N": 2.1982926878799307,
+      "inlet_N": 480000.0,
+      "common_acceleration_m_s2": -2e-14,
+      "return_recoil_N": 254622.63124510518,
+      "primary_recoil_N": -273635.3470866421,
+      "external_axial_N": 239762.2306204224,
+      "primary_W": 19098657111.299694,
+      "return_W": 5402826556.721782,
+      "available_jet_W": 24501483668.021492,
+      "intake_recovered_dc_W": 10368000000.0,
+      "inlet_kinetic_W": 14400000000.0,
+      "ionization_J_kg": 1449912052.231773,
+      "surface_to_mouth_J_kg": 191793110063.79422,
+      "return_solar_heat_W": 1136662014626.0964,
+      "hot_loop": {
+        "hot_load_W": 42450149566.139305,
+        "rated_heat_capacity_W": 47419883538.78805,
+        "emitting_surface_m2": 193103.27938967163,
+        "required_surface_m2": 172865.52559958168,
+        "bank_surface_m2": 2317239.3526760596,
+        "bank_required_surface_m2": 2074386.3071949799,
+        "bank_hot_load_W": 509401794793.67163,
+        "coolant_volume_m3": 9529.718021561186,
+        "coolant_cp_J_kg_K": 4050.0,
+        "coolant_density_kg_m3": 430.0,
+        "hot_inlet_K": 1890.0,
+        "cold_outlet_K": 1620.0,
+        "min_emitting_wall_K": 1600.0,
+        "emissivity": 0.85,
+        "sky_factor": 0.78,
+        "net_surface_flux_W_m2": 245567.46881080858,
+        "tube_wall_drop_K": 3.768536981895337,
+        "liquid_film_drop_K": 4.885140532086548,
+        "circulation_kg_s": 38820.43856071267,
+        "tube_velocity_m_s": 12.986959403784919,
+        "trunk_velocity_m_s": 18.639020312689173,
+        "max_loop_pressure_drop_Pa": 5972897.404345063,
+        "pump_electric_W": 674042141.6128421,
+        "cold_end_pressure_Pa": 1500000.0,
+        "max_pressure_Pa": 7472897.404345063,
+        "tube_hoop_stress_Pa": 366171972.8129081,
+        "header_hoop_stress_Pa": 328807485.7911827,
+        "hot_lithium_vapor_pressure_bound_Pa": 1000000.0,
+        "Mo_melting_K": 2896.0,
+        "assumed_Mo_membrane_allowable_Pa": 600000000.0,
+        "thermal_conductivity_W_mK": 70.0,
+        "cold_service_W": 40000000.0,
+        "cold_capacity_W": 51248836.6526795,
+        "max_hot_to_cold_fraction": 0.00026498932907534974,
+        "absorber_peak_flux_W_m2": 119952094.1937804,
+        "absorber_film_target_W_m2K": 200000.0,
+        "core_pressure_max_Pa": 1850000.0,
+        "core_barrel_hoop_Pa": 526721428.57142854,
+        "first_wall_support_pitch_m": 0.0012,
+        "local_W_plate_stress_Pa": 22200000.0,
+        "active_cassette_flow_area_m2": 20.0,
+        "cassette_max_velocity_m_s": 4.514004483803799,
+        "absorber_face_upper_K": 2889.6007849481703,
+        "tungsten_melt_K": 3695.0,
+        "process_balance": "Separate prompt and capture power. Full ion recombination charged as heat. Effective exposed emissivity regulated below full capacity to achieve equilibrium.",
+        "cold_coupling_target": 0.0001,
+        "cooled_magnet_K": 300.0,
+        "magnet_refrigeration_electric_budget_W": 8000000.0,
+        "cold_parasitic_W": 4245014.956613931,
+        "magnet_pump_work_W": 5660019.942151909,
+        "cold_total_conservative_W": 49905034.89876584
+      },
+      "station_pitch_moment_Nm": 70359011.89989632,
+      "chord_stress_Pa": 70694346.81142674,
+      "chord_pinned_buckle_Pa": 155339677.5896257,
+      "local_truss_limit_Pa": 900000000.0,
+      "standby": {
+        "captured_kg_s": 3.8803826274354383,
+        "return_kg_s": 3.8803826274354383,
+        "return_m_s": 58800.0,
+        "heat_upper_W": 5902807212.473033,
+        "solar_impact_W": 738327845140.887,
+        "mode": "Elastic magnetic turn of bound feed; neutralize and return all species. Reactor off; measure spill and zero net axial radiation."
+      },
+      "field_arrays": {
+        "intake": {
+          "ring_bore_radii_m": [
+            3.14,
+            7.2,
+            13.8,
+            22
+          ],
+          "length_m": 26,
+          "turns_per_ring": 8,
+          "series_current_A": 104119.94360917687,
+          "required_pressure_field_T": [
+            0.19734946975768927,
+            0.08606629653321449,
+            0.044904154712981474,
+            0.028167151592688382
+          ],
+          "vacuum_axis_field_T": [
+            0.19734946975768927,
+            0.11331083466206276,
+            0.07694511299697242,
+            0.05119126068644918
+          ],
+          "engineering_current_A_mm2": 96.40735519368229,
+          "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open."
+        },
+        "main": {
+          "ring_bore_radii_m": [
+            3.12,
+            4.15,
+            5.9,
+            8.4
+          ],
+          "length_m": 18,
+          "turns_per_ring": 8,
+          "series_current_A": 78538.64853077303,
+          "required_pressure_field_T": [
+            0.15071584071681204,
+            0.11330925856300085,
+            0.07970058017567008,
+            0.05598016940910161
+          ],
+          "vacuum_axis_field_T": [
+            0.15071584071681204,
+            0.13837021537518118,
+            0.11131149854203384,
+            0.0738701150279931
+          ],
+          "engineering_current_A_mm2": 72.72097086182688,
+          "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open."
+        },
+        "hydrogen": {
+          "ring_bore_radii_m": [
+            1.75,
+            2.3,
+            3.2,
+            4.55
+          ],
+          "length_m": 13.2,
+          "turns_per_ring": 8,
+          "series_current_A": 83730.18447148347,
+          "required_pressure_field_T": [
+            0.2579036642424668,
+            0.1962310488801378,
+            0.14104106638259903,
+            0.09919371701633338
+          ],
+          "vacuum_axis_field_T": [
+            0.2579036642424668,
+            0.22648517020773448,
+            0.18394736077865187,
+            0.12204648450190621
+          ],
+          "engineering_current_A_mm2": 77.52794858470692,
+          "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open."
+        }
+      },
+      "end_of_braking_balance": {
+        "solar_mass_ratio": 0.9995117615795591,
+        "gravity_m_s2": 0.037044926397142595,
+        "primary_local_m_s": 138188.2763828929,
+        "active_H_local_m_s": 42397.41084191229,
+        "standby_captured_upper_kg_s": 3.878488066518328,
+        "jet_power_surplus_to_hot_W": 12370923.731899261
+      }
+    },
+    "feed": {
+      "capture_fraction": 0.6417896800165517,
+      "macro_bore_radius_m": 201.0,
+      "usable_radius_m": 190.0,
+      "mouth_radius_m": 22.0,
+      "effective_cell_m2": 593750.0,
+      "uniform_geometric_fill": 0.19100883333825944,
+      "necessary_aperture_flux_enrichment": 3.5,
+      "transmission": 0.96,
+      "gross_launch_kg_s": 3174932025637.1655,
+      "captured_both_poles_kg_s": 2037638608807.9788,
+      "ballistic_fallback_kg_s": 1137293416829.1868,
+      "fallback_aphelion_AU": 2.123231466419461,
+      "local_mouth_density_kg_m3": 8.768867387983214e-08,
+      "guide_mouth_B_T": 0.0032614596581007596,
+      "outer_coil_ampere_turns": 1043345.6280180895,
+      "guiding_loss_cone_half_deg": 7.386083039618874,
+      "assumed_pitch_half_deg": 5.0,
+      "guide_compression_area": 74.58677685950414,
+      "local_wind_flux_multiple": 179350045924.1586,
+      "solar_patch_B_T": 0.007016636604386484,
+      "cap_half_angle_deg": 0.1738313756988022,
+      "farm_radius_m": 181547499.60214847,
+      "H_nozzle_offset_from_guide_m": 248.0,
+      "H_core_clearance_at_forecoil_m": 41.04499247585228,
+      "H_solar_disk_margin_deg": 0.31614537451623403,
+      "max_bypass_deposited_kg_s_per_train": 0.5,
+      "delivery": "Solar source anchored to open flux, broad column guided over contiguous farm. Required 3.5x local enhancement into 380 m acceptance disks. Uncaptured bound flow must bypass hardware and fall back. Thermal pitch angle and neutral fraction are acceptance conditions."
+    },
+    "fuel_supply": {
+      "He3_deliverable_kg_s_per_train": 0.0005568,
+      "Jovian_raw_kg_s": 351498954805.3443,
+      "Jovian_D_fraction_raw": 3.0659999999999994e-05,
+      "Jovian_D_mission_kg": 2.4778818489315433e+22,
+      "modeled_Jovian_D_inventory_kg": 5.819267999999999e+22,
+      "Jovian_raw_processed_mission_kg": 1.3162362962166836e+27,
+      "peak_Jovian_raw_kg_s": 612395008883.4335,
+      "proxy": "Adopt D/H=2.1e-5 by number in Jovian H; 73% H by mass and 80% isotope recovery. Solar He3/He4=4.64e-4 by number with 80% recovery."
+    },
+    "fleet": {
+      "active_bank_capacity": 14532707988,
+      "installed_antipodal_banks": 29065415976,
+      "trains_per_bank": 12,
+      "reactors_per_train": 1,
+      "active_equivalent_trains": 166088091291.00684,
+      "capacity_trains_per_pole": 174392495856,
+      "total_installed_reactors": 348784991712,
+      "loaded_mass_both_poles_kg": 4.3381841034499277e+18,
+      "cap_area_m2": 1.035455444145e+17,
+      "cap_mean_axial_cosine": 0.9999976988191827,
+      "cruise_reference_force_N": 3.982155961060018e+16,
+      "initial_system_force_N": 3.5839403649540156e+16
+    },
+    "mission": {
+      "thrust_N": 3.982155961060018e+16,
+      "acceleration_m_s2": 2e-14,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 91.59538225654771,
+      "turn_s": 1453154617549615.0,
+      "arrival_s": 2890530435099230.0,
+      "peak_m_s": 28.7475163509923,
+      "mass_flow_export_kg_s": 332184804148.37714,
+      "mission_loss_kg": 9.547159553026836e+26,
+      "solar_loss_fraction": 0.0004801279608157651,
+      "basis": "Straight polar displacement with braking. Flow and power ratings at cruise acceleration and departure mass. Mass feedback includes background radiation and natural wind.",
+      "acceleration_events_SI": [
+        [
+          0.0,
+          1.8e-14
+        ],
+        [
+          157788000000000.0,
+          2e-14
+        ],
+        [
+          1453154617549615.0,
+          -2e-14
+        ],
+        [
+          2890530435099230.0,
+          0.0
+        ]
+      ],
+      "reference_peak_force_N": 3.982155961060018e+16,
+      "actual_departure_force_N": 3.5839403649540156e+16,
+      "ramp_s": 0.0,
+      "end_inertial_mass_kg": 1.9901071376567316e+30,
+      "natural_loss_kg": 1.6126917974572669e+25,
+      "mass_decay_k_s": 1.668366620477377e-19,
+      "background_b": 0.016795543760277417,
+      "effective_full_rate_seconds": 2874050659091077.0,
+      "optimality": "Minimum time for the two adopted acceleration ceilings and immediate reversal. Global optimum over directions, exposure limits and actual populations is unknown.",
+      "full_power_reference_fraction": 0.952380952378534,
+      "initial_throttle_fraction": 0.8571428571406806,
+      "terminal_throttle_fraction": 0.9519165746548571,
+      "reversal": "pre-supported antipodal banks exchange roles",
+      "dispatch_model": "Active train count is the full-reference count times abs(a)/a_cap times the propagated mass ratio."
+    },
+    "climate": {
+      "earth_reference_W_m2": 1361.1664654085753,
+      "engine_solar_mass_loss_kg": 9.546911764841944e+26,
+      "engine_solar_mass_loss_fraction": 0.00048012796081575715,
+      "relaxed_solar_luminosity_ratio": 0.9983205604325529,
+      "adiabatic_earth_orbit_ratio": 1.0004803585944082,
+      "untrimmed_earth_flux_ratio": 0.9973621473384207,
+      "trimmed_orbit_ratio": 1.0001600939000448,
+      "relaxed_earth_flux_ratio": 0.9980009871131799,
+      "solar_mass_ratio_with_natural": 0.9995117615795591,
+      "solar_return_impact_W": 3.236762332539899e+23,
+      "worst_solar_brightening_fraction": 0.0022780120643582837,
+      "station_IR_bound_fraction": 0.00011817659784087753,
+      "equator_sender_leak_relative_isotropic": 0.04,
+      "sender_IR_bound_fraction": 0.0021101677299174937,
+      "direct_occultation_budget": 0.0005,
+      "tug_earth_heat_and_spill_fraction": 0.0006486961054557521,
+      "upper_increment_fraction": 0.005655052497572408,
+      "lower_increment_fraction": -0.003137852661579343,
+      "assumed_broadband_envelope_fraction": 0.01,
+      "scope": "Broadband annual bolometric allocation relative to unforced Sun. Lift illumination, returned jet work charged to isotropic stellar emission; polar stations two-face Lambert upper bound. Excludes spectral response, secular stellar brightening, activity and absolute biological dose.",
+      "prompt_neutron_unattenuated_bound_W_m2": 0.003528562113713877,
+      "neutron_bound_basis": "Point-source minimum distance, isotropic emission, zero shielding and zero decay. Particle spectrum, escaped fraction and atmospheric dose unqualified."
+    },
+    "planetary_trim": {
+      "planets": {
+        "Mercury": {
+          "rated_acceleration_m_s2": 3e-12,
+          "planet_force_N": 990300191076.2179,
+          "separation_m": 24397000.0,
+          "active_tug_mass_kg": 26785832592351.723,
+          "finite_disk_gravity_factor": 0.9988108081647202,
+          "minimum_axial_projection": 0.9992071006200186,
+          "collecting_surface_m2": 2968845284406.0903,
+          "available_mass_per_surface_kg_m2": 9.02230666348454,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 6.672609931510345,
+          "previous_acceleration_rating_m_s2": 5e-12,
+          "previous_optical_rating_W": 9.8961509480203e+20,
+          "delivered_optical_W": 2.96884528440609e+20
+        },
+        "Venus": {
+          "rated_acceleration_m_s2": 2.5e-13,
+          "planet_force_N": 1216826453710.5015,
+          "separation_m": 60518000.0,
+          "active_tug_mass_kg": 13721660645481.316,
+          "finite_disk_gravity_factor": 0.9997622738953993,
+          "minimum_axial_projection": 0.9998415117435132,
+          "collecting_surface_m2": 3647953935172.9443,
+          "available_mass_per_surface_kg_m2": 3.761467630711952,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 6.893008303699486,
+          "previous_acceleration_rating_m_s2": 8e-13,
+          "previous_optical_rating_W": 2.3346905185106849e+21,
+          "delivered_optical_W": 3.6479539351729445e+20
+        },
+        "EMB": {
+          "rated_acceleration_m_s2": 2e-13,
+          "planet_force_N": 1209125258454.0703,
+          "separation_m": 63710000.0,
+          "active_tug_mass_kg": 12165558792968.45,
+          "finite_disk_gravity_factor": 0.9997868500128958,
+          "minimum_axial_projection": 0.9998578966427975,
+          "collecting_surface_m2": 3624866332618.31,
+          "available_mass_per_surface_kg_m2": 3.356139972251345,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 6.902465526596948,
+          "previous_acceleration_rating_m_s2": 8e-13,
+          "previous_optical_rating_W": 2.899893066094648e+21,
+          "delivered_optical_W": 3.62486633261831e+20
+        },
+        "Mars": {
+          "rated_acceleration_m_s2": 6e-13,
+          "planet_force_N": 385014540694.90436,
+          "separation_m": 33895000.0,
+          "active_tug_mass_kg": 10330490747320.867,
+          "finite_disk_gravity_factor": 0.9997602148813656,
+          "minimum_axial_projection": 0.9998401389946464,
+          "collecting_surface_m2": 1154244555206.664,
+          "available_mass_per_surface_kg_m2": 8.950001713866628,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 6.892238649345758,
+          "previous_acceleration_rating_m_s2": 8e-13,
+          "previous_optical_rating_W": 3.0779854805511045e+20,
+          "delivered_optical_W": 1.154244555206664e+20
+        },
+        "Jupiter": {
+          "rated_acceleration_m_s2": 2e-15,
+          "planet_force_N": 3797035317561.3926,
+          "separation_m": 699110000.0,
+          "active_tug_mass_kg": 14645955670054.793,
+          "finite_disk_gravity_factor": 0.999994439894672,
+          "minimum_axial_projection": 0.9999962932608247,
+          "collecting_surface_m2": 11383225509645.404,
+          "available_mass_per_surface_kg_m2": 1.2866261550950355,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.043840032722769,
+          "previous_acceleration_rating_m_s2": 5e-14,
+          "previous_optical_rating_W": 5.691612754822702e+22,
+          "delivered_optical_W": 1.1383225509645404e+21
+        },
+        "Saturn": {
+          "rated_acceleration_m_s2": 1e-13,
+          "planet_force_N": 56845788834484.516,
+          "separation_m": 582320000.0,
+          "active_tug_mass_kg": 508124097642570.9,
+          "finite_disk_gravity_factor": 0.9998800365114628,
+          "minimum_axial_projection": 0.9999200232748863,
+          "collecting_surface_m2": 170419387616390.66,
+          "available_mass_per_surface_kg_m2": 2.981609690948686,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 6.944587520474499,
+          "previous_acceleration_rating_m_s2": 1e-13,
+          "previous_optical_rating_W": 3.4083877523278134e+22,
+          "delivered_optical_W": 1.7041938761639067e+22
+        },
+        "Uranus": {
+          "rated_acceleration_m_s2": 6e-15,
+          "planet_force_N": 520913629893.7716,
+          "separation_m": 253620000.0,
+          "active_tug_mass_kg": 5782491996335.395,
+          "finite_disk_gravity_factor": 0.9999942040047431,
+          "minimum_axial_projection": 0.9999961360006737,
+          "collecting_surface_m2": 1561659775115.5605,
+          "available_mass_per_surface_kg_m2": 3.7027860283508285,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.043268453160118,
+          "previous_acceleration_rating_m_s2": 1e-13,
+          "previous_optical_rating_W": 5.205532583718536e+21,
+          "delivered_optical_W": 1.5616597751155606e+20
+        },
+        "Neptune": {
+          "rated_acceleration_m_s2": 1e-15,
+          "planet_force_N": 102430623444.85565,
+          "separation_m": 246220000.0,
+          "active_tug_mass_kg": 908325393071.469,
+          "finite_disk_gravity_factor": 0.9999987907539646,
+          "minimum_axial_projection": 0.9999991938358681,
+          "collecting_surface_m2": 307079283770.057,
+          "available_mass_per_surface_kg_m2": 2.957950734806419,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.05837005531711,
+          "previous_acceleration_rating_m_s2": 1e-13,
+          "previous_optical_rating_W": 6.141585675401141e+21,
+          "delivered_optical_W": 3.0707928377005703e+19
+        }
+      },
+      "sum_optical_rating_W": 1.9506726229232572e+22,
+      "pre_audit_optical_rating_W": 1.088791205580873e+23,
+      "sizing": "Independent mission-specific simultaneous ratings. Both offline secular histories must fit with at least 50% acceleration reserve above the largest sampled demand.",
+      "control": "Maintain a/a_free=(M/M_free)^(-1/3) with tangential trim, then cancel 98% of modeled differential apsidal and nodal rates via radial and normal first harmonics. Power allocation is simultaneous full rating, including coast hold.",
+      "momentum": "The oppositely directed reflected beams are intercepted by retained relays. Their recoil, orbital energy and angular momentum exchange must close with the rest of the system. Route final dissipation to the distant sender-radiation budget.",
+      "optics": {
+        "incidence_deg": 45.0,
+        "specular_reflectivity": 0.99998,
+        "available_normal_momentum_per_P_over_c": 1.4141994202374715,
+        "rated_normal_momentum_per_P_over_c": 1.0,
+        "previous_rating_per_P_over_c": 0.5,
+        "max_incident_W_m2_surface": 100000000.0,
+        "assumed_reflector_areal_kg_m2": 0.1,
+        "heat_W_m2_at_rating": 2000.0000000000002,
+        "solar_heat_upper_W_m2": 16000.0,
+        "backing_emissivity": 0.5,
+        "silica_strain_point_K": 1166.15,
+        "equilibrium_temperature_upper_K": 892.6324916672746,
+        "broadband_solar_absorptance_upper": 0.05,
+        "near_Earth_solar_flux_upper_W_m2": 1450.0,
+        "illuminated_Earth_arrays": 6,
+        "direct_solar_glint_budget_fraction": 0.0005,
+        "geometry": "Individually controlled facets occupy the disk. Local normals follow local gravity. Symmetric incident pairs and specular returns use offset relays. Meter incident power to command the force. Rating includes control reserve; finite spots and sidelobes require route qualification."
+      },
+      "optical_heat_fraction": 2e-05,
+      "Earth_intercept_fraction_limit": 1e-08,
+      "earth_tug_heat_and_spill_W_m2": 0.8829833849875145
+    },
+    "swarm": {
+      "customers": {
+        "lift": {
+          "unique_fraction": 0.006312406572271296,
+          "unique_aperture_m2": 7.500364416094448e+20,
+          "captured_W": 2.4163892358654522e+24,
+          "dc_W": 1.2081946179327261e+24,
+          "laser_emitted_W": 9.66555694346181e+23,
+          "emitted_Lsun": 0.0025249626289085185,
+          "received_W": 8.699001249115629e+23,
+          "useful_W": 6.08930087438094e+23,
+          "efficiencies": {
+            "sun_to_DC": 0.5,
+            "DC_to_light": 0.8,
+            "intercepted_beam": 0.9,
+            "absorbed_to_work": 0.7
+          },
+          "sender_heat_or_reflection_W": 1.4498335415192713e+24,
+          "spill_W": 9.665556943461804e+22,
+          "receiver_loss_W": 2.6097003747346894e+23,
+          "collector_100kW_equivalents": 1.208194617932726e+19,
+          "beamer_count_100kW_DC": 12081946179327260672,
+          "equivalent_sun_aperture_per_beamer_m2": 62.07910799112729,
+          "gross_target_fraction_Lsun": 0.0015907264562123667
+        },
+        "station_service": {
+          "unique_fraction": 1.0123795184952978e-07,
+          "unique_aperture_m2": 1.2029033981207604e+16,
+          "captured_W": 3.8753887968e+19,
+          "dc_W": 1.9376943984e+19,
+          "laser_emitted_W": 1.55015551872e+19,
+          "emitted_Lsun": 4.0495180739811914e-08,
+          "received_W": 1.395139966848e+19,
+          "useful_W": 6.97569983424e+18,
+          "efficiencies": {
+            "sun_to_DC": 0.5,
+            "DC_to_light": 0.8,
+            "intercepted_beam": 0.9,
+            "absorbed_to_work": 0.5
+          },
+          "sender_heat_or_reflection_W": 2.32523327808e+19,
+          "spill_W": 1.55015551872e+18,
+          "receiver_loss_W": 6.97569983424e+18,
+          "collector_100kW_equivalents": 193769439840000.0,
+          "beamer_count_100kW_DC": 193769439840000,
+          "equivalent_sun_aperture_per_beamer_m2": 62.079107991127294,
+          "gross_target_fraction_Lsun": 1.822283133291536e-08
+        },
+        "deuterium_supply": {
+          "unique_fraction": 4.36263970710629e-09,
+          "unique_aperture_m2": 518366287798333.1,
+          "captured_W": 1.6700184798802877e+18,
+          "dc_W": 8.350092399401439e+17,
+          "laser_emitted_W": 6.680073919521151e+17,
+          "emitted_Lsun": 1.7450558828425158e-09,
+          "received_W": 5.678062831592978e+17,
+          "useful_W": 3.406837698955787e+17,
+          "efficiencies": {
+            "sun_to_DC": 0.5,
+            "DC_to_light": 0.8,
+            "intercepted_beam": 0.85,
+            "absorbed_to_work": 0.6
+          },
+          "sender_heat_or_reflection_W": 1.0020110879281727e+18,
+          "spill_W": 1.0020110879281728e+17,
+          "receiver_loss_W": 2.271225132637191e+17,
+          "collector_100kW_equivalents": 8350092399401.438,
+          "beamer_count_100kW_DC": 8350092399402,
+          "equivalent_sun_aperture_per_beamer_m2": 62.079107991127294,
+          "gross_target_fraction_Lsun": 8.899785002496831e-10
+        },
+        "planetary_trim": {
+          "unique_fraction": 0.00014987650000947026,
+          "unique_aperture_m2": 1.7808237707910062e+19,
+          "captured_W": 5.737272420362522e+22,
+          "dc_W": 2.868636210181261e+22,
+          "laser_emitted_W": 2.294908968145009e+22,
+          "emitted_Lsun": 5.995060000378811e-05,
+          "received_W": 1.9506726229232576e+22,
+          "useful_W": 1.9506726229232576e+22,
+          "efficiencies": {
+            "sun_to_DC": 0.5,
+            "DC_to_light": 0.8,
+            "intercepted_beam": 0.85,
+            "absorbed_to_work": 1.0
+          },
+          "sender_heat_or_reflection_W": 3.4423634522175126e+22,
+          "spill_W": 3.4423634522175135e+21,
+          "receiver_loss_W": 0.0,
+          "collector_100kW_equivalents": 2.8686362101812608e+17,
+          "beamer_count_100kW_DC": 286863621018126080,
+          "equivalent_sun_aperture_per_beamer_m2": 62.079107991127294,
+          "gross_target_fraction_Lsun": 5.0958010003219894e-05
+        }
+      },
+      "beam_emitted_W": 9.895209535902102e+23,
+      "intercepted_W": 2.4738023839755255e+24,
+      "unique_area_m2": 7.678572267176239e+20,
+      "active_poles": 1,
+      "service_decks": 348784991712,
+      "standby_fountain_included": true,
+      "service_hubs": 908294250,
+      "service_pupil_diameter_m": 20000.0,
+      "lift_pupils": 188780409051988448,
+      "lift_pupil_diameter_m": 10.0,
+      "wavelength_m": 1e-06,
+      "solar_footprint_m2": 1e+17,
+      "incidence_limit_deg": 60.0,
+      "reference_orbit_AU": 0.65,
+      "service_max_distance_m": 52359254744.99999,
+      "beam_r90_m": 4.97593030109864,
+      "Jovian_link": "Distributed orbital collection and isotropic-equivalent 0.65 AU area; broad local Jovian customer or relays. Procurement power includes 0.5 MJ/kg raw and 4 GJ/kg delivered D.",
+      "earth_band_half_deg": 8.0,
+      "duty_assumption": "Continuous service under constellation handover; net radiation axial dipole actively balanced across antipodes.",
+      "collector_comparison": {
+        "reference": "design/swarm/satellite/v2/out/budget.json",
+        "source_sha256": "06895443b3d9b8798d0bd14ffdaa836187ba78af5c2488d31410adf376457bfe",
+        "projected_aperture_per_v2_m2": 471.6934876249998,
+        "wet_v2_kg": 2591.9049149456996,
+        "removable_compute_and_cooling_kg": 1478.3148079206533,
+        "residual_before_beamer_kg": 1113.5901070250463,
+        "v2_projected_area_equivalents": 1.6278732839493358e+18,
+        "retained_v2_stock_before_replacement_optics_kg": 1.8127835844963546e+21,
+        "future_collector_stock_at_010_kg_m2_kg": 7.678572267176239e+19,
+        "scope": "Equal projected collecting area and unobstructed visibility. The mass sensitivity retains the v2 bus, wings and propulsion. It excludes replacement beamers, beam cooling and spare stock. V2 electrical efficiency is independent of the future power-link assumptions."
+      },
+      "dipole_error_budget_N": 24755149617294.832,
+      "reserve_positive_force_N": 1991077980636184.0,
+      "installed_sun_aperture_at_010_kg_m2_kg": 7.678572267176239e+19,
+      "Mercury_mass_kg": 3.3e+23,
+      "service_90pct_pointing_budget_rad": 9.117909951453726e-11
+    },
+    "source_step_sha256": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
+    "ideal_reference_Myr": 1.1862201030344586
+  },
+  "outflow_working": {
+    "readiness": "FUTURE-TECH",
+    "mission": {
+      "thrust_N": 3.982155961060018e+16,
+      "acceleration_m_s2": 2e-14,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 91.59538225654771,
+      "turn_s": 1453154617549615.0,
+      "arrival_s": 2890530435099230.0,
+      "peak_m_s": 28.7475163509923,
+      "mass_flow_export_kg_s": 64857686357.24897,
+      "mission_loss_kg": 1.8644025137860634e+26,
+      "solar_loss_fraction": 9.376349118260746e-05,
+      "basis": "Straight polar displacement with braking. Flow and power ratings at cruise acceleration and departure mass. Mass feedback includes background radiation and natural wind.",
+      "acceleration_events_SI": [
+        [
+          0.0,
+          1.8e-14
+        ],
+        [
+          157788000000000.0,
+          2e-14
+        ],
+        [
+          1453154617549615.0,
+          -2e-14
+        ],
+        [
+          2890530435099230.0,
+          0.0
+        ]
+      ],
+      "reference_peak_force_N": 3.982155961060018e+16,
+      "actual_departure_force_N": 3.5839403649540156e+16,
+      "ramp_s": 0.0,
+      "end_inertial_mass_kg": 1.9908754133606557e+30,
+      "natural_loss_kg": 1.6126917974572669e+25,
+      "mass_decay_k_s": 3.257415680925987e-20,
+      "background_b": 0.0860225630597086,
+      "effective_full_rate_seconds": 2874605337471592.0,
+      "optimality": "Minimum time for the two adopted acceleration ceilings and immediate reversal. Global optimum over directions, exposure limits and actual populations is unknown.",
+      "reversal": "Hand over to the prepared opposite solar polar source.",
+      "dispatch_model": "Escaping flow is its reference rate times abs(a)/a_cap times the instantaneous system mass ratio.",
+      "full_power_reference_fraction": 0.9523809523809523,
+      "initial_throttle_fraction": 0.857142857142857,
+      "terminal_throttle_fraction": 0.9522840595844089
+    },
+    "swarm": {
+      "customers": {
+        "polar_outflow": {
+          "unique_fraction": 0.0006513247750789209,
+          "unique_aperture_m2": 7.739002724859185e+19,
+          "captured_W": 2.4932712390021092e+23,
+          "dc_W": 7.479813717006327e+22,
+          "laser_emitted_W": 4.674883573128955e+22,
+          "emitted_Lsun": 0.00012212339532729767,
+          "received_W": 3.739906858503164e+22,
+          "useful_W": 2.493271239002109e+22,
+          "efficiencies": {
+            "sun_to_DC": 0.3,
+            "DC_to_light": 0.625,
+            "intercepted_beam": 0.8,
+            "absorbed_to_work": 0.6666666666666666
+          },
+          "sender_heat_or_reflection_W": 2.025782881689214e+23,
+          "spill_W": 9.349767146257907e+21,
+          "receiver_loss_W": 1.2466356195010548e+22,
+          "collector_100kW_equivalents": 7.479813717006327e+17,
+          "beamer_count_100kW_DC": 747981371700632704,
+          "equivalent_sun_aperture_per_beamer_m2": 103.46517998521217,
+          "gross_target_fraction_Lsun": 6.513247750789209e-05
+        },
+        "planetary_trim": {
+          "unique_fraction": 2.404117133525322e-06,
+          "unique_aperture_m2": 2.8565578585550806e+17,
+          "captured_W": 9.202960387134933e+20,
+          "dc_W": 4.6014801935674665e+20,
+          "laser_emitted_W": 3.681184154853974e+20,
+          "emitted_Lsun": 9.61646853410129e-07,
+          "received_W": 3.1290065316258775e+20,
+          "useful_W": 3.1290065316258775e+20,
+          "efficiencies": {
+            "sun_to_DC": 0.5,
+            "DC_to_light": 0.8,
+            "intercepted_beam": 0.85,
+            "absorbed_to_work": 1.0
+          },
+          "sender_heat_or_reflection_W": 5.521776232280959e+20,
+          "spill_W": 5.521776232280962e+19,
+          "receiver_loss_W": 0.0,
+          "collector_100kW_equivalents": 4601480193567466.0,
+          "beamer_count_100kW_DC": 4601480193567466,
+          "equivalent_sun_aperture_per_beamer_m2": 62.079107991127294,
+          "gross_target_fraction_Lsun": 8.173998253986096e-07
+        }
+      },
+      "intercepted_W": 2.502474199389244e+23,
+      "beam_emitted_W": 4.711695414677495e+22,
+      "unique_area_m2": 7.767568303444735e+19,
+      "installed_lift": {
+        "unique_fraction": 0.000683891013832867,
+        "unique_aperture_m2": 8.125952861102144e+19,
+        "captured_W": 2.6179348009522147e+23,
+        "dc_W": 7.853804402856643e+22,
+        "laser_emitted_W": 4.908627751785402e+22,
+        "emitted_Lsun": 0.00012822956509366253,
+        "received_W": 3.9269022014283216e+22,
+        "useful_W": 2.6179348009522144e+22,
+        "efficiencies": {
+          "sun_to_DC": 0.3,
+          "DC_to_light": 0.625,
+          "intercepted_beam": 0.8,
+          "absorbed_to_work": 0.6666666666666666
+        },
+        "sender_heat_or_reflection_W": 2.1270720257736745e+23,
+        "spill_W": 9.817255503570806e+21,
+        "receiver_loss_W": 1.3089674004761072e+22,
+        "collector_100kW_equivalents": 7.853804402856643e+17,
+        "beamer_count_100kW_DC": 785380440285664256,
+        "equivalent_sun_aperture_per_beamer_m2": 103.46517998521217,
+        "gross_target_fraction_Lsun": 6.838910138328668e-05
+      },
+      "installed_total_sunlight_W": 2.6271377613393495e+23,
+      "reserved_axial_force_N": 1991077980530009.0,
+      "radiation_dipole_allowance_N": 2628956490966.1763,
+      "reference_orbit_AU": 0.65,
+      "earth_band_half_deg": 8.0,
+      "basis": "Lift and trim have separate apertures. Full trim remains available during coast. A 5% lift reserve is installed and excluded from nominal consumption.",
+      "installed_unique_area_m2": 8.154518439687694e+19,
+      "collector_comparison": {
+        "reference": "design/swarm/satellite/v2/out/budget.json",
+        "source_sha256": "06895443b3d9b8798d0bd14ffdaa836187ba78af5c2488d31410adf376457bfe",
+        "projected_aperture_per_v2_m2": 471.6934876249998,
+        "wet_v2_kg": 2591.9049149456996,
+        "removable_compute_and_cooling_kg": 1478.3148079206533,
+        "residual_before_beamer_kg": 1113.5901070250463,
+        "v2_projected_area_equivalents": 1.7287748619863504e+17,
+        "retained_v2_stock_before_replacement_optics_kg": 1.9251465835815895e+20,
+        "future_collector_stock_at_010_kg_m2_kg": 8.154518439687694e+18,
+        "scope": "Equal projected collecting area and unobstructed visibility. The mass sensitivity retains the v2 bus, wings and propulsion. It excludes replacement beamers, beam cooling and spare stock. V2 electrical efficiency is independent of the future power-link assumptions."
+      }
+    },
+    "climate": {
+      "engine_solar_mass_loss_kg": 1.8644025137860634e+26,
+      "engine_solar_mass_loss_fraction": 9.376349118260746e-05,
+      "solar_mass_ratio_with_natural": 0.9998981260491923,
+      "relaxed_solar_luminosity_ratio": 0.9996718662422739,
+      "trimmed_orbit_ratio": 1.0000312564508906,
+      "relaxed_earth_flux_ratio": 0.9996093767828995,
+      "untrimmed_earth_flux_ratio": 0.9994844095825495,
+      "worst_solar_brightening_fraction": 0.00010258365207493003,
+      "sender_IR_bound_fraction": 0.0002240963692951485,
+      "tug_earth_heat_and_spill_fraction": 2.594784421823008e-05,
+      "direct_occultation_budget": 0.0005,
+      "lower_increment_fraction": -0.0010155904174505288,
+      "upper_increment_fraction": 0.0008526278655883086,
+      "assumed_broadband_envelope_fraction": 0.01,
+      "scope": "Annual bolometric delta relative to an undriven twin. Requires clean polar gas, bounded optical spill and equatorial leakage <=4% of isotropic. Solar response, spectrum, particle dose and magnetic transients require separate evidence."
+    },
+    "planetary_trim": {
+      "planets": {
+        "Mercury": {
+          "rated_acceleration_m_s2": 5e-13,
+          "planet_force_N": 165050031846.0363,
+          "separation_m": 24397000.0,
+          "active_tug_mass_kg": 4459881433229.573,
+          "finite_disk_gravity_factor": 0.9998015828998595,
+          "minimum_axial_projection": 0.9998677190166704,
+          "collecting_surface_m2": 494807547401.01495,
+          "available_mass_per_surface_kg_m2": 9.013365815972646,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 6.908398063388638,
+          "previous_acceleration_rating_m_s2": 5e-12,
+          "previous_optical_rating_W": 9.8961509480203e+20,
+          "delivered_optical_W": 4.94807547401015e+19
+        },
+        "Venus": {
+          "rated_acceleration_m_s2": 2.5e-14,
+          "planet_force_N": 121682645371.05017,
+          "separation_m": 60518000.0,
+          "active_tug_mass_kg": 1371872485599.6326,
+          "finite_disk_gravity_factor": 0.9999762217369081,
+          "minimum_axial_projection": 0.9999841477827229,
+          "collecting_surface_m2": 364795393517.2945,
+          "available_mass_per_surface_kg_m2": 3.7606628536952558,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.014760451380088,
+          "previous_acceleration_rating_m_s2": 8e-13,
+          "previous_optical_rating_W": 2.3346905185106849e+21,
+          "delivered_optical_W": 3.647953935172945e+19
+        },
+        "EMB": {
+          "rated_acceleration_m_s2": 8e-15,
+          "planet_force_N": 48365010338.16281,
+          "separation_m": 63710000.0,
+          "active_tug_mass_kg": 486522777207.0053,
+          "finite_disk_gravity_factor": 0.9999914720616278,
+          "minimum_axial_projection": 0.9999943147023647,
+          "collecting_surface_m2": 144994653304.7324,
+          "available_mass_per_surface_kg_m2": 3.3554532261578642,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.03734735481177,
+          "previous_acceleration_rating_m_s2": 8e-13,
+          "previous_optical_rating_W": 2.899893066094648e+21,
+          "delivered_optical_W": 1.449946533047324e+19
+        },
+        "Mars": {
+          "rated_acceleration_m_s2": 6e-15,
+          "planet_force_N": 3850145406.9490438,
+          "separation_m": 33895000.0,
+          "active_tug_mass_kg": 103280384210.04419,
+          "finite_disk_gravity_factor": 0.9999976015161893,
+          "minimum_axial_projection": 0.9999984010103667,
+          "collecting_surface_m2": 11542445552.066643,
+          "available_mass_per_surface_kg_m2": 8.947877097982248,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.053184895613503,
+          "previous_acceleration_rating_m_s2": 8e-13,
+          "previous_optical_rating_W": 3.0779854805511045e+20,
+          "delivered_optical_W": 1.1542445552066642e+18
+        },
+        "Jupiter": {
+          "rated_acceleration_m_s2": 3e-16,
+          "planet_force_N": 569555297634.2089,
+          "separation_m": 699110000.0,
+          "active_tug_mass_kg": 2196882967794.5212,
+          "finite_disk_gravity_factor": 0.9999991659798212,
+          "minimum_axial_projection": 0.999999443986496,
+          "collecting_surface_m2": 1707483826446.8105,
+          "available_mass_per_surface_kg_m2": 1.2866200743851999,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.060522538348083,
+          "previous_acceleration_rating_m_s2": 5e-14,
+          "previous_optical_rating_W": 5.691612754822702e+22,
+          "delivered_optical_W": 1.7074838264468105e+20
+        },
+        "Saturn": {
+          "rated_acceleration_m_s2": 2e-16,
+          "planet_force_N": 113691577668.96904,
+          "separation_m": 582320000.0,
+          "active_tug_mass_kg": 1016126526435.0167,
+          "finite_disk_gravity_factor": 0.9999997600411025,
+          "minimum_axial_projection": 0.9999998400273974,
+          "collecting_surface_m2": 340838775232.7814,
+          "available_mass_per_surface_kg_m2": 2.9812527220268192,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.065411441278191,
+          "previous_acceleration_rating_m_s2": 1e-13,
+          "previous_optical_rating_W": 3.4083877523278134e+22,
+          "delivered_optical_W": 3.408387752327814e+19
+        },
+        "Uranus": {
+          "rated_acceleration_m_s2": 1.3e-16,
+          "planet_force_N": 11286461981.031717,
+          "separation_m": 253620000.0,
+          "active_tug_mass_kg": 125286616156.09573,
+          "finite_disk_gravity_factor": 0.9999998744193115,
+          "minimum_axial_projection": 0.9999999162795398,
+          "collecting_surface_m2": 33835961794.17048,
+          "available_mass_per_surface_kg_m2": 3.7027650320163525,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.066975857060092,
+          "previous_acceleration_rating_m_s2": 1e-13,
+          "previous_optical_rating_W": 5.205532583718536e+21,
+          "delivered_optical_W": 3.383596179417048e+18
+        },
+        "Neptune": {
+          "rated_acceleration_m_s2": 1e-16,
+          "planet_force_N": 10243062344.485563,
+          "separation_m": 246220000.0,
+          "active_tug_mass_kg": 90832440452.14897,
+          "finite_disk_gravity_factor": 0.9999998790752502,
+          "minimum_axial_projection": 0.9999999193834991,
+          "collecting_surface_m2": 30707928377.005695,
+          "available_mass_per_surface_kg_m2": 2.9579475156052832,
+          "ray_center_clearance_planet_radii": 7.071067811865475,
+          "ray_bundle_inner_edge_planet_radii": 7.06705242867876,
+          "previous_acceleration_rating_m_s2": 1e-13,
+          "previous_optical_rating_W": 6.141585675401141e+21,
+          "delivered_optical_W": 3.0707928377005696e+18
+        }
+      },
+      "sum_optical_rating_W": 3.129006531625877e+20,
+      "pre_audit_optical_rating_W": 1.088791205580873e+23,
+      "sizing": "Independent mission-specific simultaneous ratings. Both offline secular histories must fit with at least 50% acceleration reserve above the largest sampled demand.",
+      "control": "Maintain a/a_free=(M/M_free)^(-1/3) with tangential trim, then cancel 98% of modeled differential apsidal and nodal rates via radial and normal first harmonics. Power allocation is simultaneous full rating, including coast hold.",
+      "momentum": "The oppositely directed reflected beams are intercepted by retained relays. Their recoil, orbital energy and angular momentum exchange must close with the rest of the system. Route final dissipation to the distant sender-radiation budget.",
+      "optics": {
+        "incidence_deg": 45.0,
+        "specular_reflectivity": 0.99998,
+        "available_normal_momentum_per_P_over_c": 1.4141994202374715,
+        "rated_normal_momentum_per_P_over_c": 1.0,
+        "previous_rating_per_P_over_c": 0.5,
+        "max_incident_W_m2_surface": 100000000.0,
+        "assumed_reflector_areal_kg_m2": 0.1,
+        "heat_W_m2_at_rating": 2000.0000000000002,
+        "solar_heat_upper_W_m2": 16000.0,
+        "backing_emissivity": 0.5,
+        "silica_strain_point_K": 1166.15,
+        "equilibrium_temperature_upper_K": 892.6324916672746,
+        "broadband_solar_absorptance_upper": 0.05,
+        "near_Earth_solar_flux_upper_W_m2": 1450.0,
+        "illuminated_Earth_arrays": 6,
+        "direct_solar_glint_budget_fraction": 0.0005,
+        "geometry": "Individually controlled facets occupy the disk. Local normals follow local gravity. Symmetric incident pairs and specular returns use offset relays. Meter incident power to command the force. Rating includes control reserve; finite spots and sidelobes require route qualification."
+      },
+      "optical_heat_fraction": 2e-05,
+      "Earth_intercept_fraction_limit": 1e-08,
+      "earth_tug_heat_and_spill_W_m2": 0.03531933539950057
+    },
+    "fuel_supply": {
+      "Jovian_D_mission_kg": 0.0
+    },
+    "reactor_count": 0,
+    "station_count": 0,
+    "source": "Two prepared, rooted polar sources with one active at a time. Count incremental escaping gas and Maxwell stresses at the stellar anchor. Zero net radiative thrust credited.",
+    "baseline_reference": "electric.live",
+    "useful_energy_efficiency": 0.1,
+    "escape": {
+      "terminal_m_s": 620017.6283498176,
+      "ballistic_surface_equivalent_m_s": 875182.2066430519,
+      "maximum_axial_angle_deg": 8.0,
+      "axial_cosine": 0.9902680687415704,
+      "cone_basis": "Worst-edge projection. Meter flow to net measured axial momentum.",
+      "gross_escaping_kg_s": 64857686357.24897,
+      "binding_J_kg": 190761017680.0345,
+      "ionization_J_kg": 1449912052.231773,
+      "kinetic_at_infinity_J_kg": 192210929732.26627,
+      "useful_J_kg": 384421859464.53253,
+      "energy_basis": "Full departure solar binding at fixed radius is an upper allowance. Retune source work as the Sun loses mass to hold the terminal speed.",
+      "footprint_m2": 1e+16,
+      "footprint_half_deg": 4.647771551471516,
+      "assumed_local_divergence_half_deg": 3.0,
+      "rated_incident_patch_W_m2": 3926902.2014283217,
+      "launch_ram_field_T": 0.0038702992423948752,
+      "field_basis": "Magnetic pressure equal to mean outgoing ram pressure at full installed rate. Topology, plasma loading, time-dependent detachment and angular tails remain assumed."
+    },
+    "evidence": {
+      "planets": "planetary_screen.json#outflow_working",
+      "cloud": "Same polar acceleration and epochs as future, with fixed solar GM in the restricted cloud model.",
+      "technology": "analysis/future_assumptions.json",
+      "audit": "ASSUMPTIONS.md"
+    }
+  },
+  "as_drawn_today": {
+    "run": "A",
+    "archive": "run_A/caplan_design.json",
+    "geometry": "run_A/caplan_station.step",
+    "gate": "gate_A.json",
+    "admitted_active_thrust_N": 0
+  },
+  "run_A_provenance": "Historical top-level Run A values and fingerprints correspond to files archived under run_A/. The future case uses the current exchange files."
+}

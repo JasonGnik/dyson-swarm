@@ -477,6 +477,14 @@ def publish():
     sim['default_research_profile']='future'
     sim['hardware_model']='run_A/caplan_overall.glb'
     sim['module_model']='run_A/caplan_modules.glb'
+    # Regenerating a historical case must preserve the active mission branch.
+    if (EX/'caplan_design.json').exists() and (EX/'sim_params.json').exists():
+        existing=l.read(EX/'caplan_design.json')
+        profiles=l.read(EX/'sim_params.json')['profiles']
+        if 'active' in existing:
+            d['active']=existing['active']
+        if 'active' in profiles:
+            sim['profiles']['active']=profiles['active']
     save('caplan_design.json',d)
     save('swarm_requirements.json',sw)
     save('sim_params.json',sim)

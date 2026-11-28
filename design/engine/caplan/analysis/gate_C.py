@@ -215,13 +215,16 @@ def evaluate():
     exchange(check,d)
     sim=l.read(EX/'sim_params.json')
     p=sim['profiles']['future']
+    expected_profiles=set(l.read(A/'sim_params.json')['profiles'])|{'future','outflow_working'}
+    if 'active' in package:
+        expected_profiles.add('active')
     check('exports replay with independent Run A baseline',design()==d and l.read(EX/'swarm_requirements.json')['future']==swarm
           and p['station']==s and p['mission']==m and p['planetary_trim']==d['planetary_trim'] and
           l.sha(EX/'gate_A.json')==l.sha(A/'gate_A.json') and not sim['active_flight_admitted']
           and out==regulated_outflow(orbital_trim('outflow_working'))
           and sim['profiles']['outflow_working']==replay(out,package['control']['outward_axis_ecliptic'])
           and l.read(EX/'swarm_requirements.json')['outflow_working']==os
-          and set(sim['profiles'])==set(l.read(A/'sim_params.json')['profiles'])|{'future','outflow_working'},
+          and set(sim['profiles'])==expected_profiles,
           profiles=list(sim['profiles']))
     failed=[k for k,v in checks.items() if not v['passed']]
     evidence=['caplan_design.json','mass_budget.json','sim_params.json','swarm_requirements.json','planetary_screen.json',
