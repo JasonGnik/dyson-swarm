@@ -1,0 +1,9018 @@
+{
+  "tolerance_mm": 0.5,
+  "source": "reopened STEP",
+  "step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "columns": [
+    "assembly",
+    "from",
+    "to",
+    "interface",
+    "gap_mm",
+    "installed_multiplicity"
+  ],
+  "pairs": [
+    [
+      "Connected twelve-train Caplan station",
+      "train01/keel/chord-1-0",
+      "train00/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train01/keel/chord-1-1",
+      "train00/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train01/keel/chord1-0",
+      "train00/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train01/keel/chord1-1",
+      "train00/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train02/keel/chord-1-0",
+      "train01/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train02/keel/chord-1-1",
+      "train01/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train02/keel/chord1-0",
+      "train01/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train02/keel/chord1-1",
+      "train01/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train03/keel/chord-1-0",
+      "train02/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train03/keel/chord-1-1",
+      "train02/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train03/keel/chord1-0",
+      "train02/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train03/keel/chord1-1",
+      "train02/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train04/keel/chord-1-0",
+      "train03/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train04/keel/chord-1-1",
+      "train03/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train04/keel/chord1-0",
+      "train03/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train04/keel/chord1-1",
+      "train03/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train05/keel/chord-1-0",
+      "train04/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train05/keel/chord-1-1",
+      "train04/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train05/keel/chord1-0",
+      "train04/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train05/keel/chord1-1",
+      "train04/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train06/keel/chord-1-0",
+      "train05/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train06/keel/chord-1-1",
+      "train05/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train06/keel/chord1-0",
+      "train05/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train06/keel/chord1-1",
+      "train05/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train07/keel/chord-1-0",
+      "train06/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train07/keel/chord-1-1",
+      "train06/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train07/keel/chord1-0",
+      "train06/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train07/keel/chord1-1",
+      "train06/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train08/keel/chord-1-0",
+      "train07/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train08/keel/chord-1-1",
+      "train07/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train08/keel/chord1-0",
+      "train07/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train08/keel/chord1-1",
+      "train07/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train09/keel/chord-1-0",
+      "train08/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train09/keel/chord-1-1",
+      "train08/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train09/keel/chord1-0",
+      "train08/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train09/keel/chord1-1",
+      "train08/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train10/keel/chord-1-0",
+      "train09/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train10/keel/chord-1-1",
+      "train09/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train10/keel/chord1-0",
+      "train09/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train10/keel/chord1-1",
+      "train09/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train11/keel/chord-1-0",
+      "train10/keel/chord1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train11/keel/chord-1-1",
+      "train10/keel/chord1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train11/keel/chord1-0",
+      "train10/keel/chord-1-0",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "Connected twelve-train Caplan station",
+      "train11/keel/chord1-1",
+      "train10/keel/chord-1-1",
+      "continuous splice",
+      0.0,
+      1
+    ],
+    [
+      "One terawatt process train",
+      "primary/ring0-lip-1",
+      "reactor/head1",
+      "thrust seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "collector/ring0-lip-1",
+      "separator/seat-1",
+      "collector neck",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "hot vessel-foot-1",
+      "reactor/head-1",
+      "thrust seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "hot vessel-foot-1",
+      "keel/beam3",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "hot vessel-foot1",
+      "reactor/head-1",
+      "thrust seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "hot vessel-foot1",
+      "keel/beam3",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "intake-foot-1",
+      "separator/seat-1",
+      "thrust seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "intake-foot-1",
+      "keel/beam2",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "intake-foot1",
+      "separator/seat-1",
+      "thrust seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "intake-foot1",
+      "keel/beam2",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "return stage-foot-1",
+      "return/ring0-lip-1",
+      "thrust seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "return stage-foot-1",
+      "keel/beam4",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "return stage-foot1",
+      "return/ring0-lip-1",
+      "thrust seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "return stage-foot1",
+      "keel/beam4",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "split",
+      "separator/seat1",
+      "flow seal",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "He-channel",
+      "split",
+      "gas path",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "He-transition",
+      "He-channel",
+      "gas path",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "He-transition",
+      "reactor/head-1",
+      "gas path",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "H-channel",
+      "split",
+      "gas path",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "H-transition",
+      "H-channel",
+      "gas path",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "H-transition",
+      "return/ring0-lip-1",
+      "gas path",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing-1-boom0",
+      "keel/chord-1-0",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing-1-boom0",
+      "wing-1/header",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing-1-boom1",
+      "keel/chord-1-0",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing-1-boom1",
+      "wing-1/header",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing-1-boom2",
+      "keel/chord-1-0",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing-1-boom2",
+      "wing-1/header",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing-1-heat",
+      "reactor/shell",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing-1-heat",
+      "wing-1/header",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing1-boom0",
+      "keel/chord1-0",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing1-boom0",
+      "wing1/header",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing1-boom1",
+      "keel/chord1-0",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing1-boom1",
+      "wing1/header",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing1-boom2",
+      "keel/chord1-0",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing1-boom2",
+      "wing1/header",
+      "wing root",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing1-heat",
+      "reactor/shell",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "wing1-heat",
+      "wing1/header",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "receiver-pylon-1",
+      "keel/beam5",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "receiver-pylon-1",
+      "receiver/back",
+      "cold deck seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "receiver-pylon1",
+      "keel/beam5",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "receiver-pylon1",
+      "receiver/back",
+      "cold deck seat",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "bus",
+      "receiver/loom",
+      "power",
+      0.0,
+      12
+    ],
+    [
+      "One terawatt process train",
+      "bus",
+      "reactor/head-1",
+      "power",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-0",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-0",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-1",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-1",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-2",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-2",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-3",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-3",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-4",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-4",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-5",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-5",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-6",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-6",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-7",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-7",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-8",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-8",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-9",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-9",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-10",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-10",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-11",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-11",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-12",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-12",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-13",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-13",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-14",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-14",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-15",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-15",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-16",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-16",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-17",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-17",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-18",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-18",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-19",
+      "chord-1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag-1-19",
+      "chord-1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-0",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-0",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-1",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-1",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-2",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-2",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-3",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-3",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-4",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-4",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-5",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-5",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-6",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-6",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-7",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-7",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-8",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-8",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-9",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-9",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-10",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-10",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-11",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-11",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-12",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-12",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-13",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-13",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-14",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-14",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-15",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-15",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-16",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-16",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-17",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-17",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-18",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-18",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-19",
+      "chord1-1",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "diag1-19",
+      "chord1-0",
+      "truss shear",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam0",
+      "chord-1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam0",
+      "chord1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam1",
+      "chord-1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam1",
+      "chord1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam2",
+      "chord-1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam2",
+      "chord1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam3",
+      "chord-1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam3",
+      "chord1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam4",
+      "chord-1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam4",
+      "chord1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam5",
+      "chord-1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam5",
+      "chord1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam6",
+      "chord-1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Four-chord continuous transfer truss",
+      "beam6",
+      "chord1-0",
+      "frame",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "blanket",
+      "shell",
+      "converter seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "liner",
+      "blanket",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1",
+      "shell",
+      "vessel seal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-collar",
+      "shell",
+      "head retaining collar",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt0",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut0",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut0",
+      "head-1-bolt0",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt1",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut1",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut1",
+      "head-1-bolt1",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt2",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut2",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut2",
+      "head-1-bolt2",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt3",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut3",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut3",
+      "head-1-bolt3",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt4",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut4",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut4",
+      "head-1-bolt4",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt5",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut5",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut5",
+      "head-1-bolt5",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt6",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut6",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut6",
+      "head-1-bolt6",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt7",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut7",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut7",
+      "head-1-bolt7",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt8",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut8",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut8",
+      "head-1-bolt8",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt9",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut9",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut9",
+      "head-1-bolt9",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt10",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut10",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut10",
+      "head-1-bolt10",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-bolt11",
+      "head-1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut11",
+      "head-1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head-1-nut11",
+      "head-1-bolt11",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1",
+      "shell",
+      "vessel seal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-collar",
+      "shell",
+      "head retaining collar",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt0",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut0",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut0",
+      "head1-bolt0",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt1",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut1",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut1",
+      "head1-bolt1",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt2",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut2",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut2",
+      "head1-bolt2",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt3",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut3",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut3",
+      "head1-bolt3",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt4",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut4",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut4",
+      "head1-bolt4",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt5",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut5",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut5",
+      "head1-bolt5",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt6",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut6",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut6",
+      "head1-bolt6",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt7",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut7",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut7",
+      "head1-bolt7",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt8",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut8",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut8",
+      "head1-bolt8",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt9",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut9",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut9",
+      "head1-bolt9",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt10",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut10",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut10",
+      "head1-bolt10",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-bolt11",
+      "head1",
+      "retaining head",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut11",
+      "head1-collar",
+      "clamp preload",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "head1-nut11",
+      "head1-bolt11",
+      "thread envelope",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0",
+      "shell",
+      "magnet support",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0-ins",
+      "field0",
+      "thermal break",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0-w0",
+      "field0-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0-w1",
+      "field0-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0-w2",
+      "field0-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0-w3",
+      "field0-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0-w4",
+      "field0-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0-jacket",
+      "field0",
+      "cold enclosure",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field0-lid",
+      "field0-jacket",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1",
+      "shell",
+      "magnet support",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1-ins",
+      "field1",
+      "thermal break",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1-w0",
+      "field1-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1-w1",
+      "field1-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1-w2",
+      "field1-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1-w3",
+      "field1-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1-w4",
+      "field1-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1-jacket",
+      "field1",
+      "cold enclosure",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field1-lid",
+      "field1-jacket",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2",
+      "shell",
+      "magnet support",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2-ins",
+      "field2",
+      "thermal break",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2-w0",
+      "field2-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2-w1",
+      "field2-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2-w2",
+      "field2-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2-w3",
+      "field2-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2-w4",
+      "field2-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2-jacket",
+      "field2",
+      "cold enclosure",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field2-lid",
+      "field2-jacket",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3",
+      "shell",
+      "magnet support",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3-ins",
+      "field3",
+      "thermal break",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3-w0",
+      "field3-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3-w1",
+      "field3-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3-w2",
+      "field3-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3-w3",
+      "field3-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3-w4",
+      "field3-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3-jacket",
+      "field3",
+      "cold enclosure",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field3-lid",
+      "field3-jacket",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4",
+      "shell",
+      "magnet support",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4-ins",
+      "field4",
+      "thermal break",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4-w0",
+      "field4-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4-w1",
+      "field4-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4-w2",
+      "field4-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4-w3",
+      "field4-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4-w4",
+      "field4-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4-jacket",
+      "field4",
+      "cold enclosure",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field4-lid",
+      "field4-jacket",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5",
+      "shell",
+      "magnet support",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5-ins",
+      "field5",
+      "thermal break",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5-w0",
+      "field5-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5-w1",
+      "field5-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5-w2",
+      "field5-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5-w3",
+      "field5-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5-w4",
+      "field5-ins",
+      "conductor seat",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5-jacket",
+      "field5",
+      "cold enclosure",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "field5-lid",
+      "field5-jacket",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "riser0",
+      "head-1",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "riser1",
+      "head-1",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "riser2",
+      "head-1",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "riser3",
+      "head-1",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "riser4",
+      "head-1",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "riser5",
+      "head-1",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "riser6",
+      "head-1",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Helium reaction and gamma converter cartridge",
+      "riser7",
+      "head-1",
+      "thermal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-lip-1",
+      "ring0",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-lip1",
+      "ring0",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-cover",
+      "ring0-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-bobbin",
+      "ring0",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-turn0",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-turn1",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-turn2",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-turn3",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-turn4",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-turn5",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-turn6",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-turn7",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-wrap",
+      "ring0-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-band-1",
+      "ring0-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-band1",
+      "ring0-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-pad",
+      "ring0-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-break",
+      "ring0-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-hatch",
+      "ring0-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-screw1",
+      "ring0-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-screw5",
+      "ring0-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-gland",
+      "ring0-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring0-probe",
+      "ring0-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-lip-1",
+      "ring1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-lip1",
+      "ring1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-cover",
+      "ring1-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-bobbin",
+      "ring1",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-turn0",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-turn1",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-turn2",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-turn3",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-turn4",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-turn5",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-turn6",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-turn7",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-wrap",
+      "ring1-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-band-1",
+      "ring1-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-band1",
+      "ring1-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-pad",
+      "ring1-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-break",
+      "ring1-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-hatch",
+      "ring1-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-screw1",
+      "ring1-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-screw5",
+      "ring1-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-gland",
+      "ring1-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring1-probe",
+      "ring1-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-0",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-0",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-0",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-0",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-1",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-1",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-1",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-1",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-2",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-2",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-2",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-2",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-3",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-3",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-3",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-3",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-4",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-4",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-4",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-4",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-5",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay1-5",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-5",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing1-5",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "umbilical1",
+      "ring1-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "umbilical1",
+      "ring0-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-lip-1",
+      "ring2",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-lip1",
+      "ring2",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-cover",
+      "ring2-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-bobbin",
+      "ring2",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-turn0",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-turn1",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-turn2",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-turn3",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-turn4",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-turn5",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-turn6",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-turn7",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-wrap",
+      "ring2-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-band-1",
+      "ring2-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-band1",
+      "ring2-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-pad",
+      "ring2-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-break",
+      "ring2-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-hatch",
+      "ring2-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-screw1",
+      "ring2-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-screw5",
+      "ring2-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-gland",
+      "ring2-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring2-probe",
+      "ring2-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-0",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-0",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-0",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-0",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-1",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-1",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-1",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-1",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-2",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-2",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-2",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-2",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-3",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-3",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-3",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-3",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-4",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-4",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-4",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-4",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-5",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay2-5",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-5",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing2-5",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "umbilical2",
+      "ring2-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "umbilical2",
+      "ring1-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-lip-1",
+      "ring3",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-lip1",
+      "ring3",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-cover",
+      "ring3-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-bobbin",
+      "ring3",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-turn0",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-turn1",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-turn2",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-turn3",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-turn4",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-turn5",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-turn6",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-turn7",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-wrap",
+      "ring3-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-band-1",
+      "ring3-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-band1",
+      "ring3-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-pad",
+      "ring3-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-break",
+      "ring3-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-hatch",
+      "ring3-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-screw1",
+      "ring3-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-screw5",
+      "ring3-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-gland",
+      "ring3-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "ring3-probe",
+      "ring3-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-0",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-0",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-0",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-0",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-1",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-1",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-1",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-1",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-2",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-2",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-2",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-2",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-3",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-3",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-3",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-3",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-4",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-4",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-4",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-4",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-5",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "stay3-5",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-5",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "lacing3-5",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "umbilical3",
+      "ring3-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Primary Nozzle graded field assembly",
+      "umbilical3",
+      "ring2-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "rf0",
+      "duct",
+      "resonant drive",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "rf1",
+      "duct",
+      "resonant drive",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "rf2",
+      "duct",
+      "resonant drive",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "rf3",
+      "duct",
+      "resonant drive",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "rf4",
+      "duct",
+      "resonant drive",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "seat-1",
+      "duct",
+      "mount",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "seat1",
+      "duct",
+      "mount",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "blade0",
+      "seat-1",
+      "ion collection",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "blade1",
+      "seat-1",
+      "ion collection",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "blade2",
+      "seat-1",
+      "ion collection",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "blade3",
+      "seat-1",
+      "ion collection",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "blade4",
+      "seat-1",
+      "ion collection",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "blade5",
+      "seat-1",
+      "ion collection",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "blade6",
+      "seat-1",
+      "ion collection",
+      0.0,
+      12
+    ],
+    [
+      "Resonant ion separator and split manifold",
+      "blade7",
+      "seat-1",
+      "ion collection",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-lip-1",
+      "ring0",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-lip1",
+      "ring0",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-cover",
+      "ring0-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-bobbin",
+      "ring0",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-turn0",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-turn1",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-turn2",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-turn3",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-turn4",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-turn5",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-turn6",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-turn7",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-wrap",
+      "ring0-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-band-1",
+      "ring0-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-band1",
+      "ring0-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-pad",
+      "ring0-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-break",
+      "ring0-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-hatch",
+      "ring0-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-screw1",
+      "ring0-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-screw5",
+      "ring0-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-gland",
+      "ring0-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring0-probe",
+      "ring0-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-lip-1",
+      "ring1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-lip1",
+      "ring1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-cover",
+      "ring1-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-bobbin",
+      "ring1",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-turn0",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-turn1",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-turn2",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-turn3",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-turn4",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-turn5",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-turn6",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-turn7",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-wrap",
+      "ring1-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-band-1",
+      "ring1-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-band1",
+      "ring1-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-pad",
+      "ring1-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-break",
+      "ring1-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-hatch",
+      "ring1-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-screw1",
+      "ring1-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-screw5",
+      "ring1-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-gland",
+      "ring1-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring1-probe",
+      "ring1-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-0",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-0",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-0",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-0",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-1",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-1",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-1",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-1",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-2",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-2",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-2",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-2",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-3",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-3",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-3",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-3",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-4",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-4",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-4",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-4",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-5",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay1-5",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-5",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing1-5",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "umbilical1",
+      "ring1-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "umbilical1",
+      "ring0-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-lip-1",
+      "ring2",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-lip1",
+      "ring2",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-cover",
+      "ring2-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-bobbin",
+      "ring2",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-turn0",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-turn1",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-turn2",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-turn3",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-turn4",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-turn5",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-turn6",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-turn7",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-wrap",
+      "ring2-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-band-1",
+      "ring2-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-band1",
+      "ring2-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-pad",
+      "ring2-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-break",
+      "ring2-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-hatch",
+      "ring2-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-screw1",
+      "ring2-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-screw5",
+      "ring2-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-gland",
+      "ring2-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring2-probe",
+      "ring2-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-0",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-0",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-0",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-0",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-1",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-1",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-1",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-1",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-2",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-2",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-2",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-2",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-3",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-3",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-3",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-3",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-4",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-4",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-4",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-4",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-5",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay2-5",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-5",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing2-5",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "umbilical2",
+      "ring2-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "umbilical2",
+      "ring1-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-lip-1",
+      "ring3",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-lip1",
+      "ring3",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-cover",
+      "ring3-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-bobbin",
+      "ring3",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-turn0",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-turn1",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-turn2",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-turn3",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-turn4",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-turn5",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-turn6",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-turn7",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-wrap",
+      "ring3-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-band-1",
+      "ring3-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-band1",
+      "ring3-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-pad",
+      "ring3-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-break",
+      "ring3-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-hatch",
+      "ring3-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-screw1",
+      "ring3-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-screw5",
+      "ring3-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-gland",
+      "ring3-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "ring3-probe",
+      "ring3-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-0",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-0",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-0",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-0",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-1",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-1",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-1",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-1",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-2",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-2",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-2",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-2",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-3",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-3",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-3",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-3",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-4",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-4",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-4",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-4",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-5",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "stay3-5",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-5",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "lacing3-5",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "umbilical3",
+      "ring3-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Collector graded field assembly",
+      "umbilical3",
+      "ring2-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-lip-1",
+      "ring0",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-lip1",
+      "ring0",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-cover",
+      "ring0-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-bobbin",
+      "ring0",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-turn0",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-turn1",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-turn2",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-turn3",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-turn4",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-turn5",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-turn6",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-turn7",
+      "ring0-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-wrap",
+      "ring0-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-band-1",
+      "ring0-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-band1",
+      "ring0-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-pad",
+      "ring0-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-break",
+      "ring0-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-hatch",
+      "ring0-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-screw1",
+      "ring0-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-screw5",
+      "ring0-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-gland",
+      "ring0-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring0-probe",
+      "ring0-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-lip-1",
+      "ring1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-lip1",
+      "ring1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-cover",
+      "ring1-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-bobbin",
+      "ring1",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-turn0",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-turn1",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-turn2",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-turn3",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-turn4",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-turn5",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-turn6",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-turn7",
+      "ring1-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-wrap",
+      "ring1-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-band-1",
+      "ring1-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-band1",
+      "ring1-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-pad",
+      "ring1-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-break",
+      "ring1-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-hatch",
+      "ring1-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-screw1",
+      "ring1-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-screw5",
+      "ring1-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-gland",
+      "ring1-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring1-probe",
+      "ring1-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-0",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-0",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-0",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-0",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-1",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-1",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-1",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-1",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-2",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-2",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-2",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-2",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-3",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-3",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-3",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-3",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-4",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-4",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-4",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-4",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-5",
+      "ring1-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay1-5",
+      "ring0-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-5",
+      "ring1-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing1-5",
+      "ring0-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "umbilical1",
+      "ring1-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "umbilical1",
+      "ring0-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-lip-1",
+      "ring2",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-lip1",
+      "ring2",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-cover",
+      "ring2-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-bobbin",
+      "ring2",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-turn0",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-turn1",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-turn2",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-turn3",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-turn4",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-turn5",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-turn6",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-turn7",
+      "ring2-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-wrap",
+      "ring2-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-band-1",
+      "ring2-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-band1",
+      "ring2-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-pad",
+      "ring2-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-break",
+      "ring2-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-hatch",
+      "ring2-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-screw1",
+      "ring2-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-screw5",
+      "ring2-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-gland",
+      "ring2-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring2-probe",
+      "ring2-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-0",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-0",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-0",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-0",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-1",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-1",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-1",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-1",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-2",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-2",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-2",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-2",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-3",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-3",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-3",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-3",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-4",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-4",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-4",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-4",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-5",
+      "ring2-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay2-5",
+      "ring1-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-5",
+      "ring2-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing2-5",
+      "ring1-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "umbilical2",
+      "ring2-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "umbilical2",
+      "ring1-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-lip-1",
+      "ring3",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-lip1",
+      "ring3",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-cover",
+      "ring3-lip1",
+      "vacuum seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-bobbin",
+      "ring3",
+      "coil seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-turn0",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-turn1",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-turn2",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-turn3",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-turn4",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-turn5",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-turn6",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-turn7",
+      "ring3-bobbin",
+      "winding seat",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-wrap",
+      "ring3-cover",
+      "cold insulation",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-band-1",
+      "ring3-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-band1",
+      "ring3-wrap",
+      "blanket restraint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-pad",
+      "ring3-lip1",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-break",
+      "ring3-pad",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-hatch",
+      "ring3-break",
+      "service joint",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-screw1",
+      "ring3-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-screw5",
+      "ring3-hatch",
+      "fastener head",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-gland",
+      "ring3-hatch",
+      "instrument seal",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "ring3-probe",
+      "ring3-gland",
+      "instrument lead",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-0",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-0",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-0",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-0",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-1",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-1",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-1",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-1",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-2",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-2",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-2",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-2",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-3",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-3",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-3",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-3",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-4",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-4",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-4",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-4",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-5",
+      "ring3-lip-1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "stay3-5",
+      "ring2-lip1",
+      "diaphragm load",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-5",
+      "ring3-lip-1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "lacing3-5",
+      "ring2-lip1",
+      "shear",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "umbilical3",
+      "ring3-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Return Nozzle graded field assembly",
+      "umbilical3",
+      "ring2-cover",
+      "coolant line",
+      0.0,
+      12
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-wick",
+      "condenser0",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-saddle",
+      "condenser0",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-fin0",
+      "condenser0-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-fin1",
+      "condenser0-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-fin2",
+      "condenser0-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-fin3",
+      "condenser0-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-fin4",
+      "condenser0-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-fin5",
+      "condenser0-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser0-fin6",
+      "condenser0-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-wick",
+      "condenser1",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-saddle",
+      "condenser1",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-fin0",
+      "condenser1-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-fin1",
+      "condenser1-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-fin2",
+      "condenser1-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-fin3",
+      "condenser1-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-fin4",
+      "condenser1-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-fin5",
+      "condenser1-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser1-fin6",
+      "condenser1-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-wick",
+      "condenser2",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-saddle",
+      "condenser2",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-fin0",
+      "condenser2-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-fin1",
+      "condenser2-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-fin2",
+      "condenser2-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-fin3",
+      "condenser2-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-fin4",
+      "condenser2-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-fin5",
+      "condenser2-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser2-fin6",
+      "condenser2-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-wick",
+      "condenser3",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-saddle",
+      "condenser3",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-fin0",
+      "condenser3-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-fin1",
+      "condenser3-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-fin2",
+      "condenser3-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-fin3",
+      "condenser3-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-fin4",
+      "condenser3-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-fin5",
+      "condenser3-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser3-fin6",
+      "condenser3-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-wick",
+      "condenser4",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-saddle",
+      "condenser4",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-fin0",
+      "condenser4-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-fin1",
+      "condenser4-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-fin2",
+      "condenser4-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-fin3",
+      "condenser4-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-fin4",
+      "condenser4-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-fin5",
+      "condenser4-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser4-fin6",
+      "condenser4-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-wick",
+      "condenser5",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-saddle",
+      "condenser5",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-fin0",
+      "condenser5-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-fin1",
+      "condenser5-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-fin2",
+      "condenser5-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-fin3",
+      "condenser5-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-fin4",
+      "condenser5-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-fin5",
+      "condenser5-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser5-fin6",
+      "condenser5-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-wick",
+      "condenser6",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-saddle",
+      "condenser6",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-fin0",
+      "condenser6-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-fin1",
+      "condenser6-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-fin2",
+      "condenser6-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-fin3",
+      "condenser6-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-fin4",
+      "condenser6-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-fin5",
+      "condenser6-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser6-fin6",
+      "condenser6-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-wick",
+      "condenser7",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-saddle",
+      "condenser7",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-fin0",
+      "condenser7-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-fin1",
+      "condenser7-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-fin2",
+      "condenser7-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-fin3",
+      "condenser7-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-fin4",
+      "condenser7-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-fin5",
+      "condenser7-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser7-fin6",
+      "condenser7-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-wick",
+      "condenser8",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-saddle",
+      "condenser8",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-fin0",
+      "condenser8-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-fin1",
+      "condenser8-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-fin2",
+      "condenser8-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-fin3",
+      "condenser8-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-fin4",
+      "condenser8-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-fin5",
+      "condenser8-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser8-fin6",
+      "condenser8-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-wick",
+      "condenser9",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-saddle",
+      "condenser9",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-fin0",
+      "condenser9-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-fin1",
+      "condenser9-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-fin2",
+      "condenser9-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-fin3",
+      "condenser9-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-fin4",
+      "condenser9-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-fin5",
+      "condenser9-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser9-fin6",
+      "condenser9-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-wick",
+      "condenser10",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-saddle",
+      "condenser10",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-fin0",
+      "condenser10-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-fin1",
+      "condenser10-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-fin2",
+      "condenser10-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-fin3",
+      "condenser10-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-fin4",
+      "condenser10-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-fin5",
+      "condenser10-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser10-fin6",
+      "condenser10-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-wick",
+      "condenser11",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-saddle",
+      "condenser11",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-fin0",
+      "condenser11-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-fin1",
+      "condenser11-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-fin2",
+      "condenser11-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-fin3",
+      "condenser11-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-fin4",
+      "condenser11-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-fin5",
+      "condenser11-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser11-fin6",
+      "condenser11-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-wick",
+      "condenser12",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-saddle",
+      "condenser12",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-fin0",
+      "condenser12-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-fin1",
+      "condenser12-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-fin2",
+      "condenser12-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-fin3",
+      "condenser12-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-fin4",
+      "condenser12-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-fin5",
+      "condenser12-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser12-fin6",
+      "condenser12-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-wick",
+      "condenser13",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-saddle",
+      "condenser13",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-fin0",
+      "condenser13-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-fin1",
+      "condenser13-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-fin2",
+      "condenser13-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-fin3",
+      "condenser13-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-fin4",
+      "condenser13-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-fin5",
+      "condenser13-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser13-fin6",
+      "condenser13-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-wick",
+      "condenser14",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-saddle",
+      "condenser14",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-fin0",
+      "condenser14-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-fin1",
+      "condenser14-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-fin2",
+      "condenser14-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-fin3",
+      "condenser14-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-fin4",
+      "condenser14-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-fin5",
+      "condenser14-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser14-fin6",
+      "condenser14-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-wick",
+      "condenser15",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-saddle",
+      "condenser15",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-fin0",
+      "condenser15-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-fin1",
+      "condenser15-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-fin2",
+      "condenser15-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-fin3",
+      "condenser15-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-fin4",
+      "condenser15-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-fin5",
+      "condenser15-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser15-fin6",
+      "condenser15-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-wick",
+      "condenser16",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-saddle",
+      "condenser16",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-fin0",
+      "condenser16-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-fin1",
+      "condenser16-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-fin2",
+      "condenser16-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-fin3",
+      "condenser16-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-fin4",
+      "condenser16-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-fin5",
+      "condenser16-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser16-fin6",
+      "condenser16-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-wick",
+      "condenser17",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-saddle",
+      "condenser17",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-fin0",
+      "condenser17-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-fin1",
+      "condenser17-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-fin2",
+      "condenser17-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-fin3",
+      "condenser17-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-fin4",
+      "condenser17-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-fin5",
+      "condenser17-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser17-fin6",
+      "condenser17-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-wick",
+      "condenser18",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-saddle",
+      "condenser18",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-fin0",
+      "condenser18-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-fin1",
+      "condenser18-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-fin2",
+      "condenser18-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-fin3",
+      "condenser18-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-fin4",
+      "condenser18-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-fin5",
+      "condenser18-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser18-fin6",
+      "condenser18-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-wick",
+      "condenser19",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-saddle",
+      "condenser19",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-fin0",
+      "condenser19-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-fin1",
+      "condenser19-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-fin2",
+      "condenser19-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-fin3",
+      "condenser19-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-fin4",
+      "condenser19-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-fin5",
+      "condenser19-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser19-fin6",
+      "condenser19-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-wick",
+      "condenser20",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-saddle",
+      "condenser20",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-fin0",
+      "condenser20-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-fin1",
+      "condenser20-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-fin2",
+      "condenser20-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-fin3",
+      "condenser20-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-fin4",
+      "condenser20-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-fin5",
+      "condenser20-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser20-fin6",
+      "condenser20-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-wick",
+      "condenser21",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-saddle",
+      "condenser21",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-fin0",
+      "condenser21-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-fin1",
+      "condenser21-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-fin2",
+      "condenser21-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-fin3",
+      "condenser21-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-fin4",
+      "condenser21-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-fin5",
+      "condenser21-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser21-fin6",
+      "condenser21-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-wick",
+      "condenser22",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-saddle",
+      "condenser22",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-fin0",
+      "condenser22-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-fin1",
+      "condenser22-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-fin2",
+      "condenser22-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-fin3",
+      "condenser22-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-fin4",
+      "condenser22-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-fin5",
+      "condenser22-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser22-fin6",
+      "condenser22-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23",
+      "header",
+      "fluid header",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-wick",
+      "condenser23",
+      "working fluid",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-saddle",
+      "condenser23",
+      "thermal saddle",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-fin0",
+      "condenser23-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-fin1",
+      "condenser23-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-fin2",
+      "condenser23-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-fin3",
+      "condenser23-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-fin4",
+      "condenser23-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-fin5",
+      "condenser23-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Refractory condenser wing",
+      "condenser23-fin6",
+      "condenser23-saddle",
+      "thermal",
+      0.0,
+      24
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv0-0",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv0-0-glass",
+      "pv0-0",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv0-1",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv0-1-glass",
+      "pv0-1",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv0-2",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv0-2-glass",
+      "pv0-2",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv0-3",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv0-3-glass",
+      "pv0-3",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv1-0",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv1-0-glass",
+      "pv1-0",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv1-1",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv1-1-glass",
+      "pv1-1",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv1-2",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv1-2-glass",
+      "pv1-2",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv1-3",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv1-3-glass",
+      "pv1-3",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv2-0",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv2-0-glass",
+      "pv2-0",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv2-1",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv2-1-glass",
+      "pv2-1",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv2-2",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv2-2-glass",
+      "pv2-2",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv2-3",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv2-3-glass",
+      "pv2-3",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv3-0",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv3-0-glass",
+      "pv3-0",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv3-1",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv3-1-glass",
+      "pv3-1",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv3-2",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv3-2-glass",
+      "pv3-2",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv3-3",
+      "back",
+      "junction conduction",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "pv3-3-glass",
+      "pv3-3",
+      "optical interface",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1",
+      "back",
+      "coolant manifold",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1-pipe0",
+      "cold-1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1-pipe1",
+      "cold-1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1-pipe2",
+      "cold-1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1-pipe3",
+      "cold-1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1-pipe4",
+      "cold-1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1-pipe5",
+      "cold-1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1-pipe6",
+      "cold-1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold-1-pipe7",
+      "cold-1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1",
+      "back",
+      "coolant manifold",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1-pipe0",
+      "cold1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1-pipe1",
+      "cold1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1-pipe2",
+      "cold1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1-pipe3",
+      "cold1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1-pipe4",
+      "cold1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1-pipe5",
+      "cold1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1-pipe6",
+      "cold1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "cold1-pipe7",
+      "cold1",
+      "cold spreader",
+      0.0,
+      12
+    ],
+    [
+      "Laser service receiver and cold rejection deck",
+      "loom",
+      "back",
+      "power",
+      0.0,
+      12
+    ]
+  ],
+  "installed_mates": 15896,
+  "failed_pairs": [],
+  "disconnected_components": []
+}

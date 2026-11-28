@@ -1,0 +1,475 @@
+{
+  "schema": "caplan.sim.v1",
+  "length_unit": "m",
+  "time_unit": "s",
+  "velocity_unit": "m/s",
+  "force_unit": "N",
+  "coordinate_frame": "J2000 ecliptic, heliocentric local states; displacement relative to unforced barycentre",
+  "planetary_screen_file": "planetary_screen.json",
+  "case_policy": "Mutually exclusive. All cases use ideal reversal; permission to thrust in a physical-admission mode is false.",
+  "active_flight_admitted": false,
+  "axis_convention": "outward jet points along polar axis; Sun acceleration has opposite sign",
+  "profiles": {
+    "mirror_fresh": {
+      "mission": {
+        "thrust_N": 1.5201729887139523e+17,
+        "acceleration_m_s2": 7.634924415714219e-14,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 46.636581747714395,
+        "turn_s": 735869296080835.9,
+        "arrival_s": 1471738592161671.8,
+        "peak_m_s": 56.18306455422009,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 46.636581747714395,
+        "variable_mass_turn_s": 735869296080835.9,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      },
+      "case_description": "Existing 34.25 degree optical case.",
+      "parameter_source": "mirror.fresh",
+      "gross_lift_kg_s": 0,
+      "return_H_kg_s": 0,
+      "escaping_material_kg_s": 0,
+      "primary_infinity_m_s": 0,
+      "return_station_m_s": 0,
+      "swarm_emitted_beam_W": 0,
+      "first_leg_sun_direction": [
+        -0.374128711,
+        -0.6339295144,
+        -0.6768759697
+      ],
+      "second_leg_sun_direction": [
+        0.374128711,
+        0.6339295144,
+        0.6768759697
+      ],
+      "axes_source": "existing live travel target",
+      "events": [
+        {
+          "t_s": 0,
+          "act": "start",
+          "signed_force_N": 1.5201729887139523e+17
+        },
+        {
+          "t_s": 735869296080835.9,
+          "act": "reverse",
+          "signed_force_N": -1.5201729887139523e+17
+        },
+        {
+          "t_s": 1471738592161671.8,
+          "act": "stop",
+          "signed_force_N": 0
+        }
+      ],
+      "displacement_axis": "positive along first-leg Sun direction",
+      "duty": 1.0
+    },
+    "mirror_aged": {
+      "mission": {
+        "thrust_N": 1.4812405102737475e+17,
+        "acceleration_m_s2": 7.439389741427673e-14,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 47.24549747804309,
+        "turn_s": 745477255606546.4,
+        "arrival_s": 1490954511213092.8,
+        "peak_m_s": 55.45895847826996,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 47.24549747804309,
+        "variable_mass_turn_s": 745477255606546.4,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      },
+      "case_description": "Existing 34.25 degree optical case.",
+      "parameter_source": "mirror.aged",
+      "gross_lift_kg_s": 0,
+      "return_H_kg_s": 0,
+      "escaping_material_kg_s": 0,
+      "primary_infinity_m_s": 0,
+      "return_station_m_s": 0,
+      "swarm_emitted_beam_W": 0,
+      "first_leg_sun_direction": [
+        -0.374128711,
+        -0.6339295144,
+        -0.6768759697
+      ],
+      "second_leg_sun_direction": [
+        0.374128711,
+        0.6339295144,
+        0.6768759697
+      ],
+      "axes_source": "existing live travel target",
+      "events": [
+        {
+          "t_s": 0,
+          "act": "start",
+          "signed_force_N": 1.4812405102737475e+17
+        },
+        {
+          "t_s": 745477255606546.4,
+          "act": "reverse",
+          "signed_force_N": -1.4812405102737475e+17
+        },
+        {
+          "t_s": 1490954511213092.8,
+          "act": "stop",
+          "signed_force_N": 0
+        }
+      ],
+      "displacement_axis": "positive along first-leg Sun direction",
+      "duty": 1.0
+    },
+    "electric_outflow": {
+      "mission": {
+        "thrust_N": 6.137123902684928e+18,
+        "acceleration_m_s2": 3.0823121759657427e-12,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 7.339910615007965,
+        "turn_s": 115814981612087.69,
+        "arrival_s": 231629963224175.38,
+        "peak_m_s": 356.9779279821865,
+        "mass_flow_export_kg_s": 10033496483072.727,
+        "mission_loss_kg": 2.3240584213840286e+27,
+        "solar_loss_fraction": 0.0011688024967247547,
+        "frozen_rate_variable_mass_Myr": 7.337768762548667,
+        "variable_mass_turn_s": 115814981612087.69,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      },
+      "case_description": "Report polar cold-gas case, includes 8 degree collimation.",
+      "parameter_source": "electric.live",
+      "gross_lift_kg_s": 10033496483072.727,
+      "return_H_kg_s": 0,
+      "escaping_material_kg_s": 10033496483072.727,
+      "primary_infinity_m_s": 617674.7002752088,
+      "return_station_m_s": 0,
+      "swarm_emitted_beam_W": 7.177500000000001e+24,
+      "first_leg_sun_direction": [
+        -0.12235349347232781,
+        0.0310378702469909,
+        -0.9920011457884753
+      ],
+      "second_leg_sun_direction": [
+        0.12235349347232781,
+        -0.0310378702469909,
+        0.9920011457884753
+      ],
+      "axes_source": "solar spin axis; antipodal braking",
+      "events": [
+        {
+          "t_s": 0,
+          "act": "start",
+          "signed_force_N": 6.137123902684928e+18
+        },
+        {
+          "t_s": 115814981612087.69,
+          "act": "reverse",
+          "signed_force_N": -6.137123902684928e+18
+        },
+        {
+          "t_s": 231629963224175.38,
+          "act": "stop",
+          "signed_force_N": 0
+        }
+      ],
+      "displacement_axis": "positive along first-leg Sun direction",
+      "duty": 1.0
+    },
+    "helium_report": {
+      "mission": {
+        "thrust_N": 2.3497187045147456e+20,
+        "acceleration_m_s2": 1.1801238964479278e-10,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 1.1862201030344586,
+        "turn_s": 18717129761760.113,
+        "arrival_s": 37434259523520.23,
+        "peak_m_s": 2208.853210476982,
+        "mass_flow_export_kg_s": 50167482415363.63,
+        "mission_loss_kg": 1.8779825563783595e+27,
+        "solar_loss_fraction": 0.0009444645110915061,
+        "frozen_rate_variable_mass_Myr": 1.1859403926610692,
+        "variable_mass_turn_s": 18717129761760.113,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      },
+      "case_description": "Massless station reference; beam for gross lift only. Jet energy comes from helium.",
+      "parameter_source": "helium_ideal.live",
+      "gross_lift_kg_s": 200669929661454.53,
+      "return_H_kg_s": 150502447246090.9,
+      "escaping_material_kg_s": 50167482415363.625,
+      "primary_infinity_m_s": 4683748.498798799,
+      "return_station_m_s": 1561249.4995995995,
+      "swarm_emitted_beam_W": 6.076190476190477e+25,
+      "first_leg_sun_direction": [
+        -0.12235349347232781,
+        0.0310378702469909,
+        -0.9920011457884753
+      ],
+      "second_leg_sun_direction": [
+        0.12235349347232781,
+        -0.0310378702469909,
+        0.9920011457884753
+      ],
+      "axes_source": "solar spin axis; antipodal braking",
+      "events": [
+        {
+          "t_s": 0,
+          "act": "start",
+          "signed_force_N": 2.3497187045147456e+20
+        },
+        {
+          "t_s": 18717129761760.113,
+          "act": "reverse",
+          "signed_force_N": -2.3497187045147456e+20
+        },
+        {
+          "t_s": 37434259523520.23,
+          "act": "stop",
+          "signed_force_N": 0
+        }
+      ],
+      "displacement_axis": "positive along first-leg Sun direction",
+      "duty": 1.0
+    },
+    "loaded_parallel_ceiling": {
+      "mission": {
+        "thrust_N": 1.2076282748999069e+20,
+        "acceleration_m_s2": 6.065198283085055e-11,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 1.65465166398687,
+        "turn_s": 26108417675716.023,
+        "arrival_s": 52216835351432.05,
+        "peak_m_s": 1583.5273006082034,
+        "mass_flow_export_kg_s": 49789052127941.984,
+        "mission_loss_kg": 2.599826737268614e+27,
+        "solar_loss_fraction": 0.0013074903597998732,
+        "frozen_rate_variable_mass_Myr": 1.6541115284825143,
+        "variable_mass_turn_s": 26108417675716.023,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+        "additional_natural_loss_fraction_at_current_rate": 1.4651377813880358e-07
+      },
+      "case_description": "Loaded conditional projection. Radiator transport, fusion, control and climate admission open.",
+      "parameter_source": "loaded_parallel_ceiling",
+      "gross_lift_kg_s": 199156208511767.94,
+      "return_H_kg_s": 149367156383825.97,
+      "escaping_material_kg_s": 49756644419831.99,
+      "primary_infinity_m_s": 2451585.2194742016,
+      "return_station_m_s": 2783236.080894429,
+      "swarm_emitted_beam_W": 6.089135629743742e+25,
+      "first_leg_sun_direction": [
+        -0.12235349347232781,
+        0.0310378702469909,
+        -0.9920011457884753
+      ],
+      "second_leg_sun_direction": [
+        0.12235349347232781,
+        -0.0310378702469909,
+        0.9920011457884753
+      ],
+      "axes_source": "solar spin axis; antipodal braking",
+      "events": [
+        {
+          "t_s": 0,
+          "act": "start",
+          "signed_force_N": 1.2076282748999069e+20
+        },
+        {
+          "t_s": 26108417675716.023,
+          "act": "reverse",
+          "signed_force_N": -1.2076282748999069e+20
+        },
+        {
+          "t_s": 52216835351432.05,
+          "act": "stop",
+          "signed_force_N": 0
+        }
+      ],
+      "displacement_axis": "positive along first-leg Sun direction",
+      "duty": 1.0
+    },
+    "packed_polar_case": {
+      "mission": {
+        "thrust_N": 2.05613477152524e+18,
+        "acceleration_m_s2": 1.0326741552221443e-12,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 12.680822631307981,
+        "turn_s": 200088164134882.38,
+        "arrival_s": 400176328269764.75,
+        "peak_m_s": 206.6258758679394,
+        "mass_flow_export_kg_s": 849335470772.9232,
+        "mission_loss_kg": 3.3988395016318054e+26,
+        "solar_loss_fraction": 0.0001709325402030221,
+        "frozen_rate_variable_mass_Myr": 12.680281466154057,
+        "variable_mass_turn_s": 200088164134882.4,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+        "additional_natural_loss_fraction_at_current_rate": 1.1228437223725656e-06
+      },
+      "case_description": "Loaded conditional projection. Radiator transport, fusion, control and climate admission open.",
+      "parameter_source": "packed_polar_case",
+      "gross_lift_kg_s": 3397341883091.693,
+      "return_H_kg_s": 2548006412318.7695,
+      "escaping_material_kg_s": 848782638074.8123,
+      "primary_infinity_m_s": 2451585.2141462113,
+      "return_station_m_s": 2783236.0824577794,
+      "swarm_emitted_beam_W": 1.038726116616744e+24,
+      "first_leg_sun_direction": [
+        -0.12235349347232781,
+        0.0310378702469909,
+        -0.9920011457884753
+      ],
+      "second_leg_sun_direction": [
+        0.12235349347232781,
+        -0.0310378702469909,
+        0.9920011457884753
+      ],
+      "axes_source": "solar spin axis; antipodal braking",
+      "events": [
+        {
+          "t_s": 0,
+          "act": "start",
+          "signed_force_N": 2.05613477152524e+18
+        },
+        {
+          "t_s": 200088164134882.38,
+          "act": "reverse",
+          "signed_force_N": -2.05613477152524e+18
+        },
+        {
+          "t_s": 400176328269764.75,
+          "act": "stop",
+          "signed_force_N": 0
+        }
+      ],
+      "displacement_axis": "positive along first-leg Sun direction",
+      "duty": 1.0
+    }
+  },
+  "hardware": {
+    "trains": 12,
+    "standoff_m": 59839148280.0,
+    "dry_kg": 28555372.794475034,
+    "carried_allowance_fraction": 0.2,
+    "loaded_kg": 34266447.35337004,
+    "nuclear_W": 12000000000000.0,
+    "external_N": 497536.32448629045,
+    "component_budget": {
+      "structure": {
+        "cad_kg": 666382.6614612619,
+        "stock_kg": 666382.6614612495
+      },
+      "reactor": {
+        "cad_kg": 4616551.553321942,
+        "stock_kg": 4616551.553321837
+      },
+      "primary nozzle": {
+        "cad_kg": 209410.7492720809,
+        "stock_kg": 209410.74927207755
+      },
+      "separator": {
+        "cad_kg": 235178.19961387667,
+        "stock_kg": 235178.19961387076
+      },
+      "collector": {
+        "cad_kg": 441346.0176294705,
+        "stock_kg": 441346.0176295141
+      },
+      "return nozzle": {
+        "cad_kg": 117254.71710937981,
+        "stock_kg": 117254.71710937523
+      },
+      "station": {
+        "cad_kg": 776605.3576953433,
+        "stock_kg": 776605.3576939248
+      },
+      "hot radiator": {
+        "cad_kg": 20611646.464331143,
+        "stock_kg": 20611646.464331012
+      },
+      "receiver": {
+        "cad_kg": 880997.074040537,
+        "stock_kg": 880997.0740405358
+      }
+    },
+    "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52"
+  },
+  "station": {
+    "gross_kg_s": 0.06837606837606838,
+    "helium_kg_s": 0.017094017094017096,
+    "ash_kg_s": 0.017082890593456558,
+    "hydrogen_kg_s": 0.05128205128205129,
+    "mass_defect_kg_s": 1.1126500560537655e-05,
+    "inlet_m_s": 66600.5956200402,
+    "inlet_N": 4553.886880002749,
+    "primary_local_m_s": 2452489.694485436,
+    "primary_infinity_m_s": 2451585.2141462113,
+    "return_local_m_s": 2783236.0824577794,
+    "primary_cosine": 0.99,
+    "return_cosine": 0.9999904807207345,
+    "external_axial_N": 41461.36037385754,
+    "main_recoil_N": -41476.65700114966,
+    "return_recoil_N": 142728.6968233974,
+    "weight_N": 105834.8409770158,
+    "sunlight_N": 28.914271816503597,
+    "station_acceleration_m_s2": -1.0326741552221443e-12,
+    "station_residual_N": 1.2697501244241145e-11,
+    "main_W": 51374279725.771095,
+    "return_W": 198625720274.2289,
+    "inlet_thermal_W": 151645789.2972348,
+    "solar_impact_W": 208294602223.5398,
+    "nuclear_W": 1000000000000.0,
+    "hardware_residual_W": 750000000000.0,
+    "loaded_mass_kg": 2855537.2794475034,
+    "light_delay_s": 199.60191353446257,
+    "return_flight_upper_s": 21249.885574842243,
+    "disk_half_angle_deg": 0.666145374516234
+  },
+  "standoff_m": 59839148280.0,
+  "control": {
+    "reference_axis": "solar north J2000 ecliptic",
+    "outward_axis_ecliptic": [
+      0.12235349347232781,
+      -0.0310378702469909,
+      0.9920011457884753
+    ],
+    "first_leg_Sun_unit_vector": [
+      -0.12235349347232781,
+      0.0310378702469909,
+      -0.9920011457884753
+    ],
+    "second_leg_Sun_unit_vector": [
+      0.12235349347232781,
+      -0.0310378702469909,
+      0.9920011457884753
+    ],
+    "free_fall_s": 1411325.430976715,
+    "both_off_initial_gravity_m_s2": 0.03706302198845501,
+    "return_only_loss_initial_inward_m_s2": 0.049983132018858775,
+    "return_trip_slip_m_at_1s": 0.024991566009429388,
+    "maximum_matched_trip_s_for_10m": 20.00337445005465,
+    "local_normal_control": "Neighbouring trains reverse x offsets; opposing pitch moments cancel over each pair. Shut both jets locally; reserve orbital recovery before shutdown.",
+    "direct_return_hit_clearance_deg": 0.31614537451623403,
+    "in_flight_return_kg_per_train": 1088.6538205055072,
+    "circular_recovery_delta_v_m_s": 47093.732793993506,
+    "predicted_vacuum_impact_after_full_shutdown": "radial free fall; reserve must supply orbital insertion or replacement support",
+    "return_flight_ballistic_s": 21228.74949985739
+  },
+  "solar_constants": {
+    "L_sun_W": 3.828e+26,
+    "R_sun_m": 695700000.0,
+    "GM_sun_m3_s2": 1.3271244e+20,
+    "M_sun_kg": 1.988409870698051e+30,
+    "planet_mass_kg": 2.668109831957988e+27,
+    "AU_m": 149597870700.0,
+    "c_m_s": 299792458.0,
+    "year_s": 31557600.0
+  },
+  "provenance": "analysis/ladder.py, caplan_design.json, swarm_requirements.json; mirror from exhibit mission_trace.json",
+  "hardware_model": "caplan_overall.glb",
+  "module_model": "caplan_modules.glb",
+  "swarm_source": "swarm_requirements.json"
+}

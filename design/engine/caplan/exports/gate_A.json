@@ -1,0 +1,318 @@
+{
+  "physical_admission": {
+    "net_active_flight_thrust_admitted_N": 0,
+    "flight_qualified": false,
+    "hot_emitting_area": {
+      "passed": true,
+      "conditional_margin_W": 81549206202.20825
+    },
+    "solid_fin_transport": {
+      "passed": false,
+      "maximum_W_for_150K_drop": 1261041.045266562,
+      "required_W": 750000000000.0
+    },
+    "full_bore_burning_inventory_hover": {
+      "passed": false,
+      "margin_kg": -6009568.382952508
+    },
+    "open_measurements": [
+      "incremental Sun-coupled escape",
+      "dense-plume capture",
+      "net triple-alpha plant",
+      "correlated paired shutdown and polar handover",
+      "stellar spectra, Earth forcing, Neptune and cloud response"
+    ]
+  },
+  "run": "A",
+  "exchange_passed": true,
+  "passed_checks": 17,
+  "failed_checks": 0,
+  "checks": {
+    "Matched reopened STEP, mass, fits, bore and module files": {
+      "passed": true,
+      "observed": {
+        "sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52"
+      }
+    },
+    "Valid named STEP products and distinct stock dimensions": {
+      "passed": true,
+      "observed": {
+        "masters": 208,
+        "occurrences": 13596,
+        "assemblies": 10,
+        "evidence": "native.reopen checks one valid solid per master, same volumes, all XCAF placements and names before publication"
+      }
+    },
+    "Anti-Lego shape diversity and material transitions": {
+      "passed": true,
+      "observed": {
+        "distinct_topology_volume_signatures": 193,
+        "nonbox_fraction": 1.0,
+        "material_count": 14
+      }
+    },
+    "Every installed solid connected through reopened mates": {
+      "passed": true,
+      "observed": {
+        "installed_mates": 15896,
+        "declared": 1125,
+        "isolated": [],
+        "max_gap_mm": 0.0,
+        "tolerance_mm": 0.5
+      }
+    },
+    "Interface coverage across mechanical, cryogenic, power and heat paths": {
+      "passed": true,
+      "observed": {
+        "roles": {
+          "continuous splice": 44,
+          "thrust seat": 7,
+          "collector neck": 1,
+          "frame": 22,
+          "flow seal": 1,
+          "gas path": 6,
+          "wing root": 12,
+          "thermal": 181,
+          "cold deck seat": 2,
+          "power": 3,
+          "truss shear": 80,
+          "converter seat": 1,
+          "vessel seal": 2,
+          "head retaining collar": 2,
+          "retaining head": 24,
+          "clamp preload": 24,
+          "thread envelope": 24,
+          "magnet support": 6,
+          "thermal break": 6,
+          "conductor seat": 30,
+          "cold enclosure": 6,
+          "vacuum seal": 42,
+          "coil seat": 12,
+          "winding seat": 96,
+          "cold insulation": 12,
+          "blanket restraint": 24,
+          "service joint": 36,
+          "fastener head": 24,
+          "instrument seal": 12,
+          "instrument lead": 12,
+          "diaphragm load": 108,
+          "shear": 108,
+          "coolant line": 18,
+          "resonant drive": 5,
+          "mount": 2,
+          "ion collection": 8,
+          "fluid header": 24,
+          "working fluid": 24,
+          "thermal saddle": 24,
+          "junction conduction": 16,
+          "optical interface": 16,
+          "coolant manifold": 2,
+          "cold spreader": 16
+        }
+      }
+    },
+    "Interior 75 percent of the three graded bores clears the structure": {
+      "passed": true,
+      "observed": {
+        "bores": [
+          {
+            "bore": "intake",
+            "candidate_solid_checks": 124,
+            "minimum_tested_gap_mm": 426.2174182176542,
+            "obstructions": []
+          },
+          {
+            "bore": "outward",
+            "candidate_solid_checks": 114,
+            "minimum_tested_gap_mm": 387.4312388716885,
+            "obstructions": []
+          },
+          {
+            "bore": "sunward",
+            "candidate_solid_checks": 117,
+            "minimum_tested_gap_mm": 208.86161381995092,
+            "obstructions": []
+          }
+        ]
+      }
+    },
+    "Independent net stock and CAD density mass closure": {
+      "passed": true,
+      "observed": {
+        "cad_kg": 28555372.794475034,
+        "stock_kg": 28555372.7944734,
+        "difference_pct": 5.728750807065808e-12,
+        "subsystem_difference_pct": {
+          "structure": 1.865174681370263e-12,
+          "reactor": 2.2648549702353193e-12,
+          "primary nozzle": 1.5987211554602254e-12,
+          "separator": 2.5091040356528538e-12,
+          "collector": -9.880984919163893e-12,
+          "return nozzle": 3.907985046680551e-12,
+          "station": 1.8265389201133075e-10,
+          "hot radiator": 6.217248937900877e-13,
+          "receiver": 1.3322676295501878e-13
+        }
+      }
+    },
+    "Matched standalone STEP products within byte limits": {
+      "passed": true,
+      "observed": {
+        "station_bytes": 4261861,
+        "modules": {
+          "collector.step": {
+            "sha256": "ba0bfa1d4be2e43630232ee0fb19fa2d664f3e80c1d24a4f37f93559229e3ec3",
+            "bytes": 987130,
+            "product": "Collector graded field assembly",
+            "masters": 55,
+            "installed_parts": 131
+          },
+          "reactor.step": {
+            "sha256": "4b260f3e009b09919c3eb090d1899a8c8f5ac21c9d4f9c5a8912daf2c8f28117",
+            "bytes": 351877,
+            "product": "Helium reaction and gamma converter cartridge",
+            "masters": 13,
+            "installed_parts": 117
+          },
+          "main_nozzle.step": {
+            "sha256": "3d15d63282cb6d90f748a5194aac7130aea156a0c6c5215dd20a256bd14ae5e6",
+            "bytes": 985900,
+            "product": "Primary Nozzle graded field assembly",
+            "masters": 55,
+            "installed_parts": 131
+          },
+          "return_nozzle.step": {
+            "sha256": "49ac7cdc2bea7028007d872da7af04a67ea4db5e7f59e7dc37fbf915da6e0697",
+            "bytes": 985497,
+            "product": "Return Nozzle graded field assembly",
+            "masters": 55,
+            "installed_parts": 131
+          },
+          "radiator.step": {
+            "sha256": "04d406bf55d67e04546d771fcd838763dbdc11ac3fb1c10faf2ab8d353009c81",
+            "bytes": 231253,
+            "product": "Refractory condenser wing",
+            "masters": 5,
+            "installed_parts": 241
+          },
+          "receiver.step": {
+            "sha256": "ed413c6e5dd4c66999276b106f3369d46623aeb92b2133c804e8fc65a3596131",
+            "bytes": 204586,
+            "product": "Laser service receiver and cold rejection deck",
+            "masters": 6,
+            "installed_parts": 52
+          },
+          "separator.step": {
+            "sha256": "b48bb45b292da3407f6d001a4372d4665d5d6fc55b40330e4ccd5430c92a9194",
+            "bytes": 45835,
+            "product": "Resonant ion separator and split manifold",
+            "masters": 4,
+            "installed_parts": 16
+          }
+        }
+      }
+    },
+    "GLB compression, provenance, metadata and size / caplan_overall": {
+      "passed": true,
+      "observed": {
+        "bytes": 1041240,
+        "scenes": [
+          "Connected twelve-train Caplan station",
+          "Active polar field at true scale"
+        ],
+        "meshes": 220,
+        "decoded_views": 1320,
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "722419716623ba29472acc25a893957989a793a07dbc8b34c7723954c80d5190"
+      }
+    },
+    "GLB compression, provenance, metadata and size / caplan_modules": {
+      "passed": true,
+      "observed": {
+        "bytes": 856800,
+        "scenes": [
+          "Helium reaction and gamma converter cartridge",
+          "Primary Nozzle graded field assembly",
+          "Return Nozzle graded field assembly",
+          "Collector graded field assembly",
+          "Resonant ion separator and split manifold",
+          "Laser service receiver and cold rejection deck",
+          "Refractory condenser wing",
+          "Four-chord continuous transfer truss"
+        ],
+        "meshes": 196,
+        "decoded_views": 588,
+        "errors": 0,
+        "warnings": 0,
+        "sha256": "ffa0c5beb449cb8db2f96aa6445ad617071ab5785616946e417752c25e115e92"
+      }
+    },
+    "GPU instance inventory, right-handed placement and native metre span": {
+      "passed": true,
+      "observed": {
+        "installed_count": 13596,
+        "span_m": 6000,
+        "quaternion_error": 4.121299124193456e-08,
+        "weighted_polar_field_banks": 4140510420018
+      }
+    },
+    "Exploded transforms cover the published subtree / reactor": {
+      "passed": true,
+      "observed": {
+        "parts": 117
+      }
+    },
+    "Exploded transforms cover the published subtree / primary": {
+      "passed": true,
+      "observed": {
+        "parts": 131
+      }
+    },
+    "Exploded transforms cover the published subtree / return": {
+      "passed": true,
+      "observed": {
+        "parts": 131
+      }
+    },
+    "Engineering and simulator exports replay from source": {
+      "passed": true,
+      "observed": {
+        "profiles": [
+          "mirror_fresh",
+          "mirror_aged",
+          "electric_outflow",
+          "helium_report",
+          "loaded_parallel_ceiling",
+          "packed_polar_case"
+        ],
+        "source_files": 15
+      }
+    },
+    "Orbit-screen evidence covers both legs and both secular models": {
+      "passed": true,
+      "observed": {
+        "helium_Neptune_peak_delta_e": [
+          0.08296459657728633,
+          0.08573229390906767
+        ],
+        "outflow_Neptune_peak_delta_e": [
+          0.003056667741517234,
+          0.0022021972633911127
+        ]
+      }
+    },
+    "Numerical regression suite": {
+      "passed": true,
+      "observed": {
+        "pytest": "15 passed in 0.89s"
+      }
+    }
+  },
+  "human_visual_rubric": {
+    "score": null,
+    "threshold": "9/10 including full function and geometry marks",
+    "review": "Run B renders and Jason sign-off"
+  },
+  "coverage": "Registered B-rep mates and central bores. Contact distance alone admits intersecting joints. Contact area, preload, all-part collisions, deformed shapes and creep require further qualification."
+}
