@@ -36,7 +36,9 @@ const start=[...fall.state.slice(0,6)];
 fall.advance(20*DAY);
 results.fall={start,end:[...fall.state.slice(0,6)],sample:fall.inspect(0),force:fall.force,
   loss:fall.firstLoss,operating:fall.operating,localAcceleration:fall.acceleration,pull:fall.debrisPull,distance:fall.distance,velocity:fall.velocity};
-fall.advance(60*DAY);
+fall.advance(21.3423*DAY);
+results.oddity={at:fall.time,acceleration:fall.acceleration,force:fall.force,debrisPull:fall.debrisPull};
+fall.advance((80-41.3423)*DAY);
 results.impact={n:fall.n,impacted:fall.impacted,velocity:fall.velocity,acceleration:fall.acceleration,finite:fall.state.every(Number.isFinite)};
 const mixed=new Experiment(p,{age:'aged',dry:1360});
 results.mixed={n:mixed.n,operating:mixed.operating,force:mixed.force};

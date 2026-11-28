@@ -1,4 +1,5 @@
 """Extract the browser's compact, auditable SI input ledger. Run with the design venv."""
+import ast
 from functools import lru_cache
 import json
 import math
@@ -95,7 +96,26 @@ def generate():
     sources["collector_pressure_coefficient"] = dict(file=C,key="propellant.orbit_bias_beta",
         inputs=["grown_kg","GM_sun_m3_s2","c_m_s","L_sun_W","pv_projected_m2"],
         formula="beta * grown mass * GM * 4πc / (luminosity * projected area)")
-    return dict(schema=1, values=values, provenance=sources)
+
+    # Read the constants without importing the producers and their output pipelines.
+    def assigned(file, name):
+        tree = ast.parse((ROOT / file).read_text())
+        return next(n.value for n in tree.body if isinstance(n, ast.Assign)
+                    and any(isinstance(t, ast.Name) and t.id == name for t in n.targets))
+
+    file = "design/sim/nbody.py"
+    elements = ast.literal_eval(assigned(file, "ELEMENTS"))
+    masses = [ast.literal_eval(v.left) + ast.literal_eval(v.right) if isinstance(v, ast.BinOp)
+              and isinstance(v.op, ast.Add) else ast.literal_eval(v) for v in assigned(file, "GM_PLANETS").elts]
+    values["planets"] = [dict(name=name, elements=list(row), gm_km3_s2=gm)
+                         for (name, row), gm in zip(elements.items(), masses, strict=True)]
+    sources["planets"] = dict(file=file, key="ELEMENTS, GM_PLANETS",
+                              elements="https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+                              masses="https://ssd.jpl.nasa.gov/astro_par.html")
+    file = "design/engine/cap_v5/calcs/planet_screen.py"
+    values["mission_axis"] = ast.literal_eval(assigned(file, "MISSION").args[0])
+    sources["mission_axis"] = dict(file=file, key="MISSION", frame="J2000 ecliptic Cartesian")
+    return dict(schema=2, values=values, provenance=sources)
 
 
 if __name__ == "__main__":

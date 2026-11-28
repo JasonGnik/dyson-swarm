@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b151d"><link rel="icon" href="data:,">
-<title>Swarm dynamics · Solar Observatory</title>
+<title>Moving the Solar System · Solar Observatory</title>
 <link rel="stylesheet" href="observatory.css">
 <script type="importmap">{"imports":{"three":"../collector/vendor/three/runtime/three.module.js","three/addons/":"../collector/vendor/three/examples/jsm/"}}</script>
 </head><body>
@@ -11,43 +11,44 @@
 <span class="owner">JASON KING <b>/</b> SPACECRAFT EXHIBIT</span></header>
 <main>
 <div class="intro"><div><div class="eyebrow"><i class="signal"></i> Orbital physics laboratory</div>
-<h1>Swarm dynamics</h1><p>Orbiting collectors and hovering mirrors around a single star.</p></div>
+<h1>Moving the Solar System</h1><p>The Dyson swarm collects power around the whole Sun, while the polar mirror engine pushes the Sun and gravity carries the planets along.</p></div>
 <a class="notes-link" href="#model">Model notes <span>↓</span></a></div>
 <div class="layout"><section class="instrument" aria-label="Live simulation">
 <div class="viewbar"><div class="tabs" aria-label="Observation view">
-<button data-view="system" aria-pressed="true">System view</button><button data-view="engine">Mirror cap</button><button data-view="drift">Stellar drift</button>
+<button data-view="solar" aria-pressed="true">Solar System</button><button data-view="system">Dyson swarm</button><button data-view="engine">Mirror thruster</button>
 </div><span class="live-tag" id="running">● LIVE</span></div>
-<div class="sky" id="sky"><canvas id="scene" tabindex="0" aria-label="Drag to orbit, scroll to zoom, or click a collector or mirror to inspect it"></canvas>
-<div class="plate"><span class="eyebrow" id="plateTag">Heliocentric frame</span><h2 id="plateTitle">Solar assembly</h2></div>
-<details class="scale-key"><summary>Display scale · Sun ×18</summary><p id="glyphScale"></p></details>
-<div id="anchors" aria-hidden="true"><span id="selection" hidden></span><span class="anchor gold" id="mirrorLabel">Mirror statites</span><span class="anchor cyan" id="collectorLabel">Collector lanes</span><span class="earth-label" id="earthLabel">Earth · 1 AU</span></div>
-<div class="camera"><button id="zoomIn" aria-label="Zoom in">+</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="reframe" title="Reframe" aria-label="Reframe view">⤾</button></div>
-<div class="skyfoot"><span class="scale"><i id="scaleRule"></i><b id="scaleText">0.2 AU</b></span><span id="dragHint">Drag to orbit · Scroll to zoom</span></div>
-<div id="event" hidden></div><div id="loading" role="status">Opening the solar assembly…</div>
-</div>
-<div id="drift" hidden><div class="eyebrow">Secular projection</div><h2>Displacement from an unforced Sun</h2>
-<div class="traj-head"><select id="mission" aria-label="Trajectory case"><option value="push">75° cap · continuous push</option><option value="brake">34.25° cap · push and brake</option></select><span id="endpoint"></span></div>
-<svg id="chart" role="img" aria-label="Stellar displacement in light-years versus elapsed time in millions of years"></svg>
-<div class="scrub"><label for="cursor">Mission time</label><output id="missionTime"></output><input id="cursor" type="range" min="0" max="10000" value="0"></div><p id="driftNote"></p></div>
-<div class="legend"><span><i class="swatch gold"></i>Mirror engine</span><span><i class="swatch cyan"></i>Dyson collectors</span><span class="mode" id="mode">Resolved particles</span></div>
+<div id="flight" class="flight"><canvas id="flightCanvas" role="img" aria-label="Eight planetary orbits and the moving Sun, with an engine push arrow and a bearing to Alpha Centauri"></canvas>
+<div class="plate"><span class="eyebrow" id="solver">Nine-body integration</span><h2 id="flightTitle">Following the Sun</h2></div>
+<div class="flight-foot"><span><i></i> Sun’s path</span><span>Compressed orbital radii · sizes enlarged · target at edge</span></div></div>
+<div class="sky" id="sky" hidden><canvas id="scene" tabindex="0" aria-label="Drag to orbit, scroll to zoom, or click a collector or mirror to inspect it"></canvas>
+<div class="plate"><span class="eyebrow" id="plateTag">Heliocentric frame</span><h2 id="plateTitle">Whole-Sun swarm</h2></div>
+<div class="camera"><button id="zoomIn" aria-label="Zoom in">+</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="reframe" aria-label="Reframe view">⤾</button></div>
+<div id="anchors"><span id="selection" hidden></span><div class="pop-label cyan" id="collectorLabel"><b>DYSON SWARM</b> - collects power (orbits the whole Sun)</div><div class="pop-label gold" id="mirrorLabel"><b>STELLAR ENGINE</b> - mirror thruster (hovers over the north pole, pushes the Sun)</div></div>
+<div class="skyfoot"><span class="scale"><i id="scaleRule"></i><b>0.2 AU</b></span><span>Drag to orbit · Scroll to zoom</span></div></div>
+<div id="loading" role="status">Opening the observatory…</div>
+<div class="legend"><span id="legend1">☉ Sun &amp; eight planets</span><span id="legend2">↗ Engine push</span><span class="mode" id="mode">Mutual gravity</span></div>
 <div class="transport"><button id="play" aria-label="Pause simulation">Ⅱ</button><div class="time"><span class="eyebrow">Elapsed time</span><output id="elapsed">0.00 d</output></div>
-<div class="warp"><label for="speed">Time rate</label><select id="speed"><option value="1">Real time · 1×</option><option value="86400">1 day / s</option><option value="432000" selected>5 days / s</option><option value="31557600">1 year / s</option><option value="31557600000">1 kyr / s</option><option value="31557600000000">1 Myr / s</option></select></div>
+<div class="warp"><label for="speed">Time rate</label><select id="speed"><option value="1">Real time · 1×</option><option value="86400">1 day / s</option><option value="432000">5 days / s</option><option value="31557600" selected>1 year / s</option><option value="31557600000">1 kyr / s</option><option value="31557600000000">1 Myr / s</option><option value="157788000000000">5 Myr / s</option></select></div>
 <button class="restart" id="restart" title="Restart experiment" aria-label="Restart experiment">↺</button></div>
 </section>
-<aside class="panel"><div class="eyebrow">Experiment controls</div><h2>Mirror configuration</h2>
-<label for="design">Tile design</label><select id="design"><option value="compliant">Compliant · 1,330 kg aged ceiling</option><option value="cad">As drawn · CAD 2,077 kg</option><option value="custom">Custom areal density</option></select>
-<div class="density-line"><label for="density">Dry areal density</label><output id="densityValue"></output></div><input type="range" id="density" min="1.28" max="2.30" step="0.00001"><div class="limits"><span>1.28 g/m²</span><span>2.30 g/m²</span></div>
+<aside class="panel"><div class="eyebrow">Flight controls</div><h2 id="panelTitle">Mission profile</h2>
+<div id="missionControls"><label for="mission">Engine operation</label><select id="mission"><option value="brake">34.25° travel cap · ideal braking</option><option value="push">75° full cap · continuous push</option></select>
+<div class="destination"><span class="eyebrow">Alpha Centauri · 4.37 ly at launch</span><strong id="remaining">4.370 ly</strong><span>remaining to the fixed benchmark</span></div>
+<p id="benchmark"></p>
+<div class="scrub"><label for="cursor">Mission time</label><output id="missionTime"></output><input id="cursor" type="range" min="0" max="10000" value="0" aria-label="Seek in hybrid mission time"></div>
+<details id="chartDetails"><summary>Displacement over the mission</summary><svg id="chart" viewBox="0 0 260 88" role="img" aria-label="Barycentre distance traveled versus mission time"><path d="M12 7V70H248" fill="none" stroke="#45606a"/><path id="reversal" d="M130 7V70" stroke="#82979e" stroke-dasharray="3 4"/><path id="profileCurve" fill="none" stroke="#eec27e" stroke-width="2"/><circle id="profilePoint" r="3" fill="#8bd6cd"/><text x="12" y="84">Launch</text><text id="profileEnd" x="248" y="84" text-anchor="end"></text></svg></details>
+<div class="check"><label for="follow">Follow the moving system</label><input id="follow" type="checkbox" role="switch" checked></div></div>
 <label class="group-label">Optical condition</label><div class="seg" role="group" aria-label="Optical condition"><button data-age="fresh" aria-pressed="true">Fresh</button><button data-age="aged">Aged</button></div>
-<div class="check"><label for="map">Mirror force map <em>β</em></label><input id="map" type="checkbox" role="switch"></div>
+<div id="localControls" hidden><div class="check"><label for="map">Mirror force map <em>β</em></label><input id="map" type="checkbox" role="switch"></div>
 <div id="mapKey" hidden><i></i><span>β ≤ 0.65</span><span>1 · hover</span><span>≥ 1.35</span></div>
 <div class="element"><div class="eyebrow" id="inspectorTitle">Element inspector</div><div class="inspect-head"><h3 id="partName">Mirror tile</h3><span id="badge"></span></div>
 <div class="part-nav"><select id="partType" aria-label="Inspect population"><option value="tile">Mirror tile</option><option value="collector">Collector</option></select>
 <button id="prev" aria-label="Previous element">‹</button><button id="next" aria-label="Next element">›</button></div>
-<dl id="info"></dl><div id="station" hidden></div><a id="cad" class="cad-link" href="../engine/">Inspect mirror CAD ↗</a></div>
+<dl id="info"></dl><div id="station" hidden></div><a id="cad" class="cad-link" href="../engine/">Inspect mirror CAD ↗</a></div></div>
 </aside></div>
-<section class="telemetry" aria-label="Stellar telemetry"><div><span>Sustained engine thrust</span><strong id="thrust">—</strong></div><div><span>Sun acceleration</span><strong id="accel">—</strong></div><div><span>Relative velocity</span><strong id="velocity">—</strong></div><div><span>Solar displacement</span><strong id="distance">—</strong></div></section>
+<section class="telemetry" aria-label="Stellar telemetry"><div><span>Engine thrust · axial</span><strong id="thrust">—</strong></div><div><span>Sun acceleration · engine only</span><strong id="accel">—</strong><small id="comAccel"></small></div><div><span id="speedLabel">Barycentre speed</span><strong id="velocity">—</strong></div><div><span id="distanceLabel">Barycentre distance traveled</span><strong id="distance">—</strong><small id="distanceUnits"></small></div></section>
 <section class="model" id="model"><div><div class="eyebrow">Model notes</div><h2>Reading the experiment</h2></div>
-<div><h3>Two populations</h3><p id="population"></p><p id="scaleNote"></p></div>
-<div><h3>What holds a mirror up?</h3><p id="supportNote"></p><p id="selectionNote"></p></div>
-<div><h3>What moves the Sun?</h3><p>Supported tiles pull the Sun north by gravity. Each ring contributes its occupied area to the thrust sum. Falling tiles still pull on the Sun until impact. The local acceleration includes that pull. Only supported tiles count toward sustained engine thrust and the long-term projection.</p><p id="debris"></p><a href="../../design/sim/live/README.md">Physics and assumptions ↗</a> · <a href="data/parameters.json">Source ledger ↗</a></div></section>
+<div><h3>Why the planets follow</h3><p>The worker starts eight planets on J2000 orbits. The Sun and planets pull on one another, and only the Sun receives engine thrust. At kyr/s and above, each planet follows its current Kepler ellipse while the system’s centre of mass accelerates. Seeking replays from launch using this approximation.</p><p>Orbital radii are logarithmically compressed. Sun and planet sizes, thrust arrow length and the destination bearing are illustrative. Alpha Centauri is a fixed distance benchmark.</p></div>
+<div><h3>Swarm and light paths</h3><p>3,072 cyan collectors circle outside the gold mirror cap. The 0.82–0.94 AU service belt uses inclinations up to 12°. Wider planes at 1.08–1.30 AU illustrate whole-Sun coverage and leave the 5° polar corridor clear. Exterior lanes leave the direct and returned Sun–cap rays clear. Escaping light and collector heat loads still need a joint review.</p><p>The local views share a separate clock and show the 75° north cap. The Sun is enlarged 18×, mirror widths 1.75 million times and collector spans 52 million times.</p></div>
+<div><h3>What holds a mirror up?</h3><p>Sunlight balances gravity on the compliant tile. The model assumes the dry hardware meets the 1,329.59 kg allowance and the vanes and ballast hold trim.</p><p>Tested: the as-drawn 2,077 kg tile is too heavy for sunlight to hold and falls sunward; only the compliant design is shown.</p><a href="../../design/sim/live/README.md">Physics and assumptions ↗</a> · <a href="data/parameters.json">Source ledger ↗</a></div></section>
 </main><script type="module" src="main.mjs"></script></body></html>

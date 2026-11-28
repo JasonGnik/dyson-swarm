@@ -137,10 +137,11 @@ def test_fall_against_reference(p,result):
 
 def test_collector_against_reference(p,result):
     r=result["fresh"]
-    v=math.sqrt(p["GM_sun_m3_s2"]/(p["collector_orbit_AU"]*p["AU_m"]))
-    inc=math.acos(p["solar_axis"][2])-math.radians(5.5*1.65)
-    start=[p["collector_orbit_AU"]*p["AU_m"],0,0,0,v*math.sin(inc),v*math.cos(inc)]
     beta=p["collector_budget_beta"]*p["grown_kg"]/p["collector_kg"]
+    radius=.82*p["AU_m"]
+    v=math.sqrt(p["GM_sun_m3_s2"]*(1-beta)/radius)
+    inc=math.radians(2)-math.acos(p["solar_axis"][2])
+    start=[radius,0,0,0,v*math.sin(inc),v*math.cos(inc)]
     assert result["doubleAreaBeta"]==pytest.approx(2*beta)
     truth=reference(start,p["GM_sun_m3_s2"],beta*p["GM_sun_m3_s2"],r["a"],r["seconds"],p["G_m3_kg_s2"])
     error=np.linalg.norm(truth[:3]-np.array(r["collectorEnd"][:3]))/p["AU_m"]
@@ -174,3 +175,73 @@ def test_stellar_impulse_after_accretion(p,result):
     print(f"After accretion: Sun velocity {impact['velocity']:.7e} m/s, analytic {expected:.7e} m/s")
     assert impact["acceleration"]==0
     assert impact["velocity"]==pytest.approx(expected,rel=.001)
+
+
+def test_zero_thrust_oddity(p, result):
+    case = result["oddity"]
+    assert case["force"] == 0
+    assert case["acceleration"] == pytest.approx(6.825e-13, rel=.00005)
+    assert case["acceleration"] == pytest.approx(case["debrisPull"]*p["G_m3_kg_s2"]/p["GM_sun_m3_s2"])
+    print("Day 41.3423, zero thrust:", case)
+
+
+@pytest.fixture(scope="module")
+def solar():
+    return json.loads(subprocess.check_output(["node", str(LIVE/"tests/solar-probe.mjs")], text=True))
+
+
+def test_planetary_gravity_in_sun_frame(solar, p):
+    # The Sun feels all planets and the engine. Every planet feels the
+    # other eight bodies. Translating-frame acceleration cancels in differences.
+    r = np.array(solar["launchPos"]).reshape(9, 3)
+    acc = np.array(solar["launchAcc"]).reshape(9, 3)
+    gm = np.array([p["GM_sun_m3_s2"]] + [x["gm_km3_s2"]*1e9 for x in p["planets"]])
+    truth = np.zeros((9, 3))
+    for i in range(9):
+        for j in range(9):
+            if i != j:
+                d = r[j]-r[i]
+                truth[i] += gm[j]*d/np.linalg.norm(d)**3 * DAY**2/p["AU_m"]**3
+    truth[0] += np.array(p["solar_axis"])*p["fresh_push_N"]*p["G_m3_kg_s2"]/gm[0]*DAY**2/p["AU_m"]
+    np.testing.assert_allclose(acc-acc[0], truth-truth[0], rtol=2e-14, atol=1e-19)
+    assert np.dot(solar["delta"], p["solar_axis"]) < -.20
+
+
+def test_ten_thousand_years_under_thrust(solar):
+    assert solar["maxDa"] < .01
+    assert solar["maxDe"] < .05
+    assert solar["maxEnergy"] < 5e-6
+    assert solar["maxMomentum"] < 1e-20
+    print("10 kyr peaks:", {k:solar[k] for k in ("maxDa","maxDe","maxEnergy","maxMomentum")})
+
+
+def test_hybrid_fifty_million_years_and_return(solar):
+    assert max(solar["hybridDa"], solar["hybridDe"]) < 2e-12
+    assert 28000 < solar["resumeJump"] < 31000  # Earth moves one second on resuming N-body
+
+
+@pytest.mark.parametrize("age", ["fresh", "aged"])
+def test_planetary_inertia_against_v5(solar, age):
+    ledgers=read(E/"mission_trace.json")["series"]
+    push,travel=(solar["profiles"][age+mode] for mode in ("push", "brake"))
+    fraction=travel["massFraction"]
+    assert fraction == pytest.approx(.99865997)
+    assert push["mid"]["x"]/fraction == pytest.approx(ledgers[age+"_push"]["samples"][10][1])
+    assert travel["mid"]["x"] == pytest.approx(2.185)
+    end=travel["end"]
+    assert end["x"] == pytest.approx(4.37)
+    assert end["remaining"] < 1e-12 and end["v"] == end["force"] == 0
+    assert end["t"]/(YEAR*1e6)*math.sqrt(fraction) == pytest.approx(2*ledgers[age+"_brake"]["reversal_Myr"])
+    assert push["mid"]["remaining"] > 4.37
+    print(age, "coupled 10 Myr ly / braked Myr:", push["mid"]["x"], end["t"]/(YEAR*1e6))
+
+
+def test_whole_sun_and_clear_corridor(solar, p):
+    assert min(solar["bins"]) >= 10 and sum(solar["bins"]) == 3072
+    lanes = np.array(solar["lanes"])
+    assert len(set(lanes[:, 2])) == len(lanes) == 48
+    assert min(np.diff(lanes[:, 0]))*p["AU_m"] > 2000
+    assert solar["minR"] >= .82 > p["radius_AU"]
+    assert math.degrees(max(lanes[:12, 1])) <= 12.00001
+    assert 80 < math.degrees(max(lanes[:, 1])) <= 84.00001
+    assert solar["maxLatitude"] <= solar["maxPlane"] < 85

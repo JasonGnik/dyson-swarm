@@ -77,14 +77,27 @@ export function advanceBody(s, k, mu, elapsed, sunA = 0, surface = 0, maxStep = 
   return r;
 }
 
-// Sparse illustrative lanes; every instance is one wet v2 collector. Each
-// starts at the vacuum circular speed, so pressure changes its osculating orbit.
-export function collectorPlane(p, lane) {
-  const tilt = Math.acos(p.solar_axis[2]) + (lane-5.5)*1.65*DEG;
-  const node = lane * 0.23;
-  return [Math.cos(node), Math.sin(node), Math.cos(tilt), Math.sin(tilt)];
+// One circular radius per plane. The inner twelve use the cap-on service
+// band. Exterior high-inclination lanes illustrate the standalone expansion.
+export const LANES=48;
+export function collectorPlane(p,lane){
+  const inner=lane<12, f=inner?lane/11:(lane-12)/35;
+  const r=inner?.82+.12*f:1.08+.22*f;
+  const inc=(inner?2+10*f:16+68*f)*DEG;
+  let node=lane*2.399963229728653;
+  const ct=p.solar_axis[2],st=Math.sqrt(1-ct*ct);
+  // Select the opposite node if this plane enters the solar polar corridor.
+  if(ct*Math.cos(inc)+st*Math.sin(inc)*Math.cos(node)<Math.cos(84*DEG))node+=Math.PI;
+  const cn=Math.cos(node),sn=Math.sin(node),ci=Math.cos(inc),si=Math.sin(inc);
+  const rotate=(x,y,z)=>[x,-st*y+ct*z,ct*y+st*z];
+  return {r,inc,node,u:rotate(cn,sn,0),v:rotate(-sn*ci,cn*ci,si)};
 }
 
+// Project ecliptic J2000 points into the local +Y solar-north exhibit frame.
+export function toLocal(axis,[x,y,z]){
+  const [a,b,c]=axis, h=Math.hypot(a,b);
+  return [(-b*x+a*y)/h,a*x+b*y+c*z,(-c*a*x-c*b*y)/h+h*z];
+}
 export class Experiment {
   constructor(p, {age='fresh', dry=p.aged_dry_ceiling_kg}={}) {
     this.p=p; this.age=age; this.dry=dry;
@@ -127,14 +140,19 @@ export class Experiment {
     const pressure=p.L_sun_W/(4*Math.PI*cr**2*p.c_m_s);
     const coeff=p.collector_pressure_coefficient;
     this.collectorBeta=pressure*p.pv_projected_m2*coeff/(g*p.collector_kg);
-    for(let j=0;j<COLLECTORS;j++){
-      const lane=j%12, [cn,sn,ct,st]=collectorPlane(p,lane);
-      const phi=TAU*((Math.floor(j/12)*0.61803398875+lane*.153)%1);
-      const c=Math.cos(phi), s=Math.sin(phi), speed=Math.sqrt(p.GM_sun_m3_s2/cr);
-      const i=this.n+j;
-      this.state.set([cr*(cn*c-sn*ct*s),cr*st*s,cr*(sn*c+cn*ct*s),
-        speed*(-cn*s-sn*ct*c),speed*st*c,speed*(-sn*s+cn*ct*c)],6*i);
-      this.mus[i]=p.GM_sun_m3_s2*(1-this.collectorBeta); this.rad[i]=cr;
+    for(let lane=0;lane<LANES;lane++){
+      const {r,u,v}=collectorPlane(p,lane), radius=r*p.AU_m;
+      const mu=p.GM_sun_m3_s2*(1-this.collectorBeta), speed=Math.sqrt(mu/radius);
+      for(let slot=0;slot<COLLECTORS/LANES;slot++){
+        const i=this.n+slot*LANES+lane;
+        const phi=TAU*(slot/(COLLECTORS/LANES)+lane*.38196601125);
+        const c=Math.cos(phi),s=Math.sin(phi);
+        for(let k=0;k<3;k++){
+          this.state[6*i+k]=radius*(u[k]*c+v[k]*s);
+          this.state[6*i+k+3]=speed*(-u[k]*s+v[k]*c);
+        }
+        this.mus[i]=mu;this.rad[i]=radius;
+      }
     }
     this.updateThrust();
   }
@@ -154,14 +172,14 @@ export class Experiment {
     this.acceleration=(this.force+debrisPull)/this.sunMass;
     this.operating=operating; this.impacted=impacted;
   }
-  advance(dt) {
+  advance(dt, steadyTrim=false) {
     const initialA=this.acceleration, directA=this.directCorrection/this.sunMass;
     const recoil={dv:0,dx:0};
     for(let i=0;i<this.count;i++){
       if(this.status[i]===3) continue;
       const ring=i<this.n ? this.rings[this.tiles[i].ring] : null;
       const fraction=ring ? ring.mass*ring.weight/this.sunMass : 0;
-      const r=advanceBody(this.state,6*i,this.mus[i],dt,initialA,this.p.R_sun_m,DAY/4,
+      const r=advanceBody(this.state,6*i,this.mus[i],dt,steadyTrim && ring && !this.status[i] ? 0 : initialA,this.p.R_sun_m,DAY/4,
         ring ? recoil : null,this.p.GM_sun_m3_s2*fraction,fraction);
       this.rad[i]=r;
       if(r<=this.p.R_sun_m) this.status[i]=3;

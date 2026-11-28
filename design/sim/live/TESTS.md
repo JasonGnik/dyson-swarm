@@ -1,50 +1,56 @@
 # Live simulation test record
 
-All 11 pytest cases passed in 26.37 seconds on 28 November 2026. The suite runs the production JavaScript physics module under Node and the delivered page under headless Chromium. REBOUND 5.2.3, REBOUNDx 5.1.0 and SciPy 1.18.1 were available in the existing design environment. The local browser used Chromium 156.0.8078.47 with SwiftShader. [Reproduction commands](README.md#reproduce-the-inputs-and-tests)
+**All 18 tests passed** in 13.69 seconds on 28 November 2026. All eight planets stayed bound under engine thrust for 10,000 years of mutual gravity and a further 50 million years in hybrid mode. Headless Chromium played the public exhibit at 5 Myr/s, crossed the braking point, and displayed the distance independently calculated from the simulation clock. [Run the tests](README.md#reproduce-the-inputs-and-tests)
 
-## Physics
+## The 0 N acceleration readout
+
+The old display put two different measurements side by side. **Sustained engine thrust** counted only supported mirror area and its solar recoil correction. **Local Sun acceleration** also counted gravity from falling tiles. In the aged 2,077 kg test case all mirrors lose support at release, but their material still attracts the Sun. As it falls closer the pull gets stronger.
+
+At day **41.3423**, the headless replay gives **0 N** sustained thrust and **1.357086 × 10¹⁸ N** of axial debris attraction. Dividing that pull by solar mass gives **6.824980 × 10⁻¹³ m/s²**, which rounds to the earlier readout. This reproduces the value without requiring the original screenshot’s exact timestamp. After all impacts the transient acceleration is zero and the Sun retains its accumulated impulse.
+
+Public **Sun acceleration · engine only** now means signed engine force divided by solar mass. **System drift** gives the acceleration of the Sun and planets together. Planetary gravity is included in the nine-body dynamics and cancels in the centre-of-mass force sum. The overweight replay uses the physics constructor’s dry-mass override only under Node/pytest. The production worker always constructs the hardware with the compliant mass. [Failure test](tests/test_physics.py) · [Diagnostic replay](tests/probe.mjs)
+
+## Solar System
+
+| Check | Observed result and gate |
+|---|---|
+| Inputs | The generated offline ledger reproduced exactly, with source entries for every field, all eight J2000 element sets and system GMs, and all 64 mirror rings. Earth includes the Moon. |
+| Gravity and engine coupling | An independent Python sum at launch checked the acceleration of each planet relative to the accelerating Sun, including every other planet. A 20-day forced/unforced pair displaced Mercury by about −0.30 m along the engine axis in the Sun’s frame. |
+| Direct integration for 10 kyr | One-day maximum step. At 100-year checkpoints the largest fractional semimajor-axis change was 0.007031 (limit 0.01). The largest absolute eccentricity change was 0.036934 (limit 0.05). These changes include physical interplanetary perturbations. |
+| Energy and momentum | Maximum fractional internal-energy change was 2.55 × 10⁻⁶ (limit 5 × 10⁻⁶). The independent diagnostic uses heliocentric kinetic energy, removes common motion, and includes pair potentials and the constant engine-force potential. The maximum norm of the residual internal momentum was 8.02 × 10⁻²² in GM-weighted AU⁴/day³ (limit 10⁻²⁰). The system’s external momentum is carried by the separately integrated drift. |
+| 50 Myr hybrid and return | Starting from the evolved 10 kyr state, sampled once per Myr. Recovered fractional semimajor-axis error stayed below 1.6 × 10⁻¹⁵ and absolute eccentricity error below 1.2 × 10⁻¹⁵. Switching back to direct integration moved Earth 29.76 km in one second. This verifies transport and state continuity under the frozen-ellipse approximation. |
+| Direction and braking | The travel cap covered 2.185 ly at reversal. The engine cut off at 4.37 ly with zero speed and zero remaining distance. The full cap instead pushed along solar north, increasing its separation from the fixed star. |
+
+| Mission result | v5 fresh / aged | Coupled system fresh / aged |
+|---|---:|---:|
+| 75° continuous push, distance at 10 Myr (ly) | 1.187006 / 1.157170 | 1.185415 / 1.155619 |
+| 34.25° travel cap, time to 4.37 ly (Myr) | 46.605324 / 47.213832 | 46.636582 / 47.245497 |
+
+The gates compare both implementations with the released mission trace. Planetary mass multiplies the v5 acceleration by 0.99865997, and increases travel time by the inverse square root of that factor. [Solar System probe](tests/solar-probe.mjs) · [Physics assertions](tests/test_physics.py) · [v5 trace](../../engine/exhibit/exports/mission_trace.json)
+
+## Swarm and mirror engine
 
 | Check | Observed result |
 |---|---|
-| Input ledger | Regenerated all 69 fields and their provenance from the source files. The result matched the checked-in manifest. All 64 rings were present. |
-| Vacuum Kepler orbit | Four years at eccentricity 0.23, sampled every six hours. Peak relative energy error 6.04 × 10⁻⁶, peak relative angular-momentum error 6.77 × 10⁻¹⁵. |
-| Independent integration | Final orbit position differed from REBOUND IAS15 by 0.00038530 AU. Halving the step gave 0.00009632 AU, a factor of four reduction consistent with second order. |
-| Compliant hover | All 2,212 samples remained supported for 60 days. The maximum change in radius across the entire cap was 3.013 m fresh and 2.937 m aged. The Sun accelerated during the test. |
-| Overweight fall | Using the aged CAD design, the rim tile reached 0.64389796 AU at day 20. Its position differed by 24.3 km from IAS15 with REBOUNDx radiation pressure derived independently from the export. All samples reached the physical photosphere by day 80. |
-| Collector free flight | Installed wet β was 0.000161874. Position at day 60 differed from the IAS15 force reference by 0.00001743 AU. Doubling projected area doubled β. |
-| Force and control limits | Specular, diffuse, absorbing and grazing-incidence force checks passed. Increasing fold reduced available lift. A 1,360 kg aged case produced partial ring failure. A low-mass case saturated the 120 kg ballast allowance and accelerated outward. |
-| Recoil during failure | Sustained thrust fell to zero at release. The local Sun accelerated under debris gravity and received the arriving momentum. After all impacts its velocity was 1.83927 × 10⁻⁵ m/s, within 0.048% of an independent radial infall and perfectly inelastic accretion calculation. |
+| Whole-Sun geometry | All twelve 15° solar-latitude bands contained collectors at launch. Counts from south to north were 14, 87, 159, 241, 336, 698, 700, 336, 241, 159, 87, 14. The 48 distinct launch planes had distinct radii and nodes. |
+| Corridor and light paths | Minimum radius 0.82 AU, outside the 0.688 AU cap. All nominal radial spacings exceeded 2 km. Maximum attainable heliographic latitude across entire launch orbits was 82.70°, clear of the 5° polar cone. Ecliptic inclinations topped out at 12° in the service belt and 84° in the expansion. This is a geometry screen, with operating limits described in the design notes. |
+| Reference Kepler integrity | Four-year vacuum orbit at e = 0.23. Peak relative energy error 6.04 × 10⁻⁶ and angular-momentum error 6.77 × 10⁻¹⁵. Halving the six-hour step reduced the IAS15 endpoint discrepancy from 0.00038530 to 0.00009632 AU. |
+| Compliant mirrors | All 2,212 samples retained support for 60 days even with the small solar-origin acceleration left uncompensated in the reference test. Maximum radial changes were 3.013 m fresh and 2.937 m aged. Chromium also verified operation with the public ideal trim. |
+| Mirror force | Full-cap weighted thrust was 4.48441429 × 10¹⁷ N fresh and 4.37169483 × 10¹⁷ N aged. Direct engine acceleration on the Sun was 2.25527662 × 10⁻¹³ and 2.19858838 × 10⁻¹³ m/s² respectively. |
+| Overweight tile | Aged CAD rim radius 0.64389796 AU after 20 days, within 24.3 km of the independent IAS15/REBOUNDx drop. All samples impacted by day 80. The residual solar velocity was 1.83927 × 10⁻⁵ m/s, within 0.05% of analytic radial infall with inelastic accretion. |
+| Collector free flight | Wet light-to-gravity ratio 0.000161874. The 0.82 AU reference collector’s 60-day endpoint differed by 0.00000569 AU from IAS15 for the same reduced-gravity force. Doubling projected area doubled the ratio. |
+| Optics and mass limits | Absorbing, specular, diffuse and grazing-incidence limits passed. Greater fold reduced lift. The 1,360 kg aged diagnostic produced partial support, and a low-mass diagnostic reached the 120 kg ballast stop. |
 
-The IAS15 runs use separate force code. The CAD drop uses REBOUNDx in its negligible-v/c limit so that both solvers describe radiation pressure without Poynting–Robertson drag. The quoted trajectory differences measure solver and reduced-optics agreement on these arcs. Individual tile-slot navigation requires finer tolerances and additional forces. [Physics tests](tests/test_physics.py) · [Executable JS probe](tests/probe.mjs)
+The isolated hardware references use independent force calculations. REBOUNDx applies radiation pressure in its negligible-v/c limit to match the diagnostic. The public local worker additionally splits planetary tide kicks around the collector update. Long-term lane retention and the thermal response to escaping cap light remain outside these checks. [Hardware probe](tests/probe.mjs) · [Operating regimes](../../swarm/architecture/round2/design.md)
 
-| Supported-cap result | Fresh | Aged |
-|---|---:|---:|
-| Summed axial thrust | 4.48441429 × 10¹⁷ N | 4.37169483 × 10¹⁷ N |
-| Sun acceleration | 2.25527662 × 10⁻¹³ m/s² | 2.19858838 × 10⁻¹³ m/s² |
-| Full 75° cap at 10 Myr | 1.187006 ly | 1.157170 ly |
-| 34.25° travel cap to 4.37 ly with ideal braking | 46.605324 Myr | 47.213832 Myr |
+## Browser and captures
 
-Both thrust and acceleration agree with the release within 0.001%. Both travel cases reach exactly half the target displacement at reversal and stop at the target with zero relative velocity. The mission calculation uses a Julian year and a light-year of c times that year. [Reference mission trace](../../engine/exhibit/exports/mission_trace.json)
+Chromium **156.0.8078.47** loaded the checked-in page through a temporary loopback server. It recorded zero console errors, uncaught page errors, HTTP failures or external HTTP requests. The test checked the default Solar System tab, presence of eight bound planet positions, absence of public dry-mass controls, and switching between clock rates and camera frames. At the captured 29.288 Myr epoch, the braking system had traveled 3.1605 ly. The test also sought to arrival, switched to continuous push, returned to real time after a Myr-scale seek, selected a foil on the canvas, inspected a collector, checked its CAD link and reference propellant budget, and ran the aged compliant cap. The 390 px phone viewport had no horizontal overflow. [Browser test](tests/browser.cjs)
 
-## Browser
-
-Chromium opened the static page on a temporary loopback server, loaded the vendored three.js modules, ran the real worker, and sampled its read-only `window.swarmDebug.snapshot()` hook. The test picked a foil on the canvas, inspected a collector and its station-keeping ledger, followed the CAD link targets, exercised pause and both optical conditions, and checked complete and partial hover loss. It played the secular clock with a failed engine, restored the local epoch, scrubbed to 10 Myr, and checked braking at the mission endpoint. The mobile viewport had no horizontal overflow. The run recorded **zero console errors, uncaught page errors, failed HTTP status checks or external HTTP requests**. [Browser test](tests/browser.cjs)
-
-| Software-rendered measurement | Frames / samples | Median | 95th percentile |
-|---|---:|---:|---:|
-| Desktop animation frame interval, 1440 × 1000, 1× | 60 | 16.7 ms | 16.8 ms |
-| Desktop worker integration, 1× | 40 | 0.8 ms | 1.1 ms |
-| Desktop animation frame interval, five days/s | 45 | 66.7 ms | 133.3 ms |
-| Mobile viewport frame interval, 390 × 844, five days/s | 40 | 116.5 ms | 116.7 ms |
-
-These are foreground frame intervals including browser scheduling and software graphics. At 1× the worker still advances the state every update. The renderer reuses its image while every position changes by under 10⁻⁶ AU per coordinate from its last upload. The five-days/s samples exercise visible motion and fresh WebGL draws. The worker measurement covers integration and the force sum. Physical laptop and phone performance remains unmeasured.
-
-## Captures
-
-| File | State |
+| Capture | State |
 |---|---|
-| [overview.png](screens/overview.png) | Full system, fresh compliant cap and individual collectors |
-| [engine_hover.png](screens/engine_hover.png) | Aged compliant cap with β mapped onto each sample |
-| [engine_fail.png](screens/engine_fail.png) | Aged CAD cap falling inside its release rings after about 40 days |
-| [drift.png](screens/drift.png) | Narrow travel cap in its braking leg, with displacement and velocity |
-| [mobile.png](screens/mobile.png) | Full-page capture at a 390 px viewport width |
+| [solar_system.png](screens/solar_system.png) | Eight planets in direct mutual-gravity integration, push arrow and destination bearing |
+| [solar_system_warp.png](screens/solar_system_warp.png) | Hybrid braking leg in the launch frame, with trail, traveled distance and remaining range |
+| [swarm_full.png](screens/swarm_full.png) | Whole-Sun collector orbits with the separate north mirror cap |
+| [engine_hover.png](screens/engine_hover.png) | Aged compliant cap in balance, with a selected rim tile |
+| [mobile.png](screens/mobile.png) | Default flight view and controls at phone width |

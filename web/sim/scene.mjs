@@ -1,8 +1,8 @@
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
-import {COLLECTORS,collectorPlane,YEAR} from './physics.mjs';
+import {COLLECTORS,collectorPlane,LANES} from './physics.mjs';
 
-export const SUN_SCALE=18, TILE_SCALE=1750000, COLLECTOR_SCALE=36000000;
+export const SUN_SCALE=18, TILE_SCALE=1750000, COLLECTOR_SCALE=52000000;
 const TAU=2*Math.PI;
 const $=id=>document.getElementById(id);
 
@@ -85,31 +85,16 @@ export class Sky {
     starField(this.scene);sun(this.scene,p);
     const v=(x,y,z)=>new THREE.Vector3(x,y,z);
     this.lanes=[];
-    for(let lane=0;lane<12;lane+=2){
-      const [cn,sn,ct,st]=collectorPlane(p,lane), pts=[];
-      for(let i=0;i<=256;i++){
-        const c=Math.cos(TAU*i/256),s=Math.sin(TAU*i/256),r=p.collector_orbit_AU;
-        pts.push(v(r*(cn*c-sn*ct*s),r*st*s,r*(sn*c+cn*ct*s)));
-      }this.lanes.push(line(this.scene,pts,0x6cbabc,.19));
+    for(let lane=0;lane<LANES;lane+=4){
+      const {r,u,v:across}=collectorPlane(p,lane);
+      const pts=Array.from({length:193},(_,j)=>{
+        const t=TAU*j/192;
+        return v(...u.map((x,k)=>r*(x*Math.cos(t)+across[k]*Math.sin(t))));
+      });
+      this.lanes.push(line(this.scene,pts,0x68bfc1,.21));
     }
-    const tilt=Math.acos(p.solar_axis[2]);
-    this.earthPoint=t=>v(Math.cos(t),Math.sin(t)*Math.sin(tilt),Math.sin(t)*Math.cos(tilt)).multiplyScalar(p.earth_radius_AU);
-    line(this.scene,Array.from({length:321},(_,i)=>this.earthPoint(TAU*i/320)),0x8b9caa,.42,true);
-    this.earth=new THREE.Mesh(new THREE.SphereGeometry(.008,12,8),new THREE.MeshBasicMaterial({color:0xaacdd8}));this.scene.add(this.earth);
-    this.earth.position.copy(this.earthPoint(-.23));
     line(this.scene,[v(0,-.32,0),v(0,.83,0)],0xc5b898,.4,true);
     this.scene.add(new THREE.ArrowHelper(v(0,1,0),v(0,.80,0),.045,0xc5b898,.024,.014));
-    this.ghost=new THREE.Group();this.scene.add(this.ghost);
-    for(let i=0;i<64;i+=8){
-      const z=p.fresh_cos_colatitude[i],r=p.radius_AU*Math.sqrt(1-z*z);
-      const pts=Array.from({length:193},(_,j)=>v(r*Math.cos(j*TAU/192),z*p.radius_AU,r*Math.sin(j*TAU/192)));
-      line(this.ghost,pts,0xb3916f,.34,true);
-    }this.ghost.visible=false;
-    this.dropPositions=new THREE.BufferAttribute(new Float32Array(32*6),3);
-    const tracks=new THREE.BufferGeometry();
-    tracks.setAttribute('position',this.dropPositions);
-    this.drops=new THREE.LineSegments(tracks,new THREE.LineBasicMaterial({color:0xe8996e,transparent:true,opacity:.39}));
-    this.drops.frustumCulled=false;this.scene.add(this.drops);
     this.pointer=new THREE.Vector2();this.ray=new THREE.Raycaster();
     this.canvas.addEventListener('pointerdown',e=>this.down=[e.clientX,e.clientY]);
     this.canvas.addEventListener('pointerup',e=>{
@@ -126,8 +111,8 @@ export class Sky {
   reframe(){
     const wide=this.el.clientWidth/Math.max(1,this.el.clientHeight);
     const engine=this.mode==='engine';
-    this.controls.target.set(0,engine ? .31 : .17,0);
-    this.cam.position.set(engine ? 1.03 : 1.27,engine ? .62 : .51,engine ? 1.15 : 1.47)
+    this.controls.target.set(0,engine ? .30 : 0,0);
+    this.cam.position.set(engine ? 1.14 : 2.65,engine ? .67 : .82,engine ? 1.23 : 2.85)
       .sub(this.controls.target).multiplyScalar(Math.max(1,1.38/wide)).add(this.controls.target);
     this.controls.update();this.dirty=true;
   }
@@ -140,7 +125,7 @@ export class Sky {
   }
   setColors(){
     if(!this.tiles)return;
-    const color=new THREE.Color(),balanced=new THREE.Color(0xa4dfc8);
+    const color=new THREE.Color(),balanced=new THREE.Color(0xffcc7d);
     const falling=new THREE.Color(0xe27a58),escaping=new THREE.Color(0x879fe5);
     for(let i=0;i<this.tiles.count;i++){
       const b=this.beta[i];
@@ -151,7 +136,7 @@ export class Sky {
       color.multiplyScalar(.60+.48*((i*137%211)/210));
       this.tiles.setColorAt(i,color);
     }
-    for(let i=0;i<COLLECTORS;i++)this.collectors.setColorAt(i,color.setHex(0x8cdddf).multiplyScalar((this.mode==='engine' ? .35 : 1)*(.7+.6*((i*57%101)/100))));
+    for(let i=0;i<COLLECTORS;i++)this.collectors.setColorAt(i,color.setHex(0x8cdddf).multiplyScalar((this.mode==='engine' ? .18 : 1)*(.7+.6*((i*57%101)/100))));
     this.tiles.instanceColor.needsUpdate=this.collectors.instanceColor.needsUpdate=true;this.dirty=true;
   }
   update(s){
@@ -169,21 +154,7 @@ export class Sky {
     this.uploaded=s.positions;
     if(!this.tiles){this.tiles=this.makeMesh(true,s.count);this.collectors=this.makeMesh(false,COLLECTORS);}
     if(s.beta){
-      this.beta=s.beta;this.releasePositions=s.positions.slice(0,3*s.count);this.setColors();
-    }
-    this.drops.visible=Boolean(s.firstLoss);
-    if(this.drops.visible){
-      let n=0;
-      for(let j=0;j<32;j++){
-        const i=Math.floor((j+.35)*s.count/32);
-        if(!s.status[i]||s.status[i]===3)continue;
-        for(let axis=0;axis<3;axis++){
-          this.dropPositions.array[6*n+axis]=this.releasePositions[3*i+axis];
-          this.dropPositions.array[6*n+3+axis]=s.positions[3*i+axis];
-        }
-        n++;
-      }
-      this.drops.geometry.setDrawRange(0,2*n);this.dropPositions.needsUpdate=true;
+      this.beta=s.beta;this.setColors();
     }
     const a=s.positions,tilesize=this.p.panel_m*TILE_SCALE/this.p.AU_m,collsize=this.p.collector_span_m*COLLECTOR_SCALE/this.p.AU_m;
     let maxMirror=0,maxCollector=0;
@@ -203,7 +174,6 @@ export class Sky {
     this.tiles.boundingSphere.radius=Math.sqrt(maxMirror)+tilesize;
     this.collectors.boundingSphere.radius=Math.sqrt(maxCollector)+collsize;
     this.tiles.instanceMatrix.needsUpdate=this.collectors.instanceMatrix.needsUpdate=true;
-    this.ghost.visible=!!s.firstLoss;this.earth.position.copy(this.earthPoint(-.23+TAU*(s.time/YEAR%1)));
     this.dirty=true;
   }
   pick(event){
@@ -222,23 +192,9 @@ export class Sky {
       if(d<closest){closest=d;index=i;}
     }if(index>=0)this.onPick(index);
   }
-  anchor(id,point,dx,dy){
-    const e=$(id),v=this.vec.copy(point).project(this.cam);
-    const x=(v.x+1)*this.w/2+dx,y=(1-v.y)*this.h/2+dy;
-    e.style.left=Math.min(this.w-e.offsetWidth-7,Math.max(8,x))+'px';
-    e.style.top=Math.min(this.h-26,Math.max(8,y))+'px';
-  }
   draw(){
     if(!this.dirty||!this.w||!this.state||this.el.hidden)return;
     this.renderer.render(this.scene,this.cam);this.dirty=false;
-    const V=THREE.Vector3;
-    const r=Math.hypot(...this.state.positions.subarray(0,3))/this.p.radius_AU;
-    this.anchor('mirrorLabel',new V(.40*r,.51*r,-.32*r),4,-10);
-    $('mirrorLabel').hidden=this.state.impacted===this.state.count;
-    this.anchor('collectorLabel',new V(-.40,-.09,.49),-88,24);
-    $('collectorLabel').hidden=this.mode==='engine';
-    this.anchor('earthLabel',this.earth.position,7,-7);
-    $('earthLabel').hidden=Math.abs(this.vec.x)>.9 || Math.abs(this.vec.y)>.82;
     const i=this.selected;
     const target=$('selection');
     this.vec.fromArray(this.state.positions,3*i).project(this.cam);
