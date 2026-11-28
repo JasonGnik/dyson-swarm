@@ -1,0 +1,17 @@
+[Main report](/workspace/dyson-swarm/design/research/BREAKTHROUGHS.md) · [Annotated primary sources](/workspace/dyson-swarm/design/research/BREAKTHROUGHS_SOURCES.md) · [Reproducible calculations](/workspace/dyson-swarm/design/research/calcs/breakthroughs.py)
+
+I verified the quoted calculation results and independently checked the finite-propellant optimization. The source notes flag one historical gap: I could verify Criswell’s archival record and later work on star lifting, but not the full original chapter’s descriptions of the magnetic ring schemes.
+
+## For Jason
+
+**Yes, the swarm can power a thruster directly.** Its electricity can send light out one side or throw matter out one side. Either gives a push. The thruster spends power. A fusion reactor could supply its own jets and even pay to lift the next batch of gas. A thruster on a free-flying satellite pushes that satellite. To move the Sun, gravity must pull it along, a returning stream must push it, or the gas must take its push directly from the Sun as it leaves. Count what escapes the whole solar system and you can tell whether the engine works.
+
+**Why grab solar gas?** Light carries very little momentum for its energy. At the same jet power, an exhaust stream leaving at 618 km/s gives about 970 times the push of light. Lifting the gas out of the Sun costs another equal share of power, leaving an ideal advantage of about 485 to one. The Sun also has the inventory. At the active research target below, the whole main asteroid belt would last about eight years and Mercury about a thousand. The engine needs millions of years. Other reservoirs make sense for experiments. Solar gas makes sense for sustained thrust.
+
+| Three options worth pursuing | Time to move 4.37 light-years and brake | What has to work |
+|---|---:|---|
+| Reviewed v5 mirror cap | **46.6–47.2 million years** | The narrower travel cap redirects sunlight. Its tiles must stay light enough to hover through repeated repair. |
+| Electrically driven solar outflow | **7.34 million years** | Collect 10% of sunlight and turn one-tenth of that into lifting and accelerating gas in one direction. This efficiency on the Sun is unproved. |
+| Caplan-style helium fusion engine | **1.19 million years** | Deliver 10% of sunlight as useful lifting work, fuse the helium, and direct a quarter of the fusion energy into two balanced streams. This is the research goal. |
+
+**Engineer the outflow stage next and keep the mirror as the reference.** The decisive measurement is how much additional gas permanently escapes in one direction per watt delivered, and where the opposite push goes. A bright spot or a fast particle by itself cannot answer that question. Fusion becomes worth adding if the gas supply works and the reactor, return jet and cooling can all run together. The times above assume a fixed distance, continuous operation and ideal braking. Keeping Neptune’s orbit and Earth’s climate acceptable could take longer. Keeping the outer comet cloud could set the clock even for the mirror. [Project engine review](/workspace/dyson-swarm/design/review1127/ENG.md) · [Caplan’s proposal](https://doi.org/10.1016/j.actaastro.2019.08.027) · [Arithmetic](/workspace/dyson-swarm/design/research/calcs/breakthroughs.py)
