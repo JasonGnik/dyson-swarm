@@ -1,5 +1,6 @@
 // Display optics, shared by the local AU scene and the compressed flight scene.
 import * as T from 'three';
+import {reportError} from './diagnostics.mjs';
 import {toLocal} from './physics.mjs';
 import {EffectComposer} from './vendor/postprocessing/EffectComposer.js';
 import {UnrealBloomPass} from './vendor/postprocessing/UnrealBloomPass.js';
@@ -10,6 +11,9 @@ import {OutputPass} from './vendor/postprocessing/OutputPass.js';
 export let assetRevision=0;
 export function assetReady(){assetRevision++;}
 T.DefaultLoadingManager.onLoad=assetReady;
+export function textureError(url){
+  return ()=>reportError(new Error('Could not load '+url));
+}
 export const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z);
 export const up=V(0,1,0);
 const endShader=`
@@ -67,7 +71,7 @@ export class Exposure {
 
 let activity;
 export function photosphere(){
-  activity??=new T.TextureLoader().load("assets/solar_activity.jpg");
+  activity??=new T.TextureLoader().load('assets/solar_activity.jpg',undefined,undefined,textureError('assets/solar_activity.jpg'));
   const root=new T.Group(),time={value:0};
   const surface=new T.Mesh(new T.SphereGeometry(1,80,56),new T.ShaderMaterial({
     uniforms:{time,activity:{value:activity}},vertexShader:`varying vec2 st; varying vec3 sph,n,eye;void main(){st=uv;sph=position;n=normalMatrix*normal;vec4 v=modelViewMatrix*vec4(position,1.);eye=-v.xyz;gl_Position=projectionMatrix*v;}`,
@@ -122,7 +126,7 @@ export function photosphere(){
 let catalog;
 export function background(scene,localAxis=null){
   const root=new T.Group();scene.add(root);
-  const sky=new T.Mesh(new T.SphereGeometry(85,48,24),new T.MeshBasicMaterial({side:T.BackSide,depthWrite:false,color:0xffffff}));
+  const sky=new T.Mesh(new T.SphereGeometry(85,48,24),new T.MeshBasicMaterial({side:T.BackSide,depthWrite:false,color:0x06080c}));
   root.add(sky);sky.renderOrder=-8;
   new T.TextureLoader().load('assets/sky.jpg',tex=>{
     // Apply a display stretch to the low-surface-brightness Galactic panorama.
@@ -130,7 +134,7 @@ export function background(scene,localAxis=null){
       vertexShader:'varying vec2 st;void main(){st=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
       fragmentShader:`varying vec2 st;uniform sampler2D map;void main(){vec3 c=texture2D(map,st).rgb;gl_FragColor=vec4(vec3(.002,.0025,.0044)+pow(c,vec3(1.35))*vec3(.92,.78,.79),1.);`+endShader});
     sky.material.dispose();sky.material=mat;
-  });
+  },undefined,textureError('assets/sky.jpg'));
   const direction=(ra,dec)=>{
     const a=ra*Math.PI/12,d=dec*Math.PI/180,eps=23.4392911*Math.PI/180;
     const x=Math.cos(a)*Math.cos(d),y=Math.sin(a)*Math.cos(d),z=Math.sin(d);
@@ -140,7 +144,10 @@ export function background(scene,localAxis=null){
   // Panorama centre and upper pole, ICRS Galactic centre and Galactic north.
   const gc=direction(17.7603,-28.9362),gn=direction(12.8573,27.1283);
   sky.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(gc,gn,V().crossVectors(gc,gn).normalize()));
-  catalog??=fetch('assets/hyg-bright.json').then(r=>r.json());
+  catalog??=fetch('assets/hyg-bright.json').then(r=>{
+    if(!r.ok)throw new Error('assets/hyg-bright.json returned HTTP '+r.status);
+    return r.json();
+  });
   root.userData.ready=catalog.then(rows=>{
     const xyz=[],rgb=[],sizes=[],binary=[];let alpha;
     for(const [ra,dec,mag,ci,hip] of rows){
@@ -172,6 +179,6 @@ export function background(scene,localAxis=null){
       attr.needsUpdate=true;
     };
     root.userData.alpha=alpha;root.userData.count=rows.length;assetReady();
-  });
+  }).catch(reportError);
   return root;
 }

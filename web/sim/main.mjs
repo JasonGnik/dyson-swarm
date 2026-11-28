@@ -1,7 +1,14 @@
-import {FlightView} from './flight-view.mjs';
+import {reportError} from './diagnostics.mjs';
 import {DAY} from './physics.mjs';
 
 const $=id=>document.getElementById(id);
+function eventError(e){
+  if(e.error)return e.error;
+  const location=e.filename?' at '+e.filename+':'+e.lineno+':'+e.colno:'';
+  return new Error((e.message||'Script failed to load')+location);
+}
+window.addEventListener('error',e=>reportError(eventError(e)));
+window.addEventListener('unhandledrejection',e=>reportError(e.reason));
 const numbers=n=>n.toLocaleString('en-US',{maximumFractionDigits:1});
 const sci=(v,unit)=>v.toExponential(3)+' '+unit;
 function rows(id,entries){
@@ -36,7 +43,9 @@ async function open(){
     dt.textContent=label;dd.textContent=value+'%';row.append(dt,dd);split.append(row);
   }
   allocation.append(split);
-  const view=new FlightView($('flightCanvas'),p),worker=new Worker('worker.mjs',{type:'module'});
+  const canvas=$('flightCanvas'),still=$('still'),live=document.querySelector('#stage .live');
+  let view,worker,contextLost=false;
+  const failedScenes=new Set();
   let scene=0,free=false,state,busy=true,messages=0,previous=performance.now(),pending=0,lastUI=0;
   const articles={
     collector:`The reference collector spans ${p.collector_span_m} m and has ${numbers(p.reference_collector_m2)} m² of projected collecting area. The swarm view enlarges one example.`,
@@ -59,11 +68,23 @@ async function open(){
   rows('power',[['Collected sunlight',sci(p.power_total_W,'W')],['Polar beam system',sci(p.power_polar_W,'W')],['Planet control',sci(p.power_planets_W,'W')],['Comet shepherds',sci(p.power_shepherds_W,'W')],['Separate computer budget','0%']]);
   const emitted=p.power_polar_W*p.polar_conversion.concentrated_sun_to_DC*p.polar_conversion.DC_to_light;
   $('beamNote').textContent=`After conversion losses, the polar lasers emit ${sci(emitted,'W')} (${(100*emitted/p.power_total_W).toFixed(2)}% of collected sunlight). Installed capacity includes 5% reserve.`;
+  function showStill(){
+    const src='assets/story-'+(scene+1)+'.jpg';
+    if(still.getAttribute('src')!==src)still.src=src;
+    still.alt=scenes[scene][2];still.hidden=false;live.hidden=true;
+  }
+  function cameraAvailable(){return !!view&&!!state&&!contextLost&&!failedScenes.has(scene);}
+  function nextLabel(){
+    let label='Next';
+    if(free||scene===6)label=!free&&cameraAvailable()?'Explore freely':'Restart guide';
+    $('next').replaceChildren(label,Object.assign(document.createElement('span'),{textContent:' →'}));
+  }
   function navigate(i,explore=false){
-    const sameView=i===scene&&view.drawn&&view.settled;
-    scene=i;free=explore;
-    view.setStep(i);
-    if(explore){
+    const sameView=i===scene&&view?.drawn&&view.settled;
+    scene=i;free=explore&&cameraAvailable();
+    view?.setStep(i);
+    if(!still.hidden||!cameraAvailable())showStill();
+    if(free){
       if(sameView)view.explore();else view.freeOnArrival=true;
     }
     const [label,title,sentence]=scenes[i];
@@ -72,14 +93,18 @@ async function open(){
     $('counter').textContent=free?'Free camera':i===6?'Journey complete':'Scene '+String(i+1).padStart(2,'0')+' / 06';
     $('figure').textContent=free?'Free camera':i===6?'Overview':'Fig. '+String(i+1).padStart(2,'0');
     $('flightCanvas').setAttribute('aria-label',free?'Free camera around the live solar system':title+'. '+sentence);
-    $('allocation').hidden=i!==1;$('detail').hidden=i!==4;$('back').disabled=i===0&&!free;
-    $('next').replaceChildren(free?'Restart guide':i===6?'Explore freely':'Next',Object.assign(document.createElement('span'),{textContent:' →'}));
+    $('allocation').hidden=i!==1;$('detail').hidden=i!==4||!!view?.insetFailed;$('back').disabled=i===0&&!free;
+    nextLabel();
     chapterButtons.forEach((b,j)=>j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));
     document.body.classList.toggle('free',free);document.body.dataset.scene=free?'free':String(i+1);
     $('article').value=['collector','relay','relay','relay','receiver','shepherd','collector'][i];$('article').onchange();
   }
   const back=()=>{if(free)navigate(6);else if(scene>0)navigate(scene-1);};
-  const next=()=>{if(free)navigate(0);else if(scene===6)navigate(6,true);else navigate(scene+1);};
+  const next=()=>{
+    if(free||scene===6&&!cameraAvailable())navigate(0);
+    else if(scene===6)navigate(6,true);
+    else navigate(scene+1);
+  };
   $('back').onclick=back;$('next').onclick=next;
   document.addEventListener('keydown',e=>{
     if(e.altKey||e.metaKey||e.ctrlKey||e.target.closest('#engineers')||free)return;
@@ -92,9 +117,33 @@ async function open(){
     rows('forces',state.forces.slice(1).map((f,i)=>[p.planets[i].name,sci(Math.hypot(...f),'N')]));
   }
   $('engineers').addEventListener('toggle',instruments);
-  worker.onmessage=({data})=>{state=data;busy=false;messages++;$('loading').hidden=true;};
-  worker.onerror=e=>{$('loading').hidden=false;$('loading').textContent=e.message;};
-  worker.postMessage({params:p});
+  function stopWorker(error){
+    worker?.terminate();worker=null;live.hidden=true;$('loading').hidden=true;
+    reportError(error);nextLabel();
+  }
+  try{
+    // The preceding release used the bare URL and an incompatible reset message.
+    worker=new Worker(new URL('./worker.mjs?story=1',import.meta.url),{type:'module'});
+    worker.onmessage=({data})=>{
+      if(data?.type==='error'){stopWorker(data.error);return;}
+      const n=p.planets.length;
+      if(!data?.track||data.planets?.length!==n||data.orbits?.length!==n||data.forces?.length!==n+1){
+        stopWorker(new Error('Incompatible story worker response'));return;
+      }
+      state=data;busy=false;messages++;$('loading').hidden=true;
+      if(messages===1)nextLabel();
+    };
+    worker.onerror=e=>{e.preventDefault();stopWorker(eventError(e));};
+    worker.postMessage({params:p});
+  }catch(error){stopWorker(error);}
+  try{
+    const {FlightView}=await import('./flight-view.mjs');
+    view=new FlightView(canvas,p);view.setStep(scene);nextLabel();
+  }catch(error){reportError(error);$('loading').hidden=true;}
+  canvas.addEventListener('webglcontextlost',()=>{
+    contextLost=true;showStill();nextLabel();reportError(new Error('WebGL context lost'));
+  });
+  canvas.addEventListener('webglcontextrestored',()=>{contextLost=false;failedScenes.clear();nextLabel();});
   // Two simulated days per real second, in direct quarter-day batches.
   // Discard time spent in a background tab, preserving the live epoch.
   const quantum=DAY/4;
@@ -102,19 +151,25 @@ async function open(){
   function frame(now){
     if(state&&!document.hidden){
       pending+=Math.max(0,now-previous)*2*DAY/1000;
-      if(!busy&&pending>=quantum){
+      if(worker&&!busy&&pending>=quantum){
         const ticks=Math.floor(pending/quantum);pending-=ticks*quantum;busy=true;worker.postMessage({ticks});
       }
-      view.draw(state,now);
+      if(cameraAvailable()){
+        try{
+          view.draw(state,now);still.hidden=true;live.hidden=!worker;
+        }catch(error){
+          failedScenes.add(scene);navigate(scene);reportError(error);
+        }
+      }
       if(now-lastUI>500){instruments();lastUI=now;}
     }
     previous=now;requestAnimationFrame(frame);
   }
-  window.swarmDebug={snapshot:()=>state&&({solar:state,messages}),visual:()=>({
-    scene,free,settled:view.settled,stars:view.sky.userData.count,gravity:view.planets.filter(o=>view.planetGroup.visible&&o.gravity.visible).length,
-    loaded:['collector','relay','receiver','shepherd'].filter(k=>view[k].children.length),
+  window.swarmDebug={snapshot:()=>state&&({solar:state,messages}),visual:()=>view?({
+    scene,free,fallback:!still.hidden,settled:view.settled,stars:view.sky.userData.count,gravity:view.planets.filter(o=>view.planetGroup.visible&&o.gravity.visible).length,
+    loaded:['collector','relay','receiver','shepherd'].filter(k=>view[k].userData.loaded),
     eye:view.cam.position.toArray(),parcels:view.jet.jet.geometry.instanceCount,triangles:view.renderer.info.render.triangles
-  })};
+  }):({scene,free,fallback:true})};
   requestAnimationFrame(frame);
 }
-open().catch(e=>{$('loading').textContent=e.message;console.error(e);});
+open().catch(error=>{$('loading').hidden=true;reportError(error);});

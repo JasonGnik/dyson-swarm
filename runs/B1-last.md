@@ -1,0 +1,5 @@
+Reproduced the exact `count` error by serving the previous release’s worker to the new story page. Both releases used the same worker URL, but expected different startup messages. The older worker read `run.count` before initialization, so the stage never received its first frame. Jason’s original cache and Mac GPU remain unverified. [Stack trace and reproduction](/workspace/dyson-swarm/design/sim/live/BUGFIX_NOTES.md)
+
+The fix versions the worker URL. Missing models now leave visible markers, and a failed renderer leaves a navigable illustrated guide. Visitors see a short note. Error details and stacks go to the collapsed **For engineers** drawer and console.
+
+**All 32 tests passed**, including eight new startup and fault cases. Both the untouched Git HEAD and a separate fresh clone with the uncommitted fix loaded and advanced at **1440×900, DPR 2**, with zero console errors or page exceptions after a cache-disabled reload. [Test results](/workspace/dyson-swarm/design/sim/live/TESTS.md)

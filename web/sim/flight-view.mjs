@@ -4,10 +4,11 @@ import * as T from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {MeshoptDecoder} from '../collector/vendor/meshoptimizer/meshopt_decoder.module.js';
-import {V,up,photosphere,background} from './optics.mjs';
+import {V,up,photosphere,background,textureError} from './optics.mjs';
 import {studio} from './hardware.mjs';
 import {CameraMove} from './camera.mjs';
 import {Outflow} from './plume.mjs';
+import {reportError} from './diagnostics.mjs';
 
 const tau=2*Math.PI, gold=0xffc07b, blue=0x87dfef, rockTone=0x555352;
 const ecliptic=([x,y,z])=>V(x,z,-y);
@@ -32,11 +33,18 @@ function arrow(parent,color,width){
   };
   return group;
 }
-function model(parent,asset){
+const assets=new Map();
+const markerGeometry=new T.OctahedronGeometry(.15);
+const markerMaterial=new T.MeshBasicMaterial({color:0xf2c98a});
+function model(parent,asset,level=0){
   const obj=new T.Group();parent.add(obj);
-  obj.userData.ready=loader.loadAsync('assets/'+asset+'.glb').then(({scenes})=>{
-    obj.add(scenes[0]);return scenes;
-  });
+  const marker=new T.Mesh(markerGeometry,markerMaterial);obj.add(marker);
+  if(!assets.has(asset))assets.set(asset,loader.loadAsync('assets/'+asset+'.glb'));
+  assets.get(asset).then(({scenes})=>{
+    const source=scenes[level]??scenes[0];
+    if(!source)throw new Error('No scene in '+asset+'.glb');
+    obj.add(source.clone());obj.remove(marker);obj.userData.loaded=true;
+  }).catch(reportError);
   return obj;
 }
 function mesh(parent,geometry,material){
@@ -102,6 +110,10 @@ export class FlightView{
   constructor(canvas,p){
     this.canvas=canvas;this.p=p;this.scene=new T.Scene();this.cam=new T.PerspectiveCamera(38,1,.025,160);
     this.renderer=new T.WebGLRenderer({canvas,antialias:true,powerPreference:'low-power'});
+    this.renderer.debug.onShaderError=(gl,program,vertex,fragment)=>{
+      reportError(new Error([gl.getProgramInfoLog(program),gl.getShaderInfoLog(vertex),
+        gl.getShaderInfoLog(fragment)].filter(Boolean).join('\n') || 'Shader program failed to link'));
+    };
     this.renderer.setPixelRatio(Math.min(devicePixelRatio,1.25));this.renderer.toneMapping=T.ACESFilmicToneMapping;
     this.sky=background(this.scene);this.root=new T.Group();this.scene.add(this.root);
     studio(this.scene);const key=new T.DirectionalLight(0xffeed4,2.6);key.position.set(-3,5,6);this.scene.add(key);
@@ -114,13 +126,13 @@ export class FlightView{
       const unit=new T.Group();unit.position.copy(v);unit.scale.setScalar(.21);unit.quaternion.setFromUnitVectors(up,V(0,1,0).sub(v).normalize());this.relays.add(unit);return unit;
     });
     this.relay=model(this.relayUnits[0],'relay');
-    this.relay.userData.ready.then(scenes=>this.relayUnits.slice(1).forEach(obj=>obj.add(scenes[1].clone())));
+    this.relayUnits.slice(1).forEach(unit=>model(unit,'relay',1));
     // Show one complete route, from a collecting panel via a limb relay.
     this.feed=new T.Group();this.root.add(this.feed);
     const end=this.relayUnits[4].position,start=end.clone().add(V(-.12,-.94,.57));
     this.feeder=new T.Group();this.feeder.position.copy(start);this.feeder.rotation.set(1.05,.22,-.5);
     this.feeder.scale.setScalar(.65);this.feed.add(this.feeder);
-    this.collector.userData.ready.then(s=>this.feeder.add(s[0].clone()));
+    model(this.feeder,'collector');
     const path=end.clone().sub(start);
     for(const [radius,opacity] of [[.028,.12],[.014,.24],[.005,.76]]){
       const shaft=mesh(this.feed,new T.CylinderGeometry(radius,radius,path.length(),10),
@@ -141,9 +153,11 @@ export class FlightView{
     this.target=V();this.move=new CameraMove();this.step=0;this.free=false;this.tags=new Map();
     this.controls=new OrbitControls(this.cam,canvas);this.controls.enabled=false;
     this.controls.minDistance=.7;this.controls.maxDistance=60;
-    this.resize=new ResizeObserver(()=>{const w=canvas.clientWidth,h=canvas.clientHeight;
-      this.renderer.setSize(w,h,false);this.cam.aspect=w/h;this.cam.updateProjectionMatrix();
-    });this.resize.observe(canvas);
+    const resize=()=>{
+      const w=canvas.clientWidth,h=canvas.clientHeight;
+      if(w&&h){this.renderer.setSize(w,h,false);this.cam.aspect=w/h;this.cam.updateProjectionMatrix();}
+    };
+    resize();this.resize=new ResizeObserver(resize);this.resize.observe(canvas);
   }
   display(xyz){
     const v=ecliptic(xyz).applyQuaternion(this.northRotation),r=v.length();
@@ -154,8 +168,10 @@ export class FlightView{
     const texture=new T.TextureLoader(),group=new T.Group();this.root.add(group);
     const sizes=[.13,.22,.24,.16,.49,.43,.32,.31];
     const objects=this.p.planets.map(({name},i)=>{
-      const map=texture.load('assets/'+name.toLowerCase()+'.jpg');map.colorSpace=T.SRGBColorSpace;
-      const body=mesh(group,new T.SphereGeometry(sizes[i],40,28),new T.MeshStandardMaterial({map,roughness:1}));
+      const material=new T.MeshStandardMaterial({roughness:1});
+      const url='assets/'+name.toLowerCase()+'.jpg';
+      texture.load(url,map=>{map.colorSpace=T.SRGBColorSpace;material.map=map;material.needsUpdate=true;},undefined,textureError(url));
+      const body=mesh(group,new T.SphereGeometry(sizes[i],40,28),material);
       if(name==='Saturn'){
         const ring=mesh(body,new T.RingGeometry(.55,.90,64),new T.MeshBasicMaterial({color:0xc8aa82,side:T.DoubleSide,transparent:true,opacity:.73}));
         ring.rotation.x=1.17;
@@ -164,10 +180,8 @@ export class FlightView{
       return {body,orbit,gravity:arrow(group,blue,.037),receiver:new T.Group()};
     });
     this.receiver=model(objects[2].receiver,'receiver');
-    this.receiver.userData.ready.then(scenes=>{
-      this.inset.add(scenes[0].clone());
-      objects.forEach((o,i)=>{if(i!==2)o.receiver.add(scenes[1].clone());});
-    });
+    model(this.inset,'receiver');
+    objects.forEach((o,i)=>{if(i!==2)model(o.receiver,'receiver',1);});
     objects.forEach(({receiver})=>{receiver.scale.setScalar(.51);receiver.rotation.x=.55;group.add(receiver);});
     this.planetGroup=group;return objects;
   }
@@ -177,9 +191,8 @@ export class FlightView{
     this.shepherd=model(assembly,'shepherd');this.shepherd.position.set(.20,-.33,.57);
     this.shepherd.scale.setScalar(.82);this.shepherd.rotation.set(.92,-.28,.2);
     const spare=new T.Group();spare.position.set(1.85,.86,-1.3);spare.scale.setScalar(.35);
-    region.add(spare);rockyBody(spare);this.shepherd.userData.ready.then(s=>{
-      const helper=s[1].clone();helper.position.set(.25,-.4,.3);helper.scale.setScalar(.58);spare.add(helper);
-    });
+    region.add(spare);rockyBody(spare);
+    const helper=model(spare,'shepherd',1);helper.position.set(.25,-.4,.3);helper.scale.setScalar(.58);
     line(region,Array.from({length:96},(_,i)=>cometPoint(i/95)),blue,.87);
     line(region,[cometPoint(.18),V(-2.9,-.26,.05)],0xe0b893,.8,true);
     const nudge=arrow(assembly,blue,.025);nudge.place(V(-.22,.40,0),V(-.22,1.05,0),.19);
@@ -277,12 +290,18 @@ export class FlightView{
     if(this.freeOnArrival&&now>=this.move.end){this.explore();this.freeOnArrival=false;}
     this.lastFrame=now;this.sky.position.copy(this.cam.position);this.scene.updateMatrixWorld(true);
     this.renderer.render(this.scene,this.cam);
-    if(step===4){
+    if(step===4&&!this.insetFailed){
       const el=document.getElementById('detail'),w=el.clientWidth,h=el.clientHeight;
       const x=el.offsetLeft+1,y=this.canvas.clientHeight-el.offsetTop-h-1;
       this.renderer.setViewport(x,y,w,h);this.renderer.setScissor(x,y,w,h);this.renderer.setScissorTest(true);
-      this.renderer.render(this.inset,this.insetCam);this.renderer.setScissorTest(false);
-      this.renderer.setViewport(0,0,this.canvas.clientWidth,this.canvas.clientHeight);
+      try{
+        this.renderer.render(this.inset,this.insetCam);
+      }catch(error){
+        this.insetFailed=true;el.hidden=true;reportError(error);
+      }finally{
+        this.renderer.setScissorTest(false);
+        this.renderer.setViewport(0,0,this.canvas.clientWidth,this.canvas.clientHeight);
+      }
     }
     this.drawn=true;this.settled=now>=this.move.end;
     for(const {tag,leader} of this.tags.values())tag.hidden=leader.hidden=true;

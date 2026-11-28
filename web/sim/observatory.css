@@ -315,13 +315,39 @@ body.free canvas {
   padding-bottom:3px;
 }
 
-#loading {
+#still {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  background:#06080c;
+  z-index:1;
+}
+
+#visualErrors {
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+}
+
+#visualNote, #loading {
+  z-index:2;
   position:absolute;
   left:50%;
   top:50%;
   transform:translate(-50%,-50%);
   background:#17191d;
   padding:12px;
+}
+
+#visualNote {
+  top:auto;
+  bottom:8px;
+  transform:translateX(-50%);
+  width:max-content;
+  max-width:95%;
+  padding:4px 8px;
+  font-size:12px;
 }
 
 #allocation {
