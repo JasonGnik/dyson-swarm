@@ -123,6 +123,24 @@ def generate():
     take("active", exports+"sim_params.json", "profiles.active")
     take("active_climate", exports+"caplan_design.json", "active.climate")
     take("active_open_checks", exports+"gate_D.json", "open_checks")
+    # All three allocations use captured sunlight at full thrust, upstream of losses.
+    # swarm_requirements contains the older outflow_working case and the shared
+    # collector reference. Its older customer budget is a different mission.
+    for name, key in (
+        ("power_total_W", "swarm.total_collector_W"),
+        ("power_polar_W", "escape.polar_collector_W"),
+        ("power_planets_W", "swarm.planet_collector_W"),
+        ("power_shepherds_W", "swarm.cloud_collector_W"),
+        ("power_rated_W", "swarm.rated_W"),
+        ("polar_conversion", "escape.chain"),
+        ("shepherd_unit_force_N", "comet_defense.unit_force_N"),
+    ):
+        take(name, exports+"caplan_design.json", "active."+key)
+    take("reference_collector_m2", exports+"swarm_requirements.json",
+         "outflow_working.collector_comparison.projected_aperture_per_v2_m2")
+    if not math.isclose(sum(values[k] for k in ("power_polar_W", "power_planets_W",
+                                                "power_shepherds_W")), values["power_total_W"]):
+        raise ValueError("Active full-thrust allocations do not close")
     return dict(schema=3, values=values, provenance=sources)
 
 

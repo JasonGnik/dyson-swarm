@@ -25,8 +25,8 @@ export class Outflow {
       float kelvin=3200.+18800.*exp(-3.8*age);
       vec3 temp=mix(vec3(.69,.30,.12),vec3(.91,.85,.74),smoothstep(3200.,6500.,kelvin));
       temp=mix(temp,vec3(.29,.51,.90),smoothstep(6500.,17000.,kelvin));
-      temp=mix(temp,vec3(1.80,1.42,.98),exp(-age*25.));
-      gl_FragColor=vec4(temp,density*power*weight*(.022+.047*rand));
+      temp=mix(temp,vec3(.96,.72,.42),exp(-age*25.));
+      gl_FragColor=vec4(temp,density*power*weight*(.024+.040*rand));
       #include <tonemapping_fragment>
       #include <colorspace_fragment>
       }`}));
@@ -40,7 +40,7 @@ export class Outflow {
     const positions=[],attrs=[],normals=[];
     for(const v of this.emitters.filter((_,i)=>i%2===0)){
       const end=V(0,1.01,0),axis=end.clone().sub(v).normalize(),u=V().crossVectors(axis,up).normalize(),w=V().crossVectors(axis,u);
-      const at=(t,a)=>v.clone().lerp(end,t).addScaledVector(u,.013*(1.-.7*t)*Math.cos(a)).addScaledVector(w,.013*(1.-.7*t)*Math.sin(a));
+      const at=(t,a)=>v.clone().lerp(end,t).addScaledVector(u,.032*(1.-.6*t)*Math.cos(a)).addScaledVector(w,.032*(1.-.6*t)*Math.sin(a));
       for(let j=0;j<8;j++){const a=j*Math.PI/4,b=(j+1)*Math.PI/4;
         for(const [t,k] of [[0,a],[1,a],[0,b],[0,b],[1,a],[1,b]]){positions.push(...at(t,k).toArray());attrs.push(t);normals.push(...u.clone().multiplyScalar(Math.cos(k)).addScaledVector(w,Math.sin(k)).toArray());}
       }
@@ -48,7 +48,7 @@ export class Outflow {
     const beams=new T.BufferGeometry();beams.setAttribute('position',new T.Float32BufferAttribute(positions,3));beams.setAttribute('normal',new T.Float32BufferAttribute(normals,3));beams.setAttribute('along',new T.Float32BufferAttribute(attrs,1));
     this.beams=new T.Mesh(beams,new T.ShaderMaterial({uniforms:this.uniforms,transparent:true,depthWrite:false,side:T.FrontSide,blending:T.AdditiveBlending,
       vertexShader:'attribute float along;varying float f;varying vec3 n,v;void main(){f=along;n=normalMatrix*normal;vec4 e=modelViewMatrix*vec4(position,1.);v=-e.xyz;gl_Position=projectionMatrix*e;}',
-      fragmentShader:`uniform float power;varying float f;varying vec3 n,v;void main(){float soft=pow(abs(dot(normalize(n),normalize(v))),2.);gl_FragColor=vec4(.42,.65,.71,.042*soft*power*(.12+sin(3.14159*f)));
+      fragmentShader:`uniform float power,phase;varying float f;varying vec3 n,v;void main(){float soft=pow(abs(dot(normalize(n),normalize(v))),2.);gl_FragColor=vec4(.22,.83,1.,.72*soft*power*(.55+.45*sin(3.14159*f))*(.82+.18*cos(12.56637*(f-phase))));
       #include <tonemapping_fragment>
       #include <colorspace_fragment>
       }`}));

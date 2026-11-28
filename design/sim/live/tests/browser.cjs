@@ -1,170 +1,84 @@
-// Use the same static entry point, UI controls and production module worker as a visitor.
+// Exercise the production guide on loopback, optionally recording the frames
+// from this same tour. A single browser and renderer serve every camera.
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright-core');
-const screens=process.env.REPLAY_SCREENS || path.join(__dirname,'../screens');
-const address=process.argv[2], errors=[],external=[];
-const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/usr/bin/chromium','/usr/bin/google-chrome'].find(fs.existsSync);
+const address=process.argv[2],capture=process.argv.includes('--capture');
+const screens=path.join(__dirname,'../screens');
 (async()=>{
-  const browser=await chromium.launch({executablePath,headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+  const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_BIN||
+    ['/opt/google/chrome/chrome','/usr/bin/chromium'].find(fs.existsSync),
+    args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
   try{
-    const wire=page=>{
-      page.on('pageerror',e=>errors.push(String(e)));
-      page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
-      page.on('request',r=>{if(r.url().startsWith('http')&&new URL(r.url()).origin!==new URL(address).origin)external.push(r.url());});
-      page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url());});
-    };
-    const page=await browser.newPage({viewport:{width:1440,height:1080},deviceScaleFactor:1});
-    wire(page);
-    const wait=fn=>page.waitForFunction(fn,null,{timeout:45000});
-    const snap=()=>page.evaluate(()=>swarmDebug.snapshot());
-    const shot=name=>page.screenshot({path:path.join(screens,name+'.png')});
-    const click=selector=>page.locator(selector).click();
-    const play=async(on)=>{
-      const playing=await page.locator('#play').getAttribute('aria-label')==='Pause simulation';
-      if(on!==playing)await click('#play');
-    };
-    await page.goto(address+"?quality=test");
-    await wait(()=>window.swarmDebug?.snapshot()?.messages>=4);
-    const start=await snap(),year=31557600,myr=year*1e6;
-    assert.equal(start.view,'solar');
-    assert.equal(await page.locator('[data-view="solar"]').getAttribute('aria-pressed'),'true');
-    assert.equal(await page.locator('#design,#density').count(),0);
-    assert(!/as drawn|areal density|failing|custom mass/i.test(await page.locator('aside').innerText()));
-    assert.equal(start.solar.planets.length,8);
-    assert.equal(start.ladder,'v2');
-    assert.deepEqual(await page.locator('#ladder option').evaluateAll(nodes=>nodes.map(o=>o.value)),['v1','v2']);
-    await play(false);
-    await page.locator('#cursor').fill('2580');
-    await wait(()=>swarmDebug.snapshot()?.solar.track.t>3e5*31557600);
-    await play(true);
-    await wait(()=>!swarmDebug.snapshot().solar.hybrid&&Number(document.querySelector('#flightCanvas').dataset.parcels)>50);
-    await play(false);
-    await click('#forces summary');
-    await wait(()=>document.querySelectorAll('#forceRows dt').length===8);
-    await shot('v2_solar_system');
-    await click('#plumeView');
-    assert.equal(await page.locator('#plumeView').getAttribute('aria-pressed'),'true');
-    await shot('v2_sun_plume');
-    await click('#plumeView');
-    await click('#forces summary');
-    await page.locator('#speed').selectOption(String(1000*year));
-    await play(true);await wait(()=>swarmDebug.snapshot().solar.hybrid);await play(false);
-    await page.locator('#cursor').fill('5042');
-    await wait(()=>swarmDebug.snapshot().solar.track.sign===-1);
-    await page.locator('#follow').uncheck();
-    const fastState=(await snap()).solar;
-    assert(fastState.hybrid && Math.abs(fastState.track.t/myr-.6)<.001);
-    assert(Math.abs(parseFloat(await page.locator('#distance').innerText())-fastState.track.x)<.0001);
-    await shot('v2_warp');
-    await page.locator('#follow').check();
-    await page.locator('#ladder').selectOption('v1');
-    await wait(()=>swarmDebug.snapshot()?.ladder==='v1');
-    await page.locator('#cursor').fill('5042');
-    await wait(()=>swarmDebug.snapshot().solar.track.x>2.18);
-    const slowState=(await snap()).solar;
-    const distanceRateRatio=(fastState.track.x/fastState.track.t)/(slowState.track.x/slowState.track.t);
-    assert(distanceRateRatio>38&&distanceRateRatio<41);
-    await shot('ladder_v1');
-    await click('#restart');await play(true);
-    await page.locator('#speed').selectOption(String(year));
-    await wait(()=>swarmDebug.snapshot().solar.track.t>0.19*31557600);
-    await play(false);
-    assert(!(await snap()).solar.hybrid);
-    await shot('solar_system');
-
-    await page.locator('#speed').selectOption(String(5*myr));
-    await play(true);
-    await wait(()=>swarmDebug.snapshot().solar.track.t>29e6*31557600);
-    await play(false);
-    await page.waitForTimeout(180);
-    const warped=await snap(),track=warped.solar.track;
-    assert(warped.solar.hybrid && track.x>2.185 && track.sign===-1);
-    assert(Math.abs(track.remaining+track.x-4.37)<1e-9);
-    const expected=4.37-0.5*Math.abs(track.comA)*(track.end-track.t)**2/(299792458*year);
-    assert(Math.abs(expected-track.x)<1e-10);
-    assert(Math.abs(parseFloat(await page.locator('#distance').innerText())-expected)<.0001);
-    assert((await page.locator('#distanceUnits').innerText()).includes('AU'));
-    for(const [i,r] of warped.solar.planets.entries()){
-      const au=Math.hypot(...r),o=warped.solar.orbits[i];
-      assert(au>.29 && au<31 && au>=o.a*(1-o.e)-1e-8 && au<=o.a*(1+o.e)+1e-8);
+    const page=await browser.newPage({viewport:capture?{width:1920,height:1080}:{width:1090,height:800},deviceScaleFactor:1});
+    const errors=[];
+    page.on('console',m=>{if(m.type()==='error'){console.error(m.text());errors.push(m.text());}});
+    page.on('pageerror',e=>{console.error(e);errors.push(e.message);});
+    page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url());});
+    page.on('requestfailed',r=>errors.push('Request failed '+r.url()));
+    page.on('request',r=>{if(r.url().startsWith('http')&&new URL(r.url()).origin!==new URL(address).origin)errors.push('Off-site '+r.url());});
+    await page.goto(address);
+    await page.waitForFunction(()=>window.swarmDebug?.snapshot()?.messages>1&&swarmDebug.visual().loaded.length===4&&swarmDebug.visual().stars===8920,null,{timeout:60000}).catch(async e=>{console.error(await page.locator('#loading').textContent(),await page.evaluate(()=>window.swarmDebug?.visual()));throw e;});
+    assert.equal(await page.locator('#engineers').evaluate(el=>el.open),false);
+    assert(await page.locator('#back').isDisabled());
+    const body=await page.locator('body').textContent();
+    assert.doesNotMatch(body,/mirror|ladder|time rate|elapsed time|mission time|polar plume|planets traveling/i);
+    assert.equal(await page.locator('input[type=range],#speed,#cursor,#play,[data-age]').count(),0);
+    assert.equal(await page.locator('select:visible').count(),0);
+    async function ready(i){
+      await page.waitForFunction(i=>swarmDebug.visual().scene===i&&swarmDebug.visual().settled&&
+        document.querySelectorAll('.tag:not([hidden])').length>0,i);
+      assert.equal(await page.locator('#chapters [aria-current=step]').count(),i<6?1:0);
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
     }
-    await page.locator('#follow').uncheck();
-    assert.equal(await page.locator('#flightTitle').innerText(),'Launch frame');
-    await shot('solar_system_warp');
-    await page.locator('#cursor').fill('10000');
-    await wait(()=>swarmDebug.snapshot().solar.track.sign===0);
-    assert.equal((await snap()).solar.track.v,0);
-    await page.locator('#mission').selectOption('push');
-    await wait(()=>swarmDebug.snapshot()?.mission==='push');
-    await page.locator('#cursor').fill('1000');
-    await wait(()=>swarmDebug.snapshot().solar.track.x>1);
-    assert(Math.abs((await snap()).solar.track.x-1.1854153)<.000001);
-    await page.locator('#speed').selectOption('1');
-    await play(true);
-    await wait(()=>!swarmDebug.snapshot().solar.hybrid);
-    await play(false);
-
-    await click('[data-view="system"]');
-    await wait(()=>swarmDebug.snapshot().view==='system');
-    await shot('swarm_full');
-    for(const label of ['#collectorLabel','#mirrorLabel'])assert(await page.locator(label).isVisible());
-    assert(start.tiles===start.operating && start.collectors===3072);
-    const mark=await page.locator('#selection').boundingBox();assert(mark);
-    await click('#next');await wait(()=>swarmDebug.snapshot().selected.i===1);
-    await page.mouse.click(mark.x+mark.width/2,mark.y+mark.height/2);
-    await wait(()=>swarmDebug.snapshot().selected.i!==1);
-    await page.locator('#partType').selectOption('collector');
-    await wait(()=>!swarmDebug.snapshot().selected.tile);
-    assert.equal(await page.locator('#cad').getAttribute('href'),'../collector/');
-    assert((await page.locator('#station').textContent()).includes('46.49'));
-    await click('[data-view="engine"]');
-    await click('[data-age="aged"]');
-    await wait(()=>swarmDebug.snapshot()?.age==='aged');
-    await play(true);
-    await wait(()=>swarmDebug.snapshot().localTime>86400);
-    await play(false);
-    await page.locator('#map').check();
-    await shot('engine_hover');
-    assert.equal((await snap()).selected.status,0);
-    assert.equal(await page.locator('#cad').getAttribute('href'),'../engine/');
-    await page.goto(new URL('../caplan/',address).href);
-    for(const [i,key] of ['polar_relay','planet_trim','comet_shepherd'].entries()){
-      await click('[data-scene="'+key+'"]');
-      await wait(()=>document.querySelector('#loading').hidden);
-      await page.waitForFunction(key=>document.querySelector('[data-scene="'+key+'"]').getAttribute('aria-pressed')==='true',key);
-      assert.equal(await page.locator('#readiness').innerText(),'FUTURE-TECH');
-      await click('#explode');assert.equal(await page.locator('#explode').getAttribute('aria-pressed'),'true');
-      await page.locator('#parts').selectOption('2');
-      assert((await page.locator('#mass').innerText()).includes('kg'));
-      if(i===0){
-        await click('#explode');
-        const box=await page.locator('#model').boundingBox();
-        let picked=false;
-        for(const [u,v] of [[.60,.52],[.40,.45],[.50,.42],[.36,.53],[.55,.60]]){
-          const x=box.x+box.width*u,y=box.y+box.height*v;
-          await page.mouse.move(x,y);
-          if(await page.locator('#hover').isVisible()){
-            await page.mouse.click(x,y);picked=true;break;
-          }
-        }
-        assert(picked && await page.locator('#parts').inputValue()!=='0');
-        await page.locator('#parts').selectOption('8');
-        await page.screenshot({path:path.join(screens,'caplan_viewer.png')});
-      }
+    async function photo(file){if(capture)console.log('Recording',file);if(capture)await page.screenshot({path:path.join(screens,'story_'+file+'.png'),timeout:60000});}
+    for(let i=0;i<7;i++){
+      if(i>0){if(i%2)await page.locator('#next').click();else await page.keyboard.press('ArrowRight');}
+      await ready(i);
+      const expected=[
+        ['Sunlight collector','Swarm around the Sun'],['Heated north pole','Polar relay','Sunlight collector'],
+        ['Heated north pole','Escaping gas'],['Push on the Sun','Escaping gas'],
+        ['Orbit helper · Earth','Gravity pulls inward'],['Comet shepherd','Comet','Nudged path','Old path'],
+        ['Our solar system']
+      ];
+      assert.deepEqual((await page.locator('.tag:visible').allTextContents()).sort(),expected[i].sort());
+      if(i===1)assert.match(await page.locator('#allocation').textContent(),/81.06%.*18.80%.*0.14%.*computing0%/);
+      if(i===2)assert(await page.evaluate(()=>swarmDebug.visual().parcels>50));
+      if(i===4)assert.equal(await page.evaluate(()=>swarmDebug.visual().gravity),8);
+      if(i===6)assert.match(await page.locator('#sentence').textContent(),/4.37 light-years.*1.19 million years.*braking/);
+      await photo(i===6?'end':i+1);
     }
-    await click('details.context summary');
-    await page.locator('#branch').selectOption('primary');
-    await wait(()=>document.querySelector('#legend').textContent.startsWith('FUSION'));
-    await click('#explode');assert.equal(await page.locator('#explode').getAttribute('aria-pressed'),'true');
-    await page.close();
-    const mobile=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
-    wire(mobile);await mobile.goto(address+"?quality=test");
-    await mobile.waitForFunction(()=>window.swarmDebug?.snapshot()?.messages>=4);
-    await mobile.screenshot({path:path.join(screens,'mobile.png'),fullPage:true});
-    assert(await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
-    await mobile.close();
-    assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
-    console.log(JSON.stringify({chromium:browser.version(),v2Myr:fastState.track.t/myr,v2Ly:fastState.track.x,distanceRateRatio,warpMyr:track.t/myr,warpLy:track.x,errors,external}));
+    await page.getByRole('button',{name:'Explore freely'}).click();
+    await page.waitForFunction(()=>swarmDebug.visual().free);
+    const eyes=()=>page.evaluate(()=>swarmDebug.visual().eye);
+    const pre=await eyes(),box=await page.locator('canvas').boundingBox();
+    const x=box.x+box.width/2,y=box.y+box.height/2;
+    await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x+90,y+36,{steps:4});await page.mouse.up();
+    assert.notDeepEqual(await eyes(),pre);
+    await page.locator('#chapters button').nth(2).click();
+    await page.waitForFunction(()=>swarmDebug.visual().free&&swarmDebug.visual().scene===2&&swarmDebug.visual().settled);
+    await page.locator('#back').click();
+    for(let i=5;i>=0;i--){
+      if(i%2)await page.keyboard.press('ArrowLeft');else await page.locator('#back').click();
+      assert.equal(await page.locator('body').getAttribute('data-scene'),String(i+1));
+    }
+    const state=await page.evaluate(()=>swarmDebug.snapshot().solar);
+    assert(state.track.active&&!state.hybrid&&state.planets.length===8&&state.orbits.every(o=>o.e<1));
+    assert(state.track.flow>1e14&&state.forces.length===9);
+    await page.locator('#engineers>summary').click();
+    await page.locator('#article').selectOption('shepherd');
+    assert.match(await page.locator('#articleInfo').textContent(),/reference comet/);
+    await page.waitForFunction(()=>document.querySelector('#engineers').open&&document.querySelectorAll('#telemetry div').length===6);
+    assert.equal(await page.locator('#articleModel').getAttribute('href'),'assets/shepherd.glb');
+    assert.equal(await page.locator('#forces div').count(),8);
+    await page.locator('#engineers>summary').click();
+    await page.setViewportSize({width:412,height:844});await page.locator('#chapters button').nth(1).click();
+    await ready(1);
+    assert.deepEqual((await page.locator('.tag:visible').allTextContents()).sort(),['Heated north pole','Polar relay','Sunlight collector']);
+    await page.evaluate(()=>scrollTo(0,0));await photo('mobile');
+    for(const sel of ['#sentence','#back','#next','#engineers>summary']){
+      const bounds=await page.locator(sel).boundingBox();assert(bounds.x>=0&&bounds.x+bounds.width<=413);
+    }
+    assert.deepEqual(errors,[]);console.log('Six scenes, end, free camera, reverse navigation, drawer, mobile and direct integration passed. Zero browser or request errors.');
   }finally{await browser.close();}
-})().catch(e=>{console.error(e);process.exitCode=1;});
+})().catch(err=>{console.error(err);process.exitCode=1;});

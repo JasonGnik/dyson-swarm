@@ -2525,7 +2525,20 @@
       "planet_force_transfer",
       "actual_comet_risk",
       "stellar_and_climate_response"
-    ]
+    ],
+    "power_total_W": 3.011307192453204e+26,
+    "power_polar_W": 2.4410914557794994e+26,
+    "power_planets_W": 5.6614320293580985e+25,
+    "power_shepherds_W": 4.072533737894763e+23,
+    "power_rated_W": 3.161872552075864e+26,
+    "polar_conversion": {
+      "concentrated_sun_to_DC": 0.78,
+      "DC_to_light": 0.94,
+      "optical_delivery": 0.97,
+      "received_to_escape_work": 0.9
+    },
+    "shepherd_unit_force_N": 30.7451051388691,
+    "reference_collector_m2": 471.6934876249998
   },
   "provenance": {
     "L_sun_W": {
@@ -2861,6 +2874,38 @@
     "active_open_checks": {
       "file": "design/engine/caplan/exports/gate_D.json",
       "key": "open_checks"
+    },
+    "power_total_W": {
+      "file": "design/engine/caplan/exports/caplan_design.json",
+      "key": "active.swarm.total_collector_W"
+    },
+    "power_polar_W": {
+      "file": "design/engine/caplan/exports/caplan_design.json",
+      "key": "active.escape.polar_collector_W"
+    },
+    "power_planets_W": {
+      "file": "design/engine/caplan/exports/caplan_design.json",
+      "key": "active.swarm.planet_collector_W"
+    },
+    "power_shepherds_W": {
+      "file": "design/engine/caplan/exports/caplan_design.json",
+      "key": "active.swarm.cloud_collector_W"
+    },
+    "power_rated_W": {
+      "file": "design/engine/caplan/exports/caplan_design.json",
+      "key": "active.swarm.rated_W"
+    },
+    "polar_conversion": {
+      "file": "design/engine/caplan/exports/caplan_design.json",
+      "key": "active.escape.chain"
+    },
+    "shepherd_unit_force_N": {
+      "file": "design/engine/caplan/exports/caplan_design.json",
+      "key": "active.comet_defense.unit_force_N"
+    },
+    "reference_collector_m2": {
+      "file": "design/engine/caplan/exports/swarm_requirements.json",
+      "key": "outflow_working.collector_comparison.projected_aperture_per_v2_m2"
     }
   }
 }
