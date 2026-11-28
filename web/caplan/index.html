@@ -2,14 +2,15 @@
 <title>Solar outflow · Hardware gallery</title><link rel="icon" href="data:,">
 <link rel="stylesheet" href="../collector/museum.css"><link rel="stylesheet" href="../engine/museum.css">
 <style>#legend{letter-spacing:.08em;color:#c6dce2}#part{overflow-wrap:anywhere}.context{border-top:1px solid var(--line);margin-top:20px;padding-top:16px;color:var(--muted)}.context a{color:var(--gold)}#stage select{width:auto}#stage .bar{padding-bottom:12px}</style>
-<script type="importmap">{"imports":{"three":"../collector/vendor/three/runtime/three.module.js","three/addons/":"../collector/vendor/three/examples/jsm/"}}</script></head>
+<script type="importmap">{"imports":{"three":"../collector/vendor/three/runtime/three.module.js","three/addons/":"../collector/vendor/three/examples/jsm/"}}</script><noscript><style>#loading{display:none}</style></noscript></head>
 <body><header><div><a class="kicker" href="../">Jason King / Spacecraft exhibit</a><h1>The solar outflow engine</h1></div><p class="lead">Three machines for a moving Solar System</p></header>
 <main><section id="stage"><div class="bar"><nav aria-label="Hardware scenes"><button data-scene="polar_relay">Polar relay</button><button data-scene="planet_trim">Planet control</button><button data-scene="comet_shepherd">Comet shepherd</button></nav></div>
-<div id="viewport"><canvas id="model" tabindex="0" aria-label="Orbit and inspect the selected CAD article"></canvas><div id="loading" role="status">Opening CAD…</div><span id="hover" hidden></span><div id="legend"></div></div>
+<div id="viewport"><img class="hero-poster" src="../../design/engine/caplan/renders/outflow_engine_photo.png" alt="Solar polar outflow and relay swarm"><canvas id="model" tabindex="0" aria-label="Orbit and inspect the selected CAD article"></canvas><div id="loading" role="status">Opening CAD…</div><span id="hover" hidden></span><div id="legend"></div></div>
 <div class="toolbar"><span>Drag to orbit · Scroll to zoom · Click a part</span><div><button id="explode" aria-pressed="false">Explode</button><button id="reset">Reframe</button></div></div></section>
 <aside><span class="kicker">Part inspector</span><h2 id="part">Polar relay</h2><p id="caption"></p>
 <dl><div><dt>Subsystem</dt><dd id="sub"></dd></div><div><dt>Material</dt><dd id="mat"></dd></div><div><dt>CAD dry mass</dt><dd id="mass"></dd></div><div><dt>Readiness</dt><dd id="readiness"></dd></div></dl>
 <label for="parts">Inspect a component</label><select id="parts"></select><p id="context" class="context"></p>
-<a class="tour" href="../sim/">Fly the two engine designs ↗</a>
+<div class="plates"><a href="../../design/engine/caplan/renders/outflow_engine_photo.png">Outflow photograph ↗</a><a href="../../design/engine/caplan/renders/outflow_engine.png">Labeled diagram ↗</a></div>
+<div class="plates" id="article-plates"><a id="article-photo" href="../../design/engine/caplan/renders/station_or_receiver_photo.png">Relay photograph ↗</a><a id="article-diagram" href="../../design/engine/caplan/renders/station_or_receiver.png">Labeled relay diagram ↗</a></div><a class="tour" href="../sim/">Fly the two engine designs ↗</a>
 <details class="context"><summary>Optional Caplan fusion branch</summary><p>Historical station studies use a separate reactor and two nozzles.</p><label for="branch">Inspect a station module</label><select id="branch"><option value="">Choose a module…</option><option value="reactor">Fusion cartridge</option><option value="primary">Primary nozzle</option><option value="return">Return nozzle</option></select><a href="caplan_overall.glb" download>Download overall CAD</a></details></aside></main>
 <script type="module" src="main.mjs"></script></body></html>

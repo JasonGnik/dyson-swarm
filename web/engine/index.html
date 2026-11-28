@@ -7,11 +7,11 @@
 <link rel="modulepreload" href="../collector/vendor/three/runtime/three.module.js">
 <link rel="modulepreload" href="../collector/vendor/three/runtime/three.core.js">
 <script type="importmap">{"imports":{"three":"../collector/vendor/three/runtime/three.module.js","three/addons/":"../collector/vendor/three/examples/jsm/"}}</script>
-</head><body>
+<noscript><style>#loading{display:none}</style></noscript></head><body>
 <header><div><a class="kicker" href="../">Jason King / Spacecraft exhibit</a><h1>The mirror cap</h1></div><p class="lead">Sunlight leaves toward the south.<br>The Sun gains a push north.</p></header>
 <main><section id="stage" aria-label="Model inspection">
 <div class="bar"><nav id="views" aria-label="Inspection scale"><button data-view="cap">Solar cap</button><button data-view="ring">Ring patch</button><button data-view="bay">Kilometre tile</button><button data-view="cell">Folded cell</button></nav></div>
-<div id="viewport"><canvas id="model" tabindex="0" aria-label="Drag to orbit, scroll to zoom, or select a component to inspect it. The view buttons also navigate the model."></canvas><div id="loading" role="status">Opening the cap…</div><span id="hover" hidden></span><div id="legend"></div>
+<div id="viewport"><img class="hero-poster" src="../../design/engine/exhibit/renders/engine_over_sun_photo.png" alt="Mirror tiles above the solar limb"><canvas id="model" tabindex="0" aria-label="Drag to orbit, scroll to zoom, or select a component to inspect it. The view buttons also navigate the model."></canvas><div id="loading" role="status">Opening the cap…</div><span id="hover" hidden></span><div id="legend"></div>
 <div id="flow" hidden><button id="close" aria-label="Close photon diagram">×</button><span class="kicker">Photon momentum</span><h3>How light moves the Sun</h3>
 <svg viewBox="0 0 320 180" role="img" aria-label="Light reaches the mirror, escapes south past the Sun, and the system recoils north. Schematic angles."><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
 <circle cx="84" cy="124" r="15" fill="#ffc778"/><path d="M47 63Q93 11 153 58" fill="none" stroke="#aabfca" stroke-width="5"/><g fill="none" stroke-width="2" marker-end="url(#arrow)"><path class="ray" d="M89 107L123 43" stroke="#eeb87f"/><path class="ray" d="M123 43L109 161" stroke="#9ad8ea"/><path d="M212 132V49" stroke="#eedda7"/></g><g fill="#e6e5da" font-size="11"><text x="31" y="100">incident</text><text x="119" y="158">escape S</text><text x="224" y="80">net push N</text></g></svg>
@@ -24,6 +24,6 @@
 <details id="earth"><summary>Light at Earth</summary><p>At the equator, 1 AU. Percent of bare sunlight.</p><div id="flux"></div><label><input type="checkbox" id="shade"> Shade the direct solar disk</label><small>Infrared comes from the warm cap. Climate response is open.</small></details>
 <section class="journey"><span class="kicker">Ideal journey · 34.25° travel cap</span><h3>Crossing 4.37 light-years</h3><svg id="chart" viewBox="0 0 300 92" aria-label="Displacement in light-years against time in millions of years, relative to an unforced Sun"></svg><label for="clock">Mission time</label><input id="clock" type="range" min="0" max="1000" value="1000"><output id="position"></output><small>Thrust reverses instantly at halfway.</small></section>
 <details id="orbits"><summary>What happens to the planets?</summary><p id="continuous"></p><p>Solar gravity carries the planets along. The fresh 10 Myr orbital screen also includes the gravity of the cap. Neptune shows the largest change in orbital eccentricity, 0.000154. Mercury’s orbital plane shifts by at most 0.00792°. These are sampled, linear predictions.</p></details>
-<a class="tour" href="../../design/engine/exhibit/renders/engine_over_sun.png">View the cap plate ↗</a></aside></main>
-<noscript><a href="../../design/engine/exhibit/renders/engine_over_sun.png">Open the illustrated plate</a></noscript>
+<div class="plates"><a id="photo-link" href="../../design/engine/exhibit/renders/engine_over_sun_photo.png">Open photograph ↗</a><a id="diagram-link" href="../../design/engine/exhibit/renders/engine_over_sun.png">Labeled diagram ↗</a></div></aside></main>
+<noscript><a href="../../design/engine/exhibit/renders/engine_over_sun_photo.png">Open the photograph</a></noscript>
 <script type="module" src="main.js"></script></body></html>

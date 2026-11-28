@@ -29,4 +29,5 @@ def test_chromium(script):
 
 
 if __name__ == "__main__":
-    replay("visual.cjs", "--benchmark" if "--benchmark" in sys.argv else "--capture")
+    option = next((key for key in ("--benchmark", "--capture-v2") if key in sys.argv), "--capture")
+    replay("visual.cjs", option)

@@ -1,4 +1,17 @@
-# Stellar engine exhibit · visual review V1
+# Stellar engine exhibit · visual review
+
+## V2 · Solar pole and kilometre mirror
+
+| Flight plate | V1 | V2 | Function | Form | Geometry | Material and light | Inspection |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Polar plume](screens/after2_sun_plume.png) | 9 | **9/10** | 2 | 2 | 2 | 2 | 1 |
+| [Mirror cap](screens/after2_mirror_cap.png) | 7 | **9/10** | 1 | 2 | 2 | 2 | 2 |
+
+The solar disk now has a warmer continuum. Dark intergranular lanes and bright active regions remain visible inside the corona. The footprint is still partly hidden where a relay crosses the disk. The oblique mirror view brings the selected tile to about 384 projected pixels in the 1920 × 1080 capture. The four pairs of steering leaves have a distinct outline, and the ten-metre repeat fades with distance. At this scale the spring attachments still require the bay photograph. [Bay attachment](../../engine/exhibit/renders/bay_closeup_photo.png)
+
+Both screenshots use a paused, fixed-high-quality frame and the same public camera controls as V1. The changes cover the surface shaders, mirror camera and two camera thumbnails. All 24 live tests passed in 96.47 seconds, including the numerical checks and both Chromium replays. Reproduce just these two screenshots with `design/.venv-dyson/bin/python -B design/sim/live/tests/test_browser.py --capture-v2`. Jason’s appearance review is open.
+
+## V1 · Original six views
 
 The opening now reads as a view across the planets. Saturn’s rings cross the foreground, the gas giants cast terminators, and the Sun sits inside the planetary orbits. The clearest engineering view is the active pole, where the beam footprints and gas leaving the photosphere can be followed in the same frame.
 

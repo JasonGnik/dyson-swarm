@@ -1,7 +1,8 @@
 // Static-page visual acceptance. Pass --capture to record the six exhibit plates.
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright-core');
-const address=process.argv[2],capture=process.argv.includes('--capture'),screens=path.join(__dirname,'../screens');
+const v2=process.argv.includes('--capture-v2');
+const address=process.argv[2],capture=v2||process.argv.includes('--capture'),screens=path.join(__dirname,'../screens');
 (async()=>{
   const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_BIN||['/opt/google/chrome/chrome','/usr/bin/chromium'].find(fs.existsSync),
     args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
@@ -25,11 +26,19 @@ const address=process.argv[2],capture=process.argv.includes('--capture'),screens
       }else if(shot==='polar')await wait(()=>swarmDebug.visual().hardware.relay.loaded&&Number(document.querySelector('#flightCanvas').dataset.parcels)>50);
       await page.evaluate(()=>window.scrollTo(0,0));await page.waitForTimeout(250);
       if(capture&&file.startsWith('phone'))mobileFrames.push(await page.screenshot({timeout:60000}));
-      else if(capture)await page.screenshot({path:path.join(screens,'after_'+file+'.png'),timeout:60000});
+      else if(capture)await page.screenshot({path:path.join(screens,(v2?'after2_':'after_')+file+'.png'),timeout:60000});
       const stage=await page.locator(shot==='swarm'||shot==='mirror'?'#scene':'#flightCanvas').screenshot();
       const {execFileSync}=require('node:child_process');
       execFileSync('python3',['-c','from PIL import Image,ImageStat;import io,sys;im=Image.open(io.BytesIO(sys.stdin.buffer.read())).convert("L");assert ImageStat.Stat(im).stddev[0]>6, "blank stage"'],{input:stage});
       const v=await page.evaluate(()=>swarmDebug.visual());report[file]=v;console.log(file,JSON.stringify(v));
+    }
+    if(v2){
+      await page.locator('#cursor').fill('2580');
+      await wait(()=>swarmDebug.snapshot().solar.track.flow>1e14);
+      await record('polar','sun_plume');
+      await record('mirror','mirror_cap');
+      assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
+      return;
     }
     await record('overview','solar_system');console.log('Opening bytes',Array.from(files.values()).reduce((a,b)=>a+b,0));
     await page.locator('#cursor').fill('2580');

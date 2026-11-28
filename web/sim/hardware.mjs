@@ -45,6 +45,20 @@ export class Population {
             // undefined half-float texel from contaminating the entire bloom pyramid.
             shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>',
               'if(any(isnan(outgoingLight))||any(isinf(outgoingLight)))outgoingLight=diffuseColor.rgb*.16;\n#include <opaque_fragment>');
+            if(this.name==='tile'&&level===0&&/aluminium front|Steering mirror|selective emitter/i.test(mat.name)){
+              // The tile mesh is one kilometre across. Integrate the 10 m
+              // repeat over a fragment footprint as the folds recede from view.
+              shader.vertexShader='varying vec2 bayPosition;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nbayPosition=position.xz*100.;');
+              shader.fragmentShader='varying vec2 bayPosition;\n'+shader.fragmentShader.replace('#include <color_fragment>',`
+                #include <color_fragment>
+                vec2 footprint=max(fwidth(bayPosition),vec2(.001));
+                vec2 dist=abs(fract(bayPosition+.5)-.5);
+                vec2 joint=1.-smoothstep(vec2(.018),vec2(.018)+footprint*.6,dist);
+                float resolved=1.-smoothstep(.42,1.25,max(footprint.x,footprint.y));
+                float fold=sin(6.2831853*bayPosition.x)*.055;
+                diffuseColor.rgb*=1.+resolved*(fold-.32*max(joint.x,joint.y));
+              `);
+            }
             shader.vertexShader='attribute float lodOpacity; varying float coverage;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\ncoverage=lodOpacity;');
             shader.fragmentShader='varying float coverage;\n'+shader.fragmentShader.replace('#include <alphatest_fragment>','#include <alphatest_fragment>\nif('+ (level===0?'':'1.0-') +'fract(dot(vec2(.754877666,.569840296),gl_FragCoord.xy))>coverage)discard;');
           };

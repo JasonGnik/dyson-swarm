@@ -1,7 +1,7 @@
 import * as T from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {galleryLight} from '../collector/gallery-light.mjs';
 import {MeshoptDecoder} from '../collector/vendor/meshoptimizer/meshopt_decoder.module.js';
 import {science} from './science.js';
 
@@ -24,7 +24,7 @@ const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
 const ray=new T.Raycaster(),v2=new T.Vector2(),reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const highlight=new T.Mesh(undefined,new T.MeshBasicMaterial({color:0xffbb60,transparent:true,opacity:.63,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-4,side:T.DoubleSide}));
 highlight.matrixAutoUpdate=false;highlight.visible=false;scene.add(layer,highlight);
-let renderer,controls,star,root,activeAsset,data={},view='cap',ring=1,azimuth=0,tile='',revision=0,exploded=false;
+let frameLight,renderer,controls,star,root,activeAsset,data={},view='cap',ring=1,azimuth=0,tile='',revision=0,exploded=false;
 let entries=[],batches=[],poseRows=[],hovered=null,selected=null,flight=0,assetName='',lastBounds;
 const status=stage.dataset;
 const V=(a,b,c)=>new T.Vector3(a,b,c);
@@ -119,6 +119,7 @@ function bind(){
   });
   for(const group of groups.values()){
     const o=group[0].obj,b=new T.InstancedMesh(o.geometry,o.material,group.reduce((s,e)=>s+e.count,0));
+    b.castShadow=b.receiveShadow=true;
     b.userData.entries=group;let start=0;
     for(const e of group){e.start=start;e.batch=b;start+=e.count;}
     batches.push(b);layer.add(b);
@@ -163,6 +164,7 @@ function frame(animate=false){
     include(V(0,-12,0));
   }else corners(box,new T.Matrix4());
   lastBounds=view==='station'?new T.Box3().setFromObject(layer).getBoundingSphere(new T.Sphere()):sphere;
+  frameLight(sphere.center,sphere.radius);
   controls.target.copy(center);controls.minDistance=sphere.radius*.005;controls.maxDistance=sphere.radius*18;
   camera.position.copy(center).addScaledVector(dir,dist);controls.update();draw();
   if(animate&&!reduced.matches){
@@ -200,10 +202,16 @@ async function go(next,animate=true){
     for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',b.dataset.view===view);
     $('hint').textContent=views[view][3];$('legend').textContent=legend();
     $('explode').hidden=!poseRows.length;$('explode').setAttribute('aria-pressed','false');$('loading').hidden=true;
-    science(data,ring);frame(animate);status.view=view;status.ready='true';
+    science(data,ring);frame(animate);
+    const photo=view==='cap'?'engine_over_sun':view==='bay'||view==='cell'?'bay_closeup':null;
+    const labeled=photo||({edge:'edge_joint_exploded',station:'carriage',four:'carriage',pair:'edge_joint_exploded',ring:'engine_over_sun',drive:'bay_closeup',hub:'bay_closeup'}[view]);
+    $('photo-link').hidden=!photo;
+    if(photo)$('photo-link').href='../../design/engine/exhibit/renders/'+photo+'_photo.png';
+    $('diagram-link').href='../../design/engine/exhibit/renders/'+labeled+'.png';
+    $('viewport').classList.add('model-ready');status.view=view;status.ready='true';
   }catch(err){failure(err);}
 }
-function failure(err){$('loading').hidden=false;$('loading').innerHTML='The 3D view could not open. <a href="../../design/engine/exhibit/renders/engine_over_sun.png">Open the plate ↗</a>';console.error(err);}
+function failure(err){$('loading').hidden=false;$('loading').innerHTML='The 3D view could not open. <a href="../../design/engine/exhibit/renders/engine_over_sun_photo.png">Open the photograph ↗</a>';console.error(err);}
 function hit(ev){
   const r=canvas.getBoundingClientRect();v2.set((ev.clientX-r.left)/r.width*2-1,1-(ev.clientY-r.top)/r.height*2);
   ray.setFromCamera(v2,camera);const h=ray.intersectObjects(batches,false)[0];
@@ -255,11 +263,7 @@ async function start(){
   const records=Promise.all(names.map(async n=>{const r=await fetch(source+n+'.json');if(!r.ok)throw Error(n);return [n,await r.json()];}));
   renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));
   controls=new OrbitControls(camera,canvas);controls.addEventListener('change',draw);
-  const pmrem=new T.PMREMGenerator(renderer),room=new RoomEnvironment();scene.environment=pmrem.fromScene(room,.04).texture;room.dispose();pmrem.dispose();
-  scene.environmentIntensity=.8;
-  for(const [xyz,color,power] of [[[1,2,1],0xffe0bd,2],[[-2,1,-1],0xb4dfff,1.8]]){
-    const light=new T.DirectionalLight(color,power);light.position.set(...xyz);scene.add(light);
-  }
+  frameLight=galleryLight(renderer,scene,draw);
   star=solar();scene.add(star);
   new ResizeObserver(()=>{renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);camera.aspect=canvas.clientWidth/Math.max(1,canvas.clientHeight);camera.updateProjectionMatrix();if(root)frame();}).observe(canvas);
   data=Object.fromEntries(await records);

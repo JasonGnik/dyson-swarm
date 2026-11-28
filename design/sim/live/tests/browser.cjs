@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright-core');
-const screens=path.join(__dirname,'../screens');
+const screens=process.env.REPLAY_SCREENS || path.join(__dirname,'../screens');
 const address=process.argv[2], errors=[],external=[];
 const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/usr/bin/chromium','/usr/bin/google-chrome'].find(fs.existsSync);
 (async()=>{

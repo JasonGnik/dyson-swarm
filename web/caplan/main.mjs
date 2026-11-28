@@ -1,7 +1,7 @@
 import * as T from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {galleryLight} from '../collector/gallery-light.mjs';
 import {MeshoptDecoder} from '../collector/vendor/meshoptimizer/meshopt_decoder.module.js';
 
 const $=id=>document.getElementById(id);
@@ -12,11 +12,8 @@ const notes={
   comet_shepherd:'This head anchors to a surveyed nucleus. Metered native ice supplies the reaction mass for small, sustained trajectory corrections.'};
 const canvas=$('model'),scene=new T.Scene(),camera=new T.PerspectiveCamera(32,1,.001,1e4);
 const renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true});
-renderer.setPixelRatio(Math.min(2,devicePixelRatio));renderer.toneMapping=T.ACESFilmicToneMapping;
-const pmrem=new T.PMREMGenerator(renderer),room=new RoomEnvironment();
-scene.environment=pmrem.fromScene(room,.04).texture;room.dispose();pmrem.dispose();
-const key=new T.DirectionalLight(0xffdda5,2.3);key.position.set(-3,5,3);scene.add(key);
-const rim=new T.DirectionalLight(0xa2dfff,2);rim.position.set(3,-1,-4);scene.add(rim);
+renderer.setPixelRatio(Math.min(2,devicePixelRatio));
+const frameLight=galleryLight(renderer,scene,()=>draw());
 const controls=new OrbitControls(camera,canvas);
 const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder),assets=new Map();
 const ray=new T.Raycaster(),pointer=new T.Vector2(),bounds=new T.Box3();
@@ -40,6 +37,7 @@ function frame(){
   if(!root)return;
   const box=bounds.setFromObject(root,true),size=box.getSize(new T.Vector3()),center=box.getCenter(new T.Vector3());
   const extent=Math.max(size.x,size.y,size.z);
+  frameLight(center,size.length()/2);
   const eye=new T.Vector3(.42,.77,1).normalize();
   const distance=extent*1.90/Math.min(camera.aspect,1);
   camera.near=extent*.0001;camera.far=extent*80;camera.position.copy(center).addScaledVector(eye,distance);
@@ -62,7 +60,7 @@ async function open(key){
   const index=active?Object.keys(names).indexOf(key):['reactor','primary','return'].indexOf(key);
   root=gltf.scenes[index].children[0].clone(true);scene.add(root);root.updateMatrixWorld(true);
   exploded=false;selected=root;
-  objects=[];root.traverse(o=>{if(o.isMesh&&o.userData.id)objects.push(o);});
+  objects=[];root.traverse(o=>{if(o.isMesh&&o.userData.id){o.castShadow=o.receiveShadow=true;objects.push(o); }});
   const lookup=new Map(pose?.parts.map(row=>[row.id,row.delta_m])||[]);
   positions=objects.map(o=>o.position.clone());
   offsets=objects.map(o=>{
@@ -75,11 +73,19 @@ async function open(key){
   });
   $('parts').replaceChildren(...[root,...objects].map((o,i)=>new Option(name(o)+' · '+o.userData.id.split('/').pop(),i)));
   for(const b of document.querySelectorAll('[data-scene]'))b.setAttribute('aria-pressed',b.dataset.scene===key);
-  if(active)$('branch').value='';
+  $('article-plates').hidden=!active;
+  if(active){
+    $('branch').value='';
+    const [file,title]={polar_relay:['station_or_receiver','Relay'],planet_trim:['planet_control','Receiver'],comet_shepherd:['comet_shepherd','Shepherd']}[key];
+    const base='../../design/engine/caplan/renders/'+file;
+    $('article-photo').href=base+'_photo.png';$('article-diagram').href=base+'.png';
+    $('article-photo').textContent=title+' photograph ↗';
+    $('article-diagram').textContent='Labeled '+title.toLowerCase()+' diagram ↗';
+  }
   $('legend').textContent=(active?'RUN D  /  ':'FUSION STUDY  /  ')+objects.length+' CAD parts';
   $('context').textContent=notes[key]||'Separate Caplan station study. The exported inspection pose preserves component identities.';
   $('explode').setAttribute('aria-pressed',false);$('loading').hidden=true;$('hover').hidden=true;
-  frame();inspect(root);
+  frame();inspect(root);$('viewport').classList.add('model-ready');
 }
 function choose(o){selected=o;$('parts').value=o===root?0:objects.indexOf(o)+1;inspect(o);}
 function hit(e){

@@ -79,15 +79,15 @@ export function photosphere(){
     vec3 field=p*100.+curl*3.2+drift;
     float lane=abs(noise3(field)-.5);
     float granule=smoothstep(.018,.23,lane);
-    float mottling=.28+.50*supercell+.26*granule+.16*noise3(p*360.+drift);
+    float mottling=.14+.57*supercell+.41*granule+.15*noise3(p*360.+drift);
     vec3 spotAxis=normalize(vec3(.71,.25,.52));float spots=0.;
     for(int i=0;i<4;i++){vec3 region=normalize(spotAxis+vec3(float(i)*.22,-float(i)*.20,.03));
       float d=distance(p,region)+.038*fbm(p*135.);spots+=1.-smoothstep(.028,.057,d);}
     float region=texture2D(activity,st+.001*curl.xy).r;
     float knots=fbm(p*29.+supercell);spots+=smoothstep(.61,.73,supercell)*(1.-smoothstep(.36,.46,knots))*1.16;
     float limb=.15+.85*pow(mu,.62);
-    vec3 hot=mix(vec3(.86,.38,.14),vec3(2.38,1.92,1.36),smoothstep(.22,1.,mottling));
-    vec3 col=hot*limb*(.28+.78*mottling)*(.52+.89*region)*(1.-.82*clamp(spots,0.,1.));
+    vec3 hot=mix(vec3(.57,.15,.033),vec3(1.93,1.20,.57),smoothstep(.22,1.,mottling));
+    vec3 col=hot*limb*(.21+.88*mottling)*(.48+.86*region)*(1.-.82*clamp(spots,0.,1.));
     col+=vec3(.65,.085,.012)*pow(1.-mu,12.);gl_FragColor=vec4(col,1.);
     `+endShader}));
   root.add(surface);

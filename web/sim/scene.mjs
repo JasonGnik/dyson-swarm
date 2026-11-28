@@ -86,8 +86,9 @@ export class Sky {
           look=eye.clone().addScaledVector(forward,eye.distanceTo(article));
 
         }else{
-          eye=article.clone().addScaledVector(rad,-k*.77).addScaledVector(side,k*1.10).addScaledVector(cross,-k*1.62);
-          look=article.clone().addScaledVector(side,-k*.15).addScaledVector(cross,k*.05);
+          eye=article.clone().addScaledVector(rad,-k*.69).addScaledVector(side,k*.64).addScaledVector(cross,-k*.78);
+          look=article.clone().addScaledVector(cross,k*.15).addScaledVector(side,-k*.14);
+          this.cam.up.copy(rad).negate().applyAxisAngle(look.clone().sub(eye).normalize(),.18);
         }
         this.move.apply(this.cam,this.controls.target,eye,look,now);
         if(now>=this.move.end)this.controls.update();

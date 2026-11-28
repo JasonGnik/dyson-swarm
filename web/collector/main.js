@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import {galleryLight} from './gallery-light.mjs';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from './vendor/meshoptimizer/meshopt_decoder.module.js';
 
@@ -20,7 +20,7 @@ const descriptions = [
   'Each windowed card carries four packages. Copper landings conduct their heat into the white radiator tile.',
   'The shoulder pin lets the wing deploy. A separate hollow journal turns the wing toward the Sun.'
 ];
-let renderer, controls, gltf, poses, guides;
+let frameLight, renderer, controls, gltf, poses, guides;
 const sphere = new THREE.Sphere();
 let view = 0, exploded = false, filter = '', selected, hovered;
 let entries = [], batches = [], targets = new Map();
@@ -42,7 +42,8 @@ function render() {
   }
   renderer.render(scene,camera);
   stage.dataset.drawCalls = renderer.info.render.calls;
-  stage.dataset.triangles = renderer.info.render.triangles;
+  // Report installed geometry independently of the optional shadow-map pass.
+  stage.dataset.triangles = batches.reduce((sum,b)=>sum+(b.visible?b.geometry.index.count/3:0),0);
 }
 function resize() {
   renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);
@@ -54,6 +55,7 @@ function frame() {
   const bounds = new THREE.Box3().setFromObject(layer);
   if (bounds.isEmpty()) return;
   bounds.getBoundingSphere(sphere);
+  frameLight(sphere.center,sphere.radius);
   const centre = bounds.getCenter(new THREE.Vector3());
   const direction = new THREE.Vector3(...directions[view]).normalize();
   camera.position.copy(centre).add(direction);
@@ -167,6 +169,7 @@ function batchParts() {
     geom.computeBoundingBox();geom.computeBoundingSphere();
     bufferBytes+=pos.byteLength+nor.byteLength+ids.byteLength+(tex?.byteLength||0);
     const mesh=new THREE.Mesh(geom,first.object.material);
+    mesh.castShadow=mesh.receiveShadow=true;
     mesh.userData={ranges,delta:first.delta,subsystem:first.owner.subsystem};
     batches.push(mesh);layer.add(mesh);
   }
@@ -207,6 +210,7 @@ function showPart(meta, entry=null) {
   updateHighlight();
 }
 function chooseFilter(next) {
+  renderer.shadowMap.needsUpdate=true;
   filter=next;selected=null;hovered=null;$('hover').hidden=true;
   const root=gltf.scenes[view].children[0].userData;
   for (const b of batches) b.visible=!next || b.userData.subsystem===next;
@@ -237,6 +241,11 @@ function changeView(index) {
   for (const b of $('views').children) b.setAttribute('aria-pressed',Number(b.dataset.scene)===index);
   stage.dataset.scene=String(view);
   stage.dataset.rootId=meta.id;
+  const photo=['overview',null,'compute_cutaway','exploded_hinge'][index];
+  const labeled=photo||'detail_pv';
+  $('photo-link').hidden=!photo;
+  if(photo)$('photo-link').href='../../design/swarm/satellite/v2/renders/'+photo+'_photo.png';
+  $('diagram-link').href='../../design/swarm/satellite/v2/renders/'+labeled+'.png';
 }
 function pick(event) {
   const rect=canvas.getBoundingClientRect();
@@ -281,15 +290,7 @@ async function modelBytes() {
 async function open() {
   renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'low-power'});
   renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));
-  renderer.toneMapping=THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure=1;
-  const room=new RoomEnvironment(),pmrem=new THREE.PMREMGenerator(renderer);
-  const env=pmrem.fromScene(room,.035);
-  room.dispose();pmrem.dispose();scene.environment=env.texture;scene.environmentIntensity=.75;
-  const sun=new THREE.DirectionalLight(0xffe3bb,2.1);
-  sun.position.set(-3,8,-2);scene.add(sun);
-  const rim=new THREE.DirectionalLight(0xa2cbff,.92);
-  rim.position.set(3,-1,-5);scene.add(rim);
+  frameLight=galleryLight(renderer,scene,render);
   controls=new OrbitControls(camera,canvas);controls.addEventListener('change',render);
   const dataPath='../../design/swarm/satellite/v2/out/';
   const [bytes,transforms,paths]=await Promise.all([modelBytes(),asset(dataPath+'exploded_transforms.json').then(r=>r.json()),asset(dataPath+'inspection_paths.json').then(r=>r.json())]);
@@ -308,7 +309,7 @@ async function open() {
   });
   resize();changeView(0);
   new ResizeObserver(resize).observe($('viewport'));
-  $('loading').hidden=true;stage.dataset.ready='true';performance.mark('collector-ready');
+  $('viewport').classList.add('model-ready');$('loading').hidden=true;stage.dataset.ready='true';performance.mark('collector-ready');
   $('views').onclick=e=>{if(e.target.matches('button'))changeView(Number(e.target.dataset.scene));};
   $('explode').onclick=()=>{exploded=!exploded;updatePose();frame();};
   $('reset').onclick=frame;
