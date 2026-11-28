@@ -1,0 +1,832 @@
+{
+  "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9",
+  "units": "metres",
+  "applicability": "full GLB",
+  "convention": "Add t * delta_parent_m to the original node local translation, 0 <= t <= 1. Preserve the linear transform, including any mesh dequantization. Parent frames are the GLB node frames. Restore saved matrices at t=0.",
+  "poses": [
+    {
+      "scene": "Hinge inspection",
+      "root_id": "Hinge inspection",
+      "assembly": "Wing deployment clevis and cant journal",
+      "pivot_local_m": [
+        -0.33,
+        0,
+        0
+      ],
+      "offsets": [
+        {
+          "id": "Hinge inspection/pin",
+          "delta_parent_m": [
+            0,
+            0,
+            0.17
+          ]
+        },
+        {
+          "id": "Hinge inspection/head",
+          "delta_parent_m": [
+            0,
+            0,
+            -0.13
+          ]
+        },
+        {
+          "id": "Hinge inspection/keeper",
+          "delta_parent_m": [
+            0,
+            0,
+            0.21
+          ]
+        },
+        {
+          "id": "Hinge inspection/upper",
+          "delta_parent_m": [
+            0,
+            0,
+            0.085
+          ]
+        },
+        {
+          "id": "Hinge inspection/upper-liner",
+          "delta_parent_m": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        {
+          "id": "Hinge inspection/lower",
+          "delta_parent_m": [
+            0,
+            0,
+            -0.085
+          ]
+        },
+        {
+          "id": "Hinge inspection/lower-liner",
+          "delta_parent_m": [
+            0,
+            0,
+            -0.1
+          ]
+        },
+        {
+          "id": "Hinge inspection/tongue",
+          "delta_parent_m": [
+            0.072,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/inner-bush",
+          "delta_parent_m": [
+            -0.095,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/outer-bush",
+          "delta_parent_m": [
+            0.105,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/inner-thrust",
+          "delta_parent_m": [
+            -0.115,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/outer-thrust",
+          "delta_parent_m": [
+            0.125,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/shaft",
+          "delta_parent_m": [
+            0.21,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/collar",
+          "delta_parent_m": [
+            0.24,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/flange",
+          "delta_parent_m": [
+            0.28,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/crown",
+          "delta_parent_m": [
+            -0.19,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Hinge inspection/pinion",
+          "delta_parent_m": [
+            -0.19,
+            0.04,
+            0
+          ]
+        }
+      ],
+      "sequence": [
+        "Isolate and support the wing.",
+        "Release the keeper and withdraw the shoulder pin.",
+        "Separate the cheeks, journal sleeves and torque flange."
+      ]
+    },
+    {
+      "scene": "Compute tile inspection",
+      "root_id": "Compute tile inspection",
+      "assembly": "Removable one-square-metre compute tile",
+      "pivot_local_m": [
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        {
+          "id": "Compute tile inspection/rail0--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact0-0--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact0-1--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact0-2--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact0-3--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/rail1--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact1-0--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact1-1--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact1-2--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact1-3--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/rail2--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact2-0--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact2-1--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact2-2--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact2-3--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/rail3--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact3-0--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact3-1--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact3-2--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact3-3--1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/edge-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/rail0-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact0-0-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact0-1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact0-2-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact0-3-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/rail1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact1-0-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact1-1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact1-2-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact1-3-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/rail2-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact2-0-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact2-1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact2-2-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact2-3-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/rail3-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact3-0-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact3-1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact3-2-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/contact3-3-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/edge1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.11
+          ]
+        },
+        {
+          "id": "Compute tile inspection/post-1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            -0.07
+          ]
+        },
+        {
+          "id": "Compute tile inspection/bolt-1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.085
+          ]
+        },
+        {
+          "id": "Compute tile inspection/post-11",
+          "delta_parent_m": [
+            0,
+            0,
+            -0.07
+          ]
+        },
+        {
+          "id": "Compute tile inspection/bolt-11",
+          "delta_parent_m": [
+            0,
+            0,
+            0.085
+          ]
+        },
+        {
+          "id": "Compute tile inspection/post1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            -0.07
+          ]
+        },
+        {
+          "id": "Compute tile inspection/bolt1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.085
+          ]
+        },
+        {
+          "id": "Compute tile inspection/post11",
+          "delta_parent_m": [
+            0,
+            0,
+            -0.07
+          ]
+        },
+        {
+          "id": "Compute tile inspection/bolt11",
+          "delta_parent_m": [
+            0,
+            0,
+            0.085
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-1-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-1-2",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-1-3",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-1-4",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-2",
+          "delta_parent_m": [
+            0,
+            0,
+            0.2
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-3",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-4",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-3-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-3-2",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-3-3",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-3-4",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-4-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-4-2",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-4-3",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-4-4",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        }
+      ],
+      "sequence": [
+        "Disable the local rail.",
+        "Withdraw both spring-contact combs.",
+        "Lift the service card normal to the cold plate."
+      ]
+    },
+    {
+      "scene": "Compute tile inspection",
+      "root_id": "Compute tile inspection/card-2-2",
+      "assembly": "Withdrawable four-package compute card",
+      "pivot_local_m": [
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        {
+          "id": "Compute tile inspection/card-2-2/board",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-2/package0",
+          "delta_parent_m": [
+            0,
+            0,
+            0.043
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-2/tim0",
+          "delta_parent_m": [
+            0,
+            0,
+            0.026
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-2/land0",
+          "delta_parent_m": [
+            0,
+            0,
+            0.014
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-2/blade-1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        },
+        {
+          "id": "Compute tile inspection/card-2-2/blade1",
+          "delta_parent_m": [
+            0,
+            0,
+            0.065
+          ]
+        }
+      ],
+      "sequence": [
+        "Follow the separated ceramic lid, interface pad and copper spreader toward the emitter."
+      ]
+    },
+    {
+      "scene": "Installed collector",
+      "root_id": "article/leaf1",
+      "assembly": "Six-column compute radiator leaf",
+      "pivot_local_m": [
+        0,
+        0,
+        -0.048
+      ],
+      "offsets": [
+        {
+          "id": "article/leaf1/tile-3-02",
+          "delta_parent_m": [
+            0,
+            0,
+            0.95
+          ]
+        },
+        {
+          "id": "article/leaf1/tile-4-02",
+          "delta_parent_m": [
+            0,
+            0,
+            0.43
+          ]
+        }
+      ],
+      "sequence": [
+        "Isolate the host, release the tile plugs and four captive screws.",
+        "Lift the two tile assemblies to expose their cross section and support rails."
+      ]
+    },
+    {
+      "scene": "Installed collector",
+      "root_id": "article/wing11",
+      "assembly": "Roll-out wing with five lattice bays",
+      "pivot_local_m": [
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        {
+          "id": "article/wing11/cassette-1-3",
+          "delta_parent_m": [
+            0,
+            0,
+            1.25
+          ]
+        },
+        {
+          "id": "article/wing11/cassette-1-2",
+          "delta_parent_m": [
+            0,
+            0,
+            0.55
+          ]
+        }
+      ],
+      "sequence": [
+        "Look from the rear quarter. Lift the inner cassette to reveal the bay diagonals, edge pickups and payout drum."
+      ]
+    }
+  ]
+}

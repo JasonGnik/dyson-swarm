@@ -1,0 +1,14 @@
+**Collector v2 is built and passed all 29 collector-specific Run A checks and all 14 tests.** Its four solar wings span **52.10 m** and power a modeled **100 kW computer**. The STEP assembly reopened with **543,303 solid parts from 347 distinct part designs**, including 160,000 solar cells and their individual cover slips. [Engineering gate](/workspace/dyson-swarm/design/swarm/satellite/v2/out/gate_A.json)
+
+| Round 1 finding | V2 result |
+|---|---|
+| Floating parts and compute tiles | All **562,408 declared connections** passed. The largest gap was **0.160 mm** against a 0.5 mm limit. All **768 tile mounts** touched their supports. |
+| Wing roots, wheels and vanes | The root bearing and gears passed the **125 N·m** load check. The wheel hubs are keyed to their shafts. All eight vane outriggers meet their wing beams and have positive locking pins. |
+| Heat removal | The package-to-radiator path is continuous. The smallest modeled temperature reserve across standby and firing is **12.0 K**, improved from **0.67 K** in Round 1. |
+| Magnesium feed and thrusters | The sealed feed passes **2.02 mg/s** against **1.39 mg/s** required. Each heater needs **565 W** of its **650 W** allocation. The moving pod clears its fork by at least **6.1 mm** through ±49°. |
+
+At **0.65 AU** in clear sunlight, the model delivers 100 kW with **20.4 kW of spare electrical capacity**. CAD mass is **2,511.9 kg dry** and **2,591.9 kg fueled**, within **0.152%** of the v2 mass budget. The 80 kg magnesium load leaves **46.5 m/s** of maneuver reserve on the modeled clear-lane schedule. V2 uses a 41° wing angle, a 96 V distribution system and 192 compute tiles. [Plain-language budget](/workspace/dyson-swarm/design/swarm/satellite/v2/out/budget.md) · [Budget JSON](/workspace/dyson-swarm/design/swarm/satellite/v2/out/budget.json)
+
+**Files:** [STEP assembly, 14.31 MB](/workspace/dyson-swarm/design/swarm/satellite/v2/out/collector_v2.step) · [Full GLB, 6.91 MB](/workspace/dyson-swarm/design/swarm/satellite/v2/out/collector_v2.glb) · [Light GLB, 4.20 MB](/workspace/dyson-swarm/design/swarm/satellite/v2/out/collector_v2_light.glb) · [Exploded poses, 17.6 kB](/workspace/dyson-swarm/design/swarm/satellite/v2/out/exploded_transforms.json)
+
+**Run B** should lift an inner cassette in the rear-quarter view to expose the truss and wiring, then show the hinge and package-to-radiator cutaways beside the v4 reference plates. Jason’s visual score and desktop/mobile performance measurements remain open. The repository-wide engine suite also has **13 failures tied to missing mirror-panel artifacts**. The swarm suite had **zero failures** and one additional source-URL warning. [Run B handoff](/workspace/dyson-swarm/design/swarm/satellite/v2/README.md) · [Repository check results](/workspace/dyson-swarm/design/swarm/satellite/v2/out/reference_evals.json)

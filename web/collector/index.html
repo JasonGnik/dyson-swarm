@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c24"><link rel="icon" href="data:,">
+<title>Swarm collector · Spacecraft exhibit</title>
+<link rel="preload" href="./collector_v2_light.glb.gz" as="fetch" crossorigin>
+<link rel="preload" href="../../design/swarm/satellite/v2/out/exploded_transforms.json" as="fetch" crossorigin>
+<link rel="preload" href="../../design/swarm/satellite/v2/out/inspection_paths.json" as="fetch" crossorigin>
+<link rel="modulepreload" href="./vendor/three/runtime/three.core.js">
+<link rel="modulepreload" href="./vendor/three/runtime/three.module.js">
+<link rel="stylesheet" href="./museum.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/runtime/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head><body>
+<header><div class="mark" aria-hidden="true">☉</div><div><span class="kicker">Spacecraft exhibit</span><h1>Swarm collector</h1></div><p class="lead">Four wings catch sunlight.<br>Two leaves cool the computer.</p></header>
+<main>
+<section id="stage" aria-label="Interactive spacecraft model">
+<div class="bar"><nav aria-label="Inspection view" id="views">
+<button data-scene="0" aria-pressed="true">Spacecraft</button><button data-scene="3" aria-pressed="false">Wing joint</button><button data-scene="2" aria-pressed="false">Compute tile</button><button data-scene="1" aria-pressed="false">Solar cassette</button></nav></div>
+<div id="viewport"><canvas tabindex="0" aria-label="Orbit the model by dragging. Pick a part by clicking, or use the part selector."></canvas><p id="loading" role="status">Opening the collector…</p><span id="hover" hidden></span></div>
+<div class="toolbar"><span>Drag to orbit <i>·</i> Scroll to zoom</span><div><button id="reset">Reset view</button><button id="explode" aria-pressed="false">Explode</button></div></div>
+</section>
+<aside aria-label="Part inspector"><span class="kicker">Part inspector</span><h2 id="part">Collector assembly</h2><p id="caption">Four collecting wings send electricity through a protected cable to a computer on the two radiator leaves.</p>
+<dl><div><dt>Subsystem</dt><dd id="sub">—</dd></div><div><dt>Material</dt><dd id="mat">—</dd></div><div><dt>Installed mass</dt><dd id="mass">—</dd></div></dl>
+<label for="parts">Find a part</label><select id="parts"><option>Opening…</option></select>
+<details id="filter-group"><summary>Filter by subsystem</summary><div id="filters" role="group" aria-label="Subsystem"></div></details>
+<a class="tour" href="../../design/swarm/satellite/v2/renders/overview.png">View the collector plate ↗</a></aside>
+</main><noscript>The interactive model uses JavaScript. <a href="../../design/swarm/satellite/v2/renders/overview.png">Open the illustrated plate.</a></noscript>
+<script type="module" src="./main.js"></script></body></html>

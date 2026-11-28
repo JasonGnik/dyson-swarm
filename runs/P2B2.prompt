@@ -1,0 +1,1 @@
+The machine restarted and killed your process mid-run (renders in design/swarm/satellite/v2/.work/runB survived). Continue run B from where you left off: do not redo finished renders unless they need fixing. Memory is tight (~3-4 GB free): render one image at a time with modest samples and tiles. Complete all four steps of the original run B brief and give the final summary.

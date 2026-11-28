@@ -1,0 +1,43 @@
+{
+  "reviewer": "Run B visual inspection, pending Jason King",
+  "plates": {
+    "heat_path": "38f28605eee74eae8dc1a12d1402895476ea9a9a5ada769cbe72a660e9d1c60d",
+    "exploded_hinge": "f784e874b6434f7284567c27d76e671a892dad6bdb960190563e8519a6e73503",
+    "detail_pv": "933a39e0950f003a48d859c090466926309116a3550cef4a3a1c2f1d5b8e9461",
+    "overview": "1039f9aab3ccc553bf87074397676210aabc9113f7a6bd89a4b54dd44fbabe95",
+    "compute_cutaway": "5c0e8cf043ff29197d301e1570d1bfa21d3e785044892035f549014146706dd3"
+  },
+  "comparison_sha256": "f01d66316d6f9aa6d148a5ec34f30a4b9f473a5858d9a8af77f9dc1d4280f1cf",
+  "rubric": [
+    [
+      "Function and load path",
+      2,
+      "The tile shows the lifted card, its power fingers and its four supports. The adjacent section follows one ceramic lid through the pad and copper to the emitting back. The joint exposes separate deployment and cant axes."
+    ],
+    [
+      "Form across scales",
+      1,
+      "The fine crown teeth and drilled fork cheeks hold up beside the v4 hub. Across the whole spacecraft the four blankets read as nearly uninterrupted rectangles. Several tip supports disappear before the vanes do."
+    ],
+    [
+      "Geometry integrity",
+      2,
+      "Run A reopened 347 solid masters and reconciled 543,303 occurrences. The native contact, sweep, aperture and mass checks pass. The close-ups retain physical gauges and declare their section cuts and service gaps. Tool access and full tolerance stacks still need hardware work."
+    ],
+    [
+      "Materials and light",
+      1,
+      "The sleeve, brushed axle, copper and white paint separate under the raking light. The dark cell glass, woven struts and restrained insulation are harder to distinguish at spacecraft scale. The glass coupon helps with the cell layers."
+    ],
+    [
+      "Inspection value",
+      2,
+      "A visitor can pick an installed occurrence, read its mass, inspect the joint or a tile and return exactly to the installed picture. The card service pose overlaps some fingers in projection. The lookup also gives keyboard access to the tiny parts."
+    ]
+  ],
+  "jason_review": [
+    "Start with the portrait. Point to the wings that collect light and the leaves that give heat back to space.",
+    "Open the bearing plate. Identify the pin that lets the wing deploy and the axle that turns it toward the Sun. Check whether the exposed fasteners read clearly with the flange withdrawn.",
+    "On the compute plate, find the raised card, its contact fingers and the white surface that stays behind. Compare the joint detail and the wing silhouette with the v4 sheet."
+  ]
+}

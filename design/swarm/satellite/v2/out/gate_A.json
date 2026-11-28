@@ -1,0 +1,725 @@
+{
+  "run": "Phase 2 run A",
+  "collector_checks_pass": true,
+  "passed_checks": 29,
+  "failed_checks": 0,
+  "source_sha256": {
+    "review1127/swx/collector.json": "4af3467f85b6fa2bdf24a5deef260a9afd7be7e50d409fa53a96eb041eac7027",
+    "swarm/collector/calcs/r3_orbit.py": "24cc1fb98ed9c0a343577ea77f77984a47aa0bcb628f36876f770823a1193cac",
+    "swarm/satellite/analysis/radiation.py": "a73d23e3172655cf8dc53733839658a020a93a3f3aedb03e0bfe9a10e5e4085a",
+    "swarm/satellite/cad/params.yaml": "36bb53fcd4038c578720dd85bb5b269ac10af2ca2642390dc8198786e673b0c7",
+    "swarm/satellite/v2/analysis/budget.py": "00637c9bd3399c30e6214e9ad4a4646f42a0e66f0b3c9674ad9e769f5b4fe26c",
+    "swarm/satellite/v2/analysis/gate.py": "ce63f9dee49348cdaee4097b5b1962c5d5572577c61814f107152de18c003f34",
+    "swarm/satellite/v2/analysis/inspection.py": "c971738ac0e0557e68675a5036f0a399e803e3ac75c61dcc500f301dadd5f60d",
+    "swarm/satellite/v2/analysis/mechanics.py": "39098d01a76166435aed192482e1760169b33fe96f05b987d7da60cd73f4629a",
+    "swarm/satellite/v2/analysis/reference_evals.py": "8be7785ba7cb3e931ccc0c125ebe06f58ed201e8a9a90c1a690b94a6ad3e6f4c",
+    "swarm/satellite/v2/analysis/reference_summary.py": "2a67e280f99a5151130919f30b9844172213de0a82f943650b6aaf1de62a28e3",
+    "swarm/satellite/v2/analysis/service.py": "9ed012fe334fb748394bbe1258bbe6e82eaf961c58c92a9d097f4be01e56bfe6",
+    "swarm/satellite/v2/analysis/test_collector.py": "c0e5c603cf1f6357b26a63b72a24e63887912acf517be0e40ea77b36b7376107",
+    "swarm/satellite/v2/cad/collector.py": "9d4d83a6ead32c4a5113b10058706a5d1506b80c52f577150cc8bc6d52f612db",
+    "swarm/satellite/v2/cad/core.py": "122fe43b6d73405c210d2d9935735293ed416f4f7e79c0ec4baa1dda584e48e9",
+    "swarm/satellite/v2/cad/equipment.py": "f456fa8ab9a2ca1e3f8aac4adcb0c589236a78dde3f57a0a7a9ad0cb9f62daf6",
+    "swarm/satellite/v2/cad/leaves.py": "8aae303e70929ce2fd8beca920ed99f7174a07d14b6bb5521aa6b1ab7f4383f9",
+    "swarm/satellite/v2/cad/native.py": "c1bc562aba6575f929fd5f0678971fabb6fb3e5e81d90dc6410059a7227bcd6b",
+    "swarm/satellite/v2/cad/pack.cjs": "44679d18eb18858d0b677ff1ca42c25f8839e346c5df9e8226f50202592e290d",
+    "swarm/satellite/v2/cad/package-lock.json": "8c2a356a8ef94aa3c6d105f0988957c5720d4976dc8871c921afd79ac13a3e5d",
+    "swarm/satellite/v2/cad/sweeps.py": "7d471aa96be059674684083f016d1a6a1962da38fd0610b9679916ba9c3607fd",
+    "swarm/satellite/v2/cad/web.py": "80cdafb5017930641a00b71c6add237927e02474b66a3595e6071aeb5fdae054",
+    "swarm/satellite/v2/cad/wings.py": "018886e2462440328766c3405ecf8cb3b1ffb5cda084d9182ae5cb7448901da9"
+  },
+  "collector_checks": {
+    "Matched STEP, BOM, contact graph, operating case, sweep and service poses": {
+      "passed": true,
+      "observed": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9"
+    },
+    "Reopened, individually valid solid masters and physical occurrences": {
+      "passed": true,
+      "observed": {
+        "occurrences": 543303,
+        "masters": 347,
+        "assembly_definitions": 19,
+        "distinct_topology_size_signatures": 311
+      }
+    },
+    "Manufactured shape diversity": {
+      "passed": true,
+      "observed": {
+        "nonbox_master_fraction": 0.9567723342939481,
+        "curved_master_fraction": 0.9538904899135446,
+        "nonbox_occurrence_fraction": 0.0862851852465383,
+        "rule": "V2 proxy: 65% of masters have curved faces or other than six faces. Cell and glass placement counts reported separately."
+      }
+    },
+    "Every registered mate and all connected bodies": {
+      "passed": true,
+      "observed": {
+        "installed_mates": 562408,
+        "declared_interfaces": 2219,
+        "max_gap_mm": 0.159999956,
+        "disconnected_bodies": []
+      }
+    },
+    "B-rep fit / tile support": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 0.5,
+        "mates": 768,
+        "max_gap_mm": 0.0
+      }
+    },
+    "B-rep fit / running journal": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 0.5,
+        "mates": 8,
+        "max_gap_mm": 0.06
+      }
+    },
+    "B-rep fit / wheel torque": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 0.5,
+        "mates": 16,
+        "max_gap_mm": 0.03
+      }
+    },
+    "B-rep fit / tip fit": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 0.5,
+        "mates": 8,
+        "max_gap_mm": 0.05999996
+      }
+    },
+    "B-rep fit / tip pin": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 0.5,
+        "mates": 16,
+        "max_gap_mm": 0.159999956
+      }
+    },
+    "B-rep fit / positive vane lock": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 0.5,
+        "mates": 16,
+        "max_gap_mm": 0.119999952
+      }
+    },
+    "B-rep fit / thermal": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 1e-05,
+        "mates": 37698,
+        "max_gap_mm": 0.0
+      }
+    },
+    "B-rep fit / PPU thermal": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 1e-05,
+        "mates": 16,
+        "max_gap_mm": 0.0
+      }
+    },
+    "B-rep fit / head thermal": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 1e-05,
+        "mates": 16,
+        "max_gap_mm": 0.0
+      }
+    },
+    "B-rep fit / deck thermal": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 1e-05,
+        "mates": 84,
+        "max_gap_mm": 0.0
+      }
+    },
+    "B-rep fit / sealed feed": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 1e-05,
+        "mates": 14,
+        "max_gap_mm": 0.0
+      }
+    },
+    "B-rep fit / power": {
+      "passed": true,
+      "observed": {
+        "tolerance_mm": 1e-05,
+        "mates": 684,
+        "max_gap_mm": 0.0
+      }
+    },
+    "Root bearing and gear at 125 N m": {
+      "passed": true,
+      "observed": {
+        "design_Nm": 125,
+        "crown_pitch_radius_mm": 120,
+        "tangential_N": 1041.6666666666667,
+        "crown_MPa": 130.20833333333334,
+        "crown_allowable_MPa": 185,
+        "pinion_MPa": 150.2403846153846,
+        "pinion_allowable_MPa": 320,
+        "bush_pressure_MPa": 0.7567426400759735,
+        "bush_allowable_MPa": 6,
+        "pin_shear_MPa": 1.6578639905405765,
+        "pin_allowable_MPa": 175,
+        "cant_travel_deg": [
+          37,
+          45
+        ]
+      }
+    },
+    "Wheel hub, pulse storage and paired-head command": {
+      "passed": true,
+      "observed": {
+        "storage_Nms": 3.191215202385614,
+        "pulse_Nms": 0.29811560408688476,
+        "tilts_deg": [
+          44.78643825205327,
+          46.96134134222598
+        ]
+      }
+    },
+    "Eight vane locks and operating sweep": {
+      "passed": true,
+      "observed": {
+        "arms": [
+          {
+            "id": "arm-1-10",
+            "blade_to_arm_swept_lower_bound_mm": 611.1368091998028
+          },
+          {
+            "id": "arm-1-11",
+            "blade_to_arm_swept_lower_bound_mm": 307.6810268121763
+          },
+          {
+            "id": "arm-110",
+            "blade_to_arm_swept_lower_bound_mm": 611.1368091998028
+          },
+          {
+            "id": "arm-111",
+            "blade_to_arm_swept_lower_bound_mm": 307.6810268121763
+          },
+          {
+            "id": "arm1-10",
+            "blade_to_arm_swept_lower_bound_mm": 611.1368091998028
+          },
+          {
+            "id": "arm1-11",
+            "blade_to_arm_swept_lower_bound_mm": 307.6810268121763
+          },
+          {
+            "id": "arm110",
+            "blade_to_arm_swept_lower_bound_mm": 611.1368091998028
+          },
+          {
+            "id": "arm111",
+            "blade_to_arm_swept_lower_bound_mm": 307.6810268121763
+          }
+        ],
+        "travel_elevation_deg": [
+          -45,
+          45
+        ],
+        "azimuth_deg": [
+          0,
+          360
+        ],
+        "adjacent_swept_clearance_mm": 1278.2219281507269,
+        "wing_to_blade_sweep_clearance_mm": 1302.67,
+        "lock_double_shear_at_48N_MPa": 0.8488263631567751
+      }
+    },
+    "Pod articulation and optical pupils": {
+      "passed": true,
+      "observed": {
+        "tilt_deg": [
+          -49,
+          49
+        ],
+        "step_deg": 2,
+        "minimum_clearance_lower_bound_mm": 6.129764454369855,
+        "limiting_pair": [
+          "journal-1",
+          "fork1-1-2",
+          -5.0,
+          6.499999999999775,
+          0.3702355456299202
+        ],
+        "exact_pair_distances": 948,
+        "applies_to_both_pods": true,
+        "convention": "Rigidly co-rotating cartridge and radiator; fork and payload rotate together in azimuth. Journal-to-seat running fits covered separately.",
+        "optical_cones": [
+          {
+            "id": "laser1",
+            "radius_mm": 52,
+            "length_m": 33,
+            "half_angle_deg": 0.35,
+            "interceptions": []
+          },
+          {
+            "id": "laser-1",
+            "radius_mm": 52,
+            "length_m": 33,
+            "half_angle_deg": 0.35,
+            "interceptions": []
+          },
+          {
+            "id": "tracker1",
+            "radius_mm": 27.6,
+            "length_m": 33,
+            "half_angle_deg": 0.35,
+            "interceptions": []
+          },
+          {
+            "id": "tracker-1",
+            "radius_mm": 27.6,
+            "length_m": 33,
+            "half_angle_deg": 0.35,
+            "interceptions": []
+          }
+        ],
+        "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9"
+      }
+    },
+    "Mg throughput, heater and processor shunts": {
+      "passed": true,
+      "observed": {
+        "required_mg_s": 1.3864282066800637,
+        "capacity_mg_s": 2.015456617028048,
+        "available_heater_W": 650,
+        "hot_feed_W": 564.9536360450753,
+        "terms": {
+          "gas_enthalpy_W": 9.046529706856772,
+          "shielded_W": 26.913997930913332,
+          "exposed_W": 352.44521100005545,
+          "thermal_break_W": 2.466700011782364,
+          "line_to_head_W": 5.553014490278128,
+          "channel_wall_W": 156.52818290518923,
+          "support_and_drive_W": 12.0
+        },
+        "pressure_Pa": 70.32,
+        "source_K": 851.0,
+        "wall_K": 871.0,
+        "PPU_W": 80,
+        "PPU_path_W_K": 7.916841663166738,
+        "head_straps_W_K": 4.5,
+        "notes": "ASSUMPTION: clean hot Mg, 40% molecular conductance debit; measure deposition, thermal contact resistance and cold restart."
+      }
+    },
+    "Wet and subsystem volume-density mass closure": {
+      "passed": true,
+      "observed": {
+        "equal_fill_ROUND1_procurement_kg": 2516.835999999993,
+        "equal_fill_difference_pct": 2.982670104278018,
+        "by_subsystem": {
+          "Primary structure": {
+            "wet_kg": 238.86326630453397,
+            "drawing_kg": 238.86326890626916,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.0,
+            "dry_kg": 238.86326630453397,
+            "difference_pct": -1.0892152624286666e-06
+          },
+          "Bus thermal control": {
+            "wet_kg": 33.53475513865353,
+            "drawing_kg": 33.847865138653475,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.31311,
+            "dry_kg": 33.53475513865353,
+            "difference_pct": -0.9250509558500375
+          },
+          "Attitude and navigation": {
+            "wet_kg": 70.68960122344133,
+            "drawing_kg": 70.68951576380763,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.0,
+            "dry_kg": 70.68960122344133,
+            "difference_pct": 0.00012089435437179219
+          },
+          "Optical communications": {
+            "wet_kg": 2.1091917821668806,
+            "drawing_kg": 2.1091917821668416,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.0,
+            "dry_kg": 2.1091917821668806,
+            "difference_pct": 1.84297022087776e-12
+          },
+          "Flight avionics": {
+            "wet_kg": 20.042276390674406,
+            "drawing_kg": 20.0422763906743,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.0,
+            "dry_kg": 20.042276390674406,
+            "difference_pct": 5.329070518200751e-13
+          },
+          "Compute and heat rejection": {
+            "wet_kg": 1478.3148079206533,
+            "drawing_kg": 1478.3148079206496,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.0,
+            "dry_kg": 1478.3148079206533,
+            "difference_pct": 2.4424906541753444e-13
+          },
+          "Host power distribution": {
+            "wet_kg": 127.56395553077758,
+            "drawing_kg": 128.50745553077826,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.9435,
+            "dry_kg": 127.56395553077758,
+            "difference_pct": -0.7341986471553041
+          },
+          "Magnesium propulsion": {
+            "wet_kg": 183.05502196383532,
+            "drawing_kg": 183.84042196385258,
+            "propellant_kg": 79.99999999999308,
+            "finish_provision_kg": 0.7854,
+            "dry_kg": 103.05502196384224,
+            "difference_pct": -0.4272183405734875
+          },
+          "Deployment mechanisms": {
+            "wet_kg": 29.52012855344776,
+            "drawing_kg": 29.520128553448384,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.0,
+            "dry_kg": 29.52012855344776,
+            "difference_pct": -2.120525977034049e-12
+          },
+          "Photovoltaic blanket": {
+            "wet_kg": 182.92722218526316,
+            "drawing_kg": 182.92722218526313,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 0.0,
+            "dry_kg": 182.92722218526316,
+            "difference_pct": 2.220446049250313e-14
+          },
+          "Power conversion and harness": {
+            "wet_kg": 225.2846879522525,
+            "drawing_kg": 227.18203327210415,
+            "propellant_kg": 0.0,
+            "finish_provision_kg": 1.8975,
+            "dry_kg": 225.2846879522525,
+            "difference_pct": -0.8351652164232171
+          }
+        },
+        "wet_kg": 2591.9049149456996,
+        "dry_kg": 2511.9049149457064,
+        "propellant_kg": 79.99999999999308,
+        "drawing_kg": 2595.8441874076675,
+        "difference_pct": -0.15175303976552312
+      }
+    },
+    "Independent ROUND1 installed comparison with equal Mg fill": {
+      "passed": true,
+      "observed": {
+        "reference_wet_kg": 2516.835999999993,
+        "v2_wet_kg": 2591.9049149456996,
+        "difference_pct": 2.982670104278018
+      }
+    },
+    "100 kW chain and >5 K continuous thermal margin / nominal": {
+      "passed": true,
+      "observed": {
+        "available_margin_W": 20413.436048269126,
+        "temperature_margins_K": {
+          "package_K": 27.535665334069677,
+          "PV_contact_K": 11.967968146510373,
+          "MPPT_case_K": 33.22771712437071,
+          "endpoint_case_K": 31.48647853845779,
+          "PPU_K": 30.34055767429146,
+          "head_K": 206.73787568195428,
+          "deck_K": 60.494197942074436
+        },
+        "deck_W_K": 28.25442899809286
+      }
+    },
+    "100 kW chain and >5 K continuous thermal margin / full_burn": {
+      "passed": true,
+      "observed": {
+        "available_margin_W": 19480.206570857423,
+        "temperature_margins_K": {
+          "package_K": 27.542203297480057,
+          "PV_contact_K": 12.029459189285092,
+          "MPPT_case_K": 32.91524984573704,
+          "endpoint_case_K": 31.017934377787924,
+          "PPU_K": 14.252215044902982,
+          "head_K": 106.4073108303437,
+          "deck_K": 60.517654441131924
+        },
+        "deck_W_K": 28.25442899809286
+      }
+    },
+    "Clear-lane propellant including 18% growth": {
+      "passed": true,
+      "observed": {
+        "available_m_s": 272.9187007802616,
+        "required_m_s": 226.42522635944573
+      }
+    },
+    "GLB size, triangles, materials, compression, 52.10 m span / full": {
+      "passed": true,
+      "observed": {
+        "bytes": 6910748,
+        "installed_triangles": 975924,
+        "mesh_definitions": 349,
+        "installed_mesh_nodes": 9259,
+        "PV_span_m": 52.1,
+        "PV_cassettes": 100,
+        "positive_handed": true,
+        "part_metadata": true,
+        "quantized": true,
+        "compressed_views": 1049,
+        "geometry_views": 1049,
+        "validation": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "sha256": "d0532d80247875af1e9587ee1b06baddc14f8588778dcd05517c20a49943bf79",
+        "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9"
+      }
+    },
+    "GLB size, triangles, materials, compression, 52.10 m span / light": {
+      "passed": true,
+      "observed": {
+        "bytes": 4198684,
+        "installed_triangles": 207204,
+        "mesh_definitions": 329,
+        "installed_mesh_nodes": 2945,
+        "PV_span_m": 52.1,
+        "PV_cassettes": 100,
+        "positive_handed": true,
+        "part_metadata": true,
+        "quantized": true,
+        "compressed_views": 989,
+        "geometry_views": 989,
+        "validation": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "sha256": "00e6c45ea34e53fd0125af4c2efa0f254be219e951fb1b0ad5516fde84116075",
+        "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9"
+      }
+    },
+    "Exploded pose IDs resolve in the published full GLB": {
+      "passed": true,
+      "observed": 5
+    }
+  },
+  "web": {
+    "full": {
+      "bytes": 6910748,
+      "installed_triangles": 975924,
+      "mesh_definitions": 349,
+      "installed_mesh_nodes": 9259,
+      "PV_span_m": 52.1,
+      "PV_cassettes": 100,
+      "positive_handed": true,
+      "part_metadata": true,
+      "quantized": true,
+      "compressed_views": 1049,
+      "geometry_views": 1049,
+      "validation": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [],
+        "truncated": false
+      },
+      "sha256": "d0532d80247875af1e9587ee1b06baddc14f8588778dcd05517c20a49943bf79",
+      "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9"
+    },
+    "light": {
+      "bytes": 4198684,
+      "installed_triangles": 207204,
+      "mesh_definitions": 329,
+      "installed_mesh_nodes": 2945,
+      "PV_span_m": 52.1,
+      "PV_cassettes": 100,
+      "positive_handed": true,
+      "part_metadata": true,
+      "quantized": true,
+      "compressed_views": 989,
+      "geometry_views": 989,
+      "validation": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [],
+        "truncated": false
+      },
+      "sha256": "00e6c45ea34e53fd0125af4c2efa0f254be219e951fb1b0ad5516fde84116075",
+      "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9"
+    }
+  },
+  "repository_reference_suites": {
+    "engine": {
+      "counts": {
+        "PASS": 90,
+        "FAIL": 13,
+        "WARN": 8,
+        "KNOWN_LIMIT": 18
+      },
+      "failures": [
+        {
+          "check": "Case S panel / native STEP counts, stock mass and all neutral facet normals",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+          "source": "engine/cap_v5/panel/cad/panel.step"
+        },
+        {
+          "check": "Case S panel / periodic material recovery and evaporative losses",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+          "source": "engine/cap_v5/panel/materials/register.json"
+        },
+        {
+          "check": "Case S panel / per-component construction, mass and material inventory",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+          "source": "engine/cap_v5/panel/materials/register.json"
+        },
+        {
+          "check": "Case S panel / film-life and recovery evidence",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+          "source": "engine/cap_v5/panel/materials/register.json"
+        },
+        {
+          "check": "Case S panel / regenerate complete component register",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+          "source": "engine/cap_v5/panel/materials/register.json"
+        },
+        {
+          "check": "Case S panel / coarse and refined ring ballast budgets",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+          "source": "engine/cap_v5/panel/analysis/results.json"
+        },
+        {
+          "check": "Case S panel / radiation pressure, supported slopes and frame stress",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+          "source": "engine/cap_v5/panel/analysis/results.json"
+        },
+        {
+          "check": "Case S panel / independent paired-facet vane force/torque derivative",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+          "source": "engine/cap_v5/panel/analysis/results.json"
+        },
+        {
+          "check": "Case S panel / electrical power, wire routing and radiator heat balance",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+          "source": "engine/cap_v5/panel/analysis/results.json"
+        },
+        {
+          "check": "Case S panel / deployment fixtures and physical ballast inventory",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+          "source": "engine/cap_v5/panel/analysis/results.json"
+        },
+        {
+          "check": "Case S panel / free flight, deployment and stellar-thrust admission",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+          "source": "engine/cap_v5/panel/analysis/results.json"
+        },
+        {
+          "check": "Case S panel / regenerate complete integrated calculation",
+          "status": "FAIL",
+          "message": "ValueError: regeneration failed: e/dyson-swarm/design/calcs/cap_panel.py\", line 23, in load\n    return json.loads(p.read_text())\n                      ~~~~~~~~~~~^^\n  File \"/usr/lib/python3.13/pathlib/_local.py\", line 548, in read_text\n    return PathBase.read_text(self, encoding, errors, newline)\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/pathlib/_abc.py\", line 632, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/pathlib/_local.py\", line 539, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'\n",
+          "source": "engine/cap_v5/panel/analysis/results.json"
+        },
+        {
+          "check": "Case S panel / drawing and render integrity",
+          "status": "FAIL",
+          "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/cad/plates/manifest.json'",
+          "source": "engine/cap_v5/panel/cad/plates/manifest.json"
+        }
+      ]
+    },
+    "swarm": {
+      "counts": {
+        "PASS": 177,
+        "FAIL": 0,
+        "WARN": 102,
+        "KNOWN_LIMIT": 19
+      },
+      "execution_errors": [],
+      "differences_from_frozen": [
+        {
+          "subsystem": "logistics",
+          "check": "replay source_access.json",
+          "status": "WARN",
+          "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+          "metrics": {
+            "different_paths": 5,
+            "provenance_paths": 0,
+            "other_paths": [
+              "/urls/11/error",
+              "/urls/11/http_status",
+              "/urls/11/resolved",
+              "/urls/11/signature",
+              "/urls/11/type"
+            ],
+            "examples": [
+              "/urls/11/error",
+              "/urls/11/http_status",
+              "/urls/11/resolved",
+              "/urls/11/signature",
+              "/urls/11/type"
+            ],
+            "byte_identical": false
+          },
+          "sources": [
+            "logistics/out/source_access.json",
+            "logistics/calcs/model.py",
+            "logistics/calcs/check_sources.py"
+          ],
+          "suggested_fix": null
+        }
+      ]
+    },
+    "floors": "Third ROUND1 gate: engine 87/0/8/18; swarm 178/0/101/19 (PASS/FAIL/WARN/KNOWN_LIMIT).",
+    "disposition": "Shared release gate open. Current engine suite includes checks for missing cap-v5 panel register, integrated analysis and plates. A live logistics source URL replay differs in the swarm suite."
+  },
+  "full_phase_2_release": "OPEN",
+  "visual_rubric": {
+    "required_score": 9,
+    "possible": 10,
+    "score": null,
+    "required_full_marks": [
+      "function and load path",
+      "geometry integrity"
+    ],
+    "manual_review": [
+      "Raking light on the loaded hinge and material transitions",
+      "Compare silhouette and rear quarter with v4 station and exploded panel",
+      "Check card withdrawal, cable motion and fastener access in the service pose",
+      "Desktop/mobile snapshot, draw calls, frame timing and Jason\u2019s visual approval"
+    ]
+  },
+  "boundaries": [
+    "Graph covers every declared functional mate and every placed solid using invariant repeated subassemblies. Separate full-volume collision and tolerance qualification remains open.",
+    "Thermal, feed, optics and control figures are design screens. Optical sight cones apply in the nominal installed pose. Mechanical sweep bounds cover the reported interfaces and ranges.",
+    "Visible-node counts precede viewer draw batching. Median and p95 frame time require run B hardware."
+  ]
+}

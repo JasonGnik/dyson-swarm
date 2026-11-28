@@ -1,0 +1,26 @@
+{
+  "full": {
+    "scenes": {
+      "Installed collector": 975924,
+      "Cassette inspection": 58676,
+      "Compute tile inspection": 24484,
+      "Hinge inspection": 7052
+    },
+    "bytes": 6910748,
+    "mesh_definitions": 349,
+    "nodes": 16410,
+    "sha256": "d0532d80247875af1e9587ee1b06baddc14f8588778dcd05517c20a49943bf79"
+  },
+  "light": {
+    "scenes": {
+      "Installed collector": 207204,
+      "Cassette inspection": 58260,
+      "Compute tile inspection": 16774,
+      "Hinge inspection": 5388
+    },
+    "bytes": 4198684,
+    "mesh_definitions": 329,
+    "nodes": 10096,
+    "sha256": "00e6c45ea34e53fd0125af4c2efa0f254be219e951fb1b0ad5516fde84116075"
+  }
+}

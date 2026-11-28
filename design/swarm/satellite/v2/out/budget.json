@@ -1,0 +1,4800 @@
+{
+  "configuration": "V2 engineering scenario, deployed 41 degrees, clear Sun at 0.65 AU, 96 V host",
+  "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9",
+  "mass": {
+    "equal_fill_ROUND1_procurement_kg": 2516.835999999993,
+    "equal_fill_difference_pct": 2.982670104278018,
+    "by_subsystem": {
+      "Primary structure": {
+        "wet_kg": 238.86326630453397,
+        "drawing_kg": 238.86326890626916,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.0,
+        "dry_kg": 238.86326630453397,
+        "difference_pct": -1.0892152624286666e-06
+      },
+      "Bus thermal control": {
+        "wet_kg": 33.53475513865353,
+        "drawing_kg": 33.847865138653475,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.31311,
+        "dry_kg": 33.53475513865353,
+        "difference_pct": -0.9250509558500375
+      },
+      "Attitude and navigation": {
+        "wet_kg": 70.68960122344133,
+        "drawing_kg": 70.68951576380763,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.0,
+        "dry_kg": 70.68960122344133,
+        "difference_pct": 0.00012089435437179219
+      },
+      "Optical communications": {
+        "wet_kg": 2.1091917821668806,
+        "drawing_kg": 2.1091917821668416,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.0,
+        "dry_kg": 2.1091917821668806,
+        "difference_pct": 1.84297022087776e-12
+      },
+      "Flight avionics": {
+        "wet_kg": 20.042276390674406,
+        "drawing_kg": 20.0422763906743,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.0,
+        "dry_kg": 20.042276390674406,
+        "difference_pct": 5.329070518200751e-13
+      },
+      "Compute and heat rejection": {
+        "wet_kg": 1478.3148079206533,
+        "drawing_kg": 1478.3148079206496,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.0,
+        "dry_kg": 1478.3148079206533,
+        "difference_pct": 2.4424906541753444e-13
+      },
+      "Host power distribution": {
+        "wet_kg": 127.56395553077758,
+        "drawing_kg": 128.50745553077826,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.9435,
+        "dry_kg": 127.56395553077758,
+        "difference_pct": -0.7341986471553041
+      },
+      "Magnesium propulsion": {
+        "wet_kg": 183.05502196383532,
+        "drawing_kg": 183.84042196385258,
+        "propellant_kg": 79.99999999999308,
+        "finish_provision_kg": 0.7854,
+        "dry_kg": 103.05502196384224,
+        "difference_pct": -0.4272183405734875
+      },
+      "Deployment mechanisms": {
+        "wet_kg": 29.52012855344776,
+        "drawing_kg": 29.520128553448384,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.0,
+        "dry_kg": 29.52012855344776,
+        "difference_pct": -2.120525977034049e-12
+      },
+      "Photovoltaic blanket": {
+        "wet_kg": 182.92722218526316,
+        "drawing_kg": 182.92722218526313,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 0.0,
+        "dry_kg": 182.92722218526316,
+        "difference_pct": 2.220446049250313e-14
+      },
+      "Power conversion and harness": {
+        "wet_kg": 225.2846879522525,
+        "drawing_kg": 227.18203327210415,
+        "propellant_kg": 0.0,
+        "finish_provision_kg": 1.8975,
+        "dry_kg": 225.2846879522525,
+        "difference_pct": -0.8351652164232171
+      }
+    },
+    "wet_kg": 2591.9049149456996,
+    "dry_kg": 2511.9049149457064,
+    "propellant_kg": 79.99999999999308,
+    "drawing_kg": 2595.8441874076675,
+    "difference_pct": -0.15175303976552312
+  },
+  "geometry": {
+    "wet_CG_mm": [
+      -0.3800252978911081,
+      0.03601801249272533,
+      -167.4378576744327
+    ],
+    "root": {
+      "design_Nm": 125,
+      "crown_pitch_radius_mm": 120,
+      "tangential_N": 1041.6666666666667,
+      "crown_MPa": 130.20833333333334,
+      "crown_allowable_MPa": 185,
+      "pinion_MPa": 150.2403846153846,
+      "pinion_allowable_MPa": 320,
+      "bush_pressure_MPa": 0.7567426400759735,
+      "bush_allowable_MPa": 6,
+      "pin_shear_MPa": 1.6578639905405765,
+      "pin_allowable_MPa": 175,
+      "cant_travel_deg": [
+        37,
+        45
+      ]
+    },
+    "wheel": {
+      "installed_rim_inertia_kg_m2": 0.006136952312163274,
+      "spin_limit_rad_s": 520,
+      "all_axis_storage_Nms": 3.191215202385614,
+      "shaft_key_bearing_MPa": 5.847953216374268
+    },
+    "vanes": {
+      "arms": [
+        {
+          "id": "arm-1-10",
+          "blade_to_arm_swept_lower_bound_mm": 611.1368091998028
+        },
+        {
+          "id": "arm-1-11",
+          "blade_to_arm_swept_lower_bound_mm": 307.6810268121763
+        },
+        {
+          "id": "arm-110",
+          "blade_to_arm_swept_lower_bound_mm": 611.1368091998028
+        },
+        {
+          "id": "arm-111",
+          "blade_to_arm_swept_lower_bound_mm": 307.6810268121763
+        },
+        {
+          "id": "arm1-10",
+          "blade_to_arm_swept_lower_bound_mm": 611.1368091998028
+        },
+        {
+          "id": "arm1-11",
+          "blade_to_arm_swept_lower_bound_mm": 307.6810268121763
+        },
+        {
+          "id": "arm110",
+          "blade_to_arm_swept_lower_bound_mm": 611.1368091998028
+        },
+        {
+          "id": "arm111",
+          "blade_to_arm_swept_lower_bound_mm": 307.6810268121763
+        }
+      ],
+      "travel_elevation_deg": [
+        -45,
+        45
+      ],
+      "azimuth_deg": [
+        0,
+        360
+      ],
+      "adjacent_swept_clearance_mm": 1278.2219281507269,
+      "wing_to_blade_sweep_clearance_mm": 1302.67,
+      "lock_double_shear_at_48N_MPa": 0.8488263631567751
+    },
+    "fit_model": "Rigid free-flight geometry. Release latches and pin segmented longerons with external installation fixture before blanket payout."
+  },
+  "feed": {
+    "required_mg_s": 1.3864282066800637,
+    "capacity_mg_s": 2.015456617028048,
+    "available_heater_W": 650,
+    "hot_feed_W": 564.9536360450753,
+    "terms": {
+      "gas_enthalpy_W": 9.046529706856772,
+      "shielded_W": 26.913997930913332,
+      "exposed_W": 352.44521100005545,
+      "thermal_break_W": 2.466700011782364,
+      "line_to_head_W": 5.553014490278128,
+      "channel_wall_W": 156.52818290518923,
+      "support_and_drive_W": 12.0
+    },
+    "pressure_Pa": 70.32,
+    "source_K": 851.0,
+    "wall_K": 871.0,
+    "PPU_W": 80,
+    "PPU_path_W_K": 7.916841663166738,
+    "head_straps_W_K": 4.5,
+    "notes": "ASSUMPTION: clean hot Mg, 40% molecular conductance debit; measure deposition, thermal contact resistance and cold restart."
+  },
+  "propellant": {
+    "grown_wet_kg": 3063.0961411410476,
+    "growth_factor": 1.18,
+    "usable_Mg_kg": 71.99999999999378,
+    "net_specific_impulse_s": 1170,
+    "available_m_s": 272.9187007802616,
+    "required_m_s": 226.42522635944573,
+    "margin_m_s": 46.49347442081586,
+    "orbit_bias_beta": 0.00013697336242129662,
+    "schedule_cases": {
+      "healthy": {
+        "stationkeeping_m_s": 57.085459212183586,
+        "total_with_35_and_100_m_s": 206.35682401522948,
+        "peak_residual_force_N": 0.008949904047502188
+      },
+      "worn": {
+        "stationkeeping_m_s": 73.14018108755658,
+        "total_with_35_and_100_m_s": 226.42522635944573,
+        "peak_residual_force_N": 0.008928798227459558
+      },
+      "worn 90": {
+        "stationkeeping_m_s": 71.91026132741479,
+        "total_with_35_and_100_m_s": 224.88782665926848,
+        "peak_residual_force_N": 0.007770074054030055
+      },
+      "worn 180": {
+        "stationkeeping_m_s": 71.04247275600788,
+        "total_with_35_and_100_m_s": 223.80309094500984,
+        "peak_residual_force_N": 0.006255937436711476
+      },
+      "positive bias": {
+        "stationkeeping_m_s": 72.11168567956388,
+        "total_with_35_and_100_m_s": 225.13960709945485,
+        "peak_residual_force_N": 0.008948681590326283
+      }
+    },
+    "installed_vane_area_m2": 72,
+    "clear_lane_only": true,
+    "aged_reference_held_slot_m_s": 380.39,
+    "azimuth_heading_deg": [
+      -180,
+      180
+    ],
+    "pod_tilts_deg": [
+      44.78643825205327,
+      46.96134134222598
+    ],
+    "plume_half_angle_deg": 38,
+    "outboard_plume_margin_deg": 3,
+    "largest_head_fraction": 0.9230881970794648,
+    "pulse_300s_momentum_Nms": 0.29811560408688476,
+    "worst_axis_degraded_unload_Nm": 0.00022539961447384893,
+    "unload_time_s": 1322.6092013634407
+  },
+  "nominal": {
+    "power": {
+      "cell_DC_W": 117671.30884046755,
+      "PV_string_loss_W": 3461.9449283927333,
+      "collector_cabling_W": 755.6764158140959,
+      "MPPT_loss_W": 2722.888499910257,
+      "wing_HV_loss_W": 134.6244820451416,
+      "bus_W": 110596.17451430531,
+      "hotel_W": 452.53669219322046,
+      "pods_W": 1300,
+      "protected_feeder_W": 30.965605584220146,
+      "endpoint_loss_W": 2176.2534443305576,
+      "leaf_distribution_W": 1924.3768873805693,
+      "POL_loss_W": 4712.041884816754,
+      "rail_W": 100000.0,
+      "rail_voltage_V": 96,
+      "feeder_voltage_V": 1000
+    },
+    "PV_projected_m2": 471.6934876249998,
+    "incident_PV_W": 1519652.9167024011,
+    "PV_MPP_W": 155212.32867925247,
+    "derated_rail_capacity_W": 120413.43604826913,
+    "electrical_margin_W": 20413.436048269126,
+    "electrical_residual_W": 0.0,
+    "temperature_margins_K": {
+      "package_K": 27.535665334069677,
+      "PV_contact_K": 11.967968146510373,
+      "MPPT_case_K": 33.22771712437071,
+      "endpoint_case_K": 31.48647853845779,
+      "PPU_K": 30.34055767429146,
+      "head_K": 206.73787568195428,
+      "deck_K": 60.494197942074436
+    },
+    "pod_fin_spreading_drop_K": 12.886533497434248,
+    "head_case_peak_K": 513.2621243180457,
+    "deck_installed_W_K": 28.25442899809286,
+    "junction_peak_K": 332.4643346659303,
+    "PV_contact_peak_K": 401.0320318534896,
+    "mppt_case_K": 316.7722828756293,
+    "endpoint_case_K": 318.5135214615422,
+    "PPU_case_K": 379.65944232570854,
+    "deck_K": 349.50580205792556,
+    "tile_peak_package_W": 11.048966833816166,
+    "tile_min_package_W": 2.4546379584237963,
+    "package_to_emitter_K_W": 1.600982213741534,
+    "whole_vehicle_radiative_residual_W": -2.3283064365386963e-10,
+    "tile_W": [
+      184.76491103943945,
+      198.73542000430115,
+      223.78944222830592,
+      271.73523329906266,
+      404.52286287621484,
+      593.5733139620479,
+      626.7894627685524,
+      636.0680192016443,
+      647.0318154146274,
+      658.2455748994926,
+      665.3913281748573,
+      679.140745381446,
+      684.482837841302,
+      691.7249416048792,
+      693.8077908401972,
+      706.9838237249505,
+      163.3542816887347,
+      158.44117479099395,
+      195.54476510593307,
+      322.3473295554674,
+      534.4158528452833,
+      516.8173208807664,
+      546.493640698427,
+      586.692393841958,
+      623.5783073301011,
+      637.8920241136534,
+      653.6705846792613,
+      669.1301462977436,
+      674.6933592351427,
+      683.4888945437413,
+      696.396902713181,
+      701.0535568636658,
+      178.47359858053835,
+      163.28112817533426,
+      319.3656574097472,
+      505.8852614945172,
+      408.8047856383625,
+      401.8019833997174,
+      469.68634092626087,
+      532.9484765226341,
+      582.5690863223138,
+      608.229785017623,
+      636.0979982131878,
+      653.8543245934129,
+      661.5675039012796,
+      678.6669282411535,
+      688.2779060645009,
+      691.9149919951817,
+      209.14279302677818,
+      356.02732648802544,
+      504.2384604262759,
+      371.9781106192271,
+      322.9026049580332,
+      370.395417270965,
+      440.1791602803845,
+      510.0152854885596,
+      555.9186063346534,
+      591.7734562257956,
+      620.4576349791812,
+      637.0682820166178,
+      656.9768395298474,
+      668.7656017405923,
+      677.8176422994164,
+      684.0003404276797,
+      445.9969014897248,
+      508.27048776638617,
+      359.383317315775,
+      317.8214064237959,
+      329.3102061087876,
+      385.9903438020554,
+      454.3364750869405,
+      508.9346414541369,
+      546.0962765444604,
+      585.5661870692214,
+      607.6453858269855,
+      633.77184029277,
+      649.5148514968844,
+      662.1898002230976,
+      670.4501644679998,
+      685.3661519501743,
+      534.0476038344368,
+      393.4728182953014,
+      352.85840719667993,
+      330.4663224225257,
+      363.3248627871567,
+      418.95114540339443,
+      464.85407015921794,
+      507.61479230164366,
+      549.8133927596855,
+      573.8702503517411,
+      601.8446534685088,
+      628.2755122952183,
+      640.8581071575597,
+      656.0848327074222,
+      667.9386139892005,
+      673.944930510221,
+      184.30786420747086,
+      198.05259310859947,
+      223.77221177898207,
+      271.94650116192634,
+      404.45193666605536,
+      593.5777231957575,
+      626.641181179078,
+      636.0667301441483,
+      647.0367496472595,
+      658.2472635651197,
+      665.6199958897873,
+      679.1444819012545,
+      684.3332594793476,
+      691.7252252413743,
+      693.8086221498286,
+      707.1338773642346,
+      164.3869633402063,
+      157.09682933912296,
+      195.9643469725678,
+      322.32623013943993,
+      534.4133783175116,
+      516.8190693157552,
+      546.503803374024,
+      586.6978868096792,
+      623.7349129135621,
+      637.8926611884608,
+      653.672417165274,
+      669.1317715721186,
+      674.8463479347099,
+      683.6418484943233,
+      696.4001821370659,
+      701.0558061782697,
+      179.58267446425032,
+      163.64160850303392,
+      320.0265810593527,
+      505.64405820748937,
+      408.7851122061461,
+      401.79636248397946,
+      469.46059899694245,
+      532.9482217906894,
+      582.5732623425861,
+      608.2297390226788,
+      636.1000224988586,
+      653.8564994383191,
+      661.5652925347706,
+      678.6654467035751,
+      688.2787772565603,
+      691.916306066498,
+      208.7775093154742,
+      357.14913415572596,
+      504.23367501583004,
+      371.512182429617,
+      322.87379495422965,
+      370.37987936747584,
+      440.1729019695558,
+      510.0132080140595,
+      555.9194321175927,
+      591.775705801442,
+      620.4590664927833,
+      637.2208063463971,
+      656.9796802463804,
+      669.0726190676803,
+      677.6659852399894,
+      684.000339289914,
+      445.99648889141656,
+      508.27183117587293,
+      359.4610607242016,
+      317.8131676596714,
+      329.30041564223484,
+      386.4335261438737,
+      454.32972614352957,
+      508.70600579579457,
+      545.7953364224734,
+      585.5656323439048,
+      607.6439571141101,
+      633.7672082673898,
+      649.3640771308202,
+      662.1911993269507,
+      670.6017492112369,
+      685.3652980731724,
+      534.1018702639465,
+      393.3023235808176,
+      353.5342515040461,
+      330.46481978259976,
+      363.3124125362924,
+      418.9470970656307,
+      464.84873026800835,
+      507.6123684645866,
+      549.813503456184,
+      573.8717115259246,
+      601.7000414887667,
+      628.4311230193102,
+      641.0110595857191,
+      656.0842969760552,
+      667.9372519249546,
+      673.9471732060348
+    ],
+    "radiators": [
+      {
+        "id": "leaf-1/tile-1-01",
+        "family": "tile",
+        "generated_W": 197.02708041275676,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 603.8611530525841,
+        "net_radiated_W": 210.5761417464268,
+        "surface_K": 327.8423472248035
+      },
+      {
+        "id": "leaf-1/tile-1-02",
+        "family": "tile",
+        "generated_W": 211.92469011801992,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 610.7621898070389,
+        "net_radiated_W": 225.47375145169022,
+        "surface_K": 327.4928604375541
+      },
+      {
+        "id": "leaf-1/tile-1-03",
+        "family": "tile",
+        "generated_W": 238.64133668943347,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 625.612316738787,
+        "net_radiated_W": 252.19039802310343,
+        "surface_K": 326.86610985319464
+      },
+      {
+        "id": "leaf-1/tile-1-04",
+        "family": "tile",
+        "generated_W": 289.7689093691384,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 649.117115640345,
+        "net_radiated_W": 303.3179707028084,
+        "surface_K": 325.666705101584
+      },
+      {
+        "id": "leaf-1/tile-1-05",
+        "family": "tile",
+        "generated_W": 431.36870651377114,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 704.8149208520011,
+        "net_radiated_W": 444.9177678474415,
+        "surface_K": 322.3449348335557
+      },
+      {
+        "id": "leaf-1/tile-1-06",
+        "family": "tile",
+        "generated_W": 632.9652576463026,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.8561675335123,
+        "net_radiated_W": 646.5143189799724,
+        "surface_K": 317.61575331962473
+      },
+      {
+        "id": "leaf-1/tile-1-07",
+        "family": "tile",
+        "generated_W": 668.3857652819543,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 786.6715914143775,
+        "net_radiated_W": 681.9348266156246,
+        "surface_K": 316.78483890248276
+      },
+      {
+        "id": "leaf-1/tile-1-08",
+        "family": "tile",
+        "generated_W": 678.2800847159907,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 789.2160685601565,
+        "net_radiated_W": 691.8291460496611,
+        "surface_K": 316.5527323889771
+      },
+      {
+        "id": "leaf-1/tile-1-09",
+        "family": "tile",
+        "generated_W": 689.9714848110291,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 792.9530803207786,
+        "net_radiated_W": 703.5205461446991,
+        "surface_K": 316.27846932843437
+      },
+      {
+        "id": "leaf-1/tile-1-10",
+        "family": "tile",
+        "generated_W": 701.929436457451,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.206762947812,
+        "net_radiated_W": 715.4784977911212,
+        "surface_K": 315.9979532716659
+      },
+      {
+        "id": "leaf-1/tile-1-11",
+        "family": "tile",
+        "generated_W": 709.5494122793458,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.5733418528805,
+        "net_radiated_W": 723.0984736130163,
+        "surface_K": 315.8191998763146
+      },
+      {
+        "id": "leaf-1/tile-1-12",
+        "family": "tile",
+        "generated_W": 724.2112984969629,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 801.2127771882629,
+        "net_radiated_W": 737.7603598306334,
+        "surface_K": 315.4752534578456
+      },
+      {
+        "id": "leaf-1/tile-1-13",
+        "family": "tile",
+        "generated_W": 729.9079149885633,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.2333200672242,
+        "net_radiated_W": 743.4569763222336,
+        "surface_K": 315.3416192567537
+      },
+      {
+        "id": "leaf-1/tile-1-14",
+        "family": "tile",
+        "generated_W": 737.6306352482527,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 805.5587144043387,
+        "net_radiated_W": 751.1796965819228,
+        "surface_K": 315.1604555559526
+      },
+      {
+        "id": "leaf-1/tile-1-15",
+        "family": "tile",
+        "generated_W": 739.8517114397072,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 806.7014889622013,
+        "net_radiated_W": 753.4007727733775,
+        "surface_K": 315.1083524443685
+      },
+      {
+        "id": "leaf-1/tile-1-16",
+        "family": "tile",
+        "generated_W": 753.9021615728485,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 808.9801947390777,
+        "net_radiated_W": 767.4512229065189,
+        "surface_K": 314.7787495337845
+      },
+      {
+        "id": "leaf-1/tile-2-01",
+        "family": "tile",
+        "generated_W": 174.19560485059688,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 589.2002415971729,
+        "net_radiated_W": 187.7446661842662,
+        "surface_K": 328.3779540680332
+      },
+      {
+        "id": "leaf-1/tile-2-02",
+        "family": "tile",
+        "generated_W": 168.95646309093718,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 592.4983441509415,
+        "net_radiated_W": 182.50552442460756,
+        "surface_K": 328.5008617613027
+      },
+      {
+        "id": "leaf-1/tile-2-03",
+        "family": "tile",
+        "generated_W": 208.522289665597,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 613.5488064132751,
+        "net_radiated_W": 222.07135099926649,
+        "surface_K": 327.5726756982482
+      },
+      {
+        "id": "leaf-1/tile-2-04",
+        "family": "tile",
+        "generated_W": 343.73974727770104,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 678.0569239361138,
+        "net_radiated_W": 357.2888086113715,
+        "surface_K": 324.40060484980575
+      },
+      {
+        "id": "leaf-1/tile-2-05",
+        "family": "tile",
+        "generated_W": 569.881869355368,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 759.791551036272,
+        "net_radiated_W": 583.4309306890381,
+        "surface_K": 319.095600037004
+      },
+      {
+        "id": "leaf-1/tile-2-06",
+        "family": "tile",
+        "generated_W": 551.1154280505149,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.5607373523383,
+        "net_radiated_W": 564.664489384185,
+        "surface_K": 319.5358341189052
+      },
+      {
+        "id": "leaf-1/tile-2-07",
+        "family": "tile",
+        "generated_W": 582.7611841128656,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 759.9969013837441,
+        "net_radiated_W": 596.310245446536,
+        "surface_K": 318.7934686363885
+      },
+      {
+        "id": "leaf-1/tile-2-08",
+        "family": "tile",
+        "generated_W": 625.6276891187828,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.8758623062108,
+        "net_radiated_W": 639.1767504524531,
+        "surface_K": 317.78788151397725
+      },
+      {
+        "id": "leaf-1/tile-2-09",
+        "family": "tile",
+        "generated_W": 664.9615037128045,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 787.1017979671934,
+        "net_radiated_W": 678.5105650464748,
+        "surface_K": 316.8651669735363
+      },
+      {
+        "id": "leaf-1/tile-2-10",
+        "family": "tile",
+        "generated_W": 680.22513863196,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.3939248897769,
+        "net_radiated_W": 693.7741999656304,
+        "surface_K": 316.50710436772164
+      },
+      {
+        "id": "leaf-1/tile-2-11",
+        "family": "tile",
+        "generated_W": 697.050830576236,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 795.21378131549,
+        "net_radiated_W": 710.5998919099063,
+        "surface_K": 316.11239820412203
+      },
+      {
+        "id": "leaf-1/tile-2-12",
+        "family": "tile",
+        "generated_W": 713.5363537668525,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.747534858866,
+        "net_radiated_W": 727.0854151005224,
+        "surface_K": 315.7256719808915
+      },
+      {
+        "id": "leaf-1/tile-2-13",
+        "family": "tile",
+        "generated_W": 719.4687649965892,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.9022803509308,
+        "net_radiated_W": 733.0178263302593,
+        "surface_K": 315.58650632209003
+      },
+      {
+        "id": "leaf-1/tile-2-14",
+        "family": "tile",
+        "generated_W": 728.8480097024342,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 802.805579488762,
+        "net_radiated_W": 742.3970710361044,
+        "surface_K": 315.3664831528285
+      },
+      {
+        "id": "leaf-1/tile-2-15",
+        "family": "tile",
+        "generated_W": 742.6126477108754,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 806.7401683112925,
+        "net_radiated_W": 756.1617090445457,
+        "surface_K": 315.0435849339742
+      },
+      {
+        "id": "leaf-1/tile-2-16",
+        "family": "tile",
+        "generated_W": 747.5783372961414,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 807.4115782627019,
+        "net_radiated_W": 761.1273986298118,
+        "surface_K": 314.9270972005407
+      },
+      {
+        "id": "leaf-1/tile-3-01",
+        "family": "tile",
+        "generated_W": 190.31823478592855,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 584.828527864667,
+        "net_radiated_W": 203.86729611959836,
+        "surface_K": 327.99972295665015
+      },
+      {
+        "id": "leaf-1/tile-3-02",
+        "family": "tile",
+        "generated_W": 174.11758830439328,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 595.7976717708267,
+        "net_radiated_W": 187.66664963806298,
+        "surface_K": 328.37978207084166
+      },
+      {
+        "id": "leaf-1/tile-3-03",
+        "family": "tile",
+        "generated_W": 340.56019308719226,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 678.3991151735546,
+        "net_radiated_W": 354.1092544208626,
+        "surface_K": 324.4751910398893
+      },
+      {
+        "id": "leaf-1/tile-3-04",
+        "family": "tile",
+        "generated_W": 539.4578716754872,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.6071927844613,
+        "net_radiated_W": 553.006933009158,
+        "surface_K": 319.80930343871245
+      },
+      {
+        "id": "leaf-1/tile-3-05",
+        "family": "tile",
+        "generated_W": 435.93478133772476,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 716.3474998386282,
+        "net_radiated_W": 449.48384267139477,
+        "surface_K": 322.2378176683793
+      },
+      {
+        "id": "leaf-1/tile-3-06",
+        "family": "tile",
+        "generated_W": 428.4672534256338,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 710.1689233461651,
+        "net_radiated_W": 442.0163147593043,
+        "surface_K": 322.41299747459624
+      },
+      {
+        "id": "leaf-1/tile-3-07",
+        "family": "tile",
+        "generated_W": 500.8566576196283,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 735.8406869220269,
+        "net_radiated_W": 514.4057189532987,
+        "surface_K": 320.7148363795316
+      },
+      {
+        "id": "leaf-1/tile-3-08",
+        "family": "tile",
+        "generated_W": 568.317111431555,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 758.3956260651069,
+        "net_radiated_W": 581.8661727652252,
+        "surface_K": 319.13230687888205
+      },
+      {
+        "id": "leaf-1/tile-3-09",
+        "family": "tile",
+        "generated_W": 621.2307428865518,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 774.9089389061847,
+        "net_radiated_W": 634.7798042202223,
+        "surface_K": 317.8910277770572
+      },
+      {
+        "id": "leaf-1/tile-3-10",
+        "family": "tile",
+        "generated_W": 648.594390526931,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 782.6877616227206,
+        "net_radiated_W": 662.1434518606013,
+        "surface_K": 317.24911590473744
+      },
+      {
+        "id": "leaf-1/tile-3-11",
+        "family": "tile",
+        "generated_W": 678.3120541871823,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.8730424220815,
+        "net_radiated_W": 691.8611155208526,
+        "surface_K": 316.5519826733025
+      },
+      {
+        "id": "leaf-1/tile-3-12",
+        "family": "tile",
+        "generated_W": 697.2467647484485,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 795.6189323802394,
+        "net_radiated_W": 710.7958260821187,
+        "surface_K": 316.1078020067853
+      },
+      {
+        "id": "leaf-1/tile-3-13",
+        "family": "tile",
+        "generated_W": 705.4718233782155,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.6578109249273,
+        "net_radiated_W": 719.0208847118856,
+        "surface_K": 315.914854254092
+      },
+      {
+        "id": "leaf-1/tile-3-14",
+        "family": "tile",
+        "generated_W": 723.706037454277,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 801.3180670236112,
+        "net_radiated_W": 737.2550987879474,
+        "surface_K": 315.48710629726423
+      },
+      {
+        "id": "leaf-1/tile-3-15",
+        "family": "tile",
+        "generated_W": 733.9548402532384,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.1524992566295,
+        "net_radiated_W": 747.5039015869087,
+        "surface_K": 315.2466844078288
+      },
+      {
+        "id": "leaf-1/tile-3-16",
+        "family": "tile",
+        "generated_W": 737.8332988206149,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.688887463717,
+        "net_radiated_W": 751.382360154285,
+        "surface_K": 315.15570153171575
+      },
+      {
+        "id": "leaf-1/tile-4-01",
+        "family": "tile",
+        "generated_W": 223.0226728072238,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 601.9967819640787,
+        "net_radiated_W": 236.5717341408939,
+        "surface_K": 327.23250046287063
+      },
+      {
+        "id": "leaf-1/tile-4-02",
+        "family": "tile",
+        "generated_W": 379.65483161797715,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 691.9725683093889,
+        "net_radiated_W": 393.20389295164784,
+        "surface_K": 323.55807423390235
+      },
+      {
+        "id": "leaf-1/tile-4-03",
+        "family": "tile",
+        "generated_W": 537.7017783353682,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.5660875484135,
+        "net_radiated_W": 551.2508396690389,
+        "surface_K": 319.8504978722806
+      },
+      {
+        "id": "leaf-1/tile-4-04",
+        "family": "tile",
+        "generated_W": 396.6641587706112,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 704.3267702775322,
+        "net_radiated_W": 410.2132201042818,
+        "surface_K": 323.1590556107391
+      },
+      {
+        "id": "leaf-1/tile-4-05",
+        "family": "tile",
+        "generated_W": 344.3318611629304,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 681.0821686653325,
+        "net_radiated_W": 357.8809224966009,
+        "surface_K": 324.3867116178405
+      },
+      {
+        "id": "leaf-1/tile-4-06",
+        "family": "tile",
+        "generated_W": 394.97644292799424,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 699.4116199942729,
+        "net_radiated_W": 408.5255042616641,
+        "surface_K": 323.198649998951
+      },
+      {
+        "id": "leaf-1/tile-4-07",
+        "family": "tile",
+        "generated_W": 469.39127412103403,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 728.1812801462712,
+        "net_radiated_W": 482.9403354547044,
+        "surface_K": 321.4529728273843
+      },
+      {
+        "id": "leaf-1/tile-4-08",
+        "family": "tile",
+        "generated_W": 543.8619839212826,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.0559252994282,
+        "net_radiated_W": 557.4110452549528,
+        "surface_K": 319.7059900627902
+      },
+      {
+        "id": "leaf-1/tile-4-09",
+        "family": "tile",
+        "generated_W": 592.8116301266822,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 767.2548084549766,
+        "net_radiated_W": 606.3606914603523,
+        "surface_K": 318.5576998944495
+      },
+      {
+        "id": "leaf-1/tile-4-10",
+        "family": "tile",
+        "generated_W": 631.0459532904018,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 777.1682631289643,
+        "net_radiated_W": 644.5950146240723,
+        "surface_K": 317.6607772616493
+      },
+      {
+        "id": "leaf-1/tile-4-11",
+        "family": "tile",
+        "generated_W": 661.6337320663206,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 786.4459876454173,
+        "net_radiated_W": 675.1827933999912,
+        "surface_K": 316.94323205246457
+      },
+      {
+        "id": "leaf-1/tile-4-12",
+        "family": "tile",
+        "generated_W": 679.3467310745447,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.2844232566794,
+        "net_radiated_W": 692.8957924082152,
+        "surface_K": 316.5277109212433
+      },
+      {
+        "id": "leaf-1/tile-4-13",
+        "family": "tile",
+        "generated_W": 700.5765034668333,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 796.2797676418888,
+        "net_radiated_W": 714.1255648005038,
+        "surface_K": 316.0296913575242
+      },
+      {
+        "id": "leaf-1/tile-4-14",
+        "family": "tile",
+        "generated_W": 713.1476172356151,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 798.7535307745875,
+        "net_radiated_W": 726.6966785692854,
+        "surface_K": 315.7347913623947
+      },
+      {
+        "id": "leaf-1/tile-4-15",
+        "family": "tile",
+        "generated_W": 722.8003897032825,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.9873999092249,
+        "net_radiated_W": 736.3494510369528,
+        "surface_K": 315.5083515657779
+      },
+      {
+        "id": "leaf-1/tile-4-16",
+        "family": "tile",
+        "generated_W": 729.3933976949098,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.4886311828058,
+        "net_radiated_W": 742.94245902858,
+        "surface_K": 315.35368925557646
+      },
+      {
+        "id": "leaf-1/tile-5-01",
+        "family": "tile",
+        "generated_W": 475.59508739775794,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 723.0461511341639,
+        "net_radiated_W": 489.1441487314286,
+        "surface_K": 321.3074358394342
+      },
+      {
+        "id": "leaf-1/tile-5-02",
+        "family": "tile",
+        "generated_W": 542.0013842156661,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.1750019663331,
+        "net_radiated_W": 555.5504455493365,
+        "surface_K": 319.7496344368254
+      },
+      {
+        "id": "leaf-1/tile-5-03",
+        "family": "tile",
+        "generated_W": 383.23353167375757,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 697.3737303396219,
+        "net_radiated_W": 396.782593007428,
+        "surface_K": 323.4741209728388
+      },
+      {
+        "id": "leaf-1/tile-5-04",
+        "family": "tile",
+        "generated_W": 338.91345270112,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 680.9307665779794,
+        "net_radiated_W": 352.4625140347904,
+        "surface_K": 324.51381948833205
+      },
+      {
+        "id": "leaf-1/tile-5-05",
+        "family": "tile",
+        "generated_W": 351.16468912144956,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 684.2383113290405,
+        "net_radiated_W": 364.7137504551196,
+        "surface_K": 324.22642125100117
+      },
+      {
+        "id": "leaf-1/tile-5-06",
+        "family": "tile",
+        "generated_W": 411.60629981734604,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 706.1113572990861,
+        "net_radiated_W": 425.15536115101605,
+        "surface_K": 322.80853411564726
+      },
+      {
+        "id": "leaf-1/tile-5-07",
+        "family": "tile",
+        "generated_W": 484.48811823471783,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 732.4066175733393,
+        "net_radiated_W": 498.0371795683878,
+        "surface_K": 321.0988204578305
+      },
+      {
+        "id": "leaf-1/tile-5-08",
+        "family": "tile",
+        "generated_W": 542.7096249838527,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.2168550648692,
+        "net_radiated_W": 556.2586863175227,
+        "surface_K": 319.73302302348014
+      },
+      {
+        "id": "leaf-1/tile-5-09",
+        "family": "tile",
+        "generated_W": 582.3374522207371,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 762.6754464233932,
+        "net_radiated_W": 595.8865135544075,
+        "surface_K": 318.8034095523589
+      },
+      {
+        "id": "leaf-1/tile-5-10",
+        "family": "tile",
+        "generated_W": 624.4267450381296,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.9848343488309,
+        "net_radiated_W": 637.9758063718,
+        "surface_K": 317.81605455744557
+      },
+      {
+        "id": "leaf-1/tile-5-11",
+        "family": "tile",
+        "generated_W": 647.9712094788855,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 783.2343443369627,
+        "net_radiated_W": 661.520270812556,
+        "surface_K": 317.2637351662561
+      },
+      {
+        "id": "leaf-1/tile-5-12",
+        "family": "tile",
+        "generated_W": 675.8315238426892,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 788.6046408746894,
+        "net_radiated_W": 689.3805851763594,
+        "surface_K": 316.61017259527205
+      },
+      {
+        "id": "leaf-1/tile-5-13",
+        "family": "tile",
+        "generated_W": 692.6193067332216,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 794.2606105270833,
+        "net_radiated_W": 706.1683680668921,
+        "surface_K": 316.21635559567653
+      },
+      {
+        "id": "leaf-1/tile-5-14",
+        "family": "tile",
+        "generated_W": 706.1354182774159,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.9905900035651,
+        "net_radiated_W": 719.6844796110862,
+        "surface_K": 315.8992873874501
+      },
+      {
+        "id": "leaf-1/tile-5-15",
+        "family": "tile",
+        "generated_W": 714.9439750488156,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.409696764839,
+        "net_radiated_W": 728.493036382486,
+        "surface_K": 315.6926515474356
+      },
+      {
+        "id": "leaf-1/tile-5-16",
+        "family": "tile",
+        "generated_W": 730.849850146632,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.6192883982102,
+        "net_radiated_W": 744.3989114803021,
+        "surface_K": 315.3195229960793
+      },
+      {
+        "id": "leaf-1/tile-6-01",
+        "family": "tile",
+        "generated_W": 569.4891746603013,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 699.8623128292807,
+        "net_radiated_W": 583.0382359939721,
+        "surface_K": 319.104810221954
+      },
+      {
+        "id": "leaf-1/tile-6-02",
+        "family": "tile",
+        "generated_W": 419.58532764588375,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 653.1870937704904,
+        "net_radiated_W": 433.1343889795538,
+        "surface_K": 322.62135386206376
+      },
+      {
+        "id": "leaf-1/tile-6-03",
+        "family": "tile",
+        "generated_W": 376.27561164490595,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 690.2922116662102,
+        "net_radiated_W": 389.824672978577,
+        "surface_K": 323.63734634124216
+      },
+      {
+        "id": "leaf-1/tile-6-04",
+        "family": "tile",
+        "generated_W": 352.39752651978,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 682.5272773519617,
+        "net_radiated_W": 365.9465878534502,
+        "surface_K": 324.19749973841164
+      },
+      {
+        "id": "leaf-1/tile-6-05",
+        "family": "tile",
+        "generated_W": 387.4366638322446,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 696.0004283898251,
+        "net_radiated_W": 400.9857251659152,
+        "surface_K": 323.3755240310735
+      },
+      {
+        "id": "leaf-1/tile-6-06",
+        "family": "tile",
+        "generated_W": 446.75449134698727,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 718.3199190446662,
+        "net_radiated_W": 460.303552680657,
+        "surface_K": 321.9840018478714
+      },
+      {
+        "id": "leaf-1/tile-6-07",
+        "family": "tile",
+        "generated_W": 495.70369968038113,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 736.6358896122225,
+        "net_radiated_W": 509.2527610140515,
+        "surface_K": 320.8357179149308
+      },
+      {
+        "id": "leaf-1/tile-6-08",
+        "family": "tile",
+        "generated_W": 541.3021864250281,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 751.6400529768513,
+        "net_radiated_W": 554.8512477586986,
+        "surface_K": 319.7660398187874
+      },
+      {
+        "id": "leaf-1/tile-6-09",
+        "family": "tile",
+        "generated_W": 586.3012514345106,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 765.0708565906396,
+        "net_radiated_W": 599.850312768181,
+        "surface_K": 318.71042450531036
+      },
+      {
+        "id": "leaf-1/tile-6-10",
+        "family": "tile",
+        "generated_W": 611.9546183760372,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 771.7797769872188,
+        "net_radiated_W": 625.5036797097076,
+        "surface_K": 318.10863280470124
+      },
+      {
+        "id": "leaf-1/tile-6-11",
+        "family": "tile",
+        "generated_W": 641.7855173565846,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 780.4901473405044,
+        "net_radiated_W": 655.334578690255,
+        "surface_K": 317.4088427667932
+      },
+      {
+        "id": "leaf-1/tile-6-12",
+        "family": "tile",
+        "generated_W": 669.9704366563914,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 788.065992629264,
+        "net_radiated_W": 683.5194979900614,
+        "surface_K": 316.74766518441544
+      },
+      {
+        "id": "leaf-1/tile-6-13",
+        "family": "tile",
+        "generated_W": 683.388064909533,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.118969580461,
+        "net_radiated_W": 696.9371262432037,
+        "surface_K": 316.4329071363236
+      },
+      {
+        "id": "leaf-1/tile-6-14",
+        "family": "tile",
+        "generated_W": 699.6252995151949,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 796.4069030511928,
+        "net_radiated_W": 713.1743608488651,
+        "surface_K": 316.0520052602222
+      },
+      {
+        "id": "leaf-1/tile-6-15",
+        "family": "tile",
+        "generated_W": 712.265747493306,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.1148313271618,
+        "net_radiated_W": 725.8148088269761,
+        "surface_K": 315.7554788379788
+      },
+      {
+        "id": "leaf-1/tile-6-16",
+        "family": "tile",
+        "generated_W": 718.6706685393162,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.1909742108083,
+        "net_radiated_W": 732.2197298729864,
+        "surface_K": 315.60522879474695
+      },
+      {
+        "id": "leaf1/tile-1-01",
+        "family": "tile",
+        "generated_W": 196.53970310368567,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 603.3409284444837,
+        "net_radiated_W": 210.0887644373558,
+        "surface_K": 327.85378066229805
+      },
+      {
+        "id": "leaf1/tile-1-02",
+        "family": "tile",
+        "generated_W": 211.19654943795553,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 609.9893974087619,
+        "net_radiated_W": 224.745610771626,
+        "surface_K": 327.50994193729747
+      },
+      {
+        "id": "leaf1/tile-1-03",
+        "family": "tile",
+        "generated_W": 238.6229627942538,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 625.6169561270821,
+        "net_radiated_W": 252.17202412792363,
+        "surface_K": 326.86654088808973
+      },
+      {
+        "id": "leaf1/tile-1-04",
+        "family": "tile",
+        "generated_W": 289.99419757764537,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 649.3644266695464,
+        "net_radiated_W": 303.54325891131526,
+        "surface_K": 325.661420097608
+      },
+      {
+        "id": "leaf1/tile-1-05",
+        "family": "tile",
+        "generated_W": 431.2930732710377,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 705.057454938716,
+        "net_radiated_W": 444.842134604708,
+        "surface_K": 322.3467090601954
+      },
+      {
+        "id": "leaf1/tile-1-06",
+        "family": "tile",
+        "generated_W": 632.9699594900384,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.8545315755256,
+        "net_radiated_W": 646.5190208237084,
+        "surface_K": 317.61564301988346
+      },
+      {
+        "id": "leaf1/tile-1-07",
+        "family": "tile",
+        "generated_W": 668.2276431239819,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 786.2687174670175,
+        "net_radiated_W": 681.7767044576528,
+        "surface_K": 316.7885482223529
+      },
+      {
+        "id": "leaf1/tile-1-08",
+        "family": "tile",
+        "generated_W": 678.2787101146481,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 789.2165615893547,
+        "net_radiated_W": 691.827771448318,
+        "surface_K": 316.55276463600535
+      },
+      {
+        "id": "leaf1/tile-1-09",
+        "family": "tile",
+        "generated_W": 689.9767465024689,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 792.9511776184211,
+        "net_radiated_W": 703.5258078361389,
+        "surface_K": 316.27834589747727
+      },
+      {
+        "id": "leaf1/tile-1-10",
+        "family": "tile",
+        "generated_W": 701.9312371906458,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.2061059410478,
+        "net_radiated_W": 715.4802985243155,
+        "surface_K": 315.997911029262
+      },
+      {
+        "id": "leaf1/tile-1-11",
+        "family": "tile",
+        "generated_W": 709.793255437454,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.7402268365007,
+        "net_radiated_W": 723.3423167711242,
+        "surface_K": 315.81347969681696
+      },
+      {
+        "id": "leaf1/tile-1-12",
+        "family": "tile",
+        "generated_W": 724.2152829892935,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 801.2113062891956,
+        "net_radiated_W": 737.7643443229638,
+        "surface_K": 315.4751599878423
+      },
+      {
+        "id": "leaf1/tile-1-13",
+        "family": "tile",
+        "generated_W": 729.7484099842832,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.8460273145341,
+        "net_radiated_W": 743.2974713179533,
+        "surface_K": 315.3453610123826
+      },
+      {
+        "id": "leaf1/tile-1-14",
+        "family": "tile",
+        "generated_W": 737.6309377086046,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 805.5586016868755,
+        "net_radiated_W": 751.1799990422751,
+        "surface_K": 315.16044846081786
+      },
+      {
+        "id": "leaf1/tile-1-15",
+        "family": "tile",
+        "generated_W": 739.8525979192096,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 806.7011579039389,
+        "net_radiated_W": 753.4016592528803,
+        "surface_K": 315.1083316490313
+      },
+      {
+        "id": "leaf1/tile-1-16",
+        "family": "tile",
+        "generated_W": 754.0621734016102,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 809.3615108425864,
+        "net_radiated_W": 767.61123473528,
+        "surface_K": 314.774995890293
+      },
+      {
+        "id": "leaf1/tile-2-01",
+        "family": "tile",
+        "generated_W": 175.29681681316234,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 590.7948376712297,
+        "net_radiated_W": 188.84587814683252,
+        "surface_K": 328.352120522012
+      },
+      {
+        "id": "leaf1/tile-2-02",
+        "family": "tile",
+        "generated_W": 167.52290483516825,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 590.8997765629969,
+        "net_radiated_W": 181.07196616883851,
+        "surface_K": 328.5344918803425
+      },
+      {
+        "id": "leaf1/tile-2-03",
+        "family": "tile",
+        "generated_W": 208.96971585083296,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 614.0734757319361,
+        "net_radiated_W": 222.51877718450294,
+        "surface_K": 327.5621795009882
+      },
+      {
+        "id": "leaf1/tile-2-04",
+        "family": "tile",
+        "generated_W": 343.7172476386224,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 678.0632461766481,
+        "net_radiated_W": 357.2663089722924,
+        "surface_K": 324.4011326643673
+      },
+      {
+        "id": "leaf1/tile-2-05",
+        "family": "tile",
+        "generated_W": 569.8792306093625,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 759.7924340510855,
+        "net_radiated_W": 583.428291943033,
+        "surface_K": 319.0956619385998
+      },
+      {
+        "id": "leaf1/tile-2-06",
+        "family": "tile",
+        "generated_W": 551.117292519855,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.5601242678896,
+        "net_radiated_W": 564.6663538535248,
+        "surface_K": 319.5357903814065
+      },
+      {
+        "id": "leaf1/tile-2-07",
+        "family": "tile",
+        "generated_W": 582.772021229805,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 759.9932607097365,
+        "net_radiated_W": 596.3210825634751,
+        "surface_K": 318.79321441439185
+      },
+      {
+        "id": "leaf1/tile-2-08",
+        "family": "tile",
+        "generated_W": 625.6335466264899,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.873828553772,
+        "net_radiated_W": 639.1826079601599,
+        "surface_K": 317.7877441063471
+      },
+      {
+        "id": "leaf1/tile-2-09",
+        "family": "tile",
+        "generated_W": 665.1285022832569,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 787.5021818730914,
+        "net_radiated_W": 678.6775636169268,
+        "surface_K": 316.861249426872
+      },
+      {
+        "id": "leaf1/tile-2-10",
+        "family": "tile",
+        "generated_W": 680.2258179871701,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.3936804206218,
+        "net_radiated_W": 693.7748793208403,
+        "surface_K": 316.5070884314181
+      },
+      {
+        "id": "leaf1/tile-2-11",
+        "family": "tile",
+        "generated_W": 697.0527846750757,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 795.2130711739316,
+        "net_radiated_W": 710.6018460087462,
+        "surface_K": 316.11235236417576
+      },
+      {
+        "id": "leaf1/tile-2-12",
+        "family": "tile",
+        "generated_W": 713.5380869026274,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.7468982876317,
+        "net_radiated_W": 727.0871482362984,
+        "surface_K": 315.7256313244174
+      },
+      {
+        "id": "leaf1/tile-2-13",
+        "family": "tile",
+        "generated_W": 719.631906662246,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.2908271653033,
+        "net_radiated_W": 733.180967995916,
+        "surface_K": 315.58267925555833
+      },
+      {
+        "id": "leaf1/tile-2-14",
+        "family": "tile",
+        "generated_W": 729.0111143153451,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.1918164828521,
+        "net_radiated_W": 742.5601756490157,
+        "surface_K": 315.36265695610643
+      },
+      {
+        "id": "leaf1/tile-2-15",
+        "family": "tile",
+        "generated_W": 742.6161447733125,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 806.7388611600313,
+        "net_radiated_W": 756.1652061069827,
+        "surface_K": 315.04350289858075
+      },
+      {
+        "id": "leaf1/tile-2-16",
+        "family": "tile",
+        "generated_W": 747.580735886305,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 807.4106795965788,
+        "net_radiated_W": 761.1297972199746,
+        "surface_K": 314.9270409335399
+      },
+      {
+        "id": "leaf1/tile-3-01",
+        "family": "tile",
+        "generated_W": 191.50091100756617,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 586.1504071330482,
+        "net_radiated_W": 205.04997234123627,
+        "surface_K": 327.9719784264018
+      },
+      {
+        "id": "leaf1/tile-3-02",
+        "family": "tile",
+        "generated_W": 174.5019905917282,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 596.5944824551991,
+        "net_radiated_W": 188.0510519253978,
+        "surface_K": 328.37076428748543
+      },
+      {
+        "id": "leaf1/tile-3-03",
+        "family": "tile",
+        "generated_W": 341.26497783261505,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 679.1031795600434,
+        "net_radiated_W": 354.8140391662851,
+        "surface_K": 324.45865767139213
+      },
+      {
+        "id": "leaf1/tile-3-04",
+        "family": "tile",
+        "generated_W": 539.2006611070416,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.4153169859917,
+        "net_radiated_W": 552.749722440712,
+        "surface_K": 319.81533721763196
+      },
+      {
+        "id": "leaf1/tile-3-05",
+        "family": "tile",
+        "generated_W": 435.9138023047584,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 716.3538797941586,
+        "net_radiated_W": 449.46286363842876,
+        "surface_K": 322.2383098086269
+      },
+      {
+        "id": "leaf1/tile-3-06",
+        "family": "tile",
+        "generated_W": 428.46125948883093,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 710.1707268615888,
+        "net_radiated_W": 442.01032082250094,
+        "surface_K": 322.4131380852814
+      },
+      {
+        "id": "leaf1/tile-3-07",
+        "family": "tile",
+        "generated_W": 500.615934517576,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 735.6361375504719,
+        "net_radiated_W": 514.1649958512459,
+        "surface_K": 320.72048339391495
+      },
+      {
+        "id": "leaf1/tile-3-08",
+        "family": "tile",
+        "generated_W": 568.3168397972688,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 758.3957167629295,
+        "net_radiated_W": 581.8659011309392,
+        "surface_K": 319.1323132517388
+      },
+      {
+        "id": "leaf1/tile-3-09",
+        "family": "tile",
+        "generated_W": 621.2351960482704,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 774.9073966388652,
+        "net_radiated_W": 634.7842573819408,
+        "surface_K": 317.8909233132317
+      },
+      {
+        "id": "leaf1/tile-3-10",
+        "family": "tile",
+        "generated_W": 648.594341481734,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 782.6877789222186,
+        "net_radiated_W": 662.1434028154046,
+        "surface_K": 317.2491170558299
+      },
+      {
+        "id": "leaf1/tile-3-11",
+        "family": "tile",
+        "generated_W": 678.3142128146551,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.8722655921368,
+        "net_radiated_W": 691.8632741483251,
+        "surface_K": 316.55193203550334
+      },
+      {
+        "id": "leaf1/tile-3-12",
+        "family": "tile",
+        "generated_W": 697.2490839265814,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 795.6180890853435,
+        "net_radiated_W": 710.7981452602518,
+        "surface_K": 316.1077476026196
+      },
+      {
+        "id": "leaf1/tile-3-13",
+        "family": "tile",
+        "generated_W": 705.4694652567223,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.6586727032255,
+        "net_radiated_W": 719.018526590393,
+        "surface_K": 315.91490957232503
+      },
+      {
+        "id": "leaf1/tile-3-14",
+        "family": "tile",
+        "generated_W": 723.7044575958754,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 801.31865022777,
+        "net_radiated_W": 737.253518929545,
+        "surface_K": 315.48714335849195
+      },
+      {
+        "id": "leaf1/tile-3-15",
+        "family": "tile",
+        "generated_W": 733.9557692608705,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.1521540291354,
+        "net_radiated_W": 747.504830594541,
+        "surface_K": 315.24666261456684
+      },
+      {
+        "id": "leaf1/tile-3-16",
+        "family": "tile",
+        "generated_W": 737.8347000994866,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.6883657762202,
+        "net_radiated_W": 751.3837614331562,
+        "surface_K": 315.155668659832
+      },
+      {
+        "id": "leaf1/tile-4-01",
+        "family": "tile",
+        "generated_W": 222.63314779033843,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 602.2549008158102,
+        "net_radiated_W": 236.18220912400815,
+        "surface_K": 327.24163826864566
+      },
+      {
+        "id": "leaf1/tile-4-02",
+        "family": "tile",
+        "generated_W": 380.8510864793221,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 693.1051764212466,
+        "net_radiated_W": 394.4001478129928,
+        "surface_K": 323.53001166904806
+      },
+      {
+        "id": "leaf1/tile-4-03",
+        "family": "tile",
+        "generated_W": 537.6966753432755,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.5677637340632,
+        "net_radiated_W": 551.245736676945,
+        "surface_K": 319.85061758056435
+      },
+      {
+        "id": "leaf1/tile-4-04",
+        "family": "tile",
+        "generated_W": 396.1673098754099,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 703.8860622982776,
+        "net_radiated_W": 409.7163712090806,
+        "surface_K": 323.1707110230678
+      },
+      {
+        "id": "leaf1/tile-4-05",
+        "family": "tile",
+        "generated_W": 344.30113924446414,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 681.0908411651359,
+        "net_radiated_W": 357.85020057813483,
+        "surface_K": 324.3874323190541
+      },
+      {
+        "id": "leaf1/tile-4-06",
+        "family": "tile",
+        "generated_W": 394.9598738797469,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 699.416486696829,
+        "net_radiated_W": 408.5089352134172,
+        "surface_K": 323.19903868869415
+      },
+      {
+        "id": "leaf1/tile-4-07",
+        "family": "tile",
+        "generated_W": 469.38460048958535,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 728.1833618325213,
+        "net_radiated_W": 482.9336618232562,
+        "surface_K": 321.45312938288356
+      },
+      {
+        "id": "leaf1/tile-4-08",
+        "family": "tile",
+        "generated_W": 543.8597685820347,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.0566518097634,
+        "net_radiated_W": 557.4088299157049,
+        "surface_K": 319.70604203275894
+      },
+      {
+        "id": "leaf1/tile-4-09",
+        "family": "tile",
+        "generated_W": 592.8125107154989,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 767.2545089532134,
+        "net_radiated_W": 606.3615720491698,
+        "surface_K": 318.55767923802364
+      },
+      {
+        "id": "leaf1/tile-4-10",
+        "family": "tile",
+        "generated_W": 631.048352160264,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 777.1674275363335,
+        "net_radiated_W": 644.5974134939348,
+        "surface_K": 317.6607209884342
+      },
+      {
+        "id": "leaf1/tile-4-11",
+        "family": "tile",
+        "generated_W": 661.6352585833822,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 786.4454447416028,
+        "net_radiated_W": 675.184319917053,
+        "surface_K": 316.94319624318166
+      },
+      {
+        "id": "leaf1/tile-4-12",
+        "family": "tile",
+        "generated_W": 679.5093775439523,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.6828111763169,
+        "net_radiated_W": 693.0584388776223,
+        "surface_K": 316.5238954689646
+      },
+      {
+        "id": "leaf1/tile-4-13",
+        "family": "tile",
+        "generated_W": 700.5795327070713,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 796.2786641425635,
+        "net_radiated_W": 714.1285940407416,
+        "surface_K": 316.02962029645494
+      },
+      {
+        "id": "leaf1/tile-4-14",
+        "family": "tile",
+        "generated_W": 713.4750095054835,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.5331626965409,
+        "net_radiated_W": 727.0240708391544,
+        "surface_K": 315.7271112143732
+      },
+      {
+        "id": "leaf1/tile-4-15",
+        "family": "tile",
+        "generated_W": 722.6386680507785,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.5990932277169,
+        "net_radiated_W": 736.1877293844492,
+        "surface_K": 315.51214532082105
+      },
+      {
+        "id": "leaf1/tile-4-16",
+        "family": "tile",
+        "generated_W": 729.3933964827651,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.488631635546,
+        "net_radiated_W": 742.9424578164353,
+        "surface_K": 315.3536892843054
+      },
+      {
+        "id": "leaf1/tile-5-01",
+        "family": "tile",
+        "generated_W": 475.5946474253661,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 723.0462876526778,
+        "net_radiated_W": 489.1437087590368,
+        "surface_K": 321.3074461625416
+      },
+      {
+        "id": "leaf1/tile-5-02",
+        "family": "tile",
+        "generated_W": 542.0028167901771,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.1745323664242,
+        "net_radiated_W": 555.5518781238466,
+        "surface_K": 319.7496008335176
+      },
+      {
+        "id": "leaf1/tile-5-03",
+        "family": "tile",
+        "generated_W": 383.31643423022405,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 698.0938270926794,
+        "net_radiated_W": 396.8654955638946,
+        "surface_K": 323.47217613994934
+      },
+      {
+        "id": "leaf1/tile-5-04",
+        "family": "tile",
+        "generated_W": 338.9046672088973,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 680.9332426817676,
+        "net_radiated_W": 352.45372854256755,
+        "surface_K": 324.51402559117463
+      },
+      {
+        "id": "leaf1/tile-5-05",
+        "family": "tile",
+        "generated_W": 351.154248944787,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 684.2412773820663,
+        "net_radiated_W": 364.70331027845714,
+        "surface_K": 324.22666616914233
+      },
+      {
+        "id": "leaf1/tile-5-06",
+        "family": "tile",
+        "generated_W": 412.0788934160658,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 706.5544232973159,
+        "net_radiated_W": 425.62795474973626,
+        "surface_K": 322.7974477130603
+      },
+      {
+        "id": "leaf1/tile-5-07",
+        "family": "tile",
+        "generated_W": 484.48092141074363,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 732.4088847544803,
+        "net_radiated_W": 498.0299827444137,
+        "surface_K": 321.09898928679013
+      },
+      {
+        "id": "leaf1/tile-5-08",
+        "family": "tile",
+        "generated_W": 542.4658160856744,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.0209997274665,
+        "net_radiated_W": 556.0148774193447,
+        "surface_K": 319.73874241906964
+      },
+      {
+        "id": "leaf1/tile-5-09",
+        "family": "tile",
+        "generated_W": 582.0165405539057,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 761.8290224950065,
+        "net_radiated_W": 595.5656018875752,
+        "surface_K": 318.8109376981182
+      },
+      {
+        "id": "leaf1/tile-5-10",
+        "family": "tile",
+        "generated_W": 624.4261535010547,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.9850396975819,
+        "net_radiated_W": 637.9752148347243,
+        "surface_K": 317.8160684345984
+      },
+      {
+        "id": "leaf1/tile-5-11",
+        "family": "tile",
+        "generated_W": 647.9696859519969,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 783.2348818173978,
+        "net_radiated_W": 661.5187472856672,
+        "surface_K": 317.263770906326
+      },
+      {
+        "id": "leaf1/tile-5-12",
+        "family": "tile",
+        "generated_W": 675.8265844170955,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 788.6064098131353,
+        "net_radiated_W": 689.3756457507659,
+        "surface_K": 316.6102884670867
+      },
+      {
+        "id": "leaf1/tile-5-13",
+        "family": "tile",
+        "generated_W": 692.4585263617274,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 793.86468686567,
+        "net_radiated_W": 706.0075876953971,
+        "surface_K": 316.2201272718344
+      },
+      {
+        "id": "leaf1/tile-5-14",
+        "family": "tile",
+        "generated_W": 706.1369102329867,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.9900444355746,
+        "net_radiated_W": 719.6859715666574,
+        "surface_K": 315.89925238869614
+      },
+      {
+        "id": "leaf1/tile-5-15",
+        "family": "tile",
+        "generated_W": 715.1056195849521,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.799846800409,
+        "net_radiated_W": 728.6546809186221,
+        "surface_K": 315.68885960117666
+      },
+      {
+        "id": "leaf1/tile-5-16",
+        "family": "tile",
+        "generated_W": 730.8489396035677,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.619626222364,
+        "net_radiated_W": 744.3980009372381,
+        "surface_K": 315.31954435629643
+      },
+      {
+        "id": "leaf1/tile-6-01",
+        "family": "tile",
+        "generated_W": 569.5470424387105,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 699.8444778464902,
+        "net_radiated_W": 583.096103772381,
+        "surface_K": 319.1034527287127
+      },
+      {
+        "id": "leaf1/tile-6-02",
+        "family": "tile",
+        "generated_W": 419.40351825248933,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 652.9462845561852,
+        "net_radiated_W": 432.9525795861593,
+        "surface_K": 322.6256188617711
+      },
+      {
+        "id": "leaf1/tile-6-03",
+        "family": "tile",
+        "generated_W": 376.99630742021566,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 690.9730381291228,
+        "net_radiated_W": 390.54536875388544,
+        "surface_K": 323.620439768744
+      },
+      {
+        "id": "leaf1/tile-6-04",
+        "family": "tile",
+        "generated_W": 352.39592417815817,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 682.527731618645,
+        "net_radiated_W": 365.94498551182835,
+        "surface_K": 324.1975373321599
+      },
+      {
+        "id": "leaf1/tile-6-05",
+        "family": "tile",
+        "generated_W": 387.42338735364115,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 696.0043013402419,
+        "net_radiated_W": 400.97244868731127,
+        "surface_K": 323.37583548388295
+      },
+      {
+        "id": "leaf1/tile-6-06",
+        "family": "tile",
+        "generated_W": 446.7501743560957,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 718.3212393393736,
+        "net_radiated_W": 460.2992356897659,
+        "surface_K": 321.9841031211762
+      },
+      {
+        "id": "leaf1/tile-6-07",
+        "family": "tile",
+        "generated_W": 495.6980054219024,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 736.6376993477252,
+        "net_radiated_W": 509.24706675557263,
+        "surface_K": 320.83585149659797
+      },
+      {
+        "id": "leaf1/tile-6-08",
+        "family": "tile",
+        "generated_W": 541.2996017374159,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 751.6409017952648,
+        "net_radiated_W": 554.8486630710862,
+        "surface_K": 319.7661004531979
+      },
+      {
+        "id": "leaf1/tile-6-09",
+        "family": "tile",
+        "generated_W": 586.3013694807478,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 765.0708166378118,
+        "net_radiated_W": 599.8504308144172,
+        "surface_K": 318.71042173701807
+      },
+      {
+        "id": "leaf1/tile-6-10",
+        "family": "tile",
+        "generated_W": 611.9561765234986,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 771.7792409737309,
+        "net_radiated_W": 625.5052378571686,
+        "surface_K": 318.1085962537847
+      },
+      {
+        "id": "leaf1/tile-6-11",
+        "family": "tile",
+        "generated_W": 641.6313083494499,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 780.0794768532744,
+        "net_radiated_W": 655.1803696831201,
+        "surface_K": 317.4124602925759
+      },
+      {
+        "id": "leaf1/tile-6-12",
+        "family": "tile",
+        "generated_W": 670.136374345121,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 788.4655524461207,
+        "net_radiated_W": 683.6854356787918,
+        "surface_K": 316.74377252466473
+      },
+      {
+        "id": "leaf1/tile-6-13",
+        "family": "tile",
+        "generated_W": 683.5511678890706,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.5162959176806,
+        "net_radiated_W": 697.100229222741,
+        "surface_K": 316.429080975335
+      },
+      {
+        "id": "leaf1/tile-6-14",
+        "family": "tile",
+        "generated_W": 699.6247282310487,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 796.4071111368114,
+        "net_radiated_W": 713.1737895647193,
+        "surface_K": 316.05201866186997
+      },
+      {
+        "id": "leaf1/tile-6-15",
+        "family": "tile",
+        "generated_W": 712.2642950371543,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.1153641850583,
+        "net_radiated_W": 725.8133563708238,
+        "surface_K": 315.7555129105791
+      },
+      {
+        "id": "leaf1/tile-6-16",
+        "family": "tile",
+        "generated_W": 718.6730600705869,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.1900939631248,
+        "net_radiated_W": 732.2221214042571,
+        "surface_K": 315.60517269311543
+      },
+      {
+        "id": "wing-1-1/tracker0",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 370.56798507590815,
+        "net_radiated_W": 298.5374636968125,
+        "surface_K": 304.1756511077247
+      },
+      {
+        "id": "wing-1-1/tracker1",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 369.0938191330591,
+        "net_radiated_W": 298.5374636968123,
+        "surface_K": 289.3047418233918
+      },
+      {
+        "id": "wing-1-1/tracker2",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 362.3292449605533,
+        "net_radiated_W": 298.5374636968121,
+        "surface_K": 284.89518376538086
+      },
+      {
+        "id": "wing-1-1/tracker3",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 358.0678607730237,
+        "net_radiated_W": 298.5374636968123,
+        "surface_K": 283.19058593267863
+      },
+      {
+        "id": "wing-1-1/tracker4",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 350.9518750980765,
+        "net_radiated_W": 298.53746369681204,
+        "surface_K": 281.3131486415098
+      },
+      {
+        "id": "wing-11/tracker0",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 397.1825141331071,
+        "net_radiated_W": 298.53746369681204,
+        "surface_K": 310.5096393258357
+      },
+      {
+        "id": "wing-11/tracker1",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 413.2676240006918,
+        "net_radiated_W": 298.5374636968122,
+        "surface_K": 301.206442038724
+      },
+      {
+        "id": "wing-11/tracker2",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 408.2884621767332,
+        "net_radiated_W": 298.5374636968122,
+        "surface_K": 297.1380221562537
+      },
+      {
+        "id": "wing-11/tracker3",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 405.11140072686146,
+        "net_radiated_W": 298.5374636968125,
+        "surface_K": 295.58129215795583
+      },
+      {
+        "id": "wing-11/tracker4",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 395.9067074151781,
+        "net_radiated_W": 298.5374636968126,
+        "surface_K": 293.3215161606176
+      },
+      {
+        "id": "wing1-1/tracker0",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 397.24192759536936,
+        "net_radiated_W": 298.5374636968121,
+        "surface_K": 310.4158369036455
+      },
+      {
+        "id": "wing1-1/tracker1",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 413.27410379021825,
+        "net_radiated_W": 298.53746369681255,
+        "surface_K": 301.2075413080824
+      },
+      {
+        "id": "wing1-1/tracker2",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 408.3566294522241,
+        "net_radiated_W": 298.53746369681255,
+        "surface_K": 297.17611961973415
+      },
+      {
+        "id": "wing1-1/tracker3",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 405.1159839904173,
+        "net_radiated_W": 298.53746369681204,
+        "surface_K": 295.5820660170735
+      },
+      {
+        "id": "wing1-1/tracker4",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 395.73580496859995,
+        "net_radiated_W": 298.5374636968121,
+        "surface_K": 293.36883492441
+      },
+      {
+        "id": "wing11/tracker0",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 370.54636040288216,
+        "net_radiated_W": 298.5374636968127,
+        "surface_K": 304.1047516144541
+      },
+      {
+        "id": "wing11/tracker1",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 369.0910515137948,
+        "net_radiated_W": 298.5374636968125,
+        "surface_K": 289.30424342800217
+      },
+      {
+        "id": "wing11/tracker2",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 362.32848742382464,
+        "net_radiated_W": 298.5374636968121,
+        "surface_K": 284.89504768337525
+      },
+      {
+        "id": "wing11/tracker3",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 358.1195911876141,
+        "net_radiated_W": 298.5374636968122,
+        "surface_K": 283.16532756523617
+      },
+      {
+        "id": "wing11/tracker4",
+        "family": "MPPT",
+        "generated_W": 136.14442499551285,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 350.8734357753399,
+        "net_radiated_W": 298.53746369681215,
+        "surface_K": 281.3668222274875
+      },
+      {
+        "id": "endpoint-1",
+        "family": "endpoint",
+        "generated_W": 1103.6095249573889,
+        "absorbed_solar_W": 42.782757794539876,
+        "escaping_to_sky_W": 1850.8607754302266,
+        "net_radiated_W": 1146.3922827519305,
+        "surface_K": 298.6485500123092
+      },
+      {
+        "id": "endpoint1",
+        "family": "endpoint",
+        "generated_W": 1103.6095249573889,
+        "absorbed_solar_W": 42.782757794539876,
+        "escaping_to_sky_W": 1851.6374052213814,
+        "net_radiated_W": 1146.3922827519277,
+        "surface_K": 298.5545892453375
+      },
+      {
+        "id": "pod-1/petal0",
+        "family": "petal",
+        "generated_W": 162.5,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 439.9338592752943,
+        "net_radiated_W": 420.9449960037596,
+        "surface_K": 323.62373726407253
+      },
+      {
+        "id": "pod-1/petal1",
+        "family": "petal",
+        "generated_W": 162.5,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 437.6901340721289,
+        "net_radiated_W": 420.94499600375985,
+        "surface_K": 323.1192065082664
+      },
+      {
+        "id": "pod-1/petal2",
+        "family": "petal",
+        "generated_W": 162.5,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 439.85571586681704,
+        "net_radiated_W": 420.9449960037595,
+        "surface_K": 323.679398802728
+      },
+      {
+        "id": "pod-1/petal3",
+        "family": "petal",
+        "generated_W": 162.5,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 437.65108467615954,
+        "net_radiated_W": 420.94499600376025,
+        "surface_K": 323.11293676979324
+      },
+      {
+        "id": "pod1/petal0",
+        "family": "petal",
+        "generated_W": 162.5,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 525.8830625469374,
+        "net_radiated_W": 420.94499600375974,
+        "surface_K": 354.60892415394477
+      },
+      {
+        "id": "pod1/petal1",
+        "family": "petal",
+        "generated_W": 162.5,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 526.4825422659776,
+        "net_radiated_W": 420.94499600375934,
+        "surface_K": 353.8245924894005
+      },
+      {
+        "id": "pod1/petal2",
+        "family": "petal",
+        "generated_W": 162.5,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 525.881689569686,
+        "net_radiated_W": 420.94499600375957,
+        "surface_K": 354.60871345313444
+      },
+      {
+        "id": "pod1/petal3",
+        "family": "petal",
+        "generated_W": 162.5,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 526.877377514962,
+        "net_radiated_W": 420.94499600375985,
+        "surface_K": 353.8113413709917
+      },
+      {
+        "id": "skin-1",
+        "family": "bus",
+        "generated_W": 226.26834609661023,
+        "absorbed_solar_W": 18.457257107538833,
+        "escaping_to_sky_W": 539.9661722729396,
+        "net_radiated_W": 244.72560320414922,
+        "surface_K": 333.4893151480763
+      },
+      {
+        "id": "skin1",
+        "family": "bus",
+        "generated_W": 226.26834609661023,
+        "absorbed_solar_W": 18.457257107538833,
+        "escaping_to_sky_W": 539.5563317752467,
+        "net_radiated_W": 244.72560320414874,
+        "surface_K": 333.38079192011554
+      }
+    ]
+  },
+  "full_burn": {
+    "power": {
+      "cell_DC_W": 118879.43972276254,
+      "PV_string_loss_W": 3525.311566569613,
+      "collector_cabling_W": 770.6305959465694,
+      "MPPT_loss_W": 2750.003941445913,
+      "wing_HV_loss_W": 137.31910449512492,
+      "bus_W": 111696.17451430533,
+      "hotel_W": 452.53669219322046,
+      "pods_W": 2400,
+      "protected_feeder_W": 30.965605584220153,
+      "endpoint_loss_W": 2176.253444330558,
+      "leaf_distribution_W": 1924.37688738057,
+      "POL_loss_W": 4712.041884816754,
+      "rail_W": 100000.0,
+      "rail_voltage_V": 96,
+      "feeder_voltage_V": 1000
+    },
+    "PV_projected_m2": 471.6934876249998,
+    "incident_PV_W": 1519652.9167024011,
+    "PV_MPP_W": 155281.3136361045,
+    "derated_rail_capacity_W": 119480.20657085742,
+    "electrical_margin_W": 19480.206570857423,
+    "electrical_residual_W": 0.0,
+    "temperature_margins_K": {
+      "package_K": 27.542203297480057,
+      "PV_contact_K": 12.029459189285092,
+      "MPPT_case_K": 32.91524984573704,
+      "endpoint_case_K": 31.017934377787924,
+      "PPU_K": 14.252215044902982,
+      "head_K": 106.4073108303437,
+      "deck_K": 60.517654441131924
+    },
+    "pod_fin_spreading_drop_K": 19.50822917150046,
+    "head_case_peak_K": 613.5926891696563,
+    "deck_installed_W_K": 28.25442899809286,
+    "junction_peak_K": 332.45779670251994,
+    "PV_contact_peak_K": 400.9705408107149,
+    "mppt_case_K": 317.08475015426296,
+    "endpoint_case_K": 318.9820656222121,
+    "PPU_case_K": 395.747784955097,
+    "deck_K": 349.4823455588681,
+    "tile_peak_package_W": 11.048756398589882,
+    "tile_min_package_W": 2.4552454157544528,
+    "package_to_emitter_K_W": 1.600982213741534,
+    "whole_vehicle_radiative_residual_W": -2.3283064365386963e-10,
+    "tile_W": [
+      184.14111816817433,
+      198.5406897266978,
+      223.72377848233884,
+      271.8047097877856,
+      404.5008740801004,
+      593.5582680310424,
+      626.7956466903056,
+      636.0676148589204,
+      647.0291121711969,
+      658.2388489371568,
+      665.4028784213084,
+      679.099136128301,
+      684.4409843201443,
+      691.7215811778822,
+      693.7820476187799,
+      706.9703624127212,
+      163.4337459602711,
+      158.47973809403896,
+      195.68277988102597,
+      322.4359028682138,
+      534.4626337644067,
+      516.8276247285748,
+      546.5038012603902,
+      586.695710409361,
+      623.6093509561035,
+      637.853023780265,
+      653.6449804480558,
+      669.1185180435009,
+      674.6994903242239,
+      683.4916803480787,
+      696.3904449805805,
+      701.0438692392647,
+      178.58662616637656,
+      163.45781084099198,
+      319.4549947729562,
+      505.88289968472327,
+      408.8681430661421,
+      401.9023386686388,
+      469.7527550697464,
+      532.9875580331668,
+      582.5622927134864,
+      608.2742026287874,
+      636.1099449168639,
+      653.853272504467,
+      661.5857052412946,
+      678.6515009437569,
+      688.2565102256835,
+      691.8690064746432,
+      209.2458069684556,
+      356.0859429403772,
+      504.21194037139946,
+      372.0226246343211,
+      323.0159391576046,
+      370.50427808308837,
+      440.3002002023991,
+      510.09041216057585,
+      555.953072392289,
+      591.8314066247694,
+      620.4560606054948,
+      637.0824040733057,
+      656.9985530849082,
+      668.7577234644765,
+      677.8046309798628,
+      683.962013919959,
+      445.9187487064744,
+      508.09795528698635,
+      359.38411390812996,
+      317.8756261299509,
+      329.4897017607127,
+      386.1199397681267,
+      454.47041037126985,
+      508.99881791610375,
+      546.1610581935067,
+      585.6086903402515,
+      607.6759157793069,
+      633.7841961521383,
+      649.5405922119178,
+      662.2085580509067,
+      670.4637902237866,
+      685.3696646789379,
+      533.1379230003798,
+      392.83561003047055,
+      352.7090587241025,
+      330.4722931228573,
+      363.29712122090626,
+      419.0207294150354,
+      464.96556901797726,
+      507.70634841743765,
+      549.8791119417485,
+      573.9220387647822,
+      601.8829905609525,
+      628.3147751323758,
+      640.8677561026568,
+      656.1089084402009,
+      667.9324137382623,
+      673.9564014155485,
+      183.68421116845568,
+      197.8580715174291,
+      223.70654935741544,
+      272.0159143774967,
+      404.4299856839096,
+      593.5626528521406,
+      626.6473737454232,
+      636.0663381006866,
+      647.0340459189556,
+      658.2405372192783,
+      665.6314852909918,
+      679.1028711251797,
+      684.2914181050526,
+      691.721866915603,
+      693.7828789949258,
+      707.1204095097524,
+      164.4662105846446,
+      157.13570660828498,
+      196.10224739556077,
+      322.414806201255,
+      534.460166357024,
+      516.8293723929219,
+      546.5139607274076,
+      586.7012016489773,
+      623.7659425986382,
+      637.8536601194796,
+      653.6468139000262,
+      669.1201432836608,
+      674.8524655696503,
+      683.6446258952312,
+      696.3937257689502,
+      701.0461205408078,
+      179.69539071664866,
+      163.81824383241903,
+      320.1157592199699,
+      505.6417745910571,
+      408.84847310383554,
+      401.89671845225894,
+      469.52706288994773,
+      532.987303236572,
+      582.5664678562449,
+      608.274158198546,
+      636.1119680719839,
+      653.8554463622282,
+      661.5834984123478,
+      678.6500219684856,
+      688.2573815844197,
+      691.8703194444781,
+      208.88055637209843,
+      357.207453234169,
+      504.2071327617185,
+      371.556800610462,
+      322.98713557227484,
+      370.48873171481466,
+      440.2939432222671,
+      510.08833672571393,
+      555.9538973612038,
+      591.8336578456016,
+      620.4574918234194,
+      637.2349150195148,
+      657.0013951890951,
+      669.0647166027605,
+      677.6529847169381,
+      683.9620150592366,
+      445.9183484788349,
+      508.0993230800656,
+      359.46188281149705,
+      317.8673900033707,
+      329.47991387077536,
+      386.5630130662297,
+      454.4636625068199,
+      508.77024448678515,
+      545.8601427015407,
+      585.6081354511971,
+      607.6744869964936,
+      633.7795697482106,
+      649.3898318933311,
+      662.2099565078629,
+      670.6153647197908,
+      685.3688133400447,
+      533.1921889690758,
+      392.6651627829861,
+      353.3847354442039,
+      330.4707794483203,
+      363.284673884404,
+      419.0166815320372,
+      464.96024186546435,
+      507.70392450614816,
+      549.8792226946077,
+      573.9235022216676,
+      601.7383926156745,
+      628.4703726679979,
+      641.0206958954991,
+      656.1083721253412,
+      667.931053710922,
+      673.9586424864433
+    ],
+    "radiators": [
+      {
+        "id": "leaf-1/tile-1-01",
+        "family": "tile",
+        "generated_W": 196.3618917060914,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 603.9723837736592,
+        "net_radiated_W": 209.91095303976115,
+        "surface_K": 327.8514141764234
+      },
+      {
+        "id": "leaf-1/tile-1-02",
+        "family": "tile",
+        "generated_W": 211.71703703713814,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 610.7630898446392,
+        "net_radiated_W": 225.26609837080784,
+        "surface_K": 327.49119391748883
+      },
+      {
+        "id": "leaf-1/tile-1-03",
+        "family": "tile",
+        "generated_W": 238.5713151805644,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 625.5785730341067,
+        "net_radiated_W": 252.12037651423492,
+        "surface_K": 326.8612146048591
+      },
+      {
+        "id": "leaf-1/tile-1-04",
+        "family": "tile",
+        "generated_W": 289.84299632402946,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 649.0435811362615,
+        "net_radiated_W": 303.3920576576996,
+        "surface_K": 325.65842921581253
+      },
+      {
+        "id": "leaf-1/tile-1-05",
+        "family": "tile",
+        "generated_W": 431.3452584570069,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 704.7617556110879,
+        "net_radiated_W": 444.8943197906773,
+        "surface_K": 322.33894705296655
+      },
+      {
+        "id": "leaf-1/tile-1-06",
+        "family": "tile",
+        "generated_W": 632.9492132607874,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.7925644355306,
+        "net_radiated_W": 646.4982745944576,
+        "surface_K": 317.6095918723598
+      },
+      {
+        "id": "leaf-1/tile-1-07",
+        "family": "tile",
+        "generated_W": 668.3923596523641,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 786.598520036064,
+        "net_radiated_W": 681.9414209860346,
+        "surface_K": 316.77814638337463
+      },
+      {
+        "id": "leaf-1/tile-1-08",
+        "family": "tile",
+        "generated_W": 678.2796535991306,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 789.1451108708598,
+        "net_radiated_W": 691.8287149328004,
+        "surface_K": 316.5462046780722
+      },
+      {
+        "id": "leaf-1/tile-1-09",
+        "family": "tile",
+        "generated_W": 689.9686022287781,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 792.8824788753201,
+        "net_radiated_W": 703.5176635624484,
+        "surface_K": 316.27199912532706
+      },
+      {
+        "id": "leaf-1/tile-1-10",
+        "family": "tile",
+        "generated_W": 701.9222641923262,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.1371495368747,
+        "net_radiated_W": 715.4713255259963,
+        "surface_K": 315.9915836983877
+      },
+      {
+        "id": "leaf-1/tile-1-11",
+        "family": "tile",
+        "generated_W": 709.5617291077637,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.4964427226965,
+        "net_radiated_W": 723.1107904414337,
+        "surface_K": 315.8123731170943
+      },
+      {
+        "id": "leaf-1/tile-1-12",
+        "family": "tile",
+        "generated_W": 724.1669279408868,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 801.1561798907622,
+        "net_radiated_W": 737.7159892745567,
+        "surface_K": 315.4697565024595
+      },
+      {
+        "id": "leaf-1/tile-1-13",
+        "family": "tile",
+        "generated_W": 729.8632839532838,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.1765350865338,
+        "net_radiated_W": 743.4123452869537,
+        "surface_K": 315.33612841168815
+      },
+      {
+        "id": "leaf-1/tile-1-14",
+        "family": "tile",
+        "generated_W": 737.627051869457,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 805.4864423981016,
+        "net_radiated_W": 751.1761132031271,
+        "surface_K": 315.1540017926329
+      },
+      {
+        "id": "leaf-1/tile-1-15",
+        "family": "tile",
+        "generated_W": 739.824259850306,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 806.6379894528774,
+        "net_radiated_W": 753.3733211839764,
+        "surface_K": 315.10245859436924
+      },
+      {
+        "id": "leaf-1/tile-1-16",
+        "family": "tile",
+        "generated_W": 753.8878069713188,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 808.911383926078,
+        "net_radiated_W": 767.4368683049888,
+        "surface_K": 314.77254844750627
+      },
+      {
+        "id": "leaf-1/tile-2-01",
+        "family": "tile",
+        "generated_W": 174.2803421073377,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 589.1325502784522,
+        "net_radiated_W": 187.82940344100763,
+        "surface_K": 328.3694282604405
+      },
+      {
+        "id": "leaf-1/tile-2-02",
+        "family": "tile",
+        "generated_W": 168.9975851458147,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 592.4405993485948,
+        "net_radiated_W": 182.5466464794851,
+        "surface_K": 328.49335913554154
+      },
+      {
+        "id": "leaf-1/tile-2-03",
+        "family": "tile",
+        "generated_W": 208.66946301255433,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 613.4624828552408,
+        "net_radiated_W": 222.21852434622448,
+        "surface_K": 327.5626852129065
+      },
+      {
+        "id": "leaf-1/tile-2-04",
+        "family": "tile",
+        "generated_W": 343.8341984688677,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 677.9735102763848,
+        "net_radiated_W": 357.38325980253745,
+        "surface_K": 324.3918512662431
+      },
+      {
+        "id": "leaf-1/tile-2-05",
+        "family": "tile",
+        "generated_W": 569.9317548789138,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 759.7080535956093,
+        "net_radiated_W": 583.4808162125845,
+        "surface_K": 319.0878919625705
+      },
+      {
+        "id": "leaf-1/tile-2-06",
+        "family": "tile",
+        "generated_W": 551.1264157426236,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.4914016945911,
+        "net_radiated_W": 564.675477076294,
+        "surface_K": 319.5290385336992
+      },
+      {
+        "id": "leaf-1/tile-2-07",
+        "family": "tile",
+        "generated_W": 582.7720190192587,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 759.9262485658944,
+        "net_radiated_W": 596.3210803529289,
+        "surface_K": 318.78667663770324
+      },
+      {
+        "id": "leaf-1/tile-2-08",
+        "family": "tile",
+        "generated_W": 625.6312258423695,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.8055622075844,
+        "net_radiated_W": 639.1802871760399,
+        "surface_K": 317.7812607220624
+      },
+      {
+        "id": "leaf-1/tile-2-09",
+        "family": "tile",
+        "generated_W": 664.9946075788548,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 787.0193000467877,
+        "net_radiated_W": 678.5436689125248,
+        "surface_K": 316.8578525796606
+      },
+      {
+        "id": "leaf-1/tile-2-10",
+        "family": "tile",
+        "generated_W": 680.1835501360524,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.3375495925487,
+        "net_radiated_W": 693.7326114697225,
+        "surface_K": 316.50154214967483
+      },
+      {
+        "id": "leaf-1/tile-2-11",
+        "family": "tile",
+        "generated_W": 697.023527202611,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 795.1517361809343,
+        "net_radiated_W": 710.5725885362814,
+        "surface_K": 316.1065008776118
+      },
+      {
+        "id": "leaf-1/tile-2-12",
+        "family": "tile",
+        "generated_W": 713.5239538734891,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.6794302886349,
+        "net_radiated_W": 727.0730152071592,
+        "surface_K": 315.7194250402153
+      },
+      {
+        "id": "leaf-1/tile-2-13",
+        "family": "tile",
+        "generated_W": 719.4753030301532,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.8270992887071,
+        "net_radiated_W": 733.0243643638235,
+        "surface_K": 315.57981512508906
+      },
+      {
+        "id": "leaf-1/tile-2-14",
+        "family": "tile",
+        "generated_W": 728.8509804439168,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 802.7312770021097,
+        "net_radiated_W": 742.4000417775869,
+        "surface_K": 315.35987563923135
+      },
+      {
+        "id": "leaf-1/tile-2-15",
+        "family": "tile",
+        "generated_W": 742.6057614759817,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 806.6689387942827,
+        "net_radiated_W": 756.1548228096518,
+        "surface_K": 315.0372086507525
+      },
+      {
+        "id": "leaf-1/tile-2-16",
+        "family": "tile",
+        "generated_W": 747.5680068201974,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 807.3414955849141,
+        "net_radiated_W": 761.1170681538679,
+        "surface_K": 314.9208017141588
+      },
+      {
+        "id": "leaf-1/tile-3-01",
+        "family": "tile",
+        "generated_W": 190.43876271710135,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 584.752772925627,
+        "net_radiated_W": 203.9878240507715,
+        "surface_K": 327.99035754115465
+      },
+      {
+        "id": "leaf-1/tile-3-02",
+        "family": "tile",
+        "generated_W": 174.3059954469507,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 595.7046840295036,
+        "net_radiated_W": 187.85505678062114,
+        "surface_K": 328.3688242336152
+      },
+      {
+        "id": "leaf-1/tile-3-03",
+        "family": "tile",
+        "generated_W": 340.6554590330074,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 678.3154879109874,
+        "net_radiated_W": 354.2045203666778,
+        "surface_K": 324.46641834300675
+      },
+      {
+        "id": "leaf-1/tile-3-04",
+        "family": "tile",
+        "generated_W": 539.4553531664893,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.5422851778795,
+        "net_radiated_W": 553.0044145001593,
+        "surface_K": 319.8028246899378
+      },
+      {
+        "id": "leaf-1/tile-3-05",
+        "family": "tile",
+        "generated_W": 436.0023433689353,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 716.2657399547247,
+        "net_radiated_W": 449.5514047026055,
+        "surface_K": 322.22969490608233
+      },
+      {
+        "id": "leaf-1/tile-3-06",
+        "family": "tile",
+        "generated_W": 428.5742685839816,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 710.0761319356642,
+        "net_radiated_W": 442.1233299176521,
+        "surface_K": 322.40394918763405
+      },
+      {
+        "id": "leaf-1/tile-3-07",
+        "family": "tile",
+        "generated_W": 500.92747926913364,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 735.7544318058337,
+        "net_radiated_W": 514.476540602804,
+        "surface_K": 320.7066371633655
+      },
+      {
+        "id": "leaf-1/tile-3-08",
+        "family": "tile",
+        "generated_W": 568.3587865851973,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 758.3150533847593,
+        "net_radiated_W": 581.9078479188674,
+        "surface_K": 319.12479140870016
+      },
+      {
+        "id": "leaf-1/tile-3-09",
+        "family": "tile",
+        "generated_W": 621.2234984807766,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 774.8425301314951,
+        "net_radiated_W": 634.7725598144468,
+        "surface_K": 317.88465989482887
+      },
+      {
+        "id": "leaf-1/tile-3-10",
+        "family": "tile",
+        "generated_W": 648.6417559266316,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 782.6010178593042,
+        "net_radiated_W": 662.1908172603019,
+        "surface_K": 317.2414669547546
+      },
+      {
+        "id": "leaf-1/tile-3-11",
+        "family": "tile",
+        "generated_W": 678.3247937813879,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.7971057220822,
+        "net_radiated_W": 691.8738551150582,
+        "surface_K": 316.54514599609325
+      },
+      {
+        "id": "leaf-1/tile-3-12",
+        "family": "tile",
+        "generated_W": 697.2456428976459,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 795.5473331801984,
+        "net_radiated_W": 710.7947042313161,
+        "surface_K": 316.10129049934216
+      },
+      {
+        "id": "leaf-1/tile-3-13",
+        "family": "tile",
+        "generated_W": 705.4912326934304,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.5783868587081,
+        "net_radiated_W": 719.0402940271006,
+        "surface_K": 315.90786111517593
+      },
+      {
+        "id": "leaf-1/tile-3-14",
+        "family": "tile",
+        "generated_W": 723.6895863967511,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 801.251162488263,
+        "net_radiated_W": 737.2386477304211,
+        "surface_K": 315.48095439083005
+      },
+      {
+        "id": "leaf-1/tile-3-15",
+        "family": "tile",
+        "generated_W": 733.9320245569992,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.0875630488265,
+        "net_radiated_W": 747.4810858906693,
+        "surface_K": 315.2406818065561
+      },
+      {
+        "id": "leaf-1/tile-3-16",
+        "family": "tile",
+        "generated_W": 737.7842615683164,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.6336115603073,
+        "net_radiated_W": 751.3333229019868,
+        "surface_K": 315.1503140498461
+      },
+      {
+        "id": "leaf-1/tile-4-01",
+        "family": "tile",
+        "generated_W": 223.1325226791259,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 601.9208579849715,
+        "net_radiated_W": 236.6815840127961,
+        "surface_K": 327.22338557350713
+      },
+      {
+        "id": "leaf-1/tile-4-02",
+        "family": "tile",
+        "generated_W": 379.7173379842748,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 691.896019000999,
+        "net_radiated_W": 393.2663993179447,
+        "surface_K": 323.55007005488443
+      },
+      {
+        "id": "leaf-1/tile-4-03",
+        "family": "tile",
+        "generated_W": 537.6734983507002,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.5096696718242,
+        "net_radiated_W": 551.2225596843705,
+        "surface_K": 319.8446234531707
+      },
+      {
+        "id": "leaf-1/tile-4-04",
+        "family": "tile",
+        "generated_W": 396.71162684652825,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 704.2530177602824,
+        "net_radiated_W": 410.2606881801985,
+        "surface_K": 323.15140421943534
+      },
+      {
+        "id": "leaf-1/tile-4-05",
+        "family": "tile",
+        "generated_W": 344.45271644974275,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 680.9909189705904,
+        "net_radiated_W": 358.0017777834128,
+        "surface_K": 324.3773386256238
+      },
+      {
+        "id": "leaf-1/tile-4-06",
+        "family": "tile",
+        "generated_W": 395.0925280401147,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 699.3182553313266,
+        "net_radiated_W": 408.64158937378454,
+        "surface_K": 323.1893889303356
+      },
+      {
+        "id": "leaf-1/tile-4-07",
+        "family": "tile",
+        "generated_W": 469.5203466775249,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 728.0783614594349,
+        "net_radiated_W": 483.0694080111952,
+        "surface_K": 321.44340711253557
+      },
+      {
+        "id": "leaf-1/tile-4-08",
+        "family": "tile",
+        "generated_W": 543.9420963186463,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 749.9640794861868,
+        "net_radiated_W": 557.4911576523168,
+        "surface_K": 319.69757290430886
+      },
+      {
+        "id": "leaf-1/tile-4-09",
+        "family": "tile",
+        "generated_W": 592.8483835347473,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 767.1745042247911,
+        "net_radiated_W": 606.3974448684177,
+        "surface_K": 318.55029988334434
+      },
+      {
+        "id": "leaf-1/tile-4-10",
+        "family": "tile",
+        "generated_W": 631.1077495630491,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 777.0774664436298,
+        "net_radiated_W": 644.6568108967192,
+        "surface_K": 317.65278978254406
+      },
+      {
+        "id": "leaf-1/tile-4-11",
+        "family": "tile",
+        "generated_W": 661.6320532675527,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 786.375994118999,
+        "net_radiated_W": 675.181114601223,
+        "surface_K": 316.93673360962873
+      },
+      {
+        "id": "leaf-1/tile-4-12",
+        "family": "tile",
+        "generated_W": 679.3617903862449,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.2076900588469,
+        "net_radiated_W": 692.9108517199152,
+        "surface_K": 316.52081982657387
+      },
+      {
+        "id": "leaf-1/tile-4-13",
+        "family": "tile",
+        "generated_W": 700.5996580815929,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 796.1992099251763,
+        "net_radiated_W": 714.148719415263,
+        "surface_K": 316.0226103591401
+      },
+      {
+        "id": "leaf-1/tile-4-14",
+        "family": "tile",
+        "generated_W": 713.1392161836519,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 798.6840502806889,
+        "net_radiated_W": 726.6882775173223,
+        "surface_K": 315.728450614482
+      },
+      {
+        "id": "leaf-1/tile-4-15",
+        "family": "tile",
+        "generated_W": 722.7865149576274,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.9195866599708,
+        "net_radiated_W": 736.3355762912975,
+        "surface_K": 315.5021392227295
+      },
+      {
+        "id": "leaf-1/tile-4-16",
+        "family": "tile",
+        "generated_W": 729.3525277397327,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.4305106762777,
+        "net_radiated_W": 742.9015890734031,
+        "surface_K": 315.34811018087584
+      },
+      {
+        "id": "leaf-1/tile-5-01",
+        "family": "tile",
+        "generated_W": 475.5117481394284,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 723.0097070383543,
+        "net_radiated_W": 489.0608094730988,
+        "surface_K": 321.30285303539983
+      },
+      {
+        "id": "leaf-1/tile-5-02",
+        "family": "tile",
+        "generated_W": 541.8174018745464,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.1697546840064,
+        "net_radiated_W": 555.3664632082163,
+        "surface_K": 319.7474125843697
+      },
+      {
+        "id": "leaf-1/tile-5-03",
+        "family": "tile",
+        "generated_W": 383.2343810921284,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 697.3145251386691,
+        "net_radiated_W": 396.78344242579857,
+        "surface_K": 323.4675631966767
+      },
+      {
+        "id": "leaf-1/tile-5-04",
+        "family": "tile",
+        "generated_W": 338.9712704944173,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 680.857410725932,
+        "net_radiated_W": 352.5203318280877,
+        "surface_K": 324.5059252858907
+      },
+      {
+        "id": "leaf-1/tile-5-05",
+        "family": "tile",
+        "generated_W": 351.3560965215415,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 684.1264585842125,
+        "net_radiated_W": 364.90515785521166,
+        "surface_K": 324.215393185729
+      },
+      {
+        "id": "leaf-1/tile-5-06",
+        "family": "tile",
+        "generated_W": 411.7444961536134,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 706.0101599002918,
+        "net_radiated_W": 425.2935574872835,
+        "surface_K": 322.7987543496152
+      },
+      {
+        "id": "leaf-1/tile-5-07",
+        "family": "tile",
+        "generated_W": 484.6309419505371,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 732.2984035076647,
+        "net_radiated_W": 498.1800032842073,
+        "surface_K": 321.0889321626219
+      },
+      {
+        "id": "leaf-1/tile-5-08",
+        "family": "tile",
+        "generated_W": 542.7780604724056,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.1286084702924,
+        "net_radiated_W": 556.3271218060759,
+        "surface_K": 319.72487978902296
+      },
+      {
+        "id": "leaf-1/tile-5-09",
+        "family": "tile",
+        "generated_W": 582.4065330758812,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 762.5849181699982,
+        "net_radiated_W": 595.9555944095515,
+        "surface_K": 318.79525118291025
+      },
+      {
+        "id": "leaf-1/tile-5-10",
+        "family": "tile",
+        "generated_W": 624.4720690475202,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.9000384079741,
+        "net_radiated_W": 638.0211303811903,
+        "surface_K": 317.80845349379365
+      },
+      {
+        "id": "leaf-1/tile-5-11",
+        "family": "tile",
+        "generated_W": 648.003765577198,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 783.1527772570867,
+        "net_radiated_W": 661.552826910868,
+        "surface_K": 317.2564336210343
+      },
+      {
+        "id": "leaf-1/tile-5-12",
+        "family": "tile",
+        "generated_W": 675.8446997446334,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 788.5289055805747,
+        "net_radiated_W": 689.3937610783041,
+        "surface_K": 316.60332568259753
+      },
+      {
+        "id": "leaf-1/tile-5-13",
+        "family": "tile",
+        "generated_W": 692.6467557662139,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 794.1788544213865,
+        "net_radiated_W": 706.1958170998839,
+        "surface_K": 316.20917385626507
+      },
+      {
+        "id": "leaf-1/tile-5-14",
+        "family": "tile",
+        "generated_W": 706.1554210109355,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.9109030942573,
+        "net_radiated_W": 719.7044823446059,
+        "surface_K": 315.89228032771575
+      },
+      {
+        "id": "leaf-1/tile-5-15",
+        "family": "tile",
+        "generated_W": 714.9585051251662,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.3317078420262,
+        "net_radiated_W": 728.5075664588363,
+        "surface_K": 315.6857728684169
+      },
+      {
+        "id": "leaf-1/tile-5-16",
+        "family": "tile",
+        "generated_W": 730.8535960540731,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.5445873748611,
+        "net_radiated_W": 744.4026573877437,
+        "surface_K": 315.312897298164
+      },
+      {
+        "id": "leaf-1/tile-6-01",
+        "family": "tile",
+        "generated_W": 568.5191239371802,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 700.0997663197469,
+        "net_radiated_W": 582.0681852708504,
+        "surface_K": 319.1210284446469
+      },
+      {
+        "id": "leaf-1/tile-6-02",
+        "family": "tile",
+        "generated_W": 418.9058321750495,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 653.319070836041,
+        "net_radiated_W": 432.4548935087198,
+        "surface_K": 322.6307561510451
+      },
+      {
+        "id": "leaf-1/tile-6-03",
+        "family": "tile",
+        "generated_W": 376.1163519284638,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 690.2798763918728,
+        "net_radiated_W": 389.6654132621343,
+        "surface_K": 323.6345445399375
+      },
+      {
+        "id": "leaf-1/tile-6-04",
+        "family": "tile",
+        "generated_W": 352.4038933834095,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 682.4681246260737,
+        "net_radiated_W": 365.9529547170798,
+        "surface_K": 324.19081252109015
+      },
+      {
+        "id": "leaf-1/tile-6-05",
+        "family": "tile",
+        "generated_W": 387.40708121333404,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 695.9501667636782,
+        "net_radiated_W": 400.95614254700445,
+        "surface_K": 323.3696801546855
+      },
+      {
+        "id": "leaf-1/tile-6-06",
+        "family": "tile",
+        "generated_W": 446.82869318214915,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 718.2357064009686,
+        "net_radiated_W": 460.3777545158194,
+        "surface_K": 321.97572332492246
+      },
+      {
+        "id": "leaf-1/tile-6-07",
+        "family": "tile",
+        "generated_W": 495.8225980201496,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 736.5343642730769,
+        "net_radiated_W": 509.3716593538195,
+        "surface_K": 320.82639088054464
+      },
+      {
+        "id": "leaf-1/tile-6-08",
+        "family": "tile",
+        "generated_W": 541.3998185810364,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 751.5423153366771,
+        "net_radiated_W": 554.9488799147068,
+        "surface_K": 319.75721166926473
+      },
+      {
+        "id": "leaf-1/tile-6-09",
+        "family": "tile",
+        "generated_W": 586.3713320419795,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 764.9796200153072,
+        "net_radiated_W": 599.9203933756494,
+        "surface_K": 318.7022426833116
+      },
+      {
+        "id": "leaf-1/tile-6-10",
+        "family": "tile",
+        "generated_W": 612.0098437230331,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 771.6922833855793,
+        "net_radiated_W": 625.5589050567032,
+        "surface_K": 318.10079946873975
+      },
+      {
+        "id": "leaf-1/tile-6-11",
+        "family": "tile",
+        "generated_W": 641.8263987063597,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 780.406063906626,
+        "net_radiated_W": 655.37546004003,
+        "surface_K": 317.40134592249956
+      },
+      {
+        "id": "leaf-1/tile-6-12",
+        "family": "tile",
+        "generated_W": 670.0123051919957,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 787.9801631547534,
+        "net_radiated_W": 683.5613665256658,
+        "surface_K": 316.7401451834388
+      },
+      {
+        "id": "leaf-1/tile-6-13",
+        "family": "tile",
+        "generated_W": 683.3983542557613,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.0438963633247,
+        "net_radiated_W": 696.9474155894318,
+        "surface_K": 316.4261279382203
+      },
+      {
+        "id": "leaf-1/tile-6-14",
+        "family": "tile",
+        "generated_W": 699.6509730712918,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 796.3254335243073,
+        "net_radiated_W": 713.200034404962,
+        "surface_K": 316.0448651710511
+      },
+      {
+        "id": "leaf-1/tile-6-15",
+        "family": "tile",
+        "generated_W": 712.2591358267939,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.0446772729025,
+        "net_radiated_W": 725.8081971604643,
+        "surface_K": 315.74909611356435
+      },
+      {
+        "id": "leaf-1/tile-6-16",
+        "family": "tile",
+        "generated_W": 718.6829007604972,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.1136846002156,
+        "net_radiated_W": 732.2319620941676,
+        "surface_K": 315.5984040201054
+      },
+      {
+        "id": "leaf1/tile-1-01",
+        "family": "tile",
+        "generated_W": 195.8746635119594,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 603.4520129079631,
+        "net_radiated_W": 209.4237248456292,
+        "surface_K": 327.8628441166378
+      },
+      {
+        "id": "leaf1/tile-1-02",
+        "family": "tile",
+        "generated_W": 210.98911889306717,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 609.9902396380081,
+        "net_radiated_W": 224.53818022673747,
+        "surface_K": 327.50827019692906
+      },
+      {
+        "id": "leaf1/tile-1-03",
+        "family": "tile",
+        "generated_W": 238.55294269764457,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 625.5832119134327,
+        "net_radiated_W": 252.1020040313149,
+        "surface_K": 326.8616456066159
+      },
+      {
+        "id": "leaf1/tile-1-04",
+        "family": "tile",
+        "generated_W": 290.0682170607218,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 649.2908786063555,
+        "net_radiated_W": 303.61727839439203,
+        "surface_K": 325.65314579473346
+      },
+      {
+        "id": "leaf1/tile-1-05",
+        "family": "tile",
+        "generated_W": 431.26966553778,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 705.004260144334,
+        "net_radiated_W": 444.81872687145085,
+        "surface_K": 322.3407203336872
+      },
+      {
+        "id": "leaf1/tile-1-06",
+        "family": "tile",
+        "generated_W": 632.9538890717984,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.7909376028603,
+        "net_radiated_W": 646.5029504054687,
+        "surface_K": 317.60948218331083
+      },
+      {
+        "id": "leaf1/tile-1-07",
+        "family": "tile",
+        "generated_W": 668.2342467126489,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 786.1956829172315,
+        "net_radiated_W": 681.7833080463189,
+        "surface_K": 316.781855486991
+      },
+      {
+        "id": "leaf1/tile-1-08",
+        "family": "tile",
+        "generated_W": 678.2782921132728,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 789.1455991744953,
+        "net_radiated_W": 691.827353446943,
+        "surface_K": 316.54623661742824
+      },
+      {
+        "id": "leaf1/tile-1-09",
+        "family": "tile",
+        "generated_W": 689.9738634031617,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 792.880576442929,
+        "net_radiated_W": 703.5229247368313,
+        "surface_K": 316.2718757064981
+      },
+      {
+        "id": "leaf1/tile-1-10",
+        "family": "tile",
+        "generated_W": 701.9240645165628,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.136492707532,
+        "net_radiated_W": 715.4731258502333,
+        "surface_K": 315.991541465577
+      },
+      {
+        "id": "leaf1/tile-1-11",
+        "family": "tile",
+        "generated_W": 709.8055073825902,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.6633308640061,
+        "net_radiated_W": 723.3545687162599,
+        "surface_K": 315.8066544596403
+      },
+      {
+        "id": "leaf1/tile-1-12",
+        "family": "tile",
+        "generated_W": 724.1709108092169,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 801.1547096457152,
+        "net_radiated_W": 737.7199721428871,
+        "surface_K": 315.4696630705522
+      },
+      {
+        "id": "leaf1/tile-1-13",
+        "family": "tile",
+        "generated_W": 729.7037919019816,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.7892668607569,
+        "net_radiated_W": 743.2528532356521,
+        "surface_K": 315.3398698634587
+      },
+      {
+        "id": "leaf1/tile-1-14",
+        "family": "tile",
+        "generated_W": 737.6273565704788,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 805.4863288505376,
+        "net_radiated_W": 751.1764179041487,
+        "surface_K": 315.1539946449348
+      },
+      {
+        "id": "leaf1/tile-1-15",
+        "family": "tile",
+        "generated_W": 739.825146400735,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 806.6376583812857,
+        "net_radiated_W": 753.374207734405,
+        "surface_K": 315.1024377973677
+      },
+      {
+        "id": "leaf1/tile-1-16",
+        "family": "tile",
+        "generated_W": 754.0478118236575,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 809.2926676180977,
+        "net_radiated_W": 767.5968731573281,
+        "surface_K": 314.7687949676718
+      },
+      {
+        "id": "leaf1/tile-2-01",
+        "family": "tile",
+        "generated_W": 175.38132264351916,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 590.7270025613816,
+        "net_radiated_W": 188.93038397718934,
+        "surface_K": 328.3436001442668
+      },
+      {
+        "id": "leaf1/tile-2-02",
+        "family": "tile",
+        "generated_W": 167.564361688339,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 590.8421249317486,
+        "net_radiated_W": 181.1134230220086,
+        "surface_K": 328.5269813996784
+      },
+      {
+        "id": "leaf1/tile-2-03",
+        "family": "tile",
+        "generated_W": 209.11676725837836,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 613.9871002430968,
+        "net_radiated_W": 222.66582859204848,
+        "surface_K": 327.5521918765766
+      },
+      {
+        "id": "leaf1/tile-2-04",
+        "family": "tile",
+        "generated_W": 343.8117017612474,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 677.9798313214392,
+        "net_radiated_W": 357.3607630949177,
+        "surface_K": 324.3923790120239
+      },
+      {
+        "id": "leaf1/tile-2-05",
+        "family": "tile",
+        "generated_W": 569.9291237258263,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 759.7089340238527,
+        "net_radiated_W": 583.4781850594969,
+        "surface_K": 319.08795368604495
+      },
+      {
+        "id": "leaf1/tile-2-06",
+        "family": "tile",
+        "generated_W": 551.1282793901711,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.4907889083893,
+        "net_radiated_W": 564.6773407238418,
+        "surface_K": 319.52899481547655
+      },
+      {
+        "id": "leaf1/tile-2-07",
+        "family": "tile",
+        "generated_W": 582.7828527146736,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 759.9226092078059,
+        "net_radiated_W": 596.3319140483432,
+        "surface_K": 318.7864224959679
+      },
+      {
+        "id": "leaf1/tile-2-08",
+        "family": "tile",
+        "generated_W": 625.6370815072783,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.8035291856592,
+        "net_radiated_W": 639.1861428409485,
+        "surface_K": 317.7811233576593
+      },
+      {
+        "id": "leaf1/tile-2-09",
+        "family": "tile",
+        "generated_W": 665.1615912832299,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 787.4196439826542,
+        "net_radiated_W": 678.7106526169002,
+        "surface_K": 316.8539353817398
+      },
+      {
+        "id": "leaf1/tile-2-10",
+        "family": "tile",
+        "generated_W": 680.1842287068486,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.337305414818,
+        "net_radiated_W": 693.7332900405188,
+        "surface_K": 316.5015262317713
+      },
+      {
+        "id": "leaf1/tile-2-11",
+        "family": "tile",
+        "generated_W": 697.0254823315095,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 795.1510256932834,
+        "net_radiated_W": 710.5745436651796,
+        "surface_K": 316.1064550135008
+      },
+      {
+        "id": "leaf1/tile-2-12",
+        "family": "tile",
+        "generated_W": 713.5256869727747,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.6787937576131,
+        "net_radiated_W": 727.074748306445,
+        "surface_K": 315.7193843845963
+      },
+      {
+        "id": "leaf1/tile-2-13",
+        "family": "tile",
+        "generated_W": 719.6384303488068,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.2156119321645,
+        "net_radiated_W": 733.1874916824772,
+        "surface_K": 315.57598839511996
+      },
+      {
+        "id": "leaf1/tile-2-14",
+        "family": "tile",
+        "generated_W": 729.0140760957195,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.1174786690841,
+        "net_radiated_W": 742.56313742939,
+        "surface_K": 315.3560496527259
+      },
+      {
+        "id": "leaf1/tile-2-15",
+        "family": "tile",
+        "generated_W": 742.609259993454,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 806.6676311553927,
+        "net_radiated_W": 756.1583213271248,
+        "surface_K": 315.0371265812254
+      },
+      {
+        "id": "leaf1/tile-2-16",
+        "family": "tile",
+        "generated_W": 747.5704075291595,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 807.3405961631458,
+        "net_radiated_W": 761.1194688628296,
+        "surface_K": 314.9207453974535
+      },
+      {
+        "id": "leaf1/tile-3-01",
+        "family": "tile",
+        "generated_W": 191.6211069480815,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 586.0745401421121,
+        "net_radiated_W": 205.1701682817518,
+        "surface_K": 327.96262080000946
+      },
+      {
+        "id": "leaf1/tile-3-02",
+        "family": "tile",
+        "generated_W": 174.69034725828337,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 596.5013747901087,
+        "net_radiated_W": 188.239408591953,
+        "surface_K": 328.3598076347961
+      },
+      {
+        "id": "leaf1/tile-3-03",
+        "family": "tile",
+        "generated_W": 341.3600740115035,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 679.0195004954106,
+        "net_radiated_W": 354.90913534517347,
+        "surface_K": 324.44988895725845
+      },
+      {
+        "id": "leaf1/tile-3-04",
+        "family": "tile",
+        "generated_W": 539.1982259806383,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.3504021359464,
+        "net_radiated_W": 552.7472873143084,
+        "surface_K": 319.80885651282176
+      },
+      {
+        "id": "leaf1/tile-3-05",
+        "family": "tile",
+        "generated_W": 435.9813680361238,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 716.2721184365153,
+        "net_radiated_W": 449.53042936979375,
+        "surface_K": 322.2301869595212
+      },
+      {
+        "id": "leaf1/tile-3-06",
+        "family": "tile",
+        "generated_W": 428.5682753929227,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 710.0779351169332,
+        "net_radiated_W": 442.1173367265929,
+        "surface_K": 322.40408978081825
+      },
+      {
+        "id": "leaf1/tile-3-07",
+        "family": "tile",
+        "generated_W": 500.68680921810045,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 735.5498942987116,
+        "net_radiated_W": 514.2358705517709,
+        "surface_K": 320.7122829332267
+      },
+      {
+        "id": "leaf1/tile-3-08",
+        "family": "tile",
+        "generated_W": 568.3585148819598,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 758.3151441009819,
+        "net_radiated_W": 581.9075762156297,
+        "surface_K": 319.1247977831716
+      },
+      {
+        "id": "leaf1/tile-3-09",
+        "family": "tile",
+        "generated_W": 621.2279507067369,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 774.8409882543984,
+        "net_radiated_W": 634.7770120404067,
+        "surface_K": 317.88455545295255
+      },
+      {
+        "id": "leaf1/tile-3-10",
+        "family": "tile",
+        "generated_W": 648.6417085499706,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 782.6010345695915,
+        "net_radiated_W": 662.1907698836405,
+        "surface_K": 317.2414680667039
+      },
+      {
+        "id": "leaf1/tile-3-11",
+        "family": "tile",
+        "generated_W": 678.3269512032772,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.7963293617711,
+        "net_radiated_W": 691.8760125369473,
+        "surface_K": 316.54509538657413
+      },
+      {
+        "id": "leaf1/tile-3-12",
+        "family": "tile",
+        "generated_W": 697.2479610231198,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 795.5464903050729,
+        "net_radiated_W": 710.7970223567899,
+        "surface_K": 316.1012361198695
+      },
+      {
+        "id": "leaf1/tile-3-13",
+        "family": "tile",
+        "generated_W": 705.4888794106289,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.5792468281361,
+        "net_radiated_W": 719.037940744299,
+        "surface_K": 315.9079163198997
+      },
+      {
+        "id": "leaf1/tile-3-14",
+        "family": "tile",
+        "generated_W": 723.6880092707014,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 801.251744659615,
+        "net_radiated_W": 737.2370706043719,
+        "surface_K": 315.4809913879606
+      },
+      {
+        "id": "leaf1/tile-3-15",
+        "family": "tile",
+        "generated_W": 733.9329537423698,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.0872177692662,
+        "net_radiated_W": 747.4820150760404,
+        "surface_K": 315.2406600091247
+      },
+      {
+        "id": "leaf1/tile-3-16",
+        "family": "tile",
+        "generated_W": 737.7856616726068,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 804.6330903290428,
+        "net_radiated_W": 751.3347230062767,
+        "surface_K": 315.1502812055161
+      },
+      {
+        "id": "leaf1/tile-4-01",
+        "family": "tile",
+        "generated_W": 222.74303297413735,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 602.1789418623607,
+        "net_radiated_W": 236.29209430780747,
+        "surface_K": 327.2325225507352
+      },
+      {
+        "id": "leaf1/tile-4-02",
+        "family": "tile",
+        "generated_W": 380.91327573790016,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 693.0285740562626,
+        "net_radiated_W": 394.4623370715698,
+        "surface_K": 323.52201492921836
+      },
+      {
+        "id": "leaf1/tile-4-03",
+        "family": "tile",
+        "generated_W": 537.6683716861475,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 752.5113535666455,
+        "net_radiated_W": 551.217433019818,
+        "surface_K": 319.8447437167782
+      },
+      {
+        "id": "leaf1/tile-4-04",
+        "family": "tile",
+        "generated_W": 396.2148890295596,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 703.8123309136239,
+        "net_radiated_W": 409.7639503632304,
+        "surface_K": 323.16305702592825
+      },
+      {
+        "id": "leaf1/tile-4-05",
+        "family": "tile",
+        "generated_W": 344.42200137561866,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 680.999588992276,
+        "net_radiated_W": 357.9710627092887,
+        "surface_K": 324.3780591662561
+      },
+      {
+        "id": "leaf1/tile-4-06",
+        "family": "tile",
+        "generated_W": 395.0759499652925,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 699.3231243820237,
+        "net_radiated_W": 408.6250112989632,
+        "surface_K": 323.1897778318208
+      },
+      {
+        "id": "leaf1/tile-4-07",
+        "family": "tile",
+        "generated_W": 469.5136744650582,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 728.0804425690844,
+        "net_radiated_W": 483.06273579872817,
+        "surface_K": 321.443563634741
+      },
+      {
+        "id": "leaf1/tile-4-08",
+        "family": "tile",
+        "generated_W": 543.9398831543797,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 749.9648052420873,
+        "net_radiated_W": 557.4889444880492,
+        "surface_K": 319.6976248232516
+      },
+      {
+        "id": "leaf1/tile-4-09",
+        "family": "tile",
+        "generated_W": 592.8492632555077,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 767.1742050331648,
+        "net_radiated_W": 606.3983245891778,
+        "surface_K": 318.5502792472792
+      },
+      {
+        "id": "leaf1/tile-4-10",
+        "family": "tile",
+        "generated_W": 631.1101501872711,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 777.0766302848915,
+        "net_radiated_W": 644.6592115209421,
+        "surface_K": 317.6527334681723
+      },
+      {
+        "id": "leaf1/tile-4-11",
+        "family": "tile",
+        "generated_W": 661.6335794693085,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 786.3754513510861,
+        "net_radiated_W": 675.1826408029789,
+        "surface_K": 316.9366978077409
+      },
+      {
+        "id": "leaf1/tile-4-12",
+        "family": "tile",
+        "generated_W": 679.5244225839136,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.606041525166,
+        "net_radiated_W": 693.0734839175836,
+        "surface_K": 316.5170047090948
+      },
+      {
+        "id": "leaf1/tile-4-13",
+        "family": "tile",
+        "generated_W": 700.6026888015718,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 796.1981059395146,
+        "net_radiated_W": 714.1517501352416,
+        "surface_K": 316.0225392633574
+      },
+      {
+        "id": "leaf1/tile-4-14",
+        "family": "tile",
+        "generated_W": 713.4665826594653,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.4636185403323,
+        "net_radiated_W": 727.0156439931359,
+        "surface_K": 315.7207710715565
+      },
+      {
+        "id": "leaf1/tile-4-15",
+        "family": "tile",
+        "generated_W": 722.6248048181191,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.5313111581593,
+        "net_radiated_W": 736.1738661517893,
+        "surface_K": 315.50593270769247
+      },
+      {
+        "id": "leaf1/tile-4-16",
+        "family": "tile",
+        "generated_W": 729.3525289557435,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.4305102287004,
+        "net_radiated_W": 742.9015902894132,
+        "surface_K": 315.3481101526433
+      },
+      {
+        "id": "leaf1/tile-5-01",
+        "family": "tile",
+        "generated_W": 475.51132135865635,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 723.0098394600977,
+        "net_radiated_W": 489.06038269232664,
+        "surface_K": 321.3028630490463
+      },
+      {
+        "id": "leaf1/tile-5-02",
+        "family": "tile",
+        "generated_W": 541.8188604508224,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 750.1692765672625,
+        "net_radiated_W": 555.3679217844926,
+        "surface_K": 319.7473783710921
+      },
+      {
+        "id": "leaf1/tile-5-03",
+        "family": "tile",
+        "generated_W": 383.31731083564364,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 698.0345518227228,
+        "net_radiated_W": 396.8663721693143,
+        "surface_K": 323.46561772605975
+      },
+      {
+        "id": "leaf1/tile-5-04",
+        "family": "tile",
+        "generated_W": 338.9624878147184,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 680.8598859056899,
+        "net_radiated_W": 352.5115491483889,
+        "surface_K": 324.5061313227402
+      },
+      {
+        "id": "leaf1/tile-5-05",
+        "family": "tile",
+        "generated_W": 351.34565909242355,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 684.1294236368717,
+        "net_radiated_W": 364.894720426094,
+        "surface_K": 324.2156380393997
+      },
+      {
+        "id": "leaf1/tile-5-06",
+        "family": "tile",
+        "generated_W": 412.2169734725455,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 706.4531861292506,
+        "net_radiated_W": 425.76603480621674,
+        "surface_K": 322.7876706749191
+      },
+      {
+        "id": "leaf1/tile-5-07",
+        "family": "tile",
+        "generated_W": 484.6237462771036,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 732.300670175488,
+        "net_radiated_W": 498.1728076107738,
+        "surface_K": 321.0891009645851
+      },
+      {
+        "id": "leaf1/tile-5-08",
+        "family": "tile",
+        "generated_W": 542.5343179329774,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 751.9327593080922,
+        "net_radiated_W": 556.0833792666484,
+        "surface_K": 319.7305976279195
+      },
+      {
+        "id": "leaf1/tile-5-09",
+        "family": "tile",
+        "generated_W": 582.085647673448,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 761.7385927553896,
+        "net_radiated_W": 595.6347090071181,
+        "surface_K": 318.80277871249973
+      },
+      {
+        "id": "leaf1/tile-5-10",
+        "family": "tile",
+        "generated_W": 624.471477335835,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 775.9002438068004,
+        "net_radiated_W": 638.020538669505,
+        "surface_K": 317.80846737504095
+      },
+      {
+        "id": "leaf1/tile-5-11",
+        "family": "tile",
+        "generated_W": 648.0022419757257,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 783.1533147373685,
+        "net_radiated_W": 661.5513033093966,
+        "surface_K": 317.2564693628527
+      },
+      {
+        "id": "leaf1/tile-5-12",
+        "family": "tile",
+        "generated_W": 675.8397663135515,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 788.530672290659,
+        "net_radiated_W": 689.3888276472215,
+        "surface_K": 316.60344141378874
+      },
+      {
+        "id": "leaf1/tile-5-13",
+        "family": "tile",
+        "generated_W": 692.48599037442,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 793.7829692618263,
+        "net_radiated_W": 706.0350517080901,
+        "surface_K": 316.21294518101405
+      },
+      {
+        "id": "leaf1/tile-5-14",
+        "family": "tile",
+        "generated_W": 706.1569122766758,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 797.9103578042824,
+        "net_radiated_W": 719.7059736103463,
+        "surface_K": 315.89224534514346
+      },
+      {
+        "id": "leaf1/tile-5-15",
+        "family": "tile",
+        "generated_W": 715.120138734034,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.7218207915049,
+        "net_radiated_W": 728.6692000677043,
+        "surface_K": 315.68198117849926
+      },
+      {
+        "id": "leaf1/tile-5-16",
+        "family": "tile",
+        "generated_W": 730.8526882175553,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 803.5449241797954,
+        "net_radiated_W": 744.4017495512256,
+        "surface_K": 315.312918594889
+      },
+      {
+        "id": "leaf1/tile-6-01",
+        "family": "tile",
+        "generated_W": 568.5769912240366,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 700.0819295399543,
+        "net_radiated_W": 582.1260525577075,
+        "surface_K": 319.11967096289567
+      },
+      {
+        "id": "leaf1/tile-6-02",
+        "family": "tile",
+        "generated_W": 418.7240733993026,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 653.0781920308046,
+        "net_radiated_W": 432.27313473297255,
+        "surface_K": 322.6350199634768
+      },
+      {
+        "id": "leaf1/tile-6-03",
+        "family": "tile",
+        "generated_W": 376.83686899441017,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 690.960742500213,
+        "net_radiated_W": 390.38593032808035,
+        "surface_K": 323.6176421596204
+      },
+      {
+        "id": "leaf1/tile-6-04",
+        "family": "tile",
+        "generated_W": 352.40227927485284,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 682.468582207769,
+        "net_radiated_W": 365.9513406085234,
+        "surface_K": 324.19085039086815
+      },
+      {
+        "id": "leaf1/tile-6-05",
+        "family": "tile",
+        "generated_W": 387.3938078424652,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 695.9540386553836,
+        "net_radiated_W": 400.94286917613573,
+        "surface_K": 323.3699915345825
+      },
+      {
+        "id": "leaf1/tile-6-06",
+        "family": "tile",
+        "generated_W": 446.8243766761762,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 718.2370264738091,
+        "net_radiated_W": 460.3734380098463,
+        "surface_K": 321.97582458684474
+      },
+      {
+        "id": "leaf1/tile-6-07",
+        "family": "tile",
+        "generated_W": 495.8169173457278,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 736.5361695779933,
+        "net_radiated_W": 509.3659786793973,
+        "surface_K": 320.82652414354106
+      },
+      {
+        "id": "leaf1/tile-6-08",
+        "family": "tile",
+        "generated_W": 541.397233814251,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 751.5431641306034,
+        "net_radiated_W": 554.9462951479213,
+        "surface_K": 319.75727230552883
+      },
+      {
+        "id": "leaf1/tile-6-09",
+        "family": "tile",
+        "generated_W": 586.3714501483089,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 764.9795800443162,
+        "net_radiated_W": 599.9205114819795,
+        "surface_K": 318.7022399136074
+      },
+      {
+        "id": "leaf1/tile-6-10",
+        "family": "tile",
+        "generated_W": 612.0114043046777,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 771.6917465630114,
+        "net_radiated_W": 625.5604656383478,
+        "surface_K": 318.1007628607187
+      },
+      {
+        "id": "leaf1/tile-6-11",
+        "family": "tile",
+        "generated_W": 641.6722046650248,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 779.995435506776,
+        "net_radiated_W": 655.2212659986949,
+        "surface_K": 317.4049630971934
+      },
+      {
+        "id": "leaf1/tile-6-12",
+        "family": "tile",
+        "generated_W": 670.1782288170429,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 788.3796810288928,
+        "net_radiated_W": 683.7272901507134,
+        "surface_K": 316.7362528536093
+      },
+      {
+        "id": "leaf1/tile-6-13",
+        "family": "tile",
+        "generated_W": 683.5614437614677,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 791.4411869600889,
+        "net_radiated_W": 697.1105050951378,
+        "surface_K": 316.4223020933129
+      },
+      {
+        "id": "leaf1/tile-6-14",
+        "family": "tile",
+        "generated_W": 699.650401164928,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 796.3256418265261,
+        "net_radiated_W": 713.1994624985986,
+        "surface_K": 316.04487858729465
+      },
+      {
+        "id": "leaf1/tile-6-15",
+        "family": "tile",
+        "generated_W": 712.2576855427249,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 799.0452093110285,
+        "net_radiated_W": 725.8067468763953,
+        "surface_K": 315.7491301352106
+      },
+      {
+        "id": "leaf1/tile-6-16",
+        "family": "tile",
+        "generated_W": 718.6852905590105,
+        "absorbed_solar_W": 13.549061333670236,
+        "escaping_to_sky_W": 800.1128050307935,
+        "net_radiated_W": 732.2343518926804,
+        "surface_K": 315.59834795912144
+      },
+      {
+        "id": "wing-1-1/tracker0",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 371.66440829524356,
+        "net_radiated_W": 299.893235773595,
+        "surface_K": 304.40835871330785
+      },
+      {
+        "id": "wing-1-1/tracker1",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 370.2614955493246,
+        "net_radiated_W": 299.8932357735954,
+        "surface_K": 289.5413378184633
+      },
+      {
+        "id": "wing-1-1/tracker2",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 363.57320147377277,
+        "net_radiated_W": 299.89323577359494,
+        "surface_K": 285.1461785128635
+      },
+      {
+        "id": "wing-1-1/tracker3",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 359.2563304535607,
+        "net_radiated_W": 299.89323577359494,
+        "surface_K": 283.4328964856461
+      },
+      {
+        "id": "wing-1-1/tracker4",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 352.15769563330497,
+        "net_radiated_W": 299.89323577359517,
+        "surface_K": 281.56150335479145
+      },
+      {
+        "id": "wing-11/tracker0",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 398.42973552102853,
+        "net_radiated_W": 299.89323577359517,
+        "surface_K": 310.75974108893735
+      },
+      {
+        "id": "wing-11/tracker1",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 414.4524300241254,
+        "net_radiated_W": 299.8932357735946,
+        "surface_K": 301.43076908980413
+      },
+      {
+        "id": "wing-11/tracker2",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 409.3984664625852,
+        "net_radiated_W": 299.893235773595,
+        "surface_K": 297.3496093140212
+      },
+      {
+        "id": "wing-11/tracker3",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 406.1653245505463,
+        "net_radiated_W": 299.8932357735948,
+        "surface_K": 295.7839848154891
+      },
+      {
+        "id": "wing-11/tracker4",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 397.0007803331159,
+        "net_radiated_W": 299.8932357735946,
+        "surface_K": 293.5339267433851
+      },
+      {
+        "id": "wing1-1/tracker0",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 398.49105839512606,
+        "net_radiated_W": 299.89323577359517,
+        "surface_K": 310.66618635538975
+      },
+      {
+        "id": "wing1-1/tracker1",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 414.45894507380024,
+        "net_radiated_W": 299.893235773595,
+        "surface_K": 301.43187187511273
+      },
+      {
+        "id": "wing1-1/tracker2",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 409.466141176025,
+        "net_radiated_W": 299.8932357735951,
+        "surface_K": 297.38761474982635
+      },
+      {
+        "id": "wing1-1/tracker3",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 406.1699195135638,
+        "net_radiated_W": 299.8932357735949,
+        "surface_K": 295.7847590561161
+      },
+      {
+        "id": "wing1-1/tracker4",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 396.82859943420004,
+        "net_radiated_W": 299.8932357735952,
+        "surface_K": 293.58113567711325
+      },
+      {
+        "id": "wing11/tracker0",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 371.64392332784774,
+        "net_radiated_W": 299.89323577359465,
+        "surface_K": 304.33764245085314
+      },
+      {
+        "id": "wing11/tracker1",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 370.25871776355996,
+        "net_radiated_W": 299.8932357735953,
+        "surface_K": 289.5408388175442
+      },
+      {
+        "id": "wing11/tracker2",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 363.57243191987095,
+        "net_radiated_W": 299.89323577359505,
+        "surface_K": 285.14604063685215
+      },
+      {
+        "id": "wing11/tracker3",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 359.3087102797384,
+        "net_radiated_W": 299.8932357735948,
+        "surface_K": 283.4077050988967
+      },
+      {
+        "id": "wing11/tracker4",
+        "family": "MPPT",
+        "generated_W": 137.50019707229563,
+        "absorbed_solar_W": 162.39303870129942,
+        "escaping_to_sky_W": 352.0779451778012,
+        "net_radiated_W": 299.8932357735947,
+        "surface_K": 281.6150295546563
+      },
+      {
+        "id": "endpoint-1",
+        "family": "endpoint",
+        "generated_W": 1103.609524957389,
+        "absorbed_solar_W": 42.782757794539876,
+        "escaping_to_sky_W": 1863.1821320239999,
+        "net_radiated_W": 1146.3922827519298,
+        "surface_K": 299.1170941729791
+      },
+      {
+        "id": "endpoint1",
+        "family": "endpoint",
+        "generated_W": 1103.609524957389,
+        "absorbed_solar_W": 42.782757794539876,
+        "escaping_to_sky_W": 1863.9808691991873,
+        "net_radiated_W": 1146.392282751928,
+        "surface_K": 299.0235937164387
+      },
+      {
+        "id": "pod-1/petal0",
+        "family": "petal",
+        "generated_W": 245.99999999999997,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 508.32785243355215,
+        "net_radiated_W": 504.44499600375997,
+        "surface_K": 335.93038459668793
+      },
+      {
+        "id": "pod-1/petal1",
+        "family": "petal",
+        "generated_W": 245.99999999999997,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 506.22750760698955,
+        "net_radiated_W": 504.4449960037601,
+        "surface_K": 335.47980494683316
+      },
+      {
+        "id": "pod-1/petal2",
+        "family": "petal",
+        "generated_W": 245.99999999999997,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 508.1834864388329,
+        "net_radiated_W": 504.4449960037598,
+        "surface_K": 335.98014128537824
+      },
+      {
+        "id": "pod-1/petal3",
+        "family": "petal",
+        "generated_W": 245.99999999999997,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 506.18845523616704,
+        "net_radiated_W": 504.4449960037598,
+        "surface_K": 335.47420260088177
+      },
+      {
+        "id": "pod1/petal0",
+        "family": "petal",
+        "generated_W": 245.99999999999997,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 579.8099530839941,
+        "net_radiated_W": 504.44499600375997,
+        "surface_K": 364.075571109267
+      },
+      {
+        "id": "pod1/petal1",
+        "family": "petal",
+        "generated_W": 245.99999999999997,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 581.0022024801119,
+        "net_radiated_W": 504.44499600376014,
+        "surface_K": 363.3515405964684
+      },
+      {
+        "id": "pod1/petal2",
+        "family": "petal",
+        "generated_W": 245.99999999999997,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 579.8085887427161,
+        "net_radiated_W": 504.44499600375997,
+        "surface_K": 364.07537764524744
+      },
+      {
+        "id": "pod1/petal3",
+        "family": "petal",
+        "generated_W": 245.99999999999997,
+        "absorbed_solar_W": 258.4449960037598,
+        "escaping_to_sky_W": 581.4469189164777,
+        "net_radiated_W": 504.44499600376,
+        "surface_K": 363.339305749491
+      },
+      {
+        "id": "skin-1",
+        "family": "bus",
+        "generated_W": 226.26834609661023,
+        "absorbed_solar_W": 18.457257107538833,
+        "escaping_to_sky_W": 539.8096536617461,
+        "net_radiated_W": 244.72560320414922,
+        "surface_K": 333.4658586490188
+      },
+      {
+        "id": "skin1",
+        "family": "bus",
+        "generated_W": 226.26834609661023,
+        "absorbed_solar_W": 18.457257107538833,
+        "escaping_to_sky_W": 539.4278804666176,
+        "net_radiated_W": 244.72560320414897,
+        "surface_K": 333.3615344708399
+      }
+    ]
+  },
+  "fault": {
+    "aged_and_extra_obstruction_trial_rail_W": 75000,
+    "minimum_thermal_margin_K": -16.2809702335461,
+    "electrical_margin_W": 26389.231764445023,
+    "admitted": false,
+    "failed_two_petals": "Inhibit affected head. No two-petal impulse credit.",
+    "failed_card": "Isolate failed card; other tiles can absorb the four-package load under the 12 W per-site ceiling."
+  },
+  "half_ray_sample_margin_difference_K": {
+    "package_K": -0.052009382499306867,
+    "PV_contact_K": -0.20995091282156864,
+    "MPPT_case_K": -0.005039248790865258,
+    "endpoint_case_K": -0.3798136117936224,
+    "PPU_K": -0.6396900311656282,
+    "head_K": -0.6396900311656282,
+    "deck_K": 1.248802058835679
+  },
+  "basis": [
+    "PLAN, Two walk-in exhibits and SWX standard industrial case supply 625 m\u00b2, 52.10 m span, the 0.65 AU solar field, 320-cell strings, 100 kW rails and the 1 kV link. SWX collector.py supplies silicon efficiency, temperature coefficient, storage retention, conversion efficiencies and hot aluminium resistivity.",
+    "ROUND1 and satellite/cad supply the contact geometries, physical cell gauges, densities, 125 N m joint case, Moser Mg pressure, heat balance, wheel speed limit, specific impulse and 18% flight mass growth. The 96 V alternative is discussed in SWX. The nominal 48 V reference has a separate historical ledger.",
+    "ASSUMPTION \u2014 v2 dimensions, 41\u00b0 cant, allowed trim \u00b14\u00b0, 192 tiles, conductor areas, applied finishes, electronics composition and battery homogenization, 8% electrical contingency, 80 kg of Mg and all quoted stock strengths are design inputs. Material volume is charged once per named STEP part. Film and board faces have physical gauge.",
+    "ASSUMPTION \u2014 hot electrical metal properties, 0.42 V series protection, conductor allocation, diode/contact loss, 650 W standby heater per head, 1.2 kW inclusive hot firing power, 18% wall-to-jet conversion, flow de-rating, ceramic k=2.5 and axial graphite k=650 W/(m K) require tests.",
+    "ASSUMPTION \u2014 coating absorptance/emittance, blocked sky, 2.42\u00b0 grazing solar error, conservative 50\u00b0 pod incidence, isothermal two-phase chambers, die-lid resistance, finite copper contact, aged/fault coefficients and pressure-centre calibration require hardware qualification. Room-temperature board-level performance and useful operations per joule are open.",
+    "Solar and power reference: design/review1127/swx/collector.json. Radiation sampling: design/swarm/satellite/analysis/radiation.py. Prescribed-orbit daily forcing and 20-year window: design/swarm/collector/calcs/r3_orbit.py. Geometry and reference thermal failures: design/swarm/satellite/review/ROUND1.md."
+  ]
+}

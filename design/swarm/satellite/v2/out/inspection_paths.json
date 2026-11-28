@@ -1,0 +1,632 @@
+{
+  "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9",
+  "paths": {
+    "Sunlight to compute": [
+      {
+        "id": "article/wing11/cassette-1-1/row-00/cell-00/glass",
+        "part": "Individual cover slip",
+        "subsystem": "Photovoltaic blanket"
+      },
+      {
+        "id": "article/wing11/cassette-1-1/row-00/cell-00/die",
+        "part": "Diced solar cell",
+        "subsystem": "Photovoltaic blanket"
+      },
+      {
+        "id": "article/wing11/cassette-1-1/via-1-0",
+        "part": "Plated rear-contact feedthrough",
+        "subsystem": "Photovoltaic blanket"
+      },
+      {
+        "id": "article/wing11/cassette-1-1/bar-1",
+        "part": "Rear collector foil",
+        "subsystem": "Photovoltaic blanket"
+      },
+      {
+        "id": "article/wing11/cassette-1-1/plug-1",
+        "part": "Cassette polarized contact",
+        "subsystem": "Photovoltaic blanket"
+      },
+      {
+        "id": "article/wing11/tap0-0--1",
+        "part": "String tap 0 pole -1",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tap0-1--1",
+        "part": "String tap 1 pole -1",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tap0-2--1",
+        "part": "String tap 2 pole -1",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tap0-3--1",
+        "part": "String tap 3 pole -1",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tap0-4--1",
+        "part": "String tap 4 pole -1",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/bus0--1",
+        "part": "MPPT pickup whip -1",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tracker0/lug-1",
+        "part": "Wing DC cable gland",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tracker0/input-tail-1",
+        "part": "Tracker input terminal lead",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tracker0/pcb",
+        "part": "MPPT power circuit",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tracker0/fet0",
+        "part": "SiC power switch",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tracker0/coil0",
+        "part": "Toroidal boost choke",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tracker0/output-tail-1",
+        "part": "Tracker output terminal lead",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/tracker0/out-1",
+        "part": "Tracker output terminal",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/drop0--1",
+        "part": "Tracker output lead -1",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/wing11/hv-1",
+        "part": "Wing HV feeder conductor",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/Wing flex loom 1 1 -1",
+        "part": "Wing flex loom 1 1 -1",
+        "subsystem": "Power conversion and harness"
+      },
+      {
+        "id": "article/backplane1-1",
+        "part": "Protected bus bar",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/breaker1-10",
+        "part": "HV fuse end cap",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/breaker1-1-link",
+        "part": "Calibrated fusible element",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/breaker1-11",
+        "part": "HV fuse end cap",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/Protected feeder 1 -1",
+        "part": "Protected feeder 1 -1",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/pole-1-1",
+        "part": "Shrouded plug contact",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/stage-tail-1-1",
+        "part": "Endpoint power stage terminal",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/fet0",
+        "part": "Endpoint switching module",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/pcb",
+        "part": "Endpoint multilayer power backplane",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/primary-1",
+        "part": "Transformer primary foil winding",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/core-1",
+        "part": "Isolating transformer magnetic core",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/secondary-1",
+        "part": "Transformer secondary bus winding",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/return-1",
+        "part": "Secondary winding output pin",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/fet2",
+        "part": "Endpoint switching module",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/stage-tail-11",
+        "part": "Endpoint power stage terminal",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/endpoint1/pole-11",
+        "part": "Shrouded plug contact",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/hostfeed10-1",
+        "part": "Leaf converter branch 0 -1",
+        "subsystem": "Host power distribution"
+      },
+      {
+        "id": "article/leaf1/bus0-1",
+        "part": "Insulated-leaf power rail",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/feed0-0--1",
+        "part": "Insulated tile feed contact -1",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/edge-1",
+        "part": "Card row header",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/rail0--1",
+        "part": "Card row power finger",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/contact0-0--1",
+        "part": "Card spring contact -1",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/card-1-1/blade-1",
+        "part": "Keyed card power blade",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/card-1-1/board",
+        "part": "Windowed multilayer compute card",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/card-1-1/package0",
+        "part": "Compute package ceramic lid",
+        "subsystem": "Compute and heat rejection"
+      }
+    ],
+    "Package heat to space": [
+      {
+        "id": "article/leaf1/tile-1-01/card-1-1/package0",
+        "part": "Compute package ceramic lid",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/card-1-1/tim0",
+        "part": "Compressed thermal interface pad",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/card-1-1/land0",
+        "part": "Copper package spreader",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/plate",
+        "part": "Dry cold plate and radiator face",
+        "subsystem": "Compute and heat rejection"
+      },
+      {
+        "id": "article/leaf1/tile-1-01/finish-back",
+        "part": "Rear tile emitter finish",
+        "subsystem": "Compute and heat rejection"
+      }
+    ],
+    "Root loads to bus": [
+      {
+        "id": "article/wing11/spar1-0",
+        "part": "Segmented upper longeron",
+        "subsystem": "Primary structure"
+      },
+      {
+        "id": "article/wing11/bat0",
+        "part": "Transverse cassette batten",
+        "subsystem": "Primary structure"
+      },
+      {
+        "id": "article/wing11/ferrule1",
+        "part": "Root beam ferrule",
+        "subsystem": "Primary structure"
+      },
+      {
+        "id": "article/wing11/head",
+        "part": "Wing root torque beam",
+        "subsystem": "Primary structure"
+      },
+      {
+        "id": "article/wing11/hinge/flange",
+        "part": "Cant output torque flange",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/shaft",
+        "part": "Hollow rotating cant axle",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/outer-bush",
+        "part": "Cant journal radial bearing",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/housing",
+        "part": "Machined cant bearing housing",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/rib1",
+        "part": "Stationary journal diagonal rib",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/tongue",
+        "part": "Lightened moving tongue",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/pin",
+        "part": "Shouldered hinge pin",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/upper-liner",
+        "part": "Replaceable clevis bush",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/upper",
+        "part": "Radiused fork cheek",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/wing11/hinge/shoe",
+        "part": "Drilled clevis mounting spine",
+        "subsystem": "Deployment mechanisms"
+      },
+      {
+        "id": "article/yoke111",
+        "part": "Triangulated wing yoke 1",
+        "subsystem": "Primary structure"
+      },
+      {
+        "id": "article/bus/deck2",
+        "part": "Machined bus service deck",
+        "subsystem": "Primary structure"
+      }
+    ],
+    "Vane load to wing": [
+      {
+        "id": "article/vane110/foil",
+        "part": "Tensioned steering foil",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/bat0",
+        "part": "Vane diagonal batten",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/hub",
+        "part": "Vane batten capture disk",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/shaft",
+        "part": "Vane elevation output shaft",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/ear1",
+        "part": "Vane trunnion cheek",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/fork",
+        "part": "Vane fork bridge",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/az",
+        "part": "Vane rotary table",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/bearing",
+        "part": "Vane azimuth bearing",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/base",
+        "part": "Vane azimuth mounting cup",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/vane110/standoff",
+        "part": "Vane clearance standoff",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/arm110/tube1",
+        "part": "Cross-drilled telescoping tube 5558.3 / 2",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/arm110/lock",
+        "part": "Captive deployment locking pin",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/arm110/tube0",
+        "part": "Cross-drilled telescoping tube 5558.3 / 1",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/tip110",
+        "part": "Vane outrigger spar cleat",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/tip-pin110",
+        "part": "Tip cleat positive shear pin",
+        "subsystem": "Attitude and navigation"
+      },
+      {
+        "id": "article/wing11/spar1-4",
+        "part": "Tip longeron with drilled cleat seat",
+        "subsystem": "Primary structure"
+      }
+    ],
+    "Propellant to discharge": [
+      {
+        "id": "article/pod1/billet",
+        "part": "Forty-kilogram Mg billet",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/scraper",
+        "part": "Metering face blade",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/face",
+        "part": "Cartridge feed-end orifice",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/break",
+        "part": "Evaporator ceramic feed break",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/gate",
+        "part": "Heated chip vaporizer throat",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/duct",
+        "part": "Rigid heated vapour line",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/neck",
+        "part": "Plenum inlet diaphragm",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/plenum",
+        "part": "Heated distributor plenum wall",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/ports",
+        "part": "Sixteen-port discharge showerhead",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/liner",
+        "part": "Ceramic discharge annulus",
+        "subsystem": "Magnesium propulsion"
+      }
+    ],
+    "Processor heat to petal": [
+      {
+        "id": "article/pod1/processor",
+        "part": "Pod power processor board",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/sink",
+        "part": "Processor cold plate",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/ppu-strap0",
+        "part": "Processor graphite fan-out strap",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/saddle0-10",
+        "part": "Bored heat pipe saddle",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/saddle-bond0-10",
+        "part": "Heat pipe saddle bondline",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/pipe0-1",
+        "part": "Titanium heat pipe shell",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/saddle-bond0-12",
+        "part": "Heat pipe saddle bondline",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/saddle0-12",
+        "part": "Bored heat pipe saddle",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/petal0",
+        "part": "Pod white radiator petal",
+        "subsystem": "Magnesium propulsion"
+      },
+      {
+        "id": "article/pod1/spreader0",
+        "part": "Pod radiator graphite spreader",
+        "subsystem": "Magnesium propulsion"
+      }
+    ]
+  },
+  "interpretation": "Routes identify physical items. Energy conversion, magnetic induction, through-board traces and propellant flow are functional links. The solid-mate ledger records mechanical and conductive proximities separately.",
+  "guide_columns": [
+    "construction",
+    "input",
+    "output",
+    "retention",
+    "failure",
+    "physical test"
+  ],
+  "subsystems": {
+    "Photovoltaic blanket": [
+      "Diced cell, bonded cover slip, printed copper and polyimide laminate",
+      "Sunlight",
+      "String DC",
+      "Carrier and edge batten",
+      "Open string or darkened glass",
+      "Measure a hot illuminated string, then repeat after irradiation."
+    ],
+    "Primary structure": [
+      "Mandrel-wound tubes, cut metal fittings and bonded truss nodes",
+      "Wing tension and handling load",
+      "Hub reaction",
+      "Pinned end fittings",
+      "Bond slip or local buckling",
+      "Proof-load a complete 5 m bay and measure its first flexible mode."
+    ],
+    "Deployment mechanisms": [
+      "Honed bush, ground shaft and machined gear and clevis",
+      "Drive torque and wing moment",
+      "Indexed wing rotation",
+      "Clevis shoe and yoke",
+      "Seizure or excessive backlash",
+      "Cycle the loaded journal and release brake in vacuum."
+    ],
+    "Compute and heat rejection": [
+      "Patterned PCB, ground package lands and roll-formed cold plate",
+      "Conditioned DC and data",
+      "Compute results and radiated heat",
+      "Four captured tile fasteners",
+      "Contact delamination or a hot card",
+      "Measure package-to-skin resistance and demonstrate card withdrawal."
+    ],
+    "Attitude and navigation": [
+      "Ground shaft, balanced rim, composite batten or optical barrel",
+      "Motor current, sunlight or starlight",
+      "Pointing torque or measured attitude",
+      "Bolted mount, bearing or locked tip tube",
+      "Rotor imbalance, missed lock or lost star fix",
+      "Sweep the vane and spin the skew wheel on its installed mount."
+    ],
+    "Flight avionics": [
+      "Bonded diode package or restrained electrode stack",
+      "Sunlight or electrical charge",
+      "Attitude signal or safe-mode energy",
+      "Deck seat and retention belt",
+      "Sensor offset or capacity fade",
+      "Exercise safe mode with a failed pack."
+    ],
+    "Optical communications": [
+      "Ground optical glass, baffled composite barrel and machined shutter",
+      "Encoded data and pointing reference",
+      "Optical crosslink",
+      "Flange and deck standard",
+      "Obscured pupil or steering error",
+      "Measure the link budget through the installed aperture."
+    ],
+    "Host power distribution": [
+      "Machined chamber, PCB assemblies and insulated terminations",
+      "Protected 1 kV DC",
+      "Isolated 96 V and local heat",
+      "Converter cold wall and tile harness",
+      "Open fuse, winding fault or overheated contact",
+      "Measure hot loaded branch voltage and interruption."
+    ],
+    "Power conversion and harness": [
+      "Wound magnetics, formed cable and insulated converter housing",
+      "Cassette DC",
+      "Regulated generator bus power",
+      "Cold-wall fasteners and cushioned clamps",
+      "Open lead or converter fault",
+      "Exercise loaded cable loops through cant travel."
+    ],
+    "Magnesium propulsion": [
+      "Machined cartridge, brazed gas plenum and welded heat pipes",
+      "Solid Mg and electrical power",
+      "Directed ion flow and rejected heat",
+      "Gimballed cartridge band and fork",
+      "Oxide, dryout or hot-wall leakage",
+      "Measure Mg mass flow, power, deposition and petal temperatures together."
+    ],
+    "Bus thermal control": [
+      "Bonded graphite, restrained MLI or sealed heat pipes",
+      "Equipment heat and external radiation",
+      "Thermal radiation",
+      "Deck collector and side skins",
+      "Loose thermal interface or punctured pipe",
+      "Measure deck-to-skin conductance during thermal vacuum cycling."
+    ]
+  },
+  "origin": "ASSUMPTION: Earth-built first article. The PLAN lunar wing substitution requires local laminate qualification and imported electronics."
+}

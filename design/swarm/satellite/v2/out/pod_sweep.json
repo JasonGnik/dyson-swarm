@@ -1,0 +1,49 @@
+{
+  "tilt_deg": [
+    -49,
+    49
+  ],
+  "step_deg": 2,
+  "minimum_clearance_lower_bound_mm": 6.129764454369855,
+  "limiting_pair": [
+    "journal-1",
+    "fork1-1-2",
+    -5.0,
+    6.499999999999775,
+    0.3702355456299202
+  ],
+  "exact_pair_distances": 948,
+  "applies_to_both_pods": true,
+  "convention": "Rigidly co-rotating cartridge and radiator; fork and payload rotate together in azimuth. Journal-to-seat running fits covered separately.",
+  "optical_cones": [
+    {
+      "id": "laser1",
+      "radius_mm": 52,
+      "length_m": 33,
+      "half_angle_deg": 0.35,
+      "interceptions": []
+    },
+    {
+      "id": "laser-1",
+      "radius_mm": 52,
+      "length_m": 33,
+      "half_angle_deg": 0.35,
+      "interceptions": []
+    },
+    {
+      "id": "tracker1",
+      "radius_mm": 27.6,
+      "length_m": 33,
+      "half_angle_deg": 0.35,
+      "interceptions": []
+    },
+    {
+      "id": "tracker-1",
+      "radius_mm": 27.6,
+      "length_m": 33,
+      "half_angle_deg": 0.35,
+      "interceptions": []
+    }
+  ],
+  "step_sha256": "5c98fdac1d341a28202f30febcdff32050f7ad36b6bd486c91847965188dcce9"
+}

@@ -1,0 +1,164 @@
+{
+  "errors": [],
+  "devices": {
+    "desktop": {
+      "ready_ms": 4839.299999999814,
+      "transfer_bytes": 1611005,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "depth_bits": 24,
+      "samples": 4,
+      "device_pixel_ratio": 1,
+      "backbuffer": [
+        1502,
+        822
+      ],
+      "picked": {
+        "id": "article/bus/mli2-0",
+        "material": "Quilted aluminized Kapton",
+        "mass": "5.446 g"
+      },
+      "tour": {
+        "0": {
+          "frames": 44,
+          "elapsed_ms": 10132.900000000001,
+          "p50_ms": 249.89999999999782,
+          "p95_ms": 416.7000000000007,
+          "draw_calls": 82,
+          "triangles": 207260,
+          "geometry_bytes": 6965912
+        },
+        "2": {
+          "frames": 99,
+          "elapsed_ms": 10032.867999999995,
+          "p50_ms": 100,
+          "p95_ms": 166.70000000000437,
+          "draw_calls": 19,
+          "triangles": 17054,
+          "geometry_bytes": 629604
+        },
+        "3": {
+          "frames": 132,
+          "elapsed_ms": 10049.537999999997,
+          "p50_ms": 83.19999999999709,
+          "p95_ms": 133.40000000000146,
+          "draw_calls": 23,
+          "triangles": 10068,
+          "geometry_bytes": 202296
+        }
+      },
+      "screenshot_sha256": "cd408bff582ea025e5c43470de8c7fde00dc0f7137a50ef994c5295ff56277ed"
+    },
+    "mobile": {
+      "ready_ms": 2682.399999999907,
+      "transfer_bytes": 1611005,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "viewport": [
+        360,
+        640
+      ],
+      "depth_bits": 24,
+      "samples": 4,
+      "device_pixel_ratio": 2,
+      "backbuffer": [
+        540,
+        279
+      ],
+      "picked": {
+        "id": "article/bus/mli2-0",
+        "material": "Quilted aluminized Kapton",
+        "mass": "5.446 g"
+      },
+      "tour": {
+        "0": {
+          "frames": 75,
+          "elapsed_ms": 10099.6,
+          "p50_ms": 133.3000000000011,
+          "p95_ms": 283.40000000000146,
+          "draw_calls": 82,
+          "triangles": 207260,
+          "geometry_bytes": 6965912
+        },
+        "2": {
+          "frames": 392,
+          "elapsed_ms": 10016.305999999997,
+          "p50_ms": 16.700000000004366,
+          "p95_ms": 50,
+          "draw_calls": 19,
+          "triangles": 17054,
+          "geometry_bytes": 629604
+        },
+        "3": {
+          "frames": 589,
+          "elapsed_ms": 10016.273999999998,
+          "p50_ms": 16.700000000000728,
+          "p95_ms": 16.700000000000728,
+          "draw_calls": 23,
+          "triangles": 10068,
+          "geometry_bytes": 202296
+        }
+      },
+      "screenshot_sha256": "e2d43c65987518c2a536332946fcc0f6be3c13bfd1c1e3e9f1cbfcbb9fbdede6"
+    }
+  },
+  "checks": {
+    "desktop installed scene": true,
+    "desktop page width": true,
+    "desktop hover and click metadata": true,
+    "desktop picked glTF mass": true,
+    "desktop subsystem isolation": true,
+    "desktop pose IDs scene 0": true,
+    "desktop visible separation scene 0": true,
+    "desktop exact picture reassembly scene 0": true,
+    "desktop pose IDs scene 3": true,
+    "desktop visible separation scene 3": true,
+    "desktop exact picture reassembly scene 3": true,
+    "desktop pose IDs scene 2": true,
+    "desktop visible separation scene 2": true,
+    "desktop exact picture reassembly scene 2": true,
+    "desktop pose IDs scene 1": true,
+    "desktop cassette assembly only": true,
+    "mobile installed scene": true,
+    "mobile page width": true,
+    "mobile hover and click metadata": true,
+    "mobile picked glTF mass": true,
+    "mobile subsystem isolation": true,
+    "mobile pose IDs scene 0": true,
+    "mobile visible separation scene 0": true,
+    "mobile exact picture reassembly scene 0": true,
+    "mobile pose IDs scene 3": true,
+    "mobile visible separation scene 3": true,
+    "mobile exact picture reassembly scene 3": true,
+    "mobile pose IDs scene 2": true,
+    "mobile visible separation scene 2": true,
+    "mobile exact picture reassembly scene 2": true,
+    "mobile pose IDs scene 1": true,
+    "mobile cassette assembly only": true,
+    "clean console and resource loads": true
+  },
+  "viewer_sha256": {
+    "collector_v2_light.glb": "00e6c45ea34e53fd0125af4c2efa0f254be219e951fb1b0ad5516fde84116075",
+    "collector_v2_light.glb.gz": "8873cfa02d36b4c218e427927fdb82b384768462166e5f3409accc3cfa388adf",
+    "index.html": "f1b48a29079572d54d8b5ed9a410b0abc71fe39a1d126f1c9bdc26731ef01438",
+    "main.js": "c4219d7e0cc5b6f9ea1a259ad5331f40958fc643e09c3c7ab084740da95bb895",
+    "museum.css": "83a6fa4e27abdc47af19e7814f077d183dfe985fc1f3e0d30ac8f51e99a111c0",
+    "vendor/meshoptimizer/LICENSE.md": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+    "vendor/meshoptimizer/meshopt_decoder.module.js": "d7ecda608bd766b28abd3009dc740eeae3f4f72414b2eab460bb3c890815d5dd",
+    "vendor/three/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "vendor/three/examples/jsm/controls/OrbitControls.js": "e7fca2fe9e7670a828af9b28084669a5909445b7f36f1f26cee9bf8f2961c32c",
+    "vendor/three/examples/jsm/environments/RoomEnvironment.js": "55f466192cc84298755a424c5e040345006b2ee1455589b3b54126c2ea4123f4",
+    "vendor/three/examples/jsm/loaders/GLTFLoader.js": "532ac726e120039acbcd6cf54328c57acbf7b438176afaa6951257126d11bff1",
+    "vendor/three/examples/jsm/utils/BufferGeometryUtils.js": "7bda2a8ba836b2bcf67cb938d4b9e1bb5d1b1bc616817103ed858c0b58296ce7",
+    "vendor/three/examples/jsm/utils/SkeletonUtils.js": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+    "vendor/three/runtime/three.core.js": "3400877b36cf38d01fbd777f3875f1b230e614f53cc2e0402d2028b5ef60b5f2",
+    "vendor/three/runtime/three.module.js": "6f0bd1d4a62d9d5b14d2423d6ebfa1ab7140ffa637d304e5fc64695932045a4e",
+    "exploded_transforms.json": "c399c8e6670ed257b7dc7bbd38bcbd02978d251b184704ec863a5448c195abd0",
+    "inspection_paths.json": "1b1581ea53507d971b82135db57d40f281b3c985d23b5e9c0b97db087200e8c7"
+  },
+  "model_sha256": "00e6c45ea34e53fd0125af4c2efa0f254be219e951fb1b0ad5516fde84116075",
+  "browser": "156.0.8078.47",
+  "passed": true
+}

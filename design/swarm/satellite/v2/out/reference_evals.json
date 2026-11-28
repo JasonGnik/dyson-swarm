@@ -1,0 +1,134 @@
+{
+  "engine": {
+    "counts": {
+      "PASS": 90,
+      "FAIL": 13,
+      "WARN": 8,
+      "KNOWN_LIMIT": 18
+    },
+    "failures": [
+      {
+        "check": "Case S panel / native STEP counts, stock mass and all neutral facet normals",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+        "source": "engine/cap_v5/panel/cad/panel.step"
+      },
+      {
+        "check": "Case S panel / periodic material recovery and evaporative losses",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+        "source": "engine/cap_v5/panel/materials/register.json"
+      },
+      {
+        "check": "Case S panel / per-component construction, mass and material inventory",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+        "source": "engine/cap_v5/panel/materials/register.json"
+      },
+      {
+        "check": "Case S panel / film-life and recovery evidence",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+        "source": "engine/cap_v5/panel/materials/register.json"
+      },
+      {
+        "check": "Case S panel / regenerate complete component register",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'",
+        "source": "engine/cap_v5/panel/materials/register.json"
+      },
+      {
+        "check": "Case S panel / coarse and refined ring ballast budgets",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+        "source": "engine/cap_v5/panel/analysis/results.json"
+      },
+      {
+        "check": "Case S panel / radiation pressure, supported slopes and frame stress",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+        "source": "engine/cap_v5/panel/analysis/results.json"
+      },
+      {
+        "check": "Case S panel / independent paired-facet vane force/torque derivative",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+        "source": "engine/cap_v5/panel/analysis/results.json"
+      },
+      {
+        "check": "Case S panel / electrical power, wire routing and radiator heat balance",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+        "source": "engine/cap_v5/panel/analysis/results.json"
+      },
+      {
+        "check": "Case S panel / deployment fixtures and physical ballast inventory",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+        "source": "engine/cap_v5/panel/analysis/results.json"
+      },
+      {
+        "check": "Case S panel / free flight, deployment and stellar-thrust admission",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/analysis/results.json'",
+        "source": "engine/cap_v5/panel/analysis/results.json"
+      },
+      {
+        "check": "Case S panel / regenerate complete integrated calculation",
+        "status": "FAIL",
+        "message": "ValueError: regeneration failed: e/dyson-swarm/design/calcs/cap_panel.py\", line 23, in load\n    return json.loads(p.read_text())\n                      ~~~~~~~~~~~^^\n  File \"/usr/lib/python3.13/pathlib/_local.py\", line 548, in read_text\n    return PathBase.read_text(self, encoding, errors, newline)\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/pathlib/_abc.py\", line 632, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/pathlib/_local.py\", line 539, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/materials/register.json'\n",
+        "source": "engine/cap_v5/panel/analysis/results.json"
+      },
+      {
+        "check": "Case S panel / drawing and render integrity",
+        "status": "FAIL",
+        "message": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dyson-swarm/design/engine/cap_v5/panel/cad/plates/manifest.json'",
+        "source": "engine/cap_v5/panel/cad/plates/manifest.json"
+      }
+    ]
+  },
+  "swarm": {
+    "counts": {
+      "PASS": 177,
+      "FAIL": 0,
+      "WARN": 102,
+      "KNOWN_LIMIT": 19
+    },
+    "execution_errors": [],
+    "differences_from_frozen": [
+      {
+        "subsystem": "logistics",
+        "check": "replay source_access.json",
+        "status": "WARN",
+        "detail": "Compared regenerated JSON with publication. Tolerance 1e-10 relative and absolute.",
+        "metrics": {
+          "different_paths": 5,
+          "provenance_paths": 0,
+          "other_paths": [
+            "/urls/11/error",
+            "/urls/11/http_status",
+            "/urls/11/resolved",
+            "/urls/11/signature",
+            "/urls/11/type"
+          ],
+          "examples": [
+            "/urls/11/error",
+            "/urls/11/http_status",
+            "/urls/11/resolved",
+            "/urls/11/signature",
+            "/urls/11/type"
+          ],
+          "byte_identical": false
+        },
+        "sources": [
+          "logistics/out/source_access.json",
+          "logistics/calcs/model.py",
+          "logistics/calcs/check_sources.py"
+        ],
+        "suggested_fix": null
+      }
+    ]
+  },
+  "floors": "Third ROUND1 gate: engine 87/0/8/18; swarm 178/0/101/19 (PASS/FAIL/WARN/KNOWN_LIMIT).",
+  "disposition": "Shared release gate open. Current engine suite includes checks for missing cap-v5 panel register, integrated analysis and plates. A live logistics source URL replay differs in the swarm suite."
+}

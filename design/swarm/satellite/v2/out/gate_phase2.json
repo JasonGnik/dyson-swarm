@@ -1,0 +1,299 @@
+{
+  "phase": 2,
+  "release": "HOLD",
+  "checks": [
+    {
+      "check": "Run A engineering",
+      "status": "PASS",
+      "evidence": "29 collector checks passed, 0 failed. See gate_A.json."
+    },
+    {
+      "check": "Revision and viewer model",
+      "status": "PASS",
+      "evidence": "Run A, budget, full GLB, installed viewer copy and native STEP fingerprint."
+    },
+    {
+      "check": "Static compressed model",
+      "status": "PASS",
+      "evidence": "The served gzip payload expands byte-for-byte to the light GLB."
+    },
+    {
+      "check": "overview.png",
+      "status": "PASS",
+      "evidence": "[1920, 1080], 0.45 MiB. Image-area luminance and inspected-file digest checked."
+    },
+    {
+      "check": "exploded_hinge.png",
+      "status": "PASS",
+      "evidence": "[1920, 1080], 0.58 MiB. Image-area luminance and inspected-file digest checked."
+    },
+    {
+      "check": "compute_cutaway.png",
+      "status": "PASS",
+      "evidence": "[1920, 1080], 0.88 MiB. Image-area luminance and inspected-file digest checked."
+    },
+    {
+      "check": "heat_path.png",
+      "status": "PASS",
+      "evidence": "[1920, 1080], 0.44 MiB. Image-area luminance and inspected-file digest checked."
+    },
+    {
+      "check": "detail_pv.png",
+      "status": "PASS",
+      "evidence": "[1920, 1080], 0.59 MiB. Image-area luminance and inspected-file digest checked."
+    },
+    {
+      "check": "v4 comparison sheet",
+      "status": "PASS",
+      "evidence": "Four equal-size view pairs include the station, hub, exploded panel and service plate."
+    },
+    {
+      "check": "Live browser and controls",
+      "status": "PASS",
+      "evidence": "33/33 browser assertions. Chromium 156.0.8078.47. Picking, mass, filters and pixel-exact reassembly."
+    },
+    {
+      "check": "Individual file size",
+      "status": "PASS",
+      "evidence": "Largest deliverable is collector_v2.step at 13.65 MiB."
+    },
+    {
+      "check": "Hero download",
+      "status": "PASS",
+      "evidence": "Light 4.00 MiB / 8 mobile. Full 6.59 MiB / 16 desktop."
+    },
+    {
+      "check": "desktop snapshot",
+      "status": "PASS",
+      "evidence": "[1920, 1080]. Actual browser capture."
+    },
+    {
+      "check": "desktop first transfer",
+      "status": "PASS",
+      "evidence": "1.54 MiB / 3 MiB over the local static server, including modules and model."
+    },
+    {
+      "check": "desktop interactive time",
+      "status": "FAIL",
+      "evidence": "4.84 s / 3.00 s from navigation, empty cache, 10 Mbit/s, 100 ms RTT."
+    },
+    {
+      "check": "desktop rendering budget",
+      "status": "PASS",
+      "evidence": "82 draw calls, 207,260 triangles, approximately 95.2 MiB of resident resources at the busiest sampled view."
+    },
+    {
+      "check": "desktop software frame timing",
+      "status": "FAIL",
+      "evidence": "Overview / hinge / tile p95 of 416.7 / 133.4 / 166.7 ms. Target 16.7 ms."
+    },
+    {
+      "check": "mobile snapshot",
+      "status": "PASS",
+      "evidence": "[720, 1954]. Actual browser capture."
+    },
+    {
+      "check": "mobile first transfer",
+      "status": "PASS",
+      "evidence": "1.54 MiB / 3 MiB over the local static server, including modules and model."
+    },
+    {
+      "check": "mobile interactive time",
+      "status": "PASS",
+      "evidence": "2.68 s / 3.00 s from navigation, empty cache, 10 Mbit/s, 100 ms RTT."
+    },
+    {
+      "check": "mobile rendering budget",
+      "status": "PASS",
+      "evidence": "82 draw calls, 207,260 triangles, approximately 45.5 MiB of resident resources at the busiest sampled view."
+    },
+    {
+      "check": "mobile software frame timing",
+      "status": "FAIL",
+      "evidence": "Overview / hinge / tile p95 of 283.4 / 16.7 / 50.0 ms. Target 33.3 ms."
+    },
+    {
+      "check": "Physical integrated GPU and phone",
+      "status": "OPEN",
+      "evidence": "The two viewport captures use Chromium with SwiftShader. Named laptop and phone runs are outstanding."
+    },
+    {
+      "check": "Anti-Lego visual rubric",
+      "status": "FAIL",
+      "evidence": "8/10. Release requires 9/10 and full marks on function and geometry integrity."
+    },
+    {
+      "check": "Jason\u2019s appearance verdict",
+      "status": "OPEN",
+      "evidence": "Jason has the four-view comparison and review prompts below."
+    },
+    {
+      "check": "Run A shared reference suites",
+      "status": "FAIL",
+      "evidence": "Carried forward. Engine 13 failures. Swarm 0 failures. See reference_evals.json."
+    },
+    {
+      "check": "Sparse-swarm entry and wired-path tour",
+      "status": "OPEN",
+      "evidence": "This inspector starts at one spacecraft. Six run A BOM routes are available in inspection_paths.json. The Phase 2 sparse-swarm entry and guided wire walk remain open."
+    }
+  ],
+  "rubric": [
+    [
+      "Function and load path",
+      2,
+      "The tile shows the lifted card, its power fingers and its four supports. The adjacent section follows one ceramic lid through the pad and copper to the emitting back. The joint exposes separate deployment and cant axes."
+    ],
+    [
+      "Form across scales",
+      1,
+      "The fine crown teeth and drilled fork cheeks hold up beside the v4 hub. Across the whole spacecraft the four blankets read as nearly uninterrupted rectangles. Several tip supports disappear before the vanes do."
+    ],
+    [
+      "Geometry integrity",
+      2,
+      "Run A reopened 347 solid masters and reconciled 543,303 occurrences. The native contact, sweep, aperture and mass checks pass. The close-ups retain physical gauges and declare their section cuts and service gaps. Tool access and full tolerance stacks still need hardware work."
+    ],
+    [
+      "Materials and light",
+      1,
+      "The sleeve, brushed axle, copper and white paint separate under the raking light. The dark cell glass, woven struts and restrained insulation are harder to distinguish at spacecraft scale. The glass coupon helps with the cell layers."
+    ],
+    [
+      "Inspection value",
+      2,
+      "A visitor can pick an installed occurrence, read its mass, inspect the joint or a tile and return exactly to the installed picture. The card service pose overlaps some fingers in projection. The lookup also gives keyboard access to the tiny parts."
+    ]
+  ],
+  "score": 8,
+  "budget": {
+    "wet_kg": 2591.9049149456996,
+    "dry_kg": 2511.9049149457064,
+    "rail_kW": 100.0,
+    "dispatched_bus_kW": 110.59617451430532,
+    "spare_kW": 20.413436048269126,
+    "thermal_margin_K": 11.967968146510373,
+    "installed_Mg_kg": 79.99999999999308,
+    "usable_Mg_kg": 71.99999999999378,
+    "available_m_s": 272.9187007802616,
+    "clear_lane_required_m_s": 226.42522635944573,
+    "reserve_m_s": 46.49347442081586,
+    "aged_slot_required_m_s": 380.39
+  },
+  "run_A": {
+    "sha256": "4c40a2b69618f7287251e1b8698990258af2e40ecbdcf7a54ea9cae328ee207b",
+    "passed": 29,
+    "failed": 0
+  },
+  "viewer_smoke_sha256": "599e502e8008091623d5ddfc0d976d4d27c15c5599023dacf836b48d9b4b2c0b",
+  "images": {
+    "overview": {
+      "ok": true,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 470273,
+      "sha256": "1039f9aab3ccc553bf87074397676210aabc9113f7a6bd89a4b54dd44fbabe95",
+      "lit_fraction": 0.10603327619400296,
+      "luma_std": 27.847977403404702
+    },
+    "exploded_hinge": {
+      "ok": true,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 604783,
+      "sha256": "f784e874b6434f7284567c27d76e671a892dad6bdb960190563e8519a6e73503",
+      "lit_fraction": 0.2682731379446963,
+      "luma_std": 46.0655687447895
+    },
+    "compute_cutaway": {
+      "ok": true,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 918779,
+      "sha256": "5c0e8cf043ff29197d301e1570d1bfa21d3e785044892035f549014146706dd3",
+      "lit_fraction": 0.48394225543072505,
+      "luma_std": 76.36585619722564
+    },
+    "heat_path": {
+      "ok": true,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 459619,
+      "sha256": "38f28605eee74eae8dc1a12d1402895476ea9a9a5ada769cbe72a660e9d1c60d",
+      "lit_fraction": 0.2953366740927887,
+      "luma_std": 68.53863346174369
+    },
+    "detail_pv": {
+      "ok": true,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 613969,
+      "sha256": "933a39e0950f003a48d859c090466926309116a3550cef4a3a1c2f1d5b8e9461",
+      "lit_fraction": 0.47284985894349973,
+      "luma_std": 36.030312920361276
+    },
+    "viewer": {
+      "ok": true,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 578546,
+      "sha256": "cd408bff582ea025e5c43470de8c7fde00dc0f7137a50ef994c5295ff56277ed",
+      "lit_fraction": 0.08692756558641976,
+      "luma_std": 29.589790848656992
+    },
+    "viewer_mobile": {
+      "ok": true,
+      "size": [
+        720,
+        1954
+      ],
+      "bytes": 356796,
+      "sha256": "e2d43c65987518c2a536332946fcc0f6be3c13bfd1c1e3e9f1cbfcbb9fbdede6",
+      "lit_fraction": 0.0782625383828045,
+      "luma_std": 35.417727348515065
+    }
+  },
+  "performance": {
+    "desktop": {
+      "first_MiB": 1.5363740921020508,
+      "ready_s": 4.839299999999814,
+      "peak_calls": 82,
+      "peak_triangles": 207260,
+      "estimated_MiB": 95.16072845458984,
+      "p95_ms": [
+        416.7,
+        133.4,
+        166.7
+      ]
+    },
+    "mobile": {
+      "first_MiB": 1.5363740921020508,
+      "ready_s": 2.682399999999907,
+      "peak_calls": 82,
+      "peak_triangles": 207260,
+      "estimated_MiB": 45.539878845214844,
+      "p95_ms": [
+        283.4,
+        16.7,
+        50
+      ]
+    }
+  },
+  "jason_review": [
+    "Start with the portrait. Point to the wings that collect light and the leaves that give heat back to space.",
+    "Open the bearing plate. Identify the pin that lets the wing deploy and the axle that turns it toward the Sun. Check whether the exposed fasteners read clearly with the flange withdrawn.",
+    "On the compute plate, find the raised card, its contact fingers and the white surface that stays behind. Compare the joint detail and the wing silhouette with the v4 sheet."
+  ]
+}
