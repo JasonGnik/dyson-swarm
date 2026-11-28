@@ -1,6 +1,14 @@
 # Moving the Solar System
 
-Open **Solar System** to watch the engine move the Sun. The planets follow because they feel its gravity. Leave the clock at **1 year / s** to see the planets orbit, then choose **5 Myr / s** to see the system cross interstellar space. The arrow shows which way the engine pushes. Halfway to Alpha Centauri it turns around to brake, while the Sun and planets keep traveling toward the destination. Switch off **Follow the moving system** to watch them move away from the launch point. [Open the local exhibit](http://127.0.0.1:8175/web/sim/)
+Jason, the simulator opens with the laser solar outflow running. Zoom in with **Inspect solar pole** to see the swarm illuminate the gas. As the gas leaves, the Sun recoils. Each planet gets a small push of its own. At the midpoint the engine switches poles, and the Solar System slows to a stop after **4.37 light-years in 1.190 million years**. The trip follows the solar axis. Alpha Centauri’s separate marker shows the bearing and range to the fixed star benchmark. [Open the local simulator](http://127.0.0.1:8175/web/sim/)
+
+Select **v1 Mirror cap (47 Myr)** to compare the same travel distance. The fresh cap takes 46.64 Myr. At corresponding points in the two journeys v2 covers distance about **39 times faster**. From launch, distances at equal elapsed times follow the acceleration histories. The 39× figure compares trip-average speeds.
+
+At **1 year / s**, the Sun and all eight planetary systems interact gravitationally. **Planet control forces** shows the magnitude of each applied force in newtons. Green arrows give their directions. **Comet shepherds** shows the planned fleet and survey inventory. The display uses the published population budget. Actual coverage, planet force transfer, radiation dose and climate response remain open. [Run D engineering gate](../../engine/caplan/exports/gate_D.json)
+
+Use the mission slider or a rate of **1 kyr / s** or faster to see the long journey. In v2 hybrid mode, the reference planets follow Kepler ellipses and ideal trim carries the driven planets along their mass-scaled target orbits. The displayed phases are illustrative. Return to a slower rate to resume mutual gravity.
+
+## The mirror and collector exhibits
 
 Open **Dyson swarm** and drag to look above and below the Sun. The cyan crosses collect sunlight for their own computers. They orbit on both sides of the solar equator. The gold squares are mirrors held over the north pole by sunlight. Their collective gravitational pull, together with the change in solar radiation recoil, produces the engine thrust. The engine draws zero electrical power from the collectors. Click either kind of spacecraft to inspect its forces and hardware.
 
@@ -14,7 +22,17 @@ From the repository root, start a loopback server and open the exhibit link abov
 python3 -m http.server 8175 --bind 127.0.0.1
 ```
 
-## Read the flight instruments
+## Run D physics and instruments
+
+The generator imports `profiles.active`, the regulated Earth irradiance budget and the four open gate items. Each entry records its source file and JSON key. The worker integrates the signed, piecewise-linear acceleration to obtain velocity and displacement along the first-leg axis. The 20-year ramps cover launch, pole handover and cutoff. The velocity at cutoff is zero to floating-point precision. [Generator](generate.py) · [Source profile](../../engine/caplan/exports/sim_params.json)
+
+The direct solver advances a driven system and an unforced twin side by side in translating axes. Both use the 36 mutual gravity pairs and the leading solar relativistic correction with reflex. The reference Sun loses mass naturally. In the driven model the Sun and giants also retain a fraction x = exp(−∫|a|dt / u), where u is the projected exhaust speed. Rocky system masses stay fixed. The target positions scale by the cube root of x, with a separate correction to the Sun’s reflex motion. The worker differentiates the targets, adds position and velocity feedback, clips the trim vector to each body’s rating and adds signed common acceleration. Gravity and the solar trim command both act on the Sun. The UI’s Sun common acceleration reports the dispatch term. [Run D worker kernel](../../../web/sim/outflow.mjs) · [SI control evaluator](../../engine/caplan/analysis/active_profile.py)
+
+**Solar material recoil** equals the escaping kg/s times terminal speed times the axial projection. Rocky optical tugs return momentum to the Sun. Subtracting that counterimpulse gives the Sun’s common net force. Giant planets supply common force with atmospheric exhaust. The live force magnitudes also include the orbital trim. Earth’s annual irradiance envelope compares the driven orbit with its same-age twin, using inverse-square annual-mean flux, the exported stellar-response and leakage bounds, shade and supplement limits, and tracking error. The cloud readout uses the Run D inventory throughout the trip. [Engineering and climate budgets](../../engine/caplan/exports/caplan_design.json)
+
+**Inspect solar pole** enlarges the photosphere and compresses the 0.20 AU swarm shell. Beam paths use visible cyan for infrared. Particle density varies with solar flow and the time of flight uses the terminal speed. The drawing compresses the plume length and enlarges its parcels. The full map shows the opposite push vector, the actual Alpha Centauri bearing and the green planetary force vectors. The flight panel reports the distance left along the solar axis. [Hardware viewer](http://127.0.0.1:8175/web/caplan/)
+
+## Mirror-cap flight instruments
 
 | Instrument | What it measures |
 |---|---|
@@ -24,7 +42,7 @@ python3 -m http.server 8175 --bind 127.0.0.1
 | Alpha Centauri | A bearing indicator at the edge of the map and the three-dimensional distance remaining to a fixed benchmark. The travel cap aims along the project’s Alpha Centauri direction. The full cap pushes along solar north, so its distance to the star increases. |
 | Scales | Orbital radii are logarithmically compressed. The interstellar translation uses its own scale, which widens on long continuous pushes. The Sun, planets and arrow are enlarged. The star indicator shows direction, with distance printed beside it. |
 
-### Two mission profiles
+### Two mirror-cap operating modes
 
 | From rest | v5, Sun alone | Live Sun + planets |
 |---|---:|---:|
@@ -35,7 +53,7 @@ python3 -m http.server 8175 --bind 127.0.0.1
 
 The live system receives the same external force as v5. Its acceleration is 0.99865997 times the Sun-only value because of planetary inertia. Both travel profiles reverse at 2.185 ly and reach 4.37 ly at rest. Whole-cap continuous push runs for up to 100 Myr. **Mission time** seeks from launch using the hybrid model. Opening **Displacement over the mission** shows the profile and the current position. The benchmark assumes an immediate change in thrust direction, a fixed destination, and no Galactic potential or relative stellar motion. [v5 mission trace](../../engine/exhibit/exports/mission_trace.json) · [Project thrust axes](../../engine/cap_v5/calcs/planet_screen.py)
 
-### What the worker integrates
+### Mirror-cap orbital dynamics
 
 The nine massive bodies start from the J2000 ecliptic elements. Earth represents the Earth–Moon barycentre and giant-planet masses include their satellites. The generator extracts the existing project transcription of JPL Table 1 and DE440 system gravity parameters into the offline ledger. It uses the elements at the starting epoch only. [Project input](../../sim/nbody.py) · [JPL approximate elements](https://ssd.jpl.nasa.gov/planets/approx_pos.html) · [JPL gravity parameters](https://ssd.jpl.nasa.gov/astro_par.html)
 
@@ -62,4 +80,4 @@ design/.venv-dyson/bin/python -B design/sim/live/generate.py
 PYTHONDONTWRITEBYTECODE=1 design/.venv-dyson/bin/python -B -m pytest -q -s -p no:cacheprovider design/sim/live/tests
 ```
 
-The suite runs the production JavaScript kernels under Node, checks selected trajectories independently with REBOUND/IAS15 or SciPy, and opens the production page and worker in local Chromium. It refreshes all five screenshots. Set `PLAYWRIGHT_MODULE` and `CHROME_BIN` if Playwright Core or Chrome are installed elsewhere. [Test record](TESTS.md) · [Screenshots](screens/)
+The suite runs the production JavaScript kernels under Node, checks selected trajectories independently with REBOUND/IAS15 or SciPy, and opens the production page and worker in local Chromium. It refreshes the simulation screenshots and the Run D viewer capture. Set `PLAYWRIGHT_MODULE` and `CHROME_BIN` if Playwright Core or Chrome are installed elsewhere. [Test record](TESTS.md) · [Screenshots](screens/)

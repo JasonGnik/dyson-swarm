@@ -1,6 +1,34 @@
 # Live simulation test record
 
-**All 18 tests passed** in 13.69 seconds on 28 November 2026. All eight planets stayed bound under engine thrust for 10,000 years of mutual gravity and a further 50 million years in hybrid mode. Headless Chromium played the public exhibit at 5 Myr/s, crossed the braking point, and displayed the distance independently calculated from the simulation clock. [Run the tests](README.md#reproduce-the-inputs-and-tests)
+Run D travels **4.37 light-years in 1.190 Myr** and finishes braking at rest. The fresh mirror cap takes **46.6366 Myr**. Chromium measured **39.19×** the mean travel speed at matching mission progress. In the direct orbital comparison, removing planet control pushed Neptune beyond its 0.007 limit. The controlled replay stayed inside it. [Run the suite](README.md#reproduce-the-inputs-and-tests)
+
+**All 23 tests passed in 62.63 seconds on 28 November 2026**, including the 18 mirror-cap and swarm regression tests.
+
+## Run D acceptance
+
+| Check | Result |
+|---|---|
+| Signed dispatch and momentum | All seven event instants match the released acceleration-derived material recoil, net common solar force, projected mass flow, terminal speed and retained mass. At peak departure the Sun expels 2.6163 × 10¹⁴ kg/s. The independent test projects the exhaust along the axis, includes giant-planet jets, balances the rocky optical counterimpulse and bounds the trim of each body. |
+| Control law | The production command vectors and total accelerations at a perturbed braking epoch are compared with the Run D SI evaluator and an independent gravitational pair sum. The oracle uses the nine frequencies published for the live replay. |
+| Direct, control on | 24,000 years with a maximum one-day step and checkpoints every 100 years. A second run returned from hybrid for the final 180 years. All eight planets remained bound at the checkpoints. Across direct and hybrid samples, the largest Neptune eccentricity-vector difference from the same-age twin was 3.22 × 10⁻⁷. |
+| Direct, control off | Same start, solver and sampling. The first sampled Neptune violation was at 21,700 years. The peak difference was 0.00848. This diagnostic is accessible only through the kernel constructor. |
+| Hybrid and solar mass | The warp completed the trip in 100 equal time increments or fewer, continuing from the directly evolved reference orbits. Peak hybrid Neptune difference was 2.53 × 10⁻⁷. The final solar mass matches the Run D export. On return to direct integration, Earth moved 29.50 km in one second. |
+| Earth’s annual irradiance | Regulated range 0.9979855–1.0020145 times the reference flux, within the 0.99–1.01 envelope. The calculation uses the simulated Earth and reference orbits plus the exported photometric control capacities, stellar and leakage bounds. The uncontrolled upper bound exceeds 1.01. |
+| Browser and hardware | Headless Chromium exercised the default v2, the two ladder options, direct and high-warp play, plume detail, eight force readouts, mirror and swarm views, phone layout, and CAD picking and explosion. At 0.599998 Myr it showed 2.221554 ly traveled. The run recorded zero console, page, HTTP or off-site request errors. |
+
+The hybrid assumes ideal tracking between reference Kepler phases. These checks cover the simulation and conditional irradiance budget. The independent Run D gate records the open questions about physical force transfer, radiation, comets and climate. [Active kernel tests](tests/test_active.py) · [Orbit probe](tests/active-probe.mjs) · [Browser replay](tests/browser.cjs) · [Engineering gate](../../engine/caplan/exports/gate_D.json)
+
+| Capture | Display |
+|---|---|
+| [v2_solar_system.png](screens/v2_solar_system.png) | Direct integration after a mission seek, with the polar plume, planet arrows, eight live force magnitudes and destination bearing |
+| [v2_warp.png](screens/v2_warp.png) | Launch frame on the braking leg at about 0.6 Myr |
+| [v2_sun_plume.png](screens/v2_sun_plume.png) | Solar pole, representative swarm, infrared beam paths and gas flow |
+| [ladder_v1.png](screens/ladder_v1.png) | Mirror travel cap at the same fractional journey progress |
+| [viewer.png](../../engine/caplan/renders/viewer.png) | A selected sector on the Run D optical relay |
+
+## Mirror and collector regression record
+
+The following measurements describe the original mirror-cap and swarm checks. They remain part of the combined suite.
 
 ## The 0 N acceleration readout
 

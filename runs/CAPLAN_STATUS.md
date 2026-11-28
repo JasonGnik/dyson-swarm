@@ -13,3 +13,5 @@ Commit: design/engine/caplan, web/caplan, web/sim, design/sim/live, web/index.ht
 - Committed CC+CC2. PAUSED before CB: planet/comet-safe limit gives 91.6 Myr (accel cap ~2e-14 m/s2, slower than mirror v5 47 Myr which uses 2.25e-13). Needs Jason decision on safety limit before sim integration.
 - Jason t47u: most ambitious (1.19 Myr w/ active control). CD started 11:59:03, thread 01a2234f-542b-79d3-920c-85eb5e9a59b1. Then CB.
 - CD done 12:46
+- CD committed be7ac1c. CB started 12:47:11, thread 01a2237b-6846-73f0-a31e-49da83da98bf
+- CB done 13:14

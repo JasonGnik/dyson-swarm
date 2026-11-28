@@ -1,0 +1,1537 @@
+{
+  "scene": "reactor",
+  "model": "caplan_modules.glb",
+  "source_step_sha256": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
+  "frame": "add to local node translation in STEP-aligned scene-parent axes (m), before scene Y-up transform",
+  "interpolate": "installed + t * delta_m, 0 <= t <= 1; keep rotation and scale",
+  "hide_for_bore_inspection": [
+    "reactor/shell",
+    "reactor/blanket",
+    "reactor/field0-pin0",
+    "reactor/field0-pin1",
+    "reactor/field0-pin2",
+    "reactor/field0-pin3",
+    "reactor/field0-pin4",
+    "reactor/field0-pin5",
+    "reactor/field0",
+    "reactor/field0-ins",
+    "reactor/field0-w0",
+    "reactor/field0-w1",
+    "reactor/field0-w2",
+    "reactor/field0-w3",
+    "reactor/field0-w4",
+    "reactor/field0-jacket",
+    "reactor/field0-lid",
+    "reactor/field1-pin0",
+    "reactor/field1-pin1",
+    "reactor/field1-pin2",
+    "reactor/field1-pin3",
+    "reactor/field1-pin4",
+    "reactor/field1-pin5",
+    "reactor/field1",
+    "reactor/field1-ins",
+    "reactor/field1-w0",
+    "reactor/field1-w1",
+    "reactor/field1-w2",
+    "reactor/field1-w3",
+    "reactor/field1-w4",
+    "reactor/field1-jacket",
+    "reactor/field1-lid",
+    "reactor/field2-pin0",
+    "reactor/field2-pin1",
+    "reactor/field2-pin2",
+    "reactor/field2-pin3",
+    "reactor/field2-pin4",
+    "reactor/field2-pin5",
+    "reactor/field2",
+    "reactor/field2-ins",
+    "reactor/field2-w0",
+    "reactor/field2-w1",
+    "reactor/field2-w2",
+    "reactor/field2-w3",
+    "reactor/field2-w4",
+    "reactor/field2-jacket",
+    "reactor/field2-lid",
+    "reactor/field3-pin0",
+    "reactor/field3-pin1",
+    "reactor/field3-pin2",
+    "reactor/field3-pin3",
+    "reactor/field3-pin4",
+    "reactor/field3-pin5",
+    "reactor/field3",
+    "reactor/field3-ins",
+    "reactor/field3-w0",
+    "reactor/field3-w1",
+    "reactor/field3-w2",
+    "reactor/field3-w3",
+    "reactor/field3-w4",
+    "reactor/field3-jacket",
+    "reactor/field3-lid",
+    "reactor/field4-pin0",
+    "reactor/field4-pin1",
+    "reactor/field4-pin2",
+    "reactor/field4-pin3",
+    "reactor/field4-pin4",
+    "reactor/field4-pin5",
+    "reactor/field4",
+    "reactor/field4-ins",
+    "reactor/field4-w0",
+    "reactor/field4-w1",
+    "reactor/field4-w2",
+    "reactor/field4-w3",
+    "reactor/field4-w4",
+    "reactor/field4-jacket",
+    "reactor/field4-lid",
+    "reactor/field5-pin0",
+    "reactor/field5-pin1",
+    "reactor/field5-pin2",
+    "reactor/field5-pin3",
+    "reactor/field5-pin4",
+    "reactor/field5-pin5",
+    "reactor/field5",
+    "reactor/field5-ins",
+    "reactor/field5-w0",
+    "reactor/field5-w1",
+    "reactor/field5-w2",
+    "reactor/field5-w3",
+    "reactor/field5-w4",
+    "reactor/field5-jacket",
+    "reactor/field5-lid",
+    "reactor/bias",
+    "reactor/hoop"
+  ],
+  "parts": [
+    {
+      "id": "reactor/shell",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/blanket",
+      "delta_m": [
+        0,
+        0,
+        -19
+      ]
+    },
+    {
+      "id": "reactor/end-header",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/liner",
+      "delta_m": [
+        0,
+        0,
+        19
+      ]
+    },
+    {
+      "id": "reactor/absorber1",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber2",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber3",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber4",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber5",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber6",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber7",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber8",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber9",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber10",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber11",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/head-1",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-collar",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt0",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut0",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt1",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut1",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt2",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut2",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt3",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut3",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt4",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut4",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt5",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut5",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt6",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut6",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt7",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut7",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt8",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut8",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt9",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut9",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt10",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut10",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-bolt11",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head-1-nut11",
+      "delta_m": [
+        0,
+        0,
+        -6.0
+      ]
+    },
+    {
+      "id": "reactor/head1",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-collar",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt0",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut0",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt1",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut1",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt2",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut2",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt3",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut3",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt4",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut4",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt5",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut5",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt6",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut6",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt7",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut7",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt8",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut8",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt9",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut9",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt10",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut10",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-bolt11",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/head1-nut11",
+      "delta_m": [
+        0,
+        0,
+        6.0
+      ]
+    },
+    {
+      "id": "reactor/field0-pin0",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin1",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin2",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin3",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin4",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin5",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-ins",
+      "delta_m": [
+        0,
+        0,
+        -11.346400000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-w0",
+      "delta_m": [
+        0,
+        0,
+        -11.583
+      ]
+    },
+    {
+      "id": "reactor/field0-w1",
+      "delta_m": [
+        0,
+        0,
+        -11.468600000000002
+      ]
+    },
+    {
+      "id": "reactor/field0-w2",
+      "delta_m": [
+        0,
+        0,
+        -11.3542
+      ]
+    },
+    {
+      "id": "reactor/field0-w3",
+      "delta_m": [
+        0,
+        0,
+        -11.2398
+      ]
+    },
+    {
+      "id": "reactor/field0-w4",
+      "delta_m": [
+        0,
+        0,
+        -11.1254
+      ]
+    },
+    {
+      "id": "reactor/field0-jacket",
+      "delta_m": [
+        0,
+        0,
+        -11.346400000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-lid",
+      "delta_m": [
+        0,
+        0,
+        -11.0409
+      ]
+    },
+    {
+      "id": "reactor/field1-pin0",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin1",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin2",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin3",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin4",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin5",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-ins",
+      "delta_m": [
+        0,
+        0,
+        -6.6664
+      ]
+    },
+    {
+      "id": "reactor/field1-w0",
+      "delta_m": [
+        0,
+        0,
+        -6.9030000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-w1",
+      "delta_m": [
+        0,
+        0,
+        -6.788600000000001
+      ]
+    },
+    {
+      "id": "reactor/field1-w2",
+      "delta_m": [
+        0,
+        0,
+        -6.674200000000001
+      ]
+    },
+    {
+      "id": "reactor/field1-w3",
+      "delta_m": [
+        0,
+        0,
+        -6.559800000000001
+      ]
+    },
+    {
+      "id": "reactor/field1-w4",
+      "delta_m": [
+        0,
+        0,
+        -6.4454
+      ]
+    },
+    {
+      "id": "reactor/field1-jacket",
+      "delta_m": [
+        0,
+        0,
+        -6.6664
+      ]
+    },
+    {
+      "id": "reactor/field1-lid",
+      "delta_m": [
+        0,
+        0,
+        -6.3609
+      ]
+    },
+    {
+      "id": "reactor/field2-pin0",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin1",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin2",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin3",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin4",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin5",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-ins",
+      "delta_m": [
+        0,
+        0,
+        -1.9864000000000002
+      ]
+    },
+    {
+      "id": "reactor/field2-w0",
+      "delta_m": [
+        0,
+        0,
+        -2.223
+      ]
+    },
+    {
+      "id": "reactor/field2-w1",
+      "delta_m": [
+        0,
+        0,
+        -2.1086
+      ]
+    },
+    {
+      "id": "reactor/field2-w2",
+      "delta_m": [
+        0,
+        0,
+        -1.9942000000000002
+      ]
+    },
+    {
+      "id": "reactor/field2-w3",
+      "delta_m": [
+        0,
+        0,
+        -1.8798
+      ]
+    },
+    {
+      "id": "reactor/field2-w4",
+      "delta_m": [
+        0,
+        0,
+        -1.7654
+      ]
+    },
+    {
+      "id": "reactor/field2-jacket",
+      "delta_m": [
+        0,
+        0,
+        -1.9864000000000002
+      ]
+    },
+    {
+      "id": "reactor/field2-lid",
+      "delta_m": [
+        0,
+        0,
+        -1.6809
+      ]
+    },
+    {
+      "id": "reactor/field3-pin0",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin1",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin2",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin3",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin4",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin5",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-ins",
+      "delta_m": [
+        0,
+        0,
+        2.6936
+      ]
+    },
+    {
+      "id": "reactor/field3-w0",
+      "delta_m": [
+        0,
+        0,
+        2.4570000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-w1",
+      "delta_m": [
+        0,
+        0,
+        2.5714
+      ]
+    },
+    {
+      "id": "reactor/field3-w2",
+      "delta_m": [
+        0,
+        0,
+        2.6858
+      ]
+    },
+    {
+      "id": "reactor/field3-w3",
+      "delta_m": [
+        0,
+        0,
+        2.8002
+      ]
+    },
+    {
+      "id": "reactor/field3-w4",
+      "delta_m": [
+        0,
+        0,
+        2.9146
+      ]
+    },
+    {
+      "id": "reactor/field3-jacket",
+      "delta_m": [
+        0,
+        0,
+        2.6936
+      ]
+    },
+    {
+      "id": "reactor/field3-lid",
+      "delta_m": [
+        0,
+        0,
+        2.9991
+      ]
+    },
+    {
+      "id": "reactor/field4-pin0",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin1",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin2",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin3",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin4",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin5",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-ins",
+      "delta_m": [
+        0,
+        0,
+        7.3736
+      ]
+    },
+    {
+      "id": "reactor/field4-w0",
+      "delta_m": [
+        0,
+        0,
+        7.1370000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-w1",
+      "delta_m": [
+        0,
+        0,
+        7.2514
+      ]
+    },
+    {
+      "id": "reactor/field4-w2",
+      "delta_m": [
+        0,
+        0,
+        7.365800000000001
+      ]
+    },
+    {
+      "id": "reactor/field4-w3",
+      "delta_m": [
+        0,
+        0,
+        7.480200000000001
+      ]
+    },
+    {
+      "id": "reactor/field4-w4",
+      "delta_m": [
+        0,
+        0,
+        7.594600000000001
+      ]
+    },
+    {
+      "id": "reactor/field4-jacket",
+      "delta_m": [
+        0,
+        0,
+        7.3736
+      ]
+    },
+    {
+      "id": "reactor/field4-lid",
+      "delta_m": [
+        0,
+        0,
+        7.6791
+      ]
+    },
+    {
+      "id": "reactor/field5-pin0",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin1",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin2",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin3",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin4",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin5",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-ins",
+      "delta_m": [
+        0,
+        0,
+        12.053600000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-w0",
+      "delta_m": [
+        0,
+        0,
+        11.817
+      ]
+    },
+    {
+      "id": "reactor/field5-w1",
+      "delta_m": [
+        0,
+        0,
+        11.931400000000002
+      ]
+    },
+    {
+      "id": "reactor/field5-w2",
+      "delta_m": [
+        0,
+        0,
+        12.0458
+      ]
+    },
+    {
+      "id": "reactor/field5-w3",
+      "delta_m": [
+        0,
+        0,
+        12.160200000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-w4",
+      "delta_m": [
+        0,
+        0,
+        12.274600000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-jacket",
+      "delta_m": [
+        0,
+        0,
+        12.053600000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-lid",
+      "delta_m": [
+        0,
+        0,
+        12.3591
+      ]
+    },
+    {
+      "id": "reactor/riser0",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/riser1",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/riser2",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/riser3",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/riser4",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/riser5",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/riser6",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/riser7",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/isolator0",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup0",
+      "delta_m": [
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "id": "reactor/isolator1",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup1",
+      "delta_m": [
+        0,
+        0,
+        10
+      ]
+    },
+    {
+      "id": "reactor/isolator2",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup2",
+      "delta_m": [
+        0,
+        0,
+        12
+      ]
+    },
+    {
+      "id": "reactor/isolator3",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup3",
+      "delta_m": [
+        0,
+        0,
+        14
+      ]
+    },
+    {
+      "id": "reactor/isolator4",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup4",
+      "delta_m": [
+        0,
+        0,
+        16
+      ]
+    },
+    {
+      "id": "reactor/bias",
+      "delta_m": [
+        0,
+        0,
+        26
+      ]
+    },
+    {
+      "id": "reactor/hoop",
+      "delta_m": [
+        0,
+        0,
+        -26
+      ]
+    },
+    {
+      "id": "reactor/endtie-1",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/endtie1",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

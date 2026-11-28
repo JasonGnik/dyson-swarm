@@ -37,6 +37,16 @@ export function osculating(r,v,mu){
   return {a,e,P,Q,M:E-e*Math.sin(E),n:Math.sqrt(mu/a**3)};
 }
 
+export function mutualGravity(r,mu,a){
+    for(let i=0;i<9;i++)for(let j=i+1;j<9;j++){
+      const u=3*i,w=3*j,x=r[w]-r[u],y=r[w+1]-r[u+1],z=r[w+2]-r[u+2];
+      const rr=x*x+y*y+z*z,inv=1/(rr*Math.sqrt(rr));
+      const g=mu[j]*inv,b=mu[i]*inv;
+      a[u]+=g*x;a[u+1]+=g*y;a[u+2]+=g*z;
+      a[w]-=b*x;a[w+1]-=b*y;a[w+2]-=b*z;
+    }
+}
+
 export class SolarSystem {
   constructor(p,age='fresh',mission='brake'){
     this.p=p;this.mission=mission;this.age=age;
@@ -79,13 +89,7 @@ export class SolarSystem {
       const drive=ext*((i===0?1:0)-mu[0]/this.total);
       for(let k=0;k<3;k++)a[3*i+k]=drive*this.axis[k];
     }
-    for(let i=0;i<9;i++)for(let j=i+1;j<9;j++){
-      const u=3*i,w=3*j,x=r[w]-r[u],y=r[w+1]-r[u+1],z=r[w+2]-r[u+2];
-      const rr=x*x+y*y+z*z,inv=1/(rr*Math.sqrt(rr));
-      const g=mu[j]*inv,b=mu[i]*inv;
-      a[u]+=g*x;a[u+1]+=g*y;a[u+2]+=g*z;
-      a[w]-=b*x;a[w+1]-=b*y;a[w+2]-=b*z;
-    }
+    mutualGravity(r,mu,a);
   }
   resolve(seconds,sign){
     const steps=Math.ceil(seconds/DAY),h=seconds/(DAY*steps);

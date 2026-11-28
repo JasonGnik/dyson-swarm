@@ -1,6 +1,10 @@
 import {Experiment, DAY, toLocal} from './physics.mjs';
 import {SolarSystem} from './solar.mjs';
 
+import {OutflowSystem} from './outflow.mjs';
+
+const missionSystem=(p,data)=>data.ladder==='v2'?new OutflowSystem(p):new SolarSystem(p,data.age,data.mission);
+
 let run,solar,localPlanets,selected=0;
 
 // Direct minus indirect planetary gravity on each collector in solar axes.
@@ -25,14 +29,14 @@ self.onmessage=({data})=>{
   const reset=data.type==='reset';
   if(reset){
     run=new Experiment(data.params,{age:data.age});
-    solar=new SolarSystem(data.params,data.age,data.mission);
+    solar=missionSystem(data.params,data);
     localPlanets=new SolarSystem(data.params,data.age,'push');
   }
   selected=Math.max(0,Math.min(data.selected??0,run.count-1));
   const start=performance.now();
   if(data.view==='solar'){
     if(data.seek!==undefined){
-      solar=new SolarSystem(run.p,run.age,data.mission);
+      solar=missionSystem(run.p,data);
       solar.advance(data.seek*solar.end,true);
     }else if(data.dt>0)solar.advance(data.dt,data.averaged);
   }else{

@@ -1,0 +1,1058 @@
+{
+  "scene": "return",
+  "model": "caplan_modules.glb",
+  "source_step_sha256": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
+  "frame": "add to local node translation in STEP-aligned scene-parent axes (m), before scene Y-up transform",
+  "interpolate": "installed + t * delta_m, 0 <= t <= 1; keep rotation and scale",
+  "hide_for_bore_inspection": [],
+  "parts": [
+    {
+      "id": "return/ring0",
+      "delta_m": [
+        0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "return/ring0-lip-1",
+      "delta_m": [
+        0,
+        0,
+        -0.096475
+      ]
+    },
+    {
+      "id": "return/ring0-lip1",
+      "delta_m": [
+        0,
+        0,
+        0.096475
+      ]
+    },
+    {
+      "id": "return/ring0-cover",
+      "delta_m": [
+        0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "return/ring0-bobbin",
+      "delta_m": [
+        0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "return/ring0-turn0",
+      "delta_m": [
+        0,
+        0,
+        -0.059500000000000004
+      ]
+    },
+    {
+      "id": "return/ring0-turn1",
+      "delta_m": [
+        0,
+        0,
+        -0.0425
+      ]
+    },
+    {
+      "id": "return/ring0-turn2",
+      "delta_m": [
+        0,
+        0,
+        -0.0255
+      ]
+    },
+    {
+      "id": "return/ring0-turn3",
+      "delta_m": [
+        0,
+        0,
+        -0.0085
+      ]
+    },
+    {
+      "id": "return/ring0-turn4",
+      "delta_m": [
+        0,
+        0,
+        0.0085
+      ]
+    },
+    {
+      "id": "return/ring0-turn5",
+      "delta_m": [
+        0,
+        0,
+        0.0255
+      ]
+    },
+    {
+      "id": "return/ring0-turn6",
+      "delta_m": [
+        0,
+        0,
+        0.0425
+      ]
+    },
+    {
+      "id": "return/ring0-turn7",
+      "delta_m": [
+        0,
+        0,
+        0.059500000000000004
+      ]
+    },
+    {
+      "id": "return/ring0-wrap",
+      "delta_m": [
+        0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "return/ring0-band-1",
+      "delta_m": [
+        0,
+        0,
+        -0.07479999999999999
+      ]
+    },
+    {
+      "id": "return/ring0-band1",
+      "delta_m": [
+        0,
+        0,
+        0.07479999999999999
+      ]
+    },
+    {
+      "id": "return/ring0-pad",
+      "delta_m": [
+        0,
+        0,
+        0.10454999999999999
+      ]
+    },
+    {
+      "id": "return/ring0-break",
+      "delta_m": [
+        0,
+        0,
+        0.111775
+      ]
+    },
+    {
+      "id": "return/ring0-hatch",
+      "delta_m": [
+        0,
+        0,
+        0.1173
+      ]
+    },
+    {
+      "id": "return/ring0-screw1",
+      "delta_m": [
+        0,
+        0,
+        0.110075
+      ]
+    },
+    {
+      "id": "return/ring0-screw5",
+      "delta_m": [
+        0,
+        0,
+        0.110075
+      ]
+    },
+    {
+      "id": "return/ring0-gland",
+      "delta_m": [
+        0,
+        0,
+        0.13344999999999999
+      ]
+    },
+    {
+      "id": "return/ring0-probe",
+      "delta_m": [
+        0,
+        0,
+        0.1377
+      ]
+    },
+    {
+      "id": "return/ring1",
+      "delta_m": [
+        0,
+        0,
+        3.74
+      ]
+    },
+    {
+      "id": "return/ring1-lip-1",
+      "delta_m": [
+        0,
+        0,
+        3.643525
+      ]
+    },
+    {
+      "id": "return/ring1-lip1",
+      "delta_m": [
+        0,
+        0,
+        3.8364750000000005
+      ]
+    },
+    {
+      "id": "return/ring1-cover",
+      "delta_m": [
+        0,
+        0,
+        3.74
+      ]
+    },
+    {
+      "id": "return/ring1-bobbin",
+      "delta_m": [
+        0,
+        0,
+        3.74
+      ]
+    },
+    {
+      "id": "return/ring1-turn0",
+      "delta_m": [
+        0,
+        0,
+        3.6805
+      ]
+    },
+    {
+      "id": "return/ring1-turn1",
+      "delta_m": [
+        0,
+        0,
+        3.6975000000000002
+      ]
+    },
+    {
+      "id": "return/ring1-turn2",
+      "delta_m": [
+        0,
+        0,
+        3.7145
+      ]
+    },
+    {
+      "id": "return/ring1-turn3",
+      "delta_m": [
+        0,
+        0,
+        3.7314999999999996
+      ]
+    },
+    {
+      "id": "return/ring1-turn4",
+      "delta_m": [
+        0,
+        0,
+        3.7485
+      ]
+    },
+    {
+      "id": "return/ring1-turn5",
+      "delta_m": [
+        0,
+        0,
+        3.7655
+      ]
+    },
+    {
+      "id": "return/ring1-turn6",
+      "delta_m": [
+        0,
+        0,
+        3.7825
+      ]
+    },
+    {
+      "id": "return/ring1-turn7",
+      "delta_m": [
+        0,
+        0,
+        3.7994999999999997
+      ]
+    },
+    {
+      "id": "return/ring1-wrap",
+      "delta_m": [
+        0,
+        0,
+        3.74
+      ]
+    },
+    {
+      "id": "return/ring1-band-1",
+      "delta_m": [
+        0,
+        0,
+        3.6652
+      ]
+    },
+    {
+      "id": "return/ring1-band1",
+      "delta_m": [
+        0,
+        0,
+        3.8148000000000004
+      ]
+    },
+    {
+      "id": "return/ring1-pad",
+      "delta_m": [
+        0,
+        0,
+        3.8445499999999995
+      ]
+    },
+    {
+      "id": "return/ring1-break",
+      "delta_m": [
+        0,
+        0,
+        3.851775
+      ]
+    },
+    {
+      "id": "return/ring1-hatch",
+      "delta_m": [
+        0,
+        0,
+        3.8573
+      ]
+    },
+    {
+      "id": "return/ring1-screw1",
+      "delta_m": [
+        0,
+        0,
+        3.8500750000000004
+      ]
+    },
+    {
+      "id": "return/ring1-screw5",
+      "delta_m": [
+        0,
+        0,
+        3.8500750000000004
+      ]
+    },
+    {
+      "id": "return/ring1-gland",
+      "delta_m": [
+        0,
+        0,
+        3.87345
+      ]
+    },
+    {
+      "id": "return/ring1-probe",
+      "delta_m": [
+        0,
+        0,
+        3.8777
+      ]
+    },
+    {
+      "id": "return/stay1-0",
+      "delta_m": [
+        1.1209000000000002,
+        0.0,
+        1.87
+      ]
+    },
+    {
+      "id": "return/lacing1-0",
+      "delta_m": [
+        0.8028625000000001,
+        0.55085710871235,
+        1.87
+      ]
+    },
+    {
+      "id": "return/stay1-1",
+      "delta_m": [
+        0.5604500000000001,
+        0.9707278751021501,
+        1.87
+      ]
+    },
+    {
+      "id": "return/lacing1-1",
+      "delta_m": [
+        -0.07562500000000001,
+        0.9707278751021501,
+        1.87
+      ]
+    },
+    {
+      "id": "return/stay1-2",
+      "delta_m": [
+        -0.5604500000000001,
+        0.9707278751021501,
+        1.87
+      ]
+    },
+    {
+      "id": "return/lacing1-2",
+      "delta_m": [
+        -0.8784875000000001,
+        0.41987076638978904,
+        1.87
+      ]
+    },
+    {
+      "id": "return/stay1-3",
+      "delta_m": [
+        -1.1209000000000002,
+        1.3727065971641e-16,
+        1.87
+      ]
+    },
+    {
+      "id": "return/lacing1-3",
+      "delta_m": [
+        -0.8028625000000001,
+        -0.55085710871235,
+        1.87
+      ]
+    },
+    {
+      "id": "return/stay1-4",
+      "delta_m": [
+        -0.5604500000000001,
+        -0.9707278751021501,
+        1.87
+      ]
+    },
+    {
+      "id": "return/lacing1-4",
+      "delta_m": [
+        0.07562500000000001,
+        -0.9707278751021501,
+        1.87
+      ]
+    },
+    {
+      "id": "return/stay1-5",
+      "delta_m": [
+        0.5604500000000001,
+        -0.9707278751021501,
+        1.87
+      ]
+    },
+    {
+      "id": "return/lacing1-5",
+      "delta_m": [
+        0.8784875000000001,
+        -0.419870766389745,
+        1.87
+      ]
+    },
+    {
+      "id": "return/umbilical1",
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "return/ring2",
+      "delta_m": [
+        0,
+        0,
+        7.48
+      ]
+    },
+    {
+      "id": "return/ring2-lip-1",
+      "delta_m": [
+        0,
+        0,
+        7.383525000000001
+      ]
+    },
+    {
+      "id": "return/ring2-lip1",
+      "delta_m": [
+        0,
+        0,
+        7.576475
+      ]
+    },
+    {
+      "id": "return/ring2-cover",
+      "delta_m": [
+        0,
+        0,
+        7.48
+      ]
+    },
+    {
+      "id": "return/ring2-bobbin",
+      "delta_m": [
+        0,
+        0,
+        7.48
+      ]
+    },
+    {
+      "id": "return/ring2-turn0",
+      "delta_m": [
+        0,
+        0,
+        7.4205000000000005
+      ]
+    },
+    {
+      "id": "return/ring2-turn1",
+      "delta_m": [
+        0,
+        0,
+        7.4375
+      ]
+    },
+    {
+      "id": "return/ring2-turn2",
+      "delta_m": [
+        0,
+        0,
+        7.4544999999999995
+      ]
+    },
+    {
+      "id": "return/ring2-turn3",
+      "delta_m": [
+        0,
+        0,
+        7.471500000000001
+      ]
+    },
+    {
+      "id": "return/ring2-turn4",
+      "delta_m": [
+        0,
+        0,
+        7.4885
+      ]
+    },
+    {
+      "id": "return/ring2-turn5",
+      "delta_m": [
+        0,
+        0,
+        7.5055
+      ]
+    },
+    {
+      "id": "return/ring2-turn6",
+      "delta_m": [
+        0,
+        0,
+        7.522499999999999
+      ]
+    },
+    {
+      "id": "return/ring2-turn7",
+      "delta_m": [
+        0,
+        0,
+        7.5395
+      ]
+    },
+    {
+      "id": "return/ring2-wrap",
+      "delta_m": [
+        0,
+        0,
+        7.48
+      ]
+    },
+    {
+      "id": "return/ring2-band-1",
+      "delta_m": [
+        0,
+        0,
+        7.4052
+      ]
+    },
+    {
+      "id": "return/ring2-band1",
+      "delta_m": [
+        0,
+        0,
+        7.554799999999999
+      ]
+    },
+    {
+      "id": "return/ring2-pad",
+      "delta_m": [
+        0,
+        0,
+        7.58455
+      ]
+    },
+    {
+      "id": "return/ring2-break",
+      "delta_m": [
+        0,
+        0,
+        7.591774999999999
+      ]
+    },
+    {
+      "id": "return/ring2-hatch",
+      "delta_m": [
+        0,
+        0,
+        7.597300000000001
+      ]
+    },
+    {
+      "id": "return/ring2-screw1",
+      "delta_m": [
+        0,
+        0,
+        7.590075000000001
+      ]
+    },
+    {
+      "id": "return/ring2-screw5",
+      "delta_m": [
+        0,
+        0,
+        7.590075000000001
+      ]
+    },
+    {
+      "id": "return/ring2-gland",
+      "delta_m": [
+        0,
+        0,
+        7.61345
+      ]
+    },
+    {
+      "id": "return/ring2-probe",
+      "delta_m": [
+        0,
+        0,
+        7.617699999999999
+      ]
+    },
+    {
+      "id": "return/stay2-0",
+      "delta_m": [
+        1.5196500000000002,
+        0.0,
+        5.61
+      ]
+    },
+    {
+      "id": "return/lacing2-0",
+      "delta_m": [
+        1.0778625000000002,
+        0.7651983961490001,
+        5.61
+      ]
+    },
+    {
+      "id": "return/stay2-1",
+      "delta_m": [
+        0.7598250000000001,
+        1.3160555048608,
+        5.61
+      ]
+    },
+    {
+      "id": "return/lacing2-1",
+      "delta_m": [
+        -0.12375000000000001,
+        1.3160555048608,
+        5.61
+      ]
+    },
+    {
+      "id": "return/stay2-2",
+      "delta_m": [
+        -0.7598250000000001,
+        1.3160555048608,
+        5.61
+      ]
+    },
+    {
+      "id": "return/lacing2-2",
+      "delta_m": [
+        -1.2016125000000002,
+        0.55085710871235,
+        5.61
+      ]
+    },
+    {
+      "id": "return/stay2-3",
+      "delta_m": [
+        -1.5196500000000002,
+        1.8610345083242003e-16,
+        5.61
+      ]
+    },
+    {
+      "id": "return/lacing2-3",
+      "delta_m": [
+        -1.0778625000000002,
+        -0.7651983961490001,
+        5.61
+      ]
+    },
+    {
+      "id": "return/stay2-4",
+      "delta_m": [
+        -0.7598250000000001,
+        -1.3160555048608,
+        5.61
+      ]
+    },
+    {
+      "id": "return/lacing2-4",
+      "delta_m": [
+        0.12375000000000001,
+        -1.3160555048608,
+        5.61
+      ]
+    },
+    {
+      "id": "return/stay2-5",
+      "delta_m": [
+        0.7598250000000001,
+        -1.3160555048608,
+        5.61
+      ]
+    },
+    {
+      "id": "return/lacing2-5",
+      "delta_m": [
+        1.2016125000000002,
+        -0.55085710871235,
+        5.61
+      ]
+    },
+    {
+      "id": "return/umbilical2",
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "return/ring3",
+      "delta_m": [
+        0,
+        0,
+        11.22
+      ]
+    },
+    {
+      "id": "return/ring3-lip-1",
+      "delta_m": [
+        0,
+        0,
+        11.123525
+      ]
+    },
+    {
+      "id": "return/ring3-lip1",
+      "delta_m": [
+        0,
+        0,
+        11.316474999999999
+      ]
+    },
+    {
+      "id": "return/ring3-cover",
+      "delta_m": [
+        0,
+        0,
+        11.22
+      ]
+    },
+    {
+      "id": "return/ring3-bobbin",
+      "delta_m": [
+        0,
+        0,
+        11.22
+      ]
+    },
+    {
+      "id": "return/ring3-turn0",
+      "delta_m": [
+        0,
+        0,
+        11.1605
+      ]
+    },
+    {
+      "id": "return/ring3-turn1",
+      "delta_m": [
+        0,
+        0,
+        11.1775
+      ]
+    },
+    {
+      "id": "return/ring3-turn2",
+      "delta_m": [
+        0,
+        0,
+        11.1945
+      ]
+    },
+    {
+      "id": "return/ring3-turn3",
+      "delta_m": [
+        0,
+        0,
+        11.2115
+      ]
+    },
+    {
+      "id": "return/ring3-turn4",
+      "delta_m": [
+        0,
+        0,
+        11.2285
+      ]
+    },
+    {
+      "id": "return/ring3-turn5",
+      "delta_m": [
+        0,
+        0,
+        11.2455
+      ]
+    },
+    {
+      "id": "return/ring3-turn6",
+      "delta_m": [
+        0,
+        0,
+        11.2625
+      ]
+    },
+    {
+      "id": "return/ring3-turn7",
+      "delta_m": [
+        0,
+        0,
+        11.279499999999999
+      ]
+    },
+    {
+      "id": "return/ring3-wrap",
+      "delta_m": [
+        0,
+        0,
+        11.22
+      ]
+    },
+    {
+      "id": "return/ring3-band-1",
+      "delta_m": [
+        0,
+        0,
+        11.145199999999999
+      ]
+    },
+    {
+      "id": "return/ring3-band1",
+      "delta_m": [
+        0,
+        0,
+        11.2948
+      ]
+    },
+    {
+      "id": "return/ring3-pad",
+      "delta_m": [
+        0,
+        0,
+        11.32455
+      ]
+    },
+    {
+      "id": "return/ring3-break",
+      "delta_m": [
+        0,
+        0,
+        11.331775
+      ]
+    },
+    {
+      "id": "return/ring3-hatch",
+      "delta_m": [
+        0,
+        0,
+        11.3373
+      ]
+    },
+    {
+      "id": "return/ring3-screw1",
+      "delta_m": [
+        0,
+        0,
+        11.330074999999999
+      ]
+    },
+    {
+      "id": "return/ring3-screw5",
+      "delta_m": [
+        0,
+        0,
+        11.330074999999999
+      ]
+    },
+    {
+      "id": "return/ring3-gland",
+      "delta_m": [
+        0,
+        0,
+        11.35345
+      ]
+    },
+    {
+      "id": "return/ring3-probe",
+      "delta_m": [
+        0,
+        0,
+        11.3577
+      ]
+    },
+    {
+      "id": "return/stay3-0",
+      "delta_m": [
+        2.1384000000000003,
+        0.0,
+        9.35
+      ]
+    },
+    {
+      "id": "return/lacing3-0",
+      "delta_m": [
+        1.5109875000000001,
+        1.0867103273037002,
+        9.35
+      ]
+    },
+    {
+      "id": "return/stay3-1",
+      "delta_m": [
+        1.0692000000000002,
+        1.8519087234527,
+        9.35
+      ]
+    },
+    {
+      "id": "return/lacing3-1",
+      "delta_m": [
+        -0.18562499999994503,
+        1.8519087234527,
+        9.35
+      ]
+    },
+    {
+      "id": "return/stay3-2",
+      "delta_m": [
+        -1.0692000000000002,
+        1.8519087234527,
+        9.35
+      ]
+    },
+    {
+      "id": "return/lacing3-2",
+      "delta_m": [
+        -1.6966125000000003,
+        0.7651983961490001,
+        9.35
+      ]
+    },
+    {
+      "id": "return/stay3-3",
+      "delta_m": [
+        -2.1384000000000003,
+        2.6187847152967496e-16,
+        9.35
+      ]
+    },
+    {
+      "id": "return/lacing3-3",
+      "delta_m": [
+        -1.5109875000000001,
+        -1.0867103273037002,
+        9.35
+      ]
+    },
+    {
+      "id": "return/stay3-4",
+      "delta_m": [
+        -1.0692000000000002,
+        -1.8519087234527,
+        9.35
+      ]
+    },
+    {
+      "id": "return/lacing3-4",
+      "delta_m": [
+        0.18562500000000004,
+        -1.8519087234527,
+        9.35
+      ]
+    },
+    {
+      "id": "return/stay3-5",
+      "delta_m": [
+        1.0692000000000002,
+        -1.8519087234527,
+        9.35
+      ]
+    },
+    {
+      "id": "return/lacing3-5",
+      "delta_m": [
+        1.6966125000000003,
+        -0.7651983961490001,
+        9.35
+      ]
+    },
+    {
+      "id": "return/umbilical3",
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

@@ -14,7 +14,7 @@ const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/us
       page.on('request',r=>{if(r.url().startsWith('http')&&new URL(r.url()).origin!==new URL(address).origin)external.push(r.url());});
       page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url());});
     };
-    const page=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:1});
+    const page=await browser.newPage({viewport:{width:1440,height:1080},deviceScaleFactor:1});
     wire(page);
     const wait=fn=>page.waitForFunction(fn,null,{timeout:45000});
     const snap=()=>page.evaluate(()=>swarmDebug.snapshot());
@@ -32,6 +32,41 @@ const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/us
     assert.equal(await page.locator('#design,#density').count(),0);
     assert(!/as drawn|areal density|failing|custom mass/i.test(await page.locator('aside').innerText()));
     assert.equal(start.solar.planets.length,8);
+    assert.equal(start.ladder,'v2');
+    assert.deepEqual(await page.locator('#ladder option').evaluateAll(nodes=>nodes.map(o=>o.value)),['v1','v2']);
+    await play(false);
+    await page.locator('#cursor').fill('2580');
+    await wait(()=>swarmDebug.snapshot()?.solar.track.t>3e5*31557600);
+    await play(true);
+    await wait(()=>!swarmDebug.snapshot().solar.hybrid&&Number(document.querySelector('#flightCanvas').dataset.parcels)>50);
+    await play(false);
+    await click('#forces summary');
+    await wait(()=>document.querySelectorAll('#forceRows dt').length===8);
+    await shot('v2_solar_system');
+    await click('#plumeView');
+    assert.equal(await page.locator('#plumeView').getAttribute('aria-pressed'),'true');
+    await shot('v2_sun_plume');
+    await click('#plumeView');
+    await click('#forces summary');
+    await page.locator('#speed').selectOption(String(1000*year));
+    await play(true);await wait(()=>swarmDebug.snapshot().solar.hybrid);await play(false);
+    await page.locator('#cursor').fill('5042');
+    await wait(()=>swarmDebug.snapshot().solar.track.sign===-1);
+    await page.locator('#follow').uncheck();
+    const fastState=(await snap()).solar;
+    assert(fastState.hybrid && Math.abs(fastState.track.t/myr-.6)<.001);
+    assert(Math.abs(parseFloat(await page.locator('#distance').innerText())-fastState.track.x)<.0001);
+    await shot('v2_warp');
+    await page.locator('#follow').check();
+    await page.locator('#ladder').selectOption('v1');
+    await wait(()=>swarmDebug.snapshot()?.ladder==='v1');
+    await page.locator('#cursor').fill('5042');
+    await wait(()=>swarmDebug.snapshot().solar.track.x>2.18);
+    const slowState=(await snap()).solar;
+    const distanceRateRatio=(fastState.track.x/fastState.track.t)/(slowState.track.x/slowState.track.t);
+    assert(distanceRateRatio>38&&distanceRateRatio<41);
+    await shot('ladder_v1');
+    await click('#restart');await play(true);
     await page.locator('#speed').selectOption(String(year));
     await wait(()=>swarmDebug.snapshot().solar.track.t>0.19*31557600);
     await play(false);
@@ -93,6 +128,35 @@ const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/us
     await shot('engine_hover');
     assert.equal((await snap()).selected.status,0);
     assert.equal(await page.locator('#cad').getAttribute('href'),'../engine/');
+    await page.goto(new URL('../caplan/',address).href);
+    for(const [i,key] of ['polar_relay','planet_trim','comet_shepherd'].entries()){
+      await click('[data-scene="'+key+'"]');
+      await wait(()=>document.querySelector('#loading').hidden);
+      await page.waitForFunction(key=>document.querySelector('[data-scene="'+key+'"]').getAttribute('aria-pressed')==='true',key);
+      assert.equal(await page.locator('#readiness').innerText(),'FUTURE-TECH');
+      await click('#explode');assert.equal(await page.locator('#explode').getAttribute('aria-pressed'),'true');
+      await page.locator('#parts').selectOption('2');
+      assert((await page.locator('#mass').innerText()).includes('kg'));
+      if(i===0){
+        await click('#explode');
+        const box=await page.locator('#model').boundingBox();
+        let picked=false;
+        for(const [u,v] of [[.60,.52],[.40,.45],[.50,.42],[.36,.53],[.55,.60]]){
+          const x=box.x+box.width*u,y=box.y+box.height*v;
+          await page.mouse.move(x,y);
+          if(await page.locator('#hover').isVisible()){
+            await page.mouse.click(x,y);picked=true;break;
+          }
+        }
+        assert(picked && await page.locator('#parts').inputValue()!=='0');
+        await page.locator('#parts').selectOption('8');
+        await page.screenshot({path:path.join(screens,'../../../engine/caplan/renders/viewer.png')});
+      }
+    }
+    await click('details.context summary');
+    await page.locator('#branch').selectOption('primary');
+    await wait(()=>document.querySelector('#legend').textContent.startsWith('FUSION'));
+    await click('#explode');assert.equal(await page.locator('#explode').getAttribute('aria-pressed'),'true');
     await page.close();
     const mobile=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
     wire(mobile);await mobile.goto(address);
@@ -101,6 +165,6 @@ const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/us
     assert(await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await mobile.close();
     assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
-    console.log(JSON.stringify({chromium:browser.version(),warpMyr:track.t/myr,warpLy:track.x,errors,external}));
+    console.log(JSON.stringify({chromium:browser.version(),v2Myr:fastState.track.t/myr,v2Ly:fastState.track.x,distanceRateRatio,warpMyr:track.t/myr,warpLy:track.x,errors,external}));
   }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

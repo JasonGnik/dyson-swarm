@@ -1,4 +1,5 @@
 import {Sky} from './scene.mjs';
+import {dispatchAt} from './outflow.mjs';
 import {FlightView} from './flight-view.mjs';
 import {DAY,YEAR,MYR,COLLECTORS,trajectory} from './physics.mjs';
 
@@ -17,12 +18,12 @@ async function open(){
   if(!response.ok)throw Error('Could not load the parameter ledger');
   const p=(await response.json()).values;
   const worker=new Worker('worker.mjs',{type:'module'}), flight=new FlightView($('flightCanvas'),p);
-  let sky,local,s,view='solar',age='fresh',mission='brake',selected=0,busy=false,generation=0;
+  let sky,local,s,view='solar',age='fresh',ladder='v2',mission='brake',selected=0,busy=false,generation=0;
   let running=!matchMedia('(prefers-reduced-motion: reduce)').matches,solarRate=YEAR,localRate=5*DAY;
   let pending=0,seek,refresh=false,prev=performance.now(),lastPaint=0,messages=0,lastInfo='';
   const currentRate=()=>view==='solar'?solarRate:localRate;
   function send(data){
-    busy=true;worker.postMessage({...data,selected,generation,age,mission,view});
+    busy=true;worker.postMessage({...data,selected,generation,age,ladder,mission,view});
   }
   function dispatch(){
     if(!s||busy||(!pending&&!refresh&&seek===undefined))return;
@@ -56,6 +57,21 @@ async function open(){
     $('running').textContent=running?'● LIVE':'Ⅱ PAUSED';
   }
   function pick(i){selected=i;sky.selected=i;sky.dirty=true;refresh=true;dispatch();}
+  function instruments(){
+    const active=ladder==='v2'&&view==='solar';
+    $('activeInstruments').hidden=!active;$('optics').hidden=active;
+    $('mirrorMission').hidden=active;$('plumeView').hidden=!active;
+    $('forceLabel').textContent=active?'Solar material recoil · axial':'Engine thrust · axial';
+    $('accelLabel').textContent=active?'Sun common acceleration':'Sun acceleration · engine only';
+    if(view==='solar'){
+      $('speedLabel').textContent=active?'System travel speed':'Barycentre speed';
+      $('distanceLabel').textContent=active?'Solar-axis distance traveled':'Barycentre distance traveled';
+    }
+    $('targetLabel').textContent=active?'Solar-axis journey · 4.37 ly':'Alpha Centauri · 4.37 ly at launch';
+    $('targetNote').textContent=active?'remaining along the thrust axis':'remaining to the fixed benchmark';
+    $('plumeView').textContent=flight.close?'Return to planets ↙':'Inspect solar pole ↗';
+    $('plumeView').setAttribute('aria-pressed',flight.close);
+  }
   function setView(next){
     const solar=next==='solar';
     pending=0;view=next;prev=performance.now();
@@ -74,6 +90,7 @@ async function open(){
       $('plateTitle').textContent=next==='engine'?'Polar mirror formation':'Whole-Sun swarm';
       $('plateTag').textContent=next==='engine'?'Solar north · 75° cap':'48 orbital planes';
     }
+    instruments();
     if(s)paint();
   }
   function info(){
@@ -110,12 +127,12 @@ async function open(){
     $('distanceUnits').textContent=[km,au,ly].filter(v=>v!==$('distance').textContent).join(' · ');
     if(solar){
       flight.draw(state);
-      $('solver').textContent=state.hybrid?'Hybrid · Kepler orbits + barycentre drift':'Nine-body integration · J2000 start';
-      $('mode').textContent=state.hybrid?'Hybrid · fixed ellipses':'Sun + 8 · mutual gravity';
-      $('flightTitle').textContent=flight.follow?'Following the Sun':'Launch frame';
+      $('solver').textContent=state.hybrid?(t.active?'Hybrid · Kepler twin + ideal orbital tracking':'Hybrid · Kepler orbits + barycentre drift'):'Nine-body integration · J2000 start';
+      $('mode').textContent=state.hybrid?(t.active?'Hybrid · ideal trim':'Hybrid · fixed ellipses'):'Sun + 8 · mutual gravity';
+      $('flightTitle').textContent=t.active&&flight.close?'At the active solar pole':flight.follow?(t.active?'Laser solar outflow':'Following the Sun'):'Launch frame';
       if($('chartDetails').open){
         const progress=t.t/t.end;
-        const fraction=u=>t.brake?(u<.5?2*u*u:1-2*(1-u)**2):u*u;
+        const fraction=u=>t.active?dispatchAt(p.active,u*t.end).d/p.active.mission.distance_m:t.brake?(u<.5?2*u*u:1-2*(1-u)**2):u*u;
         $('reversal').style.display=t.brake?'':'none';
         $('profileCurve').setAttribute('d',Array.from({length:61},(_,i)=>{
           const u=i/60;return (i?'L':'M')+(12+236*u)+' '+(70-61*fraction(u));
@@ -125,11 +142,18 @@ async function open(){
         const endLy=t.brake?p.target_ly:.5*Math.abs(t.comA)*t.end**2/(p.c_m_s*YEAR);
         $('profileEnd').textContent=fmt(endLy,2)+' ly / '+fmt(t.end/MYR,2)+' Myr';
       }
-      $('remaining').textContent=fmt(t.remaining,3)+' ly';
+      $('remaining').textContent=fmt(t.axisRemaining??t.remaining,3)+' ly';
       $('cursor').value=Math.round(t.t/t.end*10000);
       $('missionTime').textContent=duration(t.t);
-      const reference=trajectory(p,p[age+'_'+mission+'_N'],t.brake,10*MYR);
-      $('benchmark').textContent=t.brake?
+      const reference=t.active?null:trajectory(p,p[age+'_'+mission+'_N'],t.brake,10*MYR);
+      if(t.active){
+        $('benchmark').textContent='FUTURE-TECH · 1.190 Myr with braking. Solar exposure, climate, force transfer and comet coverage remain open.';
+        $('massFlow').textContent=t.flow.toExponential(2)+' kg/s';
+        $('exhaust').textContent=fmt(t.speed/1000,0)+' km/s';
+        if($('forces').open)$('forceRows').innerHTML=state.forces.slice(1).map((f,i)=>'<div><dt>'+p.planets[i].name+'</dt><dd>'+Math.hypot(...f).toExponential(2)+' N</dd></div>').join('');
+        const cloud=p.active.comet_defense;
+        $('cloudStats').textContent=(cloud.available_fleet/1e9)+' billion stations budgeted for '+((cloud.reference_inventory+cloud.additional_Kuiper_inventory)/1e9)+' billion nuclei. '+cloud.guard_observatories.toLocaleString('en-US')+' survey observatories. Actual coverage remains unmeasured.';
+      }else $('benchmark').textContent=t.brake?
         'Reverse thrust halfway. Including planetary mass, arrival takes '+fmt(t.end/MYR)+' Myr. The v5 Sun-only benchmark is '+fmt(reference.end/MYR)+' Myr.':
         'Push along solar north. At 10 Myr, v5 gives '+fmt(reference.x,3)+' ly of travel. Alpha Centauri lies off this axis.';
     }else{
@@ -150,6 +174,8 @@ async function open(){
     if(view==='solar'||rate>YEAR){solarRate=rate;if(view!=='solar')setView('solar');}
     else localRate=rate;
   };
+  $('ladder').onchange=()=>{ladder=$('ladder').value;flight.close=false;instruments();reset();};
+  $('plumeView').onclick=()=>{flight.close=!flight.close;instruments();paint();};
   $('mission').onchange=()=>{mission=$('mission').value;reset();};
   $('cursor').oninput=()=>{
     seek=Number($('cursor').value)/10000;pending=0;dispatch();
@@ -170,7 +196,7 @@ async function open(){
     if(view!=='solar')sky.draw();
     requestAnimationFrame(frame);
   }
-  window.swarmDebug={snapshot:()=>s&&({view,age,mission,messages,localTime:s.time,selected:s.selected,
+  window.swarmDebug={snapshot:()=>s&&({view,age,ladder,mission,messages,localTime:s.time,selected:s.selected,
     tiles:s.count,operating:s.operating,collectors:COLLECTORS,solar:s.solar})};
   uiPlay();setView('solar');reset();requestAnimationFrame(frame);
 }

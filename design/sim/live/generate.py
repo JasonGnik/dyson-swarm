@@ -115,7 +115,15 @@ def generate():
     file = "design/engine/cap_v5/calcs/planet_screen.py"
     values["mission_axis"] = ast.literal_eval(assigned(file, "MISSION").args[0])
     sources["mission_axis"] = dict(file=file, key="MISSION", frame="J2000 ecliptic Cartesian")
-    return dict(schema=2, values=values, provenance=sources)
+    exports = "design/engine/caplan/exports/"
+    gate = read(exports+"gate_D.json")
+    active = read(exports+"sim_params.json")["profiles"]["active"]
+    if not (gate["conditional_engineering_passed"] and active["working_design_profile"]):
+        raise ValueError("Run D no longer passes the working-design model gate")
+    take("active", exports+"sim_params.json", "profiles.active")
+    take("active_climate", exports+"caplan_design.json", "active.climate")
+    take("active_open_checks", exports+"gate_D.json", "open_checks")
+    return dict(schema=3, values=values, provenance=sources)
 
 
 if __name__ == "__main__":
