@@ -1,0 +1,401 @@
+{
+  "run": "Phase 3 run A",
+  "passed_checks": 19,
+  "failed_checks": 0,
+  "exhibit_checks_pass": true,
+  "exhibit_checks": {
+    "Reviewed inputs and STEP identities": {
+      "passed": true,
+      "observed": {
+        "bay_sha256": "2f9338607f5e871bf6737f604c95fb7a48f82cc882d855331f2b5566208f3327",
+        "cap_sha256": "7f83ece7a421f3b60be9905e3b4293c7f5b0a8540ff010e1f049dd20cf478d80"
+      }
+    },
+    "Every bay master reopens as one valid solid": {
+      "passed": true,
+      "observed": {
+        "masters": 421,
+        "solid_occurrences": 1166579,
+        "assembly_definitions": 260
+      }
+    },
+    "Shape diversity and measured corner fillets": {
+      "passed": true,
+      "observed": {
+        "nonbox_master_fraction": 0.8788598574821853,
+        "distinct_face_volume_signatures": 417,
+        "quarter_cylinder_corner_radii_mm": {
+          "Capture flange with four relieved corners": [
+            12.0,
+            12.0,
+            12.0,
+            12.0
+          ],
+          "Pocketed carriage bed": [
+            22.0,
+            22.0,
+            22.0,
+            22.0
+          ],
+          "Twin-lip recovery shoe": [
+            12.0,
+            12.0,
+            12.0,
+            12.0
+          ],
+          "Roller support cheek": [
+            6.0,
+            6.0,
+            6.0,
+            6.0
+          ],
+          "Rewind bearing pedestal": [
+            8.0,
+            8.0,
+            8.0,
+            8.0
+          ]
+        }
+      }
+    },
+    "Registered mating gaps at 0.5 mm": {
+      "passed": true,
+      "observed": {
+        "interfaces": 227,
+        "max_gap_mm": 0.4000000000001936,
+        "disconnected_service_subassemblies": {},
+        "failed": []
+      }
+    },
+    "Repaired ballast fingers have a continuous pivot ligament": {
+      "passed": true,
+      "observed": {
+        "blank_width_mm": 8,
+        "bore_mm": 4.2,
+        "remaining_each_side_mm": 1.9
+      }
+    },
+    "Opposed normals, four split leaves, active aperture": {
+      "passed": true,
+      "observed": {
+        "folds_deg": [
+          -1.000000000000763,
+          1.000000000000763
+        ],
+        "split_banks": [
+          "V100 independently pitched bank",
+          "V101 independently pitched bank",
+          "V000 independently pitched bank",
+          "V010 independently pitched bank",
+          "V001 independently pitched bank",
+          "V011 independently pitched bank",
+          "V110 independently pitched bank",
+          "V111 independently pitched bank"
+        ],
+        "ridge_mm": 87.27532464108792,
+        "native_projected_m2": 988049.2128001142
+      }
+    },
+    "Native versus independent dimensioned net stock": {
+      "passed": true,
+      "observed": {
+        "dry_CAD_kg": 2077.08748619589,
+        "drawing_dry_kg": 2077.9219261519133,
+        "difference_pct": -0.04015742581668924
+      }
+    },
+    "64-ring v5 reproduction / fresh": {
+      "passed": true,
+      "observed": {
+        "thrust_N": 4.4844123516372883e+17,
+        "mass_supported_kg": 5.687239639635437e+19,
+        "peak_K": 325.87936689993575,
+        "min_steering_reserve": 0.8793472335508061,
+        "shade_fraction_range": [
+          0.008536945780223515,
+          0.026549604662497766
+        ],
+        "braking_clock_Myr": 46.605323997630926
+      }
+    },
+    "64-ring v5 reproduction / aged": {
+      "passed": true,
+      "observed": {
+        "thrust_N": 4.371694411512635e+17,
+        "mass_supported_kg": 5.544336404523888e+19,
+        "peak_K": 347.97067672580425,
+        "min_steering_reserve": 0.8074708852555437,
+        "shade_fraction_range": [
+          0.011090123942521454,
+          0.03450154106060954
+        ],
+        "braking_clock_Myr": 47.21383160765992
+      }
+    },
+    "Service reactions include dry stock, cargo, lines and reference screen": {
+      "passed": true,
+      "observed": {
+        "parked_reaction_N": 10.536754463038344,
+        "shared_margin_kg": -3158.6947775828316,
+        "rail_stress_MPa": 4.145486635629826,
+        "rail_deflection_mm": 2.3688495060741857
+      }
+    },
+    "Scale-model cap STEP and exchange sizes": {
+      "passed": true,
+      "observed": {
+        "files_bytes": {
+          "bay.step": 31109680,
+          "cap.step": 7954619,
+          "edge_link.step": 501874
+        },
+        "ring_count": 64,
+        "cap_solid_masters": 256
+      }
+    },
+    "Web geometry, instance-aware triangles and size / engine_cap": {
+      "passed": true,
+      "observed": {
+        "bytes": 324616,
+        "mesh_masters": 64,
+        "scenes": [
+          {
+            "name": "Solar north cap",
+            "triangles": 140432,
+            "unbatched_draws": 64,
+            "duplicate_ids": []
+          }
+        ],
+        "metadata": true,
+        "meshopt": true,
+        "quantized": true,
+        "validation_errors": 0,
+        "sha256": "804b8a7cf8b550d2ee975289fbe9503cbd820e5ca1d10b963089781da34ee853",
+        "step_sha256": "7f83ece7a421f3b60be9905e3b4293c7f5b0a8540ff010e1f049dd20cf478d80",
+        "gpu_instances": 4393,
+        "largest_quaternion_norm_error": 3.79148648033123e-08,
+        "minimum_scale_determinant": 0.51511270949145,
+        "cap_max_sector_centre_radius_error_model_m": 0.21929951681079274,
+        "film_x_span_m": null
+      }
+    },
+    "Web geometry, instance-aware triangles and size / engine_ring": {
+      "passed": true,
+      "observed": {
+        "bytes": 420716,
+        "mesh_masters": 72,
+        "scenes": [
+          {
+            "name": "Local patch of a cap ring",
+            "triangles": 21248,
+            "unbatched_draws": 14,
+            "duplicate_ids": []
+          },
+          {
+            "name": "Four point service study",
+            "triangles": 8288,
+            "unbatched_draws": 121,
+            "duplicate_ids": []
+          },
+          {
+            "name": "Neighbouring tiles joined across the slot",
+            "triangles": 10896,
+            "unbatched_draws": 173,
+            "duplicate_ids": []
+          }
+        ],
+        "metadata": true,
+        "meshopt": true,
+        "quantized": true,
+        "validation_errors": 0,
+        "sha256": "b29e31e0e7d72dc4ebe050a82add13d396b493f2eb723c49cffd3b6338932137",
+        "step_sha256": "2f9338607f5e871bf6737f604c95fb7a48f82cc882d855331f2b5566208f3327",
+        "gpu_instances": 10624,
+        "largest_quaternion_norm_error": 0,
+        "minimum_scale_determinant": 124.4003981967926,
+        "cap_max_sector_centre_radius_error_model_m": 0,
+        "film_x_span_m": null
+      }
+    },
+    "Web geometry, instance-aware triangles and size / engine_bay": {
+      "passed": true,
+      "observed": {
+        "bytes": 581564,
+        "mesh_masters": 78,
+        "scenes": [
+          {
+            "name": "One kilometre mirror tile",
+            "triangles": 99128,
+            "unbatched_draws": 183,
+            "duplicate_ids": []
+          }
+        ],
+        "metadata": true,
+        "meshopt": true,
+        "quantized": true,
+        "validation_errors": 0,
+        "sha256": "20e37f0350ea4085258b5bb057287b26b033a9068ac6b4e552614dec666d5181",
+        "step_sha256": "2f9338607f5e871bf6737f604c95fb7a48f82cc882d855331f2b5566208f3327",
+        "gpu_instances": 41466,
+        "largest_quaternion_norm_error": 4.083777205288186e-08,
+        "minimum_scale_determinant": 8.352244908819623e-07,
+        "cap_max_sector_centre_radius_error_model_m": 0,
+        "film_x_span_m": 999.7199993550332
+      }
+    },
+    "Web geometry, instance-aware triangles and size / engine_detail": {
+      "passed": true,
+      "observed": {
+        "bytes": 1455644,
+        "mesh_masters": 175,
+        "scenes": [
+          {
+            "name": "Ten metre opposed-fold cell",
+            "triangles": 201468,
+            "unbatched_draws": 109,
+            "duplicate_ids": []
+          },
+          {
+            "name": "Edge latch and compliant coupling",
+            "triangles": 1004,
+            "unbatched_draws": 14,
+            "duplicate_ids": []
+          },
+          {
+            "name": "Perimeter truss and parked carriage",
+            "triangles": 9424,
+            "unbatched_draws": 141,
+            "duplicate_ids": []
+          },
+          {
+            "name": "Repair carriage and ten metre pickup head",
+            "triangles": 4136,
+            "unbatched_draws": 57,
+            "duplicate_ids": []
+          },
+          {
+            "name": "Steering drive and angle encoder",
+            "triangles": 8364,
+            "unbatched_draws": 49,
+            "duplicate_ids": []
+          },
+          {
+            "name": "Hub, power and removable ballast",
+            "triangles": 42892,
+            "unbatched_draws": 1226,
+            "duplicate_ids": []
+          }
+        ],
+        "metadata": true,
+        "meshopt": true,
+        "quantized": true,
+        "validation_errors": 0,
+        "sha256": "99c282aaf5709d6a7736bc4514dda1cf44f61a41726e1ff85e5e3a4e5d6adc1c",
+        "step_sha256": "2f9338607f5e871bf6737f604c95fb7a48f82cc882d855331f2b5566208f3327",
+        "gpu_instances": 0,
+        "largest_quaternion_norm_error": 0,
+        "minimum_scale_determinant": null,
+        "cap_max_sector_centre_radius_error_model_m": 0,
+        "film_x_span_m": null
+      }
+    },
+    "All far sectors and true-scale installed film width": {
+      "passed": true,
+      "observed": {
+        "engine_cap": {
+          "gpu_instances": 4393,
+          "largest_quaternion_norm_error": 3.79148648033123e-08,
+          "minimum_scale_determinant": 0.51511270949145,
+          "cap_max_sector_centre_radius_error_model_m": 0.21929951681079274,
+          "film_x_span_m": null
+        },
+        "engine_ring": {
+          "gpu_instances": 10624,
+          "largest_quaternion_norm_error": 0,
+          "minimum_scale_determinant": 124.4003981967926,
+          "cap_max_sector_centre_radius_error_model_m": 0,
+          "film_x_span_m": null
+        },
+        "engine_bay": {
+          "gpu_instances": 41466,
+          "largest_quaternion_norm_error": 4.083777205288186e-08,
+          "minimum_scale_determinant": 8.352244908819623e-07,
+          "cap_max_sector_centre_radius_error_model_m": 0,
+          "film_x_span_m": 999.7199993550332
+        },
+        "engine_detail": {
+          "gpu_instances": 0,
+          "largest_quaternion_norm_error": 0,
+          "minimum_scale_determinant": null,
+          "cap_max_sector_centre_radius_error_model_m": 0,
+          "film_x_span_m": null
+        }
+      }
+    },
+    "Reassembly rest pose / exploded_bay.json": {
+      "passed": true,
+      "observed": {
+        "nodes": 14,
+        "failed": []
+      }
+    },
+    "Reassembly rest pose / exploded_edge_joint.json": {
+      "passed": true,
+      "observed": {
+        "nodes": 14,
+        "failed": []
+      }
+    },
+    "Physics and carriage pytest": {
+      "passed": true,
+      "observed": "......                                                                   [100%]\n6 passed in 0.22s"
+    }
+  },
+  "physical_admission_checks": {
+    "Aged tile insertion": {
+      "passed": false,
+      "observed": -747.5009495280931
+    },
+    "Aged four-point carriage service": {
+      "passed": false,
+      "observed": -3158.6947775828316
+    },
+    "Installed corner compression factor at least one": {
+      "passed": false,
+      "observed": 0.24570708199826793
+    }
+  },
+  "flight_qualified": false,
+  "visual_rubric": {
+    "score": null,
+    "required": 9,
+    "possible": 10,
+    "required_full_marks": [
+      "function and load path",
+      "geometry integrity"
+    ],
+    "owner": "Run B comparison plates and Jason"
+  },
+  "boundaries": [
+    "Declared static fits use nearest B-rep separation. An interference or stiffness qualification requires independent tests. The registered service components have a connected contact graph. The inherited million-occurrence tile has sampled functional interfaces.",
+    "Visible triangle counts include GPU instances. Draw counts precede runtime batching. WebGL validation, lighting, mobile timing and human scoring belong to run B.",
+    "New tool hardware is a fixture proposal. Damaged-tile optics, service dynamics, material aging and recovery remain open."
+  ],
+  "source_sha256": {
+    "cad/lod.py": "2f10cd51ff46815b2ecedd9c6ed3bb2e5af123bb7132163572068f8e3b9062db",
+    "cad/cap.py": "d8d32e34c46c6b8f8b1f6151d89c825ae3a94001dcc963019259f4cb2ad98e7d",
+    "cad/exchange.py": "f5cf9e2467ffd4bef2e747542a554b02f41944f50b4fe9cf3daa6ad7cd9bd30d",
+    "cad/service_node.py": "6c8ee2aba2de1abdcf503b77a43b0e4a843fe87121dad6ded808fe1f2e20bf31",
+    "cad/labels.py": "a4d017dba05337a67d5914476bd942928108f50bf416a471ef6833ffb5dfe249",
+    "cad/inspection.py": "0d0cce868535900373ad5a54fec84fb6aac885c22c2c8f01ed6c6cefe8c60aeb",
+    "cad/edge_link.py": "0eb67237f0330ce51aea8bdac25b447d0ec369d4ff949154ea1d7fd4ee82bec8",
+    "cad/assembly.py": "e2b698889c0a6bb0559a3280f3e953f1df5b73f62e85c0cce695ff6c858e9e75",
+    "analysis/webcheck.cjs": "981d65601874d645ea1e04236fcdc963a04b657bddf6cdacef38e73ae2fc3512",
+    "analysis/budget.py": "3768ea54c9eab2a6cff5ca51ff1a79af032a6dd671c7fc46767a008328b9ef5b",
+    "analysis/gate.py": "8710a056973524b06584c0dcab1ff4089de8ca413698037efbb6c576a9302f76",
+    "analysis/test_exhibit.py": "b4cb30f4ea5a76632ad63f258bc8ccd7819a2d20d40f00de443c8c15e1e9d904",
+    "analysis/optics.py": "c658c9163399a3b8870a40d6d2c0de99c20068c0f094bcbeaf648a25dc853cfe",
+    "common.py": "a330aada9184eb7ab3f64b88e8b96eccf30fa5d443e08eac28b78e7597062770",
+    "rebuild.py": "575e788a73de410fd6c11af701bc7f5dcb31e0dce0f96b1e1a501e129c1172a6"
+  }
+}

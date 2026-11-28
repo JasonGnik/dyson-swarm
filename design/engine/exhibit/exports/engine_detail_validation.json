@@ -1,0 +1,18 @@
+{
+  "decodedMeshoptViews": 525,
+  "logicalAccessorIssues": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 1,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "NODE_MATRIX_DEFAULT",
+        "message": "Do not specify default transform matrix.",
+        "severity": 2,
+        "pointer": "/nodes/417/matrix"
+      }
+    ],
+    "truncated": false
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "devices": {
+    "desktop": {
+      "tour": {
+        "edge": {
+          "frames": 230,
+          "p95_ms": 66.69999999999709,
+          "duration_ms": 10032.800000000003
+        },
+        "cell": {
+          "frames": 52,
+          "p95_ms": 250,
+          "duration_ms": 10049.599999999999
+        },
+        "cap": {
+          "frames": 41,
+          "p95_ms": 483.3000000000029,
+          "duration_ms": 10132.800000000003
+        }
+      },
+      "views": {
+        "bay": {
+          "ready": "true",
+          "calls": "78",
+          "triangles": "99128",
+          "exploded": "false",
+          "poseIds": "14",
+          "bufferBytes": "2697952",
+          "view": "bay",
+          "readyMs": "2922.0"
+        },
+        "edge": {
+          "ready": "true",
+          "calls": "9",
+          "triangles": "1004",
+          "exploded": "false",
+          "poseIds": "14",
+          "bufferBytes": "17488",
+          "view": "edge",
+          "readyMs": "2922.0"
+        },
+        "four": {
+          "ready": "true",
+          "calls": "33",
+          "triangles": "8288",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "66172",
+          "view": "four",
+          "readyMs": "2922.0"
+        },
+        "pair": {
+          "ready": "true",
+          "calls": "35",
+          "triangles": "10896",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "73456",
+          "view": "pair",
+          "readyMs": "2922.0"
+        },
+        "station": {
+          "ready": "true",
+          "calls": "51",
+          "triangles": "9424",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "104488",
+          "view": "station",
+          "readyMs": "2922.0"
+        },
+        "drive": {
+          "ready": "true",
+          "calls": "33",
+          "triangles": "8364",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "247952",
+          "view": "drive",
+          "readyMs": "2922.0"
+        },
+        "hub": {
+          "ready": "true",
+          "calls": "72",
+          "triangles": "42892",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "202008",
+          "view": "hub",
+          "readyMs": "2922.0"
+        },
+        "cell": {
+          "ready": "true",
+          "calls": "18",
+          "triangles": "201420",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "456116",
+          "view": "cell",
+          "readyMs": "2922.0"
+        },
+        "cap": {
+          "ready": "true",
+          "calls": "65",
+          "triangles": "140434",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "439960",
+          "view": "cap",
+          "readyMs": "2922.0"
+        },
+        "ring": {
+          "ready": "true",
+          "calls": "13",
+          "triangles": "21248",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "681132",
+          "view": "ring",
+          "readyMs": "2922.0"
+        }
+      },
+      "transfer_bytes": 1549196,
+      "initial_assets": [
+        "engine_cap.glb"
+      ],
+      "ready_ms": 2922,
+      "backbuffer": [
+        1520,
+        846
+      ],
+      "samples": 4,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "screenshot_sha256": "4f896c3325652ef41f2f1a03907c858bc8075cd3588cabad3f8478819d509bd2"
+    },
+    "mobile": {
+      "tour": {
+        "edge": {
+          "frames": 601,
+          "p95_ms": 16.799999999999272,
+          "duration_ms": 10016.3
+        },
+        "cell": {
+          "frames": 68,
+          "p95_ms": 316.59999999999854,
+          "duration_ms": 10032.899999999994
+        },
+        "cap": {
+          "frames": 98,
+          "p95_ms": 216.59999999999854,
+          "duration_ms": 10082.900000000001
+        }
+      },
+      "views": {
+        "bay": {
+          "ready": "true",
+          "calls": "78",
+          "triangles": "99128",
+          "exploded": "false",
+          "poseIds": "14",
+          "bufferBytes": "2697952",
+          "view": "bay",
+          "readyMs": "2340.6"
+        },
+        "edge": {
+          "ready": "true",
+          "calls": "9",
+          "triangles": "1004",
+          "exploded": "false",
+          "poseIds": "14",
+          "bufferBytes": "17488",
+          "view": "edge",
+          "readyMs": "2340.6"
+        },
+        "four": {
+          "ready": "true",
+          "calls": "33",
+          "triangles": "8288",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "66172",
+          "view": "four",
+          "readyMs": "2340.6"
+        },
+        "pair": {
+          "ready": "true",
+          "calls": "35",
+          "triangles": "10896",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "73456",
+          "view": "pair",
+          "readyMs": "2340.6"
+        },
+        "station": {
+          "ready": "true",
+          "calls": "51",
+          "triangles": "9424",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "104488",
+          "view": "station",
+          "readyMs": "2340.6"
+        },
+        "drive": {
+          "ready": "true",
+          "calls": "33",
+          "triangles": "8364",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "247952",
+          "view": "drive",
+          "readyMs": "2340.6"
+        },
+        "hub": {
+          "ready": "true",
+          "calls": "72",
+          "triangles": "42892",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "202008",
+          "view": "hub",
+          "readyMs": "2340.6"
+        },
+        "cell": {
+          "ready": "true",
+          "calls": "18",
+          "triangles": "201420",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "456116",
+          "view": "cell",
+          "readyMs": "2340.6"
+        },
+        "cap": {
+          "ready": "true",
+          "calls": "65",
+          "triangles": "140434",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "439960",
+          "view": "cap",
+          "readyMs": "2340.6"
+        },
+        "ring": {
+          "ready": "true",
+          "calls": "13",
+          "triangles": "21248",
+          "exploded": "false",
+          "poseIds": "0",
+          "bufferBytes": "681132",
+          "view": "ring",
+          "readyMs": "2340.6"
+        }
+      },
+      "transfer_bytes": 1549196,
+      "initial_assets": [
+        "engine_cap.glb"
+      ],
+      "ready_ms": 2340.6,
+      "backbuffer": [
+        585,
+        540
+      ],
+      "samples": 4,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "screenshot_sha256": "f3eb8769b7b29a478e038ee32dbcfb262ec626fbc777f077fd40def75a269195"
+    }
+  },
+  "checks": {
+    "desktop cap-only first load": true,
+    "desktop responsive width": true,
+    "desktop cap hover": true,
+    "desktop cap click to ring": true,
+    "desktop ring hover": true,
+    "desktop ring click to bay": true,
+    "desktop bay hover": true,
+    "desktop bay click to cell": true,
+    "desktop cell extras": true,
+    "desktop bay exploded transform": true,
+    "desktop bay reassembled": true,
+    "desktop edge exploded transform": true,
+    "desktop edge reassembled": true,
+    "desktop photon overlay": true,
+    "desktop aged travel endpoint": true,
+    "desktop quadratic reversal position": true,
+    "desktop shade changes disk only": true,
+    "desktop continuous push comparison": true,
+    "mobile cap-only first load": true,
+    "mobile responsive width": true,
+    "mobile cap hover": true,
+    "mobile cap click to ring": true,
+    "mobile ring hover": true,
+    "mobile ring click to bay": true,
+    "mobile bay hover": true,
+    "mobile bay click to cell": true,
+    "mobile cell extras": true,
+    "mobile bay exploded transform": true,
+    "mobile bay reassembled": true,
+    "mobile edge exploded transform": true,
+    "mobile edge reassembled": true,
+    "mobile photon overlay": true,
+    "mobile aged travel endpoint": true,
+    "mobile quadratic reversal position": true,
+    "mobile shade changes disk only": true,
+    "mobile continuous push comparison": true
+  },
+  "errors": [],
+  "inputs": {
+    "web/engine/engine_bay.glb": "20e37f0350ea4085258b5bb057287b26b033a9068ac6b4e552614dec666d5181",
+    "web/engine/engine_cap.glb": "804b8a7cf8b550d2ee975289fbe9503cbd820e5ca1d10b963089781da34ee853",
+    "web/engine/engine_detail.glb": "99c282aaf5709d6a7736bc4514dda1cf44f61a41726e1ff85e5e3a4e5d6adc1c",
+    "web/engine/engine_ring.glb": "b29e31e0e7d72dc4ebe050a82add13d396b493f2eb723c49cffd3b6338932137",
+    "web/engine/index.html": "afd008c7211f9f03ba318df7ae4cf572800a7841055dec98efd768bec303b6bf",
+    "web/engine/main.js": "6ae503767ce5f99f653d7d0e2e7a01fb8dde1c2f57e847889a502157790597d0",
+    "web/engine/museum.css": "fde834bb256ddb505250537e5cced4bef00c324365e77059bd2464061a0d5d5d",
+    "web/engine/science.js": "012cb7ca6bed9f0698b8b9fe3385a62a904ee4956bf7721d5d8dd8226ab492f6",
+    "web/collector/vendor/meshoptimizer/LICENSE.md": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+    "web/collector/vendor/meshoptimizer/meshopt_decoder.module.js": "d7ecda608bd766b28abd3009dc740eeae3f4f72414b2eab460bb3c890815d5dd",
+    "web/collector/vendor/three/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "web/collector/vendor/three/examples/jsm/controls/OrbitControls.js": "e7fca2fe9e7670a828af9b28084669a5909445b7f36f1f26cee9bf8f2961c32c",
+    "web/collector/vendor/three/examples/jsm/environments/RoomEnvironment.js": "55f466192cc84298755a424c5e040345006b2ee1455589b3b54126c2ea4123f4",
+    "web/collector/vendor/three/examples/jsm/loaders/GLTFLoader.js": "532ac726e120039acbcd6cf54328c57acbf7b438176afaa6951257126d11bff1",
+    "web/collector/vendor/three/examples/jsm/utils/BufferGeometryUtils.js": "7bda2a8ba836b2bcf67cb938d4b9e1bb5d1b1bc616817103ed858c0b58296ce7",
+    "web/collector/vendor/three/examples/jsm/utils/SkeletonUtils.js": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+    "web/collector/vendor/three/runtime/three.core.js": "3400877b36cf38d01fbd777f3875f1b230e614f53cc2e0402d2028b5ef60b5f2",
+    "web/collector/vendor/three/runtime/three.module.js": "6f0bd1d4a62d9d5b14d2423d6ebfa1ab7140ffa637d304e5fc64695932045a4e",
+    "web/collector/museum.css": "83a6fa4e27abdc47af19e7814f077d183dfe985fc1f3e0d30ac8f51e99a111c0",
+    "web/index.html": "e11902f0da3e22b8e1893dcaddd4ca267c3e1288514bea4006dc5deb41ea1fd2",
+    "design/engine/exhibit/exports/lod.json": "bf0a4fa05faeda713b46b3e8dd2f9a65c1c33e486ae7de90cac53077863cbca6",
+    "design/engine/exhibit/exports/optical_cases.json": "179b669040d25865c61ab356aa52ee4811385f44e6612c95a99619f486590582",
+    "design/engine/exhibit/exports/mission_trace.json": "d3ea3a1c8fc4dee696df875532926de29595b7cbd15649280e643c83158e2129",
+    "design/engine/exhibit/exports/exploded_bay.json": "49788d05cf97014f22b0b05e5d7f185b9c1ca601a162b2fcadb075efcf23851a",
+    "design/engine/exhibit/exports/exploded_edge_joint.json": "d27bf27942323d8ead4b09f4f6329d99b8c85b3dd101c050ea88c8b0dcd8582f",
+    "design/engine/exhibit/exports/photon_flow.json": "708e40dd534af4c2cf5fe43e09289de085b5153ccaac1610bc99aae8b7e0880b"
+  },
+  "browser": "156.0.8078.47"
+}

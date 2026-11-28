@@ -1,0 +1,72 @@
+{
+  "renderer": "Blender 4.2.3 LTS, 0e22e4fcea03, headless Cycles CPU, 8 threads, 10 samples, OpenImageDenoise",
+  "images": {
+    "engine_over_sun.png": "f48489903640e9836e0fbdce0f4dc53ca9bedcee4c200213fa36048b307ba4ca",
+    "bay_closeup.png": "a4464fa4b9ddec7051aa3d38e00daba9d629736f5751f2240034b1ab8b1c7fb5",
+    "edge_joint_exploded.png": "b30c7aef242cd90de8091dd259cbd7bdb0f41ccb92326a7e318c34509296f4c7",
+    "how_it_pushes.png": "ff1ecd63eaa31973797b1584a136d591299c214b6742c6cdfec30d3248bdad0a",
+    "carriage.png": "90469a516a64ff414e4ebc34fc112a1765239f9757fd3e6f7c11531f467c33c4",
+    "earth_shade.png": "a2ff71a799cd832e00a7cb6eb8a8aa4c8affd1c49c4bcf38dc2b4f7edbc30fea",
+    "mission_trace.png": "dbf0aa87d6bcf15b309a6a32f96f77c4330b4791046eaad16442986c68272aaa",
+    "comparison.jpg": "d06e059509dabbeef4a88b2ddfa8f34ae6d15710686bd67290b3c5a3fe89455c"
+  },
+  "source_sha256": {
+    "design/engine/exhibit/exports/rings.json": "3846f847fe62271331120723666df1dd3de6eba258c662e42683ff5bf2ce1ea8",
+    "design/engine/exhibit/exports/inspection.json": "591f6ac6553ac3cdee6afae8de0e5b7934a0efa5fd276b64b09207db2a576cc8",
+    "design/engine/exhibit/exports/lod.json": "bf0a4fa05faeda713b46b3e8dd2f9a65c1c33e486ae7de90cac53077863cbca6",
+    "design/engine/exhibit/exports/exploded_bay.json": "49788d05cf97014f22b0b05e5d7f185b9c1ca601a162b2fcadb075efcf23851a",
+    "design/engine/exhibit/exports/exploded_edge_joint.json": "d27bf27942323d8ead4b09f4f6329d99b8c85b3dd101c050ea88c8b0dcd8582f",
+    "design/engine/exhibit/exports/photon_flow.json": "708e40dd534af4c2cf5fe43e09289de085b5153ccaac1610bc99aae8b7e0880b",
+    "design/engine/exhibit/exports/mission_trace.json": "d3ea3a1c8fc4dee696df875532926de29595b7cbd15649280e643c83158e2129",
+    "design/engine/exhibit/exports/carriage.json": "20048d5199bbcaae95dd6e05c179e70b40fbdd8446632055d4fdef039de57964",
+    "design/engine/exhibit/exports/budget.json": "207cabe7e72ef7399e1eceeb35efc4241a28ff9627283548774caaac1320b30e",
+    "design/engine/exhibit/exports/optical_cases.json": "179b669040d25865c61ab356aa52ee4811385f44e6612c95a99619f486590582",
+    "design/engine/exhibit/exports/panel_screens.json": "c219cae1dd03c3a74bc06c4968dba1326082875993bb55574a8fd02ca5400a93",
+    "design/engine/exhibit/render/letterpress.py": "6ce5111db51811c9c2d4d0d5ce4e3e43c895e98e28d57b697f794f4d9fc093cc",
+    "design/engine/exhibit/render/finishes.py": "70bdcf9f55a1ed7d0c3fb0752e17e25b5b34d1f977c3c35b2221086c200add32",
+    "design/engine/exhibit/render/tile.py": "78714696248b6158692e8a4702665645c669d4665743220a9d844a0d4540dd38",
+    "design/engine/exhibit/render/comparison.py": "2afcce808df6d26b31a2757eaf5732cf705d8fcb61557364c45dd0b57bdfe366",
+    "design/engine/exhibit/render/plates.py": "39f173ad6113b27a06841502dec4b5f620f6a6dc8e4e9b804e6ded70b2dadbd6",
+    "design/engine/exhibit/render/print_meshes.py": "edbb25e3f23eda687d5355f04074153cb2114620be21a0c94da68b391c872780",
+    "design/engine/exhibit/render/decode.cjs": "2c2ca545aab7eb480125b16dc7e52c8e0131e1791f33ed43e4ccb0f7a733f71f",
+    "design/engine/exhibit/render/cycles.sh": "1b751f715586061e6cae5cc18b0551831b6973a2fa9a5c38c6a754129de2a63a",
+    "design/swarm/satellite/v2/render/materials.py": "222f75cf4c35d8214299507f7fa89dd17c815c534b92627b8b61ac5634ad5010"
+  },
+  "rubric": [
+    [
+      "Function and load path",
+      2,
+      "The bell receives the terminal cone, jaws bear on the shoulder, and carriage wheels load the rails through the pierced gussets. The four-line pose identifies the external reactions required for service."
+    ],
+    [
+      "Form across scales",
+      1,
+      "Bands, staggered seams, dark slots and crossed chords catch distinct glints across the wide silhouette. At thumbnail size the repeated panels still read as a continuous clad dome. Only the local patch makes the independent mirrors and the width of the gaps unmistakable."
+    ],
+    [
+      "Geometry integrity",
+      1,
+      "Run A reopened 421 bay masters, checked 227 registered interfaces and reconciled the dry mass. Joint and bay reassembly pass in the browser. Full service sweeps, interference under load, retention and global fold figure are unresolved."
+    ],
+    [
+      "Materials and light",
+      2,
+      "The wide cap separates a warm grazing glint from a blue rim. The joint resolves the pale machined bell, amber sleeve and steel spindle. The Earth plate isolates illustrative film, gold MLI, two rear finishes and a copper lead under common light."
+    ],
+    [
+      "Inspection value",
+      2,
+      "Visitors can move from a selected sector to a tile and folded cell, isolate either terminal of a joined pair, and explode and restore the coupling. The print plate carries a magnified ridge profile beside the true-relief photograph."
+    ]
+  ],
+  "decision": "Provisional exhibit review. Jason’s visual sign-off is pending.",
+  "views": {
+    "engine_over_sun": "All 64 bands use the run A angular bounds and sector counts. The Sun is at their common centre with its diameter multiplied by 16. Chords, gaps and corona are illustrative.",
+    "bay_closeup": "Actual tile optical instances, folded cell, vane drive and service hardware in separate fields. The profile exaggerates vertical relief 14 times.",
+    "edge_joint_exploded": "Fine STEP tessellation, Run A parent-local offsets, one terminal across the 100 m slot.",
+    "carriage": "Installed pose. The rails and pickup continue outside the crop. 76.33 kg of process equipment is reserved but unresolved.",
+    "how_it_pushes": "Rim ray projection with cross-track deviation enlarged. 75-degree force and 34.25-degree travel case have distinct captions.",
+    "earth_shade": "Independent light layers. Model-backed percentages. Unweighed material samples include illustrative rear finishes and MLI.",
+    "mission_trace": "Fresh and aged narrow-cap traces stop at the same 4.37 ly endpoint."
+  }
+}
