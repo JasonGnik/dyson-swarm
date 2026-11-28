@@ -8,9 +8,16 @@ def add_field(scene, design):
     radius=bank['standoff_m']; limit=math.radians(layout['cap_half_angle_deg'])
     rings,sectors=12,32
     count=layout['max_one_pole_banks']
+    future=design.get('future')
+    if future:
+        fleet=future['fleet']
+        count=fleet['active_bank_capacity']
+        limit=math.radians(future['feed']['cap_half_angle_deg'])
+        bank=dict(loaded_kg=future['station']['loaded_kg']*12)
+        layout=dict(polar_cap_area_m2=fleet['cap_area_m2'])
     meta=dict(subsystem='polar station field',material='area-weighted station inventory',
               function='Select an equal-solid-angle fleet cell. Open scene 0 for one connected station.',
-              readiness='BREAKTHROUGH-NEEDED',representation='statistical occupied domain',standoff_m=radius,
+              readiness='FUTURE-TECH' if future else 'BREAKTHROUGH-NEEDED',representation='statistical occupied domain',standoff_m=radius,
               tangent_origin='pole of occupied shell; Sun is at local CAD z = -standoff_m',
               mass_basis='loaded working bank multiplied by represented bank count')
     parent=scene.scene('Active polar field at true scale',dict(meta,id='pole',mass_kg=count*bank['loaded_kg']))

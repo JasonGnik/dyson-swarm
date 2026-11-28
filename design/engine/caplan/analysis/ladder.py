@@ -8,7 +8,7 @@ from scipy.optimize import brentq
 
 BASE=Path(__file__).resolve().parents[1]
 ROOT=BASE.parents[2]
-EXPORT=BASE/'exports'
+EXPORT=BASE/'exports/run_A' if (BASE/'exports/run_A').is_dir() else BASE/'exports'
 sys.path.insert(0,str(ROOT/'design/research/calcs'))
 import breakthroughs as ref
 C,GM,M,R,L,AU,YR,MYR,D=ref.C,ref.GM,ref.M,ref.R,ref.L,ref.AU,ref.YR,ref.MYR,ref.D
@@ -24,6 +24,16 @@ def save(name,data):
     path=EXPORT/name; tmp=path.with_suffix(path.suffix+'.partial')
     tmp.write_text(json.dumps(data,indent=2,allow_nan=False)+'\n');tmp.replace(path)
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def historical_input(path):
+    original=ROOT/path
+    if EXPORT.name=='run_A':
+        if original.parent==BASE/'exports':
+            return EXPORT/original.name
+        saved=EXPORT/'sources'/(original.name+'.txt')
+        if saved.is_file():
+            return saved
+    return original
 
 def mission(force,q,total_mass):
     """Positive scalar thrust. Analytic constant-mass clock and frozen-rate rocket sensitivity."""
@@ -432,6 +442,6 @@ def produce():
              'web/sim/data/parameters.json','design/engine/caplan/analysis/ladder.py',
              'design/engine/caplan/analysis/readiness.json','design/engine/caplan/cad/hardware.py',
              'design/engine/caplan/exports/assembly.json','design/engine/caplan/exports/mass_budget.json']
-    d['source_sha256']={p:sha(ROOT/p) for p in sources}
+    d['source_sha256']={p:sha(historical_input(p)) for p in sources}
     save('caplan_design.json',d);save('swarm_requirements.json',s);save('sim_params.json',simulation(d,s))
 if __name__=='__main__':produce()

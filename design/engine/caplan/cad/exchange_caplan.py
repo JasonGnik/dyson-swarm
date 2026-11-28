@@ -37,7 +37,8 @@ def main():
             bucket[field]+=p[v]*p['count']*1e-9*p['density_kg_m3']
     save('mass_budget.json',dict(source_step_sha256=data['step_sha256'],by_subsystem=bom,
         cad_kg=sum(q['cad_kg'] for q in bom.values()),stock_kg=sum(q['stock_kg'] for q in bom.values()),
-        basis='Installed dry material including converter blanket and liquid wick charge. Dimensioned net stock versus reopened solid volume at equal density.'))
+        basis=('Installed dry material, including directly wetted tube walls and absorber sleeves. Operating lithium and plant allowances are added in the future design case.' if h.FUTURE else
+               'Installed dry material including converter blanket and liquid wick charge. Dimensioned net stock versus reopened solid volume at equal density.')))
     print('Station kg:',sum(q['cad_kg'] for q in bom.values()))
 if __name__=='__main__':
     main()

@@ -79,7 +79,7 @@ def evaluate():
         check('GLB compression, provenance, metadata and size / '+name,
               measured['bytes']<limit and annotated and compressed and not measured['errors'] and
               'KHR_mesh_quantization' in g['extensionsRequired'] and g['asset']['extras']['step_sha256']==digest,**measured)
-    gpu=json.loads(subprocess.check_output(['node',str(l.BASE/'analysis/instances.cjs')]))
+    gpu=json.loads(subprocess.check_output(['node',str(l.BASE/'analysis/instances.cjs'),str(ex)]))
     check('GPU instance inventory, right-handed placement and native metre span',
           gpu['counts']=={k:v['count'] for k,v in parts.items()} and abs(gpu['span_m']-6000)<.001 and
           gpu['normError']<1e-5 and abs(gpu['fieldBanks']-d['layout']['max_one_pole_banks'])<1,
@@ -95,7 +95,7 @@ def evaluate():
               parts=len(offsets))
     expected,sw=l.calculate()
     check('Engineering and simulator exports replay from source',all(expected[k]==v for k,v in d.items() if k in expected) and
-          sw==s and l.simulation(expected,sw)==sim and all(l.sha(l.ROOT/k)==v for k,v in d['source_sha256'].items()),
+          sw==s and l.simulation(expected,sw)==sim and all(l.sha(l.historical_input(k))==v for k,v in d['source_sha256'].items()),
           profiles=list(sim['profiles']),source_files=len(d['source_sha256']))
     secular=get('planetary_screen.json')
     branches=secular['cases']
@@ -121,7 +121,8 @@ def evaluate():
                   coverage='Registered B-rep mates and central bores. Contact distance alone admits intersecting joints. Contact area, preload, all-part collisions, deformed shapes and creep require further qualification.')
     return report
 if __name__=='__main__':
-    result=evaluate();l.save('gate_A.json',result)
+    result=evaluate()
+    if l.EXPORT.name!='run_A':l.save('gate_A.json',result)
     print(result['passed_checks'],'passed,',result['failed_checks'],'failed',
           [k for k,v in result['checks'].items() if not v['passed']])
     raise SystemExit(not result['exchange_passed'])

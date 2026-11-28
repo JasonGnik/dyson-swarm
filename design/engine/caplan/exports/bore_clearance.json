@@ -1,11 +1,11 @@
 {
-  "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "source_step_sha256": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
   "radius_fraction": 0.75,
   "minimum_gap_mm": 0.5,
   "bores": [
     {
       "bore": "intake",
-      "candidate_solid_checks": 124,
+      "candidate_solid_checks": 176,
       "minimum_tested_gap_mm": 426.2174182176542,
       "obstructions": []
     },
@@ -17,8 +17,26 @@
     },
     {
       "bore": "sunward",
-      "candidate_solid_checks": 117,
-      "minimum_tested_gap_mm": 208.86161381995092,
+      "candidate_solid_checks": 115,
+      "minimum_tested_gap_mm": 208.861613819939,
+      "obstructions": []
+    },
+    {
+      "bore": "guide stage 1",
+      "candidate_solid_checks": 39,
+      "minimum_tested_gap_mm": 3663.7269938144905,
+      "obstructions": []
+    },
+    {
+      "bore": "guide stage 2",
+      "candidate_solid_checks": 24,
+      "minimum_tested_gap_mm": 7816.118616514643,
+      "obstructions": []
+    },
+    {
+      "bore": "guide stage 3",
+      "candidate_solid_checks": 20,
+      "minimum_tested_gap_mm": 18935.58410883317,
       "obstructions": []
     }
   ],

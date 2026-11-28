@@ -1,51 +1,51 @@
 {
-  "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "source_step_sha256": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
   "modules": {
     "collector.step": {
-      "sha256": "ba0bfa1d4be2e43630232ee0fb19fa2d664f3e80c1d24a4f37f93559229e3ec3",
-      "bytes": 987130,
+      "sha256": "1b8c16a3d015e1b068e44111a866756b26ede5e22a6463693a71aa89794a2085",
+      "bytes": 1152751,
       "product": "Collector graded field assembly",
-      "masters": 55,
-      "installed_parts": 131
+      "masters": 67,
+      "installed_parts": 185
     },
     "reactor.step": {
-      "sha256": "4b260f3e009b09919c3eb090d1899a8c8f5ac21c9d4f9c5a8912daf2c8f28117",
-      "bytes": 351877,
-      "product": "Helium reaction and gamma converter cartridge",
-      "masters": 13,
-      "installed_parts": 117
+      "sha256": "a5f35f4508e833c34d043b8998c3d6b53c9dde57561731b2701471617464e172",
+      "bytes": 602040,
+      "product": "D-He3 direct conversion cartridge",
+      "masters": 34,
+      "installed_parts": 179
     },
     "main_nozzle.step": {
-      "sha256": "3d15d63282cb6d90f748a5194aac7130aea156a0c6c5215dd20a256bd14ae5e6",
+      "sha256": "676823a05b702df8b5a28898b70f47f3464f960c155f30d3c2c8b9a8d0ad79dc",
       "bytes": 985900,
       "product": "Primary Nozzle graded field assembly",
       "masters": 55,
       "installed_parts": 131
     },
     "return_nozzle.step": {
-      "sha256": "49ac7cdc2bea7028007d872da7af04a67ea4db5e7f59e7dc37fbf915da6e0697",
+      "sha256": "a85f25a9813205ac767fd5cb7c487fc072c80f05af69b50991c2eeddc506f842",
       "bytes": 985497,
       "product": "Return Nozzle graded field assembly",
       "masters": 55,
       "installed_parts": 131
     },
     "radiator.step": {
-      "sha256": "04d406bf55d67e04546d771fcd838763dbdc11ac3fb1c10faf2ab8d353009c81",
-      "bytes": 231253,
-      "product": "Refractory condenser wing",
-      "masters": 5,
-      "installed_parts": 241
+      "sha256": "8e2d7bcb23c574714242e9d19c49c023356cec3298e411022905b950c5244b92",
+      "bytes": 958508,
+      "product": "Twin manifold lithium hairpin radiator",
+      "masters": 10,
+      "installed_parts": 529
     },
     "receiver.step": {
-      "sha256": "ed413c6e5dd4c66999276b106f3369d46623aeb92b2133c804e8fc65a3596131",
-      "bytes": 204586,
+      "sha256": "1d71543ac71683f1f6eedd77e08643e538bab1f6cd3f6aa1a889b734830bab70",
+      "bytes": 204638,
       "product": "Laser service receiver and cold rejection deck",
       "masters": 6,
       "installed_parts": 52
     },
     "separator.step": {
-      "sha256": "b48bb45b292da3407f6d001a4372d4665d5d6fc55b40330e4ccd5430c92a9194",
-      "bytes": 45835,
+      "sha256": "0b6974de4f1ff5a42a1e41c2f975d6e3842e55f30f503089bad8af7deda4378a",
+      "bytes": 45851,
       "product": "Resonant ion separator and split manifold",
       "masters": 4,
       "installed_parts": 16

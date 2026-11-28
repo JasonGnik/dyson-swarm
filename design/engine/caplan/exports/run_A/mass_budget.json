@@ -1,0 +1,44 @@
+{
+  "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "by_subsystem": {
+    "structure": {
+      "cad_kg": 666382.6614612619,
+      "stock_kg": 666382.6614612495
+    },
+    "reactor": {
+      "cad_kg": 4616551.553321942,
+      "stock_kg": 4616551.553321837
+    },
+    "primary nozzle": {
+      "cad_kg": 209410.7492720809,
+      "stock_kg": 209410.74927207755
+    },
+    "separator": {
+      "cad_kg": 235178.19961387667,
+      "stock_kg": 235178.19961387076
+    },
+    "collector": {
+      "cad_kg": 441346.0176294705,
+      "stock_kg": 441346.0176295141
+    },
+    "return nozzle": {
+      "cad_kg": 117254.71710937981,
+      "stock_kg": 117254.71710937523
+    },
+    "station": {
+      "cad_kg": 776605.3576953433,
+      "stock_kg": 776605.3576939248
+    },
+    "hot radiator": {
+      "cad_kg": 20611646.464331143,
+      "stock_kg": 20611646.464331012
+    },
+    "receiver": {
+      "cad_kg": 880997.074040537,
+      "stock_kg": 880997.0740405358
+    }
+  },
+  "cad_kg": 28555372.794475034,
+  "stock_kg": 28555372.7944734,
+  "basis": "Installed dry material including converter blanket and liquid wick charge. Dimensioned net stock versus reopened solid volume at equal density."
+}

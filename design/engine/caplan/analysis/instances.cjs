@@ -1,8 +1,8 @@
 // Decode the shipped meshopt GPU transform streams, including the extension the validator skips.
 const fs = require('fs');
 const path = require('path');
-const base = path.resolve(__dirname, '..', 'exports');
-const {MeshoptDecoder} = require(path.resolve(base, '../../../swarm/satellite/v2/cad/node_modules/meshoptimizer'));
+const base = process.argv[2] || path.resolve(__dirname, '..', 'exports');
+const {MeshoptDecoder} = require(path.resolve(__dirname, '../../../swarm/satellite/v2/cad/node_modules/meshoptimizer'));
 async function check() {
     await MeshoptDecoder.ready;
     const raw = fs.readFileSync(path.join(base,'caplan_overall.glb'));

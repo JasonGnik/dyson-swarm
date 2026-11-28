@@ -1,0 +1,427 @@
+{
+  "run": "C",
+  "passed": true,
+  "passed_checks": 32,
+  "failed_checks": [],
+  "gate_scope": "Conditional on specified technology, controller performance, comet model and adopted broadband envelope. Physics sizing and exchange gate.",
+  "flight_qualified": false,
+  "biosphere_safety_established": false,
+  "fastest_under_chosen_cap_Myr": 91.59538225654771,
+  "unconditional_fastest_safe_Myr": null,
+  "checks": {
+    "fusion and electrical energy": {
+      "passed": true,
+      "observed": {
+        "gross_W": 37242912125.3406,
+        "charged_input_W": 21621760196.83709,
+        "net_nuclear_jet_fraction": 0.396197902526038,
+        "prompt_neutron_W": 2150911103.542234
+      }
+    },
+    "fuel, loaded plasma and process inventory": {
+      "passed": true,
+      "observed": {
+        "mass_kg": 12437989.611181632,
+        "escape_limit_kg": 22632457.4210661,
+        "hot_plasma_kg": 0.0012323133478378532,
+        "required_D_kg": 2.4778818489315433e+22
+      }
+    },
+    "two jet energies and escape": {
+      "passed": true,
+      "observed": {
+        "jets_W": 24501483668.021477,
+        "inlet_recovery_W": 10368000000.0
+      }
+    },
+    "local support and external thrust": {
+      "passed": true,
+      "observed": {
+        "active_force_residual_N": -1.9750520527066975e-11,
+        "standby_hover_residual_N": 0.0,
+        "whole_system_N": 3.982155961060018e+16
+      }
+    },
+    "Stefan\u2013Boltzmann and directly wetted surface": {
+      "passed": true,
+      "observed": {
+        "required_W": 42450149566.139305,
+        "available_W": 47419883538.78805,
+        "bank_area_m2": 2317239.3526760596,
+        "pump_W": 674042141.6128421
+      }
+    },
+    "end-of-braking balance in the shallower solar potential": {
+      "passed": true,
+      "observed": {
+        "residual_N": -1.9750520527066975e-11,
+        "additional_heat_W": 12370923.731899261
+      }
+    },
+    "temperature staging and auxiliaries": {
+      "passed": true,
+      "observed": {
+        "cold_W": 49905034.89876584,
+        "capacity_W": 51248836.6526795,
+        "heat_pump_work_W": 5660019.942151909,
+        "cold_parasitic_W": 4245014.956613931
+      }
+    },
+    "material and load screens": {
+      "passed": true,
+      "observed": {
+        "W_face_K": 2889.6007849481703,
+        "Mo_hoop_Pa": 366171972.8129081,
+        "magnet_hoop_Pa": 785464951.2113899,
+        "chord_stress_Pa": 70694346.81142674,
+        "guide_Euler_N": 1995431.14562014,
+        "guide_load_N": 77882.19403331881
+      }
+    },
+    "plasma pressure and charged particle access": {
+      "passed": true,
+      "observed": {
+        "vacuum_B_T": 10.811103890786892,
+        "guide_B_T": 0.0032614596581007596,
+        "acceptance_deg": 7.386083039618874
+      }
+    },
+    "captured feed and fallback": {
+      "passed": true,
+      "observed": {
+        "capture_fraction": 0.6417896800165517,
+        "isotropic_wind_multiple": 179350045924.1586,
+        "required_enrichment": 3.5,
+        "bound_turnaround_AU": 2.123231466419461
+      }
+    },
+    "distinct swarm customers and photon trim": {
+      "passed": true,
+      "observed": {
+        "sunlight_fraction": 0.006462388672872323,
+        "beam_W": 9.895209535902102e+23,
+        "customers": [
+          "lift",
+          "station_service",
+          "deuterium_supply",
+          "planetary_trim"
+        ],
+        "dipole_allowance_N": 24755149617294.832
+      }
+    },
+    "4.37 ly rest-to-rest and acceleration ceilings": {
+      "passed": true,
+      "observed": {
+        "clock_Myr": 91.59538225654771,
+        "speed_at_swap_m_s": 28.7475163509923,
+        "acceleration_events": [
+          [
+            0.0,
+            1.8e-14
+          ],
+          [
+            157788000000000.0,
+            2e-14
+          ],
+          [
+            1453154617549615.0,
+            -2e-14
+          ],
+          [
+            2890530435099230.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "planet vectors and trim authority over both legs and coast": {
+      "passed": true,
+      "observed": {
+        "Neptune_delta_e": [
+          2.5234733635651424e-05,
+          1.4736073730420218e-05
+        ],
+        "all_planets_peak_e": 0.00042686245910899146,
+        "all_planets_peak_plane_deg": 0.0037519703494965843
+      }
+    },
+    "Oort first-passage restricted-model exposure": {
+      "passed": true,
+      "observed": {
+        "finest_ratios": [
+          1.3910201853893842,
+          1.4484203307780725,
+          1.3892353202671202,
+          1.4529638232517623
+        ],
+        "evidence": [
+          "working_cloud_flux_2e-14_12_4000.json",
+          "working_cloud_flux_2e-14_14_2000.json"
+        ],
+        "limit": "Twice the integrated direct incidence of the tide-only twin, at 1 and 5 AU, two initial perihelion cuts."
+      }
+    },
+    "first five Myr cloud exposure": {
+      "passed": true,
+      "observed": {
+        "commissioning_acceleration": 1.8e-14,
+        "finest_ratios": [
+          1.663205366297205,
+          1.675709715525458,
+          1.7897691522079633,
+          1.7472542662946955
+        ]
+      }
+    },
+    "sampled Oort stripping": {
+      "passed": true,
+      "observed": {
+        "sampled_states": 131072,
+        "retention": "No additional sampled positive-energy outgoing escape beyond 200,000 AU; unobserved rare losses remain possible."
+      }
+    },
+    "Earth broadband and solar mass budgets": {
+      "passed": true,
+      "observed": {
+        "extrema_fraction": [
+          -0.003137852661579343,
+          0.005655052497572408
+        ],
+        "assumed_limit": 0.01,
+        "solar_loss_fraction": 0.0004801279608157651
+      }
+    },
+    "inventory at Mercury manufacturing scale": {
+      "passed": true,
+      "observed": {
+        "stock_sensitivity_kg": 4.238341235818507e+20,
+        "mercury_kg": 3.3e+23
+      }
+    },
+    "rooted outflow escape energy and axial momentum": {
+      "passed": true,
+      "observed": {
+        "escaping_kg_s": 64857686357.24897,
+        "terminal_m_s": 620017.6283498176,
+        "thrust_N": 3.982155961060018e+16,
+        "useful_W": 2.493271239002109e+22
+      }
+    },
+    "rooted outflow light, climate and mass": {
+      "passed": true,
+      "observed": {
+        "sunlight_W": 2.502474199389244e+23,
+        "solar_loss_fraction": 9.376349118260746e-05,
+        "climate_fraction": [
+          -0.0010155904174505288,
+          0.0008526278655883086
+        ]
+      }
+    },
+    "future paired trim beams and actuator reserve": {
+      "passed": true,
+      "observed": {
+        "rated_received_W": 1.9506726229232572e+22,
+        "available_force_per_P_over_c": 1.4141994202374712,
+        "maximum_fraction_of_rated_acceleration": 0.5953361483277263,
+        "rear_emitter_temperature_K": 892.6324916672746
+      }
+    },
+    "outflow_working paired trim beams and actuator reserve": {
+      "passed": true,
+      "observed": {
+        "rated_received_W": 3.129006531625877e+20,
+        "available_force_per_P_over_c": 1.4141994202374712,
+        "maximum_fraction_of_rated_acceleration": 0.6191041518725472,
+        "rear_emitter_temperature_K": 892.6324916672746
+      }
+    },
+    "collector stock comparison uses installed projected area": {
+      "passed": true,
+      "observed": {
+        "wet_kg": 2591.9049149456996,
+        "compute_and_cooling_kg": 1478.3148079206533,
+        "projected_m2": 471.6934876249998
+      }
+    },
+    "rooted outflow planetary response and common cloud history": {
+      "passed": true,
+      "observed": {
+        "max_Neptune_delta_e": 2.5294645052706798e-05,
+        "clock_Myr": 91.59538225654771,
+        "cloud_basis": "Identical forcing of the fixed-GM restricted cloud model."
+      }
+    },
+    "reopened STEP connectivity and stock diversity": {
+      "passed": true,
+      "observed": {
+        "masters": 246,
+        "occurrences": 21924,
+        "installed_mates": 73628,
+        "largest_gap_mm": 1.14e-07,
+        "disconnected": []
+      }
+    },
+    "native mass, six bores and provenance": {
+      "passed": true,
+      "observed": {
+        "bank_dry_kg": 78378063.75688578,
+        "minimum_clearance_mm": 208.861613819939
+      }
+    },
+    "standalone STEP exchange": {
+      "passed": true,
+      "observed": {
+        "station_bytes": 5429180,
+        "modules": {
+          "collector.step": {
+            "sha256": "1b8c16a3d015e1b068e44111a866756b26ede5e22a6463693a71aa89794a2085",
+            "bytes": 1152751,
+            "product": "Collector graded field assembly",
+            "masters": 67,
+            "installed_parts": 185
+          },
+          "reactor.step": {
+            "sha256": "a5f35f4508e833c34d043b8998c3d6b53c9dde57561731b2701471617464e172",
+            "bytes": 602040,
+            "product": "D-He3 direct conversion cartridge",
+            "masters": 34,
+            "installed_parts": 179
+          },
+          "main_nozzle.step": {
+            "sha256": "676823a05b702df8b5a28898b70f47f3464f960c155f30d3c2c8b9a8d0ad79dc",
+            "bytes": 985900,
+            "product": "Primary Nozzle graded field assembly",
+            "masters": 55,
+            "installed_parts": 131
+          },
+          "return_nozzle.step": {
+            "sha256": "a85f25a9813205ac767fd5cb7c487fc072c80f05af69b50991c2eeddc506f842",
+            "bytes": 985497,
+            "product": "Return Nozzle graded field assembly",
+            "masters": 55,
+            "installed_parts": 131
+          },
+          "radiator.step": {
+            "sha256": "8e2d7bcb23c574714242e9d19c49c023356cec3298e411022905b950c5244b92",
+            "bytes": 958508,
+            "product": "Twin manifold lithium hairpin radiator",
+            "masters": 10,
+            "installed_parts": 529
+          },
+          "receiver.step": {
+            "sha256": "1d71543ac71683f1f6eedd77e08643e538bab1f6cd3f6aa1a889b734830bab70",
+            "bytes": 204638,
+            "product": "Laser service receiver and cold rejection deck",
+            "masters": 6,
+            "installed_parts": 52
+          },
+          "separator.step": {
+            "sha256": "0b6974de4f1ff5a42a1e41c2f975d6e3842e55f30f503089bad8af7deda4378a",
+            "bytes": 45851,
+            "product": "Resonant ion separator and split manifold",
+            "masters": 4,
+            "installed_parts": 16
+          }
+        }
+      }
+    },
+    "compressed glTF caplan_overall": {
+      "passed": true,
+      "observed": {
+        "bytes": 1235804,
+        "decoded_views": 1548,
+        "errors": 0
+      }
+    },
+    "compressed glTF caplan_modules": {
+      "passed": true,
+      "observed": {
+        "bytes": 1130488,
+        "decoded_views": 702,
+        "errors": 0
+      }
+    },
+    "GPU counts, orientation, dimensions and field weight": {
+      "passed": true,
+      "observed": {
+        "span_m": 6000,
+        "represented_banks": 14532707988
+      }
+    },
+    "inspection poses cover each published subtree": {
+      "passed": true,
+      "observed": {
+        "by_scene": {
+          "reactor": true,
+          "primary": true,
+          "return": true
+        }
+      }
+    },
+    "exports replay with independent Run A baseline": {
+      "passed": true,
+      "observed": {
+        "profiles": [
+          "mirror_fresh",
+          "mirror_aged",
+          "electric_outflow",
+          "helium_report",
+          "loaded_parallel_ceiling",
+          "packed_polar_case",
+          "future",
+          "outflow_working"
+        ]
+      }
+    }
+  },
+  "evidence_sha256": {
+    "caplan_design.json": "b6d89d79a6de0801155e20b176b7893a5cca2577943fec4f3649e4d566fd290b",
+    "mass_budget.json": "bb94f127de01bd2d945af6cac2cd31492c25b0dcb4fa4073d29092788b2b40af",
+    "sim_params.json": "0778a269fd3b8cad91477e6288aec4cba2de32ae3090d98fea531195b9689ce3",
+    "swarm_requirements.json": "bbface0c0dc38c9e0e894237d1d88dad87eddbfa56fcfa32258427fc20a26849",
+    "planetary_screen.json": "ceeb5b303d8fa7e66374546e2b7df3c2415a5c33b324c73be5b057792d3cf383",
+    "working_cloud_forward.json": "af3a36950c89fefde731e26b036bd4a942d50e118c6446d11b230f41ede76dc9",
+    "startup_cloud_flux_1.8e-14_14_2000.json": "583287c2c171f8a7b18f10b4b61906fe3b18397785ca2c17d35a8516003be974",
+    "startup_cloud_flux_1.8e-14_15_1000.json": "58b68aa3e959b06c910d5fe40d1e14f811ab47d13a24479cf175923c03088cc8",
+    "working_cloud_flux_2e-14_12_4000.json": "c208ac840d3f62d37f88d8e96ab50ce230f1fa556b1e2d0c0acb30de41ff15c3",
+    "working_cloud_flux_2e-14_14_2000.json": "9fdac8e8be053ea54af3bd7c35bc2b599cb8f50d49866f1b1bc3ce0c6c0a5aef",
+    "assembly.json": "00e9168af7a48272c136282fad91ec26b78212fd360521da355b14cf9756b8fd",
+    "contacts.json": "15d27c449b011075497836f742515de894469e284bfe09321b54dba782d061d4",
+    "bore_clearance.json": "5bc570347314951065ed138c16ef46a8c412ed1648eb37262d1864c44ddb063a",
+    "caplan_station.step": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
+    "module_exchange.json": "3e1944c20ae7d273fe7b344d8ee61b3adfa9b4aac4c1f05e614f6bb8e5f990dd",
+    "caplan_overall.glb": "c4c4e3fd5512b6cd949465ba56660cefbff97ae1e34e328744d4d0329491bd4d",
+    "caplan_modules.glb": "ff15064d11a0cae021e848f4ef1a5edaffc6f0283c873978f0e809ba7287f893",
+    "gate_A.json": "38a9835963c95c8c14f080db8a6ff0926bbd12af15a59f704211981b370829b1"
+  },
+  "source_sha256": {
+    "analysis/aperture.py": "91f7872df569ca4077fe34546c9d674bee01417f550dd94a8fc1d1b168183e2a",
+    "analysis/clearance.py": "8644fc14f3e48105c5b1e646e80ca31d841c24051a86480610fa6a75d04fa713",
+    "analysis/cloud_flux.py": "f411736ba443292e365a648f1478aba307b0ec45ee13c20104ecdc8eca8eb04d",
+    "analysis/cloud_history.py": "5fac73949de8efb4242cef0043aac41db610da904037385ffe4953939b1ff97d",
+    "analysis/future.py": "9f76775e8490bbada233f7dde7b1f0e43c32fbb9959850c729069269e71f0376",
+    "analysis/future_planets.py": "93fa960ed6c59d24b69d944353fc0c86890a16861f34b0229b09ac8e733aba4b",
+    "analysis/gate.py": "91da8f0d4de31448441c00607b5ec9605a9d61490c64cec0ab40269c57841e7b",
+    "analysis/gate_C.py": "6ff43aebea401e2d0a36f18ab4a7203cfa2e818652a3ef09e51b8a7ae40019bf",
+    "analysis/ladder.py": "e3d76822591f531c28b1dce85de2aec677e5a1892ccfd15a3a097758c928b099",
+    "analysis/outflow.py": "ce6a22abb3c14e57ff982a57bbeb69ef0cccb0ae7c9283a902899b0edcb315dd",
+    "analysis/planetary.py": "9792e6a1edea0f3e324fbcb33844755c3ae3de41dbc75ddf43e8d7808b4e0bf0",
+    "analysis/schedule.py": "9524145ee2267a3146ec32f8d8cb5f40d93499110f6986bf50028cec98e5dc76",
+    "analysis/test_future.py": "3b31b912c9f8701b41e055b6c0c787e8838993a4f408019dc628f4a6378930b9",
+    "analysis/test_ladder.py": "83d7ec69514466948653e6deda3f6247a4edd9d1a7578000129739676fe07e34",
+    "cad/exchange_caplan.py": "604f746e282628cfb1917fad4cbededc3a45fa40deacafdf30fb10c0af1eec94",
+    "cad/future_geometry.py": "d0d0605796096ef74ea0968af1b52f4ef5c326bbb0de8ef37583f29e671857f1",
+    "cad/hardware.py": "e58b17ceb357867cacfe235c2fc496badd03dc8a03ad99615feb5687f674913f",
+    "cad/meshes.py": "11569135f7379a8d3dc706d77fe1d17e5ab380221b80bbf8a95d6fdd8782293b",
+    "cad/modules_step.py": "1a935c7cb64a55d3dc55093cbab1436a2a197bdd436eb49fb0b03633ca95004e",
+    "cad/polar_field.py": "2f3cd330488b7e5477f4c9c91e47c5e1d30b6ba460741ecfde477186f3cadfac",
+    "analysis/future_assumptions.json": "b5d7eb9cafe7e093053e06a7a5785ee00adf9d7bc59c2d1b2734a4599e19abe4"
+  },
+  "unresolved": [
+    "Steady D\u2013He3 net plant gain, neutron/magnet lifetime, stressed hot-loop creep, isolation and repair.",
+    "Guided charge-neutral delivery and safe off-axis tails, long-term deep Jovian isotope recovery.",
+    "Rooted polar escape efficiency, plume divergence, tug relay recoil and angular momentum, low-loss high-flux films and off-axis beam tails.",
+    "Orbital control fidelity, climatic spectra and particle dose, actual Oort population, Galactic encounters and real-time swarm illumination."
+  ]
+}

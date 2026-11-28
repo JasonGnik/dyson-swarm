@@ -1,7 +1,7 @@
 {
   "scene": "return",
   "model": "caplan_modules.glb",
-  "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "source_step_sha256": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
   "frame": "add to local node translation in STEP-aligned scene-parent axes (m), before scene Y-up transform",
   "interpolate": "installed + t * delta_m, 0 <= t <= 1; keep rotation and scale",
   "hide_for_bore_inspection": [],

@@ -1,12 +1,18 @@
 {
   "scene": "reactor",
   "model": "caplan_modules.glb",
-  "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "source_step_sha256": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
   "frame": "add to local node translation in STEP-aligned scene-parent axes (m), before scene Y-up transform",
   "interpolate": "installed + t * delta_m, 0 <= t <= 1; keep rotation and scale",
   "hide_for_bore_inspection": [
     "reactor/shell",
     "reactor/blanket",
+    "reactor/field0-pin0",
+    "reactor/field0-pin1",
+    "reactor/field0-pin2",
+    "reactor/field0-pin3",
+    "reactor/field0-pin4",
+    "reactor/field0-pin5",
     "reactor/field0",
     "reactor/field0-ins",
     "reactor/field0-w0",
@@ -16,6 +22,12 @@
     "reactor/field0-w4",
     "reactor/field0-jacket",
     "reactor/field0-lid",
+    "reactor/field1-pin0",
+    "reactor/field1-pin1",
+    "reactor/field1-pin2",
+    "reactor/field1-pin3",
+    "reactor/field1-pin4",
+    "reactor/field1-pin5",
     "reactor/field1",
     "reactor/field1-ins",
     "reactor/field1-w0",
@@ -25,6 +37,12 @@
     "reactor/field1-w4",
     "reactor/field1-jacket",
     "reactor/field1-lid",
+    "reactor/field2-pin0",
+    "reactor/field2-pin1",
+    "reactor/field2-pin2",
+    "reactor/field2-pin3",
+    "reactor/field2-pin4",
+    "reactor/field2-pin5",
     "reactor/field2",
     "reactor/field2-ins",
     "reactor/field2-w0",
@@ -34,6 +52,12 @@
     "reactor/field2-w4",
     "reactor/field2-jacket",
     "reactor/field2-lid",
+    "reactor/field3-pin0",
+    "reactor/field3-pin1",
+    "reactor/field3-pin2",
+    "reactor/field3-pin3",
+    "reactor/field3-pin4",
+    "reactor/field3-pin5",
     "reactor/field3",
     "reactor/field3-ins",
     "reactor/field3-w0",
@@ -43,6 +67,12 @@
     "reactor/field3-w4",
     "reactor/field3-jacket",
     "reactor/field3-lid",
+    "reactor/field4-pin0",
+    "reactor/field4-pin1",
+    "reactor/field4-pin2",
+    "reactor/field4-pin3",
+    "reactor/field4-pin4",
+    "reactor/field4-pin5",
     "reactor/field4",
     "reactor/field4-ins",
     "reactor/field4-w0",
@@ -52,6 +82,12 @@
     "reactor/field4-w4",
     "reactor/field4-jacket",
     "reactor/field4-lid",
+    "reactor/field5-pin0",
+    "reactor/field5-pin1",
+    "reactor/field5-pin2",
+    "reactor/field5-pin3",
+    "reactor/field5-pin4",
+    "reactor/field5-pin5",
     "reactor/field5",
     "reactor/field5-ins",
     "reactor/field5-w0",
@@ -60,7 +96,9 @@
     "reactor/field5-w3",
     "reactor/field5-w4",
     "reactor/field5-jacket",
-    "reactor/field5-lid"
+    "reactor/field5-lid",
+    "reactor/bias",
+    "reactor/hoop"
   ],
   "parts": [
     {
@@ -80,11 +118,107 @@
       ]
     },
     {
+      "id": "reactor/end-header",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
       "id": "reactor/liner",
       "delta_m": [
         0,
         0,
         19
+      ]
+    },
+    {
+      "id": "reactor/absorber1",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber2",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber3",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber4",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber5",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber6",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber7",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber8",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber9",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber10",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/absorber11",
+      "delta_m": [
+        0,
+        0,
+        0
       ]
     },
     {
@@ -504,6 +638,54 @@
       ]
     },
     {
+      "id": "reactor/field0-pin0",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin1",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin2",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin3",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin4",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field0-pin5",
+      "delta_m": [
+        0,
+        0,
+        -11.700000000000001
+      ]
+    },
+    {
       "id": "reactor/field0",
       "delta_m": [
         0,
@@ -573,6 +755,54 @@
         0,
         0,
         -11.0409
+      ]
+    },
+    {
+      "id": "reactor/field1-pin0",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin1",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin2",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin3",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin4",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field1-pin5",
+      "delta_m": [
+        0,
+        0,
+        -7.0200000000000005
       ]
     },
     {
@@ -648,6 +878,54 @@
       ]
     },
     {
+      "id": "reactor/field2-pin0",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin1",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin2",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin3",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin4",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field2-pin5",
+      "delta_m": [
+        0,
+        0,
+        -2.3400000000000003
+      ]
+    },
+    {
       "id": "reactor/field2",
       "delta_m": [
         0,
@@ -717,6 +995,54 @@
         0,
         0,
         -1.6809
+      ]
+    },
+    {
+      "id": "reactor/field3-pin0",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin1",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin2",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin3",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin4",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
+      ]
+    },
+    {
+      "id": "reactor/field3-pin5",
+      "delta_m": [
+        0,
+        0,
+        2.3400000000000003
       ]
     },
     {
@@ -792,6 +1118,54 @@
       ]
     },
     {
+      "id": "reactor/field4-pin0",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin1",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin2",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin3",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin4",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
+      "id": "reactor/field4-pin5",
+      "delta_m": [
+        0,
+        0,
+        7.0200000000000005
+      ]
+    },
+    {
       "id": "reactor/field4",
       "delta_m": [
         0,
@@ -861,6 +1235,54 @@
         0,
         0,
         7.6791
+      ]
+    },
+    {
+      "id": "reactor/field5-pin0",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin1",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin2",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin3",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin4",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
+      ]
+    },
+    {
+      "id": "reactor/field5-pin5",
+      "delta_m": [
+        0,
+        0,
+        11.700000000000001
       ]
     },
     {
@@ -993,6 +1415,118 @@
     },
     {
       "id": "reactor/riser7",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/isolator0",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup0",
+      "delta_m": [
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "id": "reactor/isolator1",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup1",
+      "delta_m": [
+        0,
+        0,
+        10
+      ]
+    },
+    {
+      "id": "reactor/isolator2",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup2",
+      "delta_m": [
+        0,
+        0,
+        12
+      ]
+    },
+    {
+      "id": "reactor/isolator3",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup3",
+      "delta_m": [
+        0,
+        0,
+        14
+      ]
+    },
+    {
+      "id": "reactor/isolator4",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/pickup4",
+      "delta_m": [
+        0,
+        0,
+        16
+      ]
+    },
+    {
+      "id": "reactor/bias",
+      "delta_m": [
+        0,
+        0,
+        26
+      ]
+    },
+    {
+      "id": "reactor/hoop",
+      "delta_m": [
+        0,
+        0,
+        -26
+      ]
+    },
+    {
+      "id": "reactor/endtie-1",
+      "delta_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reactor/endtie1",
       "delta_m": [
         0,
         0,

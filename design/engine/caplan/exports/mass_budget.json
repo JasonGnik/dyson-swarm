@@ -1,13 +1,13 @@
 {
-  "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "source_step_sha256": "3dd6d8052dfff91ca8f8cd3c891b0d46b6669c16e89743565b06ccd9ed159be0",
   "by_subsystem": {
     "structure": {
-      "cad_kg": 666382.6614612619,
-      "stock_kg": 666382.6614612495
+      "cad_kg": 3684181.4848549473,
+      "stock_kg": 3684181.4848548677
     },
     "reactor": {
-      "cad_kg": 4616551.553321942,
-      "stock_kg": 4616551.553321837
+      "cad_kg": 11903285.117837626,
+      "stock_kg": 11903285.117837522
     },
     "primary nozzle": {
       "cad_kg": 209410.7492720809,
@@ -18,27 +18,27 @@
       "stock_kg": 235178.19961387076
     },
     "collector": {
-      "cad_kg": 441346.0176294705,
-      "stock_kg": 441346.0176295141
+      "cad_kg": 6958441.907262651,
+      "stock_kg": 6958441.907263109
     },
     "return nozzle": {
       "cad_kg": 117254.71710937981,
       "stock_kg": 117254.71710937523
     },
     "station": {
-      "cad_kg": 776605.3576953433,
-      "stock_kg": 776605.3576939248
+      "cad_kg": 5291738.039112836,
+      "stock_kg": 5291738.039111231
     },
     "hot radiator": {
-      "cad_kg": 20611646.464331143,
-      "stock_kg": 20611646.464331012
+      "cad_kg": 49097576.46778184,
+      "stock_kg": 49097612.59654969
     },
     "receiver": {
       "cad_kg": 880997.074040537,
       "stock_kg": 880997.0740405358
     }
   },
-  "cad_kg": 28555372.794475034,
-  "stock_kg": 28555372.7944734,
-  "basis": "Installed dry material including converter blanket and liquid wick charge. Dimensioned net stock versus reopened solid volume at equal density."
+  "cad_kg": 78378063.75688578,
+  "stock_kg": 78378099.88565227,
+  "basis": "Installed dry material, including directly wetted tube walls and absorber sleeves. Operating lithium and plant allowances are added in the future design case."
 }

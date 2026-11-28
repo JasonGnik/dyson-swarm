@@ -6,7 +6,7 @@
   "force_unit": "N",
   "coordinate_frame": "J2000 ecliptic, heliocentric local states; displacement relative to unforced barycentre",
   "planetary_screen_file": "planetary_screen.json",
-  "case_policy": "Mutually exclusive. All cases use ideal reversal; permission to thrust in a physical-admission mode is false.",
+  "case_policy": "Per-profile hardware and data. Run A profiles use the archived geometry. Run C feedback uses signed acceleration and changing mass. Flight qualification pending.",
   "active_flight_admitted": false,
   "axis_convention": "outward jet points along polar axis; Sun acceleration has opposite sign",
   "profiles": {
@@ -64,7 +64,9 @@
         }
       ],
       "displacement_axis": "positive along first-leg Sun direction",
-      "duty": 1.0
+      "duty": 1.0,
+      "hardware_model": "run_A/caplan_overall.glb",
+      "module_model": "run_A/caplan_modules.glb"
     },
     "mirror_aged": {
       "mission": {
@@ -120,7 +122,9 @@
         }
       ],
       "displacement_axis": "positive along first-leg Sun direction",
-      "duty": 1.0
+      "duty": 1.0,
+      "hardware_model": "run_A/caplan_overall.glb",
+      "module_model": "run_A/caplan_modules.glb"
     },
     "electric_outflow": {
       "mission": {
@@ -176,7 +180,9 @@
         }
       ],
       "displacement_axis": "positive along first-leg Sun direction",
-      "duty": 1.0
+      "duty": 1.0,
+      "hardware_model": "run_A/caplan_overall.glb",
+      "module_model": "run_A/caplan_modules.glb"
     },
     "helium_report": {
       "mission": {
@@ -232,7 +238,9 @@
         }
       ],
       "displacement_axis": "positive along first-leg Sun direction",
-      "duty": 1.0
+      "duty": 1.0,
+      "hardware_model": "run_A/caplan_overall.glb",
+      "module_model": "run_A/caplan_modules.glb"
     },
     "loaded_parallel_ceiling": {
       "mission": {
@@ -289,7 +297,9 @@
         }
       ],
       "displacement_axis": "positive along first-leg Sun direction",
-      "duty": 1.0
+      "duty": 1.0,
+      "hardware_model": "run_A/caplan_overall.glb",
+      "module_model": "run_A/caplan_modules.glb"
     },
     "packed_polar_case": {
       "mission": {
@@ -346,7 +356,813 @@
         }
       ],
       "displacement_axis": "positive along first-leg Sun direction",
-      "duty": 1.0
+      "duty": 1.0,
+      "hardware_model": "run_A/caplan_overall.glb",
+      "module_model": "run_A/caplan_modules.glb"
+    },
+    "future": {
+      "mission": {
+        "thrust_N": 3.982155961060018e+16,
+        "acceleration_m_s2": 2e-14,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 91.59538225654771,
+        "turn_s": 1453154617549615.0,
+        "arrival_s": 2890530435099230.0,
+        "peak_m_s": 28.7475163509923,
+        "mass_flow_export_kg_s": 332184804148.37714,
+        "mission_loss_kg": 9.547159553026836e+26,
+        "solar_loss_fraction": 0.0004801279608157651,
+        "basis": "Straight polar displacement with braking. Flow and power ratings at cruise acceleration and departure mass. Mass feedback includes background radiation and natural wind.",
+        "acceleration_events_SI": [
+          [
+            0.0,
+            1.8e-14
+          ],
+          [
+            157788000000000.0,
+            2e-14
+          ],
+          [
+            1453154617549615.0,
+            -2e-14
+          ],
+          [
+            2890530435099230.0,
+            0.0
+          ]
+        ],
+        "reference_peak_force_N": 3.982155961060018e+16,
+        "actual_departure_force_N": 3.5839403649540156e+16,
+        "ramp_s": 0.0,
+        "end_inertial_mass_kg": 1.9901071376567316e+30,
+        "natural_loss_kg": 1.6126917974572669e+25,
+        "mass_decay_k_s": 1.668366620477377e-19,
+        "background_b": 0.016795543760277417,
+        "effective_full_rate_seconds": 2874050659091077.0,
+        "optimality": "Minimum time for the two adopted acceleration ceilings and immediate reversal. Global optimum over directions, exposure limits and actual populations is unknown.",
+        "full_power_reference_fraction": 0.952380952378534,
+        "initial_throttle_fraction": 0.8571428571406806,
+        "terminal_throttle_fraction": 0.9519165746548571,
+        "reversal": "pre-supported antipodal banks exchange roles",
+        "dispatch_model": "Active train count is the full-reference count times abs(a)/a_cap times the propagated mass ratio."
+      },
+      "case_description": "Run C conditional design, quantified planet and cloud screens.",
+      "parameter_source": "future",
+      "hardware_model": "caplan_overall.glb",
+      "module_model": "caplan_modules.glb",
+      "hardware": {
+        "active_bank_capacity": 14532707988,
+        "installed_antipodal_banks": 29065415976,
+        "trains_per_bank": 12,
+        "reactors_per_train": 1,
+        "active_equivalent_trains": 166088091291.00684,
+        "capacity_trains_per_pole": 174392495856,
+        "total_installed_reactors": 348784991712,
+        "loaded_mass_both_poles_kg": 4.3381841034499277e+18,
+        "cap_area_m2": 1.035455444145e+17,
+        "cap_mean_axial_cosine": 0.9999976988191827,
+        "cruise_reference_force_N": 3.982155961060018e+16,
+        "initial_system_force_N": 3.5839403649540156e+16
+      },
+      "station": {
+        "outer_guide_spar_euler_N": 1995431.14562014,
+        "outer_guide_spar_load_N": 77882.19403331881,
+        "mass": {
+          "dry_reopened_kg": 6531505.313073815,
+          "liquid_charge_kg": 4097778.74927131,
+          "engineering_reserve_kg": 1306301.0626147632,
+          "blanket_and_heat_exchanger_kg": 500000.0,
+          "H_buffer_kg": 1800.0,
+          "He_buffer_kg": 600.0,
+          "D_buffer_kg": 4.4849894294844725,
+          "hot_plasma_kg": 0.0012323133478378532
+        },
+        "loaded_kg": 12437989.611181632,
+        "max_loaded_for_escape_kg": 22632457.4210661,
+        "hover_margin_kg": 10194467.80988447,
+        "standoff_m": 59839148280.0,
+        "gravity_m_s2": 0.03706302198845501,
+        "weight_N": 460989.48245139973,
+        "gross_solar_kg_s": 8.0,
+        "primary_kg_s": 2.0000514952165953,
+        "return_H_kg_s": 6.0,
+        "mass_defect_kg_s": 4.1438328263860204e-07,
+        "captured_inlet_m_s": 60000.0,
+        "primary_local_m_s": 138196.11202641812,
+        "primary_infinity_m_s": 121088.91791685228,
+        "return_local_m_s": 42437.509182018766,
+        "primary_cosine": 0.99,
+        "return_cosine": 0.9999904807207345,
+        "incident_light_N": 2.1982926878799307,
+        "inlet_N": 480000.0,
+        "common_acceleration_m_s2": -2e-14,
+        "return_recoil_N": 254622.63124510518,
+        "primary_recoil_N": -273635.3470866421,
+        "external_axial_N": 239762.2306204224,
+        "primary_W": 19098657111.299694,
+        "return_W": 5402826556.721782,
+        "available_jet_W": 24501483668.021492,
+        "intake_recovered_dc_W": 10368000000.0,
+        "inlet_kinetic_W": 14400000000.0,
+        "ionization_J_kg": 1449912052.231773,
+        "surface_to_mouth_J_kg": 191793110063.79422,
+        "return_solar_heat_W": 1136662014626.0964,
+        "hot_loop": {
+          "hot_load_W": 42450149566.139305,
+          "rated_heat_capacity_W": 47419883538.78805,
+          "emitting_surface_m2": 193103.27938967163,
+          "required_surface_m2": 172865.52559958168,
+          "bank_surface_m2": 2317239.3526760596,
+          "bank_required_surface_m2": 2074386.3071949799,
+          "bank_hot_load_W": 509401794793.67163,
+          "coolant_volume_m3": 9529.718021561186,
+          "coolant_cp_J_kg_K": 4050.0,
+          "coolant_density_kg_m3": 430.0,
+          "hot_inlet_K": 1890.0,
+          "cold_outlet_K": 1620.0,
+          "min_emitting_wall_K": 1600.0,
+          "emissivity": 0.85,
+          "sky_factor": 0.78,
+          "net_surface_flux_W_m2": 245567.46881080858,
+          "tube_wall_drop_K": 3.768536981895337,
+          "liquid_film_drop_K": 4.885140532086548,
+          "circulation_kg_s": 38820.43856071267,
+          "tube_velocity_m_s": 12.986959403784919,
+          "trunk_velocity_m_s": 18.639020312689173,
+          "max_loop_pressure_drop_Pa": 5972897.404345063,
+          "pump_electric_W": 674042141.6128421,
+          "cold_end_pressure_Pa": 1500000.0,
+          "max_pressure_Pa": 7472897.404345063,
+          "tube_hoop_stress_Pa": 366171972.8129081,
+          "header_hoop_stress_Pa": 328807485.7911827,
+          "hot_lithium_vapor_pressure_bound_Pa": 1000000.0,
+          "Mo_melting_K": 2896.0,
+          "assumed_Mo_membrane_allowable_Pa": 600000000.0,
+          "thermal_conductivity_W_mK": 70.0,
+          "cold_service_W": 40000000.0,
+          "cold_capacity_W": 51248836.6526795,
+          "max_hot_to_cold_fraction": 0.00026498932907534974,
+          "absorber_peak_flux_W_m2": 119952094.1937804,
+          "absorber_film_target_W_m2K": 200000.0,
+          "core_pressure_max_Pa": 1850000.0,
+          "core_barrel_hoop_Pa": 526721428.57142854,
+          "first_wall_support_pitch_m": 0.0012,
+          "local_W_plate_stress_Pa": 22200000.0,
+          "active_cassette_flow_area_m2": 20.0,
+          "cassette_max_velocity_m_s": 4.514004483803799,
+          "absorber_face_upper_K": 2889.6007849481703,
+          "tungsten_melt_K": 3695.0,
+          "process_balance": "Separate prompt and capture power. Full ion recombination charged as heat. Effective exposed emissivity regulated below full capacity to achieve equilibrium.",
+          "cold_coupling_target": 0.0001,
+          "cooled_magnet_K": 300.0,
+          "magnet_refrigeration_electric_budget_W": 8000000.0,
+          "cold_parasitic_W": 4245014.956613931,
+          "magnet_pump_work_W": 5660019.942151909,
+          "cold_total_conservative_W": 49905034.89876584
+        },
+        "station_pitch_moment_Nm": 70359011.89989632,
+        "chord_stress_Pa": 70694346.81142674,
+        "chord_pinned_buckle_Pa": 155339677.5896257,
+        "local_truss_limit_Pa": 900000000.0,
+        "standby": {
+          "captured_kg_s": 3.8803826274354383,
+          "return_kg_s": 3.8803826274354383,
+          "return_m_s": 58800.0,
+          "heat_upper_W": 5902807212.473033,
+          "solar_impact_W": 738327845140.887,
+          "mode": "Elastic magnetic turn of bound feed; neutralize and return all species. Reactor off; measure spill and zero net axial radiation."
+        },
+        "field_arrays": {
+          "intake": {
+            "ring_bore_radii_m": [
+              3.14,
+              7.2,
+              13.8,
+              22
+            ],
+            "length_m": 26,
+            "turns_per_ring": 8,
+            "series_current_A": 104119.94360917687,
+            "required_pressure_field_T": [
+              0.19734946975768927,
+              0.08606629653321449,
+              0.044904154712981474,
+              0.028167151592688382
+            ],
+            "vacuum_axis_field_T": [
+              0.19734946975768927,
+              0.11331083466206276,
+              0.07694511299697242,
+              0.05119126068644918
+            ],
+            "engineering_current_A_mm2": 96.40735519368229,
+            "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open."
+          },
+          "main": {
+            "ring_bore_radii_m": [
+              3.12,
+              4.15,
+              5.9,
+              8.4
+            ],
+            "length_m": 18,
+            "turns_per_ring": 8,
+            "series_current_A": 78538.64853077303,
+            "required_pressure_field_T": [
+              0.15071584071681204,
+              0.11330925856300085,
+              0.07970058017567008,
+              0.05598016940910161
+            ],
+            "vacuum_axis_field_T": [
+              0.15071584071681204,
+              0.13837021537518118,
+              0.11131149854203384,
+              0.0738701150279931
+            ],
+            "engineering_current_A_mm2": 72.72097086182688,
+            "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open."
+          },
+          "hydrogen": {
+            "ring_bore_radii_m": [
+              1.75,
+              2.3,
+              3.2,
+              4.55
+            ],
+            "length_m": 13.2,
+            "turns_per_ring": 8,
+            "series_current_A": 83730.18447148347,
+            "required_pressure_field_T": [
+              0.2579036642424668,
+              0.1962310488801378,
+              0.14104106638259903,
+              0.09919371701633338
+            ],
+            "vacuum_axis_field_T": [
+              0.2579036642424668,
+              0.22648517020773448,
+              0.18394736077865187,
+              0.12204648450190621
+            ],
+            "engineering_current_A_mm2": 77.52794858470692,
+            "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open."
+          }
+        },
+        "end_of_braking_balance": {
+          "solar_mass_ratio": 0.9995117615795591,
+          "gravity_m_s2": 0.037044926397142595,
+          "primary_local_m_s": 138188.2763828929,
+          "active_H_local_m_s": 42397.41084191229,
+          "standby_captured_upper_kg_s": 3.878488066518328,
+          "jet_power_surplus_to_hot_W": 12370923.731899261
+        }
+      },
+      "standoff_m": 59839148280.0,
+      "readiness": "FUTURE-TECH",
+      "gross_lift_kg_s": 3174932025637.1655,
+      "return_H_kg_s": 996528547746.041,
+      "escaping_material_kg_s": 332184735324.2486,
+      "primary_infinity_m_s": 121088.91791685228,
+      "primary_local_m_s": 138196.11202641812,
+      "return_station_m_s": 42437.509182018766,
+      "standby": {
+        "captured_kg_s": 3.8803826274354383,
+        "return_kg_s": 3.8803826274354383,
+        "return_m_s": 58800.0,
+        "heat_upper_W": 5902807212.473033,
+        "solar_impact_W": 738327845140.887,
+        "mode": "Elastic magnetic turn of bound feed; neutralize and return all species. Reactor off; measure spill and zero net axial radiation."
+      },
+      "planetary_trim": {
+        "planets": {
+          "Mercury": {
+            "rated_acceleration_m_s2": 3e-12,
+            "planet_force_N": 990300191076.2179,
+            "separation_m": 24397000.0,
+            "active_tug_mass_kg": 26785832592351.723,
+            "finite_disk_gravity_factor": 0.9988108081647202,
+            "minimum_axial_projection": 0.9992071006200186,
+            "collecting_surface_m2": 2968845284406.0903,
+            "available_mass_per_surface_kg_m2": 9.02230666348454,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 6.672609931510345,
+            "previous_acceleration_rating_m_s2": 5e-12,
+            "previous_optical_rating_W": 9.8961509480203e+20,
+            "delivered_optical_W": 2.96884528440609e+20
+          },
+          "Venus": {
+            "rated_acceleration_m_s2": 2.5e-13,
+            "planet_force_N": 1216826453710.5015,
+            "separation_m": 60518000.0,
+            "active_tug_mass_kg": 13721660645481.316,
+            "finite_disk_gravity_factor": 0.9997622738953993,
+            "minimum_axial_projection": 0.9998415117435132,
+            "collecting_surface_m2": 3647953935172.9443,
+            "available_mass_per_surface_kg_m2": 3.761467630711952,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 6.893008303699486,
+            "previous_acceleration_rating_m_s2": 8e-13,
+            "previous_optical_rating_W": 2.3346905185106849e+21,
+            "delivered_optical_W": 3.6479539351729445e+20
+          },
+          "EMB": {
+            "rated_acceleration_m_s2": 2e-13,
+            "planet_force_N": 1209125258454.0703,
+            "separation_m": 63710000.0,
+            "active_tug_mass_kg": 12165558792968.45,
+            "finite_disk_gravity_factor": 0.9997868500128958,
+            "minimum_axial_projection": 0.9998578966427975,
+            "collecting_surface_m2": 3624866332618.31,
+            "available_mass_per_surface_kg_m2": 3.356139972251345,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 6.902465526596948,
+            "previous_acceleration_rating_m_s2": 8e-13,
+            "previous_optical_rating_W": 2.899893066094648e+21,
+            "delivered_optical_W": 3.62486633261831e+20
+          },
+          "Mars": {
+            "rated_acceleration_m_s2": 6e-13,
+            "planet_force_N": 385014540694.90436,
+            "separation_m": 33895000.0,
+            "active_tug_mass_kg": 10330490747320.867,
+            "finite_disk_gravity_factor": 0.9997602148813656,
+            "minimum_axial_projection": 0.9998401389946464,
+            "collecting_surface_m2": 1154244555206.664,
+            "available_mass_per_surface_kg_m2": 8.950001713866628,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 6.892238649345758,
+            "previous_acceleration_rating_m_s2": 8e-13,
+            "previous_optical_rating_W": 3.0779854805511045e+20,
+            "delivered_optical_W": 1.154244555206664e+20
+          },
+          "Jupiter": {
+            "rated_acceleration_m_s2": 2e-15,
+            "planet_force_N": 3797035317561.3926,
+            "separation_m": 699110000.0,
+            "active_tug_mass_kg": 14645955670054.793,
+            "finite_disk_gravity_factor": 0.999994439894672,
+            "minimum_axial_projection": 0.9999962932608247,
+            "collecting_surface_m2": 11383225509645.404,
+            "available_mass_per_surface_kg_m2": 1.2866261550950355,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.043840032722769,
+            "previous_acceleration_rating_m_s2": 5e-14,
+            "previous_optical_rating_W": 5.691612754822702e+22,
+            "delivered_optical_W": 1.1383225509645404e+21
+          },
+          "Saturn": {
+            "rated_acceleration_m_s2": 1e-13,
+            "planet_force_N": 56845788834484.516,
+            "separation_m": 582320000.0,
+            "active_tug_mass_kg": 508124097642570.9,
+            "finite_disk_gravity_factor": 0.9998800365114628,
+            "minimum_axial_projection": 0.9999200232748863,
+            "collecting_surface_m2": 170419387616390.66,
+            "available_mass_per_surface_kg_m2": 2.981609690948686,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 6.944587520474499,
+            "previous_acceleration_rating_m_s2": 1e-13,
+            "previous_optical_rating_W": 3.4083877523278134e+22,
+            "delivered_optical_W": 1.7041938761639067e+22
+          },
+          "Uranus": {
+            "rated_acceleration_m_s2": 6e-15,
+            "planet_force_N": 520913629893.7716,
+            "separation_m": 253620000.0,
+            "active_tug_mass_kg": 5782491996335.395,
+            "finite_disk_gravity_factor": 0.9999942040047431,
+            "minimum_axial_projection": 0.9999961360006737,
+            "collecting_surface_m2": 1561659775115.5605,
+            "available_mass_per_surface_kg_m2": 3.7027860283508285,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.043268453160118,
+            "previous_acceleration_rating_m_s2": 1e-13,
+            "previous_optical_rating_W": 5.205532583718536e+21,
+            "delivered_optical_W": 1.5616597751155606e+20
+          },
+          "Neptune": {
+            "rated_acceleration_m_s2": 1e-15,
+            "planet_force_N": 102430623444.85565,
+            "separation_m": 246220000.0,
+            "active_tug_mass_kg": 908325393071.469,
+            "finite_disk_gravity_factor": 0.9999987907539646,
+            "minimum_axial_projection": 0.9999991938358681,
+            "collecting_surface_m2": 307079283770.057,
+            "available_mass_per_surface_kg_m2": 2.957950734806419,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.05837005531711,
+            "previous_acceleration_rating_m_s2": 1e-13,
+            "previous_optical_rating_W": 6.141585675401141e+21,
+            "delivered_optical_W": 3.0707928377005703e+19
+          }
+        },
+        "sum_optical_rating_W": 1.9506726229232572e+22,
+        "pre_audit_optical_rating_W": 1.088791205580873e+23,
+        "sizing": "Independent mission-specific simultaneous ratings. Both offline secular histories must fit with at least 50% acceleration reserve above the largest sampled demand.",
+        "control": "Maintain a/a_free=(M/M_free)^(-1/3) with tangential trim, then cancel 98% of modeled differential apsidal and nodal rates via radial and normal first harmonics. Power allocation is simultaneous full rating, including coast hold.",
+        "momentum": "The oppositely directed reflected beams are intercepted by retained relays. Their recoil, orbital energy and angular momentum exchange must close with the rest of the system. Route final dissipation to the distant sender-radiation budget.",
+        "optics": {
+          "incidence_deg": 45.0,
+          "specular_reflectivity": 0.99998,
+          "available_normal_momentum_per_P_over_c": 1.4141994202374715,
+          "rated_normal_momentum_per_P_over_c": 1.0,
+          "previous_rating_per_P_over_c": 0.5,
+          "max_incident_W_m2_surface": 100000000.0,
+          "assumed_reflector_areal_kg_m2": 0.1,
+          "heat_W_m2_at_rating": 2000.0000000000002,
+          "solar_heat_upper_W_m2": 16000.0,
+          "backing_emissivity": 0.5,
+          "silica_strain_point_K": 1166.15,
+          "equilibrium_temperature_upper_K": 892.6324916672746,
+          "broadband_solar_absorptance_upper": 0.05,
+          "near_Earth_solar_flux_upper_W_m2": 1450.0,
+          "illuminated_Earth_arrays": 6,
+          "direct_solar_glint_budget_fraction": 0.0005,
+          "geometry": "Individually controlled facets occupy the disk. Local normals follow local gravity. Symmetric incident pairs and specular returns use offset relays. Meter incident power to command the force. Rating includes control reserve; finite spots and sidelobes require route qualification."
+        },
+        "optical_heat_fraction": 2e-05,
+        "Earth_intercept_fraction_limit": 1e-08,
+        "earth_tug_heat_and_spill_W_m2": 0.8829833849875145
+      },
+      "swarm_emitted_beam_W": 9.895209535902102e+23,
+      "first_leg_sun_direction": [
+        -0.12235349347232781,
+        0.0310378702469909,
+        -0.9920011457884753
+      ],
+      "second_leg_sun_direction": [
+        0.12235349347232781,
+        -0.0310378702469909,
+        0.9920011457884753
+      ],
+      "acceleration_cap_m_s2": 2e-14,
+      "events": [
+        {
+          "t_s": 0.0,
+          "act": "commission",
+          "signed_force_N": 3.5839403649540156e+16,
+          "signed_acceleration_m_s2": 1.8e-14,
+          "station_balance": {
+            "solar_mass_ratio": 1.0,
+            "gravity_m_s2": 0.03706302198845501,
+            "primary_local_m_s": 138196.11202641812,
+            "active_H_local_m_s": 42437.50918202292,
+            "standby_captured_upper_kg_s": 3.880382627437323,
+            "jet_power_surplus_to_hot_W": -0.001041412353515625
+          },
+          "active_trains": 149479282161.90613,
+          "standby_trains": 199305709550.09387,
+          "gross_solar_lift_kg_s": 3068320871304.313,
+          "return_H_active_kg_s": 896875692971.4368,
+          "primary_export_kg_s": 298966261791.82367,
+          "standby_return_kg_s": 773382412887.2532,
+          "beam_power_upper_W": 9.570649458807039e+23
+        },
+        {
+          "t_s": 157788000000000.0,
+          "act": "cruise",
+          "signed_force_N": 3.98205985493261e+16,
+          "signed_acceleration_m_s2": 2e-14,
+          "station_balance": {
+            "solar_mass_ratio": 0.9999758340369934,
+            "gravity_m_s2": 0.03706212632483672,
+            "primary_local_m_s": 138195.72420202507,
+            "active_H_local_m_s": 42435.52446865089,
+            "standby_captured_upper_kg_s": 3.8802888538073335,
+            "jet_power_surplus_to_hot_W": 612540.1894454956
+          },
+          "active_trains": 166084082888.66934,
+          "standby_trains": 182700908823.33066,
+          "gross_solar_lift_kg_s": 3174879600969.0356,
+          "return_H_active_kg_s": 996504497332.0161,
+          "primary_export_kg_s": 332176718313.1601,
+          "standby_return_kg_s": 708932300087.6399,
+          "beam_power_upper_W": 9.895049937645837e+23
+        },
+        {
+          "t_s": 1453154617549615.0,
+          "act": "antipodal swap",
+          "signed_force_N": -3.981184913755338e+16,
+          "signed_acceleration_m_s2": -2e-14,
+          "station_balance": {
+            "solar_mass_ratio": 0.9997558293847888,
+            "gravity_m_s2": 0.037053972287574496,
+            "primary_local_m_s": 138192.19343520293,
+            "active_H_local_m_s": 42417.455808472965,
+            "standby_captured_upper_kg_s": 3.8794351475059456,
+            "jet_power_surplus_to_hot_W": 6187965.602306366
+          },
+          "active_trains": 166047590769.43893,
+          "standby_trains": 182737400942.56107,
+          "gross_solar_lift_kg_s": 3174402277835.6724,
+          "return_H_active_kg_s": 996285544616.6335,
+          "primary_export_kg_s": 332103732195.52966,
+          "standby_return_kg_s": 708917895980.4575,
+          "beam_power_upper_W": 9.893596806086263e+23
+        },
+        {
+          "t_s": 2890530435099230.0,
+          "act": "stop",
+          "signed_force_N": 0.0,
+          "signed_acceleration_m_s2": 0.0,
+          "station_balance": {
+            "solar_mass_ratio": 0.9995117615795591,
+            "gravity_m_s2": 0.037044926397142595,
+            "primary_local_m_s": 138188.2763828929,
+            "active_H_local_m_s": 42397.41084195376,
+            "standby_captured_upper_kg_s": 3.8784880665162347,
+            "jet_power_surplus_to_hot_W": 12370923.721351624
+          },
+          "active_trains": 0.0,
+          "standby_trains": 348784991712.0,
+          "gross_solar_lift_kg_s": 2107790870211.6687,
+          "return_H_active_kg_s": 0.0,
+          "primary_export_kg_s": 0.0,
+          "standby_return_kg_s": 1352758428134.9558,
+          "beam_power_upper_W": 6.646474280725486e+23
+        }
+      ],
+      "time_unit": "s",
+      "thrust_interpolation": "Hold signed acceleration to the next event. Force = signed acceleration times instantaneous mass; signed_force_N is its boundary value.",
+      "flow_interpolation": "Active equivalent count = cruise-reference active count times abs(a)/a_cap times M(t)/M0; all remaining installed trains use standby flow. Recompute lift and service from both poles.",
+      "mission_safety": "Conditional on the selected acceleration ceilings, operating trim and environmental assumptions.",
+      "rate_basis": "Top-level profile rates are cruise ratings at departure mass. Events carry actual rates at each transition.",
+      "cutoff": "After arrival both poles switch to support-only fountains pending orbital demobilization; zero external thrust.",
+      "working_design_profile": true,
+      "construction_and_operational_assumptions": "analysis/future_assumptions.json",
+      "safety_evidence": [
+        "planetary_screen.json",
+        "startup_cloud_flux_1.8e-14_14_2000.json",
+        "working_cloud_flux_2e-14_14_2000.json",
+        "working_cloud_forward.json",
+        "gate_C.json"
+      ]
+    },
+    "outflow_working": {
+      "parameter_source": "outflow_working",
+      "readiness": "FUTURE-TECH",
+      "mission": {
+        "thrust_N": 3.982155961060018e+16,
+        "acceleration_m_s2": 2e-14,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 91.59538225654771,
+        "turn_s": 1453154617549615.0,
+        "arrival_s": 2890530435099230.0,
+        "peak_m_s": 28.7475163509923,
+        "mass_flow_export_kg_s": 64857686357.24897,
+        "mission_loss_kg": 1.8644025137860634e+26,
+        "solar_loss_fraction": 9.376349118260746e-05,
+        "basis": "Straight polar displacement with braking. Flow and power ratings at cruise acceleration and departure mass. Mass feedback includes background radiation and natural wind.",
+        "acceleration_events_SI": [
+          [
+            0.0,
+            1.8e-14
+          ],
+          [
+            157788000000000.0,
+            2e-14
+          ],
+          [
+            1453154617549615.0,
+            -2e-14
+          ],
+          [
+            2890530435099230.0,
+            0.0
+          ]
+        ],
+        "reference_peak_force_N": 3.982155961060018e+16,
+        "actual_departure_force_N": 3.5839403649540156e+16,
+        "ramp_s": 0.0,
+        "end_inertial_mass_kg": 1.9908754133606557e+30,
+        "natural_loss_kg": 1.6126917974572669e+25,
+        "mass_decay_k_s": 3.257415680925987e-20,
+        "background_b": 0.0860225630597086,
+        "effective_full_rate_seconds": 2874605337471592.0,
+        "optimality": "Minimum time for the two adopted acceleration ceilings and immediate reversal. Global optimum over directions, exposure limits and actual populations is unknown.",
+        "reversal": "Hand over to the prepared opposite solar polar source.",
+        "dispatch_model": "Escaping flow is its reference rate times abs(a)/a_cap times the instantaneous system mass ratio.",
+        "full_power_reference_fraction": 0.9523809523809523,
+        "initial_throttle_fraction": 0.857142857142857,
+        "terminal_throttle_fraction": 0.9522840595844089
+      },
+      "hardware_model": null,
+      "module_model": null,
+      "working_design_profile": true,
+      "actuator": "rooted solar outflow",
+      "primary_infinity_m_s": 620017.6283498176,
+      "escaping_material_kg_s": 64857686357.24897,
+      "return_H_kg_s": 0.0,
+      "standoff_m": null,
+      "swarm_emitted_beam_W": 4.711695414677495e+22,
+      "first_leg_sun_direction": [
+        -0.12235349347232781,
+        0.0310378702469909,
+        -0.9920011457884753
+      ],
+      "second_leg_sun_direction": [
+        0.12235349347232781,
+        -0.0310378702469909,
+        0.9920011457884753
+      ],
+      "time_unit": "s",
+      "events": [
+        {
+          "t_s": 0.0,
+          "act": "commission",
+          "signed_acceleration_m_s2": 1.8e-14,
+          "signed_force_N": 3.5839403649540156e+16,
+          "primary_export_kg_s": 58371917721.52407,
+          "beam_power_upper_W": 4.244207057364599e+22
+        },
+        {
+          "t_s": 157788000000000.0,
+          "act": "cruise",
+          "signed_acceleration_m_s2": 2e-14,
+          "signed_force_N": 3.982135779661065e+16,
+          "primary_export_kg_s": 64857357661.22191,
+          "beam_power_upper_W": 4.711671722564135e+22
+        },
+        {
+          "t_s": 1453154617549615.0,
+          "act": "antipodal swap",
+          "signed_acceleration_m_s2": -2e-14,
+          "signed_force_N": -3.981953301116826e+16,
+          "primary_export_kg_s": 64854385618.86473,
+          "beam_power_upper_W": 4.7114575004298805e+22
+        },
+        {
+          "t_s": 2890530435099230.0,
+          "act": "stop",
+          "signed_acceleration_m_s2": 0.0,
+          "signed_force_N": 0.0,
+          "primary_export_kg_s": 0.0,
+          "beam_power_upper_W": 3.681184154853974e+20
+        }
+      ],
+      "planetary_trim": {
+        "planets": {
+          "Mercury": {
+            "rated_acceleration_m_s2": 5e-13,
+            "planet_force_N": 165050031846.0363,
+            "separation_m": 24397000.0,
+            "active_tug_mass_kg": 4459881433229.573,
+            "finite_disk_gravity_factor": 0.9998015828998595,
+            "minimum_axial_projection": 0.9998677190166704,
+            "collecting_surface_m2": 494807547401.01495,
+            "available_mass_per_surface_kg_m2": 9.013365815972646,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 6.908398063388638,
+            "previous_acceleration_rating_m_s2": 5e-12,
+            "previous_optical_rating_W": 9.8961509480203e+20,
+            "delivered_optical_W": 4.94807547401015e+19
+          },
+          "Venus": {
+            "rated_acceleration_m_s2": 2.5e-14,
+            "planet_force_N": 121682645371.05017,
+            "separation_m": 60518000.0,
+            "active_tug_mass_kg": 1371872485599.6326,
+            "finite_disk_gravity_factor": 0.9999762217369081,
+            "minimum_axial_projection": 0.9999841477827229,
+            "collecting_surface_m2": 364795393517.2945,
+            "available_mass_per_surface_kg_m2": 3.7606628536952558,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.014760451380088,
+            "previous_acceleration_rating_m_s2": 8e-13,
+            "previous_optical_rating_W": 2.3346905185106849e+21,
+            "delivered_optical_W": 3.647953935172945e+19
+          },
+          "EMB": {
+            "rated_acceleration_m_s2": 8e-15,
+            "planet_force_N": 48365010338.16281,
+            "separation_m": 63710000.0,
+            "active_tug_mass_kg": 486522777207.0053,
+            "finite_disk_gravity_factor": 0.9999914720616278,
+            "minimum_axial_projection": 0.9999943147023647,
+            "collecting_surface_m2": 144994653304.7324,
+            "available_mass_per_surface_kg_m2": 3.3554532261578642,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.03734735481177,
+            "previous_acceleration_rating_m_s2": 8e-13,
+            "previous_optical_rating_W": 2.899893066094648e+21,
+            "delivered_optical_W": 1.449946533047324e+19
+          },
+          "Mars": {
+            "rated_acceleration_m_s2": 6e-15,
+            "planet_force_N": 3850145406.9490438,
+            "separation_m": 33895000.0,
+            "active_tug_mass_kg": 103280384210.04419,
+            "finite_disk_gravity_factor": 0.9999976015161893,
+            "minimum_axial_projection": 0.9999984010103667,
+            "collecting_surface_m2": 11542445552.066643,
+            "available_mass_per_surface_kg_m2": 8.947877097982248,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.053184895613503,
+            "previous_acceleration_rating_m_s2": 8e-13,
+            "previous_optical_rating_W": 3.0779854805511045e+20,
+            "delivered_optical_W": 1.1542445552066642e+18
+          },
+          "Jupiter": {
+            "rated_acceleration_m_s2": 3e-16,
+            "planet_force_N": 569555297634.2089,
+            "separation_m": 699110000.0,
+            "active_tug_mass_kg": 2196882967794.5212,
+            "finite_disk_gravity_factor": 0.9999991659798212,
+            "minimum_axial_projection": 0.999999443986496,
+            "collecting_surface_m2": 1707483826446.8105,
+            "available_mass_per_surface_kg_m2": 1.2866200743851999,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.060522538348083,
+            "previous_acceleration_rating_m_s2": 5e-14,
+            "previous_optical_rating_W": 5.691612754822702e+22,
+            "delivered_optical_W": 1.7074838264468105e+20
+          },
+          "Saturn": {
+            "rated_acceleration_m_s2": 2e-16,
+            "planet_force_N": 113691577668.96904,
+            "separation_m": 582320000.0,
+            "active_tug_mass_kg": 1016126526435.0167,
+            "finite_disk_gravity_factor": 0.9999997600411025,
+            "minimum_axial_projection": 0.9999998400273974,
+            "collecting_surface_m2": 340838775232.7814,
+            "available_mass_per_surface_kg_m2": 2.9812527220268192,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.065411441278191,
+            "previous_acceleration_rating_m_s2": 1e-13,
+            "previous_optical_rating_W": 3.4083877523278134e+22,
+            "delivered_optical_W": 3.408387752327814e+19
+          },
+          "Uranus": {
+            "rated_acceleration_m_s2": 1.3e-16,
+            "planet_force_N": 11286461981.031717,
+            "separation_m": 253620000.0,
+            "active_tug_mass_kg": 125286616156.09573,
+            "finite_disk_gravity_factor": 0.9999998744193115,
+            "minimum_axial_projection": 0.9999999162795398,
+            "collecting_surface_m2": 33835961794.17048,
+            "available_mass_per_surface_kg_m2": 3.7027650320163525,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.066975857060092,
+            "previous_acceleration_rating_m_s2": 1e-13,
+            "previous_optical_rating_W": 5.205532583718536e+21,
+            "delivered_optical_W": 3.383596179417048e+18
+          },
+          "Neptune": {
+            "rated_acceleration_m_s2": 1e-16,
+            "planet_force_N": 10243062344.485563,
+            "separation_m": 246220000.0,
+            "active_tug_mass_kg": 90832440452.14897,
+            "finite_disk_gravity_factor": 0.9999998790752502,
+            "minimum_axial_projection": 0.9999999193834991,
+            "collecting_surface_m2": 30707928377.005695,
+            "available_mass_per_surface_kg_m2": 2.9579475156052832,
+            "ray_center_clearance_planet_radii": 7.071067811865475,
+            "ray_bundle_inner_edge_planet_radii": 7.06705242867876,
+            "previous_acceleration_rating_m_s2": 1e-13,
+            "previous_optical_rating_W": 6.141585675401141e+21,
+            "delivered_optical_W": 3.0707928377005696e+18
+          }
+        },
+        "sum_optical_rating_W": 3.129006531625877e+20,
+        "pre_audit_optical_rating_W": 1.088791205580873e+23,
+        "sizing": "Independent mission-specific simultaneous ratings. Both offline secular histories must fit with at least 50% acceleration reserve above the largest sampled demand.",
+        "control": "Maintain a/a_free=(M/M_free)^(-1/3) with tangential trim, then cancel 98% of modeled differential apsidal and nodal rates via radial and normal first harmonics. Power allocation is simultaneous full rating, including coast hold.",
+        "momentum": "The oppositely directed reflected beams are intercepted by retained relays. Their recoil, orbital energy and angular momentum exchange must close with the rest of the system. Route final dissipation to the distant sender-radiation budget.",
+        "optics": {
+          "incidence_deg": 45.0,
+          "specular_reflectivity": 0.99998,
+          "available_normal_momentum_per_P_over_c": 1.4141994202374715,
+          "rated_normal_momentum_per_P_over_c": 1.0,
+          "previous_rating_per_P_over_c": 0.5,
+          "max_incident_W_m2_surface": 100000000.0,
+          "assumed_reflector_areal_kg_m2": 0.1,
+          "heat_W_m2_at_rating": 2000.0000000000002,
+          "solar_heat_upper_W_m2": 16000.0,
+          "backing_emissivity": 0.5,
+          "silica_strain_point_K": 1166.15,
+          "equilibrium_temperature_upper_K": 892.6324916672746,
+          "broadband_solar_absorptance_upper": 0.05,
+          "near_Earth_solar_flux_upper_W_m2": 1450.0,
+          "illuminated_Earth_arrays": 6,
+          "direct_solar_glint_budget_fraction": 0.0005,
+          "geometry": "Individually controlled facets occupy the disk. Local normals follow local gravity. Symmetric incident pairs and specular returns use offset relays. Meter incident power to command the force. Rating includes control reserve; finite spots and sidelobes require route qualification."
+        },
+        "optical_heat_fraction": 2e-05,
+        "Earth_intercept_fraction_limit": 1e-08,
+        "earth_tug_heat_and_spill_W_m2": 0.03531933539950057
+      },
+      "thrust_interpolation": "Hold signed acceleration until the next event. Multiply by instantaneous mass. Apply the sign once along the first-leg axis.",
+      "flow_interpolation": "Escaping flow is its reference rate times abs(a)/a_cap times the instantaneous system mass ratio.",
+      "cutoff": "Stop incremental polar lift and retain the trim allocation through coast.",
+      "safety_evidence": {
+        "planets": "planetary_screen.json#outflow_working",
+        "cloud": "Same polar acceleration and epochs as future, with fixed solar GM in the restricted cloud model.",
+        "technology": "analysis/future_assumptions.json",
+        "audit": "ASSUMPTIONS.md"
+      }
     }
   },
   "hardware": {
@@ -469,7 +1285,8 @@
     "year_s": 31557600.0
   },
   "provenance": "analysis/ladder.py, caplan_design.json, swarm_requirements.json; mirror from exhibit mission_trace.json",
-  "hardware_model": "caplan_overall.glb",
-  "module_model": "caplan_modules.glb",
-  "swarm_source": "swarm_requirements.json"
+  "hardware_model": "run_A/caplan_overall.glb",
+  "module_model": "run_A/caplan_modules.glb",
+  "swarm_source": "swarm_requirements.json",
+  "default_research_profile": "future"
 }

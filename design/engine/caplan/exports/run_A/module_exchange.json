@@ -1,0 +1,54 @@
+{
+  "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "modules": {
+    "collector.step": {
+      "sha256": "ba0bfa1d4be2e43630232ee0fb19fa2d664f3e80c1d24a4f37f93559229e3ec3",
+      "bytes": 987130,
+      "product": "Collector graded field assembly",
+      "masters": 55,
+      "installed_parts": 131
+    },
+    "reactor.step": {
+      "sha256": "4b260f3e009b09919c3eb090d1899a8c8f5ac21c9d4f9c5a8912daf2c8f28117",
+      "bytes": 351877,
+      "product": "Helium reaction and gamma converter cartridge",
+      "masters": 13,
+      "installed_parts": 117
+    },
+    "main_nozzle.step": {
+      "sha256": "3d15d63282cb6d90f748a5194aac7130aea156a0c6c5215dd20a256bd14ae5e6",
+      "bytes": 985900,
+      "product": "Primary Nozzle graded field assembly",
+      "masters": 55,
+      "installed_parts": 131
+    },
+    "return_nozzle.step": {
+      "sha256": "49ac7cdc2bea7028007d872da7af04a67ea4db5e7f59e7dc37fbf915da6e0697",
+      "bytes": 985497,
+      "product": "Return Nozzle graded field assembly",
+      "masters": 55,
+      "installed_parts": 131
+    },
+    "radiator.step": {
+      "sha256": "04d406bf55d67e04546d771fcd838763dbdc11ac3fb1c10faf2ab8d353009c81",
+      "bytes": 231253,
+      "product": "Refractory condenser wing",
+      "masters": 5,
+      "installed_parts": 241
+    },
+    "receiver.step": {
+      "sha256": "ed413c6e5dd4c66999276b106f3369d46623aeb92b2133c804e8fc65a3596131",
+      "bytes": 204586,
+      "product": "Laser service receiver and cold rejection deck",
+      "masters": 6,
+      "installed_parts": 52
+    },
+    "separator.step": {
+      "sha256": "b48bb45b292da3407f6d001a4372d4665d5d6fc55b40330e4ccd5430c92a9194",
+      "bytes": 45835,
+      "product": "Resonant ion separator and split manifold",
+      "masters": 4,
+      "installed_parts": 16
+    }
+  }
+}

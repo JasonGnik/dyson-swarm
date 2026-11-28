@@ -1,0 +1,215 @@
+{
+  "working_schedule": true,
+  "acceleration_events_SI": [
+    [
+      0.0,
+      1.8e-14
+    ],
+    [
+      157788000000000.0,
+      2e-14
+    ],
+    [
+      1453154617549615.0,
+      -2e-14
+    ],
+    [
+      2890530435099230.0,
+      0.0
+    ]
+  ],
+  "acceleration_m_s2": 2e-14,
+  "trip_Myr": 91.59538225654771,
+  "coast_Myr": 2.0038989742589695,
+  "sample_count": 131072,
+  "scrambles": 8,
+  "max_step_yr": 4000.0,
+  "step_yr": 3999.79835181431,
+  "results": {
+    "15": {
+      "stripped": {
+        "tide_fraction": 0.0,
+        "drive_fraction": 0.0,
+        "ratio": null,
+        "raw_control": 0,
+        "raw_drive": 0,
+        "tide_replicates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drive_replicates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "upper95_difference_from_twice_control": 0.0,
+        "below_twice_control_95": false
+      },
+      "direct_5AU": {
+        "tide_fraction": 0.00028724830675320876,
+        "drive_fraction": 0.0003921021931889403,
+        "ratio": 1.3650287363602023,
+        "raw_control": 254,
+        "raw_drive": 311,
+        "tide_replicates": [
+          0.00022331006913102312,
+          0.00019489608047105466,
+          0.00021273419981945958,
+          0.00026158650709048105,
+          0.0005237509130452065,
+          0.0003284711975716689,
+          0.00022676612219327562,
+          0.0003264713647035009
+        ],
+        "drive_replicates": [
+          0.0006265114595268626,
+          0.00035297949998547485,
+          0.00036989141864903787,
+          0.000436168105214905,
+          0.00038312142525948723,
+          0.0003345131021007591,
+          0.0003100254858794732,
+          0.0003236070488955226
+        ],
+        "upper95_difference_from_twice_control": -1.2060795735264996e-05,
+        "below_twice_control_95": true
+      },
+      "direct_1AU": {
+        "tide_fraction": 4.6389749915185274e-05,
+        "drive_fraction": 6.859653955620589e-05,
+        "ratio": 1.4787003525912825,
+        "raw_control": 40,
+        "raw_drive": 50,
+        "tide_replicates": [
+          1.6818259174047526e-05,
+          3.170728363997218e-05,
+          3.871230321490259e-05,
+          6.842809376582758e-05,
+          0.0001486154048848822,
+          9.474401870455727e-06,
+          1.3781048826299936e-05,
+          4.358120394509442e-05
+        ],
+        "drive_replicates": [
+          0.00010313184043623158,
+          4.9924224925394665e-06,
+          0.0001963897232875986,
+          4.687313449817497e-05,
+          6.019330257700935e-05,
+          6.376068467410959e-05,
+          7.801554466610253e-06,
+          6.562965401737326e-05
+        ],
+        "upper95_difference_from_twice_control": 4.956967359778062e-05,
+        "below_twice_control_95": false
+      }
+    },
+    "32": {
+      "stripped": {
+        "tide_fraction": 0.0,
+        "drive_fraction": 0.0,
+        "ratio": null,
+        "raw_control": 0,
+        "raw_drive": 0,
+        "tide_replicates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drive_replicates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "upper95_difference_from_twice_control": 0.0,
+        "below_twice_control_95": false
+      },
+      "direct_5AU": {
+        "tide_fraction": 0.00028110534886590765,
+        "drive_fraction": 0.0003822889751802669,
+        "ratio": 1.3599491319627135,
+        "raw_control": 186,
+        "raw_drive": 223,
+        "tide_replicates": [
+          0.00021743808286839317,
+          0.00018899763059458614,
+          0.00020551758553306299,
+          0.000256780238390622,
+          0.0005196081924370806,
+          0.00031674597989523137,
+          0.0002201823905323346,
+          0.0003235726906759506
+        ],
+        "drive_replicates": [
+          0.0006186374569470968,
+          0.0003404062807400211,
+          0.0003577693634187916,
+          0.0004249321569388874,
+          0.0003749894055328862,
+          0.0003227396438881863,
+          0.00030547144973540905,
+          0.00031336604424085646
+        ],
+        "upper95_difference_from_twice_control": -9.284122526562953e-06,
+        "below_twice_control_95": true
+      },
+      "direct_1AU": {
+        "tide_fraction": 4.557028474159781e-05,
+        "drive_fraction": 6.732560889680418e-05,
+        "ratio": 1.47740154090693,
+        "raw_control": 29,
+        "raw_drive": 38,
+        "tide_replicates": [
+          1.683235249470952e-05,
+          2.9877129806656864e-05,
+          3.874363946606015e-05,
+          6.821577300966711e-05,
+          0.00014873098310214482,
+          6.3400093043751095e-06,
+          1.3112700135726073e-05,
+          4.270969061344287e-05
+        ],
+        "drive_replicates": [
+          0.00010247744242046798,
+          4.741417121851947e-06,
+          0.0001929801871357996,
+          4.511779428079234e-05,
+          5.776084389297061e-05,
+          6.202928117028165e-05,
+          7.810103250454659e-06,
+          6.568780190181471e-05
+        ],
+        "upper95_difference_from_twice_control": 5.0223369629783524e-05,
+        "below_twice_control_95": false
+      }
+    }
+  },
+  "passed_direct_flux": false,
+  "model": "First entry inside 15 AU, vertical Galactic tide, fixed GM, solar-polar push and brake. No encounters, planetary scattering or replenishment. Escape requires positive energy, outward motion and r > 200,000 AU.",
+  "inputs_sha256": {
+    "experiment.py": "a84ee50aa81fedcc90ad4783446fdbe6ab6cc42a82339abceecdb82f39a07a34",
+    "integrate.c": "41739c4265c24cd092f06f9ba16931e98b340064d5ff353b782a79f36bf670ff",
+    "out/rebound_particle.h": "80bcdadce2ae93393ae9858d648978d60332f53feafdffbc8133055324bb950c"
+  }
+}

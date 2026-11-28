@@ -1,0 +1,1062 @@
+{
+  "provenance_by_section": {
+    "mirror": "design/engine/exhibit/exports/mission_trace.json, fresh_brake and aged_brake",
+    "electric and helium_ideal": "design/research/BREAKTHROUGHS.md \u00a7\u00a71\u20137 and calcs/breakthroughs.py",
+    "train and loaded cases": "Signed inlet, two local kinetic terms, stellar weight and escaping ash in analysis/ladder.py flow_balance; CAD mass and 20% design allowance.",
+    "fuel": "Caplan rounded H/He split; NIST Handbook H I and He I/II ionization energies; adopted 1 TW requirement and CAD inner bore. Ground-state nuclei approximated by multiples of proton mass.",
+    "field_arrays": "build123d ring bores and pancake dimensions; SI vacuum loop fields and momentum-flux balance.",
+    "thermal_per_train": "STEP lamina and receiver volumes divided by drawing gauge; Stefan-Boltzmann exchange, assumed optical properties, conductivity and view factors.",
+    "layout and control": "0.4 AU from Caplan; 5 degree half-angle and 65 percent packing are Run A assumptions. Native cell dimensions, radial ballistic H flight, two-body free fall.",
+    "climate and environment": "BREAKTHROUGHS sections 2 and 3; live solar axis and planetary masses; research/novel/B_planets and C_oort case studies. Directional and isotropic sensitivities only.",
+    "swarm": "0.65 AU project reference, dedicated 100 kW equivalent power feeds and hypothesized laser conversion chains; circular Airy pupil and finite projected receiver.",
+    "structure": "Net annular chord density and dimensions from CAD, 32 m offset and two-chord force couple. All allowable stresses and service allowances are assumptions."
+  },
+  "schema": "caplan.design.v1",
+  "unit_convention": "SI; key suffixes give units. Ratios, cosines, efficiencies and counts are dimensionless.",
+  "provenance": {
+    "reference": "design/research/BREAKTHROUGHS.md \u00a7\u00a71\u20137 and calcs/breakthroughs.py",
+    "inputs": "analysis/ladder.py and cad/hardware.py; design choices and milestones in DESIGN.md",
+    "mass": "exports/assembly.json from reopened caplan_station.step",
+    "solar_constants": "IAU 2015 B3 and CODATA, project report convention M=GM/G",
+    "comparison": "research/papers/caplan2019.pdf \u00a7\u00a73.1\u20133.3; research/caplan_jet_error.md; Svoronos 2020 doi:10.1016/j.actaastro.2020.07.005"
+  },
+  "constants": {
+    "L_sun_W": 3.828e+26,
+    "R_sun_m": 695700000.0,
+    "GM_sun_m3_s2": 1.3271244e+20,
+    "M_sun_kg": 1.988409870698051e+30,
+    "planet_mass_kg": 2.668109831957988e+27,
+    "AU_m": 149597870700.0,
+    "c_m_s": 299792458.0,
+    "year_s": 31557600.0
+  },
+  "mirror": {
+    "fresh": {
+      "force_N": 1.5201729887139523e+17,
+      "readiness": "CONDITIONAL",
+      "sun": {
+        "thrust_N": 1.5201729887139523e+17,
+        "acceleration_m_s2": 7.645169193312647e-14,
+        "inertial_mass_kg": 1.988409870698051e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 46.605323997630926,
+        "turn_s": 735376086293818.9,
+        "arrival_s": 1470752172587637.8,
+        "peak_m_s": 56.22074600432327,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 46.605323997630926,
+        "variable_mass_turn_s": 735376086293818.9,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      },
+      "live": {
+        "thrust_N": 1.5201729887139523e+17,
+        "acceleration_m_s2": 7.634924415714219e-14,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 46.636581747714395,
+        "turn_s": 735869296080835.9,
+        "arrival_s": 1471738592161671.8,
+        "peak_m_s": 56.18306455422009,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 46.636581747714395,
+        "variable_mass_turn_s": 735869296080835.9,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      }
+    },
+    "aged": {
+      "force_N": 1.4812405102737475e+17,
+      "readiness": "CONDITIONAL",
+      "sun": {
+        "thrust_N": 1.4812405102737475e+17,
+        "acceleration_m_s2": 7.449372144555606e-14,
+        "inertial_mass_kg": 1.988409870698051e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 47.21383160765991,
+        "turn_s": 744977606170944.2,
+        "arrival_s": 1489955212341888.5,
+        "peak_m_s": 55.49615427727549,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 47.21383160765991,
+        "variable_mass_turn_s": 744977606170944.2,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      },
+      "live": {
+        "thrust_N": 1.4812405102737475e+17,
+        "acceleration_m_s2": 7.439389741427673e-14,
+        "inertial_mass_kg": 1.991077980530009e+30,
+        "distance_m": 4.13433921651781e+16,
+        "clock_Myr": 47.24549747804309,
+        "turn_s": 745477255606546.4,
+        "arrival_s": 1490954511213092.8,
+        "peak_m_s": 55.45895847826996,
+        "mass_flow_export_kg_s": 0,
+        "mission_loss_kg": 0.0,
+        "solar_loss_fraction": 0.0,
+        "frozen_rate_variable_mass_Myr": 47.24549747804309,
+        "variable_mass_turn_s": 745477255606546.4,
+        "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+      }
+    }
+  },
+  "electric": {
+    "provenance": "design/research/BREAKTHROUGHS.md \u00a7\u00a71\u20137 and calcs/breakthroughs.py",
+    "readiness": "BREAKTHROUGH-NEEDED",
+    "intercept_W": 3.8280000000000003e+25,
+    "useful_W": 3.828e+24,
+    "binding_J_kg": 190761017680.0345,
+    "lift_W": 1.914e+24,
+    "terminal_kinetic_W": 1.9140000000000007e+24,
+    "terminal_m_s": 617674.7002752088,
+    "surface_m_s": 873523.9382639368,
+    "gross_kg_s": 10033496483072.727,
+    "cone_half_deg": 8,
+    "axial_fraction": 0.9902680687415704,
+    "footprint_m2": 1e+17,
+    "launch_field_T": 0.014841694452590214,
+    "axial_N_per_intercept_W": 1.603219410314767e-07,
+    "sun": {
+      "thrust_N": 6.137123902684928e+18,
+      "acceleration_m_s2": 3.086448117726568e-12,
+      "inertial_mass_kg": 1.988409870698051e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 7.334991105836388,
+      "turn_s": 115737357660771.2,
+      "arrival_s": 231474715321542.4,
+      "peak_m_s": 357.2173497027339,
+      "mass_flow_export_kg_s": 10033496483072.727,
+      "mission_loss_kg": 2.3225007420989563e+27,
+      "solar_loss_fraction": 0.0011680191173480845,
+      "frozen_rate_variable_mass_Myr": 7.3328492533770895,
+      "variable_mass_turn_s": 115737357660771.22,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+      "additional_natural_loss_fraction_at_current_rate": 6.49488519499738e-07
+    },
+    "live": {
+      "thrust_N": 6.137123902684928e+18,
+      "acceleration_m_s2": 3.0823121759657427e-12,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 7.339910615007965,
+      "turn_s": 115814981612087.69,
+      "arrival_s": 231629963224175.38,
+      "peak_m_s": 356.9779279821865,
+      "mass_flow_export_kg_s": 10033496483072.727,
+      "mission_loss_kg": 2.3240584213840286e+27,
+      "solar_loss_fraction": 0.0011688024967247547,
+      "frozen_rate_variable_mass_Myr": 7.337768762548667,
+      "variable_mass_turn_s": 115814981612087.69,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+    },
+    "environment": {
+      "adiabatic_orbit_ratio": 1.0011693849813619,
+      "relaxed_luminosity_ratio": 0.995917898279408,
+      "relaxed_earth_flux_ratio": 0.9935927546899842,
+      "stark_saddle_AU": 43832.97163766978,
+      "neptune_gravity_m_s2": 6.545273802886061e-06,
+      "alpha_direction_screen_ratio": 1.3419339642289427,
+      "pole_screen_ratio": 0.06858773594947928,
+      "outer_cloud_sensitivity_ratio": 154.3224058863284,
+      "provenance": "Equilibrium sensitivity from Caplan Eq 7 and report \u00a72. One-Myr directional delta-e screens in research/novel/B_planets; cloud in C_oort."
+    },
+    "polar_cap_half_angle_deg": 14.734079924232926,
+    "incident_beam_flux_W_m2": 57420000.000000015,
+    "native_solar_flux_W_m2": 62938742.03572158,
+    "if_one_percent_captured_useful_Myr": 23.19527851152017
+  },
+  "helium_ideal": {
+    "provenance": "design/research/BREAKTHROUGHS.md \u00a7\u00a71\u20137 and calcs/breakthroughs.py",
+    "readiness": "BREAKTHROUGH-NEEDED",
+    "lift_work_W": 3.8280000000000003e+25,
+    "gross_kg_s": 200669929661454.53,
+    "helium_kg_s": 50167482415363.63,
+    "hydrogen_kg_s": 150502447246090.9,
+    "primary_m_s": 4683748.498798799,
+    "return_m_s": 1561249.4995995995,
+    "nuclear_W": 2.9347977212987725e+27,
+    "main_W": 5.502745727435199e+26,
+    "return_W": 1.834248575811733e+26,
+    "residual_W": 2.2010982909740795e+27,
+    "emitter_m2_at_1000K": 4.3130569289290125e+22,
+    "impact_W": 2.1180107029351775e+26,
+    "sun": {
+      "thrust_N": 2.3497187045147456e+20,
+      "acceleration_m_s2": 1.181707423173198e-10,
+      "inertial_mass_kg": 1.988409870698051e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 1.185425049663583,
+      "turn_s": 18704584773631.742,
+      "arrival_s": 37409169547263.484,
+      "peak_m_s": 2210.3346674372997,
+      "mass_flow_export_kg_s": 50167482415363.63,
+      "mission_loss_kg": 1.8767238554356975e+27,
+      "solar_loss_fraction": 0.0009438314922349762,
+      "frozen_rate_variable_mass_Myr": 1.1851453392901938,
+      "variable_mass_turn_s": 18704584773631.742,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+      "additional_natural_loss_fraction_at_current_rate": 1.0496535706379865e-07
+    },
+    "live": {
+      "thrust_N": 2.3497187045147456e+20,
+      "acceleration_m_s2": 1.1801238964479278e-10,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 1.1862201030344586,
+      "turn_s": 18717129761760.113,
+      "arrival_s": 37434259523520.23,
+      "peak_m_s": 2208.853210476982,
+      "mass_flow_export_kg_s": 50167482415363.63,
+      "mission_loss_kg": 1.8779825563783595e+27,
+      "solar_loss_fraction": 0.0009444645110915061,
+      "frozen_rate_variable_mass_Myr": 1.1859403926610692,
+      "variable_mass_turn_s": 18717129761760.113,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q."
+    },
+    "environment": {
+      "adiabatic_orbit_ratio": 1.000944723151697,
+      "relaxed_luminosity_ratio": 0.9967004852664341,
+      "relaxed_earth_flux_ratio": 0.9948199385324124,
+      "stark_saddle_AU": 7083.9489551858405,
+      "neptune_gravity_m_s2": 6.545273802886061e-06,
+      "alpha_direction_screen_ratio": 51.378583616225995,
+      "pole_screen_ratio": 2.6260164959404397,
+      "outer_cloud_sensitivity_ratio": 5908.537115865989,
+      "provenance": "Equilibrium sensitivity from Caplan Eq 7 and report \u00a72. One-Myr directional delta-e screens in research/novel/B_planets; cloud in C_oort."
+    }
+  },
+  "train": {
+    "gross_kg_s": 0.06837606837606838,
+    "helium_kg_s": 0.017094017094017096,
+    "ash_kg_s": 0.017082890593456558,
+    "hydrogen_kg_s": 0.05128205128205129,
+    "mass_defect_kg_s": 1.1126500560537655e-05,
+    "inlet_m_s": 66600.5956200402,
+    "inlet_N": 4553.886880002749,
+    "primary_local_m_s": 2452489.694485436,
+    "primary_infinity_m_s": 2451585.2141462113,
+    "return_local_m_s": 2783236.0824577794,
+    "primary_cosine": 0.99,
+    "return_cosine": 0.9999904807207345,
+    "external_axial_N": 41461.36037385754,
+    "main_recoil_N": -41476.65700114966,
+    "return_recoil_N": 142728.6968233974,
+    "weight_N": 105834.8409770158,
+    "sunlight_N": 28.914271816503597,
+    "station_acceleration_m_s2": -1.0326741552221443e-12,
+    "station_residual_N": 1.2697501244241145e-11,
+    "main_W": 51374279725.771095,
+    "return_W": 198625720274.2289,
+    "inlet_thermal_W": 151645789.2972348,
+    "solar_impact_W": 208294602223.5398,
+    "nuclear_W": 1000000000000.0,
+    "hardware_residual_W": 750000000000.0,
+    "loaded_mass_kg": 2855537.2794475034,
+    "light_delay_s": 199.60191353446257,
+    "return_flight_upper_s": 21249.885574842243,
+    "disk_half_angle_deg": 0.666145374516234
+  },
+  "full_loaded_per_train": {
+    "gross_kg_s": 0.06837606837606838,
+    "helium_kg_s": 0.017094017094017096,
+    "ash_kg_s": 0.017082890593456558,
+    "hydrogen_kg_s": 0.05128205128205129,
+    "mass_defect_kg_s": 1.1126500560537655e-05,
+    "inlet_m_s": 66600.5956200402,
+    "inlet_N": 4553.886880002749,
+    "primary_local_m_s": 2452489.699811462,
+    "primary_infinity_m_s": 2451585.2194742016,
+    "return_local_m_s": 2783236.080894429,
+    "primary_cosine": 0.99,
+    "return_cosine": 0.9999904807207345,
+    "external_axial_N": 41461.36046396484,
+    "main_recoil_N": -41476.65709122374,
+    "return_recoil_N": 142728.69674322632,
+    "weight_N": 105834.8409770158,
+    "sunlight_N": 28.914271816503597,
+    "station_acceleration_m_s2": -6.065198283085055e-11,
+    "station_residual_N": 3.028829148750932e-11,
+    "main_W": 51374279948.9082,
+    "return_W": 198625720051.0918,
+    "inlet_thermal_W": 151645789.2972348,
+    "solar_impact_W": 208294602000.40268,
+    "nuclear_W": 1000000000000.0,
+    "hardware_residual_W": 750000000000.0,
+    "loaded_mass_kg": 2855537.2794475034,
+    "light_delay_s": 199.60191353446257,
+    "return_flight_upper_s": 21249.885586778357,
+    "disk_half_angle_deg": 0.666145374516234
+  },
+  "working_bank": {
+    "trains": 12,
+    "standoff_m": 59839148280.0,
+    "dry_kg": 28555372.794475034,
+    "carried_allowance_fraction": 0.2,
+    "loaded_kg": 34266447.35337004,
+    "nuclear_W": 12000000000000.0,
+    "external_N": 497536.32448629045,
+    "component_budget": {
+      "structure": {
+        "cad_kg": 666382.6614612619,
+        "stock_kg": 666382.6614612495
+      },
+      "reactor": {
+        "cad_kg": 4616551.553321942,
+        "stock_kg": 4616551.553321837
+      },
+      "primary nozzle": {
+        "cad_kg": 209410.7492720809,
+        "stock_kg": 209410.74927207755
+      },
+      "separator": {
+        "cad_kg": 235178.19961387667,
+        "stock_kg": 235178.19961387076
+      },
+      "collector": {
+        "cad_kg": 441346.0176294705,
+        "stock_kg": 441346.0176295141
+      },
+      "return nozzle": {
+        "cad_kg": 117254.71710937981,
+        "stock_kg": 117254.71710937523
+      },
+      "station": {
+        "cad_kg": 776605.3576953433,
+        "stock_kg": 776605.3576939248
+      },
+      "hot radiator": {
+        "cad_kg": 20611646.464331143,
+        "stock_kg": 20611646.464331012
+      },
+      "receiver": {
+        "cad_kg": 880997.074040537,
+        "stock_kg": 880997.0740405358
+      }
+    },
+    "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52"
+  },
+  "fuel": {
+    "helium_mass_fraction": 0.25,
+    "hydrogen_mass_fraction": 0.75,
+    "ionization_J_kg": 1449912052.231773,
+    "specific_lift_to_station_J_kg": 188543198011.56244,
+    "arrival_kinetic_J_kg": 2217819668.4720592,
+    "total_feed_work_J_kg": 192210929732.26627,
+    "assumed_capture_fraction": 1.0,
+    "mouth_area_per_train_m2": 1520.53084433746,
+    "mouth_flux_kg_m2_s": 4.4968550707606233e-05,
+    "aperture_fill_fraction": 0.0013576168253013035,
+    "gas_density_at_mouth_kg_m3": 6.751974256229495e-10,
+    "natural_wind_all_sky_kg_s": 1320000000.0,
+    "natural_wind_mass_flux_kg_m2_s": 2.933548416828827e-14,
+    "required_wind_enhancement_full": 150875.91553921814,
+    "separator_T": 0.01,
+    "separator_proton_Hz": 152451.86437610828,
+    "separator_alpha_Hz": 76225.93218805414,
+    "assumed_helium_burn_fraction": 1.0,
+    "net_nuclear_to_jets": 0.25,
+    "helium_release_J_kg": 58500000000000.0,
+    "chamber_clear_volume_m3": 570.0332025981537,
+    "required_nuclear_W_m3": 1754283777.58015,
+    "receiver_W_m2": 26246.1387985998,
+    "aux_dc_J_per_kg": 292500000.0,
+    "return_divergence_deg": 0.25,
+    "return_pointing_allowance_deg": 0.1,
+    "inlet_half_angle_if_single_mouth_deg": 2.1312709791966346e-08,
+    "packed_diffuse_capture_fraction": 0.0008824509364458472,
+    "separator_reference": "Closed-charge interpretation (fully stripped H+ and He++). Real heavy ions can overlap; product recovery is a target.",
+    "local_plume_overlap_distance_m": 14667.626471004154,
+    "maximum_loaded_mass_for_escape_kg": 4413319.116292155,
+    "thermal_screen_temperature_K": 1000000000.0,
+    "thermal_screen_density_kg_m3": 14110.183517459423,
+    "thermal_helium_inventory_kg": 8043273.099705077,
+    "thermal_residence_s": 470531476.3327469,
+    "ideal_gas_pressure_Pa": 8.735332142736955e+16,
+    "magnetic_pressure_equivalent_T": 468553.9905277185,
+    "minimum_loaded_mass_full_bore_kg": 10422887.499244664,
+    "thermal_bore_hover_margin_kg": -6009568.382952508,
+    "reaction_rate_source": "Schleicher et al. 2013 (doi:10.1051/0004-6361/201321949), triple-alpha rate. Homogeneous pure He at 1 GK; gas pressure only. A gamma-coupled plant and confinement remain unqualified."
+  },
+  "field_arrays": {
+    "intake": {
+      "ring_bore_radii_m": [
+        3.14,
+        7.2,
+        13.8,
+        22
+      ],
+      "length_m": 26,
+      "turns_per_ring": 8,
+      "series_current_A": 10141.552068421635,
+      "required_pressure_field_T": [
+        0.01922234928147431,
+        0.008383080103309628,
+        0.004373780923465893,
+        0.0027435534883558784
+      ],
+      "vacuum_axis_field_T": [
+        0.01922234928147431,
+        0.011036768651691255,
+        0.007494653212630097,
+        0.004986161322258077
+      ],
+      "engineering_current_A_mm2": 9.390325989279292,
+      "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open.",
+      "full_transverse_speed_gyroradius_at_throat_m": 0.07234175429579927
+    },
+    "main": {
+      "ring_bore_radii_m": [
+        3.12,
+        4.15,
+        5.9,
+        8.4
+      ],
+      "length_m": 18,
+      "turns_per_ring": 8,
+      "series_current_A": 30577.30448131019,
+      "required_pressure_field_T": [
+        0.05867791511524306,
+        0.04411448076133936,
+        0.031029677145687853,
+        0.02179465418566171
+      ],
+      "vacuum_axis_field_T": [
+        0.05867791511524306,
+        0.0538714159948092,
+        0.043336696605583716,
+        0.028759713103483426
+      ],
+      "engineering_current_A_mm2": 28.312318964176104,
+      "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open.",
+      "full_transverse_speed_gyroradius_at_throat_m": 0.8726697140367791
+    },
+    "hydrogen": {
+      "ring_bore_radii_m": [
+        1.75,
+        2.3,
+        3.2,
+        4.55
+      ],
+      "length_m": 13.2,
+      "turns_per_ring": 8,
+      "series_current_A": 62688.69041478881,
+      "required_pressure_field_T": [
+        0.1930921694080581,
+        0.14691795498439203,
+        0.10559728014503177,
+        0.07426621900309927
+      ],
+      "vacuum_axis_field_T": [
+        0.1930921694080581,
+        0.1695691799595753,
+        0.13772117218250848,
+        0.09137605908128683
+      ],
+      "engineering_current_A_mm2": 58.04508371739705,
+      "provenance": "CAD bores and pancake centrelines; thin circular Biot-Savart loops, B\u00b2/(2 mu0) >= q v / (pi r\u00b2). Plasma closure, peak conductor field and detachment open.",
+      "full_transverse_speed_gyroradius_at_throat_m": 0.15047791877238448
+    }
+  },
+  "thermal_per_train": {
+    "temperature_K": 1800,
+    "emissivity": 0.85,
+    "view_factor": 0.82,
+    "absorptance": 0.3,
+    "hot_planform_m2": 1005403.6230342643,
+    "cold_planform_m2": 11996.137166941166,
+    "receiver_active_m2": 1524.0336990877283,
+    "cold_temperature_K": 500,
+    "cold_view_factor": 0.82,
+    "cold_emissivity": 0.9,
+    "cold_absorptance": 0.1,
+    "service_received_W": 40000000.0,
+    "service_dc_W": 20000000.0,
+    "hot_net_capacity_W": 831700851991.5055,
+    "cold_net_capacity_W": 51248836.6526795,
+    "hot_area_all_thermalized_ref_emitting_m2": 5.321606178714048e+21,
+    "required_hot_planform_m2": 906822.664297786,
+    "hot_headroom_W": 81549206202.20825,
+    "cold_headroom_W": 11248836.652679503,
+    "trunk_flow_area_m2": 0.5883323394230677,
+    "trunk_heat_flux_W_m2": 1275047444315.0842,
+    "wing_root_latent_J_kg_assumption": 20000000.0,
+    "required_circulation_kg_s": 37507.58228946486,
+    "fin_half_span_m": 9.975,
+    "fin_gauge_m": 0.00064,
+    "assumed_inplane_k_W_mK": 650,
+    "one_dimensional_solid_fin_drop_K": 89212004.97182825,
+    "local_thermal_path_qualified": false,
+    "allowable_spreading_drop_K": 150.0,
+    "maximum_solid_fin_channel_pitch_m": 0.025868835526393654,
+    "solid_fin_heat_limit_W": 1261041.045266562,
+    "max_hot_to_cold_coupling_fraction": 1.4998448870239337e-05,
+    "local_cold_geometry": "Receiver and hot lamina midplanes are coplanar. Edge view, warping, thermal plume and mutual illumination remain unqualified."
+  },
+  "structure": {
+    "assumed_chord_allowable_Pa": 150000000.0,
+    "chord_area_m2": 0.013081591809547901,
+    "truss_depth_m": 6,
+    "return_lever_m": 32,
+    "return_moment_Nm": 4567318.298348716,
+    "two_chord_couple_stress_Pa": 29095072.200458776,
+    "reaction_foot_area_m2": 0.010367255756846331
+  },
+  "control": {
+    "reference_axis": "solar north J2000 ecliptic",
+    "outward_axis_ecliptic": [
+      0.12235349347232781,
+      -0.0310378702469909,
+      0.9920011457884753
+    ],
+    "first_leg_Sun_unit_vector": [
+      -0.12235349347232781,
+      0.0310378702469909,
+      -0.9920011457884753
+    ],
+    "second_leg_Sun_unit_vector": [
+      0.12235349347232781,
+      -0.0310378702469909,
+      0.9920011457884753
+    ],
+    "free_fall_s": 1411325.430976715,
+    "both_off_initial_gravity_m_s2": 0.03706302198845501,
+    "return_only_loss_initial_inward_m_s2": 0.049983132018858775,
+    "return_trip_slip_m_at_1s": 0.024991566009429388,
+    "maximum_matched_trip_s_for_10m": 20.00337445005465,
+    "local_normal_control": "Neighbouring trains reverse x offsets; opposing pitch moments cancel over each pair. Shut both jets locally; reserve orbital recovery before shutdown.",
+    "direct_return_hit_clearance_deg": 0.31614537451623403,
+    "in_flight_return_kg_per_train": 1088.6538205055072,
+    "circular_recovery_delta_v_m_s": 47093.732793993506,
+    "predicted_vacuum_impact_after_full_shutdown": "radial free fall; reserve must supply orbital insertion or replacement support",
+    "return_flight_ballistic_s": 21228.74949985739
+  },
+  "layout": {
+    "per_train_cell_m2": 1120000,
+    "cell_pack_fraction": 0.65,
+    "cap_half_angle_deg": 5.0,
+    "max_one_pole_banks": 4140510420018,
+    "active_fraction_of_full_feed": 0.017058679257247193,
+    "full_footprint_m2": 5.018736454496552e+21,
+    "polar_cap_area_m2": 8.561301545392176e+19,
+    "full_required_spherical_half_angle_deg": 39.01977691552794,
+    "active_pole_loaded_mass_kg": 1.4188058232362687e+20,
+    "two_pole_installed_mass_kg": 2.8376116464725374e+20,
+    "return_strategy": "Radial local axes converge on Sun. Antipodal reserve bank for braking; inactive loaded statites require separate support or orbital staging."
+  },
+  "loaded_parallel_ceiling": {
+    "trains": 2912659549484606.0,
+    "banks": 242721629123717.16,
+    "mean_axial_cosine": 1.0,
+    "mission": {
+      "thrust_N": 1.2076282748999069e+20,
+      "acceleration_m_s2": 6.065198283085055e-11,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 1.65465166398687,
+      "turn_s": 26108417675716.023,
+      "arrival_s": 52216835351432.05,
+      "peak_m_s": 1583.5273006082034,
+      "mass_flow_export_kg_s": 49789052127941.984,
+      "mission_loss_kg": 2.599826737268614e+27,
+      "solar_loss_fraction": 0.0013074903597998732,
+      "frozen_rate_variable_mass_Myr": 1.6541115284825143,
+      "variable_mass_turn_s": 26108417675716.023,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+      "additional_natural_loss_fraction_at_current_rate": 1.4651377813880358e-07
+    },
+    "environment": {
+      "adiabatic_orbit_ratio": 1.0013092021289625,
+      "relaxed_luminosity_ratio": 0.9954312580503143,
+      "relaxed_earth_flux_ratio": 0.9928299262234607,
+      "stark_saddle_AU": 9887.987376024143,
+      "neptune_gravity_m_s2": 6.545273802886061e-06,
+      "alpha_direction_screen_ratio": 26.370427317761113,
+      "pole_screen_ratio": 1.3478218406855678,
+      "outer_cloud_sensitivity_ratio": 3032.599141542528,
+      "provenance": "Equilibrium sensitivity from Caplan Eq 7 and report \u00a72. One-Myr directional delta-e screens in research/novel/B_planets; cloud in C_oort."
+    },
+    "gross_lift_kg_s": 199156208511767.94,
+    "returned_H_kg_s": 149367156383825.97,
+    "loaded_station_mass_kg": 8.317207925892062e+21,
+    "nuclear_W": 2.912659549484606e+27,
+    "main_W": 1.4963578709108299e+26,
+    "return_W": 5.785291002800685e+26
+  },
+  "packed_polar_case": {
+    "trains": 49686125040216,
+    "banks": 4140510420018.0,
+    "mean_axial_cosine": 0.9980973490458728,
+    "mission": {
+      "thrust_N": 2.05613477152524e+18,
+      "acceleration_m_s2": 1.0326741552221443e-12,
+      "inertial_mass_kg": 1.991077980530009e+30,
+      "distance_m": 4.13433921651781e+16,
+      "clock_Myr": 12.680822631307981,
+      "turn_s": 200088164134882.38,
+      "arrival_s": 400176328269764.75,
+      "peak_m_s": 206.6258758679394,
+      "mass_flow_export_kg_s": 849335470772.9232,
+      "mission_loss_kg": 3.3988395016318054e+26,
+      "solar_loss_fraction": 0.0001709325402030221,
+      "frozen_rate_variable_mass_Myr": 12.680281466154057,
+      "variable_mass_turn_s": 200088164134882.4,
+      "basis": "Straight fixed ruler, equal full-thrust legs, no construction or turn delay. Variable-mass fields assume constant F and q.",
+      "additional_natural_loss_fraction_at_current_rate": 1.1228437223725656e-06
+    },
+    "environment": {
+      "adiabatic_orbit_ratio": 1.0001709617631316,
+      "relaxed_luminosity_ratio": 0.9994018639268227,
+      "relaxed_earth_flux_ratio": 0.9990602325287103,
+      "stark_saddle_AU": 75778.97924077485,
+      "neptune_gravity_m_s2": 6.545273802886061e-06,
+      "alpha_direction_screen_ratio": 0.44898876314006275,
+      "pole_screen_ratio": 0.022948314560492098,
+      "outer_cloud_sensitivity_ratio": 51.63370776110722,
+      "provenance": "Equilibrium sensitivity from Caplan Eq 7 and report \u00a72. One-Myr directional delta-e screens in research/novel/B_planets; cloud in C_oort."
+    },
+    "gross_lift_kg_s": 3397341883091.693,
+    "returned_H_kg_s": 2548006412318.7695,
+    "loaded_station_mass_kg": 1.4188058232362687e+20,
+    "nuclear_W": 4.9686125040216e+25,
+    "main_W": 2.552588886305696e+24,
+    "return_W": 9.868942373748303e+24
+  },
+  "climate": {
+    "earth_reference_W_m2": 1361.1664654085753,
+    "full_reference_residual_isotropic_flux_ratio": 5.749995535459978,
+    "packed_residual_isotropic_flux_ratio_at_1AU": 0.09734742366813479,
+    "packed_solar_impact_Lsun": 0.02703592385392072,
+    "full_loaded_impact_Lsun": 1.5848779039252043,
+    "electric_intercept_isotropic_screen_fraction": 0.1,
+    "full_fusion_intercept_screen_fraction": 0.3976708222141942,
+    "cap_travel_existing_direct_shade_fraction_range": [
+      0.00068,
+      0.02628
+    ],
+    "pole_ecliptic_latitude_deg": 82.74827319429224,
+    "outward_core_half_angle_deg": 8.109614455994183,
+    "axis_to_ecliptic_plane_clearance_deg": 69.63865873829806,
+    "hypothesis": "Far-field isotropic-equivalent residual at 1 AU; evaluator must integrate finite distance, emitting normals, shadows, spectra and Earth atmosphere. Main cone is a design envelope; mean cosine alone cannot bound the tails.",
+    "earth_flux_equivalent_packed_residual_W_m2": 132.5060485909861,
+    "packed_received_lift_W_m2": 9328660.599534608,
+    "full_received_lift_W_m2": 546857142.8571429,
+    "solar_thermal_relaxation_yr": 31399276.76222473,
+    "cloud_gentle_comparison_Myr": 91.12007829488817,
+    "neptune_closed_lobe_m_s2": 3.306034633383007e-07,
+    "packed_two_face_residual_earth_flux_range_W_m2": [
+      66.23047291795642,
+      98.26932568141463
+    ],
+    "packed_lambertian_basis": "Equal heat on both radial faces, 24 by 48 equal-solid-angle patches, Earth at 1 AU and 65 solar latitude samples. Fusion residual only; unclipped line of sight."
+  },
+  "readiness": {
+    "basis": "Readiness applies to the delivered function at the stated scale. Milestones are proposed acceptance measurements.",
+    "momentum and binding": [
+      "GROUNDED",
+      "Newtonian recoil, surface binding and photon momentum are established. Independently integrate the rest-to-rest displacement and measure accelerator plus anchor impulse on independent balances."
+    ],
+    "mirror": [
+      "CONDITIONAL",
+      "Optical thrust uses the reviewed travel cap. Weigh a loaded 1 km\u00b2 bay below the 1329.59 kg aged dry ceiling and hold trim through a service cycle."
+    ],
+    "solar conversion": [
+      "CONDITIONAL",
+      "Demonstrate 100 kW available to the propulsion outlet and weigh the complete collector with converters and cooling. Meter simultaneous compute consumption separately."
+    ],
+    "beam and receiver": [
+      "BREAKTHROUGH-NEEDED",
+      "Deliver useful power on the link over the allowed incidence range. Demonstrate 90% service capture and 50% optical-to-DC conversion including phase loss and cooling; then demonstrate 384 simultaneous destinations per service pupil."
+    ],
+    "receiver hardware": [
+      "CONDITIONAL",
+      "Thermal-cycle a coplanar cold deck at 500 K with 40 MW optical input per train. Verify rejection of at least 40 MW after useful work thermalizes and measured hot-to-cold contamination below the modeled headroom."
+    ],
+    "rung 2 lift and anchoring": [
+      "BREAKTHROUGH-NEEDED",
+      "Drive open polar flux while measuring the reaction on both source and retained equipment. Per 100 kW captured aim for 2.62e-8 kg/s incremental escape and 0.016 N axial recoil, then verify fallback with solar observations."
+    ],
+    "rung 3 lift and collection": [
+      "BREAKTHROUGH-NEEDED",
+      "Create field-aligned streams intercepting 44 m intake mouths. Demonstrate at least 90% actual capture in a first scaled experiment, including electrons and lost ions. The projected clocks assume complete capture."
+    ],
+    "ion separator": [
+      "BREAKTHROUGH-NEEDED",
+      "At fully stripped charge states, measure both product flows and charge neutrality. First recover >=90% of helium. Full-scale per train needs 0.0171 kg/s He and 0.0513 kg/s returned H within the total auxiliary budget."
+    ],
+    "nuclear reaction": [
+      "GROUNDED",
+      "The triple-alpha reaction and its energy release are measured. Recover the released nuclear energy in a calibrated detector and identify carbon ash."
+    ],
+    "fusion plant": [
+      "BREAKTHROUGH-NEEDED",
+      "Demonstrate sustained net plant gain on helium, measure burn fraction, gamma conversion and auxiliaries. Target 1 TW thermal per 570 m\u00b3 bore and 250 GW total directed kinetics per train."
+    ],
+    "cryostat and current supply": [
+      "BREAKTHROUGH-NEEDED",
+      "Qualify each loaded graded coil at its computed current and local radiation field. Measure cold-end heat leak, lead power, quench energy and recovery within the 20 MW shared service allocation."
+    ],
+    "primary nozzle": [
+      "BREAKTHROUGH-NEEDED",
+      "Measure detachment, ash charge balance, axial momentum fraction >=0.99 and total tail flux. Match the independently weighed reaction at the train."
+    ],
+    "return nozzle": [
+      "BREAKTHROUGH-NEEDED",
+      "Keep core divergence <=0.25 degrees and total pointing error <=0.10 degrees. Measure missed H, interference with incoming gas, impact energy and retention by the Sun."
+    ],
+    "thermal emission": [
+      "GROUNDED",
+      "Verify a coupon's spectral emittance and net heat flux calorimetrically. The Stefan\u2013Boltzmann calculation sizes surface area."
+    ],
+    "radiator transport": [
+      "BREAKTHROUGH-NEEDED",
+      "Deliver 750 GW per train from mantle to emitting skins at <=150 K spreading drop. The drawn trunk and solid fins fail this screen. Demonstrate distributed conversion, circulation, start-up and heat isolation before resizing."
+    ],
+    "load frame and service": [
+      "CONDITIONAL",
+      "Load the paired pitch-moment truss to the calculated couple and thermally cycle it. Measure buckling, splice preload, strain, leak rate and clearance under load."
+    ],
+    "station control and braking": [
+      "BREAKTHROUGH-NEEDED",
+      "Keep excursion <10 m after either jet trips. Prove independent loaded support and transfer to the opposite pole, including mass in flight and orbital recovery delta-v."
+    ],
+    "stellar and planetary environment": [
+      "BREAKTHROUGH-NEEDED",
+      "Bound net irradiance and spectrum across an Earth year, integrate the entire thrust and braking history with interacting planets and a comet population. Project example limits are delta eccentricity <=0.01 and plane change <=1 degree with 30% operating margin."
+    ]
+  },
+  "planetary_screen": {
+    "source": "design/engine/cap_v5/calcs/planet_screen.py, matrices, generator and propagate; J2000, present solar mass and both force legs",
+    "source_sha256": "b417e1c21f02b3b370bed5c1a377b7380682ab96e0709e427d3f188d2175bff4",
+    "planets": [
+      "Mercury",
+      "Venus",
+      "EMB",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "maximum_peak_sample_spacing_yr": 250,
+    "scope": "Linear secular differences from an unforced twin. Initial epoch and bearing fixed. Omits nonlinear dynamics, evolving mass, local hardware gravity, plume drag and climate.",
+    "cases": {
+      "electric": {
+        "nominal": {
+          "peak_delta_e": [
+            0.00019634455661032612,
+            0.00011267186037003802,
+            0.00011316540959868252,
+            0.00013653473879652605,
+            0.0003117527765606618,
+            0.0002678803718240635,
+            0.0013614422771336026,
+            0.003056667741517234
+          ],
+          "peak_plane_change_deg": [
+            0.011803086120724495,
+            0.004730707261469643,
+            0.004609182127744891,
+            0.004571627946626575,
+            0.004528953035501667,
+            0.004780296694867973,
+            0.010503735714741924,
+            0.0120513011098461
+          ],
+          "endpoint_delta_e": [
+            9.49221716994268e-05,
+            9.973542950675241e-05,
+            0.00010040633183890633,
+            0.00011799052276831186,
+            0.0002708615222435654,
+            0.00022639899560202847,
+            0.000699426723353014,
+            0.0014794090006437991
+          ],
+          "largest_e_peak_refinement": 1.3441225605952643e-09,
+          "largest_plane_peak_refinement_deg": 8.742801286464426e-08,
+          "within_nominal_tolerances": true,
+          "within_30pct_margin": true
+        },
+        "tuned": {
+          "peak_delta_e": [
+            0.00010537763808292411,
+            5.6162316704357145e-05,
+            5.72479534352007e-05,
+            6.988578232853781e-05,
+            0.00015940410755237473,
+            0.00014249671176244506,
+            0.0008993466759643262,
+            0.0022021972633911127
+          ],
+          "peak_plane_change_deg": [
+            0.00778308423819173,
+            0.004368256984855636,
+            0.004193059771070038,
+            0.004741438706355264,
+            0.004553336616106792,
+            0.004768037615191733,
+            0.009137580907986153,
+            0.007082943176851361
+          ],
+          "endpoint_delta_e": [
+            3.463748383379592e-05,
+            3.880665261133338e-06,
+            6.567233961048109e-06,
+            1.0827455342774297e-05,
+            2.2016207785358432e-05,
+            2.1102751213630535e-05,
+            0.0004248510982816666,
+            0.0003210540075752045
+          ],
+          "largest_e_peak_refinement": 2.0394740832133454e-09,
+          "largest_plane_peak_refinement_deg": 6.071886194707019e-08,
+          "within_nominal_tolerances": true,
+          "within_30pct_margin": true
+        }
+      },
+      "helium_ideal": {
+        "nominal": {
+          "peak_delta_e": [
+            0.0056781317962453295,
+            0.0031016202861612052,
+            0.0031873256537713127,
+            0.003976668529896791,
+            0.008610629830084163,
+            0.007480069299740635,
+            0.036440447447879075,
+            0.08296459657728633
+          ],
+          "peak_plane_change_deg": [
+            0.37724817517665876,
+            0.23947267311810486,
+            0.24695690264785647,
+            0.26691233921272467,
+            0.2544381152110507,
+            0.25466114830234493,
+            0.484503676641551,
+            1.2490247930881857
+          ],
+          "endpoint_delta_e": [
+            0.0033497770966181856,
+            0.0019793027482196963,
+            0.0018866879345425585,
+            0.0018034701785942968,
+            0.004728354066763445,
+            0.0028345905704304122,
+            0.036440447447879075,
+            0.08296459657728633
+          ],
+          "largest_e_peak_refinement": 2.9375791057002776e-05,
+          "largest_plane_peak_refinement_deg": 0.0005402963426594775,
+          "within_nominal_tolerances": false,
+          "within_30pct_margin": false
+        },
+        "tuned": {
+          "peak_delta_e": [
+            0.003482504450221033,
+            0.0017571298029466407,
+            0.0018722071886959077,
+            0.002286916540907533,
+            0.005017177465385566,
+            0.00434868127719277,
+            0.04043096709440495,
+            0.08573229390906767
+          ],
+          "peak_plane_change_deg": [
+            0.6081137155089623,
+            0.308244991941696,
+            0.3001665468437884,
+            0.2938572362146122,
+            0.29251178810336953,
+            0.2914912970083105,
+            0.5044905422431841,
+            1.1019780043458074
+          ],
+          "endpoint_delta_e": [
+            0.002055124864913402,
+            0.0007513045703173283,
+            0.0008482912571363707,
+            0.0011872204597746998,
+            0.0027205589047974697,
+            0.002569840760485108,
+            0.040358375994583355,
+            0.08573229390906767
+          ],
+          "largest_e_peak_refinement": 3.3248603794847065e-05,
+          "largest_plane_peak_refinement_deg": 1.6784098760070665e-05,
+          "within_nominal_tolerances": false,
+          "within_30pct_margin": false
+        }
+      },
+      "loaded_parallel_ceiling": {
+        "nominal": {
+          "peak_delta_e": [
+            0.0030610790486223977,
+            0.0019902157873487292,
+            0.002058063615752148,
+            0.002601627890023116,
+            0.0055448998325106766,
+            0.0047380433928499175,
+            0.02436589579897328,
+            0.0711654002836827
+          ],
+          "peak_plane_change_deg": [
+            0.2987793471479007,
+            0.11338101803894668,
+            0.10997588588887786,
+            0.11344781664234155,
+            0.09679307642228129,
+            0.09830499202922842,
+            0.2484624297592851,
+            0.5523775561298623
+          ],
+          "endpoint_delta_e": [
+            0.0016247482260845724,
+            0.0015480175154142552,
+            0.0015910030397421784,
+            0.0017991761824401261,
+            0.00420074357508816,
+            0.0038349287377811986,
+            0.009074731585130032,
+            0.0711654002836827
+          ],
+          "largest_e_peak_refinement": 4.278311471761498e-08,
+          "largest_plane_peak_refinement_deg": 2.2873417290292974e-06,
+          "within_nominal_tolerances": false,
+          "within_30pct_margin": false
+        },
+        "tuned": {
+          "peak_delta_e": [
+            0.002898898251345217,
+            0.001540385560704725,
+            0.0015408108564318103,
+            0.0020849808289312133,
+            0.004284486704715915,
+            0.0036268522140834075,
+            0.016563538234233458,
+            0.06909487466688789
+          ],
+          "peak_plane_change_deg": [
+            0.2183966986915196,
+            0.16139818899428995,
+            0.15716435527810146,
+            0.15098370941776165,
+            0.1392198812873037,
+            0.1377211963971718,
+            0.25245225336268196,
+            0.4974354588921859
+          ],
+          "endpoint_delta_e": [
+            0.0011896698340065246,
+            0.0009802230341461986,
+            0.001003991443873497,
+            0.001210479531269668,
+            0.0026136990799654077,
+            0.0020908796100046526,
+            0.011363896549485742,
+            0.06909487466688789
+          ],
+          "largest_e_peak_refinement": 2.8440735898305203e-08,
+          "largest_plane_peak_refinement_deg": 1.8948750244886301e-06,
+          "within_nominal_tolerances": false,
+          "within_30pct_margin": false
+        }
+      },
+      "packed_polar_case": {
+        "nominal": {
+          "peak_delta_e": [
+            5.1231191408961954e-05,
+            3.004394657552214e-05,
+            3.1333031385324664e-05,
+            3.8178478147547414e-05,
+            8.733547530313697e-05,
+            7.608970880729036e-05,
+            0.0003944573028396795,
+            0.0007622432590287742
+          ],
+          "peak_plane_change_deg": [
+            0.005177014803150357,
+            0.0022932287527421573,
+            0.0020874553634960516,
+            0.0021787252603930806,
+            0.0018718303202163791,
+            0.0019420704982113838,
+            0.0043973771456075755,
+            0.002645775296552774
+          ],
+          "endpoint_delta_e": [
+            3.70083202662668e-05,
+            1.844339405221429e-05,
+            1.9350590872829844e-05,
+            2.2183989869922986e-05,
+            5.304517421133445e-05,
+            4.347861951022896e-05,
+            0.000128007059645179,
+            7.508122747358043e-05
+          ],
+          "largest_e_peak_refinement": 8.867474400706295e-11,
+          "largest_plane_peak_refinement_deg": 2.698506111421172e-08,
+          "within_nominal_tolerances": true,
+          "within_30pct_margin": true
+        },
+        "tuned": {
+          "peak_delta_e": [
+            3.8645665680557315e-05,
+            2.3242791283087894e-05,
+            2.3595414501668784e-05,
+            3.051851079817217e-05,
+            6.789411990690406e-05,
+            5.957913652274826e-05,
+            0.00032434316310057276,
+            0.001075683600656922
+          ],
+          "peak_plane_change_deg": [
+            0.00415056058538377,
+            0.0015320431064951249,
+            0.0014581638788659953,
+            0.0013711847537840422,
+            0.001221113355832129,
+            0.0012207945376883887,
+            0.004455069619419158,
+            0.0037599242620065133
+          ],
+          "endpoint_delta_e": [
+            1.910417750361793e-05,
+            7.410956384018301e-06,
+            6.75276082186218e-06,
+            8.807202410711163e-06,
+            1.631676238165389e-05,
+            1.1000567778392393e-05,
+            0.00014151598440639515,
+            0.0007513679671995831
+          ],
+          "largest_e_peak_refinement": 4.637644750242172e-10,
+          "largest_plane_peak_refinement_deg": 1.1545368369593023e-08,
+          "within_nominal_tolerances": true,
+          "within_30pct_margin": true
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "design/research/BREAKTHROUGHS.md": "70296222e9e5433ed4c2b51a5fe1457aabdc5226e7ef43af48893ba935ca7eba",
+    "design/research/BREAKTHROUGHS_SOURCES.md": "55b8e146e62d1f3fb06ef1f9fd1a27cfb4bfd3f7a4e60e892d7ad85975fbe461",
+    "design/research/calcs/breakthroughs.py": "c955f7ed80dee32083a81eb47768a3f78f0c92aff0b5b34072af5b9996b32730",
+    "research/papers/caplan2019.pdf": "6610a711aaa87a8bfafa9b5b6eb0f465f2b4583fd4a582a96420a0f5db2ebd6f",
+    "design/engine/cap_v5/calcs/planet_screen.py": "b417e1c21f02b3b370bed5c1a377b7380682ab96e0709e427d3f188d2175bff4",
+    "design/engine/caplan/analysis/planetary.py": "9792e6a1edea0f3e324fbcb33844755c3ae3de41dbc75ddf43e8d7808b4e0bf0",
+    "research/caplan_jet_error.md": "d90d5eff4183b0f3cd046ef755cfeb694b396e369faeb3a2a5899afee16b7bc4",
+    "research/RESEARCH.md": "503dd6bb0f1852b32b59bc13b93999b61901c38e4313723b69c99c0a18da8db4",
+    "design/engine/exhibit/exports/mission_trace.json": "d3ea3a1c8fc4dee696df875532926de29595b7cbd15649280e643c83158e2129",
+    "web/sim/data/parameters.json": "8254e15e770a50e10bfe4faa02ec9c0b78886ad4cc985a3276f78b07bf2759da",
+    "design/engine/caplan/analysis/ladder.py": "55795f9283592809544c01199bae027af372077a593ba9f65b149f85058cfe1b",
+    "design/engine/caplan/analysis/readiness.json": "9d596e9349b27e503764550166b84cde4fa86cc17448903cd1efcd090db74e44",
+    "design/engine/caplan/cad/hardware.py": "244382d98c45246cb89cedb59bdcc7a78a017bb817af78d0306a2008651d2d96",
+    "design/engine/caplan/exports/assembly.json": "c4b3a768407cffdbaf78d096a0798627b5b943ee0d2f994836385848e2a285fd",
+    "design/engine/caplan/exports/mass_budget.json": "1299225c3d0a1fede13d20a0937f9501867e9c5d05c12a72ded28b2d5d320762"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "acceleration_m_s2": 1.85e-14,
+  "trip_Myr": 94.74214603955335,
+  "coast_Myr": 0.0,
+  "observation_Myr": 5.0,
+  "n": 131072,
+  "scrambles": 8,
+  "step_yr": 2000.0,
+  "results": {
+    "initial_q_15_direct_1_AU": {
+      "tide_per_million": 0.5943483431450349,
+      "drive_per_million": 0.9662474595602782,
+      "ratio": 1.6257258402493624,
+      "upper95_excess_over_twice_control_per_million": -0.1889279045926613,
+      "passed": true,
+      "tide_replicates": [
+        5.6632234763998e-07,
+        6.087863930394221e-07,
+        5.803931854251064e-07,
+        6.07786105280531e-07,
+        6.125938891571599e-07,
+        6.025864366829474e-07,
+        5.948296559762396e-07,
+        5.814887319588933e-07
+      ],
+      "drive_replicates": [
+        9.287332853355983e-07,
+        8.830820944154007e-07,
+        9.883344270311492e-07,
+        1.0090619794676372e-06,
+        9.84442811391794e-07,
+        1.0208773306676885e-06,
+        9.765446718527483e-07,
+        9.389030763202104e-07
+      ]
+    },
+    "initial_q_15_direct_5_AU": {
+      "tide_per_million": 3.8805872276447335,
+      "drive_per_million": 6.7303932733373735,
+      "ratio": 1.7343749485621764,
+      "upper95_excess_over_twice_control_per_million": -0.6571841557960791,
+      "passed": true,
+      "tide_replicates": [
+        3.7792052163174604e-06,
+        3.853521389873975e-06,
+        3.855242246875033e-06,
+        3.859962035305094e-06,
+        4.083984767231352e-06,
+        4.01810118836261e-06,
+        3.7225581967908396e-06,
+        3.872122780401505e-06
+      ],
+      "drive_replicates": [
+        6.3311200006036354e-06,
+        6.278525769030858e-06,
+        7.275392180425522e-06,
+        7.1901909222686374e-06,
+        6.225373940189389e-06,
+        6.572179770001313e-06,
+        6.815710598364647e-06,
+        7.15465300581499e-06
+      ]
+    },
+    "initial_q_32_direct_1_AU": {
+      "tide_per_million": 0.20846535066749913,
+      "drive_per_million": 0.38875057059826335,
+      "ratio": 1.8648210331045274,
+      "upper95_excess_over_twice_control_per_million": 0.0031508549374057505,
+      "passed": false,
+      "tide_replicates": [
+        1.9304162112959235e-07,
+        2.018263640314149e-07,
+        2.2359501518073736e-07,
+        2.0467277541032777e-07,
+        1.7847466946249275e-07,
+        2.3119460650816318e-07,
+        2.0797210568339374e-07,
+        2.2694564793387097e-07
+      ],
+      "drive_replicates": [
+        3.7048890015314193e-07,
+        3.8963791498351763e-07,
+        3.7721564937009827e-07,
+        3.9206111297216003e-07,
+        4.187049890549888e-07,
+        3.6555481159344316e-07,
+        3.7078250960333954e-07,
+        4.255586770554172e-07
+      ]
+    },
+    "initial_q_32_direct_5_AU": {
+      "tide_per_million": 1.277054890098133,
+      "drive_per_million": 2.263304507500138,
+      "ratio": 1.7722844374576714,
+      "upper95_excess_over_twice_control_per_million": -0.06294425996768681,
+      "passed": true,
+      "tide_replicates": [
+        1.358351600321963e-06,
+        1.334311286234995e-06,
+        1.3147442838019595e-06,
+        1.2328874478735412e-06,
+        1.0657159800002289e-06,
+        1.3851867789469227e-06,
+        1.3034000716729774e-06,
+        1.2218416719324765e-06
+      ],
+      "drive_replicates": [
+        2.298874111818116e-06,
+        2.420888644424575e-06,
+        2.1057440839792242e-06,
+        2.0189100467710516e-06,
+        2.5636674537282206e-06,
+        2.063545000681423e-06,
+        2.3553876598312245e-06,
+        2.2794190587672696e-06
+      ]
+    }
+  },
+  "coverage": {
+    "free/initial_q_15_direct_1_AU": {
+      "events": 1013,
+      "max_fraction_of_sampled_energy": 0.04010592097106556
+    },
+    "free/initial_q_15_direct_5_AU": {
+      "events": 2188,
+      "max_fraction_of_sampled_energy": 0.04661981332011765
+    },
+    "free/initial_q_32_direct_1_AU": {
+      "events": 498,
+      "max_fraction_of_sampled_energy": 0.035646300167411715
+    },
+    "free/initial_q_32_direct_5_AU": {
+      "events": 1049,
+      "max_fraction_of_sampled_energy": 0.03689706840727105
+    },
+    "drive/initial_q_15_direct_1_AU": {
+      "events": 1308,
+      "max_fraction_of_sampled_energy": 0.049847224389452466
+    },
+    "drive/initial_q_15_direct_5_AU": {
+      "events": 2887,
+      "max_fraction_of_sampled_energy": 0.06144208951663529
+    },
+    "drive/initial_q_32_direct_1_AU": {
+      "events": 706,
+      "max_fraction_of_sampled_energy": 0.04226110841131958
+    },
+    "drive/initial_q_32_direct_5_AU": {
+      "events": 1465,
+      "max_fraction_of_sampled_energy": 0.05044268632695401
+    }
+  },
+  "passed": false,
+  "inputs_sha256": {
+    "integrate.c": "41739c4265c24cd092f06f9ba16931e98b340064d5ff353b782a79f36bf670ff",
+    "rare_flux.py": "7e6b5a8b3d5c121cc891aa6941787f6b15aa72dd3b298a496d3d5edb683d16a9",
+    "out/rebound_particle.h": "80bcdadce2ae93393ae9858d648978d60332f53feafdffbc8133055324bb950c"
+  },
+  "criterion": "Paired one-sided 95% upper t bound on direct incidence minus 2 times the unforced twin < 0, for both cuts and targets. Model-integrated incidence, no absolute Earth impact prediction."
+}

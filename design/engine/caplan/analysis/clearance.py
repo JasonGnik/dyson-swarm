@@ -30,7 +30,7 @@ def audit():
     for label,x,z,sign,length,radii in [
             ('intake',-32000,-2412,-1,26000,[3140,7200,13800,22000]),
             ('outward',0,6217,1,18000,[3120,4150,5900,8400]),
-            ('sunward',32000,-2412,-1,13200,[1750,2300,3200,4550])]:
+            ('sunward',216000 if h.FUTURE else 32000,-2412,-1,13200,[1750,2300,3200,4550])]:
         checks=0; gaps=[]; fouls=set()
         for j,(a,b) in enumerate(zip(radii,radii[1:])):
             start=z+sign*length*j/3
@@ -44,6 +44,17 @@ def audit():
                 if gap<.5:fouls.add(path)
         rows.append(dict(bore=label,candidate_solid_checks=checks,minimum_tested_gap_mm=min(gaps) if gaps else None,
                          obstructions=sorted(fouls)))
+    if h.FUTURE:
+        # The new upstream funnel is screened in three additional sections.
+        for j,(z0,z1,r0,r1) in enumerate(zip([26,52,114],[52,114,230],[22,50,105],[50,105,201])):
+            core=Solid.make_cone(750*r0,750*r1,1000*(z1-z0),
+                Plane(origin=(-32000,0,-2412-z0*1000),z_dir=(0,0,-1)))
+            bb=core.bounding_box()
+            candidates=[(path,solids[n].moved(loc(m))) for path,n,m,lo,hi in stock
+                        if not(np.any(hi<tuple(bb.min)) or np.any(lo>tuple(bb.max)))]
+            gaps=[(path,core.distance_to(shape)) for path,shape in candidates]
+            rows.append(dict(bore=f'guide stage {j+1}',candidate_solid_checks=len(gaps),
+                minimum_tested_gap_mm=min(d for _,d in gaps),obstructions=[k for k,d in gaps if d<.5]))
     data=dict(source_step_sha256=native['step_sha256'],radius_fraction=.75,minimum_gap_mm=.5,bores=rows,
               boundary='Interior mechanical clearance from first to last coil plane in one invariant train. Finite field, external plumes and all-part interference require additional checks.')
     save('bore_clearance.json',data)

@@ -1,0 +1,26 @@
+{
+  "source_step_sha256": "9259ee5d070a32177aa89d05c4bbe99713abdb7a8b308bedd2aa1e7493b8db52",
+  "radius_fraction": 0.75,
+  "minimum_gap_mm": 0.5,
+  "bores": [
+    {
+      "bore": "intake",
+      "candidate_solid_checks": 124,
+      "minimum_tested_gap_mm": 426.2174182176542,
+      "obstructions": []
+    },
+    {
+      "bore": "outward",
+      "candidate_solid_checks": 114,
+      "minimum_tested_gap_mm": 387.4312388716885,
+      "obstructions": []
+    },
+    {
+      "bore": "sunward",
+      "candidate_solid_checks": 117,
+      "minimum_tested_gap_mm": 208.86161381995092,
+      "obstructions": []
+    }
+  ],
+  "boundary": "Interior mechanical clearance from first to last coil plane in one invariant train. Finite field, external plumes and all-part interference require additional checks."
+}

@@ -19,6 +19,9 @@ STYLE.update(CC=('Carbon-carbon',(.12,.15,.16),.36,.53),
              Mo=('Refractory molybdenum',(.48,.45,.39),.79,.32),
              Li=('Liquid metal inventory',(.52,.55,.59),.7,.22),
              SiC=('Silicon carbide',(.19,.24,.23),.36,.35))
+FUTURE = '--future' in sys.argv
+if not FUTURE and (EXPORT/'run_A').is_dir():
+    EXPORT = EXPORT/'run_A'
 NTRAIN = 12
 PITCH = 500000
 RATING_W = 1e12
@@ -36,6 +39,12 @@ FUNCTION = {
     'receiver':'Convert service light to DC and carry low-temperature heat to separate fins.',
     'structure':'Transfer opposed jet, radiator and neighbor reactions through the truss.',
     'station':'Carry a complete paired-stream process train at fixed standoff.'}
+
+if FUTURE:
+    READY = {k: 'FUTURE-TECH' for k in READY}
+    FUNCTION.update(reactor='Burn deuterium and helium-3. Recover charged exhaust with a graded direct converter.',
+                    **{'hot radiator':'Pump lithium through closed, directly emitting refractory U tubes.',
+                       'primary nozzle':'Expel bulk solar helium and retained fusion products.'})
 
 def port_flange(ro,ri,h,pcd,n,hole):
     # Shop volume subtracts each through bore from the annular blank independently.
@@ -107,27 +116,45 @@ def field_stack(sub, radii, height):
             pts=((a,0,z-step+110),(a+260,0,z-step+370),(b+260,0,z-370),(b,0,z-110))
             g.put(f'umbilical{i}',title+' bent cryogen transfer tube','steel',trace(pts,20,45,17),to=key+'-cover',role='coolant line')
             g.link(f'umbilical{i}',f'ring{i-1}-cover','coolant line')
+    if FUTURE and sub=='collector':
+        from future_geometry import guide
+        guide(g)
     return g
 
 @lru_cache(None)
 def reactor():
-    g=Group('Helium reaction and gamma converter cartridge','reactor')
-    g.put('shell','Reactor vacuum barrel','Ti',ann(4000,12000,3986))
-    g.put('blanket','Segment stock equivalent tungsten photon blanket','tungsten',ann(3986,11760,3936),to='shell',role='converter seat')
-    g.put('liner','Carbide first wall sleeve','SiC',ann(3936,11760,3928),to='blanket',role='thermal')
+    g=Group('D-He3 direct conversion cartridge' if FUTURE else 'Helium reaction and gamma converter cartridge','reactor')
+    g.put('shell','Hot lithium pressure barrel' if FUTURE else 'Reactor vacuum barrel',
+          'Mo' if FUTURE else 'Ti',ann(4000,12000,3986))
+    if FUTURE:
+        from future_geometry import wet_blanket
+        wet_blanket(g)
+    else:
+        g.put('blanket','Segment stock equivalent tungsten photon blanket','tungsten',ann(3986,11760,3936),to='shell',role='converter seat')
+        g.put('liner','Carbide first wall sleeve','SiC',ann(3936,11760,3928),to='blanket',role='thermal')
     for sign in (-1,1):
         z=sign*6050; end=f'head{sign}'
-        g.put(end,'Annular pressure head with clamp holes','Ti',port_flange(4330,3050,100,4180,12,41),pose(z=z),to='shell',role='vessel seal')
-        g.put(end+'-collar','Drilled barrel clamp backing ring','Ti',port_flange(4330,4000,50,4180,12,41),pose(z=sign*5975),to='shell',role='head retaining collar')
+        g.put(end,'Annular pressure head with clamp holes','Mo' if FUTURE else 'Ti',port_flange(4330,3050,100,4180,12,41),pose(z=z),to='shell',role='vessel seal')
+        g.put(end+'-collar','Drilled barrel clamp backing ring','Mo' if FUTURE else 'Ti',port_flange(4330,4000,50,4180,12,41),pose(z=sign*5975),to='shell',role='head retaining collar')
         for j in range(12):
             x,y=polar(4180,j,12)
-            g.put(f'{end}-bolt{j}','Cartridge flange socket pin','steel',socket(20,180),
+            g.put(f'{end}-bolt{j}','Cartridge flange socket pin','Mo' if FUTURE else 'steel',socket(20,180),
                   pose(x,y,sign*6010,rx=180 if sign<0 else 0),to=end,role='retaining head')
-            g.put(f'{end}-nut{j}','Captured barrel nut','steel',ann(32,30,20),pose(x,y,sign*5935),to=end+'-collar',role='clamp preload')
+            g.put(f'{end}-nut{j}','Captured barrel nut','Mo' if FUTURE else 'steel',ann(32,30,20),pose(x,y,sign*5935),to=end+'-collar',role='clamp preload')
             g.link(f'{end}-nut{j}',f'{end}-bolt{j}','thread envelope')
     for i,z in enumerate((-4500,-2700,-900,900,2700,4500)):
         key=f'field{i}'
-        g.put(key,'Reactor magnet load collar','Ti',ann(4300,42,4000),pose(z=z),to='shell',role='magnet support')
+        if FUTURE:
+            for j in range(6):
+                at=2*math.pi*j/6
+                g.rod(f'{key}-pin{j}','Zirconia radial thermal break','ceramic',
+                      (3998*math.cos(at),3998*math.sin(at),z),
+                      (4054*math.cos(at),4054*math.sin(at),z),24,to='shell',role='thermal break')
+            g.put(key,'Thermally isolated magnet load collar','Ti',ann(4300,42,4052),
+                  pose(z=z),to=key+'-pin0',role='magnet support')
+            for j in range(1,6):g.link(key,f'{key}-pin{j}','magnet support')
+        else:
+            g.put(key,'Reactor magnet load collar','Ti',ann(4300,42,4000),pose(z=z),to='shell',role='magnet support')
         g.put(key+'-ins','Ceramic coil break','ceramic',ann(4170,230,4050),pose(z=z+136),key,'thermal break')
         for k in range(5):
             g.put(key+f'-w{k}','Reactor compression winding wafer','REBCO',ann(4260,42,4170),pose(z=z+45+k*44),key+'-ins','conductor seat')
@@ -137,6 +164,9 @@ def reactor():
         x,y=polar(4080,j,8)
         # Longitudinal cooling risers end on the pressure heads.
         g.rod(f'riser{j}','Blanket coolant riser','Mo',(x,y,-6000),(x,y,6000),42,3,'head-1','thermal')
+    if FUTURE:
+        from future_geometry import converter
+        return converter(g)
     return g
 
 @lru_cache(None)
@@ -167,6 +197,9 @@ def condenser_saddle():
 @lru_cache(None)
 def radiator():
     """One 480 m header with parallel emitting fingers, viewed normal to the wing."""
+    if FUTURE:
+        from future_geometry import radiator as wetted_radiator
+        return wetted_radiator()
     g=Group('Refractory condenser wing','hot radiator')
     g.rod('header','Refractory distribution header','Mo',(-240000,0,0),(240000,0,0),320,2)
     for j in range(24):
@@ -208,7 +241,7 @@ def frame():
         for level in (0,1):
             y,z=side*18000,-8000-level*6000
             k=f'chord{side}-{level}'
-            g.rod(k,'Continuous composite longeron','CC',(-PITCH/2,y,z),(PITCH/2,y,z),350,6)
+            g.rod(k,'Continuous composite longeron','CC',(-PITCH/2,y,z),(PITCH/2,y,z),350,40 if FUTURE else 6)
         for j in range(20):
             x=-PITCH/2+j*25000
             end=-8000 if j%2 else -14000
@@ -223,7 +256,7 @@ def frame():
 
 @lru_cache(None)
 def train():
-    g=Group('One terawatt process train','station')
+    g=Group('Isotope fusion process train' if FUTURE else 'One terawatt process train','station')
     g.add('keel',frame())
     g.add('reactor',reactor())
     g.add('primary',field_stack('primary nozzle',(3120,4150,5900,8400),18000),pose(z=6217),
@@ -231,14 +264,15 @@ def train():
     g.add('separator',separator(),pose(x=-32000))
     g.add('collector',field_stack('collector',(3140,7200,13800,22000),26000),
           pose(-32000,0,-2412,rx=180),'separator/seat-1','ring0-lip-1','collector neck')
+    return_x = 216000 if FUTURE else 32000
     g.add('return',field_stack('return nozzle',(1750,2300,3200,4550),13200),
-          pose(32000,0,-2412,rx=180))
+          pose(return_x,0,-2412,rx=180))
     for sub,x,r,z,seat,b in [('hot vessel',0,3970,-6100,'reactor/head-1',3),
                              ('intake',-32000,3190,-2295,'separator/seat-1',2),
-                             ('return stage',32000,1770,-2412+117,'return/ring0-lip-1',4)]:
+                             ('return stage',return_x,1770,-2412+117,'return/ring0-lip-1',6 if FUTURE else 4)]:
         for sign in (-1,1):
             k=f'{sub}-foot{sign}'
-            beam_x={2:-50000,3:10000,4:50000}[b]
+            beam_x={2:-50000,3:10000,4:50000,6:240000}[b]
             g.rod(k,sub+' splayed reaction foot','Ti',(beam_x,sign*14000,-8000),(x,sign*r,z),
                   170,10,seat,'thrust seat')
             g.link(k,f'keel/beam{b}','frame')
@@ -249,7 +283,7 @@ def train():
         vol-=math.pi*390**2*100
     g.put('split','Twin-port separator collector head','Ti',(disk,vol),pose(-32000,0,2345),'separator/seat1','flow seal')
     for gas,dx,ey,zend,tx,r,seat in [('He',1200,-12000,-9750,0,3100,'reactor/head-1'),
-                                      ('H',-1200,12000,1200,32000,1790,'return/ring0-lip-1')]:
+                                      ('H',-1200,12000,1200,return_x,1790,'return/ring0-lip-1')]:
         # Smooth service bends keep the opposite plume and the reactor bore clear.
         if gas=='He':
             pts=((-32000+dx,0,2395),(-32000+dx,0,6500),(-32000+dx,ey,6500),
@@ -270,7 +304,16 @@ def train():
         for j,x in enumerate((-170000,0,170000)):
             pts=((0,18000,-8000),(0,30000,-8000),(0,60000,0),(0,70000,0))
             g.put(k+f'-boom{j}','Splayed hot wing carrier','CC',trace(pts,280,1200,274),pose(x=x,rz=180 if side<0 else 0),to=f'keel/chord{side}-0',role='wing root')
-            g.link(k+f'-boom{j}',k+'/header','wing root')
+            port = ('supply'+str(int((side*x+240000)//12000))) if FUTURE else 'header'
+            if port=='supply20':port='header'
+            g.link(k+f'-boom{j}',k+'/'+port,'wing root')
+        if FUTURE:
+            for pipe,z,port in [('feed',0,'header'),('recirc',2500,'return20')]:
+                route=((4000,0,0),(6500,0,0),(9000,5000,0),(9000,70000,0))
+                g.put(k+pipe, 'Blanket pumped lithium trunk','Mo',trace(route,900,1200,878),
+                      pose(z=z,rz=180 if side<0 else 0),to='reactor/shell',role='thermal')
+                g.link(k+pipe,k+'/'+port,'liquid header')
+            continue
         pts=((0,3999,0),(0,24000,0),(6000,31000,0),(6000,70000,0))
         g.put(k+'-heat','Blanket to condenser trunk','Mo',trace(pts,310,1500,306),pose(rz=180 if side<0 else 0),to='reactor/shell',role='thermal')
         g.link(k+'-heat',k+'/header','thermal')

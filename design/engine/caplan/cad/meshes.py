@@ -47,7 +47,7 @@ def main():
                 yield from leaves(child,m@transform)
     for overall in (True,False):
         name='caplan_overall' if overall else 'caplan_modules'
-        with TemporaryDirectory(dir=h.EXPORT.parent/'cad',prefix='mesh-') as work:
+        with TemporaryDirectory(dir=h.Path(__file__).resolve().parent,prefix='mesh-') as work:
             s=CaplanScene(work,bom['step_sha256'])
             def mesh(n):return s.mesh_body(n,solids[n],bom['parts'][n]['finish'])
             if overall:
@@ -72,11 +72,13 @@ def main():
                             z=m[2,3]*.001
                             if label.startswith('head'):
                                 delta=[0,0,6*np.sign(z)]
+                            elif label.startswith('pickup'):delta=[0,0,8+2*int(label[6:])]
+                            elif label in ('bias','hoop'):delta=[0,0,-26 if label=='hoop' else 26]
                             elif label=='liner':delta=[0,0,19]
                             elif label=='blanket':delta=[0,0,-19]
                             elif label.startswith('field'):delta=[0,0,2.6*z]
                             else:delta=[0,0,0]
-                            if label in ('shell','blanket') or label.startswith('field'):visibility.append(identifier)
+                            if label in ('shell','blanket','bias','hoop') or label.startswith('field'):visibility.append(identifier)
                         elif key in ('primary','return'):
                             # Each stage travels along the bore; service ties move radially out.
                             z=m[2,3]*.001
