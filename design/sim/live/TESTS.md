@@ -1,8 +1,55 @@
 # Live simulation test record
 
+## Visual realism V1
+
+**All 24 tests passed in 97.40 seconds on 28 November 2026.** This includes every original numerical and browser assertion. Both browser replays completed with zero console, page, HTTP or off-site request errors. The separate fixed-high capture pass verified all six final plates. [V1 screenshots and scores](VISUAL_REVIEW.md)
+
+The suite exercises the same physics worker, the numerical oracles, the legacy interaction replay and a new visual replay. The latter uses the public camera controls and checks a rendered canvas for luminance variation. This caught a black HDR frame that produced no console error. A finite-radiance guard on CAD fragments keeps isolated invalid lighting samples out of the bloom pyramid. [Visual replay](tests/visual.cjs) · [Physics assertions](tests/test_physics.py) · [Run D assertions](tests/test_active.py)
+
+| Browser check | Evidence |
+|---|---|
+| Installed geometry | The collector and tile enter their near instance batches. The polar relay loads in the plume view. The receiver and shepherd each enter a near batch when inspected from their instrument panels. |
+| Screen-space detail | Zooming out in the collector shot takes the same worker index through near, mid and point representations. The replay checks its individual blend weights and verifies that distant instances coexist with the near craft. |
+| Camera and star field | All five presets pass through the live UI, their camera transitions settle and the canvases contain visible content. Eight planet maps and 8,920 magnitude-limited catalog entries are present. |
+| Quality | Scripted 40 ms frame intervals exercise the production controller through high, medium and low. Low disables the composer. The separate live benchmark below measures actual frame intervals. |
+| Trip and controls | The original replay still checks the two engine clocks, mission seek, reversal, zero terminal speed, picking, force map, linked CAD inspections and narrow-screen layout. Its physics assertions retain their release tolerances. |
+| Offline and capture scope | The replay rejects off-site requests, failed HTTP responses, console errors and page exceptions. The legacy CAD screenshot is now written to the simulator’s own screenshot directory. |
+
+The prepared meshes retain these source triangle counts in the near view. The middle column shows the per-material clustered geometry used at distance. Figures count render triangles per article. Physical part quantities belong to the source BOM.
+
+| Article | Near triangles | Mid triangles |
+|---|---:|---:|
+| Collector with computer | 207,204 | 194 |
+| Kilometre mirror tile | 99,128 | 144 |
+| Polar relay | 9,132 | 664 |
+| Planetary receiver | 9,184 | 580 |
+| Comet shepherd | 8,970 | 89 |
+
+The three flight control assemblies come from the separate scenes in `active_control.glb`. The inspected design releases and their website copies matched byte for byte. Source CAD validation and the simulation’s numerical checks have separate purposes. [Collector release](../../swarm/satellite/v2/out/GATE_PHASE2.md) · [Mirror release](../../engine/exhibit/exports/GATE_PHASE3.md) · [Run D gate](../../engine/caplan/exports/gate_D.json)
+
+### Frame timing and transfer
+
+Chromium 156.0.8078.47 used ANGLE SwiftShader on the CPU at a 1440 × 900 CSS viewport. The benchmark let the simulation run with automatic quality, waited for each camera transition, warmed 48 animation frames, then measured the following 48 requestAnimationFrame intervals. Each view reached the low setting, with a 0.8 render pixel ratio and direct ACES output. Draw calls and triangles describe the last sampled frame. This machine has no GPU, so the 60 fps laptop target remains unverified.
+
+| Running view | Median ms | p95 ms | Median fps | Draw calls | Triangles |
+|---|---:|---:|---:|---:|---:|
+| Solar system | 50.0 | 100.0 | 20.0 | 51 | 89,530 |
+| Polar plume | 50.1 | 100.1 | 20.0 | 32 | 60,282 |
+| Swarm close-up | 216.7 | 266.6 | 4.6 | 51 | 341,712 |
+| Mirror cap | 149.9 | 266.6 | 6.7 | 19 | 241,872 |
+| Planets traveling | 33.4 | 50.1 | 29.9 | 15 | 18,206 |
+
+The opening transferred **2,603,642 bytes (2.60 MB)** of unique local response bodies. Visiting all five cameras and both Run D article inspections brought the total to **8,948,909 bytes (8.95 MB)**, including the opening. The five prepared GLBs occupy 6,342,920 bytes. The browser test enforces the 25 MB tour budget. The six photography plates use fixed high quality and a paused epoch so that exposure and framing can be compared across runs.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 design/.venv-dyson/bin/python -B design/sim/live/tests/test_browser.py --benchmark
+```
+
+## Run D release record
+
 Run D travels **4.37 light-years in 1.190 Myr** and finishes braking at rest. The fresh mirror cap takes **46.6366 Myr**. Chromium measured **39.19×** the mean travel speed at matching mission progress. In the direct orbital comparison, removing planet control pushed Neptune beyond its 0.007 limit. The controlled replay stayed inside it. [Run the suite](README.md#reproduce-the-inputs-and-tests)
 
-**All 23 tests passed in 62.63 seconds on 28 November 2026**, including the 18 mirror-cap and swarm regression tests.
+The pre-realism Run D release passed all 23 tests in 62.63 seconds on 28 November 2026. The current visual replay and numerical results appear above the historical acceptance record.
 
 ## Run D acceptance
 
@@ -24,7 +71,7 @@ The hybrid assumes ideal tracking between reference Kepler phases. These checks 
 | [v2_warp.png](screens/v2_warp.png) | Launch frame on the braking leg at about 0.6 Myr |
 | [v2_sun_plume.png](screens/v2_sun_plume.png) | Solar pole, representative swarm, infrared beam paths and gas flow |
 | [ladder_v1.png](screens/ladder_v1.png) | Mirror travel cap at the same fractional journey progress |
-| [viewer.png](../../engine/caplan/renders/viewer.png) | A selected sector on the Run D optical relay |
+| [caplan_viewer.png](screens/caplan_viewer.png) | A selected sector on the Run D optical relay |
 
 ## Mirror and collector regression record
 

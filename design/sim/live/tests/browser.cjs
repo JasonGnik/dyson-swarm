@@ -24,7 +24,7 @@ const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/us
       const playing=await page.locator('#play').getAttribute('aria-label')==='Pause simulation';
       if(on!==playing)await click('#play');
     };
-    await page.goto(address);
+    await page.goto(address+"?quality=test");
     await wait(()=>window.swarmDebug?.snapshot()?.messages>=4);
     const start=await snap(),year=31557600,myr=year*1e6;
     assert.equal(start.view,'solar');
@@ -150,7 +150,7 @@ const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/us
         }
         assert(picked && await page.locator('#parts').inputValue()!=='0');
         await page.locator('#parts').selectOption('8');
-        await page.screenshot({path:path.join(screens,'../../../engine/caplan/renders/viewer.png')});
+        await page.screenshot({path:path.join(screens,'caplan_viewer.png')});
       }
     }
     await click('details.context summary');
@@ -159,7 +159,7 @@ const executablePath=process.env.CHROME_BIN || ['/opt/google/chrome/chrome','/us
     await click('#explode');assert.equal(await page.locator('#explode').getAttribute('aria-pressed'),'true');
     await page.close();
     const mobile=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
-    wire(mobile);await mobile.goto(address);
+    wire(mobile);await mobile.goto(address+"?quality=test");
     await mobile.waitForFunction(()=>window.swarmDebug?.snapshot()?.messages>=4);
     await mobile.screenshot({path:path.join(screens,'mobile.png'),fullPage:true});
     assert(await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));

@@ -2,10 +2,13 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import subprocess
+import sys
 import threading
 
+import pytest
 
-def test_chromium():
+
+def replay(script, *options):
     tests=Path(__file__).resolve().parent
     class Quiet(SimpleHTTPRequestHandler):
         def log_message(self,*args):
@@ -15,7 +18,15 @@ def test_chromium():
         thread.start()
         try:
             address=f"http://127.0.0.1:{server.server_port}/web/sim/"
-            subprocess.run(["node",str(tests/"browser.cjs"),address],check=True,timeout=180)
+            subprocess.run(["node",str(tests/script),address,*options],check=True,timeout=180)
         finally:
             server.shutdown()
             thread.join()
+
+@pytest.mark.parametrize("script", ["browser.cjs", "visual.cjs"])
+def test_chromium(script):
+    replay(script)
+
+
+if __name__ == "__main__":
+    replay("visual.cjs", "--benchmark" if "--benchmark" in sys.argv else "--capture")

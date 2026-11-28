@@ -1,6 +1,6 @@
 # Moving the Solar System
 
-Jason, the simulator opens with the laser solar outflow running. Zoom in with **Inspect solar pole** to see the swarm illuminate the gas. As the gas leaves, the Sun recoils. Each planet gets a small push of its own. At the midpoint the engine switches poles, and the Solar System slows to a stop after **4.37 light-years in 1.190 million years**. The trip follows the solar axis. Alpha Centauri’s separate marker shows the bearing and range to the fixed star benchmark. [Open the local simulator](http://127.0.0.1:8175/web/sim/)
+Jason, the simulator opens with the laser solar outflow running. Choose **Polar plume** to see the swarm illuminate the gas. As the gas leaves, the Sun recoils. Each planet gets a small push of its own. At the midpoint the engine switches poles, and the Solar System slows to a stop after **4.37 light-years in 1.190 million years**. The trip follows the solar axis. Alpha Centauri’s separate marker shows the bearing and range to the fixed star benchmark. [Open the local simulator](http://127.0.0.1:8175/web/sim/)
 
 Select **v1 Mirror cap (47 Myr)** to compare the same travel distance. The fresh cap takes 46.64 Myr. At corresponding points in the two journeys v2 covers distance about **39 times faster**. From launch, distances at equal elapsed times follow the acceleration histories. The 39× figure compares trip-average speeds.
 
@@ -10,17 +10,47 @@ Use the mission slider or a rate of **1 kyr / s** or faster to see the long jour
 
 ## The mirror and collector exhibits
 
-Open **Dyson swarm** and drag to look above and below the Sun. The cyan crosses collect sunlight for their own computers. They orbit on both sides of the solar equator. The gold squares are mirrors held over the north pole by sunlight. Their collective gravitational pull, together with the change in solar radiation recoil, produces the engine thrust. The engine draws zero electrical power from the collectors. Click either kind of spacecraft to inspect its forces and hardware.
+Open **Dyson swarm** and drag to look above and below the Sun. The collectors supply their own computers and orbit on both sides of the solar equator. The kilometre foils hover over the north pole on sunlight. Their collective gravitational pull, together with the change in solar radiation recoil, produces the engine thrust. The engine draws zero electrical power from the collectors. Click either kind of spacecraft to inspect its forces and hardware.
 
 The public exhibit assumes each mirror meets its 1,329.59 kg dry-mass allowance. **Fresh** and **Aged** change the mirror optics and restart the experiments. The full-cap and narrow travel-cap profiles each use their own v5 optical solution. Only the compliant tile is selectable. Tested: the as-drawn 2,077 kg tile is too heavy for sunlight to hold and falls sunward; only the compliant design is shown. [Tile mass budget](../../engine/exhibit/exports/budget.md)
 
 ## Start locally
 
-From the repository root, start a loopback server and open the exhibit link above. All simulation data and graphics libraries load from the repository. The flight map uses Canvas 2D. The two hardware views use WebGL2. Reduced-motion visitors start paused.
+From the repository root, start a loopback server and open the exhibit link above. All simulation data and graphics libraries load from the repository. Three.js renders the exhibit with WebGL2. Reduced-motion visitors start paused and camera changes take them directly to the selected view.
 
 ```sh
 python3 -m http.server 8175 --bind 127.0.0.1
 ```
+
+## Camera views
+
+Use the five illustrated buttons beneath the clock. A camera change preserves the mission epoch. The swarm and mirror use the existing separate local clock. Pause to inspect a particular arrangement. The minus button beside **Flight controls** widens the projection on desktop.
+
+| Camera | What to look for |
+|---|---|
+| Solar system | Saturn’s ring shadow and the day/night boundary on the giants. The camera tracks Saturn’s changing longitude. Turn off **Follow the moving system** for a wide launch-frame view of the outer orbits and accumulated drift. |
+| Polar plume | The active pole, relay optics and shafts converging on the footprint. The Run D profile starts with zero flow. Move the mission slider partway into either thrust leg to see the jet at full dispatch. |
+| Swarm close-up | The Sun behind an installed collector. This backlit view exposes the blanket backs, bus and transverse radiator leaves. Drag to orbit around the selected article. The next/previous controls change the article. |
+| Mirror cap | The near side of a kilometre foil and successive bands of hovering mirrors. Drag to change the grazing angle or use the inspector’s CAD link for the ten-metre bay and service hardware. |
+| Planets traveling | Earth and its receiver ride with the translated system. The camera looks towards the fixed Alpha Centauri benchmark. Its sky bearing and range change along the polar journey. |
+
+The **Dyson swarm** and **Mirror thruster** tabs open wide, pickable formations. In the flight controls, **Planet control forces → Inspect Earth’s receiver** and **Comet shepherds → Inspect a shepherd** frame the other two Run D assemblies. Their placements represent the released control and population budgets. The worker supplies the planet positions and force directions. Individual relay and comet trajectories are illustrative.
+
+### Rendering scale and quality
+
+The local hardware positions use AU. The collector’s complete 62 m envelope and its 52.1 m PV span share the ×52 million enlargement. Tile widths use ×1.75 million and the solar diameter uses ×18. The local scale bar gives the length at the camera target’s depth. The flight camera uses logarithmic orbital spacing, individual planet enlargements and a separate scale for interstellar translation.
+
+The near meshes retain the installed-scene triangles, materials and UV atlases from the source CAD. The mid meshes cluster vertices within each material. Instancing reuses both versions across the population. Projected screen width controls overlapping detail levels, including a soft point for a distant article. The selected visible article has priority within the near-detail budget. The high-detail collector has 207,204 triangles and the kilometre tile has 99,128. The other three articles have about 9,000 each. The cap, ring-patch, joint-detail and fusion-station releases serve their respective CAD exhibits. [Hardware preparation](prepare_hardware.mjs) · [Collector](../../../web/collector/) · [Mirror](../../../web/engine/) · [Run D](../../../web/caplan/)
+
+The photosphere combines a luminance map with animated fine granulation, an evolving larger-scale cell pattern, limb darkening and a chromospheric rim. Streamers and loop strands extend beyond the limb. The pale continuum is graded for the Sun’s approximately 5,772 K effective temperature. The warmer limb, visible infrared paths and exhaust colours are display treatments. Jet length scales with terminal speed over the time needed to cross eight solar radii at the reference exhaust speed. The colour grade cools along each parcel’s path and includes scattered photospheric light at its footpoint. Density responds to the instantaneous escaping mass flow. The atmosphere and illumination are illustrative. [IAU nominal solar temperature](https://www.iau.org/static/resolutions/IAU2015_English.pdf)
+
+The default renderer uses an HDR half-float buffer, bloom and ACES filmic output. Sustained slow frames reduce pixel ratio and particle count, then disable post-processing. A paused view redraws on camera motion, new state, resize or completed asset loads. Append `?quality=low` or `?quality=test` to start on the fast path. The local photography harness uses `?quality=high` to hold exposure quality fixed. [Visual test record](TESTS.md) · [Visual review](VISUAL_REVIEW.md)
+
+### Asset credits
+
+- Solar System Scope / INOVE supplied the eight planet maps, Earth clouds, Saturn ring opacity, solar imagery and Galactic panorama under CC BY 4.0. Local derivatives resize and recompress the maps, isolate solar luminance and median-filter the panorama beneath the resolved stars. The offline preparation script also accepts a mirror of the same texture collection. [Original textures](https://www.solarsystemscope.com/textures/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Mirror](https://github.com/GemB1123/gemb-planet-textures) · [Preparation](prepare_sky.py)
+- David Nash / Astronomy Nexus compiled HYG 4.1. The local 8,920-row extract retains apparent magnitude ≤6.5, J2000 RA in hours, declination in degrees, B−V and Hipparcos ID. Missing colour indices receive a solar-colour display default. The adapted catalog is distributed under CC BY-SA 4.0. The viewer rotates equatorial coordinates into ecliptic or local solar axes. Alpha Centauri A is HIP 71683 at 14.660765 h, −60.83398°. [HYG documentation](https://github.com/astronexus/HYG-Database/blob/main/hyg/README.md) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Local extract](../../../web/sim/assets/hyg-bright.json)
+- Three.js r187 and its post-processing addons are MIT licensed. The GLTFLoader uses the existing local meshoptimizer decoder. The five camera thumbnails are crops of this simulator. [Three.js license](../../../web/sim/vendor/LICENSE) · [meshoptimizer license](../../../web/collector/vendor/meshoptimizer/LICENSE.md)
 
 ## Run D physics and instruments
 
@@ -30,7 +60,7 @@ The direct solver advances a driven system and an unforced twin side by side in 
 
 **Solar material recoil** equals the escaping kg/s times terminal speed times the axial projection. Rocky optical tugs return momentum to the Sun. Subtracting that counterimpulse gives the Sun’s common net force. Giant planets supply common force with atmospheric exhaust. The live force magnitudes also include the orbital trim. Earth’s annual irradiance envelope compares the driven orbit with its same-age twin, using inverse-square annual-mean flux, the exported stellar-response and leakage bounds, shade and supplement limits, and tracking error. The cloud readout uses the Run D inventory throughout the trip. [Engineering and climate budgets](../../engine/caplan/exports/caplan_design.json)
 
-**Inspect solar pole** enlarges the photosphere and compresses the 0.20 AU swarm shell. Beam paths use visible cyan for infrared. Particle density varies with solar flow and the time of flight uses the terminal speed. The drawing compresses the plume length and enlarges its parcels. The full map shows the opposite push vector, the actual Alpha Centauri bearing and the green planetary force vectors. The flight panel reports the distance left along the solar axis. [Hardware viewer](http://127.0.0.1:8175/web/caplan/)
+**Inspect solar pole** enlarges the photosphere and compresses the 0.20 AU swarm shell. Beam paths use visible cyan for infrared. Particle density varies with solar flow and the time of flight uses the terminal speed. The drawing compresses the plume length and enlarges its parcels. The overview shows the opposite push vector and the Alpha Centauri bearing. Open **Planet control forces** to see the green force vectors. The flight panel reports the distance left along the solar axis. [Hardware viewer](http://127.0.0.1:8175/web/caplan/)
 
 ## Mirror-cap flight instruments
 
@@ -80,4 +110,10 @@ design/.venv-dyson/bin/python -B design/sim/live/generate.py
 PYTHONDONTWRITEBYTECODE=1 design/.venv-dyson/bin/python -B -m pytest -q -s -p no:cacheprovider design/sim/live/tests
 ```
 
-The suite runs the production JavaScript kernels under Node, checks selected trajectories independently with REBOUND/IAS15 or SciPy, and opens the production page and worker in local Chromium. It refreshes the simulation screenshots and the Run D viewer capture. Set `PLAYWRIGHT_MODULE` and `CHROME_BIN` if Playwright Core or Chrome are installed elsewhere. [Test record](TESTS.md) · [Screenshots](screens/)
+The suite runs the production JavaScript kernels under Node, checks selected trajectories independently with REBOUND/IAS15 or SciPy, and opens the production page and worker in local Chromium. It saves its regression captures under the live simulator’s screens directory. Set `PLAYWRIGHT_MODULE` and `CHROME_BIN` if Playwright Core or Chrome are installed elsewhere. [Test record](TESTS.md) · [Screenshots](screens/)
+
+The photography command starts a temporary loopback server and writes the six `after_*.png` plates. All desktop plates are 1920 × 1080. The mobile plate places three actual 412 × 844 responsive captures side by side on a 1920 × 1080 sheet.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 design/.venv-dyson/bin/python -B design/sim/live/tests/test_browser.py
+```
