@@ -1,26 +1,18 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0c0e11"><link rel="icon" href="data:,">
-<title>Moving the Solar System · Solar Observatory</title>
-<link rel="stylesheet" href="observatory.css">
-<script type="importmap">{"imports":{"three":"../collector/vendor/three/runtime/three.module.js","three/addons/":"../collector/vendor/three/examples/jsm/"}}</script>
-</head><body>
-<header class="mast"><div class="wrap mast-inner"><a class="brand" href="../"><i class="seal" aria-hidden="true"></i>Solar Observatory</a><span>Jason King <i>/</i> Spacecraft exhibit</span></div></header>
-<main class="wrap"><div class="intro"><div class="eyebrow"><i class="dash"></i> Stellar engine exhibit</div><h1>Moving the <em>Solar System</em></h1></div>
-<section class="exhibit" aria-label="Guided simulation">
-<div class="plate">
-<div class="narrative" aria-live="polite"><div class="counter" id="counter">Scene 01 / 06</div><div class="storytext"><h2 id="title">Catch the sunlight</h2><p id="sentence">Millions upon millions of collectors circle the Sun, catching sunlight on their broad panels.</p><div id="allocation" hidden></div></div>
-<div class="actions"><button id="back" disabled><span aria-hidden="true">←</span> Back</button><button id="next">Next <span aria-hidden="true">→</span></button></div></div>
-<div id="stage"><img id="still" src="assets/story-1.jpg" alt="Sunlight collectors orbiting the Sun"><canvas id="flightCanvas" aria-label="Live three-dimensional model of sunlight collectors orbiting the Sun" tabindex="0"></canvas><div id="labels" aria-hidden="true"></div><div id="detail" hidden><span>Orbit receiver · enlarged</span></div><div class="live" hidden><i></i> Live simulation</div><div class="figure" id="figure">Fig. 01</div><span id="loading" role="status">Opening model…</span><span id="visualNote" role="status" hidden>Some visuals are unavailable on this device</span></div>
-</div>
-<nav id="chapters" aria-label="Scenes"></nav>
-</section>
-<div class="foot"><small>Sizes and distances exaggerated so you can see them.</small><details id="engineers"><summary>For engineers</summary>
-<div class="drawer"><section><h3>Element inspector</h3><label for="article">Hardware</label><select id="article"><option value="collector">Sunlight collector</option><option value="relay">Polar relay</option><option value="receiver">Planet-control receiver</option><option value="shepherd">Comet shepherd</option></select><p id="articleInfo"></p><dl id="articleData"></dl><a id="articleModel" download>Download hardware model (GLB)</a></section>
-<section><h3>Live forces</h3><dl id="telemetry"></dl><details><summary>Planet control forces</summary><dl id="forces"></dl></details></section>
-<section><h3>Power at full thrust</h3><dl id="power"></dl><p id="beamNote"></p></section>
-<section><h3>Model notes</h3><p>The Sun and eight planets pull on one another. Powered helpers supply the shared push and correct orbital drift. The comet example illustrates a local correction. Coverage of real comets remains unverified.</p><a href="../../design/sim/live/README.md">Physics and assumptions ↗</a><a href="data/parameters.json">Source ledger ↗</a><a href="../../design/sim/live/TESTS.md">Test results and reading ↗</a></section>
-<section hidden><h3>Visual diagnostics</h3><pre id="visualErrors"></pre></section>
-</div></details></div></main>
-<script type="module" src="main.mjs?story=1"></script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#05040a"><link rel="icon" href="data:,"><title>Dyson Swarm+</title><link rel="stylesheet" href="observatory.css"><script type="importmap">{"imports":{"three":"../collector/vendor/three/runtime/three.module.js","three/addons/":"../collector/vendor/three/examples/jsm/"}}</script></head>
+<body><main id="space" aria-label="Interactive solar system">
+<img id="still" src="assets/story-7.jpg" alt="Illustrated view of the solar system"><canvas id="flightCanvas" tabindex="0" aria-label="Solar system. Drag to orbit, scroll or pinch to zoom. Select a labeled object to inspect it."></canvas>
+<div id="labels" aria-label="Objects in view"></div><div id="pickHint" role="status" hidden>Click to inspect</div>
+<div class="left-tools"><div class="toolbar"><button id="start"><span class="play"></span><span>Start guide</span></button><button id="roadBtn" aria-expanded="false"><span class="route-icon" aria-hidden="true">⌁</span>How we get here</button></div>
+<section id="guide" class="hud" hidden aria-label="Story guide"><div class="cap"><span id="counter"></span><button class="cross" id="endGuide" aria-label="Close guide">×</button></div><h2 id="title"></h2><p id="sentence"></p><div id="progress"></div><div class="actions"><button id="back">← Back</button><button id="next">Next →</button></div></section>
+<section id="roadmap" class="hud" aria-label="How we get here" hidden><div class="cap">Proposed build sequence<button class="cross" id="closeRoad" aria-label="Close roadmap">×</button></div><h2>How we get here</h2><div id="roadSteps"></div></section></div>
+<aside id="rightPanel" class="hud"><button id="contextToggle" aria-expanded="true" aria-controls="contextBody"><span class="pip"></span>Field notes <span class="toggle-mark">−</span></button><div id="contextBody"><h2 id="nowTitle"></h2><p id="nowText"></p><div class="connection"><span class="cap">Connected parts</span><div id="connectedParts"></div></div><details id="partIndex"><summary>All objects</summary><div id="partButtons"></div><p class="scale-note">Objects are enlarged. Distant orbits are drawn closer together.</p></details></div></aside>
+<div class="wordmark"><i aria-hidden="true"></i>Dyson Swarm<span>+</span></div>
+<div class="view-tools"><button id="reset" aria-label="Recenter camera">⊙</button><span id="viewHint">Drag to orbit <b>·</b> Click to inspect</span></div>
+<button id="engineeringBtn"><span aria-hidden="true">≡</span> Engineering</button><span id="visualNote" hidden role="status">Some visuals are unavailable on this device</span>
+</main>
+<dialog id="inspect" aria-labelledby="inspectTitle"><div class="cap inspect-cap"><span id="inspectKind">Part inspection</span><button class="cross" id="closeInspect" aria-label="Close inspection">×</button></div><h2 id="inspectTitle"></h2><p id="inspectText"></p>
+<div id="modelViewport"><canvas id="cadCanvas" aria-label="Drag to turn the detailed model. Scroll or pinch to zoom." tabindex="0"></canvas><svg id="leaders" aria-hidden="true"></svg><div id="hotspots"></div><div id="cutaway" hidden></div><span id="modelStatus" role="status"></span></div><div id="collectorViews" hidden aria-label="Collector details"></div><div class="model-tools"><span id="modelHint"></span><button id="fitModel">Reset view</button></div>
+<div class="inspect-reading"><div class="connection"><span class="cap">Highlighted connection</span><p id="inspectConnection"></p></div><div id="reasoning"></div><dl id="inspectStats"></dl><details><summary>Number sources</summary><div id="inspectSources"></div></details><button id="inspectEngineering">Engineering notes ↗</button></div></dialog>
+<dialog id="engineering" aria-labelledby="engineeringTitle"><div class="eng-top"><div><span class="cap">Dyson Swarm+</span><h2 id="engineeringTitle">Engineering</h2></div><button class="cross" id="closeEngineering" aria-label="Close engineering">×</button></div><div id="engShell"><nav id="engNav" aria-label="Engineering sections"></nav><article id="engContent"></article></div><section id="diagnostics" hidden><h3>Visual diagnostics</h3><pre id="visualErrors"></pre></section></dialog>
+<script type="module" src="main.mjs?story=2"></script></body></html>

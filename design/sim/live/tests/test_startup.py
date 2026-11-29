@@ -1,7 +1,9 @@
 """Cold clone and isolated faults, served exactly like the public exhibit."""
 from contextlib import contextmanager
 from pathlib import Path
+import os
 import re
+import shutil
 import subprocess
 import tempfile
 
@@ -35,9 +37,21 @@ def replay(url, *cases):
 def test_fresh_head():
     with tempfile.TemporaryDirectory(dir="/tmp") as temp:
         clone = Path(temp) / "fresh"
-        subprocess.run(["git", "clone", "--quiet", str(ROOT), str(clone)], check=True)
-        head = ["git", "rev-parse", "HEAD"]
-        assert subprocess.check_output(head, cwd=ROOT) == subprocess.check_output(head, cwd=clone)
+        # A supplied clean checkout lets a read-only workspace run the same test
+        # without invoking Git there. Only the candidate exhibit is overlaid.
+        provided = os.environ.get("DYSON_FRESH_CLONE")
+        if provided:
+            baseline = Path(provided).resolve()
+            assert baseline != ROOT and (baseline / ".git").exists()
+            shutil.copytree(baseline / "web", clone / "web",
+                            ignore=shutil.ignore_patterns("sim"))
+            for folder in ("design", "research"):
+                (clone / folder).symlink_to(baseline / folder, target_is_directory=True)
+        else:
+            subprocess.run(["git", "clone", "--quiet", "--no-local", str(ROOT), str(clone)],
+                           cwd=temp, check=True)
+            shutil.rmtree(clone / "web/sim")
+        shutil.copytree(ROOT / "web/sim", clone / "web/sim")
         with serve(clone) as url:
             replay(url, "clean")
 

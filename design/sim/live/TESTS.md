@@ -1,53 +1,49 @@
-# Guided simulation test record
+# Dyson Swarm+ test record
 
-## Acceptance
+**33 tests passed on 28 November 2026.** Healthy browser runs reported zero console errors, page exceptions and failed requests. The independent-checkout cold load and hard reload both passed.
 
-**32 tests passed in 105.90 seconds on 28 November 2026.** The cold startup and hard reload at 1440 × 900, DPR 2, advanced the physics and rendered the planet chapter with zero console errors, page exceptions or failed requests. The original 24 physics, ledger and interaction tests also passed as a group. The eight additional cases cover startup and recovery. [Startup checks](tests/test_startup.py) · [Root cause and captured stacks](BUGFIX_NOTES.md)
+The local Chromium replay uses the public UI, the actual worker, the released CAD files and the studio environment. It treats console errors, page exceptions, failed HTTP responses, failed requests and unexpected off-site requests as failures on healthy paths. Fault-injection cases allow only their specified diagnostic.
 
-The existing interaction replay covers the complete guide, free camera and mobile layout. The earlier desktop capture tour produced the eight images reviewed below. [Reproduction commands](README.md#reproduce-the-ledger-checks-and-images)
-
-| Area | What the checks establish |
+| Area | Acceptance check |
 |---|---|
-| Opening state | Scene 1 is current, Back is disabled, the engineering drawer is closed, and the public interface has no clock, slider, engine selector or mirror controls. |
-| Navigation | Next and the right arrow reach all six scenes and the journey card. Back and the left arrow return through every scene. Frame checks wait for the new camera to settle and look for the expected visible hardware and force labels. |
-| Operating hardware | All four released hardware models load. The scene has the local 8,920-entry star field. The exhaust has visible parcels and each of the eight planets has an inward gravity arrow in the orbit view. |
-| Free camera | Explore freely opens the orbit camera. A pointer drag changes the eye position. Choosing a subject flies the free camera to it and Back returns to the journey card. |
-| Direct dynamics | The worker is active, exchanges multiple snapshots, reports eight bound planetary orbits and nine force vectors, and is expelling gas at the departure plateau. The direct integrator runs throughout the tour. |
-| Engineering drawer | Opening the drawer exposes the selected article, six live measurements and eight planet-control forces. Changing the inspected article updates its description, specifications and hardware file. |
-| Responsive layout | The narrow-screen pass checks the 412 px viewport, power-scene callouts, navigation and drawer bounds. |
-| Browser health | The replay fails on browser console errors, page exceptions, failed requests, HTTP errors or off-site requests. |
+| Opening | The canvas fills the viewport. The guide and Engineering start closed. Field notes collapse and reopen. CAD, studio lighting and the engineering library are lazy-loaded. The main view has no force panel, percentages or clock controls. |
+| Guide | Start, six forward shots, finish and reverse navigation. Check the actual eye positions, current text, highlighted connections and the restored step after inspection. Drag to orbit outside the guide. |
+| Picking | Hit real scene coordinates for the collector, relay, pole, Sun, Earth, its helper and a shepherd. Hover the collector and verify both the pointer and the inspection hint. |
+| Inspection | Exercise four CAD assemblies, the polar cross-section, the Sun and all eight planets. Verify visible node labels, nonempty source-backed numbers, HDR completion, rendered triangles, the highlighted scene connection and clean close with Escape and the close button. Drag and zoom the collector, enter the real hinge assembly, focus its pin and open its Engineering chapter. |
+| Roadmap | Open the construction sequence. Select each of the eight stages and verify camera arrival and highlighted objects. |
+| Engineering | Verify seven subject chapters, rendered MathML, derivation and ledger entries, original paper links, planet forces and the power split. Inspect anchors in the page, every generated reading and the served dialogs. |
+| Touch | Tap a collector label in a 412 × 844 touch context. Verify a loaded CAD sheet, clean return to the same chapter and no horizontal page overflow. |
+| Dynamics | The worker advances on the direct branch, with eight bound planetary orbits, nine applied force vectors and positive escaping flow. The numerical assertions and ledger reproduction tests retain their original tolerances. |
 
-## Startup and recovery
+## Cold start and recovery
 
-Run the full suite from the repository root.
+The independent checkout test starts a plain Python HTTP server on a temporary port, with the candidate exhibit overlaid in its normal location. The browser disables its HTTP cache for load and reload at 1440 × 900, DPR 2. It checks advancing time, all seven fallback illustrations, a live planet scene, the receiver GLB and Engineering.
 
-```sh
-PYTHONDONTWRITEBYTECODE=1 design/.venv-dyson/bin/python -B -m pytest -q -p no:cacheprovider design/sim/live/tests
-```
+For a committed release the test can make its own clean clone. For this working-tree review it uses the existing independent clean checkout supplied as `DYSON_FRESH_CLONE=/tmp/fresh2`. The test copies its web dependencies to scratch, overlays the proposed `web/sim`, and serves that isolated tree. This exercises the uncommitted candidate while preserving both source workspaces.
 
-| Case | What must happen |
+| Injected condition | Expected result |
 |---|---|
-| Fresh Git HEAD | Clone the local repository into a temporary directory, verify its HEAD, and run `python3 -m http.server` from the clone root. Load and reload with the HTTP cache disabled. Check advancing worker time, four loaded GLBs, 8,920 stars, rendered triangles and the Earth label after chapter navigation. The patched page also decodes all seven chapter stills. |
-| Stale worker | Make the bare worker URL return a worker requiring the preceding release's reset message. The story must reach the live planet scene with zero errors. |
-| Slow assets | Hold all hardware, textures and the catalogue behind a test-controlled gate. Exercise a live chapter change with zero loaded GLBs, then release the gate and verify all four models and the catalogue arrive. |
-| Late worker | Hold the actual first snapshot while models finish loading. Navigate using the chapter still, verify zero drawn triangles, then deliver the snapshot and require live planetary motion. |
-| Missing model | Return HTTP 404 for the collector. The remaining three models load, the canvas keeps drawing through a chapter change, and the drawer contains the original loader error and stack. |
-| Failed worker | Throw inside worker initialization. The drawer and console receive the worker's originating stack, and the next chapter still displays. |
-| Failed draw | Throw during a live chapter draw. Its still appears, the error stays inside the closed drawer until opened, and a different chapter returns to live rendering with advancing time. |
-| WebGL1 only | Disable WebGL2 and accelerated 2D canvas. Verify the physics advances, detailed context errors go to the drawer, and chapter navigation displays the corresponding still. |
+| Previous worker protocol on older URLs | The page requests the worker with `?story=2` and advances normally. |
+| Delayed CAD fetch | The system boots without fetching a GLB. Leave an in-flight inspection, navigate the guide, then open a different assembly. The returning response shows the requested assembly. |
+| Late first snapshot | Navigate with the illustrated fallback. Deliver the held snapshot and recover live motion in the selected chapter. |
+| Missing collector GLB | Show an in-panel error. Preserve the original diagnostic in Engineering. A different model still opens. |
+| Worker exception | Preserve the originating worker stack and allow illustrated chapter navigation. |
+| Draw exception | Use the current chapter's illustration. The next chapter resumes the live renderer. |
+| WebGL2 unavailable | Advance the physics, show chapter illustrations and open the pole cutaway. The original graphics diagnostic stays in Engineering. |
 
-Every case fails on uncaught page exceptions. Fault cases allow the specific injected console or HTTP error and check for unexpected errors. The harness records exception stacks and Chrome console call frames. Set `CHROME_BIN` or `PLAYWRIGHT_MODULE` to select the local Chrome executable or Playwright Core installation. [Browser assertions](tests/startup.cjs)
-
-The fresh-HEAD check always serves committed files. For this uncommitted fix, the same checks also passed against a separate fresh clone with only the proposed exhibit files overlaid.
+[Browser replay](tests/browser.cjs) · [Cold-start replay](tests/startup.cjs) · [Static content check](tests/test_engineering.py) · [Reproduction commands](README.md#reproduce-the-ledger-reader-and-captures)
 
 ## Power accounting
 
-The new test reads the active design and live profile independently of the browser. The three collected-power allocations sum to the export total and display as 81.06%, 18.80% and 0.14%. Installed capacity includes a further 5% reserve. The polar laser output after conversion equals the difference between the all-service beam bounds at full departure and at zero polar thrust. This gives 59.44% of collected power leaving as polar laser light. [Accounting assertion](tests/test_story.py) · [Active design](../../engine/caplan/exports/caplan_design.json) · [Dispatch profile](../../engine/caplan/exports/sim_params.json)
+The power test reads the active design and live profile independently of the browser. The three collected-power allocations sum to the export total and appear in Engineering as 81.06%, 18.80% and 0.14%. Installed capacity includes a further 5% reserve. The polar laser output after conversion equals the difference between the all-service beam bounds at full departure and at zero polar thrust. This gives 59.44% of collected power leaving as polar laser light. [Accounting assertion](tests/test_story.py) · [Active design](../../engine/caplan/exports/caplan_design.json) · [Dispatch profile](../../engine/caplan/exports/sim_params.json)
 
 ## Numerical checks
 
 The active tests check signed material recoil and momentum, final solar mass and braking, bounded feedback against the independent SI evaluator, Earth’s irradiance envelope, and controlled versus passive Neptune drift over 24,000 years. The other regressions exercise one-day nine-body integration, long-trip hybrid continuity, collector trajectories, whole-Sun coverage, and historical optical and mass limits. The assertions retain their release tolerances. [Active checks](tests/test_active.py) · [Other physics and ledger checks](tests/test_physics.py)
 
+
 ## Captured evidence
 
-The six scenes and the journey card are 1920 × 1080 PNGs. The phone capture is 412 × 844. The visual review records the initial readability issues and the revised frames. [Story review and individual plates](STORY_REVIEW.md) · [Screenshots](screens/)
+The desktop scenes, right panel, roadmap, inspections and Engineering are 1920 × 1080. The mobile sheet places three actual phone captures side by side. A native portrait is also supplied. The four Clock references are separate 1440 × 900 captures of the local reference build. [Visual review](KSTYLE_REVIEW.md) · [Screenshot directory](screens/)
+
+The earlier guided exhibit recorded 32 passing tests. Its original rendering and recovery investigation is retained as historical evidence. [Previous scene review](STORY_REVIEW.md) · [Earlier startup investigation](BUGFIX_NOTES.md)

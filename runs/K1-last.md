@@ -1,0 +1,9 @@
+**Dyson Swarm+ now opens directly into the full-screen solar system.** Start guide follows six connected scenes. Collapsible Field notes explain what each part contributes. The roadmap traces reusable launch, Moon and Mercury industry, factory growth, fleet placement and engine ignition. [Open the local preview](http://127.0.0.1:3843/web/sim/) · [Run instructions](/workspace/dyson-swarm/design/sim/live/README.md)
+
+All **14 inspection targets** work. Hardware opens as rotatable, HDR-lit CAD with named part labels. The Sun and planets open as detailed globes, and the heated pole opens as a cutaway. The selected connection stays highlighted behind the inspection. Engineering contains the equations, budgets, assumptions and original sources. Raw Markdown links were removed from the interface.
+
+**33 tests passed in 112.78 seconds**, including the physics regressions and cold startup from an independent checkout with the candidate exhibit overlaid. Healthy browser runs reported zero console errors, page exceptions or failed requests. [Test record](/workspace/dyson-swarm/design/sim/live/TESTS.md)
+
+[Default view](/workspace/dyson-swarm/design/sim/live/screens/dsplus_default.png) · [CAD detail](/workspace/dyson-swarm/design/sim/live/screens/dsplus_inspect_collector_hinge.png) · [Engineering](/workspace/dyson-swarm/design/sim/live/screens/dsplus_engineering.png) · [All screenshots and visual review](/workspace/dyson-swarm/design/sim/live/KSTYLE_REVIEW.md)
+
+The Clock’s public URL returned **404**, so the references came from its newest local branch. The exhibit carries over its space-black, cyan, lime and plasma-orange palette with IBM Plex Mono and smooth display lettering. Touch was tested in emulation. Physical-phone performance and Jason’s visual sign-off remain open. Nothing was deployed. [Clock reference](/workspace/dyson-swarm/design/sim/live/screens/kclock_ref_dyson.png)

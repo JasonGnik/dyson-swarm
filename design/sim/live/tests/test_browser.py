@@ -3,6 +3,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import subprocess
 import threading
+import sys
 
 
 def replay(*options):
@@ -30,4 +31,4 @@ def test_chromium():
 
 
 if __name__ == "__main__":
-    replay("--capture")
+    replay("--capture", *sys.argv[1:])
